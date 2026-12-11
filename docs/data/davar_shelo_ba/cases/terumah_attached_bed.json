@@ -1,0 +1,126 @@
+{
+ "case": {
+  "id": "terumah_attached_bed",
+  "summary": "Designating terumah between picked and still-attached produce of a bed: the baraita allows it 'when they are picked'; R. Eliezer ben Yaakov allows it even for produce not yet a third grown, 'when it reaches a third and is picked'.",
+  "refs": [
+   "Kiddushin 62a:11",
+   "Kiddushin 62a:12",
+   "Kiddushin 62b:5",
+   "Kiddushin 62b:6",
+   "Yevamot 93b:5"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_reby_terumah_abaye",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "terumah_attached_bed",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 62b:11",
+    "Kiddushin 62b:6"
+   ],
+   "quote_he": "רבי אליעזר בן יעקב – הא דאמרן"
+  },
+  {
+   "id": "p_reby_terumah_nby",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "terumah_attached_bed",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 93a:4",
+    "Yevamot 93b:5"
+   ],
+   "quote_he": "ורבי מאיר כרבי אליעזר בן יעקב"
+  },
+  {
+   "id": "p_reby_terumah_rabba",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "terumah_attached_bed",
+   "stance": "yesh",
+   "conditions": "only produce close to growing (shachat), not agam",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rabba",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 62b:7",
+    "Kiddushin 62b:9"
+   ],
+   "quote_he": "לא אמר רבי אליעזר בן יעקב אלא בשחת",
+   "note": "Two versions of what 'shachat' and 'agam' mean (62b:7, 62b:9)."
+  },
+  {
+   "id": "p_reby_terumah_yosef",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "terumah_attached_bed",
+   "stance": "yesh",
+   "according_to": "rav_yosef",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 62b:7",
+    "Kiddushin 62b:9"
+   ],
+   "quote_he": "רב יוסף אמר: אפילו באגם",
+   "note": "Rav Yosef applies R. Eliezer ben Yaakov's ruling more widely than Rabba does."
+  },
+  {
+   "id": "p_yochanan_terumah",
+   "authority": "r_yochanan",
+   "case": "terumah_attached_bed",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Kiddushin 62a:12",
+    "Kiddushin 62b:5"
+   ],
+   "quote_he": "כל שבידו לאו כמחוסר מעשה דמי",
+   "note": "His answer rests on what is in one's own hands, not on whether the thing exists yet. The Gemara defends him against the betrothal Mishna by saying conversion is not in his hands (62a:14)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_reby_rabba_yosef",
+   "type": "alternative_reading",
+   "from": "p_reby_terumah_yosef",
+   "to": "p_reby_terumah_rabba",
+   "refs": [
+    "Kiddushin 62b:7"
+   ],
+   "quote_he": "רב יוסף אמר: אפילו באגם",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yochanan_bidi",
+   "type": "depends_on",
+   "from": "p_yochanan_terumah",
+   "to": "x_yochanan_bidi",
+   "refs": [
+    "Kiddushin 62a:12"
+   ],
+   "quote_he": "כל שבידו לאו כמחוסר מעשה דמי",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_nby_reby_terumah_nby",
+   "type": "follows_from",
+   "from": "p_reby_terumah_nby",
+   "to": "p_akiva_konam_nby",
+   "refs": [
+    "Yevamot 93a:4"
+   ],
+   "quote_he": "ורבי אליעזר בן יעקב כרבי עקיבא",
+   "evidence": "amora_attributes",
+   "note": "Rav Nachman bar Yitzchak's chain of teachers who hold one can transfer what is not yet in existence."
+  }
+ ]
+}

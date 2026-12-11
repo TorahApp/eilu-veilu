@@ -1,0 +1,95 @@
+{
+ "case": {
+  "id": "cistern_dovecote_hekdesh",
+  "summary": "One consecrated an empty cistern or dovecote and later it filled: is what is inside consecrated? The first Tanna says no; R. Elazar b. R. Shimon says yes.",
+  "refs": [
+   "Bava Batra 79a:11",
+   "Bava Batra 79b:1",
+   "Bava Batra 79b:2"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_tk_cistern_stam",
+   "authority": "tanna_kamma_bb_79a",
+   "case": "cistern_dovecote_hekdesh",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "branch": "Rabba's second account (Bava Batra 79b:1)",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 79b:2",
+    "Bava Batra 79b:3"
+   ],
+   "quote_he": "דתנא קמא סבר לה כרבנן, דאמרי: אין אדם מקנה דבר שלא בא לעולם",
+   "note": "The Gemara, unpacking Rabba's second account (the dispute is about a cistern and a dovecote), explains the dispute over empty ones as R. Meir and the Rabbanan. Rabba himself does not name them."
+  },
+  {
+   "id": "p_rabs_cistern_stam",
+   "authority": "r_elazar_b_r_shimon",
+   "case": "cistern_dovecote_hekdesh",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "branch": "Rabba's second account (Bava Batra 79b:1)",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 79b:3",
+    "Bava Batra 79b:4"
+   ],
+   "quote_he": "ורבי אלעזר ברבי שמעון סבר כרבי מאיר",
+   "note": "Challenged: R. Meir spoke of dates, which are bound to come. Rava: water that flows through his courtyard into the cistern, doves that come through his dovecote."
+  },
+  {
+   "id": "p_rabs_cistern_rabba1",
+   "authority": "r_elazar_b_r_shimon",
+   "case": "cistern_dovecote_hekdesh",
+   "stance": "not_this_principle",
+   "according_to": "rabba",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 79a:12",
+    "Bava Batra 79a:13"
+   ],
+   "quote_he": "ורבי אלעזר ברבי שמעון סבר לה כרבי יוסי",
+   "note": "Rabba's first account: the dispute is about a field and a tree, following R. Yehuda and R. Yose. Abaye refutes it from the baraita where R. Elazar b. R. Shimon reverses."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tk_rabs_cistern",
+   "type": "opposes",
+   "from": "p_rabs_cistern_stam",
+   "to": "p_tk_cistern_stam",
+   "refs": [
+    "Bava Batra 79b:2"
+   ],
+   "quote_he": "בריקנין – פליגי בפלוגתא דרבי מאיר ורבנן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rabs_rabba_two",
+   "type": "alternative_reading",
+   "from": "p_rabs_cistern_stam",
+   "to": "p_rabs_cistern_rabba1",
+   "refs": [
+    "Bava Batra 79b:1"
+   ],
+   "quote_he": "אלא אמר רבה: מחלוקת בבור ושובך",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rabs_follows_meir",
+   "type": "follows_from",
+   "from": "p_rabs_cistern_stam",
+   "to": "p_meir_conv_stam",
+   "refs": [
+    "Bava Batra 79b:3"
+   ],
+   "quote_he": "סבר כרבי מאיר, דאמר: אדם מקנה דבר שלא בא לעולם",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

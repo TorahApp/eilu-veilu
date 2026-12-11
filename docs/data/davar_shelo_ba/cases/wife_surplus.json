@@ -1,0 +1,129 @@
+{
+ "case": {
+  "id": "wife_surplus",
+  "summary": "One who consecrates his wife's handiwork: she works and eats from it. Of the surplus, R. Meir says it is consecrated and R. Yochanan HaSandlar says it is not.",
+  "refs": [
+   "Ketubot 58b:3",
+   "Ketubot 58b:8",
+   "Nedarim 85b:1"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_meir_surplus_stam",
+   "authority": "r_meir",
+   "case": "wife_surplus",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 58b:9",
+    "Nedarim 85b:1"
+   ],
+   "quote_he": "טעמא דרבי מאיר משום דקסבר אדם מקדיש דבר שלא בא לעולם",
+   "note": "The reading Reish Lakish argues against ('do not say...'); Nedarim 85b:1 assumes it when it reads R. Yochanan HaSandlar as ein."
+  },
+  {
+   "id": "p_meir_surplus_rl",
+   "authority": "r_meir",
+   "case": "wife_surplus",
+   "stance": "not_this_principle",
+   "according_to": "reish_lakish",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 58b:9",
+    "Ketubot 58b:10"
+   ],
+   "quote_he": "מתוך שיכול לכופה למעשה ידיה",
+   "note": "The husband can compel her to work, so it is as if he said 'let your hands be consecrated to what they make'."
+  },
+  {
+   "id": "p_sandlar_surplus",
+   "authority": "r_yochanan_hasandlar",
+   "case": "wife_surplus",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 85b:1"
+   ],
+   "quote_he": "אלמא אין אדם מקדיש דבר שלא בא לעולם"
+  },
+  {
+   "id": "p_shmuel_surplus",
+   "authority": "shmuel",
+   "case": "wife_surplus",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 59a:6",
+    "Nedarim 85b:1"
+   ],
+   "quote_he": "ואמר שמואל: הלכה כרבי יוחנן הסנדלר. אלמא אין אדם מקדיש דבר שלא בא לעולם"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_sandlar_surplus",
+   "type": "opposes",
+   "from": "p_meir_surplus_stam",
+   "to": "p_sandlar_surplus",
+   "refs": [
+    "Ketubot 58b:3"
+   ],
+   "quote_he": "רבי מאיר אומר: הקדש, רבי יוחנן הסנדלר אומר: חולין",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rl_defeats_meir_surplus",
+   "type": "defeats_inference",
+   "from": "p_meir_surplus_rl",
+   "to": "p_meir_surplus_stam",
+   "refs": [
+    "Ketubot 58b:9"
+   ],
+   "quote_he": "ופליגא דריש לקיש",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rl_devarav",
+   "type": "depends_on",
+   "from": "p_meir_surplus_rl",
+   "to": "x_meir_devarav",
+   "refs": [
+    "Ketubot 58b:10"
+   ],
+   "quote_he": "כיון דשמעינן ליה לרבי מאיר דאמר: אין אדם מוציא דבריו לבטלה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shmuel_surplus_konam",
+   "type": "contradicts",
+   "from": "p_shmuel_surplus",
+   "to": "p_shmuel_konam",
+   "refs": [
+    "Nedarim 85a:9",
+    "Nedarim 85b:1",
+    "Ketubot 59a:7"
+   ],
+   "quote_he": "ורמינהי",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 59a:12",
+     "Nedarim 85b:6",
+     "Ketubot 59b:4"
+    ],
+    "evidence": "amora_attributes",
+    "according_to": "rav_huna_b_r_yehoshua",
+    "note": "The ruling like R. Yochanan ben Nuri is not about this principle: she vowed on her hands, which exist. Rav Yosef's answer (konamot differ) falls to Abaye first. In Ketubot, after this answer is pressed, Rav Ashi gives another: a konam is a sanctity of the body."
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "case": {
+  "id": "hekdesh_future_price",
+  "summary": "Consecrating a price or a rent not yet received: 'when its price comes, let it be consecrated', 'when the rent comes, let it be consecrated'.",
+  "refs": [
+   "Arakhin 20b:7",
+   "Arakhin 20b:8",
+   "Arakhin 21a:3",
+   "Arakhin 21a:4"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_meir_hekdesh_rav",
+   "authority": "r_meir",
+   "case": "hekdesh_future_price",
+   "stance": "yesh",
+   "according_to": "rav",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Arakhin 20b:8",
+    "Arakhin 21a:4"
+   ],
+   "quote_he": "הא מני? רבי מאיר היא",
+   "note": "Rav Yehuda in the name of Rav, in both passages."
+  },
+  {
+   "id": "p_meir_hekdesh_abaye",
+   "authority": "r_meir",
+   "case": "hekdesh_future_price",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Arakhin 20b:9",
+    "Arakhin 21a:4"
+   ],
+   "quote_he": "אמר ליה: ואלא כמאן",
+   "note": "'Some say': Rav Papa asked Abaye, and Abaye answered 'whom else?'. The same report has another version with Rav Chisda answering (p_meir_hekdesh_chisda)."
+  },
+  {
+   "id": "p_meir_hekdesh_chisda",
+   "authority": "r_meir",
+   "case": "hekdesh_future_price",
+   "stance": "yesh",
+   "according_to": "rav_chisda",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Arakhin 20b:9",
+    "Arakhin 21a:4"
+   ],
+   "quote_he": "אמר ליה: ואלא כמאן",
+   "note": "The other version of the same 'some say': Rami bar Chama (20b:9) or Rav Mari bar Chama (21a:4) asked Rav Chisda, and he answered 'whom else?'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_hekdesh_two_reports",
+   "type": "alternative_reading",
+   "from": "p_meir_hekdesh_abaye",
+   "to": "p_meir_hekdesh_rav",
+   "refs": [
+    "Arakhin 20b:9"
+   ],
+   "quote_he": "איכא דאמרי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_hekdesh_abaye_or_chisda",
+   "type": "alternative_reading",
+   "from": "p_meir_hekdesh_chisda",
+   "to": "p_meir_hekdesh_abaye",
+   "refs": [
+    "Arakhin 20b:9"
+   ],
+   "quote_he": "ואמרי לה רמי בר חמא לרב חסדא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

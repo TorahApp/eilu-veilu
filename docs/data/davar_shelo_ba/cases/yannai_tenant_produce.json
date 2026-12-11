@@ -1,0 +1,69 @@
+{
+ "case": {
+  "id": "yannai_tenant_produce",
+  "summary": "R. Yannai's tenant brought him a basket of produce every Friday. One week he was late, and R. Yannai tithed from his own produce for the basket still to come; R. Chiya approved.",
+  "refs": [
+   "Yevamot 93a:8",
+   "Yevamot 93a:9",
+   "Yevamot 93b:1",
+   "Yevamot 93b:2"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yannai_tithe",
+   "authority": "r_yannai",
+   "case": "yannai_tenant_produce",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 93a:4",
+    "Yevamot 93a:8"
+   ],
+   "quote_he": "ורבי ינאי כרבי חייא"
+  },
+  {
+   "id": "p_chiya_tithe",
+   "authority": "r_chiya",
+   "case": "yannai_tenant_produce",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 93a:4",
+    "Yevamot 93a:9"
+   ],
+   "quote_he": "ורבי חייא כרבי",
+   "note": "R. Chiya's 'you did well' is what places him in the chain."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_nby_yannai_tithe",
+   "type": "follows_from",
+   "from": "p_yannai_tithe",
+   "to": "p_chiya_tithe",
+   "refs": [
+    "Yevamot 93a:4"
+   ],
+   "quote_he": "ורבי ינאי כרבי חייא",
+   "evidence": "amora_attributes",
+   "note": "Rav Nachman bar Yitzchak's chain of teachers who hold one can transfer what is not yet in existence."
+  },
+  {
+   "id": "l_nby_chiya_tithe",
+   "type": "follows_from",
+   "from": "p_chiya_tithe",
+   "to": "p_rebbi_slave_nby",
+   "refs": [
+    "Yevamot 93a:4"
+   ],
+   "quote_he": "ורבי חייא כרבי",
+   "evidence": "amora_attributes",
+   "note": "Rav Nachman bar Yitzchak's chain of teachers who hold one can transfer what is not yet in existence."
+  }
+ ]
+}
