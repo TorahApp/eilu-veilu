@@ -1,0 +1,87 @@
+# Map schema (v0.3)
+
+One JSON file per principle, in `docs/data/<principle>/map.json`.
+
+`tools/check_map.py` checks the following:
+- the shape: required fields and allowed values;
+- that ids are unique and every reference points at a real row;
+- that every ref exists and each quote occurs in its refs;
+- that each evidence tier fits whose reading it is.
+
+It does not check meaning: whether a quote supports a claim, whether a link
+points the right way, or whether the map is complete. That is left to review.
+
+## Top level
+
+| Key | What it holds |
+|-----|---------------|
+| `principle` | `{id, he, en, stances}`. `stances` lists the positions one can hold on it: `yesh`, `ein`, `split` (yes in one domain, no in another), `safek` (the authority is unsure in this case). |
+| `authorities` | `{id, name, he, era, sage}`. `era` is `Tanna`, `Amora`, `Rishon` or `Acharon`. `sage` is optional: the slug in `docs/data/sages.json` (built by `tools/build_sages.py`). Every authority must be used. |
+| `cases` | `{id, summary, refs}`. A case is the concrete situation a sugya rules on. |
+| `positions` | See below. |
+| `links` | See below. |
+| `external_propositions` | Optional. `{id, principle, claim, authority, refs, quote_he}`: a statement about another principle that a position here depends on. A stub, not a map of that principle. |
+| `open_questions` | `{q, refs}`: questions the map surfaces. |
+| `excluded_hits` | `{ref, reason}`: search hits that are not this principle. |
+
+Refs use Sefaria segment form: `Beitzah 37b:11`. Quotes are exact substrings
+of a ref's Aramaic, nikud stripped. The repo stores refs, quotes and our own
+English annotations, never a translation.
+
+## Positions
+
+An authority's stance on the principle in one case, as some reader reports it.
+
+| Field | Meaning |
+|-------|---------|
+| `id`, `authority`, `case` | Unique id; whose position; the case it is about. |
+| `stance` | One of `principle.stances`, or `not_this_principle`: the ruling, as the Gemara ends up explaining it, neither rests on nor proves a stance on this principle. It does not mean the authority rejects it. |
+| `conditions` | Optional: the stance holds only in some domain. Needs `conditions_evidence` (a tier). |
+| `according_to` | Who reports it: `self` (the authority's own words), `stam` (the anonymous Gemara), or an authority id (an Amora's reading, a commentator). |
+| `status` | Where it ends up: `maskana`, `hava_amina`, `rejected`, `reversed`, `deflected`, `contested`, `teiku` (the text leaves it unresolved; compare the `safek` stance). |
+| `certainty` | Optional. `possible` when the text only raises it (דילמא, "perhaps"); default `asserted`. |
+| `branch` | Optional. The line of argument the row belongs to (e.g. one Amora's swap). Its `status` holds inside that branch only. |
+| `evidence` | Tier, below. |
+| `refs`, `quote_he`, `note` | Sources, exact quote, optional note. |
+
+Rival readings of one authority are separate rows, never merged. They may share
+`according_to` when one reader offers both (link them with `alternative_reading`).
+
+## Evidence tiers
+
+Strongest first. A tier says who stands behind the row, and the checker
+requires it to match `according_to`.
+
+1. `explicit`: the authority's own words. Needs `according_to: self`.
+2. `amora_attributes`: a named Amora attributes it. Needs an Amora.
+3. `stam_attributes`: the anonymous Gemara. Needs `stam`.
+4. `commentator`: a named Rishon or Acharon. Needs one.
+5. `llm_inferred`: a model's reading. Any `according_to`. A person reviewing a
+   row does not raise its tier; only a source does.
+
+A link's tier speaks to the link itself, not to details inferred about its
+endpoints.
+
+## Links
+
+| Type | From → to | Meaning |
+|------|-----------|---------|
+| `follows_from` | position → position | `from` is derived from `to` (לטעמיה). `to` is the premise. |
+| `opposes` | position → position | Two sides of one machloket: same case, different authorities. |
+| `contradicts` | position → position | Same authority, apparent self-contradiction. Carries a `resolution`. |
+| `defeats_inference` | position → position | `from` blocks the inference that produced `to` (דילמא שאני התם). |
+| `reverses_attribution` | position → position | `from` is the swapped reading (איפוך) of `to`. Same authority and case. |
+| `alternative_reading` | position → position | `from` is another reading of the same authority in the same case, e.g. a qualified version or a second report. |
+| `depends_on` | position → position or external proposition | `from` commits the authority to `to`, a claim about another principle. |
+| `same_dispute_as` | case → case | The Gemara equates two disputes (כתנאי). |
+
+Every link has `id`, `type`, `from`, `to`, `refs`, `quote_he`, `evidence`, and
+optionally `note`, `status` (as for positions; default `maskana`) and `branch`.
+
+Only `contradicts` has a `resolution: {outcome, refs, evidence, according_to, note}`:
+- `outcome` is `answered`, `teyuvta` (the challenge stands and the challenged
+  reading is dropped), `teiku` or `open`.
+- `evidence` and `according_to` say whose answer it is. An answer that is ours
+  is `llm_inferred` and may omit `according_to`.
+
+A `(from, type, to)` triple appears at most once.
