@@ -96,6 +96,49 @@ svg.links path { fill: none; stroke-width: 1.6; opacity: .85; }
   .grid th.name small { display: none; }
   .scroller { max-height: 70vh; }
 }
+.gridbar { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; padding: 8px 10px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.gridbar button, .opbar select { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 3px 10px; cursor: pointer; }
+[data-fold] { cursor: pointer; user-select: none; }
+.caret { display: inline-block; width: 1em; color: var(--muted); }
+.grid tr.gen th { position: sticky; left: 0; background: var(--panel); text-align: left; padding: 2px 10px; font-size: 12px; color: var(--muted); font-weight: 500; }
+.grid tr.folded th.name { background: var(--hover); font-weight: 600; }
+.grid tr.folded th.name small { font-weight: 400; text-transform: none; letter-spacing: 0; }
+.grid th.tractate:hover, .grid tr.era th:hover, .grid tr.gen th:hover, .grid tr.folded th.name:hover { color: var(--ink); }
+.grid th.case.trfold div { color: var(--ink); font-weight: 600; }
+.mix { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; border: 0; background: none; padding: 2px; cursor: pointer; font: 600 10px/1 Inter, system-ui, sans-serif; color: var(--muted); border-radius: 4px; }
+.mix .bar { display: flex; width: 22px; height: 9px; border-radius: 5px; overflow: hidden; gap: 1px; background: var(--line); }
+.mix .bar i { display: block; min-width: 3px; }
+.mix.sel { outline: 3px solid var(--focus); outline-offset: 1px; }
+.mix.linked { outline: 2px solid var(--ink); outline-offset: 1px; }
+.mix:focus-visible { outline: 3px solid var(--focus); }
+.opbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 12px 0 4px; }
+.mxwrap { overflow-x: auto; }
+table.opmx { border-collapse: collapse; font-size: 13px; width: 100%; }
+.opmx th, .opmx td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: top; }
+.opmx thead th { color: var(--muted); font-weight: 500; }
+.opmx thead th i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--c); margin-right: 5px; }
+.opmx th.who { font-weight: 500; min-width: 8em; max-width: 14em; }
+.opmx tr.grp th { background: var(--hover); font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.opmx tr.switch th.who { box-shadow: inset 3px 0 var(--split); }
+.opmx tr.switch th, .opmx tr.switch td { background: color-mix(in srgb, var(--split) 10%, transparent); }
+.opmx td .linkbtn { display: inline-block; margin: 0 8px 2px 0; font-size: 12px; white-space: nowrap; }
+.stcols { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.stcol { border-top: 3px solid var(--c); background: var(--hover); border-radius: 0 0 6px 6px; padding: 6px 8px; font-size: 13px; min-width: 0; }
+.stcol h4 { margin: 0 0 4px; font-size: 12px; font-weight: 600; }
+.stcol ul { list-style: none; padding: 0; margin: 0; }
+.stcol li { margin: 0 0 6px; overflow-wrap: anywhere; }
+.stcol li.faded { opacity: .55; }
+.stcol .empty { margin: 0; font-size: 12px; }
+@media (max-width: 600px) {
+  .stcols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .opmx thead { display: none; }
+  .opmx tr, .opmx th, .opmx td { display: block; border: 0; }
+  .opmx th.who { max-width: none; }
+  .opmx tr { border-bottom: 1px solid var(--line); padding: 2px 0; }
+  .opmx td { padding: 1px 8px 1px 18px; }
+  .opmx td:empty { display: none; }
+  .opmx td::before { content: attr(data-label) ": "; color: var(--c); font-size: 12px; font-weight: 600; }
+}
 footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13px; color: var(--muted); }
 </style>
 </head>
@@ -109,6 +152,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
   <select id="principle" aria-label="Principle"></select>
   <div class="tabs" role="tablist">
     <button role="tab" aria-selected="true" data-tab="grid">Grid</button>
+    <button role="tab" aria-selected="false" data-tab="opinion">By opinion</button>
     <button role="tab" aria-selected="false" data-tab="tensions">Tensions</button>
   </div>
   <label><input type="checkbox" id="final-only"> Final positions only</label>
@@ -147,13 +191,18 @@ const LINK = {
   reverses_attribution: ["var(--safek)", "reverses the reading of"], depends_on: ["var(--yesh)", "depends on"],
   same_dispute_as: ["var(--accent)", "is the same dispute as"], alternative_reading: ["var(--muted)", "is another reading of"],
 };
+const stanceInfo = s => STANCE[s] || ["var(--other)", String(s).replaceAll("_", " ")];
 const linkInfo = l => LINK[l.type] || ["var(--other)", l.type.replaceAll("_", " ")];
 const OUTCOME = { answered: "Answered", teyuvta: "Refuted (teyuvta)", teiku: "Left unresolved (teiku)", open: "Open" };
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const state = { tab: "grid", sel: null };
+const state = { tab: "grid", sel: null, opCase: "" };
 let M, SAGES, byId;
+// Folded groups. Keys: "era:<era>", "gen:<era>|<generation>", "tr:<tractate>".
+const fold = new Set();
+// What the last grid render produced: summary cells, and where a folded position or case is drawn.
+let GRID = { sum: {}, posCell: {}, caseCol: {} };
 
 function generationRank(a) {
   const g = SAGES[a.sage]?.generation || "";
@@ -191,8 +240,8 @@ function chipClass(p) {
   return cls.join(" ");
 }
 function chip(p) {
-  const label = `${byId[p.authority].name}: ${STANCE[p.stance][1]} (${STATUS[p.status]}), ${caseLabel(byId[p.case])}`;
-  return `<button class="${chipClass(p)}" style="--c:${STANCE[p.stance][0]}" data-pos="${esc(p.id)}" title="${esc(label)}" aria-label="${esc(label)}"></button>`;
+  const label = `${byId[p.authority].name}: ${stanceInfo(p.stance)[1]} (${STATUS[p.status]}), ${caseLabel(byId[p.case])}`;
+  return `<button class="${chipClass(p)}" style="--c:${stanceInfo(p.stance)[0]}" data-pos="${esc(p.id)}" title="${esc(label)}" aria-label="${esc(label)}"></button>`;
 }
 
 function renderLegend() {
@@ -205,34 +254,111 @@ function renderLegend() {
   $("#legend").innerHTML = stances.concat(marks).join("");
 }
 
+const ERA_RANK = { Tanna: 0, Amora: 1, Rishon: 2, Acharon: 3 };
+const genLabel = a => SAGES[a.sage]?.generation ? generationLabel(a) : "Generation not recorded";
+function sortedAuthorities() {
+  const eraRank = a => ERA_RANK[a.era] ?? 4;
+  return [...M.authorities].sort((a, b) => eraRank(a) - eraRank(b) || generationRank(a) - generationRank(b)
+    || genLabel(a).localeCompare(genLabel(b)) || a.name.localeCompare(b.name));
+}
+// Consecutive runs of items that share keyOf(item): [{key, items}].
+function runs(items, keyOf) {
+  const out = [];
+  items.forEach(x => { const k = keyOf(x); out.at(-1)?.key === k ? out.at(-1).items.push(x) : out.push({ key: k, items: [x] }); });
+  return out;
+}
+function rowGroups() {
+  return runs(sortedAuthorities(), a => a.era).map(e => ({
+    era: e.key, fkey: `era:${e.key}`, auths: e.items,
+    gens: runs(e.items, genLabel).map(g => ({ label: g.key, fkey: `gen:${e.key}|${g.key}`, auths: g.items })),
+  }));
+}
+// One column per case. A folded tractate becomes a single column, at its first run,
+// holding every case of that tractate, even when its cases are not adjacent.
+function gridColumns() {
+  const done = new Set();
+  return runs(M.cases, tractate).flatMap(g => {
+    const fkey = `tr:${g.key}`;
+    if (!fold.has(fkey)) return g.items.map((c, i) => ({ fkey, tr: g.key, cases: [c], first: i === 0 }));
+    if (done.has(fkey)) return [];
+    done.add(fkey);
+    return [{ fkey, tr: g.key, cases: M.cases.filter(c => tractate(c) === g.key), folded: true, first: true }];
+  });
+}
+const nCases = n => `${n} ${n === 1 ? "case" : "cases"}`;
+const caret = folded => `<span class="caret" aria-hidden="true">${folded ? "▸" : "▾"}</span>`;
+const foldAttrs = key => `data-fold="${esc(key)}" role="button" tabindex="0" aria-expanded="${!fold.has(key)}"`;
+const stanceOrder = ps => [...new Set([...(M.principle.stances || []), ...ps.map(p => p.stance)])];
+
+function mixHtml(key, s) {
+  const order = stanceOrder(s.ps);
+  const counts = order.map(st => [st, s.ps.filter(p => p.stance === st)]).filter(([, xs]) => xs.length);
+  const who = p => s.multiCase ? `${byId[p.authority].name} (${caseLabel(byId[p.case])})` : byId[p.authority].name;
+  const lines = counts.map(([st, xs]) => `${stanceInfo(st)[1]} (${xs.length}): ${[...new Set(xs.map(who))].join(", ")}`);
+  const title = [`${s.rowLabel} · ${s.colLabel}`, ...lines].join("\n");
+  const bar = counts.map(([st, xs]) => `<i style="flex:${xs.length};background:${stanceInfo(st)[0]}"></i>`).join("");
+  return `<button class="mix" data-sum="${esc(key)}" title="${esc(title)}" aria-label="${esc(title)}"><span class="bar">${bar}</span>${s.ps.length}</button>`;
+}
+
 function renderGrid() {
-  const cases = M.cases;
-  const eraRank = a => ({ Tanna: 0, Amora: 1, Rishon: 2, Acharon: 3 })[a.era] ?? 4;
-  const authorities = [...M.authorities].sort((a, b) => eraRank(a) - eraRank(b) || generationRank(a) - generationRank(b) || a.name.localeCompare(b.name));
   const cell = {};
   M.positions.filter(visible).forEach(p => (cell[`${p.authority}|${p.case}`] ||= []).push(p));
-  const groups = [], firsts = new Set();
-  cases.forEach((c, i) => {
-    const t = tractate(c);
-    if (groups.at(-1)?.t === t) return groups.at(-1).n++;
-    groups.push({ t, n: 1 }); firsts.add(i);
-  });
-  const daf = c => caseLabel(c).slice(tractate(c).length + 1);
-  const cellHtml = (a, c) => { const ps = cell[`${a.id}|${c.id}`]; return ps ? `<span class="chips">${ps.map(chip).join("")}</span>` : ""; };
-  let html = `<div class="scroller"><table class="grid"><thead><tr><th class="name" rowspan="2">Authority</th>`;
-  html += groups.map(g => `<th class="tractate" colspan="${g.n}">${esc(g.t)}</th>`).join("") + `</tr><tr>`;
-  html += cases.map(c => `<th class="case" data-case="${esc(c.id)}" title="${esc(c.summary)}"><div>${esc(daf(c))}</div></th>`).join("");
+  GRID = { sum: {}, posCell: {}, caseCol: {} };
+  const cols = gridColumns();
+  cols.filter(c => c.folded).forEach(col => col.cases.forEach(c => { GRID.caseCol[c.id] = col.fkey; }));
+  const colLabel = col => col.folded ? `${col.tr} (${nCases(col.cases.length)})` : caseLabel(col.cases[0]);
+  const cellHtml = (rowKey, rowLabel, auths, col) => {
+    const ps = auths.flatMap(a => col.cases.flatMap(c => cell[`${a.id}|${c.id}`] || []));
+    if (!ps.length) return "";
+    if (auths.length === 1 && !col.folded) return `<span class="chips">${ps.map(chip).join("")}</span>`;
+    const key = `${rowKey}~${col.folded ? col.fkey : col.cases[0].id}`;
+    GRID.sum[key] = { rowLabel, colLabel: colLabel(col), ps, multiCase: col.folded };
+    ps.forEach(p => { GRID.posCell[p.id] = key; });
+    return mixHtml(key, GRID.sum[key]);
+  };
+  const row = (cls, rowKey, th, rowLabel, auths) =>
+    `<tr class="${cls}">${th}${cols.map(col => `<td class="${col.first ? "first" : ""}">${cellHtml(rowKey, rowLabel, auths, col)}</td>`).join("")}</tr>`;
+  const foldedRow = (cls, key, label, auths) => row(`${cls} folded`, key,
+    `<th class="name" ${foldAttrs(key)} title="Unfold">${caret(true)}${esc(label)}<small>${auths.length} ${auths.length === 1 ? "authority" : "authorities"}</small></th>`, label, auths);
+  const header = (cls, key, label) => `<tr class="${cls}"><th colspan="${cols.length + 1}" ${foldAttrs(key)} title="Fold into one row">${caret(false)}${esc(label)}</th></tr>`;
+
+  let html = `<div class="gridbar"><button data-foldall="fold" title="Fold every generation and tractate">Fold all</button><button data-foldall="unfold">Unfold all</button>
+    <span class="muted">Click an era, generation or tractate heading to fold it.</span></div>`;
+  html += `<div class="scroller"><table class="grid"><thead><tr><th class="name" rowspan="2">Authority</th>`;
+  html += runs(cols, c => c.fkey).map(g => `<th class="tractate" colspan="${g.items.length}" ${foldAttrs(g.key)} title="${g.items[0].folded ? "Unfold" : "Fold into one column"}">${caret(g.items[0].folded)}${esc(g.items[0].tr)}</th>`).join("") + `</tr><tr>`;
+  html += cols.map(col => col.folded
+    ? `<th class="case trfold" ${foldAttrs(col.fkey)} title="${esc(`${col.tr}: ${nCases(col.cases.length)} folded. Click to unfold.`)}"><div>${nCases(col.cases.length)}</div></th>`
+    : `<th class="case" data-case="${esc(col.cases[0].id)}" title="${esc(col.cases[0].summary)}"><div>${esc(caseLabel(col.cases[0]).slice(col.tr.length + 1))}</div></th>`).join("");
   html += `</tr></thead><tbody>`;
-  let era = null;
-  authorities.forEach(a => {
-    if (a.era !== era) { era = a.era; html += `<tr class="era"><th colspan="${cases.length + 1}">${esc(era)}im</th></tr>`; }
-    html += `<tr><th class="name" data-auth="${esc(a.id)}">${esc(a.name)}<small>${esc(generationLabel(a))}</small></th>`;
-    html += cases.map((c, i) => `<td class="${firsts.has(i) ? "first" : ""}">${cellHtml(a, c)}</td>`).join("");
-    html += `</tr>`;
+  rowGroups().forEach(e => {
+    const eraName = `${e.era}im`;
+    if (fold.has(e.fkey)) return html += foldedRow("era", e.fkey, eraName, e.auths);
+    html += header("era", e.fkey, eraName);
+    e.gens.forEach(g => {
+      if (fold.has(g.fkey)) return html += foldedRow("gen", g.fkey, g.label, g.auths);
+      html += header("gen", g.fkey, g.label);
+      g.auths.forEach(a => {
+        html += row("", `a:${a.id}`, `<th class="name" data-auth="${esc(a.id)}">${esc(a.name)}<small>${esc(generationLabel(a))}</small></th>`, a.name, [a]);
+      });
+    });
   });
   html += `</tbody></table><svg class="links"></svg></div>`;
   $("#view").innerHTML = html;
   drawLinks();
+}
+function foldAll(on) {
+  fold.clear();
+  if (on) {
+    rowGroups().forEach(e => e.gens.forEach(g => fold.add(g.fkey)));
+    runs(M.cases, tractate).forEach(g => fold.add(`tr:${g.key}`));
+  }
+}
+// The grid element that shows a position or case: its own dot or header, or the folded cell that holds it.
+function gridEl(id) {
+  const q = sel => $(sel);
+  return q(`[data-pos="${CSS.escape(id)}"]`) || q(`th.case[data-case="${CSS.escape(id)}"]`)
+    || (GRID.posCell[id] && q(`[data-sum="${CSS.escape(GRID.posCell[id])}"]`))
+    || (GRID.caseCol[id] && q(`th.case[data-fold="${CSS.escape(GRID.caseCol[id])}"]`)) || null;
 }
 
 function linksToDraw() {
@@ -251,11 +377,11 @@ function drawLinks() {
   const box = { left: b.left, top: b.top, sl: scroller.scrollLeft, st: scroller.scrollTop };
   const table = $("table.grid");
   svg.setAttribute("width", table.scrollWidth); svg.setAttribute("height", table.scrollHeight);
-  document.querySelectorAll(".chip.linked").forEach(el => el.classList.remove("linked"));
+  document.querySelectorAll(".linked").forEach(el => el.classList.remove("linked"));
   svg.innerHTML = linksToDraw().map(l => {
-    const ends = [l.from, l.to].map(id => $(`[data-pos="${CSS.escape(id)}"]`) || $(`th.case[data-case="${CSS.escape(id)}"]`));
-    if (ends.some(e => !e)) return "";
-    ends.forEach(e => e.classList.contains("chip") && e.classList.add("linked"));
+    const ends = [l.from, l.to].map(gridEl);
+    if (ends.some(e => !e) || ends[0] === ends[1]) return "";
+    ends.forEach(e => e.matches(".chip, .mix") && e.classList.add("linked"));
     const [[x1, y1], [x2, y2]] = ends.map(e => centerOf(e, box));
     const bend = Math.min(120, Math.hypot(x2 - x1, y2 - y1) / 3);
     const [color] = linkInfo(l);
@@ -294,7 +420,7 @@ function positionDetail(p) {
     <div class="muted">${esc(generationLabel(a))}${sage?.places?.length ? " · " + esc(sage.places.join(", ")) : ""}${a.sage ? ` · <a href="https://www.sefaria.org/topics/${encodeURIComponent(a.sage)}" target="_blank" rel="noopener">Sefaria</a>` : ""}</div>
     <div class="quote he">${esc(p.quote_he)}</div>
     <dl>
-      <dt>Stance</dt><dd><span class="pill stance" style="--c:${STANCE[p.stance][0]}">${esc(STANCE[p.stance][1])}</span>${p.conditions ? ` <span class="muted">${esc(p.conditions)}</span>` : ""}</dd>
+      <dt>Stance</dt><dd><span class="pill stance" style="--c:${stanceInfo(p.stance)[0]}">${esc(stanceInfo(p.stance)[1])}</span>${p.conditions ? ` <span class="muted">${esc(p.conditions)}</span>` : ""}</dd>
       <dt>Case</dt><dd><button class="linkbtn" data-go="case:${esc(c.id)}">${esc(c.summary)}</button></dd>
       <dt>Reading of</dt><dd>${esc(authorityName(p.according_to))}</dd>
       <dt>Status</dt><dd>${esc(STATUS[p.status])}${p.branch ? ` <span class="muted">within: ${esc(p.branch)}</span>` : ""}</dd>
@@ -306,7 +432,7 @@ function positionDetail(p) {
     ${out.length + inn.length ? `<h3>Links</h3><ul>${out.map(l => linkLine(l, true)).join("")}${inn.map(l => linkLine(l, false)).join("")}</ul>` : ""}`;
 }
 function positionItem(p, show) {
-  return `<li><button class="linkbtn" data-go="position:${esc(p.id)}">${esc(show(p))}</button>: <span class="pill stance" style="--c:${STANCE[p.stance][0]}">${esc(p.stance.replaceAll("_", " "))}</span> <span class="muted">${esc(STATUS[p.status])}, ${esc(authorityName(p.according_to))}</span></li>`;
+  return `<li><button class="linkbtn" data-go="position:${esc(p.id)}">${esc(show(p))}</button>: <span class="pill stance" style="--c:${stanceInfo(p.stance)[0]}">${esc(p.stance.replaceAll("_", " "))}</span> <span class="muted">${esc(STATUS[p.status])}, ${esc(authorityName(p.according_to))}</span></li>`;
 }
 function caseDetail(c) {
   const ps = M.positions.filter(p => p.case === c.id);
@@ -323,12 +449,23 @@ function authorityDetail(a) {
     ${reads.length ? `<h3>His readings of others</h3><ul>${reads.map(p => positionItem(p, q => `${byId[q.authority].name}, ${caseLabel(byId[q.case])}`)).join("")}</ul>` : ""}`;
 }
 
+function summaryDetail(s) {
+  const groups = stanceOrder(s.ps).map(st => [st, s.ps.filter(p => p.stance === st)]).filter(([, xs]) => xs.length);
+  const show = q => s.multiCase ? `${byId[q.authority].name}, ${caseLabel(byId[q.case])}` : byId[q.authority].name;
+  return `<h2>${esc(s.rowLabel)}</h2><div class="muted">${esc(s.colLabel)} · folded, click its heading to unfold</div>
+    ${groups.map(([st, xs]) => `<h3><span class="pill stance" style="--c:${stanceInfo(st)[0]}">${esc(stanceInfo(st)[1])}</span> ${xs.length}</h3><ul>${xs.map(p => positionItem(p, show)).join("")}</ul>`).join("")}`;
+}
+const DETAIL = { position: positionDetail, case: caseDetail, authority: authorityDetail, summary: summaryDetail };
+const EMPTY_DETAIL = `<p class="empty">Pick a dot to see who holds what, whose reading it is, and the source.</p>`;
+
 function select(kind, id) {
+  const pool = kind === "summary" ? GRID.sum : byId;
+  const item = Object.hasOwn(pool, id) && Object.hasOwn(DETAIL, kind) ? pool[id] : null;
+  document.querySelectorAll(".chip.sel, .mix.sel, th.case.sel").forEach(el => el.classList.remove("sel"));
+  if (!item) { state.sel = null; $("#detail").innerHTML = EMPTY_DETAIL; return state.tab === "grid" && drawLinks(); }
   state.sel = { kind, id };
-  const item = byId[id];
-  $("#detail").innerHTML = kind === "position" ? positionDetail(item) : kind === "case" ? caseDetail(item) : authorityDetail(item);
-  document.querySelectorAll(".chip.sel, th.case.sel").forEach(el => el.classList.remove("sel"));
-  const el = kind === "position" ? $(`[data-pos="${CSS.escape(id)}"]`) : kind === "case" ? $(`th.case[data-case="${CSS.escape(id)}"]`) : null;
+  $("#detail").innerHTML = DETAIL[kind](item);
+  const el = kind === "summary" ? $(`[data-sum="${CSS.escape(id)}"]`) : kind === "authority" ? null : gridEl(id);
   el?.classList.add("sel");
   if (state.tab === "grid") drawLinks();
   if (matchMedia("(max-width: 960px)").matches) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -350,9 +487,91 @@ function renderTensions() {
     <h2>Disputes (${opp.length})</h2>${opp.map(item).join("")}</div>`;
 }
 
+function opinionItem(p) {
+  const tags = [authorityName(p.according_to), STATUS[p.status] || p.status, p.evidence === "llm_inferred" && "model-inferred"].filter(Boolean);
+  return `<li class="${FINAL.has(p.status) ? "" : "faded"}"><button class="linkbtn" data-go="position:${esc(p.id)}">${esc(byId[p.authority].name)}</button>
+    <br><span class="muted">${esc(tags.join(" · "))}</span></li>`;
+}
+function opinionCase(c, ps, stances) {
+  const col = st => {
+    const xs = ps.filter(p => p.stance === st);
+    return `<div class="stcol" style="--c:${stanceInfo(st)[0]}"><h4>${esc(stanceInfo(st)[1])} <span class="muted">${xs.length}</span></h4>
+      ${xs.length ? `<ul>${xs.map(opinionItem).join("")}</ul>` : `<p class="empty">None</p>`}</div>`;
+  };
+  return `<section><div><button class="linkbtn" data-go="case:${esc(c.id)}">${esc(caseLabel(c))}</button> <span class="muted">${esc(c.summary)}</span></div>
+    <div class="stcols" style="--n:${stances.length}">${stances.map(col).join("")}</div></section>`;
+}
+const disjoint = (x, y) => [...x].every(v => !y.has(v));
+// How one authority's stances line up across the cases. "switch": two cases whose stances do not
+// overlap at all (only yesh in one, only ein in another). "mixed": more than one stance, but every
+// pair of cases shares one, so rival readings may explain it. Then yesh, ein, or other.
+function profile(a, ps) {
+  const byStance = {}, byCase = {};
+  ps.filter(p => p.authority === a.id).forEach(p => {
+    (byStance[p.stance] ||= new Set()).add(p.case);
+    if (p.stance !== "not_this_principle") (byCase[p.case] ||= new Set()).add(p.stance);
+  });
+  const sets = Object.values(byCase);
+  const core = new Set(sets.flatMap(x => [...x]));
+  const switches = sets.some((x, i) => sets.slice(i + 1).some(y => disjoint(x, y)));
+  const only = core.size === 1 ? [...core][0] : null;
+  const kind = switches ? "switch" : core.size > 1 ? "mixed" : only === "yesh" || only === "ein" ? only : "other";
+  return { a, byStance, kind };
+}
+const PROFILE_GROUPS = [
+  ["switch", "Switches between cases"], ["yesh", "Consistently yesh"], ["ein", "Consistently ein"],
+  ["mixed", "Mixed: rival readings, no clean switch"], ["other", "Other"],
+];
+function opinionMatrix(ps, stances) {
+  const profiles = sortedAuthorities().filter(a => ps.some(p => p.authority === a.id)).map(a => profile(a, ps));
+  const caseBtn = id => `<button class="linkbtn" data-go="case:${esc(id)}" title="${esc(byId[id].summary)}">${esc(caseLabel(byId[id]))}</button>`;
+  const caseOrder = id => M.cases.indexOf(byId[id]);
+  const line = pr => `<tr class="${pr.kind === "switch" ? "switch" : ""}"><th class="who"><button class="linkbtn" data-go="authority:${esc(pr.a.id)}">${esc(pr.a.name)}</button></th>
+    ${stances.map(st => pr.byStance[st] ? `<td style="--c:${stanceInfo(st)[0]}" data-label="${esc(st.replaceAll("_", " "))}">${[...pr.byStance[st]].sort((x, y) => caseOrder(x) - caseOrder(y)).map(caseBtn).join("")}</td>` : "<td></td>").join("")}</tr>`;
+  const body = PROFILE_GROUPS.map(([kind, label]) => {
+    const rows = profiles.filter(pr => pr.kind === kind);
+    return rows.length ? `<tr class="grp"><th colspan="${stances.length + 1}">${esc(label)} (${rows.length})</th></tr>${rows.map(line).join("")}` : "";
+  }).join("");
+  return `<div class="mxwrap"><table class="opmx"><thead><tr><th>Authority</th>${stances.map(st => `<th style="--c:${stanceInfo(st)[0]}"><i></i>${esc(stanceInfo(st)[1])}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+function renderOpinions() {
+  const ps = M.positions.filter(visible);
+  const stances = stanceOrder(ps);
+  const cases = M.cases.filter(c => !state.opCase || c.id === state.opCase);
+  const options = M.cases.map(c => `<option value="${esc(c.id)}"${c.id === state.opCase ? " selected" : ""}>${esc(caseLabel(c))}</option>`).join("");
+  $("#view").innerHTML = `<div class="list">
+    <h2>Across the principle</h2>
+    <p class="muted">Each authority's stances and the cases they come from. Those who switch come first: they hold one stance in one case and a different one, with no overlap, in another.</p>
+    ${opinionMatrix(ps, stances)}
+    <h2 id="op-cases">Case by case</h2>
+    <div class="opbar"><label class="muted">Case <select id="op-case"><option value="">All cases</option>${options}</select></label></div>
+    ${cases.map(c => opinionCase(c, ps.filter(p => p.case === c.id), stances)).join("")}</div>`;
+}
+
+const RENDER = { grid: renderGrid, opinion: renderOpinions, tensions: renderTensions };
+const TABS = Object.keys(RENDER);
+function writeHash() {
+  const h = new URLSearchParams({ p: M.principle.id });
+  if (state.tab !== "grid") h.set("tab", state.tab);
+  if (state.opCase) h.set("case", state.opCase);
+  fold.forEach(k => h.append("f", k));
+  history.replaceState(null, "", `#${h}`);
+}
+// Apply the URL hash to the view state; returns the principle it names, if any.
+function readHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  fold.clear(); h.getAll("f").forEach(k => fold.add(k));
+  state.tab = TABS.includes(h.get("tab")) ? h.get("tab") : "grid";
+  state.opCase = h.get("case") || "";
+  document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === state.tab));
+  return h.get("p");
+}
 function render() {
-  state.tab === "grid" ? renderGrid() : renderTensions();
+  if (!M) return;
+  if (!M.cases.some(c => c.id === state.opCase)) state.opCase = "";
+  RENDER[state.tab]();
   if (state.sel) select(state.sel.kind, state.sel.id);
+  writeHash();
 }
 
 const getJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: HTTP ${r.status}`); return r.json(); });
@@ -376,11 +595,19 @@ function assemble(principle, caseDocs, registry) {
   return m;
 }
 
+// Drop the current map and its view, so a failed load leaves nothing stale behind.
+function clearMap() {
+  M = null; byId = {}; state.sel = null; GRID = { sum: {}, posCell: {}, caseCol: {} };
+  $("#view").innerHTML = ""; $("#detail").innerHTML = EMPTY_DETAIL;
+  $("#title-he").textContent = ""; $("#lede").textContent = "Loading…";
+}
 async function load(name) {
-  const [registry, sages, principle] = await getAll(["data/authorities.json", "data/sages.json", `data/${name}/principle.json`]);
-  const caseDocs = await getAll(principle.cases.map(c => `data/${name}/cases/${encodeURIComponent(c)}.json`));
+  clearMap();
+  const dir = `data/${encodeURIComponent(name)}`;
+  const [registry, sages, principle] = await getAll(["data/authorities.json", "data/sages.json", `${dir}/principle.json`]);
+  const caseDocs = await getAll(principle.cases.map(c => `${dir}/cases/${encodeURIComponent(c)}.json`));
   M = assemble(principle, caseDocs, registry); SAGES = sages.sages; state.sel = null;
-  $("#detail").innerHTML = `<p class="empty">Pick a dot to see who holds what, whose reading it is, and the source.</p>`;
+  $("#detail").innerHTML = EMPTY_DETAIL;
   byId = Object.fromEntries([...M.authorities, ...M.cases, ...M.positions, ...(M.external_propositions || [])].map(x => [x.id, x]));
   $("#title-he").textContent = M.principle.he;
   $("#lede").textContent = `${M.principle.en} ${M.positions.length} positions of ${M.authorities.length} authorities across ${M.cases.length} cases, and ${M.links.length} links between them, each marked with whose reading it is.`;
@@ -388,25 +615,49 @@ async function load(name) {
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-pos],[data-go],th.case,th.name[data-auth],[data-tab]");
+  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab]");
   if (!t) return;
   if (t.dataset.tab) {
     state.tab = t.dataset.tab;
     document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b === t));
     return render();
   }
+  if (t.dataset.fold) { fold.has(t.dataset.fold) ? fold.delete(t.dataset.fold) : fold.add(t.dataset.fold); return render(); }
+  if (t.dataset.foldall) { foldAll(t.dataset.foldall === "fold"); return render(); }
+  if (t.dataset.sum) return select("summary", t.dataset.sum);
   if (t.dataset.pos) return select("position", t.dataset.pos);
-  if (t.dataset.go) { const [kind, id] = t.dataset.go.split(/:(.*)/); return select(kind, id); }
+  if (t.dataset.go) {
+    const [kind, id] = t.dataset.go.split(/:(.*)/);
+    if (kind === "case" && state.tab === "opinion") { state.opCase = id; render(); }
+    select(kind, id);
+    if (kind === "case" && state.tab === "opinion" && !matchMedia("(max-width: 960px)").matches) $("#op-cases").scrollIntoView({ block: "start" });
+    return;
+  }
   if (t.dataset.case) return select("case", t.dataset.case);
   if (t.dataset.auth) return select("authority", t.dataset.auth);
 });
 ["#final-only", "#hide-ai", "#all-links"].forEach(s => $(s).addEventListener("change", render));
+document.addEventListener("change", e => { if (e.target.id === "op-case") { state.opCase = e.target.value; render(); } });
+document.addEventListener("keydown", e => {
+  const t = e.target.closest?.("[data-fold]");
+  if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); t.click(); }
+});
+addEventListener("hashchange", () => {
+  const want = readHash();
+  const known = [...$("#principle").options].some(o => o.value === want);
+  if (known && want !== M?.principle.id) { $("#principle").value = want; return load(want).catch(showLoadError); }
+  if (M) render();
+});
 addEventListener("resize", () => state.tab === "grid" && drawLinks());
 document.addEventListener("scroll", e => e.target.classList?.contains("scroller") && drawLinks(), true);
 async function init() {
   const principles = await getJson("data/principles.json");
+  if (!Array.isArray(principles) || !principles.length) throw new Error("data/principles.json lists no principles");
   $("#principle").innerHTML = principles.map(p => `<option value="${esc(p.id)}">${esc(p.id)}</option>`).join("");
-  await load(principles[0].id);
+  const want = readHash();
+  const id = principles.some(p => p.id === want) ? want : principles[0].id;
+  $("#principle").value = id;
+  await load(id);
 }
 $("#principle").addEventListener("change", e => load(e.target.value).catch(showLoadError));
 renderLegend();
