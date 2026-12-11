@@ -60,15 +60,16 @@ None.
 
 Rows are compared across principles only where an external proposition here records a stance on a mapped principle; the rest are pointers for a reader.
 
-- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh).
+- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh), `gorem_lemamon` (yesh).
 - R. Yehuda (bar Ilai) has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (ein, yesh).
 - R. Yose has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (safek).
-- R. Shimon has positions in `bereira` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, yesh).
+- R. Shimon has positions in `bereira` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, yesh), `gorem_lemamon` (not_this_principle, split, yesh).
 - R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh).
-- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle).
-- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split), `kinyan_peirot` (ein, not_this_principle).
-- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh).
+- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (ein, not_this_principle).
+- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle).
+- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh), `gorem_lemamon` (yesh).
 - Rav Yehuda has positions in `bereira` (ein), `kinyan_peirot` (ein).
 - Rebbi has positions in `bereira` (ein, not_this_principle), `davar_shelo_ba` (yesh), `kinyan_peirot` (ein).
 - Rabban Shimon ben Gamliel has positions in `bereira` (not_this_principle, yesh), `kinyan_peirot` (yesh).
-- Rava has positions in `bereira` (safek), `kinyan_peirot` (ein).
+- Rava has positions in `bereira` (safek), `kinyan_peirot` (ein), `gorem_lemamon` (not_this_principle, yesh).
+- Amemar has positions in `kinyan_peirot` (not_this_principle), `gorem_lemamon` (not_this_principle).

@@ -1,0 +1,60 @@
+{
+ "case": {
+  "id": "hekdesh_deposit_oath",
+  "title": "Oath on a deposited offering",
+  "summary": "The mishna lists consecrated property among the things one does not swear about. R. Shimon: for offerings the owner must replace, one does swear. Does that rest on the principle?",
+  "refs": [
+   "Shevuot 42b:12",
+   "Shevuot 42b:13"
+  ],
+  "features": {
+   "ikar_mamon": "yes"
+  },
+  "features_note": "Rashi says he set the animal aside for his vow and must replace it if it is lost (Rashi on Shevuot 42b:13:1); that it was his before then is implied. Rashi defines a thing that is money in itself as one that was money at the start, said of chametz (Rashi on Bava Kamma 98b:3:2); applying that to an offering is our step."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_oath_rashi",
+   "authority": "r_shimon",
+   "case": "hekdesh_deposit_oath",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shevuot 42b:13",
+    "Rashi on Shevuot 42b:13:1"
+   ],
+   "quote_he": "דדבר הגורם לממון לרבי שמעון כממון דמי",
+   "note": "The Gemara does not explain his ruling; Rashi does, by the principle: one who vowed an offering and deposited the animal he set aside can make the bailee swear, since an animal he must replace counts as his own."
+  },
+  {
+   "id": "p_tk_oath_hekdesh",
+   "authority": "tk_shevuot_42b",
+   "case": "hekdesh_deposit_oath",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shevuot 42b:12"
+   ],
+   "quote_he": "ואלו דברים שאין נשבעין עליהן: העבדים והשטרות והקרקעות וההקדשות",
+   "note": "The first Tanna lists consecrated property among the things one does not swear about, without distinguishing offerings the owner must replace. Neither the mishna nor the Gemara ties his view to the principle. Reading his silence as 'not this principle' is ours."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_tk_oath",
+   "type": "opposes",
+   "from": "p_shimon_oath_rashi",
+   "to": "p_tk_oath_hekdesh",
+   "refs": [
+    "Shevuot 42b:12",
+    "Shevuot 42b:13"
+   ],
+   "quote_he": "רבי שמעון אומר: קדשים שחייב באחריותן – נשבעין עליהן",
+   "evidence": "explicit"
+  }
+ ]
+}

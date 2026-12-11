@@ -1,0 +1,122 @@
+{
+ "case": {
+  "id": "soldiers_chametz",
+  "title": "Soldiers' chametz in the house",
+  "summary": "Rava told the people of Mechoza to remove the soldiers' chametz from their houses before Pesach, since they would have to pay for it if it were stolen or lost. Does that rest on the principle?",
+  "refs": [
+   "Pesachim 5b:13",
+   "Pesachim 5b:14",
+   "Pesachim 5b:15",
+   "Pesachim 5b:16",
+   "Pesachim 5b:17",
+   "Pesachim 5b:18",
+   "Pesachim 6a:1"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rava_soldiers_gorem",
+   "authority": "rava",
+   "case": "soldiers_chametz",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 5b:15",
+    "Pesachim 5b:16"
+   ],
+   "quote_he": "הניחא למאן דאמר דבר הגורם לממון — כממון דמי",
+   "note": "His reason (what you must pay for is as if yours) fits the view that what leads to money is money."
+  },
+  {
+   "id": "p_rava_soldiers_verse",
+   "authority": "rava",
+   "case": "soldiers_chametz",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 5b:16",
+    "Pesachim 5b:17",
+    "Pesachim 5b:18",
+    "Pesachim 6a:1"
+   ],
+   "quote_he": "שאני הכא, דאמר ״לא ימצא״",
+   "note": "On the other view the verse 'it shall not be found' makes the difference, so the ruling holds on either view. The second version (5b:18-6a:1) reverses which view needs the verse."
+  },
+  {
+   "id": "p_rambam_soldiers",
+   "authority": "rambam",
+   "case": "soldiers_chametz",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Leavened and Unleavened Bread 4:3",
+    "Mishneh Torah, Leavened and Unleavened Bread 4:4"
+   ],
+   "quote_he": "שהרי נחשב כאלו הוא שלו מפני שמחיבו האנס באחריותו",
+   "note": "He rules like Rava without the principle. In 4:3 a Jew who accepted liability for a gentile's chametz must destroy it, as it became like his own; in 4:4 so must one who did not accept liability but knows a violent gentile will force him to pay. The Raavad disputes 4:4. Karo's text in Orach Chayim 440:1 gives only the first; the Rema's gloss there adds the second and notes that some disagree."
+  },
+  {
+   "id": "p_sa_soldiers",
+   "authority": "shulchan_arukh",
+   "case": "soldiers_chametz",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 440:1"
+   ],
+   "quote_he": "אם הוא חייב באחריותו מגניבה ואבידה בין שהוא בביתו בין שהוא בכל מקום ברשותו חייב לבערו",
+   "note": "He rules like Rava, without the principle."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_soldiers_verse_defeats",
+   "type": "defeats_inference",
+   "from": "p_rava_soldiers_verse",
+   "to": "p_rava_soldiers_gorem",
+   "refs": [
+    "Pesachim 5b:16",
+    "Pesachim 5b:17"
+   ],
+   "quote_he": "אלא למאן דאמר לאו כממון דמי, מאי איכא למימר?",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_p_rambam_soldiers_rules_like_p_rava_soldiers_verse",
+   "type": "rules_like",
+   "from": "p_rambam_soldiers",
+   "to": "p_rava_soldiers_verse",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Leavened and Unleavened Bread 4:4",
+    "Maggid Mishneh on Mishneh Torah, Leavened and Unleavened Bread 4:4:1"
+   ],
+   "quote_he": "אמר רבא לבני מחוזא בעירו חמירא דבני חילא",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh gives Rava's instruction as the source."
+  },
+  {
+   "id": "l_p_sa_soldiers_rules_like_p_rava_soldiers_verse",
+   "type": "rules_like",
+   "from": "p_sa_soldiers",
+   "to": "p_rava_soldiers_verse",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 440:1",
+    "Beit Yosef, Orach Chayim 440:1:1"
+   ],
+   "quote_he": "כדאמר להו רבא לבני מחוזא בעירו חמירא דבני חילא מבתייכו",
+   "evidence": "commentator",
+   "note": "The Beit Yosef gives Rava's instruction as the source."
+  }
+ ]
+}

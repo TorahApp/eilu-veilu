@@ -1,0 +1,175 @@
+{
+ "case": {
+  "id": "burned_document",
+  "title": "Burning another's document",
+  "summary": "One burns another's promissory note. Rabba exempts him: he burned paper. Does the note, which only lets its holder collect, count as money?",
+  "refs": [
+   "Bava Kamma 98a:11",
+   "Bava Kamma 98b:1",
+   "Bava Kamma 98b:2",
+   "Bava Kamma 98b:3",
+   "Bava Kamma 98b:4",
+   "Bava Kamma 98b:5"
+  ],
+  "features": {
+   "ikar_mamon": "no"
+  },
+  "features_note": "Rav Huna b. R. Yehoshua calls a note 'a thing that is not money in itself' (Bava Kamma 98b:4)."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_document",
+   "authority": "rabba",
+   "case": "burned_document",
+   "stance": "ein",
+   "according_to": "rav_dimi_b_chanina",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 98a:11",
+    "Bava Kamma 98b:2"
+   ],
+   "quote_he": "הא דרבה – מחלוקת רבי שמעון ורבנן היא",
+   "note": "Rav Dimi b. Chanina ties Rabba's exemption to the Rabbanan's 'no'. Rav Huna b. R. Yehoshua's challenge (98b:3-4), which is not answered, blocks the inference: if R. Shimon too may exempt for a note, Rabba's ruling need not rest on the principle."
+  },
+  {
+   "id": "p_shimon_document_dimi",
+   "authority": "r_shimon",
+   "case": "burned_document",
+   "stance": "yesh",
+   "according_to": "rav_dimi_b_chanina",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 98b:2"
+   ],
+   "quote_he": "לרבי שמעון דאמר דבר הגורם לממון כממון דמי – מחייב",
+   "note": "Rav Dimi b. Chanina has R. Shimon make the burner pay."
+  },
+  {
+   "id": "p_rabbanan_document_dimi",
+   "authority": "rabbanan_bk_76a",
+   "case": "burned_document",
+   "stance": "ein",
+   "according_to": "rav_dimi_b_chanina",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 98b:2",
+    "Rashi on Bava Kamma 98b:2:1"
+   ],
+   "quote_he": "לרבנן דאמרי דבר הגורם לממון לאו כממון דמי – לא מחייב",
+   "note": "The Rabbanan, who reject the principle, exempt him; Rav Huna b. R. Yehoshua's challenge does not touch this side. Rashi (98b:2:1) identifies the dispute as the one in the mishna on offerings the owner must replace (Bava Kamma 74b:15)."
+  },
+  {
+   "id": "p_shimon_document_huna",
+   "authority": "r_shimon",
+   "case": "burned_document",
+   "stance": "split",
+   "according_to": "rav_huna_b_r_yehoshua",
+   "status": "maskana",
+   "conditions": {
+    "yesh": {
+     "ikar_mamon": [
+      "yes"
+     ]
+    },
+    "ein": {
+     "ikar_mamon": [
+      "no"
+     ]
+    },
+    "text": "yes for a thing that is money in itself, perhaps not for one that is not (a note)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 98b:3",
+    "Bava Kamma 98b:4"
+   ],
+   "quote_he": "אימר דשמעת ליה לרבי שמעון דבר הגורם לממון כממון דמי – בדבר שעיקרו ממון",
+   "note": "A challenge, phrased as a question: R. Shimon may hold the principle only for a thing that was money to begin with, like stolen chametz; a note is not, so he too could exempt. The challenge stands and the Gemara moves on to Amemar.",
+   "certainty": "possible"
+  },
+  {
+   "id": "p_amemar_document",
+   "authority": "amemar",
+   "case": "burned_document",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 98b:5"
+   ],
+   "quote_he": "מאן דדאין דינא דגרמי – מגבי ביה דמי שטרא מעליא",
+   "note": "Amemar settles the case by the law of indirect damage (dina degarmi), not by this principle."
+  },
+  {
+   "id": "p_rambam_document",
+   "authority": "rambam",
+   "case": "burned_document",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 7:9"
+   ],
+   "quote_he": "שאף על פי שאין גוף השטר ממון הרי גרם לאבד הממון",
+   "note": "He makes the burner pay the whole debt because he caused the loss, the reasoning of dina degarmi."
+  },
+  {
+   "id": "p_sa_document",
+   "authority": "shulchan_arukh",
+   "case": "burned_document",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 386:2"
+   ],
+   "quote_he": "שאע\"פ שאין גוף השטר ממון הרי גרם לאבד ממון",
+   "note": "The Rambam's ruling and reason, nearly word for word."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_rabbanan_document",
+   "type": "opposes",
+   "from": "p_shimon_document_dimi",
+   "to": "p_rabbanan_document_dimi",
+   "refs": [
+    "Bava Kamma 98b:2"
+   ],
+   "quote_he": "הא דרבה – מחלוקת רבי שמעון ורבנן היא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_shimon_document_huna_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_document_huna",
+   "to": "p_shimon_document_dimi",
+   "refs": [
+    "Bava Kamma 98b:3",
+    "Bava Kamma 98b:4"
+   ],
+   "quote_he": "בדבר שאין עיקרו ממון מי אמרינן?",
+   "evidence": "amora_attributes",
+   "note": "Rav Huna b. R. Yehoshua raises the possibility that R. Shimon's principle applies only to something originally worth money."
+  },
+  {
+   "id": "l_huna_defeats_rabba_document",
+   "type": "defeats_inference",
+   "from": "p_shimon_document_huna",
+   "to": "p_rabba_document",
+   "refs": [
+    "Bava Kamma 98b:3",
+    "Bava Kamma 98b:4"
+   ],
+   "quote_he": "בדבר שאין עיקרו ממון מי אמרינן?",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "case": {
+  "id": "chametz_burned_after_pesach",
+  "title": "Stolen chametz burned after Pesach",
+  "summary": "A thief steals chametz before Pesach and another burns it after Pesach, when it is forbidden for benefit. Must the burner pay the thief, who could have returned it as is and been free of paying its owner?",
+  "refs": [
+   "Bava Kamma 98b:3",
+   "Bava Kamma 98b:4"
+  ],
+  "features": {
+   "ikar_mamon": "yes"
+  },
+  "features_note": "Rav Huna b. R. Yehoshua brings this case as 'a thing that is money in itself' (Bava Kamma 98b:3; Rashi on Bava Kamma 98b:3:2)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_chametz_burned",
+   "authority": "r_shimon",
+   "case": "chametz_burned_after_pesach",
+   "stance": "yesh",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 98b:3",
+    "Bava Kamma 98b:4",
+    "Rashi on Bava Kamma 98b:3:2"
+   ],
+   "quote_he": "לרבי שמעון דאמר דבר הגורם לממון כממון דמי – חייב",
+   "note": "Burned during Pesach, everyone exempts the burner, since all must destroy chametz then. After Pesach, Rabba puts it as R. Shimon against the Rabbanan."
+  },
+  {
+   "id": "p_rabbanan_chametz_burned",
+   "authority": "rabbanan_bk_76a",
+   "case": "chametz_burned_after_pesach",
+   "stance": "ein",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 98b:4"
+   ],
+   "quote_he": "לרבנן דאמרי דבר הגורם לממון לאו כממון דמי – פטור"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_rabbanan_chametz_burned",
+   "type": "opposes",
+   "from": "p_shimon_chametz_burned",
+   "to": "p_rabbanan_chametz_burned",
+   "refs": [
+    "Bava Kamma 98b:3"
+   ],
+   "quote_he": "לאחר הפסח – מחלוקת רבי שמעון ורבנן",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

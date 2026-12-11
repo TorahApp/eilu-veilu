@@ -1,0 +1,74 @@
+{
+ "case": {
+  "id": "found_object_witness",
+  "title": "Witness to a lost object",
+  "summary": "Ben Azzai counts three oaths of testimony about a lost object: witnesses who saw the object, the finder, or both. A witness whose testimony would only force the finder to swear: is he liable for the oath of testimony if he swears falsely that he knows nothing?",
+  "refs": [
+   "Bava Kamma 105b:14",
+   "Bava Kamma 105b:15",
+   "Bava Kamma 105b:16",
+   "Bava Kamma 105b:17",
+   "Bava Kamma 105b:18"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_chanina_found",
+   "authority": "r_chanina",
+   "case": "found_object_witness",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 105b:16",
+    "Bava Kamma 105b:17",
+    "Bava Kamma 105b:18",
+    "Rashi on Bava Kamma 105b:17:2"
+   ],
+   "quote_he": "רב אמי אמר רבי חנינא: לפטור",
+   "note": "R. Ami reports him: the count is of oaths that are exempt. The Gemara puts him with the Tanna who exempts one who adjures a single witness, who holds that what only leads to money is not money."
+  },
+  {
+   "id": "p_shmuel_found",
+   "authority": "shmuel",
+   "case": "found_object_witness",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 105b:16",
+    "Bava Kamma 105b:17",
+    "Bava Kamma 105b:18"
+   ],
+   "quote_he": "ושמואל אמר: לחיוב",
+   "note": "The count is of oaths that make the witness liable; the Gemara puts him with R. Elazar b. R. Shimon."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shmuel_chanina_found",
+   "type": "opposes",
+   "from": "p_shmuel_found",
+   "to": "p_chanina_found",
+   "refs": [
+    "Bava Kamma 105b:16"
+   ],
+   "quote_he": "רב אמי אמר רבי חנינא: לפטור, ושמואל אמר: לחיוב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_found_same_as_single_witness",
+   "type": "same_dispute_as",
+   "from": "found_object_witness",
+   "to": "single_witness_oath",
+   "refs": [
+    "Bava Kamma 105b:17",
+    "Bava Kamma 105b:18"
+   ],
+   "quote_he": "ובפלוגתא דהני תנאי, דתניא: המשביע עד אחד – פטור, ורבי אלעזר ברבי שמעון מחייב",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

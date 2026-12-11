@@ -1,0 +1,99 @@
+{
+ "case": {
+  "id": "stolen_hekdesh_animal",
+  "title": "Stolen consecrated animal",
+  "summary": "A thief steals a consecrated animal from its owner's house. Is he liable for double, or four- and five-fold, payment when the owner bears responsibility for the offering (he must replace it if it is lost)?",
+  "refs": [
+   "Bava Kamma 71b:10",
+   "Bava Kamma 74b:15",
+   "Bava Kamma 76a:13",
+   "Bava Kamma 76a:14",
+   "Bava Kamma 76a:15",
+   "Bava Kamma 76a:16"
+  ],
+  "features": {
+   "ikar_mamon": "yes"
+  },
+  "features_note": "The animal was the owner's property before he consecrated it; what he still stands to lose is the cost of a replacement (Bava Kamma 71b:10, Rashi on Bava Kamma 71b:10:2). Rashi defines a thing that is money in itself as one that was money at the start (בתחלתו ממון הוי; Rashi on Bava Kamma 98b:3:2)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_hekdesh_gorem",
+   "authority": "r_shimon",
+   "case": "stolen_hekdesh_animal",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 71b:10",
+    "Rashi on Bava Kamma 71b:10:2",
+    "Bava Kamma 74b:15",
+    "Bava Kamma 76a:13",
+    "Bava Kamma 76a:14",
+    "Bava Kamma 76a:15",
+    "Bava Kamma 76a:16",
+    "Rashi on Bava Kamma 76a:13:1"
+   ],
+   "quote_he": "רבי שמעון אומר: קדשים שחייב באחריותן – חייב; אלמא דבר הגורם לממון – כממון דמי",
+   "note": "The Gemara derives the principle from his ruling in the mishna (Bava Kamma 74b:15): an offering he must replace if it is lost is treated as his money. The mishna is the source the Gemara cites for R. Shimon's view elsewhere. In the sugya on the mishna (76a:13-16) the Gemara reads 'from the man's house' into such an offering, and Rashi (76a:13:1) explains that by this principle."
+  },
+  {
+   "id": "p_tk_hekdesh",
+   "authority": "rabbanan_bk_76a",
+   "case": "stolen_hekdesh_animal",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 76a:14",
+    "Bava Kamma 76a:15"
+   ],
+   "quote_he": "וכן גונב הקדש מבית בעלים – פטור",
+   "note": "The first Tanna exempts every stolen offering, on the reading 'from the man's house, and not from the house of the Temple' (Bava Kamma 76a:15). The Gemara does not tie his view to the principle here."
+  },
+  {
+   "id": "p_rambam_hekdesh",
+   "authority": "rambam",
+   "case": "stolen_hekdesh_animal",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 2:1"
+   ],
+   "quote_he": "בין קדשים שאין הבעלים חיבין באחריותן בין קדשים שהבעלים חיבין באחריותן הרי זה פטור מן הכפל",
+   "note": "He exempts the thief even where the owner bears responsibility, from the verse, without the principle."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_tk_hekdesh",
+   "type": "opposes",
+   "from": "p_shimon_hekdesh_gorem",
+   "to": "p_tk_hekdesh",
+   "refs": [
+    "Bava Kamma 76a:14",
+    "Bava Kamma 76a:16"
+   ],
+   "quote_he": "רבי שמעון אומר: קדשים שחייב באחריותן – חייב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_p_rambam_hekdesh_rules_like_p_tk_hekdesh",
+   "type": "rules_like",
+   "from": "p_rambam_hekdesh",
+   "to": "p_tk_hekdesh",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Theft 2:1",
+    "Maggid Mishneh on Mishneh Torah, Theft 2:1:2"
+   ],
+   "quote_he": "ופסק דלא כר\"ש דיחידאה הוא",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh traces the ruling to the sugya at Bava Kamma 76 and says the Rambam does not follow R. Shimon, a lone view."
+  }
+ ]
+}

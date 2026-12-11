@@ -1,0 +1,134 @@
+{
+ "case": {
+  "id": "stoned_ox_bailee",
+  "title": "Stolen ox condemned to stoning",
+  "summary": "An ox in a bailee's care is condemned to stoning there, and a thief steals it from the bailee and slaughters it. R. Meir makes him pay four or five times. How, when the ox is forbidden for any benefit and worth nothing?",
+  "refs": [
+   "Bava Kamma 71a:5",
+   "Bava Kamma 71a:6",
+   "Bava Kamma 71a:12",
+   "Bava Kamma 71a:13",
+   "Bava Kamma 71b:6",
+   "Bava Kamma 71b:7",
+   "Bava Kamma 71b:8",
+   "Bava Kamma 71b:9",
+   "Bava Kamma 71b:10",
+   "Ketubot 33b:9",
+   "Ketubot 33b:10",
+   "Ketubot 33b:14",
+   "Ketubot 34a:1",
+   "Ketubot 34a:8",
+   "Ketubot 34a:9"
+  ],
+  "features": {
+   "ikar_mamon": "yes"
+  },
+  "features_note": "The ox was money before it was condemned. Rashi defines a thing that is money in itself as one that was money at the start (בתחלתו ממון הוי), against a note that never was (Rashi on Bava Kamma 98b:3:2); the bailee can return the ox as is and be free of paying for it (Rashi on Bava Kamma 71b:8:1)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_ox_rava",
+   "authority": "r_meir",
+   "case": "stoned_ox_bailee",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 71b:7",
+    "Bava Kamma 71b:9",
+    "Rashi on Bava Kamma 71b:8:1"
+   ],
+   "quote_he": "וסבר לה כרבי שמעון – דאמר: דבר הגורם לממון, כממון דמי",
+   "note": "Rava: the bailee may return the ox even after the verdict (R. Yaakov), so the ox spares him from paying its value; that makes it his money for the thief's penalty. Ketubot 34a:8-9 gives the same answer in Rabba's name."
+  },
+  {
+   "id": "p_meir_ox_rabba",
+   "authority": "r_meir",
+   "case": "stoned_ox_bailee",
+   "stance": "yesh",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 34a:8",
+    "Ketubot 34a:9"
+   ],
+   "quote_he": "וסבר לה כרבי שמעון דאמר: דבר הגורם לממון — כממון דמי",
+   "note": "The same answer in Ketubot, where the Amora is Rabba rather than Rava: one of the two names is a variant. Rabba's next statement (Ketubot 34a:10-34b:1) explains the baraita as the thief slaughtering it himself, and answers how R. Meir makes him pay when the slaughter carries death (on Shabbat or for idolatry); it does not touch the condemned ox."
+  },
+  {
+   "id": "p_shimon_ox_chachamim",
+   "authority": "r_shimon",
+   "case": "stoned_ox_bailee",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 71a:5",
+    "Ketubot 33b:9",
+    "Ketubot 33b:10",
+    "Bava Kamma 71a:6",
+    "Bava Kamma 71a:12",
+    "Bava Kamma 71a:13",
+    "Ketubot 33b:14",
+    "Ketubot 34a:1"
+   ],
+   "quote_he": "מאן חכמים – רבי שמעון, דאמר: שחיטה שאינה ראויה – לא שמה שחיטה",
+   "note": "The baraita's Chachamim exempt the thief. On R. Yochanan's reading, that he had another slaughter it, the Gemara identifies them as R. Shimon, for whom a slaughter that cannot permit the meat is no slaughter. So within that line R. Shimon exempts here on other grounds, though R. Meir's liability rests on R. Shimon's principle. Rabba (Ketubot 34a:10) explains the baraita differently.",
+   "branch": "slaughter by another (R. Yochanan)"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_ox_rabba_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_ox_rabba",
+   "to": "p_meir_ox_rava",
+   "refs": [
+    "Ketubot 34a:8"
+   ],
+   "quote_he": "אמר רבה: הכא במאי עסקינן — כגון שמסרו לשומר",
+   "evidence": "stam_attributes",
+   "note": "One answer, reported as Rava's in Bava Kamma and as Rabba's in Ketubot (a variant of the name)."
+  },
+  {
+   "id": "l_meir_ox_chachamim",
+   "type": "opposes",
+   "from": "p_meir_ox_rava",
+   "to": "p_shimon_ox_chachamim",
+   "refs": [
+    "Bava Kamma 71a:5",
+    "Ketubot 33b:9"
+   ],
+   "quote_he": "גנב שור הנסקל וטבחו — משלם תשלומי ארבעה וחמשה, דברי רבי מאיר, וחכמים פוטרין",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_ox_rava_follows_shimon",
+   "type": "follows_from",
+   "from": "p_meir_ox_rava",
+   "to": "p_shimon_hekdesh_gorem",
+   "refs": [
+    "Bava Kamma 71b:9",
+    "Bava Kamma 71b:10"
+   ],
+   "quote_he": "וסבר לה כרבי שמעון – דאמר: דבר הגורם לממון, כממון דמי",
+   "evidence": "amora_attributes",
+   "note": "Rava accounts for R. Meir's ruling by his sharing R. Shimon's principle, from R. Shimon's ruling on offerings the owner must replace."
+  },
+  {
+   "id": "l_meir_ox_rabba_follows_shimon",
+   "type": "follows_from",
+   "from": "p_meir_ox_rabba",
+   "to": "p_shimon_hekdesh_gorem",
+   "refs": [
+    "Ketubot 34a:9"
+   ],
+   "quote_he": "וסבר לה כרבי שמעון דאמר: דבר הגורם לממון — כממון דמי",
+   "evidence": "amora_attributes",
+   "note": "Rabba accounts for R. Meir's ruling by his sharing R. Shimon's principle."
+  }
+ ]
+}

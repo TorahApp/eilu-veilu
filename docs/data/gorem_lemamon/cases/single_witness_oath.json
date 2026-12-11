@@ -1,0 +1,150 @@
+{
+ "case": {
+  "id": "single_witness_oath",
+  "title": "Oath to a single witness",
+  "summary": "A claimant adjures a lone witness to testify about a debt, and the witness falsely swears he knows nothing. One witness cannot make the defendant pay; he can only force him to swear. Is the witness liable for the oath of testimony?",
+  "refs": [
+   "Shevuot 32a:19",
+   "Shevuot 32a:20",
+   "Shevuot 32a:21",
+   "Shevuot 32a:22",
+   "Bava Kamma 105b:17",
+   "Bava Kamma 105b:18"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rebrs_witness",
+   "authority": "r_elazar_b_r_shimon",
+   "case": "single_witness_oath",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 32a:19",
+    "Shevuot 32a:22",
+    "Bava Kamma 105b:17",
+    "Bava Kamma 105b:18"
+   ],
+   "quote_he": "מר סבר דבר הגורם לממון – כממון דמי",
+   "note": "He makes the witness liable. The Gemara's final account: a single witness comes to bring about an oath, and what leads to money counts as money."
+  },
+  {
+   "id": "p_rabbanan_witness",
+   "authority": "rabbanan_shevuot_32a",
+   "case": "single_witness_oath",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 32a:19",
+    "Shevuot 32a:22",
+    "Bava Kamma 105b:17",
+    "Bava Kamma 105b:18"
+   ],
+   "quote_he": "ומר סבר לאו כממון דמי",
+   "note": "The first Tanna exempts the witness. The mishna (Shevuot 32a:19) follows him, as the Gemara says it is 'not like this Tanna' (R. Elazar b. R. Shimon)."
+  },
+  {
+   "id": "p_rebrs_witness_money",
+   "authority": "r_elazar_b_r_shimon",
+   "case": "single_witness_oath",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "rejected",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 32a:20",
+    "Shevuot 32a:21"
+   ],
+   "quote_he": "עד אחד כי אתא – לממונא קא אתא",
+   "note": "The Gemara's first try: they differ on whether a single witness comes to make the defendant pay or to make him swear. Abaye's list (32a:21) shows all agree he comes for an oath, so the try is dropped."
+  },
+  {
+   "id": "p_rabbanan_witness_oath",
+   "authority": "rabbanan_shevuot_32a",
+   "case": "single_witness_oath",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "rejected",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 32a:20",
+    "Shevuot 32a:21"
+   ],
+   "quote_he": "עד אחד כי אתא – לשבועה הוא דקא אתא",
+   "note": "The other side of the dropped first try."
+  },
+  {
+   "id": "p_rambam_witness",
+   "authority": "rambam",
+   "case": "single_witness_oath",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Oaths 10:5",
+    "Mishneh Torah, Oaths 10:9"
+   ],
+   "quote_he": "פטור משבועת העדות שאין עדות עד אחד מחיבת ממון",
+   "note": "He exempts the lone witness because his testimony does not make anyone pay. Reading that reason as 'no' on the principle is ours; in 10:9 a lone witness whose testimony does make someone pay is liable."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rebrs_rabbanan_witness",
+   "type": "opposes",
+   "from": "p_rebrs_witness",
+   "to": "p_rabbanan_witness",
+   "refs": [
+    "Shevuot 32a:19"
+   ],
+   "quote_he": "משביע עד אחד – פטור, ורבי אלעזר ברבי שמעון מחייב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rebrs_witness_money_alt",
+   "type": "alternative_reading",
+   "from": "p_rebrs_witness_money",
+   "to": "p_rebrs_witness",
+   "refs": [
+    "Shevuot 32a:20",
+    "Shevuot 32a:22"
+   ],
+   "quote_he": "לימא בהא קמיפלגי",
+   "evidence": "stam_attributes",
+   "note": "The Gemara's first account of the dispute, replaced by the principle."
+  },
+  {
+   "id": "l_rabbanan_witness_oath_alt",
+   "type": "alternative_reading",
+   "from": "p_rabbanan_witness_oath",
+   "to": "p_rabbanan_witness",
+   "refs": [
+    "Shevuot 32a:20",
+    "Shevuot 32a:22"
+   ],
+   "quote_he": "לימא בהא קמיפלגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_p_rambam_witness_rules_like_p_rabbanan_witness",
+   "type": "rules_like",
+   "from": "p_rambam_witness",
+   "to": "p_rabbanan_witness",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Mishneh Torah, Oaths 10:5",
+    "Kessef Mishneh on Mishneh Torah, Oaths 10:5:1"
+   ],
+   "quote_he": "מתניתין דלא כי האי תנא דתניא משביע עד אחד פטור ור' אלעזר בר ר\"ש מחייב",
+   "evidence": "commentator",
+   "note": "The Kesef Mishneh grounds the ruling in the mishna and the Gemara's note that it is not like R. Elazar b. R. Shimon."
+  }
+ ]
+}
