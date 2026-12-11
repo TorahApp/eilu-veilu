@@ -9,10 +9,17 @@ reads the diff, commit messages and PR text.
 Names that must stay out of the repo can't be listed in it, so extra patterns
 (one regex per line) are read from `.privacy_patterns`, which is gitignored.
 Lines in this file that define patterns carry PATTERN_MARK and are not scanned.
+
+Binary files (a NUL byte in the first 8 KB, git's own test) are not scanned as
+text, since compressed bytes match the patterns by chance. Only a PNG's text
+chunks (tEXt, iTXt, zTXt: where tools write paths, usernames and software
+names) are scanned; any other binary file is listed so a person looks at it.
 """
 import re
+import struct
 import subprocess
 import sys
+import zlib
 from pathlib import Path
 
 PATTERN_MARK = "privacy-check: pattern"
@@ -41,8 +48,42 @@ def repo_files():
     return [f for f in out.split("\0") if f and (ROOT / f).is_file()]
 
 
+PNG_TEXT_CHUNKS = {b"tEXt", b"iTXt", b"zTXt"}
+
+
+def is_binary(path):
+    return b"\0" in (ROOT / path).read_bytes()[:8192]
+
+
+def png_chunks(data):
+    pos = 8
+    while pos + 8 <= len(data):
+        length, kind = struct.unpack(">I4s", data[pos:pos + 8])
+        yield kind, data[pos + 8:pos + 8 + length]
+        pos += 12 + length
+
+
+def chunk_text(kind, body):
+    if kind != b"zTXt":
+        return body
+    keyword, rest = body.split(b"\0", 1)
+    return keyword + b" " + zlib.decompress(rest[1:])
+
+
+def png_text(data):
+    texts = [chunk_text(k, b) for k, b in png_chunks(data) if k in PNG_TEXT_CHUNKS]
+    return "\n".join(t.replace(b"\0", b" ").decode("latin-1") for t in texts)
+
+
+def file_text(path):
+    data = (ROOT / path).read_bytes()
+    if not is_binary(path):
+        return data.decode(errors="ignore")
+    return png_text(data) if path.endswith(".png") else ""
+
+
 def scanned_lines(path):
-    lines = enumerate((ROOT / path).read_text(errors="ignore").splitlines(), 1)
+    lines = enumerate(file_text(path).splitlines(), 1)
     return [(n, l) for n, l in lines if not (path == SELF and PATTERN_MARK in l)]
 
 
@@ -55,6 +96,10 @@ def scan(path, patterns):
 
 if __name__ == "__main__":
     patterns = PATTERNS | local_patterns()
-    hits = [h for f in repo_files() for h in scan(f, patterns)]
+    files = repo_files()
+    hits = [h for f in files for h in scan(f, patterns)]
+    unscanned = [f for f in files if is_binary(f) and not f.endswith(".png")]
+    for f in unscanned:
+        print(f"not scanned (binary, check by hand): {f}")
     print("\n".join(hits) or f"OK: no private-looking strings ({len(patterns)} patterns)")
     sys.exit(1 if hits else 0)
