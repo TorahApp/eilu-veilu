@@ -42,6 +42,16 @@ the quote, whose reading it is, the evidence tier and the links to other
 positions. The Tensions tab lists the open questions, self-contradictions and
 disputes. To try it locally: `python3 -m http.server -d docs`.
 
+## Finding contradictions
+
+`tools/find_tensions.py` looks for the kind of contradiction the Gemara itself
+raises: one authority holding opposite stances in two cases, or a position that
+follows from a premise the same reader rejects elsewhere. Each candidate is
+labelled unanswered, explained, answered or known false positive, and written to
+`docs/data/<principle>/tensions.md`. The Gemara's own `contradicts` links are
+used only as an answer key, to measure recall; the rules never read them. A
+candidate is a question to check against the text, not a finding.
+
 ## Running the tools
 
 The tools read the Bavli's Aramaic from the public
@@ -52,6 +62,8 @@ The tools read the Bavli's Aramaic from the public
 python3 tools/extract_passages.py ברירה > docs/data/bereira/passages.json
 python3 tools/check_map.py docs/data/bereira
 python3 tools/render_md.py docs/data/bereira   # regenerate map.md's tables
+python3 tools/find_tensions.py                 # regenerate each tensions.md
+(cd tools && python3 -m unittest test_find_tensions)
 python3 tools/privacy_check.py
 ```
 
