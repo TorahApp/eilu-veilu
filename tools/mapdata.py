@@ -44,7 +44,7 @@ def principle_dirs():
 
 def authority_rows(registry):
     """The registry as rows with their ids, in registry order."""
-    return [{"id": i, **a} for i, a in registry.items()]
+    return [{**a, "id": i} for i, a in registry.items()]
 
 
 def used_authority_ids(m):
