@@ -1,4 +1,4 @@
-"""Write docs/data/sages.json: registry details for every `sage` slug the maps use.
+"""Write docs/data/sages.json: registry details for every `sage` slug in authorities.json.
 
 Usage: python3 tools/build_sages.py
 Source: the sage registry in Shaun Regenbaum's talmud.dev project, which is
@@ -8,14 +8,14 @@ shows are kept; a missing name fails the run.
 """
 import json
 import urllib.request
-from pathlib import Path
+
+from mapdata import AUTHORITIES, DATA, read_json, write_json
 
 REPO = "Shaun-Regenbaum/talmud"
 BRANCH = "staging"
 PATH = "packages/talmud/src/lib/data/rabbi-places.json"
 USER_AGENT = "eilu-veilu (+https://github.com/TorahApp/eilu-veilu)"
 TIMEOUT = 30
-DOCS = Path(__file__).resolve().parent.parent / "docs" / "data"
 REQUIRED = {"canonical": "name", "canonicalHe": "he"}
 OPTIONAL = {"generation": "generation", "region": "region", "places": "places"}
 
@@ -27,8 +27,7 @@ def get_json(url):
 
 
 def used_slugs():
-    maps = DOCS.glob("*/map.json")
-    return sorted({a["sage"] for m in maps for a in json.loads(m.read_text())["authorities"] if a.get("sage")})
+    return sorted({a["sage"] for a in read_json(AUTHORITIES).values() if a.get("sage")})
 
 
 def head_commit():
@@ -49,7 +48,7 @@ def main():
     rabbis = get_json(url)["rabbis"]
     sages = {s: sage_entry(s, rabbis[s]) for s in used_slugs()}
     out = {"source": {"repo": REPO, "path": PATH, "commit": commit, "url": url}, "sages": sages}
-    (DOCS / "sages.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
+    write_json(DATA / "sages.json", out)
     print(f"{len(sages)} sages at {commit[:12]}")
 
 

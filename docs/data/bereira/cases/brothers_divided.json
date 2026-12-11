@@ -1,0 +1,120 @@
+{
+ "case": {
+  "id": "brothers_divided",
+  "summary": "Brothers who divided an inheritance: heirs (each share was his from the start) or buyers from one another?",
+  "refs": [
+   "Beitzah 37b:16",
+   "Gittin 25a:4",
+   "Bekhorot 57a:1",
+   "Bava Kamma 69b:5",
+   "Bava Kamma 9a:14",
+   "Bava Batra 107a:2",
+   "Kiddushin 42b:2"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_brothers",
+   "authority": "r_yochanan",
+   "case": "brothers_divided",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 37b:16",
+    "Bava Kamma 69b:4",
+    "Bava Kamma 69b:5"
+   ],
+   "quote_he": "ומי אית ליה לרבי יוחנן ברירה",
+   "note": "'Brothers who divided are buyers and return shares at Yovel' is cited three times as proof he rejects bereira."
+  },
+  {
+   "id": "p_rav_brothers",
+   "authority": "rav",
+   "case": "brothers_divided",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 9a:15",
+    "Bava Batra 107a:3"
+   ],
+   "quote_he": "האחים שחלקו, כיורשים הוו",
+   "note": "'Heirs' means each share was his from the start. The word bereira is absent; the mapping is ours. Fits Rav at Beitzah 37b:8."
+  },
+  {
+   "id": "p_shmuel_brothers",
+   "authority": "shmuel",
+   "case": "brothers_divided",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 9a:16",
+    "Bava Batra 107a:4"
+   ],
+   "quote_he": "האחים שחלקו לקוחות",
+   "note": "'Buyers' is the same ruling the Gemara treats as lack of bereira for R. Yochanan. Fits Shmuel at Beitzah 37b:8."
+  },
+  {
+   "id": "p_rav_assi_brothers",
+   "authority": "rav_assi",
+   "case": "brothers_divided",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 9a:17",
+    "Bava Batra 107a:5"
+   ],
+   "quote_he": "מספקא ליה אי כיורשין דמו אי כלקוחות דמו",
+   "note": "The doubt is stated by the Gemara; linking it to bereira is ours."
+  },
+  {
+   "id": "p_nachman_brothers",
+   "authority": "rav_nachman",
+   "case": "brothers_divided",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Kiddushin 42b:2"
+   ],
+   "quote_he": "האחין שחלקו הרי הן כלקוחות",
+   "note": "Said about overcharging, not bereira; fits his tithe ruling at Beitzah 39b:9."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_brothers_kinyan_peirot",
+   "type": "depends_on",
+   "from": "p_yochanan_brothers",
+   "to": "x_yochanan_kinyan_peirot",
+   "refs": [
+    "Gittin 48a:14",
+    "Gittin 48a:15"
+   ],
+   "quote_he": "אי לאו דאמר רבי יוחנן קנין פירות כקנין הגוף דמי",
+   "evidence": "amora_attributes",
+   "note": "Rav Yosef: if brothers are buyers, no one could bring bikkurim except an only son of an only son back to Yehoshua, unless owning the produce counts as owning the land."
+  },
+  {
+   "id": "l_rav_shmuel_brothers",
+   "type": "opposes",
+   "from": "p_rav_brothers",
+   "to": "p_shmuel_brothers",
+   "refs": [
+    "Bava Kamma 9a:14",
+    "Bava Batra 107a:2"
+   ],
+   "quote_he": "רב אמר: בטלה מחלוקת",
+   "evidence": "llm_inferred",
+   "note": "Heirs versus buyers is stated; reading it as yesh versus ein is ours."
+  }
+ ]
+}

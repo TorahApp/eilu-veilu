@@ -1,8 +1,22 @@
-# Map schema (v0.3)
+# Map schema (v0.4)
 
-One JSON file per principle, in `docs/data/<principle>/map.json`.
+## Files
+
+| File | What it holds |
+|------|---------------|
+| `docs/data/authorities.json` | Every authority, shared by all principles: `{id: {name, he, era, sage}}`. Ids are global. |
+| `docs/data/principles.json` | The principles, for the viewer's picker: `[{id, he, en}]`. |
+| `docs/data/<principle>/principle.json` | `id`, `he`, `en`, `stances`; `cases`, the ordered list of case ids (the viewer's column order); `open_questions`, `excluded_hits`, `external_propositions`; and `links` whose `from` is an external proposition, if any. |
+| `docs/data/<principle>/cases/<case_id>.json` | `{case, positions, links}`: the case, its positions, and the links whose `from` is this case or one of its positions. |
+
+Files are JSON with `indent=1`, so a diff shows one field per line.
+`tools/mapdata.py` reassembles a principle into one map with the sections
+below; the checker and `tools/render_md.py` work on that.
 
 `tools/check_map.py` checks the following:
+- the file layout: `cases` and the files in `cases/` match one to one, a
+  file's name is its case id, each position and link is in the right file, and
+  every authority in `authorities.json` is used by some principle;
 - the shape: required fields and allowed values;
 - that ids are unique and every reference points at a real row;
 - that every ref exists and each quote occurs in its refs;
@@ -11,12 +25,12 @@ One JSON file per principle, in `docs/data/<principle>/map.json`.
 It does not check meaning: whether a quote supports a claim, whether a link
 points the right way, or whether the map is complete. That is left to review.
 
-## Top level
+## Sections of the reassembled map
 
 | Key | What it holds |
 |-----|---------------|
 | `principle` | `{id, he, en, stances}`. `stances` lists the positions one can hold on it: `yesh`, `ein`, `split` (yes in one domain, no in another), `safek` (the authority is unsure in this case). |
-| `authorities` | `{id, name, he, era, sage}`. `era` is `Tanna`, `Amora`, `Rishon` or `Acharon`. `sage` is optional: the slug in `docs/data/sages.json` (built by `tools/build_sages.py`). Every authority must be used. |
+| `authorities` | `{id, name, he, era, sage}`. `era` is `Tanna`, `Amora`, `Rishon` or `Acharon`. `sage` is optional: the slug in `docs/data/sages.json` (built by `tools/build_sages.py`). Stored in `authorities.json`; a principle's map has the ones it uses. |
 | `cases` | `{id, summary, refs}`. A case is the concrete situation a sugya rules on. |
 | `positions` | See below. |
 | `links` | See below. |

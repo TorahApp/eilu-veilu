@@ -1,0 +1,283 @@
+{
+ "case": {
+  "id": "partners_barrel_animal",
+  "summary": "Two partners who bought a barrel and an animal together: whose techum governs each share on Yom Tov.",
+  "refs": [
+   "Beitzah 37b:8",
+   "Beitzah 37b:9",
+   "Beitzah 37b:10",
+   "Beitzah 37b:11",
+   "Beitzah 38a:3",
+   "Beitzah 38a:4"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rav_barrel",
+   "authority": "rav",
+   "case": "partners_barrel_animal",
+   "stance": "yesh",
+   "conditions": "except the animal, whose parts under the two partners' techumin nourish one another",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 37b:8",
+    "Beitzah 37b:10"
+   ],
+   "quote_he": "לעולם קסבר יש ברירה, ושניא בהמה",
+   "note": "The animal differs because 'the techumin nurse from one another' (דקא ינקי תחומין מהדדי): its parts, under the two owners' techumin, feed one another, so no share can be clarified as one partner's alone. Rav Kahana and Rav Assi object (why fear techum but not muktzeh?) and Rav is silent."
+  },
+  {
+   "id": "p_shmuel_barrel",
+   "authority": "shmuel",
+   "case": "partners_barrel_animal",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Beitzah 37b:8",
+    "Beitzah 37b:9"
+   ],
+   "quote_he": "ושמואל אמר: חבית נמי אסורה",
+   "note": "Shmuel's reason is never stated; 37b:9 says that without bereira even the barrel is forbidden, which is his ruling."
+  },
+  {
+   "id": "p_hoshaya_barrel",
+   "authority": "r_hoshaya",
+   "case": "partners_barrel_animal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 37b:11"
+   ],
+   "quote_he": "רבי הושעיא אמר: יש ברירה",
+   "note": "His own words, unqualified. The Gemara reads them as covering Torah law too and challenges them from the corpse ruling (37b:12-14); 38a:3 then limits him to rabbinic law (see the split row). In this case, a rabbinic one, the yesh stands."
+  },
+  {
+   "id": "p_hoshaya_split",
+   "authority": "r_hoshaya",
+   "case": "partners_barrel_animal",
+   "stance": "split",
+   "conditions": "rejects bereira in Torah law, accepts it in rabbinic law",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 38a:3"
+   ],
+   "quote_he": "וכי לית ליה לרבי אושעיא ברירה — בדאורייתא, אבל בדרבנן — אית ליה",
+   "note": "The Gemara keeps the names and reconciles his yesh with the corpse ruling by this split."
+  },
+  {
+   "id": "p_yochanan_barrel",
+   "authority": "r_yochanan",
+   "case": "partners_barrel_animal",
+   "stance": "ein",
+   "conditions": "in Torah and rabbinic law alike",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 37b:11",
+    "Beitzah 37b:16",
+    "Beitzah 38a:2"
+   ],
+   "quote_he": "ורבי יוחנן אמר: אין ברירה",
+   "note": "The declaration is his; that it covers Torah and rabbinic law alike is the Gemara's (brothers at 37b:16, Ayo at 38a:2)."
+  },
+  {
+   "id": "p_hoshaya_barrel_ipuch",
+   "authority": "r_hoshaya",
+   "case": "partners_barrel_animal",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 37b:15"
+   ],
+   "quote_he": "רבי הושעיא אמר: אין ברירה",
+   "note": "Proposed swap; withdrawn at 38a:3."
+  },
+  {
+   "id": "p_yochanan_barrel_ipuch",
+   "authority": "r_yochanan",
+   "case": "partners_barrel_animal",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 37b:15"
+   ],
+   "quote_he": "ורבי יוחנן אמר: יש ברירה",
+   "note": "Proposed swap; refuted from R. Yochanan's other rulings."
+  },
+  {
+   "id": "p_mar_zutra_barrel",
+   "authority": "mar_zutra",
+   "case": "partners_barrel_animal",
+   "stance": "split",
+   "conditions": "rejects bereira in Torah law, accepts it in rabbinic law",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Beitzah 38a:3",
+    "Beitzah 38a:4"
+   ],
+   "quote_he": "דרש מר זוטרא: הלכה כרבי אושעיא",
+   "note": "He rules like R. Oshaya by name. Reading that as the Torah/rabbinic split concluded one line earlier (38a:3) is ours; 'own words' here means his ruling, not a formulation of the split."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_shmuel_barrel",
+   "type": "opposes",
+   "from": "p_rav_barrel",
+   "to": "p_shmuel_barrel",
+   "refs": [
+    "Beitzah 37b:8"
+   ],
+   "quote_he": "רב אמר: חבית מותרת ובהמה אסורה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_hoshaya_yochanan_barrel",
+   "type": "opposes",
+   "from": "p_hoshaya_barrel",
+   "to": "p_yochanan_barrel",
+   "refs": [
+    "Beitzah 37b:11"
+   ],
+   "quote_he": "רבי הושעיא אמר: יש ברירה. ורבי יוחנן אמר: אין ברירה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_hoshaya_qualified",
+   "type": "alternative_reading",
+   "from": "p_hoshaya_split",
+   "to": "p_hoshaya_barrel",
+   "refs": [
+    "Beitzah 38a:3"
+   ],
+   "quote_he": "לעולם לא תיפוך",
+   "evidence": "stam_attributes",
+   "note": "The Gemara keeps the names and limits R. Hoshaya's yesh to rabbinic law."
+  },
+  {
+   "id": "l_hoshaya_barrel_vs_met",
+   "type": "contradicts",
+   "from": "p_hoshaya_barrel",
+   "to": "p_hoshaya_met",
+   "refs": [
+    "Beitzah 37b:12",
+    "Beitzah 37b:14"
+   ],
+   "quote_he": "וסבר רבי הושעיא יש ברירה? והתנן",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Beitzah 38a:3"
+    ],
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "No swap: R. Oshaya rejects bereira in Torah law and accepts it in rabbinic law."
+   },
+   "branch": "Before 38a:3 limits R. Hoshaya to rabbinic law",
+   "note": "The challenge reads his unqualified words as covering Torah law. It does not touch the split row."
+  },
+  {
+   "id": "l_hoshaya_ipuch",
+   "type": "reverses_attribution",
+   "from": "p_hoshaya_barrel_ipuch",
+   "to": "p_hoshaya_barrel",
+   "refs": [
+    "Beitzah 37b:15"
+   ],
+   "quote_he": "אפוך, רבי הושעיא אמר: אין ברירה",
+   "evidence": "stam_attributes",
+   "status": "rejected",
+   "note": "Proposed swap, withdrawn at 38a:3."
+  },
+  {
+   "id": "l_yochanan_ipuch",
+   "type": "reverses_attribution",
+   "from": "p_yochanan_barrel_ipuch",
+   "to": "p_yochanan_barrel",
+   "refs": [
+    "Beitzah 37b:15"
+   ],
+   "quote_he": "ורבי יוחנן אמר: יש ברירה",
+   "evidence": "stam_attributes",
+   "status": "rejected",
+   "note": "Proposed swap, withdrawn at 38a:3."
+  },
+  {
+   "id": "l_yochanan_ipuch_vs_brothers",
+   "type": "contradicts",
+   "from": "p_yochanan_barrel_ipuch",
+   "to": "p_yochanan_brothers",
+   "refs": [
+    "Beitzah 37b:16"
+   ],
+   "quote_he": "ומי אית ליה לרבי יוחנן ברירה",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "teyuvta",
+    "refs": [
+     "Beitzah 38a:2",
+     "Beitzah 38a:3"
+    ],
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The rabbinic-law escape fails too (Ayo), so the swap is withdrawn (38a:3). The text does not say תיובתא; the challenge simply stands."
+   }
+  },
+  {
+   "id": "l_yochanan_barrel_from_brothers",
+   "type": "follows_from",
+   "from": "p_yochanan_barrel",
+   "to": "p_yochanan_brothers",
+   "refs": [
+    "Beitzah 37b:16"
+   ],
+   "quote_he": "האחין שחלקו — לקוחות הן",
+   "evidence": "stam_attributes",
+   "note": "Fixes his rejection of bereira in Torah law."
+  },
+  {
+   "id": "l_yochanan_barrel_from_ayo",
+   "type": "follows_from",
+   "from": "p_yochanan_barrel",
+   "to": "p_yochanan_ayo",
+   "refs": [
+    "Beitzah 38a:2"
+   ],
+   "quote_he": "אלמא: לית ליה לרבי יוחנן ברירה",
+   "evidence": "stam_attributes",
+   "note": "Extends it to rabbinic law."
+  },
+  {
+   "id": "l_mar_zutra_follows_hoshaya",
+   "type": "follows_from",
+   "from": "p_mar_zutra_barrel",
+   "to": "p_hoshaya_barrel",
+   "refs": [
+    "Beitzah 38a:4"
+   ],
+   "quote_he": "הלכה כרבי אושעיא",
+   "evidence": "explicit",
+   "note": "He endorses R. Oshaya by name. That he endorses the split form is our reading (see his row)."
+  }
+ ]
+}

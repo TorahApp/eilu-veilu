@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "amhaaretz_bundle",
+  "summary": "An am ha'aretz asks a chaver to buy him one bundle of vegetables: must the chaver tithe it?",
+  "refs": [
+   "Eruvin 37b:2",
+   "Eruvin 37b:3"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yose_bundle_written",
+   "authority": "r_yose",
+   "case": "amhaaretz_bundle",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "reversed",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 37b:2"
+   ],
+   "quote_he": "אינו צריך לעשר, דברי רבי יוסי"
+  },
+  {
+   "id": "p_yose_bundle_ipuch",
+   "authority": "r_yose",
+   "case": "amhaaretz_bundle",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 37b:3"
+   ],
+   "quote_he": "צריך לעשר. איפוך"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_bundle_vs_kutim",
+   "type": "contradicts",
+   "from": "p_yose_bundle_written",
+   "to": "p_yose_kutim",
+   "refs": [
+    "Eruvin 37b:2"
+   ],
+   "quote_he": "ואכתי: סבר רבי יוסי אין ברירה",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Eruvin 37b:3"
+    ],
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The names in the baraita are swapped."
+   }
+  },
+  {
+   "id": "l_yose_bundle_ipuch",
+   "type": "reverses_attribution",
+   "from": "p_yose_bundle_ipuch",
+   "to": "p_yose_bundle_written",
+   "refs": [
+    "Eruvin 37b:3"
+   ],
+   "quote_he": "צריך לעשר. איפוך",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

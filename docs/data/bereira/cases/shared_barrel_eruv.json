@@ -1,0 +1,69 @@
+{
+ "case": {
+  "id": "shared_barrel_eruv",
+  "summary": "Two courtyards that make their eruv with one barrel of wine bought in partnership.",
+  "refs": [
+   "Eruvin 71b:3",
+   "Eruvin 71b:4",
+   "Eruvin 71b:5",
+   "Eruvin 71b:6"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_ebt_barrel_rabba",
+   "authority": "r_eliezer_b_tadai",
+   "case": "shared_barrel_eruv",
+   "stance": "ein",
+   "according_to": "rabba",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 71b:5"
+   ],
+   "quote_he": "רבי אליעזר בן תדאי סבר: אין ברירה"
+  },
+  {
+   "id": "p_rabbanan_barrel_rabba",
+   "authority": "rabbanan_eruvin_71b",
+   "case": "shared_barrel_eruv",
+   "stance": "yesh",
+   "according_to": "rabba",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 71b:5"
+   ],
+   "quote_he": "ורבנן סברי: יש ברירה"
+  },
+  {
+   "id": "p_ebt_barrel_yosef",
+   "authority": "r_eliezer_b_tadai",
+   "case": "shared_barrel_eruv",
+   "stance": "not_this_principle",
+   "according_to": "rav_yosef",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 71b:6",
+    "Eruvin 71b:7"
+   ],
+   "quote_he": "בסומכין על שיתוף במקום עירוב קמיפלגי",
+   "note": "Rav Yosef: the dispute is whether a shituf can stand in for an eruv, not bereira."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ebt_rabbanan",
+   "type": "opposes",
+   "from": "p_ebt_barrel_rabba",
+   "to": "p_rabbanan_barrel_rabba",
+   "refs": [
+    "Eruvin 71b:5"
+   ],
+   "quote_he": "רבי אליעזר בן תדאי סבר: אין ברירה",
+   "evidence": "amora_attributes",
+   "note": "Rabba's framing; Rav Yosef frames the same dispute without bereira (71b:6)."
+  }
+ ]
+}

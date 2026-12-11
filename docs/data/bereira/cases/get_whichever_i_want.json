@@ -1,0 +1,112 @@
+{
+ "case": {
+  "id": "get_whichever_i_want",
+  "summary": "Telling the scribe 'write, and I will divorce whichever wife I choose': the get is invalid.",
+  "refs": [
+   "Gittin 24b:2",
+   "Gittin 24b:9",
+   "Gittin 25a:2",
+   "Gittin 25a:3",
+   "Zevachim 3a:5",
+   "Zevachim 3a:6"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_get",
+   "authority": "r_yochanan",
+   "case": "get_whichever_i_want",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 25a:3",
+    "Gittin 25a:5"
+   ],
+   "quote_he": "בהא קאמר רבי יוחנן דאין ברירה",
+   "note": "Such a get does not even disqualify her from marrying a kohen: it is no get at all."
+  },
+  {
+   "id": "p_mishna_get",
+   "authority": "mishna_gittin",
+   "case": "get_whichever_i_want",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 24b:9",
+    "Zevachim 3a:6"
+   ],
+   "quote_he": "הא קא משמע לן – דאין ברירה",
+   "note": "Gittin states this as the Mishna's point. Zevachim 3a:6 uses the same idea only as a 'perhaps' to block a different proof."
+  },
+  {
+   "id": "p_zeiri_get",
+   "authority": "zeiri",
+   "case": "get_whichever_i_want",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Gittin 25a:2"
+   ],
+   "quote_he": "כולן אין פוסלין, חוץ מן האחרון",
+   "note": "The last case (whichever wife I choose) disqualifies her from a kohen. Reading this as doubt about bereira is ours, not the Gemara's."
+  },
+  {
+   "id": "p_rav_assi_get",
+   "authority": "rav_assi",
+   "case": "get_whichever_i_want",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Gittin 25a:3"
+   ],
+   "quote_he": "וכן אמר רב אסי",
+   "note": "Same ruling as Ze'eiri; fits Rav Assi's stated doubt about brothers (Bava Kamma 9a:17), but no text links them."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_get_from_brothers",
+   "type": "follows_from",
+   "from": "p_yochanan_get",
+   "to": "p_yochanan_brothers",
+   "refs": [
+    "Gittin 25a:4"
+   ],
+   "quote_he": "ואזדא רבי יוחנן לטעמיה",
+   "evidence": "stam_attributes",
+   "note": "The Gemara then explains why both rulings were needed (25a:5-6)."
+  },
+  {
+   "id": "l_zeiri_yochanan_get",
+   "type": "opposes",
+   "from": "p_zeiri_get",
+   "to": "p_yochanan_get",
+   "refs": [
+    "Gittin 25a:3"
+   ],
+   "quote_he": "ורבי יוחנן אמר: אף אחרון נמי אינו פוסל",
+   "evidence": "llm_inferred",
+   "note": "They disagree on the ruling for certain; that the disagreement is about bereira is our reading."
+  },
+  {
+   "id": "l_rav_assi_yochanan_get",
+   "type": "opposes",
+   "from": "p_rav_assi_get",
+   "to": "p_yochanan_get",
+   "refs": [
+    "Gittin 25a:3"
+   ],
+   "quote_he": "ורבי יוחנן אמר: אף אחרון נמי אינו פוסל",
+   "evidence": "llm_inferred",
+   "note": "As with Ze'eiri: the ruling differs for certain, the bereira framing is ours."
+  }
+ ]
+}

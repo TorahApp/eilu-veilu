@@ -1,0 +1,77 @@
+{
+ "case": {
+  "id": "dovecote_yt",
+  "summary": "Designating pigeons in a dovecote for Yom Tov: Beit Hillel require him to stand and say 'this one and this one I will take'.",
+  "refs": [
+   "Beitzah 10a:10",
+   "Beitzah 10a:13",
+   "Beitzah 10a:14",
+   "Beitzah 10a:18"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_bh_dovecote_stam",
+   "authority": "beit_hillel",
+   "case": "dovecote_yt",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 10a:13",
+    "Beitzah 10a:14"
+   ],
+   "quote_he": "וכי תימא בית הלל לית להו ברירה",
+   "note": "Why must he say 'this and this', and not 'from here I will take tomorrow'? Lack of bereira fits Rabba's reading."
+  },
+  {
+   "id": "p_bh_dovecote_rava",
+   "authority": "beit_hillel",
+   "case": "dovecote_yt",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Beitzah 10a:18"
+   ],
+   "quote_he": "דלמא מטלטל ושביק",
+   "note": "Rava: the requirement is a muktzeh concern (he may handle birds he will not use)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bh_dovecote_vs_met",
+   "type": "contradicts",
+   "from": "p_bh_dovecote_stam",
+   "to": "p_bh_met_plain",
+   "refs": [
+    "Beitzah 10a:14"
+   ],
+   "quote_he": "וכי תימא בית הלל לית להו ברירה, והתנן",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Beitzah 10a:17",
+     "Beitzah 10a:18"
+    ],
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Rabba: the corpse ruling is prospective only. Rava: it is retroactive, and the dovecote rule is about muktzeh."
+   }
+  },
+  {
+   "id": "l_rava_blocks_dovecote",
+   "type": "defeats_inference",
+   "from": "p_bh_dovecote_rava",
+   "to": "p_bh_dovecote_stam",
+   "refs": [
+    "Beitzah 10a:18"
+   ],
+   "quote_he": "והכא היינו טעמא",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

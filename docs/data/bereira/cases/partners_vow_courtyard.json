@@ -1,0 +1,161 @@
+{
+ "case": {
+  "id": "partners_vow_courtyard",
+  "summary": "Partners in a courtyard who vowed not to benefit from each other: may each enter the courtyard?",
+  "refs": [
+   "Nedarim 45b:1",
+   "Nedarim 46a:2",
+   "Bava Kamma 51b:19",
+   "Bava Kamma 51b:20",
+   "Nedarim 46b:1",
+   "Nedarim 46b:3",
+   "Nedarim 46b:4"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_reby_courtyard",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "partners_vow_courtyard",
+   "stance": "yesh",
+   "according_to": "ravina",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 51b:19",
+    "Bava Kamma 51b:20",
+    "Nedarim 45b:1"
+   ],
+   "quote_he": "האי לדנפשיה עייל, והאי לדנפשיה עייל",
+   "note": "Each enters his own share of the courtyard. Ravina's reading, unqualified. Nedarim 46a:9-46b:3 limits the dispute to one size of courtyard, and the two reports of Ze'eiri disagree which (see the Ze'eiri rows)."
+  },
+  {
+   "id": "p_rabbanan_courtyard",
+   "authority": "rabbanan_reby",
+   "case": "partners_vow_courtyard",
+   "stance": "ein",
+   "according_to": "ravina",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 51b:20",
+    "Nedarim 45b:1"
+   ],
+   "quote_he": "ורבנן סברי: אין ברירה",
+   "note": "Ravina's reading, unqualified. Nedarim 46a:9-46b:3 limits the dispute to one size of courtyard, and the two reports of Ze'eiri disagree which (see the Ze'eiri rows)."
+  },
+  {
+   "id": "p_reby_courtyard_zeiri_rabba",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "partners_vow_courtyard",
+   "stance": "yesh",
+   "conditions": "only in a courtyard large enough to divide; in one too small to divide, all permit",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "zeiri",
+   "branch": "Rabba's report of Ze'eiri (Nedarim 46a:9-46b:1)",
+   "status": "rejected",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Nedarim 46a:9",
+    "Nedarim 46b:1"
+   ],
+   "quote_he": "מחלוקת שיש בה כדי חלוקה",
+   "note": "The scope is Ze'eiri's, as Rabba reports him. Nedarim never says bereira; carrying Ravina's bereira reading (Bava Kamma 51b:20) into this scope is ours. Rav Yosef objects from the town synagogue (46b:2). Rav Yosef's objection goes unanswered and he replaces the report (46b:3), so this report is rejected."
+  },
+  {
+   "id": "p_reby_courtyard_zeiri_yosef",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "partners_vow_courtyard",
+   "stance": "yesh",
+   "conditions": "only in a courtyard too small to divide; in one large enough to divide, all forbid",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "zeiri",
+   "branch": "Rav Yosef's report of Ze'eiri (Nedarim 46b:3)",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Nedarim 46b:3"
+   ],
+   "quote_he": "מחלוקת שאין בה כדי חלוקה",
+   "note": "Rav Yosef's report of Ze'eiri reverses the scope. As with Rabba's report, the bereira reading is carried over from Ravina by us."
+  },
+  {
+   "id": "p_huna_courtyard",
+   "authority": "rav_huna",
+   "case": "partners_vow_courtyard",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Nedarim 46b:4"
+   ],
+   "quote_he": "אמר רב הונא: הלכה כרבי אליעזר בן יעקב",
+   "note": "He rules like R. Eliezer ben Yaakov. The ruling is his; that it endorses bereira follows only through Ravina's reading, and it does not say which size of courtyard."
+  },
+  {
+   "id": "p_elazar_courtyard",
+   "authority": "r_elazar",
+   "case": "partners_vow_courtyard",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Nedarim 46b:4"
+   ],
+   "quote_he": "וכן אמר רבי אלעזר: הלכה כרבי אליעזר בן יעקב",
+   "note": "Same ruling as Rav Huna, with the same limits."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_reby_rabbanan_courtyard",
+   "type": "opposes",
+   "from": "p_reby_courtyard",
+   "to": "p_rabbanan_courtyard",
+   "refs": [
+    "Bava Kamma 51b:20"
+   ],
+   "quote_he": "רבי אליעזר בן יעקב סבר: יש ברירה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_courtyard_zeiri_versions",
+   "type": "alternative_reading",
+   "from": "p_reby_courtyard_zeiri_yosef",
+   "to": "p_reby_courtyard_zeiri_rabba",
+   "refs": [
+    "Nedarim 46b:2",
+    "Nedarim 46b:3"
+   ],
+   "quote_he": "אלא, אמר רב יוסף, אמר זעירי",
+   "evidence": "amora_attributes",
+   "note": "Rav Yosef replaces Rabba's report of Ze'eiri after his synagogue objection (46b:2)."
+  },
+  {
+   "id": "l_huna_follows_reby",
+   "type": "follows_from",
+   "from": "p_huna_courtyard",
+   "to": "p_reby_courtyard",
+   "refs": [
+    "Nedarim 46b:4"
+   ],
+   "quote_he": "אמר רב הונא: הלכה כרבי אליעזר בן יעקב",
+   "evidence": "explicit",
+   "note": "An explicit ruling for R. Eliezer ben Yaakov; not an explicit statement about bereira."
+  },
+  {
+   "id": "l_elazar_follows_reby",
+   "type": "follows_from",
+   "from": "p_elazar_courtyard",
+   "to": "p_reby_courtyard",
+   "refs": [
+    "Nedarim 46b:4"
+   ],
+   "quote_he": "וכן אמר רבי אלעזר: הלכה כרבי אליעזר בן יעקב",
+   "evidence": "explicit",
+   "note": "As with Rav Huna."
+  }
+ ]
+}

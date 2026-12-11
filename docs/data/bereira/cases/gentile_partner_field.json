@@ -1,0 +1,64 @@
+{
+ "case": {
+  "id": "gentile_partner_field",
+  "summary": "A field owned in partnership by a Jew and a gentile: is the gentile's share of the produce exempt from tithes?",
+  "refs": [
+   "Gittin 47a:17",
+   "Gittin 47b:1",
+   "Gittin 47b:2",
+   "Chullin 135b:3",
+   "Chullin 135b:4"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rebbi_gentile",
+   "authority": "rebbi",
+   "case": "gentile_partner_field",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Gittin 47b:1",
+    "Gittin 47b:2",
+    "Chullin 135b:3",
+    "Chullin 135b:4"
+   ],
+   "quote_he": "טבל וחולין מעורבין זה בזה, דברי רבי",
+   "note": "The Gemara says one Tanna holds yesh and the other ein without naming which; 'mixed together' fits ein."
+  },
+  {
+   "id": "p_rashbag_gentile",
+   "authority": "rashbag",
+   "case": "gentile_partner_field",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Gittin 47b:1",
+    "Gittin 47b:2",
+    "Chullin 135b:3",
+    "Chullin 135b:4"
+   ],
+   "quote_he": "של גוי – פטור, ושל ישראל – חייב",
+   "note": "Splitting the crop by owner fits yesh; the name-to-side mapping is ours."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rebbi_rashbag_gentile",
+   "type": "opposes",
+   "from": "p_rebbi_gentile",
+   "to": "p_rashbag_gentile",
+   "refs": [
+    "Gittin 47b:2",
+    "Chullin 135b:4"
+   ],
+   "quote_he": "דמר סבר יש ברירה, ומר סבר אין ברירה",
+   "evidence": "stam_attributes",
+   "note": "That they split on bereira is the Gemara's; which side is whose is ours."
+  }
+ ]
+}

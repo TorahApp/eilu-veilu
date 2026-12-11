@@ -1,0 +1,151 @@
+{
+ "case": {
+  "id": "poor_gleanings_hefker",
+  "summary": "An owner declares ownerless 'whatever the poor gather': said in the morning (for what they will gather) or in the evening (for what they gathered).",
+  "refs": [
+   "Bava Kamma 69a:14",
+   "Bava Kamma 69a:15",
+   "Bava Kamma 69a:16",
+   "Bava Kamma 69a:17"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_gleanings",
+   "authority": "r_yehuda",
+   "case": "poor_gleanings_hefker",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 69a:14",
+    "Bava Kamma 69a:17"
+   ],
+   "quote_he": "דבהא מתניתין קתני דאית ליה לרבי יהודה ברירה",
+   "note": "As the baraita is worded, R. Yehuda declares ownerless in the morning what the poor will gather."
+  },
+  {
+   "id": "p_yehuda_gleanings_ipuch",
+   "authority": "r_yehuda",
+   "case": "poor_gleanings_hefker",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 69a:16",
+    "Bava Kamma 69a:17"
+   ],
+   "quote_he": "איפוך דרבי יהודה לרבי דוסא",
+   "note": "The swap (69a:16) only moves the evening declaration to R. Yehuda; an evening declaration does not itself show he rejects bereira. The ein comes from 69a:17, which swaps to keep him consistent with his Kutim ruling. Whether the swap survives 69b:6 is not stated (see the open questions).",
+   "branch": "Swap of R. Yehuda and R. Dosa (Bava Kamma 69a:16-17)"
+  },
+  {
+   "id": "p_dosa_gleanings",
+   "authority": "r_dosa",
+   "case": "poor_gleanings_hefker",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 69a:15"
+   ],
+   "quote_he": "רבי דוסא אומר, לעיתותי ערב אומר",
+   "note": "As the baraita is worded, he declares only in the evening, over what was already gathered, which needs no bereira. That he waits because he rejects bereira is our inference; the Gemara never says so of R. Dosa."
+  },
+  {
+   "id": "p_dosa_gleanings_ipuch",
+   "authority": "r_dosa",
+   "case": "poor_gleanings_hefker",
+   "stance": "yesh",
+   "according_to": "stam",
+   "branch": "Swap of R. Yehuda and R. Dosa (Bava Kamma 69a:16-17)",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 69a:16",
+    "Bava Kamma 69a:17"
+   ],
+   "quote_he": "ורבי דוסא לרבי יהודה",
+   "note": "After the swap R. Dosa makes the morning declaration, which 69a:17 treats as bereira. R. Yochanan's 'the scrupulous and R. Dosa said one thing' (69a:13) then needs the 'mitlaket' reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehuda_gleanings_vs_kutim",
+   "type": "contradicts",
+   "from": "p_yehuda_gleanings",
+   "to": "p_yehuda_kutim_stam",
+   "refs": [
+    "Bava Kamma 69a:17"
+   ],
+   "quote_he": "ושמעינן ליה לרבי יהודה בעלמא דלית ליה ברירה",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Bava Kamma 69a:16",
+     "Bava Kamma 69a:17",
+     "Bava Kamma 69b:6"
+    ],
+    "evidence": "llm_inferred",
+    "note": "The Gemara answers by swapping R. Yehuda and R. Dosa (69a:16-17). That the answer lapses once 69b:6 keeps 'nilkat' is our reading, not the Gemara's."
+   }
+  },
+  {
+   "id": "l_gleanings_ipuch",
+   "type": "reverses_attribution",
+   "from": "p_yehuda_gleanings_ipuch",
+   "to": "p_yehuda_gleanings",
+   "refs": [
+    "Bava Kamma 69a:16"
+   ],
+   "quote_he": "איפוך דרבי יהודה לרבי דוסא",
+   "evidence": "stam_attributes",
+   "status": "hava_amina",
+   "branch": "Swap of R. Yehuda and R. Dosa (Bava Kamma 69a:16-17)"
+  },
+  {
+   "id": "l_dosa_ipuch",
+   "type": "reverses_attribution",
+   "from": "p_dosa_gleanings_ipuch",
+   "to": "p_dosa_gleanings",
+   "refs": [
+    "Bava Kamma 69a:16"
+   ],
+   "quote_he": "ורבי דוסא לרבי יהודה",
+   "evidence": "stam_attributes",
+   "status": "hava_amina",
+   "branch": "Swap of R. Yehuda and R. Dosa (Bava Kamma 69a:16-17)"
+  },
+  {
+   "id": "l_yehuda_dosa_gleanings",
+   "type": "opposes",
+   "from": "p_yehuda_gleanings",
+   "to": "p_dosa_gleanings",
+   "refs": [
+    "Bava Kamma 69a:14",
+    "Bava Kamma 69a:15"
+   ],
+   "quote_he": "רבי דוסא אומר, לעיתותי ערב אומר",
+   "evidence": "llm_inferred",
+   "note": "Morning against evening is stated; that R. Dosa's side is lack of bereira is ours."
+  },
+  {
+   "id": "l_yehuda_dosa_gleanings_ipuch",
+   "type": "opposes",
+   "from": "p_dosa_gleanings_ipuch",
+   "to": "p_yehuda_gleanings_ipuch",
+   "refs": [
+    "Bava Kamma 69a:16",
+    "Bava Kamma 69a:17"
+   ],
+   "quote_he": "איפוך דרבי יהודה לרבי דוסא",
+   "evidence": "stam_attributes",
+   "status": "hava_amina",
+   "branch": "Swap of R. Yehuda and R. Dosa (Bava Kamma 69a:16-17)"
+  }
+ ]
+}

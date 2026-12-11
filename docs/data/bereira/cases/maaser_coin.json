@@ -1,0 +1,77 @@
+{
+ "case": {
+  "id": "maaser_coin",
+  "summary": "Redeeming second tithe at home onto 'a sela that will come up in my hand from the purse'.",
+  "refs": [
+   "Eruvin 37b:4",
+   "Eruvin 37b:5",
+   "Eruvin 37b:6",
+   "Eruvin 37b:7"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yose_coin_written",
+   "authority": "r_yose",
+   "case": "maaser_coin",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "reversed",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 37b:4"
+   ],
+   "quote_he": "רבי יוסי אומר: מחולל"
+  },
+  {
+   "id": "p_yose_coin_ipuch",
+   "authority": "r_yose",
+   "case": "maaser_coin",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 37b:5",
+    "Eruvin 37b:6"
+   ],
+   "quote_he": "רבי יוסי אומר: לא חילל",
+   "note": "The swap is justified from the seifa, where R. Yose agrees only for a single new sela (37b:6-8)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_coin_vs_kutim",
+   "type": "contradicts",
+   "from": "p_yose_coin_written",
+   "to": "p_yose_kutim",
+   "refs": [
+    "Eruvin 37b:4",
+    "Eruvin 37b:5"
+   ],
+   "quote_he": "רבי יוסי אומר: מחולל",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Eruvin 37b:5",
+     "Eruvin 37b:6"
+    ],
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Swapped too, and the swap is proven from the seifa."
+   }
+  },
+  {
+   "id": "l_yose_coin_ipuch",
+   "type": "reverses_attribution",
+   "from": "p_yose_coin_ipuch",
+   "to": "p_yose_coin_written",
+   "refs": [
+    "Eruvin 37b:5"
+   ],
+   "quote_he": "איפוך, אימא: רבי יוסי אומר: לא חילל",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

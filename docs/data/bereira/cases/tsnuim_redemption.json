@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "tsnuim_redemption",
+  "summary": "The scrupulous leave coins and say 'whatever is gathered from this vineyard is redeemed on these coins'.",
+  "refs": [
+   "Bava Kamma 69a:9",
+   "Bava Kamma 69a:12",
+   "Bava Kamma 69a:13",
+   "Bava Kamma 69b:3",
+   "Bava Kamma 69b:4",
+   "Bava Kamma 69b:6"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_tsnuim",
+   "authority": "r_yochanan",
+   "case": "tsnuim_redemption",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 69b:4"
+   ],
+   "quote_he": "אלמא אית ליה ברירה",
+   "note": "Reading 'mitlaket' (whatever will be gathered) would make R. Yochanan accept bereira; dropped at 69b:6.",
+   "branch": "'mitlaket' emendation (Bava Kamma 69a:12, dropped at 69b:6)"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_tsnuim_vs_brothers",
+   "type": "contradicts",
+   "from": "p_yochanan_tsnuim",
+   "to": "p_yochanan_brothers",
+   "refs": [
+    "Bava Kamma 69b:3",
+    "Bava Kamma 69b:4",
+    "Bava Kamma 69b:5"
+   ],
+   "quote_he": "קשיא דרבי יוחנן אדרבי יוחנן",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Kamma 69b:6",
+     "Bava Kamma 69b:7"
+    ],
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Keep the reading 'nilkat'; R. Yochanan relied on a different anonymous Mishna (the thief from a thief)."
+   }
+  },
+  {
+   "id": "l_tsnuim_from_dosa",
+   "type": "follows_from",
+   "from": "p_yochanan_tsnuim",
+   "to": "p_dosa_gleanings_ipuch",
+   "refs": [
+    "Bava Kamma 69a:13",
+    "Bava Kamma 69a:16"
+   ],
+   "quote_he": "צנועין ורבי דוסא אמרו דבר אחד",
+   "evidence": "stam_attributes",
+   "status": "rejected",
+   "branch": "'mitlaket' emendation (Bava Kamma 69a:12, dropped at 69b:6)",
+   "note": "R. Yochanan equates the scrupulous with R. Dosa; with the swap and 'mitlaket', that makes him accept bereira. Dropped at 69b:6."
+  }
+ ]
+}

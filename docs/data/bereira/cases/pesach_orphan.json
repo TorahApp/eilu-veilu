@@ -1,0 +1,52 @@
+{
+ "case": {
+  "id": "pesach_orphan",
+  "summary": "An orphan for whom several guardians slaughtered: he eats where he wishes.",
+  "refs": [
+   "Pesachim 87a:2",
+   "Pesachim 88a:6"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_pesach_orphan_inference",
+   "authority": "mishna_pesachim",
+   "case": "pesach_orphan",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 88a:6"
+   ],
+   "quote_he": "שמעת מינה יש ברירה"
+  },
+  {
+   "id": "p_pesach_orphan_zeira",
+   "authority": "mishna_pesachim",
+   "case": "pesach_orphan",
+   "stance": "not_this_principle",
+   "according_to": "r_zeira",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 88a:6"
+   ],
+   "quote_he": "״שה לבית״ — מכל מקום",
+   "note": "R. Zeira: a minor can be included in any household's offering, with no need for later clarification."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_orphan_blocked",
+   "type": "defeats_inference",
+   "from": "p_pesach_orphan_zeira",
+   "to": "p_pesach_orphan_inference",
+   "refs": [
+    "Pesachim 88a:6"
+   ],
+   "quote_he": "״שה לבית״ — מכל מקום",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "case": {
+  "id": "eruv_all_shabbatot",
+  "summary": "An eruv set for every Shabbat of the year, to use if he wishes: what if he decides only after dark?",
+  "refs": [
+   "Eruvin 37b:11"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_shimon_shab_written",
+   "authority": "r_shimon",
+   "case": "eruv_all_shabbatot",
+   "stance": "yesh",
+   "according_to": "rav_yosef",
+   "status": "reversed",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 37b:11",
+    "Eruvin 37b:12"
+   ],
+   "quote_he": "רבי שמעון אומר: עירובו עירוב",
+   "note": "Rav Yosef cites the baraita as a Tannaitic dispute about bereira, then swaps the names.",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  },
+  {
+   "id": "p_chachamim_shab_written",
+   "authority": "chachamim_eruvin_37b",
+   "case": "eruv_all_shabbatot",
+   "stance": "ein",
+   "according_to": "rav_yosef",
+   "status": "reversed",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 37b:11"
+   ],
+   "quote_he": "וחכמים אומרים: אין עירובו עירוב",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  },
+  {
+   "id": "p_shimon_shab_ipuch",
+   "authority": "r_shimon",
+   "case": "eruv_all_shabbatot",
+   "stance": "ein",
+   "according_to": "rav_yosef",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 37b:12",
+    "Eruvin 37b:14"
+   ],
+   "quote_he": "אלא איפוך",
+   "note": "After the swap R. Shimon rejects bereira here too. Per the Gemara, Rav Yosef allows no Torah/rabbinic split.",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  },
+  {
+   "id": "p_chachamim_shab_ipuch",
+   "authority": "chachamim_eruvin_37b",
+   "case": "eruv_all_shabbatot",
+   "stance": "yesh",
+   "according_to": "rav_yosef",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 37b:11",
+    "Eruvin 37b:12"
+   ],
+   "quote_he": "אלא איפוך",
+   "note": "After Rav Yosef's swap the Chachamim say the eruv works, which needs bereira. Rava keeps the text as written (37b:15)."
+  },
+  {
+   "id": "p_shimon_shab_rava",
+   "authority": "r_shimon",
+   "case": "eruv_all_shabbatot",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 37b:11",
+    "Eruvin 37b:15"
+   ],
+   "quote_he": "רבא אמר: שאני התם",
+   "note": "Rava needs no swap: Kutim wine rests on other grounds, so R. Shimon accepts bereira."
+  },
+  {
+   "id": "p_chachamim_shab_rava",
+   "authority": "chachamim_eruvin_37b",
+   "case": "eruv_all_shabbatot",
+   "stance": "ein",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 37b:11",
+    "Eruvin 37b:15"
+   ],
+   "quote_he": "וחכמים אומרים: אין עירובו עירוב",
+   "note": "Rava answers the contradiction without swapping names (37b:15), so the baraita stands as written: the Chachamim reject bereira here."
+  },
+  {
+   "id": "p_shimon_split_stam",
+   "authority": "r_shimon",
+   "case": "eruv_all_shabbatot",
+   "stance": "split",
+   "conditions": "rejects bereira in Torah law, accepts it in rabbinic law",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 37b:13",
+    "Eruvin 37b:14"
+   ],
+   "quote_he": "בדאורייתא, אבל בדרבנן — אית ליה",
+   "note": "Raised as a 'perhaps' to avoid the swap, and set aside only inside Rav Yosef's argument, because he holds bereira is all or nothing (37b:14). It is not refuted for others: Beitzah 38a:3 adopts the same split for R. Oshaya.",
+   "certainty": "possible",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_shab_vs_kutim",
+   "type": "contradicts",
+   "from": "p_shimon_shab_written",
+   "to": "p_shimon_kutim_stam",
+   "refs": [
+    "Eruvin 37b:12"
+   ],
+   "quote_he": "קשיא דרבי שמעון אדרבי שמעון",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Eruvin 37b:12",
+     "Eruvin 37b:15"
+    ],
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Two answers: Rav Yosef swaps the names; Rava says Kutim wine rests on other grounds. A Torah/rabbinic split is proposed and set aside within Rav Yosef's view (37b:13-14)."
+   }
+  },
+  {
+   "id": "l_shimon_shab_ipuch",
+   "type": "reverses_attribution",
+   "from": "p_shimon_shab_ipuch",
+   "to": "p_shimon_shab_written",
+   "refs": [
+    "Eruvin 37b:12"
+   ],
+   "quote_he": "אלא איפוך",
+   "evidence": "amora_attributes",
+   "status": "contested",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  },
+  {
+   "id": "l_shimon_chachamim",
+   "type": "opposes",
+   "from": "p_shimon_shab_written",
+   "to": "p_chachamim_shab_written",
+   "refs": [
+    "Eruvin 37b:11"
+   ],
+   "quote_he": "וחכמים אומרים: אין עירובו עירוב",
+   "evidence": "amora_attributes",
+   "status": "reversed",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  },
+  {
+   "id": "l_shimon_chachamim_ipuch",
+   "type": "opposes",
+   "from": "p_shimon_shab_ipuch",
+   "to": "p_chachamim_shab_ipuch",
+   "refs": [
+    "Eruvin 37b:12"
+   ],
+   "quote_he": "אלא איפוך",
+   "evidence": "amora_attributes",
+   "status": "contested",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  },
+  {
+   "id": "l_shimon_chachamim_rava",
+   "type": "opposes",
+   "from": "p_shimon_shab_rava",
+   "to": "p_chachamim_shab_rava",
+   "refs": [
+    "Eruvin 37b:11"
+   ],
+   "quote_he": "וחכמים אומרים: אין עירובו עירוב",
+   "evidence": "amora_attributes",
+   "status": "contested",
+   "branch": "Rava's answer (Eruvin 37b:15)"
+  },
+  {
+   "id": "l_chachamim_shab_ipuch",
+   "type": "reverses_attribution",
+   "from": "p_chachamim_shab_ipuch",
+   "to": "p_chachamim_shab_written",
+   "refs": [
+    "Eruvin 37b:12"
+   ],
+   "quote_he": "אלא איפוך",
+   "evidence": "amora_attributes",
+   "status": "contested",
+   "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  }
+ ]
+}

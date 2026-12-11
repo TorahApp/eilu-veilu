@@ -1,0 +1,73 @@
+{
+ "case": {
+  "id": "kinim_two_women",
+  "summary": "Two women's bird-offerings bought together or handed to the kohen together: the kohen picks which is olah and which chatat.",
+  "refs": [
+   "Eruvin 37a:4",
+   "Eruvin 37a:5"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yose_kinim_stam",
+   "authority": "r_yose",
+   "case": "kinim_two_women",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 37a:4"
+   ],
+   "quote_he": "איזהו שירצה כהן יקריב עולה",
+   "note": "The challenge reads the kohen's later choice as retroactive designation."
+  },
+  {
+   "id": "p_yose_kinim_rabba",
+   "authority": "r_yose",
+   "case": "kinim_two_women",
+   "stance": "not_this_principle",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 37a:5"
+   ],
+   "quote_he": "התם — כשהתנו",
+   "note": "Rabba: the women stipulated in advance, so the kohen's choice is not bereira."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_kinim_vs_kutim",
+   "type": "contradicts",
+   "from": "p_yose_kinim_stam",
+   "to": "p_yose_kutim",
+   "refs": [
+    "Eruvin 37a:4"
+   ],
+   "quote_he": "וסבר רבי יוסי אין ברירה? והתנן",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Eruvin 37a:5"
+    ],
+    "evidence": "amora_attributes",
+    "according_to": "rabba",
+    "note": "Rabba: the women stipulated."
+   }
+  },
+  {
+   "id": "l_rabba_blocks_kinim",
+   "type": "defeats_inference",
+   "from": "p_yose_kinim_rabba",
+   "to": "p_yose_kinim_stam",
+   "refs": [
+    "Eruvin 37a:5"
+   ],
+   "quote_he": "התם — כשהתנו",
+   "evidence": "amora_attributes"
+  }
+ ]
+}
