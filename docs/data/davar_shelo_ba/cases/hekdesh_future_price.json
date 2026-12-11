@@ -59,6 +59,55 @@
    ],
    "quote_he": "אמר ליה: ואלא כמאן",
    "note": "The other version of the same 'some say': Rami bar Chama (20b:9) or Rav Mari bar Chama (21a:4) asked Rav Chisda, and he answered 'whom else?'."
+  },
+  {
+   "id": "p_rambam_hekdesh_price",
+   "authority": "rambam",
+   "case": "hekdesh_future_price",
+   "stance": "split",
+   "conditions": "consecration of what does not yet exist does not take effect, but binds as a vow; a dying man's gift of future yield or rent to the poor is acquired",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 6:26",
+    "Mishneh Torah, Appraisals and Devoted Property 6:31",
+    "Mishneh Torah, Sales 22:15",
+    "Mishneh Torah, Sales 22:16"
+   ],
+   "quote_he": "אין אדם מקדיש דבר שלא בא לעולם",
+   "note": "One cannot consecrate what does not yet exist (6:26), against R. Meir. But the words bind as a vow, so he must consecrate it when it comes (6:31; Sales 22:15), and a dying man's 'all the rent of this house to the poor' is acquired by the poor (Sales 22:16). He does not record 'when its price comes' or 'when the rent comes' in those words; at 6:30 he rules the leased house itself consecrated."
+  },
+  {
+   "id": "p_sa_hekdesh_price",
+   "authority": "shulchan_arukh",
+   "case": "hekdesh_future_price",
+   "stance": "split",
+   "conditions": "consecration of what does not yet exist does not take effect, but binds as a vow; a dying man's gift of future yield or rent to the poor is acquired",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 212:7"
+   ],
+   "quote_he": "אע\"פ שאינו מתקדש לפי שאינו בעול' ה\"ז חייב לקיים דברו",
+   "note": "Copies the Rambam: not consecrated because it does not exist, but binding as a vow; a dying man's 'כל שכר בית זה לעניים' is acquired by the poor. The Rema disagrees (following the Rosh) and is not part of this row."
+  },
+  {
+   "id": "p_sa_hekdesh_price_land",
+   "authority": "shulchan_arukh",
+   "case": "hekdesh_future_price",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 212:9"
+   ],
+   "quote_he": "קרקע זה לכשאקננו יהיה הקדש אינו כלום שאין אדם מקדיש דבר שלא בא לעולם",
+   "note": "Land 'when I buy it, let it be hekdesh' is nothing; only 'I will consecrate it' binds as a vow. This follows the Rosh's distinction, which the Rema says does not fit 212:7. Placed in this case because it is the SA's other ruling on consecrating what one does not yet have."
   }
  ],
  "links": [
@@ -83,6 +132,29 @@
    ],
    "quote_he": "ואמרי לה רמי בר חמא לרב חסדא",
    "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_p_sa_hekdesh_price_contradicts_p_sa_hekdesh_price_land",
+   "type": "contradicts",
+   "from": "p_sa_hekdesh_price",
+   "to": "p_sa_hekdesh_price_land",
+   "raised_by": "rema",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 212:9",
+    "Shulchan Arukh, Choshen Mishpat 212:7"
+   ],
+   "quote_he": "ודברי המחבר שסתם לעיל כדברי הרמב\"ם וכאן כדברי הרא\"ש אינו נכון",
+   "evidence": "commentator",
+   "note": "The Rema: in 212:7 the Mechaber rules with the Rambam that a consecration of what does not yet exist binds as a vow even when phrased 'יהיה הקדש', but in 212:9 he rules with the Rosh that 'יהיה הקדש' is nothing.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 212:22"
+    ],
+    "evidence": "commentator",
+    "according_to": "sma",
+    "note": "The Sma: the vow takes hold only on things that come by themselves, like a cow's young or a tree's fruit; buying land is not in his hands and does not come by itself. The Shach (212:12:1) accepts the Rema's charge against a different distinction, and a gloss there sides with the Rema."
+   }
   }
  ]
 }

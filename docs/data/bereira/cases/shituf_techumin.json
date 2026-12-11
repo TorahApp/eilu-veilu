@@ -36,6 +36,55 @@
    ],
    "quote_he": "״הודיעוהו״ ו״לא הודיעוהו״ קתני",
    "note": "Rav Ashi: the Mishna is about whether he was told before dark, not about bereira."
+  },
+  {
+   "id": "p_shituf_ashi_rashi",
+   "authority": "mishna_shituf",
+   "case": "shituf_techumin",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Eruvin 82a:14",
+    "Rashi on Eruvin 82a:14:1"
+   ],
+   "quote_he": "אמרינן הוברר שקודם זמן קניית עירוב דעתו לכך היה",
+   "note": "Rashi on Rav Ashi's answer: one told before dark who agrees only after dark relies on it, because it is clarified that he wanted it before the eruv took effect; one not told has nothing to clarify. So Rav Ashi's distinction itself runs on bereira."
+  },
+  {
+   "id": "p_rambam_shituf",
+   "authority": "rambam",
+   "case": "shituf_techumin",
+   "stance": "yesh",
+   "conditions": "rabbinic matters (eruv techumin)",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Eruvin 6:18",
+    "Beit Yosef, Orach Chayim 413:6:1"
+   ],
+   "quote_he": "וכיון דקיימא לן בדרבנן יש ברירה נקטינן הכי וכן פסק הרמב\"ם",
+   "note": "If they were told before dark, it is an eruv even though they agreed only after dark. Beit Yosef: this rests on bereira in rabbinic law, and the Rambam ruled so."
+  },
+  {
+   "id": "p_sa_shituf",
+   "authority": "shulchan_arukh",
+   "case": "shituf_techumin",
+   "stance": "yesh",
+   "conditions": "rabbinic matters (eruv techumin)",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 413:1",
+    "Beit Yosef, Orach Chayim 413:6:1"
+   ],
+   "quote_he": "וכיון דקיימא לן בדרבנן יש ברירה נקטינן הכי",
+   "note": "Same ruling: one told before dark may rely on it even if he made up his mind only after dark; one not told may not. Beit Yosef gives bereira in rabbinic law as the reason."
   }
  ],
  "links": [
@@ -49,6 +98,47 @@
    ],
    "quote_he": "״הודיעוהו״ ו״לא הודיעוהו״ קתני",
    "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_p_rambam_shituf_rules_like_p_shituf_ashi_rashi",
+   "type": "rules_like",
+   "from": "p_rambam_shituf",
+   "to": "p_shituf_ashi_rashi",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Eruvin 6:18",
+    "Maggid Mishneh on Mishneh Torah, Eruvin 6:18:3"
+   ],
+   "quote_he": "וכן פירש\"י ז\"ל ויש שם פירוש אחר וזה עיקר וכדעת רבינו",
+   "evidence": "commentator",
+   "note": "Maggid Mishneh explains the Rambam's 'told before dark' by Rav Ashi's answer as Rashi reads it, and calls that reading the main one and the Rambam's."
+  },
+  {
+   "id": "l_p_sa_shituf_rules_like_p_shituf_ashi_rashi",
+   "type": "rules_like",
+   "from": "p_sa_shituf",
+   "to": "p_shituf_ashi_rashi",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 413:1",
+    "Beit Yosef, Orach Chayim 413:6:1"
+   ],
+   "quote_he": "וכיון דקיימא לן בדרבנן יש ברירה נקטינן הכי",
+   "evidence": "commentator",
+   "note": "Beit Yosef cites Rav Ashi's answer with Rashi's explanation ('הוברר'), then: since bereira holds in rabbinic law, 'נקטינן הכי'."
+  },
+  {
+   "id": "l_ashi_rashi_vs_plain",
+   "type": "alternative_reading",
+   "from": "p_shituf_ashi_rashi",
+   "to": "p_shituf_ashi",
+   "refs": [
+    "Eruvin 82a:14",
+    "Rashi on Eruvin 82a:14:1"
+   ],
+   "quote_he": "הודיעוהו אע\"פ שלא נתרצה מבעוד יום ונתרצה משחשיכה",
+   "evidence": "llm_inferred",
+   "note": "Two readings of Rav Ashi's answer. Reading it as not about bereira is ours; Rashi reads it as bereira working for one who was told. The Maggid Mishneh (Eruvin 6:18:3) mentions another explanation and prefers Rashi's."
   }
  ]
 }

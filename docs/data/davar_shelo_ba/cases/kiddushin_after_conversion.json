@@ -107,6 +107,37 @@
    ],
    "quote_he": "רבי יהודה הנשיא אומר: מקודשת",
    "note": "He adds that the Sages said 'not betrothed' only because of enmity. The Gemara asks why Abaye did not count him and answers that he is the Rebbi already counted."
+  },
+  {
+   "id": "p_rambam_conv",
+   "authority": "rambam",
+   "case": "kiddushin_after_conversion",
+   "stance": "ein",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Marriage 7:14",
+    "Mishneh Torah, Marriage 7:15",
+    "Kessef Mishneh on Mishneh Torah, Marriage 7:15:1"
+   ],
+   "quote_he": "כיון דעכשיו נמי תפסי בה קידושין מספק לא הוי דבר שלא בא לעולם",
+   "note": "The Rambam rules she is not betrothed 'because he cannot betroth her now' (7:14). In the next halakha (a yevama, after chalitza) he rules she is betrothed because betrothal would take hold of her now by doubt. The Kesef Mishneh explains that ruling as: since betrothal can take hold now, it is not something not yet in existence. So the 'can he betroth her now' test is read as this principle. The Maggid Mishneh and the Mishneh LaMelech disagree with the Kesef Mishneh on whether the yevama is fully or doubtfully betrothed, not on this framing."
+  },
+  {
+   "id": "p_sa_conv",
+   "authority": "shulchan_arukh",
+   "case": "kiddushin_after_conversion",
+   "stance": "ein",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 40:5",
+    "Beit Yosef, Even HaEzer 40:6:1"
+   ],
+   "quote_he": "ופרש\"י טעמא דאינה מקודשת משום דהוי דשלב\"ל",
+   "note": "Same words as the Rambam ('because he cannot betroth her now'). The Beit Yosef gives Rashi's reason: it is something not yet in existence, and he cannot betroth her now. Unlike the Rambam, the SA rules the yevama case a doubtful betrothal (Even HaEzer 40:6)."
   }
  ],
  "links": [
@@ -133,6 +164,32 @@
    "quote_he": "ורבי מאיר כרבי אליעזר בן יעקב",
    "evidence": "amora_attributes",
    "note": "Rav Nachman bar Yitzchak's chain of teachers who hold one can transfer what is not yet in existence."
+  },
+  {
+   "id": "l_p_rambam_conv_rules_like_p_rabbanan_conv",
+   "type": "rules_like",
+   "from": "p_rambam_conv",
+   "to": "p_rabbanan_conv",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Marriage 7:14"
+   ],
+   "quote_he": "אינה מקדשת לפי שאינו יכול עתה לקדשה",
+   "evidence": "explicit",
+   "note": "The ruling 'not betrothed' is the Mishna's (Kiddushin 62a:9) and the baraita's first Tanna's, against R. Meir and Rebbi. R. Yochanan HaSandlar gives the same outcome, so the link could equally point at p_sandlar_conv; we chose the majority row."
+  },
+  {
+   "id": "l_p_sa_conv_rules_like_p_rabbanan_conv",
+   "type": "rules_like",
+   "from": "p_sa_conv",
+   "to": "p_rabbanan_conv",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 40:5"
+   ],
+   "quote_he": "אינה מקודשת לפי שאינו יכול עתה לקדשה",
+   "evidence": "explicit",
+   "note": "Same as the Rambam's link: the Mishna's and the first Tanna's outcome, shared by R. Yochanan HaSandlar."
   }
  ]
 }

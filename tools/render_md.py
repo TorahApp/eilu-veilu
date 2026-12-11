@@ -23,7 +23,8 @@ LINK_INTRO = ("`contradicts` is within one authority and carries a resolution, m
               "`opposes` is a plain dispute on one case. `defeats_inference`: the first row blocks the inference "
               "that produced the second. `reverses_attribution`: the first row is the swapped reading of the second. "
               "`alternative_reading`: another reading of the same authority in the same case. `depends_on`: a "
-              "commitment to a claim about another principle.")
+              "commitment to a claim about another principle. `rules_like`: a code (Rambam, Shulchan Arukh) rules like the "
+              "second row, by its own words or by a named commentator.")
 
 
 def reader(who, names):
@@ -86,6 +87,7 @@ def link_line(l, nodes, names):
     text += f" [{scope(l)}]" if scope(l) else ""
     text += " *(our reading)*" if l["evidence"] == "llm_inferred" else ""
     text += f" Raised by {reader(l.get('raised_by', 'stam'), names)}." if l["type"] == "contradicts" else ""
+    text += f" Per {reader(l['according_to'], names)}." if l["type"] == "rules_like" else ""
     text += f" {l['note']}" if l.get("note") else ""
     return text + (resolution_text(l["resolution"], names) if "resolution" in l else "")
 

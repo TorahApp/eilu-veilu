@@ -174,6 +174,71 @@
    ],
    "quote_he": "שאני קונמות, דקדושת הגוף נינהו",
    "note": "Only in Ketubot, where it is the last word. Rav Ashi keeps Rav Huna b. R. Yehoshua's premise that the vow is on her hands, which exist, and replaces only the answer to the husband's lien: a konam is a sanctity of the body, which cancels a lien, as Rava says; the Rabbanan strengthened the husband's lien so that it does not take effect at once. Nedarim 86a:5 ends on Rav Ashi's challenge without this answer."
+  },
+  {
+   "id": "p_rambam_konam",
+   "authority": "rambam",
+   "case": "konam_hands",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Vows 12:10"
+   ],
+   "quote_he": "חכמים עשו חזוק לשעבוד הבעל",
+   "note": "For 'let my hands be consecrated to what they make': the hands exist; a vow would cancel the husband's lien, but the Sages strengthened his lien, so it takes hold only if he divorces her, and he must annul it. This is Rav Ashi's answer (Ketubot 59b:4-5)."
+  },
+  {
+   "id": "p_rambam_konam_neder",
+   "authority": "rambam",
+   "case": "konam_hands",
+   "stance": "split",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Vows 12:10",
+    "Beit Yosef, Yoreh De'ah 234:95:1",
+    "Kessef Mishneh on Mishneh Torah, Vows 12:10:1"
+   ],
+   "quote_he": "הילכך חיילי אף על דבר שלא בא לעולם",
+   "note": "The same halakha also covers a wife who vowed 'that he not benefit from her handiwork', with no mention of her hands. The Beit Yosef (and in the same vein the Kesef Mishneh) reads the Rambam as holding that konamot, being a sanctity of the body, take hold even of what is not yet in existence; 'one cannot consecrate what is not yet in existence' applies only to consecration for value.",
+   "conditions": "A konam (sanctity of the body) takes hold of what does not yet exist; consecration for value does not.",
+   "conditions_evidence": "commentator"
+  },
+  {
+   "id": "p_sa_konam",
+   "authority": "shulchan_arukh",
+   "case": "konam_hands",
+   "stance": "split",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 234:71",
+    "Beit Yosef, Yoreh De'ah 234:95:1",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 234:64"
+   ],
+   "quote_he": "הילכך בין באומרת יקדשו ידי לעושיהן בין אומרת קונם מעשה ידי עליך חל הנדר לכשתתגרש",
+   "note": "R. Karo's text (YD 234:71): for 'konam, what I make for your mouth' the husband annuls, though she is pledged to him, lest he divorce her and the vow take hold. The next words, 'ודוקא שאמרה יקדשו ידי לעושיהם', are the Rema's gloss (Taz 234:64: 'ולא כפסק רמ\"א כאן'; Shach 234:90), not part of this row; Sefaria prints them without the gloss's small type. Karo's own addition in the Beit Yosef concludes that the vow takes hold after a divorce whether she named her hands or only her handiwork, following his reading of the Rambam: konamot, a sanctity of the body, take hold even of what is not yet in existence. The Taz says Karo rules so here and in Even HaEzer 81. Same as the Rambam (p_rambam_konam_neder).",
+   "conditions": "A konam (sanctity of the body) takes hold of what does not yet exist; consecration for value does not.",
+   "conditions_evidence": "commentator"
+  },
+  {
+   "id": "p_rema_konam",
+   "authority": "rema",
+   "case": "konam_hands",
+   "stance": "ein",
+   "according_to": "turei_zahav",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 234:71",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 234:64"
+   ],
+   "quote_he": "דאל\"כ אינה יכולה לאסור מעשה ידיה שלא באו לעולם",
+   "note": "The Rema's gloss limits the ruling to 'let my hands be consecrated to what they make'. The Taz gives his reason, from the Tur: otherwise she would be forbidding handiwork not yet in existence, which she cannot do. Shach 234:87 says the same."
   }
  ],
  "links": [
@@ -270,6 +335,73 @@
    ],
    "quote_he": "וכדרבא",
    "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_p_rambam_konam_rules_like_p_ybn_konam_ashi",
+   "type": "rules_like",
+   "from": "p_rambam_konam",
+   "to": "p_ybn_konam_ashi",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Vows 12:10",
+    "Ketubot 59b:5"
+   ],
+   "quote_he": "חכמים עשו חזוק לשעבוד הבעל",
+   "evidence": "explicit",
+   "note": "The Rambam gives R. Yochanan ben Nuri's outcome (annul, lest he divorce her) with Rav Ashi's reasoning in his own words: consecration, chametz and freeing cancel a lien, but the Sages strengthened the husband's lien (Ketubot 59b:4-5, 'אלמוה רבנן לשיעבודיה דבעל')."
+  },
+  {
+   "id": "l_p_sa_konam_rules_like_p_ybn_konam_ashi",
+   "type": "rules_like",
+   "from": "p_sa_konam",
+   "to": "p_ybn_konam_ashi",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 234:71",
+    "Beit Yosef, Yoreh De'ah 234:95:1"
+   ],
+   "quote_he": "אלא דאלמוה רבנן לשיעבודא דבעל בעוד שהיא תחתיו",
+   "evidence": "commentator",
+   "note": "Karo's own addition in the Beit Yosef gives Rav Ashi's answer ('the Rabbanan strengthened the husband's lien', Ketubot 59b:4-5) as why the vow waits for a divorce; the SA's 'annul lest he divorce her' is R. Yochanan ben Nuri's outcome. The Beit Yosef reads Rav Ashi's 'konamot are a sanctity of the body' more broadly than the target row does: for him it lets a konam take hold even of what is not yet in existence."
+  },
+  {
+   "id": "l_p_rambam_konam_neder_contradicts_p_rambam_surplus",
+   "type": "contradicts",
+   "from": "p_rambam_konam_neder",
+   "to": "p_rambam_surplus",
+   "raised_by": "ran",
+   "refs": [
+    "Mishneh Torah, Vows 12:10",
+    "Mishneh Torah, Appraisals and Devoted Property 6:26",
+    "Beit Yosef, Yoreh De'ah 234:95:1",
+    "Kessef Mishneh on Mishneh Torah, Vows 12:10:1"
+   ],
+   "quote_he": "ואמאי הא דבר שלא בא לעולם הוא",
+   "evidence": "commentator",
+   "note": "The Ran (quoted by the Beit Yosef and the Kesef Mishneh, from his commentary on Ketubot): the Rambam has a plain vow on her handiwork take hold after a divorce, yet her future work is not yet in existence, and the Rambam himself rules one cannot consecrate what is not yet in existence (Appraisals 6:26, the wife's surplus).",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Beit Yosef, Yoreh De'ah 234:95:1",
+     "Kessef Mishneh on Mishneh Torah, Vows 12:10:1",
+     "Lechem Mishneh on Mishneh Torah, Vows 12:10:1"
+    ],
+    "evidence": "commentator",
+    "according_to": "beit_yosef",
+    "note": "Beit Yosef and Kesef Mishneh: konamot are a sanctity of the body, which cancels a lien and takes hold even of what is not yet in existence; the rule against consecrating such things concerns consecration for value. The Lechem Mishneh rejects this answer ('ולא נתברר לי תירוצא דמר'), citing the Rambam's own requirement of a pregnant animal for a burnt-offering vow on its offspring, so for him the question stays."
+   }
+  },
+  {
+   "id": "l_rema_sa_konam",
+   "type": "opposes",
+   "from": "p_rema_konam",
+   "to": "p_sa_konam",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 234:64"
+   ],
+   "quote_he": "ולא כפסק רמ\"א כאן",
+   "evidence": "commentator",
+   "note": "The Taz: the Beit Yosef, citing the Rambam, rules that a vow on her handiwork is like one on her hands, and so rules in Even HaEzer 81, not like the Rema here."
   }
  ]
 }

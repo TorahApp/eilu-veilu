@@ -164,3 +164,42 @@ Only `contradicts` has a `resolution: {outcome, refs, evidence, according_to, no
   is `llm_inferred` and may omit `according_to`.
 
 A `(from, type, to)` triple appears at most once.
+
+## Codes: Rambam and Shulchan Arukh
+
+The codes record how each case is ruled: the Rambam's Mishneh Torah
+(`rambam`, a Rishon) and R. Yosef Karo's Shulchan Arukh (`shulchan_arukh`).
+The Shulchan Arukh is filed as an Acharon, following the usual convention that
+it opens the period of the Acharonim; his Beit Yosef and Kesef Mishneh are filed
+with it, so one author's works share an era. The Maggid Mishneh is a Rishon.
+The `shulchan_arukh` rows are R. Karo's text, not the Rema's glosses. Sefaria
+prints most glosses in small type or after הגה, but not all of them (Yoreh De'ah
+234:71 is unmarked), so read a quote in context and check the commentators
+before taking it as Karo's. A gloss worth recording goes in its own `rema` row.
+
+Refs: `Mishneh Torah, Sales 22:1` (chapter, halakha), `Shulchan Arukh, Choshen
+Mishpat 209:4` (siman, se'if), and commentaries in their Sefaria form, e.g.
+`Maggid Mishneh on Mishneh Torah, Sales 22:1:1`, `Beit Yosef, Orach Chayim
+397:10:1`, `Siftei Kohen on Shulchan Arukh, Choshen Mishpat 209:4:1`.
+`tools/check_map.py` lists the works it accepts.
+
+A code's position is `according_to: self`. It is `explicit` when the code's
+words show the stance, and `llm_inferred` when the stance is only our reading of
+the ruling; a commentator's reading is `according_to` that commentator.
+
+| Type | From → to | Meaning |
+|------|-----------|---------|
+| `rules_like` | position → position | `from` (a code) rules like `to` (the row whose side the halacha follows). Same case, different authorities. |
+
+Only a code's row starts a `rules_like` link: `rambam` or `shulchan_arukh`
+(`CODES` in `tools/check_map.py`). Other authorities who rule, such as the Rema
+or the Rif, are not codes here; their rulings are positions like any other, and
+a new code needs an entry in `CODES` and in this section.
+
+A `rules_like` link must say whose statement it is: `according_to: self` with
+`explicit` when the code names the sage or gives an outcome only that side
+gives, or a commentator id with `commentator` when, say, the Maggid Mishneh or
+the Beit Yosef names the source. It is never `llm_inferred`: where no text says
+whom the code follows, there is no link. A code ruling that seems to contradict
+its ruling on another case is a `contradicts` link only when a commentator
+raises it (`raised_by`).

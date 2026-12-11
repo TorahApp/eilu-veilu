@@ -106,6 +106,78 @@
    ],
    "quote_he": "ודכולי עלמא אית להו דרב אסי",
    "note": "Rava sets R. Meir and R. Yehuda alike with Rav Assi: brothers who divided are half heirs, half buyers. Tosafot (Eruvin 37a, Gittin 25b) point to this row."
+  },
+  {
+   "id": "p_rambam_brothers_yovel",
+   "authority": "rambam",
+   "case": "brothers_divided",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbatical Year and the Jubilee 11:20",
+    "Kessef Mishneh on Mishneh Torah, Sabbatical Year and the Jubilee 11:20:1"
+   ],
+   "quote_he": "האחין שחלקו כלקוחות הן ומחזירין זה לזה חלקו ביובל",
+   "note": "Brothers who divided are buyers and return their shares at the Jubilee. Kesef Mishneh gives the source as the end of Yesh Bechor."
+  },
+  {
+   "id": "p_rambam_brothers_neighbors",
+   "authority": "rambam",
+   "case": "brothers_divided",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Neighbors 2:12",
+    "Maggid Mishneh on Mishneh Torah, Neighbors 2:12:2"
+   ],
+   "quote_he": "האחין שחלקו הרי הן כלקוחות זה מזה",
+   "note": "In the law of divided property (neighbors), brothers who divided are buyers from each other."
+  },
+  {
+   "id": "p_rambam_brothers_movables",
+   "authority": "rambam",
+   "case": "brothers_divided",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 13:12"
+   ],
+   "quote_he": "האחין והשתפין שחלקו המטלטלין הרי הן כלקוחות",
+   "note": "Brothers or partners who divided movables are buyers, so overcharging rules apply."
+  },
+  {
+   "id": "p_sa_brothers_neighbors",
+   "authority": "shulchan_arukh",
+   "case": "brothers_divided",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 173:3"
+   ],
+   "quote_he": "האחים שחלקו הרי הם כלקוחות זה מזה",
+   "note": "Same as the Rambam in Neighbors: brothers who divided are buyers from each other."
+  },
+  {
+   "id": "p_sa_brothers_movables",
+   "authority": "shulchan_arukh",
+   "case": "brothers_divided",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 227:37"
+   ],
+   "quote_he": "האחים והשותפים שחלקו המטלטלים הרי הם כלקוחות",
+   "note": "Same as the Rambam in Sales: brothers or partners who divided movables are buyers for overcharging."
   }
  ],
  "links": [
@@ -134,6 +206,99 @@
    "quote_he": "רב אמר: בטלה מחלוקת",
    "evidence": "llm_inferred",
    "note": "Heirs versus buyers is stated; reading it as yesh versus ein is ours."
+  },
+  {
+   "id": "l_p_rambam_brothers_yovel_rules_like_p_yochanan_brothers",
+   "type": "rules_like",
+   "from": "p_rambam_brothers_yovel",
+   "to": "p_yochanan_brothers",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Sabbatical Year and the Jubilee 11:20",
+    "Bava Kamma 69b:5"
+   ],
+   "quote_he": "האחין שחלקו כלקוחות הן ומחזירין זה לזה חלקו ביובל",
+   "evidence": "explicit",
+   "note": "The Rambam's words repeat R. Yochanan's statement (via R. Assi) almost word for word, including the Jubilee return."
+  },
+  {
+   "id": "l_p_rambam_brothers_neighbors_rules_like_p_shmuel_brothers",
+   "type": "rules_like",
+   "from": "p_rambam_brothers_neighbors",
+   "to": "p_shmuel_brothers",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Neighbors 2:12",
+    "Maggid Mishneh on Mishneh Torah, Neighbors 2:12:1"
+   ],
+   "quote_he": "פסק כשמואל דפ\"ק",
+   "evidence": "commentator",
+   "note": "Maggid Mishneh: he rules like Shmuel in the first chapter (of Bava Kamma)."
+  },
+  {
+   "id": "l_p_rambam_brothers_movables_rules_like_p_nachman_brothers",
+   "type": "rules_like",
+   "from": "p_rambam_brothers_movables",
+   "to": "p_nachman_brothers",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Sales 13:12",
+    "Maggid Mishneh on Mishneh Torah, Sales 13:12:1"
+   ],
+   "quote_he": "מימרא ר\"פ האיש מקדש בקדושין",
+   "evidence": "commentator",
+   "note": "Maggid Mishneh: the source is a statement at the start of HaIsh Mekadesh in Kiddushin, i.e. Rav Nachman's ruling there."
+  },
+  {
+   "id": "l_p_sa_brothers_neighbors_rules_like_p_shmuel_brothers",
+   "type": "rules_like",
+   "from": "p_sa_brothers_neighbors",
+   "to": "p_shmuel_brothers",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 173:3",
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 173:8"
+   ],
+   "quote_he": "וכ' ה\"ה פסק כשמואל",
+   "evidence": "commentator",
+   "note": "Be'er HaGolah, citing the Maggid Mishneh: rules like Shmuel."
+  },
+  {
+   "id": "l_p_sa_brothers_movables_rules_like_p_nachman_brothers",
+   "type": "rules_like",
+   "from": "p_sa_brothers_movables",
+   "to": "p_nachman_brothers",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 227:37",
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 227:73"
+   ],
+   "quote_he": "מימרא דרב נחמן פ\"ב דקידושין",
+   "evidence": "commentator",
+   "note": "Be'er HaGolah: source is Rav Nachman's statement in Kiddushin."
+  },
+  {
+   "id": "l_p_rambam_brothers_yovel_contradicts_p_rambam_whichever",
+   "type": "contradicts",
+   "from": "p_rambam_brothers_yovel",
+   "to": "p_rambam_whichever",
+   "raised_by": "maharshal",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:4:1",
+    "Mishneh Torah, Divorce 3:4"
+   ],
+   "quote_he": "שהרי פסק דהאחין שחלקו מחזירין זה לזה ביובל",
+   "evidence": "commentator",
+   "note": "Maharshal, quoted in Sha'ar HaMelekh: the Rambam applies 'no bereira' even to a lenient result (brothers return shares at the Jubilee), yet in the get case he treats bereira as a doubt.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:4:1"
+    ],
+    "evidence": "commentator",
+    "according_to": "shaar_hamelech",
+    "note": "Sha'ar HaMelekh: the rule that the claimant must bring proof does not apply here because the Jubilee is a mitzvah."
+   }
   }
  ]
 }

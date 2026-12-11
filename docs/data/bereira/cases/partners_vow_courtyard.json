@@ -120,6 +120,40 @@
    ],
    "quote_he": "לאו מטעם דיש ברירה אלא משום דויתור מותר במודר הנאה",
    "note": "Rabbeinu Tam, in Tosafot: Rav Huna rules like R. Eliezer ben Yaakov because waiving is permitted to one under a vow, not because of bereira; the halacha follows R. Oshaya, who rejects bereira in Torah law. Ri keeps the bereira reading and limits the ruling for R. Oshaya to its rabbinic half."
+  },
+  {
+   "id": "p_rambam_courtyard",
+   "authority": "rambam",
+   "case": "partners_vow_courtyard",
+   "stance": "yesh",
+   "conditions": "only where the courtyard is too small to divide; where it can be divided, both are forbidden until they divide",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Vows 7:4"
+   ],
+   "quote_he": "כל אחד ואחד נכנס לביתו והוא אומר בתוך שלי אני נכנס",
+   "note": "Uses R. Eliezer ben Yaakov's 'I enter my own share', which Ravina explains by bereira; calling it yesh is ours. The Ran explains the Rambam's permission after division by presumed terms of the partnership, not bereira."
+  },
+  {
+   "id": "p_sa_courtyard",
+   "authority": "shulchan_arukh",
+   "case": "partners_vow_courtyard",
+   "stance": "yesh",
+   "conditions": "only where the courtyard is too small to divide; where it can be divided, both are forbidden until they divide",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 226:1",
+    "Beit Yosef, Yoreh De'ah 226:1:1",
+    "Beit Yosef, Yoreh De'ah 226:3:1"
+   ],
+   "quote_he": "דראב\"י סבר יש ברירה והאי לדנפשיה עייל",
+   "note": "The Shulchan Arukh says only that where it cannot be divided the vow does not take hold. Beit Yosef explains R. Eliezer ben Yaakov by bereira (citing Bava Kamma) and says this ruling follows him."
   }
  ],
  "links": [
@@ -182,6 +216,58 @@
    "quote_he": "ומפרש ר\"ת דהא דפסקי' כרבי אליעזר בן יעקב",
    "evidence": "commentator",
    "note": "Rabbeinu Tam's reading of Rav Huna's ruling, against Ri's."
+  },
+  {
+   "id": "l_p_rambam_courtyard_rules_like_p_reby_courtyard_zeiri_yosef",
+   "type": "rules_like",
+   "from": "p_rambam_courtyard",
+   "to": "p_reby_courtyard_zeiri_yosef",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Mishneh Torah, Vows 7:4",
+    "Kessef Mishneh on Mishneh Torah, Vows 7:4:1"
+   ],
+   "quote_he": "א\"ר יוסף אמר זעירי מחלוקת שאין בה כדי חלוקה",
+   "evidence": "commentator",
+   "note": "Kesef Mishneh sources the ruling in Rav Yosef's report of Ze'eiri (divisible courtyard: all forbid) together with Rav Huna's ruling like R. Eliezer ben Yaakov."
+  },
+  {
+   "id": "l_p_sa_courtyard_rules_like_p_reby_courtyard_zeiri_yosef",
+   "type": "rules_like",
+   "from": "p_sa_courtyard",
+   "to": "p_reby_courtyard_zeiri_yosef",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 226:1",
+    "Beit Yosef, Yoreh De'ah 226:3:1"
+   ],
+   "quote_he": "היינו כראב\"י דאיפסיקא בגמרא הלכתא כוותיה",
+   "evidence": "commentator",
+   "note": "Beit Yosef: the permission for an indivisible courtyard follows R. Eliezer ben Yaakov; at 226:1:1 he gives the scope as 'the dispute is over an indivisible courtyard', which is Rav Yosef's report."
+  },
+  {
+   "id": "l_p_rambam_courtyard_contradicts_p_rambam_gentile",
+   "type": "contradicts",
+   "from": "p_rambam_courtyard",
+   "to": "p_rambam_gentile",
+   "raised_by": "ran",
+   "refs": [
+    "Ran on Nedarim 46b:3:2",
+    "Mishneh Torah, Vows 7:4",
+    "Mishneh Torah, Heave Offerings 1:21"
+   ],
+   "quote_he": "ונ\"ל בטעמו ז\"ל דאע\"ג דקיי\"ל דבדאורייתא אין",
+   "evidence": "commentator",
+   "note": "The Ran infers from Vows 7:4 that the Rambam permits each partner his share after division, which looks like bereira in a Torah-law vow, against the rule that Torah law has no bereira (which the Rambam states in Heave Offerings 1:21).",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ran on Nedarim 46b:3:2"
+    ],
+    "evidence": "commentator",
+    "according_to": "ran",
+    "note": "The Ran: it is self-evident that they entered the partnership on terms that neither could forbid the other's share after division, so no bereira is needed."
+   }
   }
  ]
 }

@@ -29,9 +29,11 @@ LINK_ENDS = {
     "follows_from": "positions", "opposes": "positions", "contradicts": "positions",
     "defeats_inference": "positions", "reverses_attribution": "positions",
     "alternative_reading": "positions", "depends_on": "positions",
-    "same_dispute_as": "cases",
+    "same_dispute_as": "cases", "rules_like": "positions",
 }
 SAME_AUTHORITY_AND_CASE = {"reverses_attribution", "alternative_reading"}
+RULES_LIKE_TIERS = {"explicit", "commentator"}
+CODES = {"rambam", "shulchan_arukh"}  # SCHEMA.md, "Codes": the only authorities a rules_like link starts from
 REQUIRED = {
     "authorities": {"id", "name", "he", "era"},
     "cases": {"id", "summary", "refs"},
@@ -43,7 +45,22 @@ REQUIRED = {
 }
 OPTIONAL_SECTIONS = {"external_propositions"}
 TRACTATE = f"({'|'.join(TRACTATES)})"
-REF = re.compile(rf"^({TRACTATE} \d+[ab]:\d+|Tosafot on {TRACTATE} \d+[ab]:\d+:\d+)$")
+MISHNEH_TORAH = r"Mishneh Torah, [A-Z][A-Za-z' ]+"
+SA_SECTION = "(Orach Chayim|Yoreh De'ah|Even HaEzer|Choshen Mishpat)"
+SHULCHAN_ARUKH = f"Shulchan Arukh, {SA_SECTION}"
+RAMBAM_COMMENTARIES = "(Maggid Mishneh|Kessef Mishneh|Lechem Mishneh|Mishneh LaMelech|Sha'ar HaMelekh)"
+SA_COMMENTARIES = "(Siftei Kohen|Turei Zahav|Me'irat Einayim|Beur HaGra|Be'ur HaGra|Ketzot HaChoshen|Be'er HaGolah)"
+LOC = r"\d+(:\d+){1,2}"
+REF = re.compile("^(" + "|".join([
+    rf"{TRACTATE} \d+[ab]:\d+",
+    rf"(Rashi|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
+    rf"{MISHNEH_TORAH} \d+:\d+",
+    rf"{RAMBAM_COMMENTARIES} on {MISHNEH_TORAH} \d+:\d+:\d+",
+    rf"{SHULCHAN_ARUKH} \d+:\d+",
+    rf"Beit Yosef, {SA_SECTION} \d+:\d+:\d+",
+    rf"{SA_COMMENTARIES} on {SHULCHAN_ARUKH} {LOC}",
+    rf"(Magen Avraham|Mishnah Berurah) \d+:\d+",
+]) + ")$")
 
 
 def preflight(m):
@@ -92,6 +109,17 @@ def attribution_errors(label, row, eras, field="according_to"):
     if reader is not None and reader not in eras and reader not in {"self", "stam"}:
         return [f"{label}: bad {field} {reader}"]
     return [] if tier_fits(evidence, reader, eras) else [f"{label}: evidence {evidence} does not fit {field} {reader}"]
+
+
+def rules_like_errors(label, l, eras):
+    """Only rules_like says whose reading the link is: the code's own words (explicit) or a named commentator."""
+    if l["type"] != "rules_like":
+        return [] if "according_to" not in l else [f"{label}: only rules_like has according_to"]
+    if "according_to" not in l:
+        return [f"{label}: rules_like needs according_to"]
+    if l["evidence"] not in RULES_LIKE_TIERS:
+        return [f"{label}: rules_like evidence must be one of {sorted(RULES_LIKE_TIERS)}"]
+    return attribution_errors(label, l, eras)
 
 
 def raised_by_errors(label, l, eras):
@@ -206,7 +234,15 @@ def endpoint_checks(link_type, a, b):
         (link_type != "opposes" or (a["case"] == b["case"] and a["authority"] != b["authority"]),
          "opposes needs one case, two authorities"),
         (link_type not in SAME_AUTHORITY_AND_CASE or same, f"{link_type} needs one authority and one case"),
+        (link_type != "rules_like" or (a["case"] == b["case"] and a["authority"] != b["authority"]),
+         "rules_like needs one case, two authorities"),
     ]
+
+
+def rules_like_from_code(link_type, a):
+    """A rules_like link records a code's ruling, so its `from` row must be a code's."""
+    return [(link_type != "rules_like" or a["authority"] in CODES,
+             f"rules_like must start at a code ({', '.join(sorted(CODES))}), not {a['authority']}")]
 
 
 def check_link(l, nodes, eras):
@@ -226,10 +262,11 @@ def check_link(l, nodes, eras):
     ]
     if ends_ok and kind == "positions" and l["to"] in nodes["positions"]:
         checks += endpoint_checks(l["type"], nodes["positions"][l["from"]], nodes["positions"][l["to"]])
+        checks += rules_like_from_code(l["type"], nodes["positions"][l["from"]])
     if "resolution" in l:
         errors += check_resolution(label, l["resolution"], eras)
     if l["evidence"] in TIERS:
-        errors += raised_by_errors(label, l, eras)
+        errors += raised_by_errors(label, l, eras) + rules_like_errors(label, l, eras)
     return errors + [f"{label}: {msg}" for ok, msg in checks if not ok]
 
 

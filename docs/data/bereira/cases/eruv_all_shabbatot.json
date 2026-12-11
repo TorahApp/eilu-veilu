@@ -134,6 +134,39 @@
    "note": "Raised as a 'perhaps' to avoid the swap, and set aside only inside Rav Yosef's argument, because he holds bereira is all or nothing (37b:14). It is not refuted for others: Beitzah 38a:3 adopts the same split for R. Oshaya.",
    "certainty": "possible",
    "branch": "Rav Yosef's swap (Eruvin 37b:12-14)"
+  },
+  {
+   "id": "p_rambam_shabbatot",
+   "authority": "rambam",
+   "case": "eruv_all_shabbatot",
+   "stance": "yesh",
+   "conditions": "rabbinic matters (eruv techumin)",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Eruvin 8:7"
+   ],
+   "quote_he": "דבר שהוא מדברי סופרים יש בו בררה",
+   "note": "In the same halakha as the five-people case and joined to it by 'וכן', after the stated reason: for any Shabbat he decides on, he may go, even if he decided after dark."
+  },
+  {
+   "id": "p_sa_shabbatot",
+   "authority": "shulchan_arukh",
+   "case": "eruv_all_shabbatot",
+   "stance": "yesh",
+   "conditions": "rabbinic matters (eruv techumin)",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 413:1",
+    "Beit Yosef, Orach Chayim 413:7:1"
+   ],
+   "quote_he": "וכיון דקיימא לן כמ\"ד בדרבנן יש ברירה נקטינן כמאן דשרי",
+   "note": "He may rely on it even if he made up his mind only the next day. Beit Yosef ties this to bereira in rabbinic law."
   }
  ],
  "links": [
@@ -246,6 +279,34 @@
     "according_to": "tosafot",
     "note": "Rav Yosef splits own choice from another's, like Rav Mesharshya: the eruv hangs on his own choice, the father's consent on another's. Rava, who does not split, concludes here that R. Shimon accepts bereira."
    }
+  },
+  {
+   "id": "l_p_rambam_shabbatot_rules_like_p_shimon_shab_rava",
+   "type": "rules_like",
+   "from": "p_rambam_shabbatot",
+   "to": "p_shimon_shab_rava",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Eruvin 8:7",
+    "Maggid Mishneh on Mishneh Torah, Eruvin 8:7:2"
+   ],
+   "quote_he": "וקי\"ל כמ\"ד אפילו רצה משחשכה עירובו עירוב ומטעם יש ברירה",
+   "evidence": "commentator",
+   "note": "Maggid Mishneh: the halacha follows whoever says the eruv is valid, on the ground of bereira. He does not say which version of the baraita; pointed at Rava's reading, which keeps the text as written."
+  },
+  {
+   "id": "l_p_sa_shabbatot_rules_like_p_shimon_shab_rava",
+   "type": "rules_like",
+   "from": "p_sa_shabbatot",
+   "to": "p_shimon_shab_rava",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 413:1",
+    "Beit Yosef, Orach Chayim 413:7:1"
+   ],
+   "quote_he": "נקטינן כמאן דשרי",
+   "evidence": "commentator",
+   "note": "Beit Yosef: we follow whoever permits. Like Maggid Mishneh, he does not name the Tanna; pointed at Rava's reading."
   }
  ]
 }
