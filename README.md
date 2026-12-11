@@ -13,8 +13,14 @@ to decide them. Nothing here is psak.
 ## How it works
 
 - Each principle (starting with *bereira*, retroactive clarification) gets a
-  map in `docs/data/<principle>/map.json`. It lists authorities, cases, positions
-  and the links between them.
+  map in `docs/data/<principle>/`: `principle.json` lists its cases in order
+  and holds its open questions, and each case has a file in `cases/` with its
+  positions and the links that start there. Authorities are shared by all
+  principles, in `docs/data/authorities.json`; `docs/data/principles.json`
+  lists the principles. `map.md` is a readable summary generated from them.
+- To add a principle: create `docs/data/<principle>/` with a `principle.json`
+  and one file per case in `cases/`, add any new authorities to
+  `authorities.json`, and add the principle to `principles.json`.
 - Every position and link cites the segments it comes from and quotes the
   Aramaic exactly. It also says whose reading it is (the authority himself,
   the anonymous Gemara, a named Amora or a commentator) and how strong the
@@ -44,8 +50,8 @@ The tools read the Bavli's Aramaic from the public
 
 ```bash
 python3 tools/extract_passages.py ברירה > docs/data/bereira/passages.json
-python3 tools/check_map.py docs/data/bereira/map.json
-python3 tools/render_md.py docs/data/bereira/map.json   # regenerate map.md's tables
+python3 tools/check_map.py docs/data/bereira
+python3 tools/render_md.py docs/data/bereira   # regenerate map.md's tables
 python3 tools/privacy_check.py
 ```
 

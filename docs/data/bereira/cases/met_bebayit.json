@@ -1,0 +1,90 @@
+{
+ "case": {
+  "id": "met_bebayit",
+  "summary": "A corpse in a house with many doorways: deciding later which doorway it will leave by keeps the others pure.",
+  "refs": [
+   "Beitzah 10a:14",
+   "Beitzah 10a:15",
+   "Beitzah 10a:16",
+   "Beitzah 10a:17",
+   "Beitzah 10a:18",
+   "Beitzah 37b:12",
+   "Beitzah 37b:13",
+   "Beitzah 37b:14"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_bh_met_plain",
+   "authority": "beit_hillel",
+   "case": "met_bebayit",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 10a:14",
+    "Beitzah 10a:16"
+   ],
+   "quote_he": "ובית הלל אומרים: אף משימות המת",
+   "note": "Read plainly, a decision after death works retroactively."
+  },
+  {
+   "id": "p_bh_met_rabba",
+   "authority": "beit_hillel",
+   "case": "met_bebayit",
+   "stance": "ein",
+   "according_to": "rabba",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Beitzah 10a:17"
+   ],
+   "quote_he": "מכאן ולהבא — אין, למפרע — לא",
+   "note": "Rabba (and R. Oshaya in the same words): the decision purifies only from now on."
+  },
+  {
+   "id": "p_bh_met_rava",
+   "authority": "beit_hillel",
+   "case": "met_bebayit",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Beitzah 10a:18"
+   ],
+   "quote_he": "רבא אמר: לעולם למפרע"
+  },
+  {
+   "id": "p_hoshaya_met",
+   "authority": "r_hoshaya",
+   "case": "met_bebayit",
+   "stance": "ein",
+   "conditions": "Torah law (tum'ah)",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 37b:14",
+    "Beitzah 10a:17"
+   ],
+   "quote_he": "מכאן ולהבא — אין, למפרע — לא",
+   "note": "R. Hoshaya says only 'purify the doorways from now on'; the Gemara draws the inference against retroactivity."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rabba_blocks_met",
+   "type": "defeats_inference",
+   "from": "p_bh_met_rabba",
+   "to": "p_bh_met_plain",
+   "refs": [
+    "Beitzah 10a:17"
+   ],
+   "quote_he": "לטהר את הפתחים מכאן ולהבא",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

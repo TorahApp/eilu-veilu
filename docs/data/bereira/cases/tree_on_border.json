@@ -1,0 +1,124 @@
+{
+ "case": {
+  "id": "tree_on_border",
+  "summary": "A tree growing partly in the Land of Israel and partly outside it: how is its fruit tithed?",
+  "refs": [
+   "Bava Batra 27b:3",
+   "Bava Batra 27b:4",
+   "Bava Batra 27b:5",
+   "Bava Batra 27b:7",
+   "Bava Batra 27b:8"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rebbi_tree",
+   "authority": "rebbi",
+   "case": "tree_on_border",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 27b:3",
+    "Bava Batra 27b:5"
+   ],
+   "quote_he": "טבל וחולין מעורבין זה בזה, דברי רבי",
+   "note": "Same unnamed 'one says, one says' framing as Gittin 47b; dropped at 27b:7."
+  },
+  {
+   "id": "p_rashbag_tree",
+   "authority": "rashbag",
+   "case": "tree_on_border",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 27b:4",
+    "Bava Batra 27b:5"
+   ],
+   "quote_he": "הגדל בחיוב – חייב, הגדל בפטור – פטור",
+   "note": "Dividing the fruit by where it grows fits yesh; the name-to-side mapping is ours."
+  },
+  {
+   "id": "p_rebbi_tree_roots",
+   "authority": "rebbi",
+   "case": "tree_on_border",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 27b:7",
+    "Bava Batra 27b:8"
+   ],
+   "quote_he": "מאי טעמיה דרבי? דהדרי ערבי",
+   "note": "Where rock divides the roots, Rebbi's reason is that the roots mix again; the dispute becomes whether the air mixes them."
+  },
+  {
+   "id": "p_rashbag_tree_roots",
+   "authority": "rashbag",
+   "case": "tree_on_border",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 27b:8"
+   ],
+   "quote_he": "האי לחודיה קאי והאי לחודיה קאי",
+   "note": "The other side of 27b:8, unnamed; assigned to Rabban Shimon ben Gamliel by us."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rebbi_rashbag_tree",
+   "type": "opposes",
+   "from": "p_rebbi_tree",
+   "to": "p_rashbag_tree",
+   "refs": [
+    "Bava Batra 27b:5"
+   ],
+   "quote_he": "דמר סבר: יש ברירה, ומר סבר: אין ברירה",
+   "evidence": "stam_attributes",
+   "status": "hava_amina",
+   "note": "That they split on bereira is the Gemara's initial reading, dropped at 27b:7; which side is whose is ours."
+  },
+  {
+   "id": "l_tree_roots_blocks",
+   "type": "defeats_inference",
+   "from": "p_rebbi_tree_roots",
+   "to": "p_rebbi_tree",
+   "refs": [
+    "Bava Batra 27b:7"
+   ],
+   "quote_he": "הכא במאי עסקינן – דמפסיק צונמא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_tree_roots_blocks_rashbag",
+   "type": "defeats_inference",
+   "from": "p_rashbag_tree_roots",
+   "to": "p_rashbag_tree",
+   "refs": [
+    "Bava Batra 27b:7"
+   ],
+   "quote_he": "הכא במאי עסקינן – דמפסיק צונמא",
+   "evidence": "llm_inferred",
+   "note": "The recasting is the Gemara's; both endpoints are assigned to Rabban Shimon ben Gamliel by us."
+  },
+  {
+   "id": "l_tree_air",
+   "type": "opposes",
+   "from": "p_rebbi_tree_roots",
+   "to": "p_rashbag_tree_roots",
+   "refs": [
+    "Bava Batra 27b:8"
+   ],
+   "quote_he": "מר סבר: אוירא מבלבל",
+   "evidence": "stam_attributes",
+   "note": "The opposition is the Gemara's; assigning the unnamed side to Rabban Shimon ben Gamliel is ours."
+  }
+ ]
+}

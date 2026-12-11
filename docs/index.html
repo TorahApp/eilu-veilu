@@ -83,6 +83,7 @@ svg.links path { fill: none; stroke-width: 1.6; opacity: .85; }
 .stance { color: #fff; border: 0; background: var(--c); }
 .linkbtn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline; }
 .refs a { margin-right: 8px; white-space: nowrap; }
+.refs a.daf { margin-left: -5px; font-size: 0.8em; color: #888; }
 .empty { color: var(--muted); }
 .list { padding: 8px 16px 16px; }
 .list section { border-bottom: 1px solid var(--line); padding: 12px 0; }
@@ -125,7 +126,6 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
   Data and source: <a href="https://github.com/TorahApp/eilu-veilu">github.com/TorahApp/eilu-veilu</a>.
 </footer>
 <script>
-const MAPS = ["bereira"];
 const STANCE = {
   yesh: ["var(--yesh)", "Yesh: holds it"], ein: ["var(--ein)", "Ein: rejects it"],
   split: ["var(--split)", "Split: depends on the domain"], safek: ["var(--safek)", "In doubt"],
@@ -170,8 +170,10 @@ function generationLabel(a) {
   if (kind === "amora") return `${place === "ey" ? "Eretz Yisrael" : "Bavel"} Amora, gen. ${n}`;
   return g;
 }
-const textUrl = ref => { const i = ref.lastIndexOf(" "); return `https://torahlm.org/web/book/${encodeURIComponent(ref.slice(0, i))}/r/${encodeURIComponent(ref.slice(i + 1))}`; };
-const refLinks = refs => `<span class="refs">${(refs || []).map(r => `<a href="${esc(textUrl(r))}" target="_blank" rel="noopener">${esc(r)}</a>`).join("")}</span>`;
+const splitRef = ref => { const i = ref.lastIndexOf(" "); return [ref.slice(0, i), ref.slice(i + 1)]; };
+const textUrl = ref => { const [book, loc] = splitRef(ref); return `https://torahlm.org/web/book/${encodeURIComponent(book)}/r/${encodeURI(loc)}`; };
+const dafUrl = ref => { const [book, loc] = splitRef(ref); const amud = loc.split(":")[0]; return `https://torahlm.org/daf/${encodeURIComponent(book.toLowerCase().replaceAll(" ", "_"))}/${encodeURIComponent(amud)}`; };
+const refLinks = refs => `<span class="refs">${(refs || []).map(r => `<a href="${esc(textUrl(r))}" target="_blank" rel="noopener">${esc(r)}</a> <a class="daf" href="${esc(dafUrl(r))}" target="_blank" rel="noopener" title="Open the page in the daf viewer">daf</a>`).join("")}</span>`;
 const tractate = c => c.refs[0].replace(/ \S+$/, "");
 const caseLabel = c => c.refs[0].replace(/:\d+$/, "");
 const authorityName = id => id === "self" ? "his own words" : id === "stam" ? "the anonymous Gemara" : (byId[id]?.name || id);
@@ -353,9 +355,31 @@ function render() {
   if (state.sel) select(state.sel.kind, state.sel.id);
 }
 
+const getJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: HTTP ${r.status}`); return r.json(); });
+const getAll = urls => Promise.all(urls.map(getJson));
+const showLoadError = e => { $("#lede").textContent = `Could not load the map (${e.message}).`; };
+
+// Reassemble the split files into one map, as tools/mapdata.py load_principle does.
+function assemble(principle, caseDocs, registry) {
+  const { id, he, en, stances } = principle;
+  const m = {
+    principle: { id, he, en, stances },
+    cases: caseDocs.map(d => d.case),
+    positions: caseDocs.flatMap(d => d.positions),
+    links: caseDocs.flatMap(d => d.links).concat(principle.links || []),
+    open_questions: principle.open_questions || [], excluded_hits: principle.excluded_hits || [],
+    external_propositions: principle.external_propositions || [],
+  };
+  const used = new Set([...m.positions, ...m.external_propositions].map(r => r.authority)
+    .concat(m.positions.map(p => p.according_to), m.links.map(l => l.resolution?.according_to)));
+  m.authorities = Object.entries(registry).filter(([id]) => used.has(id)).map(([id, a]) => ({ id, ...a }));
+  return m;
+}
+
 async function load(name) {
-  const [map, sages] = await Promise.all([`data/${name}/map.json`, "data/sages.json"].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: HTTP ${r.status}`); return r.json(); })));
-  M = map; SAGES = sages.sages; state.sel = null;
+  const [registry, sages, principle] = await getAll(["data/authorities.json", "data/sages.json", `data/${name}/principle.json`]);
+  const caseDocs = await getAll(principle.cases.map(c => `data/${name}/cases/${encodeURIComponent(c)}.json`));
+  M = assemble(principle, caseDocs, registry); SAGES = sages.sages; state.sel = null;
   $("#detail").innerHTML = `<p class="empty">Pick a dot to see who holds what, whose reading it is, and the source.</p>`;
   byId = Object.fromEntries([...M.authorities, ...M.cases, ...M.positions, ...(M.external_propositions || [])].map(x => [x.id, x]));
   $("#title-he").textContent = M.principle.he;
@@ -379,10 +403,14 @@ document.addEventListener("click", e => {
 ["#final-only", "#hide-ai", "#all-links"].forEach(s => $(s).addEventListener("change", render));
 addEventListener("resize", () => state.tab === "grid" && drawLinks());
 document.addEventListener("scroll", e => e.target.classList?.contains("scroller") && drawLinks(), true);
-$("#principle").innerHTML = MAPS.map(m => `<option value="${m}">${m}</option>`).join("");
-$("#principle").addEventListener("change", e => load(e.target.value).catch(err => { $("#lede").textContent = `Could not load the map (${err.message}).`; }));
+async function init() {
+  const principles = await getJson("data/principles.json");
+  $("#principle").innerHTML = principles.map(p => `<option value="${esc(p.id)}">${esc(p.id)}</option>`).join("");
+  await load(principles[0].id);
+}
+$("#principle").addEventListener("change", e => load(e.target.value).catch(showLoadError));
 renderLegend();
-load(MAPS[0]).catch(e => { $("#lede").textContent = `Could not load the map (${e.message}).`; });
+init().catch(showLoadError);
 </script>
 </body>
 </html>

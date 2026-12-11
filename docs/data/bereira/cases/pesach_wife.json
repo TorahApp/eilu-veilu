@@ -1,0 +1,52 @@
+{
+ "case": {
+  "id": "pesach_wife",
+  "summary": "A wife spending the first festival at her father's, when both husband and father slaughtered for her: she eats where she wishes.",
+  "refs": [
+   "Pesachim 87a:1",
+   "Pesachim 87a:3"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_pesach_wife_inference",
+   "authority": "mishna_pesachim",
+   "case": "pesach_wife",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 87a:3"
+   ],
+   "quote_he": "שמעת מינה יש ברירה"
+  },
+  {
+   "id": "p_pesach_wife_stam",
+   "authority": "mishna_pesachim",
+   "case": "pesach_wife",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 87a:3"
+   ],
+   "quote_he": "מאי רוצה — בשעת שחיטה",
+   "note": "She chooses at the time of slaughter, so nothing is clarified after the fact."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wife_blocked",
+   "type": "defeats_inference",
+   "from": "p_pesach_wife_stam",
+   "to": "p_pesach_wife_inference",
+   "refs": [
+    "Pesachim 87a:3"
+   ],
+   "quote_he": "מאי רוצה — בשעת שחיטה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

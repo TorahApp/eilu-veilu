@@ -1,19 +1,23 @@
-"""Validate docs/data/<principle>/map.json against SCHEMA.md.
+"""Validate a principle's map files in docs/data/<principle>/ against SCHEMA.md.
 
-Usage: python3 tools/check_map.py docs/data/bereira/map.json
+Usage: python3 tools/check_map.py docs/data/bereira
 Prints every problem and exits 1 if there are any.
 
-It checks shape, ids, that every ref exists, that each quote occurs in its
+It first checks the file layout: every case listed in principle.json has its
+file and vice versa, file names match case ids, each position and link sits in
+its case's file, and every authority in authorities.json is used by some
+principle. On the reassembled map it then checks shape, ids, that every ref exists, that each quote occurs in its
 refs, and that a row's evidence tier fits whose reading it is. It cannot check
 that a quote supports the claim, that a link's direction is right, or that the
 map is complete.
 """
-import json
 import re
 import sys
 from collections import Counter
 from pathlib import Path
 
+from mapdata import (AUTHORITIES, authority_rows, DATA, PRINCIPLES, case_files, case_path, load_principle, principle_dirs,
+                     read_json, used_authority_ids)
 from text import TRACTATES, segment_hebrew
 
 STATUSES = {"maskana", "hava_amina", "rejected", "reversed", "deflected", "contested", "teiku"}
@@ -161,20 +165,81 @@ def check_ids(m):
 
 
 def check_authorities(m):
-    path = Path(__file__).resolve().parent.parent / "docs" / "data" / "sages.json"
-    known = json.loads(path.read_text())["sages"] if path.exists() else {}
+    path = DATA / "sages.json"
+    known = read_json(path)["sages"] if path.exists() else {}
     return [f"authority {a['id']}: bad era {a['era']}" for a in m["authorities"] if a["era"] not in ERAS] + \
            [f"authority {a['id']}: sage {a['sage']} not in sages.json (run tools/build_sages.py)"
             for a in m["authorities"] if a.get("sage") and a["sage"] not in known]
 
 
 def check_unused(m):
-    rows = m["positions"] + m.get("external_propositions", [])
-    used = {p["authority"] for p in rows} | {p["according_to"] for p in m["positions"]} | \
-        {l["resolution"].get("according_to") for l in m["links"] if "resolution" in l}
     case_used = {p["case"] for p in m["positions"]} | {e for l in m["links"] for e in (l["from"], l["to"])}
-    return [f"unused authority {a['id']}" for a in m["authorities"] if a["id"] not in used] + \
-           [f"unused case {c['id']}" for c in m["cases"] if c["id"] not in case_used]
+    return [f"unused case {c['id']}" for c in m["cases"] if c["id"] not in case_used]
+
+
+def check_registry():
+    """Every authority in authorities.json is valid and used by at least one principle."""
+    registry = read_json(AUTHORITIES)
+    used = set().union(*(used_authority_ids(load_principle(d)) for d in principle_dirs()))
+    return [f"authorities.json: {i} is used by no principle" for i in registry if i not in used] + \
+           [f"authorities.json: {i} has a different embedded id {a['id']}" for i, a in registry.items()
+            if a.get("id", i) != i] + \
+           check_authorities({"authorities": authority_rows(registry)})
+
+
+def check_principles_list(principle_dir, principle):
+    """principles.json lists each principle once, matching its directory and principle.json."""
+    entries = read_json(PRINCIPLES)
+    errors = [f"principles.json: {i} listed twice" for i, n in Counter(e["id"] for e in entries).items() if n > 1]
+    if Path(principle_dir).resolve().name != principle["id"]:
+        errors.append(f"principle.json: id {principle['id']} does not match its directory {Path(principle_dir).name}")
+    entry = next((e for e in entries if e["id"] == principle["id"]), None)
+    if entry is None:
+        return errors + [f"principles.json: {principle['id']} is not listed"]
+    return errors + [f"principles.json: {principle['id']} {k} differs from principle.json"
+                     for k in ("he", "en") if entry.get(k) != principle.get(k)]
+
+
+def check_case_files(principle_dir, listed):
+    """principle.json `cases` and the files in cases/ name the same cases, once each."""
+    on_disk = {p.stem for p in case_files(principle_dir)}
+    return [f"principle.json: case {c} listed twice" for c, n in Counter(listed).items() if n > 1] + \
+           [f"principle.json: case {c} has no file {case_path(principle_dir, c).name}" for c in listed if c not in on_disk] + \
+           [f"cases/{c}.json: not listed in principle.json cases" for c in sorted(on_disk - set(listed))]
+
+
+def misfiled_links(label, links, home, owner):
+    """Links whose `from` endpoint does not belong to `home` (a case id, or None for the principle file)."""
+    return [f"{label}: link {l['id']} starts at unknown {l['from']}" if l["from"] not in owner else
+            f"{label}: link {l['id']} belongs in the file of its from endpoint {l['from']}"
+            for l in links if l["from"] not in owner or owner[l["from"]] != home]
+
+
+def check_case_doc(path, doc, owner):
+    label = f"cases/{path.name}"
+    if doc["case"]["id"] != path.stem:
+        return [f"{label}: holds case {doc['case']['id']}, not {path.stem}"]
+    stray = [f"{label}: position {p['id']} is about case {p['case']}" for p in doc["positions"] if p["case"] != path.stem]
+    return stray + misfiled_links(label, doc["links"], path.stem, owner)
+
+
+def endpoint_owners(principle, docs):
+    """Which file each possible link `from` lives in: a case id, or None for the principle file."""
+    owner = {x["id"]: None for x in principle.get("external_propositions", [])}
+    for d in docs:
+        owner |= {d["case"]["id"]: d["case"]["id"]} | {p["id"]: p["case"] for p in d["positions"]}
+    return owner
+
+
+def check_layout(principle_dir):
+    """Problems with how the map is split into files. load_principle assumes there are none."""
+    principle = read_json(Path(principle_dir) / "principle.json")
+    errors = check_principles_list(principle_dir, principle)
+    errors += check_case_files(principle_dir, principle.get("cases", []))
+    docs = {p: read_json(p) for p in case_files(principle_dir)}
+    owner = endpoint_owners(principle, docs.values())
+    errors += [e for p, d in docs.items() for e in check_case_doc(p, d, owner)]
+    return errors + misfiled_links("principle.json", principle.get("links", []), None, owner)
 
 
 def check_map(m):
@@ -198,8 +263,12 @@ def check_map(m):
 
 
 if __name__ == "__main__":
-    m = json.loads(Path(sys.argv[1]).read_text())
-    errors = check_map(m)
+    errors = check_layout(sys.argv[1])
+    if errors:
+        print("\n".join(errors))
+        sys.exit(1)
+    m = load_principle(sys.argv[1])
+    errors = check_registry() + check_map(m)
     print("\n".join(errors) or "OK")
     print({k: len(m.get(k, [])) for k in ("authorities", "cases", "positions", "links", "external_propositions")})
     sys.exit(1 if errors else 0)

@@ -1,0 +1,54 @@
+{
+ "case": {
+  "id": "shituf_techumin",
+  "summary": "A shituf barrel set out 'for all my townsmen': only those who accepted before dark may use it.",
+  "refs": [
+   "Eruvin 82a:10",
+   "Eruvin 82a:13",
+   "Eruvin 82a:14"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_shituf_inference",
+   "authority": "mishna_shituf",
+   "case": "shituf_techumin",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 82a:13"
+   ],
+   "quote_he": "שמעת מינה אין ברירה",
+   "note": "Inference from 'only one who accepted before dark'; pushed off at once."
+  },
+  {
+   "id": "p_shituf_ashi",
+   "authority": "mishna_shituf",
+   "case": "shituf_techumin",
+   "stance": "not_this_principle",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 82a:14"
+   ],
+   "quote_he": "״הודיעוהו״ ו״לא הודיעוהו״ קתני",
+   "note": "Rav Ashi: the Mishna is about whether he was told before dark, not about bereira."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ashi_blocks_shituf",
+   "type": "defeats_inference",
+   "from": "p_shituf_ashi",
+   "to": "p_shituf_inference",
+   "refs": [
+    "Eruvin 82a:14"
+   ],
+   "quote_he": "״הודיעוהו״ ו״לא הודיעוהו״ קתני",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

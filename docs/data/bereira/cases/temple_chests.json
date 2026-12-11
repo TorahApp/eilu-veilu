@@ -1,0 +1,42 @@
+{
+ "case": {
+  "id": "temple_chests",
+  "summary": "The thirteen Temple collection chests: R. Yehuda holds the bird-offering money was all for olot, lest it fund a chatat whose owner died.",
+  "refs": [
+   "Yoma 55b:2",
+   "Yoma 55b:3",
+   "Yoma 55b:4",
+   "Yoma 55b:5",
+   "Yoma 56b:8"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_chests",
+   "authority": "r_yehuda",
+   "case": "temple_chests",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 55b:5"
+   ],
+   "quote_he": "רבי יהודה לית ליה ברירה",
+   "note": "Why not set aside a few coins for the doubtful chatat and free the rest? Because R. Yehuda rejects bereira."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_chests_from_ayo",
+   "type": "follows_from",
+   "from": "p_yehuda_chests",
+   "to": "p_yehuda_ayo_stam",
+   "refs": [
+    "Yoma 56b:3"
+   ],
+   "quote_he": "אלא, מדתני איו",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

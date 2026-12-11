@@ -1,0 +1,103 @@
+{
+ "case": {
+  "id": "water_drawn_for_other",
+  "summary": "Water drawn from a public well and handed to someone else on Yom Tov: whose techum does it follow?",
+  "refs": [
+   "Beitzah 39a:14",
+   "Beitzah 39a:15",
+   "Beitzah 39b:5",
+   "Beitzah 39b:10"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_nachman_water_yesh",
+   "authority": "rav_nachman",
+   "case": "water_drawn_for_other",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 39a:14",
+    "Beitzah 39a:15",
+    "Beitzah 39b:5"
+   ],
+   "quote_he": "וסבר רב נחמן יש ברירה",
+   "note": "If the well belongs to all as partners, water follows the recipient only through bereira."
+  },
+  {
+   "id": "p_nachman_water",
+   "authority": "rav_nachman",
+   "case": "water_drawn_for_other",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 39b:10"
+   ],
+   "quote_he": "במגביה מציאה לחבירו קא מיפלגי",
+   "note": "Final answer: the well is ownerless for both; the dispute is whether one can pick up a find for another."
+  },
+  {
+   "id": "p_sheshet_water",
+   "authority": "rav_sheshet",
+   "case": "water_drawn_for_other",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 39a:14",
+    "Beitzah 39b:10"
+   ],
+   "quote_he": "רב ששת אמר: כרגלי הממלא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_nachman_water_vs_tithe",
+   "type": "contradicts",
+   "from": "p_nachman_water_yesh",
+   "to": "p_nachman_kalbon",
+   "refs": [
+    "Beitzah 39b:5",
+    "Beitzah 39b:9"
+   ],
+   "quote_he": "וסבר רב נחמן יש ברירה? והתנן",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Beitzah 39b:10"
+    ],
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The water dispute is recast as one about acquiring a find for another."
+   }
+  },
+  {
+   "id": "l_water_recast",
+   "type": "defeats_inference",
+   "from": "p_nachman_water",
+   "to": "p_nachman_water_yesh",
+   "refs": [
+    "Beitzah 39b:10"
+   ],
+   "quote_he": "אלא דכולי עלמא בירא דהפקרא היא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_nachman_sheshet_water",
+   "type": "opposes",
+   "from": "p_nachman_water",
+   "to": "p_sheshet_water",
+   "refs": [
+    "Beitzah 39b:10"
+   ],
+   "quote_he": "מר סבר: קנה, ומר סבר: לא קנה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

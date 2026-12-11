@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "pesach_sons_first",
+  "summary": "'I slaughter the Pesach for whichever of my sons reaches Jerusalem first.'",
+  "refs": [
+   "Pesachim 89a:15",
+   "Pesachim 89a:16",
+   "Pesachim 89a:17",
+   "Pesachim 89a:18",
+   "Gittin 25a:8",
+   "Gittin 25a:9",
+   "Gittin 25a:10"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_pesach_sons_inference",
+   "authority": "mishna_pesachim",
+   "case": "pesach_sons_first",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 89a:16",
+    "Gittin 25a:8"
+   ],
+   "quote_he": "שמע מינה יש ברירה",
+   "note": "In Gittin, Rav Hoshaya raises the same Mishna against Rav Yehuda."
+  },
+  {
+   "id": "p_pesach_sons_yochanan",
+   "authority": "mishna_pesachim",
+   "case": "pesach_sons_first",
+   "stance": "not_this_principle",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 89a:17",
+    "Gittin 25a:9"
+   ],
+   "quote_he": "כדי לזרזן במצות",
+   "note": "R. Yochanan: all the sons were registered beforehand; the race only spurs them on. Supported from the Mishna's wording (89a:18)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sons_blocked",
+   "type": "defeats_inference",
+   "from": "p_pesach_sons_yochanan",
+   "to": "p_pesach_sons_inference",
+   "refs": [
+    "Pesachim 89a:17",
+    "Gittin 25a:9"
+   ],
+   "quote_he": "כדי לזרזן במצות",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

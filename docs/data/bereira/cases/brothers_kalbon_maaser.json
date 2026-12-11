@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "brothers_kalbon_maaser",
+  "summary": "Brother-partners and animal tithe: after they split the flock, is each share treated as his from the start?",
+  "refs": [
+   "Beitzah 39b:5",
+   "Beitzah 39b:6",
+   "Beitzah 39b:7",
+   "Beitzah 39b:8",
+   "Beitzah 39b:9",
+   "Bekhorot 56b:16",
+   "Bekhorot 56b:19",
+   "Bekhorot 56b:21"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_tithe",
+   "authority": "r_yochanan",
+   "case": "brothers_kalbon_maaser",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bekhorot 56b:21",
+    "Bekhorot 57a:1",
+    "Bekhorot 57a:4"
+   ],
+   "quote_he": "אפילו חלקו תשעה כנגד תשעה",
+   "note": "Even an even split is not 'his share from the start'. The Gemara frames the dispute as bereira at 57a:4."
+  },
+  {
+   "id": "p_anan_kalbon",
+   "authority": "rav_anan",
+   "case": "brothers_kalbon_maaser",
+   "stance": "split",
+   "conditions": "only when like was divided against like (kids for kids, lambs for lambs)",
+   "conditions_evidence": "explicit",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 39b:7",
+    "Beitzah 39b:8",
+    "Bekhorot 56b:16",
+    "Bekhorot 56b:17"
+   ],
+   "quote_he": "זהו חלקו המגיעו משעה ראשונה לכך",
+   "note": "The Gemara treats this 'his share from the start' formula as bereira (Beitzah 39b:5)."
+  },
+  {
+   "id": "p_nachman_kalbon",
+   "authority": "rav_nachman",
+   "case": "brothers_kalbon_maaser",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 39b:5",
+    "Beitzah 39b:9",
+    "Bekhorot 56b:18"
+   ],
+   "quote_he": "אין אומר: זה חלקו המגיעו משעה ראשונה לכך"
+  },
+  {
+   "id": "p_elazar_tithe",
+   "authority": "r_elazar",
+   "case": "brothers_kalbon_maaser",
+   "stance": "split",
+   "conditions": "only when the shares were equal (nine against nine, ten against ten)",
+   "conditions_evidence": "explicit",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bekhorot 56b:19",
+    "Bekhorot 56b:20"
+   ],
+   "quote_he": "אומר זה חלקו המגיעו משעה ראשונה לכך",
+   "note": "Same formula as Rav Anan, framed by the Gemara as bereira at 57a:4."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_tithe_from_brothers",
+   "type": "follows_from",
+   "from": "p_yochanan_tithe",
+   "to": "p_yochanan_brothers",
+   "refs": [
+    "Bekhorot 57a:1"
+   ],
+   "quote_he": "ואזדא רבי יוחנן לטעמיה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_elazar_yochanan_tithe",
+   "type": "opposes",
+   "from": "p_elazar_tithe",
+   "to": "p_yochanan_tithe",
+   "refs": [
+    "Bekhorot 56b:19",
+    "Bekhorot 56b:21"
+   ],
+   "quote_he": "ורבי יוחנן אמר: אפילו חלקו תשעה כנגד תשעה",
+   "evidence": "stam_attributes",
+   "note": "The legal rulings disagree in so many words; that they disagree about bereira is the Gemara's framing."
+  },
+  {
+   "id": "l_anan_nachman_tithe",
+   "type": "opposes",
+   "from": "p_anan_kalbon",
+   "to": "p_nachman_kalbon",
+   "refs": [
+    "Beitzah 39b:9"
+   ],
+   "quote_he": "ורב נחמן אמר: אפילו חלקו גדים כנגד גדים",
+   "evidence": "stam_attributes",
+   "note": "The legal rulings disagree in so many words; that they disagree about bereira is the Gemara's framing (39b:5)."
+  }
+ ]
+}
