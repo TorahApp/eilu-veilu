@@ -84,6 +84,7 @@ def link_line(l, nodes, names):
     text = f"- {endpoint(l['from'], nodes, names)} -> {endpoint(l['to'], nodes, names)}. {refs(l['refs'])}."
     text += f" [{scope(l)}]" if scope(l) else ""
     text += " *(our reading)*" if l["evidence"] == "llm_inferred" else ""
+    text += f" Raised by {reader(l.get('raised_by', 'stam'), names)}." if l["type"] == "contradicts" else ""
     text += f" {l['note']}" if l.get("note") else ""
     return text + (resolution_text(l["resolution"], names) if "resolution" in l else "")
 

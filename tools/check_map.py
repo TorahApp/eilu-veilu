@@ -42,7 +42,8 @@ REQUIRED = {
     "external_propositions": {"id", "principle", "claim", "authority", "refs", "quote_he"},
 }
 OPTIONAL_SECTIONS = {"external_propositions"}
-REF = re.compile(rf"^({'|'.join(TRACTATES)}) \d+[ab]:\d+$")
+TRACTATE = f"({'|'.join(TRACTATES)})"
+REF = re.compile(rf"^({TRACTATE} \d+[ab]:\d+|Tosafot on {TRACTATE} \d+[ab]:\d+:\d+)$")
 
 
 def preflight(m):
@@ -83,13 +84,23 @@ def tier_fits(evidence, according_to, eras):
     }[evidence]
 
 
-def attribution_errors(label, row, eras):
-    reader, evidence = row.get("according_to"), row["evidence"]
+def attribution_errors(label, row, eras, field="according_to"):
+    """Is `field` (whose reading the row is) a known reader, and does the row's evidence tier fit it?"""
+    reader, evidence = row.get(field), row["evidence"]
     if evidence not in TIERS:
         return [f"{label}: bad evidence {evidence}"]
     if reader is not None and reader not in eras and reader not in {"self", "stam"}:
-        return [f"{label}: bad according_to {reader}"]
-    return [] if tier_fits(evidence, reader, eras) else [f"{label}: evidence {evidence} does not fit according_to {reader}"]
+        return [f"{label}: bad {field} {reader}"]
+    return [] if tier_fits(evidence, reader, eras) else [f"{label}: evidence {evidence} does not fit {field} {reader}"]
+
+
+def raised_by_errors(label, l, eras):
+    """Only a contradicts link says who raised it; unset means the Gemara (`stam`)."""
+    if l["type"] != "contradicts":
+        return [] if "raised_by" not in l else [f"{label}: only contradicts has raised_by"]
+    if not isinstance(l.get("raised_by", "stam"), str):
+        return [f"{label}: raised_by must be an authority id, self or stam, not {l['raised_by']!r}"]
+    return attribution_errors(label, l | {"raised_by": l.get("raised_by", "stam")}, eras, field="raised_by")
 
 
 def check_position(p, m, eras, cases):
@@ -147,6 +158,8 @@ def check_link(l, nodes, eras):
         checks += endpoint_checks(l["type"], nodes["positions"][l["from"]], nodes["positions"][l["to"]])
     if "resolution" in l:
         errors += check_resolution(label, l["resolution"], eras)
+    if l["evidence"] in TIERS:
+        errors += raised_by_errors(label, l, eras)
     return errors + [f"{label}: {msg}" for ok, msg in checks if not ok]
 
 

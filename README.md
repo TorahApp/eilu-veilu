@@ -48,9 +48,13 @@ disputes. To try it locally: `python3 -m http.server -d docs`.
 raises: one authority holding opposite stances in two cases, or a position that
 follows from a premise the same reader rejects elsewhere. Each candidate is
 labelled unanswered, explained, answered or known false positive, and written to
-`docs/data/<principle>/tensions.md`. The Gemara's own `contradicts` links are
-used only as an answer key, to measure recall; the rules never read them. A
-candidate is a question to check against the text, not a finding.
+`docs/data/<principle>/tensions.md`. The `contradicts` links are used only as an
+answer key, to measure recall; the rules never read them. Each link says who
+raised the kashya (`raised_by`), and recall is reported separately for the
+Gemara's own kashyot and for those Tosafot raise. Where a Tosafot kashya needs a
+row that Tosafot themselves report, the report marks it, since the engine could
+see that row. A candidate is a question to check against the text, not a
+finding.
 
 ## Running the tools
 

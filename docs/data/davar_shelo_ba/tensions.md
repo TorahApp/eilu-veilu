@@ -10,13 +10,13 @@ These are machine-generated candidates, not findings. `tools/find_tensions.py` l
 - **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a split reading limits one side, or both rows carry different conditions (the engine only sees that the condition texts differ; it does not check that they exclude each other).
 - **Answered**: one side is rejected, reversed, hava_amina or deflected, or is blocked by a defeats_inference from the same reading, the anonymous Gemara, or a settled conclusion.
 - Rules: `same_authority` (one authority, two cases), `inherited` (through a follower), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
-- The `contradicts` links are the Gemara's own contradictions. The engine never reads them; they are the answer key for the recall table.
+- The `contradicts` links are the known contradictions: the Gemara's own, and those a commentator such as Tosafot raises (`raised_by`). The engine never reads them; they are the answer key for the recall tables, one per raiser.
 
 ## Recall on the Gemara's own contradictions
 
-The engine ignores the `contradicts` links and rediscovers 1 of 1 (100%) of them.
+The engine ignores the `contradicts` links and rediscovers 1 of 1 (100%) of the contradictions the Gemara raises.
 
-| Known contradiction | Rows | Gemara's outcome | Found | How the engine reads it |
+| Known contradiction | Rows | Outcome | Found | How the engine reads it |
 |---|---|---|---|---|
 | `l_shmuel_surplus_konam` | `p_shmuel_surplus` / `p_shmuel_konam` | answered | yes | answered: `p_shmuel_konam` is hava_amina |
 
@@ -76,15 +76,15 @@ None.
 
 Stances are not compared across principles. These are pointers for a reader.
 
-- R. Meir has positions in `bereira` (yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh).
+- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh).
 - R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle).
 - Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
-- Shmuel has positions in `bereira` (ein), `davar_shelo_ba` (ein, split, yesh).
+- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh).
 - Rav Nachman has positions in `bereira` (ein, not_this_principle, yesh), `davar_shelo_ba` (ein, split).
 - Rav Sheshet has positions in `bereira` (not_this_principle), `davar_shelo_ba` (yesh).
 - Rebbi has positions in `bereira` (ein, not_this_principle), `davar_shelo_ba` (yesh).
 - R. Eliezer ben Yaakov has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
-- Rav Huna has positions in `bereira` (yesh), `davar_shelo_ba` (ein, yesh).
+- Rav Huna has positions in `bereira` (not_this_principle, yesh), `davar_shelo_ba` (ein, yesh).
 - depends_on `x_meir_devarav` (R. Meir on `ein_adam_motzi_devarav_levatala`): not mapped yet, so not checked.
 - depends_on `x_yochanan_bidi` (R. Yochanan on `kol_shebeyado`): not mapped yet, so not checked.
 - depends_on `x_yosef_konam_chaveiro` (Rav Yosef on `konamot`): not mapped yet, so not checked.

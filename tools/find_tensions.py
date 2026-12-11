@@ -29,7 +29,9 @@ from the same reading or a settled one), or `false_positive` (listed in
 KNOWN_FALSE_POSITIVES after a reviewer checked the text).
 
 The `contradicts` links are never used as input. They are the answer key: the
-report gives the recall on them and lists every other pair as a new candidate.
+report gives the recall on them, separately for each raiser (`raised_by`: the
+Gemara, or a commentator such as Tosafot), and lists every other pair as a new
+candidate.
 Stances only compare within one principle. Across principles the report lists
 shared authorities and depends_on targets for a reader to check; it always
 loads every principle for that part, even when reporting on one.
@@ -47,6 +49,8 @@ REPO = DATA.parent.parent
 POLARITY = {"yesh": 1, "ein": -1}
 DROPPED = {"rejected", "reversed", "hava_amina", "deflected"}
 BASE_READERS = {"self", "stam"}
+TALMUD_ERAS = {"Tanna", "Amora"}
+GEMARA = "stam"
 INFERENCE_LINKS = {"follows_from", "depends_on"}
 STRUCTURE_LINKS = {"opposes", "reverses_attribution", "alternative_reading", "follows_from", "depends_on",
                    "defeats_inference"}
@@ -91,6 +95,13 @@ def same_spot(row, authority, case):
 
 def known_links(m):
     return [l for l in m["links"] if l["type"] == "contradicts"]
+
+
+def raiser(m, l):
+    """Who asked the kashya: GEMARA for the Gemara itself (stam, self, a Tanna or an Amora), else the commentator's id."""
+    who = l.get("raised_by", GEMARA)
+    eras = {a["id"]: a.get("era") for a in m["authorities"]}
+    return GEMARA if who in BASE_READERS or eras.get(who) in TALMUD_ERAS else who
 
 
 def frame_gap(p, q):
@@ -262,7 +273,7 @@ def tension(ctx, rule, kind, reason, rows, cited=(), link=None):
     refs += [r for rs in linked for r in rs if r not in refs]
     authorities = list(dict.fromkeys(r["authority"] for r in rows))
     return {"rule": rule, "kind": kind, "authorities": authorities, "name": " / ".join(ctx["names"][a] for a in authorities),
-            "ids": [r["id"] for r in rows], "ends": [stance_text(ctx, r) for r in rows],
+            "ids": [r["id"] for r in rows], "cited": [r["id"] for r in cited], "ends": [stance_text(ctx, r) for r in rows],
             "cases": [r["case"] for r in rows], "reason": reason, "link": link, "refs": refs}
 
 
@@ -350,16 +361,35 @@ def pair_key(ids):
     return frozenset(i.split("<=")[0] for i in ids)
 
 
+def via_cited(tensions, pair, pos):
+    """An unanswered inference whose follower is one end of pair and whose premise the other end blocks or stands off
+    against, with the two ends under one reading and branch."""
+    return next((t for t in tensions if t["rule"] == "inference" and t["kind"] == "unanswered"
+                 for c in t["cited"] if pair == {t["ids"][0], c} and not frame_gap(pos[t["ids"][0]], pos[c])), None)
+
+
 def recall(m, tensions):
+    """One row per known contradiction: found as a pair, or (`cited`) as an inference whose premise the other end contests."""
     seen = {}
     for t in tensions:
         seen.setdefault(pair_key(t["ids"]), t)
+    pos = {p["id"]: p for p in m["positions"]}
     rows = []
     for l in known_links(m):
-        t = seen.get(frozenset((l["from"], l["to"])))
+        pair = frozenset((l["from"], l["to"]))
+        t = seen.get(pair) or via_cited(tensions, pair, pos)
+        who = raiser(m, l)
+        own = [e for e in (l["from"], l["to"]) if who != GEMARA and pos[e]["according_to"] == who]
         rows.append({"link": l["id"], "from": l["from"], "to": l["to"], "outcome": l["resolution"]["outcome"],
-                     "found": bool(t), "kind": t and t["kind"], "reason": t and t["reason"]})
+                     "raised_by": who, "own_rows": own, "found": bool(t), "cited": bool(t) and pair not in seen,
+                     "kind": t and t["kind"], "reason": t and t["reason"]})
     return rows
+
+
+def by_raiser(rows):
+    """{raiser: recall rows}, the Gemara first."""
+    order = sorted({r["raised_by"] for r in rows}, key=lambda k: (k != GEMARA, k))
+    return {k: [r for r in rows if r["raised_by"] == k] for k in order}
 
 
 def echo_of(ctx, known, ends):
@@ -441,13 +471,41 @@ def recall_line(rows):
     return f"{hit} of {len(rows)} ({100 * hit // len(rows)}%)"
 
 
-def md_recall(rows):
-    if not rows:
-        return ["This map has no `contradicts` links, so there is nothing to measure recall against."]
-    out = [f"The engine ignores the `contradicts` links and rediscovers {recall_line(rows)} of them.", "",
-           "| Known contradiction | Rows | Gemara's outcome | Found | How the engine reads it |", "|---|---|---|---|---|"]
-    out += [f"| `{r['link']}` | `{r['from']}` / `{r['to']}` | {r['outcome']} | {'yes' if r['found'] else 'no'} | "
+def raiser_name(key, names):
+    return "the Gemara" if key == GEMARA else names.get(key, key)
+
+
+def row_ids(r):
+    """The pair, with an end the raiser itself added starred: finding that pair is partly circular."""
+    return " / ".join(f"`{e}`" + ("*" if e in r["own_rows"] else "") for e in (r["from"], r["to"]))
+
+
+def found_text(r):
+    return "no" if not r["found"] else "yes, via a contested premise" if r["cited"] else "yes"
+
+
+def md_recall(rows, who):
+    blind = sum(r["found"] and not r["own_rows"] for r in rows)
+    own = f"; {blind} of those finds use no row that {who} itself reports" if any(r["own_rows"] for r in rows) else ""
+    out = [f"The engine ignores the `contradicts` links and rediscovers {recall_line(rows)} of the contradictions {who} "
+           f"raises{own}.", "",
+           "| Known contradiction | Rows | Outcome | Found | How the engine reads it |", "|---|---|---|---|---|"]
+    out += [f"| `{r['link']}` | {row_ids(r)} | {r['outcome']} | {found_text(r)} | "
             f"{(r['kind'] or '') + (': ' + r['reason'] if r['reason'] else '')} |" for r in rows]
+    if any(r["own_rows"] for r in rows):
+        out += ["", f"\\* A row that {who} itself reports. The engine sees it, so a pair with one is not a blind find."]
+    return out
+
+
+def md_recalls(rows, names):
+    if not rows:
+        return ["", "## Recall on known contradictions", "",
+                "This map has no `contradicts` links, so there is nothing to measure recall against."]
+    out = []
+    for key, group in by_raiser(rows).items():
+        who = raiser_name(key, names)
+        title = "the Gemara's own contradictions" if key == GEMARA else f"{who}'s contradictions"
+        out += ["", f"## Recall on {title}", ""] + md_recall(group, who)
     return out
 
 
@@ -478,7 +536,7 @@ INTRO = """These are machine-generated candidates, not findings. `tools/find_ten
 - **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a split reading limits one side, or both rows carry different conditions (the engine only sees that the condition texts differ; it does not check that they exclude each other).
 - **Answered**: one side is rejected, reversed, hava_amina or deflected, or is blocked by a defeats_inference from the same reading, the anonymous Gemara, or a settled conclusion.
 - Rules: `same_authority` (one authority, two cases), `inherited` (through a follower), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
-- The `contradicts` links are the Gemara's own contradictions. The engine never reads them; they are the answer key for the recall table."""
+- The `contradicts` links are the known contradictions: the Gemara's own, and those a commentator such as Tosafot raises (`raised_by`). The engine never reads them; they are the answer key for the recall tables, one per raiser."""
 
 
 def md_section(kind, items):
@@ -488,8 +546,8 @@ def md_section(kind, items):
 
 def md_principle(p, shared, external, names):
     cands = p["candidates"]
-    out = [f"# Tensions in {p['he']} (`{p['id']}`)", "", INTRO, "", "## Recall on the Gemara's own contradictions", ""]
-    out += md_recall(p["recall"])
+    out = [f"# Tensions in {p['he']} (`{p['id']}`)", "", INTRO]
+    out += md_recalls(p["recall"], names)
     out += ["", "## New candidates", "", f"{len(cands)} pairs that no `contradicts` link records: " +
             ", ".join(f"{n} {SECTIONS[k][0].lower()}" for k, n in counts(cands, "kind", KINDS).items()) + "."]
     for kind in KINDS:
@@ -522,9 +580,10 @@ def write_reports(result, dirs):
 def summary(result):
     lines = []
     for p in result["principles"]:
-        rec = recall_line(p["recall"]) if p["recall"] else "n/a (no contradicts links)"
+        groups = by_raiser(p["recall"])
+        rec = "; ".join(f"{k} {recall_line(g)}" for k, g in groups.items()) or "n/a (no contradicts links)"
         lines.append(f"{p['id']}: recall {rec}; new candidates {len(p['candidates'])} {counts(p['candidates'], 'kind', KINDS)}")
-        lines += [f"  missed {r['link']}" for r in p["recall"] if not r["found"]]
+        lines += [f"  missed {r['link']} ({r['raised_by']})" for r in p["recall"] if not r["found"]]
     return "\n".join(lines + [f"shared authorities: {len(result['shared_authorities'])}"])
 
 
