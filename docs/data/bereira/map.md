@@ -345,7 +345,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 56 
 | `eruv_five_people` | yesh (rabbinic matters (eruv techumin)) | Beit Yosef (R. Yosef Karo) | maskana | commentator | Shulchan Arukh, Orach Chayim 413:1; Beit Yosef, Orach Chayim 413:9:1 |
 | `eruv_all_shabbatot` | yesh (rabbinic matters (eruv techumin)) | Beit Yosef (R. Yosef Karo) | maskana | commentator | Shulchan Arukh, Orach Chayim 413:1; Beit Yosef, Orach Chayim 413:7:1 |
 | `shituf_techumin` | yesh (rabbinic matters (eruv techumin)) | Beit Yosef (R. Yosef Karo) | maskana | commentator | Shulchan Arukh, Orach Chayim 413:1; Beit Yosef, Orach Chayim 413:6:1 |
-| `partners_barrel_animal` | yesh | own words | maskana | explicit | Shulchan Arukh, Orach Chayim 397:10 |
+| `partners_barrel_animal` | yesh (rabbinic matters (techumin)) | own words | maskana | explicit | Shulchan Arukh, Orach Chayim 397:10; Beit Yosef, Orach Chayim 413:6:1; Beit Yosef, Even HaEzer 131:6:1 |
 | `dovecote_yt` | not_this_principle | Beit Yosef (R. Yosef Karo) | maskana | commentator | Shulchan Arukh, Orach Chayim 497:10; Beit Yosef, Orach Chayim 497:8:1 |
 | `brothers_divided` | ein | own words | maskana | explicit | Shulchan Arukh, Choshen Mishpat 173:3 |
 | `brothers_divided` | ein | own words | maskana | explicit | Shulchan Arukh, Choshen Mishpat 227:37 |
@@ -382,8 +382,8 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 56 
 - `pesach_orphan`: **Orphan's Pesach offering**. An orphan for whom several guardians slaughtered: he eats where he wishes. (Pesachim 87a:2; Pesachim 88a:6)
 - `pesach_sons_first`: **Pesach for the first son**. 'I slaughter the Pesach for whichever of my sons reaches Jerusalem first.' (Pesachim 89a:15; Pesachim 89a:16; Pesachim 89a:17; Pesachim 89a:18; Gittin 25a:8; Gittin 25a:9; Gittin 25a:10) Features: hangs_on: others.
 - `temple_chests`: **Temple collection chests**. The thirteen Temple collection chests: R. Yehuda holds the bird-offering money was all for olot, lest it fund a chatat whose owner died. (Yoma 55b:2; Yoma 55b:3; Yoma 55b:4; Yoma 55b:5; Yoma 56b:8)
-- `get_whichever_i_want`: **Get for whichever wife**. Telling the scribe 'write, and I will divorce whichever wife I choose': the get is invalid. (Gittin 24b:2; Gittin 24b:9; Gittin 25a:2; Gittin 25a:3; Zevachim 3a:5; Zevachim 3a:6) Features: hangs_on: own_choice.
-- `get_first_out_door`: **Get for whoever exits first**. Telling the scribe 'write it for whichever wife goes out the door first' (the choice rests on someone else's act). (Gittin 25a:7) Features: hangs_on: others.
+- `get_whichever_i_want`: **Get for whichever wife**. Telling the scribe 'write, and I will divorce whichever wife I choose': the get is invalid. (Gittin 24b:2; Gittin 24b:9; Gittin 25a:2; Gittin 25a:3; Zevachim 3a:5; Zevachim 3a:6) Features: hangs_on: own_choice, law_level: torah.
+- `get_first_out_door`: **Get for whoever exits first**. Telling the scribe 'write it for whichever wife goes out the door first' (the choice rests on someone else's act). (Gittin 25a:7) Features: hangs_on: others, law_level: torah.
 - `get_if_i_die`: **Get if I die**. A get given 'if I die': in the meantime she is a married woman, and once he dies it is a get. (Gittin 25b:2; Gittin 25b:3; Gittin 73a:21; Gittin 73b:1) Features: hangs_on: others.
 - `get_dying_shmuel`: **Dying man's get (Shmuel)**. Shmuel's enactment for a dying man's get: 'if I do not die it is no get; if I die it is a get'. (Gittin 75b:3) Features: hangs_on: others.
 - `kiddushin_father_consents`: **Betrothal if father agrees**. Betrothal 'on condition that my father agrees'. (Gittin 25b:5; Gittin 26a:1) Features: hangs_on: others.

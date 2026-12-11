@@ -19,6 +19,7 @@ PRINCIPLES = DATA / "principles.json"
 PRINCIPLE_FIELDS = ("id", "he", "en", "stances")
 OPTIONAL_PRINCIPLE_FIELDS = ("feature_schema",)
 LISTS = ("open_questions", "excluded_hits", "external_propositions")
+CODES = {"rambam", "shulchan_arukh"}  # SCHEMA.md, "Codes": the only authorities a rules_like link starts from
 
 
 def read_json(path):

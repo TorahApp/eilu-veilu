@@ -1,15 +1,17 @@
 # Tensions in קנין פירות כקנין הגוף דמי (`kinyan_peirot`)
 
-These are machine-generated candidates, not findings. `tools/find_tensions.py` looks for places where one authority seems to hold opposite views in two cases (accepting the principle, `yesh`, in one and rejecting it, `ein`, in the other), the way the Gemara asks a kashya, and for inferences that lean on a weak premise. It sees only what the map records: stances, who reports them, branches, statuses, conditions and links. It does not read the Gemara, so every candidate needs a reader to check it against the sugya. The file is regenerated from the JSON; do not edit it by hand.
+These are machine-generated candidates, not findings. `tools/find_tensions.py` looks for places where one authority's stances in two cases seem to clash (accepting the principle, `yesh`, in one and rejecting it, `ein`, in the other; sure in one and unsure, `safek`, in the other; or a `split` that the other case falls on the wrong side of), the way the Gemara asks a kashya, and for inferences that lean on a weak premise. It sees only what the map records: stances, who reports them, branches, statuses, conditions and links. It does not read the Gemara, so every candidate needs a reader to check it against the sugya. The file is regenerated from the JSON; do not edit it by hand.
 
 ## How to read this page
 
 - Each row is shown as `id` (stance in `case`, per whose reading, status). An id with `<=` is derived: the first row's authority, committed to the second row's stance because that authority follows it.
 - **Unanswered**: nothing in the map separates the rows.
 - **Known false positive**: a reviewer checked the candidate against the text and found no contradiction.
-- **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a split reading limits one side, a row's condition is written against a case feature (such as `law_level` or `hangs_on`) and the other row's case falls outside it, or both rows carry different plain-text conditions (there the engine only sees that the texts differ; it does not check that they exclude each other).
+- **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a structured split reading places both cases on their sides, a code rules out of a doubt the Talmud itself leaves open in that case (a Tanna's, an Amora's or the anonymous Gemara's teiku safek, from a source), a row's condition is written against a case feature (such as `law_level` or `hangs_on`) and the other row's case falls outside it, or both rows carry different plain-text conditions (there the engine only sees that the texts differ; it does not check that they exclude each other).
+- **Unchecked**: a split (or split variant) whose condition is plain text may separate them, but the engine cannot place the other case on one of its sides.
 - **Answered**: one side is rejected, reversed, hava_amina or deflected, or is blocked by a defeats_inference from the same reading, the anonymous Gemara, or a settled conclusion.
-- Rules: `same_authority` (one authority, two cases), `inherited` (through a follower), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
+- Stances clash when one row is `yesh` and the other `ein`; when one is `safek` (the authority is unsure) and the other definite, unless the text itself leaves the safek open (teiku); or when one is `split` and the other row's case does not fall on the split's side of the same stance.
+- Rules: `same_authority` (one authority, two cases), `cross_reader` (the same, across two Amoraim's readings of him), `same_case` (two of his own rulings in one case whose stances clash and that no link relates), `inherited` (through a follower, or a code that rules like one), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
 - The `contradicts` links are the known contradictions: the Gemara's own, and those a commentator such as Tosafot raises (`raised_by`). The engine never reads them; they are the answer key for the recall tables, one per raiser.
 
 ## Recall on Tosafot's contradictions
@@ -18,11 +20,11 @@ The engine ignores the `contradicts` links and rediscovers 1 of 1 (100%) of the 
 
 | Known contradiction | Rows | Outcome | Found | How the engine reads it |
 |---|---|---|---|---|
-| `l_tos_yehuda_father_vs_slave` | `p_yehuda_father_field_rnby` / `p_yehuda_slave` | answered | yes | unanswered: no condition, status or variant row separates the cases |
+| `l_tos_yehuda_father_vs_slave` | `p_yehuda_father_field_rnby` / `p_yehuda_slave` | answered | yes | unanswered: no condition, status or variant row separates the two rows |
 
 ## New candidates
 
-0 pairs that no `contradicts` link records: 0 unanswered, 0 known false positives, 0 explained, 0 answered.
+0 pairs that no `contradicts` link records: 0 unanswered, 0 known false positives, 0 explained, 0 unchecked, 0 answered.
 
 ### Unanswered (0)
 
@@ -42,6 +44,12 @@ Something in the map appears to separate the two rows.
 
 None.
 
+### Unchecked (0)
+
+A split's plain-text condition may separate the two rows, but the engine cannot place the other case on a side of it.
+
+None.
+
 ### Answered (0)
 
 One side is dropped in the map, or blocked by a defeats_inference that binds the other side.
@@ -50,7 +58,7 @@ None.
 
 ## Across principles
 
-Stances are not compared across principles. These are pointers for a reader.
+Rows are compared across principles only where an external proposition here records a stance on a mapped principle; the rest are pointers for a reader.
 
 - R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh).
 - R. Yehuda (bar Ilai) has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (ein, yesh).

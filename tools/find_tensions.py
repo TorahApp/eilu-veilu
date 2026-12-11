@@ -7,12 +7,31 @@ Usage:
   python3 tools/find_tensions.py --no-write           # don't write docs/data/<principle>/tensions.md
 
 Rules (all on the reassembled map from mapdata.load_principle):
-- same_authority: one authority, two cases, opposite stances (yesh/ein), under
-  one reading: the same reader, or a plain reading (self, stam) against a named
-  reader; and no clashing branches.
+- same_authority: one authority, two cases, clashing stances, under one
+  reading: the same reader, or a plain reading (self, stam) against a named
+  reader; and no clashing branches. Stances clash when one is yesh and the
+  other ein; when one is safek and the other definite (yesh or ein), unless the
+  safek is one the text leaves open (status teiku); or when one is split and the
+  other's case is not on the split's side of the same stance (a structured
+  split puts it on a side by the case features; a plain-text one can't).
+- cross_reader: as same_authority, but the two rows are two Amoraim's (or
+  Tannaim's) readings of the authority, the way Tosafot set them against each
+  other. Readings by two commentators are still not compared.
+- same_case: two rows of one authority in one case, both in his own words
+  (`self`) and on one branch, whose stances clash (one ruling sure and the
+  other unsure, or a split whose side for that very case is not the other
+  ruling's stance) and that no link relates. Rows
+  that agree are not flagged; an opposed yesh/ein pair is a link_structure
+  rival.
 - inherited: a live follows_from or depends_on between two authorities commits
   the follower to the premise's stance in the premise's case (one hop only);
-  that derived row is then checked like any other.
+  a code that rules_like a row (without a stance_note) is committed to that
+  row's premises in other cases (its own authority's follows_from chain, the
+  whole chain under one reading and branch, or one hop to another), unless the
+  code rules there itself, in its own reading and branch, with the premise's stance (or a split that puts that case
+  on the premise's side); a row that merely does not clash is not agreement. A derived
+  row is then checked like any other, and a code's against its own ruling in
+  the premise's case.
 - inference: a live follows_from or depends_on between two authorities whose
   ends have opposite stances, or any whose premise is dropped, blocked, or
   caught in a standoff (two rows that block each other).
@@ -24,7 +43,11 @@ Rules (all on the reassembled map from mapdata.load_principle):
 Each tension gets a kind: `unanswered` (nothing in the map separates the rows),
 `explained` (the reader's own row for the other case, a premise that reading
 replaces, a structured condition whose features exclude the other row's case,
-differing plain-text conditions, or a split variant row), `answered` (one side is
+differing plain-text conditions, a structured split variant row, or a code's
+safek in a case where the Talmud itself leaves a teiku safek: a Tanna's, an
+Amora's or the stam's, from a source, not a code's or a commentator's),
+`unchecked` (a split, or a split variant, whose condition is plain text and so
+cannot be placed against the other case), `answered` (one side is
 rejected, reversed, hava_amina or deflected, or blocked by a defeats_inference
 from the same reading or a settled one), or `false_positive` (listed in
 KNOWN_FALSE_POSITIVES after a reviewer checked the text).
@@ -33,8 +56,11 @@ The `contradicts` links are never used as input. They are the answer key: the
 report gives the recall on them, separately for each raiser (`raised_by`: the
 Gemara, or a commentator such as Tosafot), and lists every other pair as a new
 candidate.
-Stances only compare within one principle. Across principles the report lists
-shared authorities and depends_on targets for a reader to check; it always
+Across principles the report lists shared authorities and depends_on targets
+for a reader to check; an external proposition with a definite or safek
+`stance` is compared, by the same clash rules, with its authority's live rows
+in the target principle, if that is mapped (a split row there is listed as not
+placed, and a split stance is not compared); it always
 loads every principle for that part, even when reporting on one.
 """
 import argparse
@@ -43,27 +69,37 @@ import sys
 from itertools import combinations
 from pathlib import Path
 
-from mapdata import AUTHORITIES, DATA, clauses, condition_text, excluded_by, load_principle, principle_dirs, read_json, satisfies
+from mapdata import AUTHORITIES, CODES, DATA, clauses, condition_text, excluded_by, load_principle, principle_dirs, read_json, satisfies
 from render_md import reader
 
 REPO = DATA.parent.parent
 POLARITY = {"yesh": 1, "ein": -1}
+DEFINITE = set(POLARITY)
+OPPOSITE = {"yesh": "ein", "ein": "yesh"}
 DROPPED = {"rejected", "reversed", "hava_amina", "deflected"}
 BASE_READERS = {"self", "stam"}
 TALMUD_ERAS = {"Tanna", "Amora"}
 GEMARA = "stam"
 INFERENCE_LINKS = {"follows_from", "depends_on"}
+CODE_LINKS = {"rules_like"}
 STRUCTURE_LINKS = {"opposes", "reverses_attribution", "alternative_reading", "follows_from", "depends_on",
                    "defeats_inference"}
-KINDS = ("unanswered", "false_positive", "explained", "answered")
+KINDS = ("unanswered", "false_positive", "explained", "unchecked", "answered")
 REPORT = "tensions.md"
 
 # Candidates a reviewer checked against the text and found to be false positives,
 # keyed by (principle, frozenset of the two position ids) -> {"reason", "field"}.
 # `field` names what the map would need for the engine to see it without this
-# list. Empty since the `hangs_on` case feature resolves the one entry it had
-# (Rav Mesharshya's R. Yehuda on Kutim wine vs the poor's gleanings).
-KNOWN_FALSE_POSITIVES = {}
+# list. (The `hangs_on` case feature resolved the first entry: Rav Mesharshya's R. Yehuda on Kutim wine vs the
+# poor's gleanings.)
+KNOWN_FALSE_POSITIVES = {
+    ("bereira", frozenset({"p_rambam_kutim", "p_rambam_whichever"})): {
+        "reason": "by the Ran's resolution, not a fact about the Rambam's own words: since rabbinic law has bereira, "
+                  "Torah law's 'no bereira' holds only to be stringent, so a stringent ein in Torah law and a "
+                  "doubtful divorce are one rule, and the Ran says the Rambam rules so (Ran on Gittin 12b:16, "
+                  "quoted in Beit Yosef, Even HaEzer 131:6:1)",
+        "field": "a strict-only marker on ein rows (no bereira only to be stringent)"},
+}
 
 
 # --- rows ---------------------------------------------------------------
@@ -75,6 +111,13 @@ def polarity(row):
 def opposed(p, q):
     a, b = polarity(p), polarity(q)
     return a is not None and b is not None and a == -b
+
+
+def stances_clash(a, b):
+    """Two stances that cannot both hold of one authority with nothing to separate them: yesh against ein, or a
+    definite stance against safek (sure in one case, unsure in the other). Split is placed per case by clash()."""
+    pair = {a, b}
+    return pair == DEFINITE or ("safek" in pair and len(pair & DEFINITE) == 1)
 
 
 def live(row):
@@ -100,13 +143,24 @@ def raiser(m, l):
     return GEMARA if who in BASE_READERS or eras.get(who) in TALMUD_ERAS else who
 
 
+def talmudic(ctx, who):
+    return ctx["eras"].get(who) in TALMUD_ERAS
+
+
+def cross_reader(ctx, p, q):
+    """Two Amoraim (or Tannaim) who each report the same authority: Tosafot set such readings against each other."""
+    return p["according_to"] != q["according_to"] and talmudic(ctx, p["according_to"]) and talmudic(ctx, q["according_to"])
+
+
 def frame_gap(p, q):
     """Why p and q are not under one reading, or None if they are."""
     if p["according_to"] != q["according_to"] and not (plain(p) or plain(q)):
         return "different readers"
-    if p.get("branch") and q.get("branch") and p["branch"] != q["branch"]:
-        return "different branches"
-    return None
+    return "different branches" if branch_clash(p, q) else None
+
+
+def branch_clash(p, q):
+    return bool(p.get("branch") and q.get("branch") and p["branch"] != q["branch"])
 
 
 def context(m):
@@ -114,6 +168,7 @@ def context(m):
     ctx = {"m": m, "pos": {p["id"]: p for p in m["positions"]},
            "links": [l for l in m["links"] if l["type"] != "contradicts"],
            "names": {a["id"]: a["name"] for a in m["authorities"]},
+           "eras": {a["id"]: a.get("era") for a in m["authorities"]},
            "features": {c["id"]: c.get("features", {}) for c in m.get("cases", [])}}
     pairs = block_pairs(ctx)
     ctx["blocked"], ctx["standoff"] = blockers(ctx, pairs), standoffs(ctx, pairs)
@@ -152,27 +207,106 @@ def blockers_of(ctx, row, other):
 
 def premises(ctx, row_id):
     """row_id and every same-authority premise it rests on, through live follows_from chains."""
-    pos, seen, todo = ctx["pos"], [], [row_id]
-    while todo:
-        i = todo.pop()
-        if i in seen:
-            continue
-        seen.append(i)
-        todo += [l["to"] for l in position_links(ctx, {"follows_from"})
-                 if l["from"] == i and live(l) and pos[l["to"]]["authority"] == pos[i]["authority"]]
-    return seen
+    return [row_id] + [b["id"] for b, _ in premise_chain(ctx, row_id)]
 
 
-def inherited_rows(ctx):
-    """For a live A follows_from B across two authorities in one reading: A's authority, in B's case, with B's stance."""
-    out = []
+def committed_row(a, b, via, refs):
+    """a's authority, in b's case, with b's stance: what a is committed to by leaning on b."""
+    return b | {"id": f"{a['id']}<={b['id']}", "authority": a["authority"], "according_to": a["according_to"],
+                "status": b["status"] if not live(b) or gemara_doubt(b) else a["status"], "branch": a.get("branch") or b.get("branch"),
+                "via": via, "refs": refs + b["refs"]}
+
+
+def inference_hops(ctx):
+    """(follower, premise, link) for every live follows_from or depends_on between two authorities in one reading."""
     for l in position_links(ctx, INFERENCE_LINKS):
         a, b = ctx["pos"][l["from"]], ctx["pos"][l["to"]]
         if a["authority"] != b["authority"] and live(l) and not frame_gap(a, b):
-            out.append(b | {"id": f"{a['id']}<={b['id']}", "authority": a["authority"], "according_to": a["according_to"],
-                            "status": b["status"] if not live(b) else a["status"], "branch": a.get("branch") or b.get("branch"),
-                            "via": l["id"], "refs": l["refs"] + b["refs"]})
-    return out
+            yield a, b, l
+
+
+def chain_step(ctx, rows, l):
+    """A live follows_from from the last of rows to a premise of the same authority, under one reading and branch
+    with every row the chain has passed through."""
+    frm, to = rows[-1], ctx["pos"][l["to"]]
+    return (l["from"] == frm["id"] and live(l) and to["authority"] == frm["authority"]
+            and not any(frame_gap(r, to) for r in rows))
+
+
+def chain_frame(rows):
+    """The named reader and branch a chain has committed to: what the rest of it must fit."""
+    return (next((r["according_to"] for r in rows if not plain(r)), None),
+            next((r["branch"] for r in rows if r.get("branch")), None))
+
+
+def premise_chain(ctx, row_id):
+    """(premise, [follows_from links from row_id to it]) for each same-authority premise row_id rests on."""
+    root = ctx["pos"][row_id]
+    out, todo, seen = {}, [([root], [])], set()
+    while todo:
+        rows, path = todo.pop(0)
+        for l in position_links(ctx, {"follows_from"}):
+            nxt = rows + [ctx["pos"][l["to"]]]
+            key = (l["to"], chain_frame(nxt))
+            if l["to"] != row_id and chain_step(ctx, rows, l) and key not in seen:
+                seen.add(key)
+                out.setdefault(l["to"], (nxt[-1], path + [l]))
+                todo.append((nxt, path + [l]))
+    return list(out.values())
+
+
+def row_premises(ctx, row):
+    """(premise, links) for each row this one rests on: its own authority's follows_from chain, then one hop to
+    another authority."""
+    return premise_chain(ctx, row["id"]) + [(b, [l]) for a, b, l in inference_hops(ctx) if a["id"] == row["id"]]
+
+
+def stance_in(ctx, row, case_row):
+    """row's stance in case_row's case: a split's side there by the case features (None if it can't be placed)."""
+    return split_side(ctx, row, case_row) if row["stance"] == "split" else row["stance"]
+
+
+def agrees(ctx, r, premise):
+    """r holds the premise's stance in the premise's case: the same stance, or for a split (on either end) the same
+    side in that case. A row that does not clash (not_this_principle, a split that cannot be placed) is not agreement."""
+    if "split" in {r["stance"], premise["stance"]}:
+        side = stance_in(ctx, r, premise)
+        return side is not None and side == stance_in(ctx, premise, premise)
+    return r["stance"] == premise["stance"] != "not_this_principle"
+
+
+def rules_there(ctx, code, premise):
+    """The code already rules in the premise's case, in the code's reading and branch, in agreement with it:
+    inheriting adds nothing."""
+    return any(same_spot(r, code["authority"], premise["case"]) and live(r) and not frame_gap(code, r)
+               and agrees(ctx, r, premise) for r in ctx["m"]["positions"])
+
+
+def code_takes(ctx, c, b):
+    return (b["authority"] != c["authority"] and b["case"] != c["case"] and not branch_clash(c, b)
+            and not rules_there(ctx, c, b))
+
+
+def code_hops(ctx):
+    """(code row, premise, [rules_like, inference links]): a code that rules like a row takes on that row's premises
+    in other cases, once per code row and premise. A rules_like with a stance_note takes the outcome, not the
+    reasoning, so it is skipped."""
+    seen = set()
+    for r in position_links(ctx, CODE_LINKS):
+        c, t = ctx["pos"][r["from"]], ctx["pos"][r["to"]]
+        if not live(r) or "stance_note" in r:
+            continue
+        for b, ls in row_premises(ctx, t):
+            if (c["id"], b["id"]) not in seen and code_takes(ctx, c, b):
+                seen.add((c["id"], b["id"]))
+                yield c, b, [r, *ls]
+
+
+def inherited_rows(ctx):
+    """Rows an authority is committed to by a follows_from or depends_on (one hop), or by a code's rules_like on top of one."""
+    out = [committed_row(a, b, l["id"], l["refs"]) for a, b, l in inference_hops(ctx)]
+    return out + [committed_row(c, b, ls[0]["id"], [r for l in ls for r in l["refs"]]) | {"by_code": True}
+                  for c, b, ls in code_hops(ctx)]
 
 
 # --- explanations -------------------------------------------------------
@@ -182,12 +316,14 @@ def stance_text(ctx, row):
     return f"`{row['id']}` ({row['stance']} in `{row['case']}`, per {who}, {row['status']})"
 
 
-def shadow(ctx, p, q):
-    """A live row of p's reading or branch that stands in for q: same authority and case as q."""
+def shadow(ctx, p, q, skip=()):
+    """A live row of p's reading or branch, other than q and the ids in skip, that stands in for q: same authority
+    and case as q."""
     keys = [k for k in ("according_to", "branch") if p.get(k) and p.get(k) != q.get(k)]
     keys = [k for k in keys if not (k == "according_to" and plain(p))]
     return next((r for k in keys for r in ctx["m"]["positions"] if same_spot(r, q["authority"], q["case"])
-                 and r.get(k) == p[k] and r is not q and live(r) and not frame_gap(p, r)), None)
+                 and r.get(k) == p[k] and r["id"] not in {q["id"], *skip} and live(r)
+                 and not frame_gap(p, r)), None)
 
 
 def premise_shadow(ctx, a, b):
@@ -204,29 +340,39 @@ def case_features(ctx, row):
 
 
 def split_fits(ctx, v, row, other):
-    """Do the split's structured clauses (if any) put row and other on the sides their stances claim?
-    A case that lacks a feature the side names does not fit: missing features never separate rows."""
+    """Are row and other both definite, and do the split's structured clauses (if any) put them on the sides their
+    stances claim? A case that lacks a feature the side names does not fit: missing features never separate rows."""
     sides = clauses(v)
-    return all(satisfies(sides.get(r["stance"], {}), case_features(ctx, r)) for r in (row, other))
+    if not sides:
+        return all(r["stance"] in DEFINITE for r in (row, other))
+    return all(r["stance"] in sides and satisfies(sides[r["stance"]], case_features(ctx, r)) for r in (row, other))
 
 
 def scoped_variant(ctx, row, other):
-    """A live split reading of row (alternative_reading) with a condition, in other's reading."""
+    """A live split reading of row (alternative_reading) with a condition, in other's reading; a structured one
+    first."""
     ids = {l["to"] if l["from"] == row["id"] else l["from"] for l in position_links(ctx, {"alternative_reading"})
            if row["id"] in (l["from"], l["to"])}
-    return next((v for v in (ctx["pos"][i] for i in sorted(ids)) if live(v) and v["stance"] == "split"
+    variants = sorted((ctx["pos"][i] for i in ids), key=lambda v: (not clauses(v), v["id"]))
+    return next((v for v in variants if live(v) and v["stance"] == "split"
                  and v.get("conditions") and not frame_gap(v, other) and split_fits(ctx, v, row, other)), None)
 
 
 def by_shadow(ctx, p, q):
+    """The other row's case has its own row in this row's reading (never this row itself, which would be the pair
+    explaining itself), or this row's reading replaces a premise the other row rests on (there this row may be the
+    replacement)."""
     for a, b in ((p, q), (q, p)):
-        s = shadow(ctx, a, b)
+        s = shadow(ctx, a, b, skip={a["id"]})
         if s:
             return "explained", f"in the reading of `{a['id']}`, `{b['case']}` is {stance_text(ctx, s)}", [s]
-        if b["id"] in ctx["pos"] and premise_shadow(ctx, a, b):
-            c, s = premise_shadow(ctx, a, b)
-            who = "that row itself" if s["id"] == a["id"] else stance_text(ctx, s)
-            return "explained", f"`{b['id']}` rests on `{c['id']}`, which the reading of `{a['id']}` replaces with {who}", [c, s]
+        found = b["id"] in ctx["pos"] and premise_shadow(ctx, a, b)
+        if found:
+            c, s = found
+            itself = s["id"] == a["id"]
+            who = "that row itself" if itself else stance_text(ctx, s)
+            return ("explained", f"`{b['id']}` rests on `{c['id']}`, which the reading of `{a['id']}` replaces with {who}",
+                    [c] if itself else [c, s])
     return None
 
 
@@ -243,55 +389,115 @@ def by_block(ctx, p, q):
     return None
 
 
+def other_scope(ctx, r, other):
+    """(case features, clause, label): where other's stance holds, as set against r. For a split that is only the
+    side opposite r's stance, since its own case may sit on either side; otherwise other's case and its `when`."""
+    if other["stance"] == "split":
+        side = OPPOSITE.get(r["stance"])
+        return ({}, clauses(other).get(side, {}), f"the {side} side of `{other['id']}`") if side else ({}, {}, "")
+    return case_features(ctx, other), clauses(other).get("when", {}), f"`{other['case']}`"
+
+
+def disjoint_feature(when, theirs):
+    return next((k for k in sorted(when.keys() & theirs.keys()) if set(when[k]).isdisjoint(theirs[k])), None)
+
+
 def feature_gap(ctx, r, other):
-    """(feature, allowed values) where r's structured condition excludes other: other's case has a value outside it,
-    or other's own condition allows none of the same values."""
-    when, theirs = clauses(r).get("when", {}), clauses(other).get("when", {})
-    k = excluded_by(when, case_features(ctx, other))
-    k = k or next((k for k in sorted(when.keys() & theirs.keys()) if set(when[k]).isdisjoint(theirs[k])), None)
-    return k and (k, when[k])
+    """(feature, allowed values, label, their values) where r's structured condition excludes other: other's case has
+    a value outside it, or other's own clause allows none of the same values."""
+    when = clauses(r).get("when", {})
+    features, theirs, label = other_scope(ctx, r, other)
+    k = excluded_by(when, features) or disjoint_feature(when, theirs)
+    return k and (k, when[k], label, features.get(k) or "/".join(theirs[k]))
 
 
 def by_features(ctx, p, q):
     for r, other in ((p, q), (q, p)):
         gap = feature_gap(ctx, r, other)
         if gap:
-            k, allowed = gap
-            theirs = case_features(ctx, other).get(k) or "/".join(clauses(other)["when"][k])
+            k, allowed, label, theirs = gap
             return ("explained", f"by case feature `{k}`: `{r['id']}` holds only where it is {'/'.join(allowed)}, "
-                                 f"and `{other['case']}` is {theirs}", [])
+                                 f"and {label} is {theirs}", [])
     return None
 
 
 def by_conditions(ctx, p, q):
-    """Differing condition texts, unless both rows are structured: by_features alone compares those."""
+    """Differing condition texts, unless both rows are structured (by_features alone compares those) or one is a
+    split (placed by the clash itself, or unchecked by by_split_text)."""
+    if any(r["stance"] == "split" for r in (p, q)):
+        return None
     conds = [condition_text(r) for r in (p, q)]
     if all(conds) and conds[0] != conds[1] and not (clauses(p) and clauses(q)):
         return "explained", f"by condition: '{conds[0]}' vs '{conds[1]}' (not checked for overlap)", []
     return None
 
 
-def by_variant(ctx, p, q):
-    for r, other in ((p, q), (q, p)):
-        v = scoped_variant(ctx, r, other)
-        if v:
-            return "explained", f"by the split reading {stance_text(ctx, v)}: '{condition_text(v)}'", [v]
+def gemara_voice(ctx, row):
+    """The row is the Talmud's own: the anonymous Gemara, or a Tanna or Amora speaking or reporting."""
+    who = row["authority"] if row["according_to"] == "self" else row["according_to"]
+    return who == GEMARA or talmudic(ctx, who)
+
+
+def sugya_doubt(ctx, row):
+    """In a code's safek case, a safek the Talmud itself leaves open (teiku), from a source rather than our reading:
+    the code rules out of the doubt the sugya leaves. A later authority's doubt or a contested one does not count."""
+    if row["authority"] not in CODES or row["stance"] != "safek":
+        return None
+    return next((r for r in ctx["m"]["positions"] if r["case"] == row["case"] and gemara_doubt(r)
+                 and r["authority"] not in CODES and gemara_voice(ctx, r) and r["evidence"] != "llm_inferred"), None)
+
+
+def by_sugya_doubt(ctx, p, q):
+    for r in (p, q):
+        s = sugya_doubt(ctx, r)
+        if s:
+            return "explained", f"`{r['id']}` rules out of the doubt the sugya leaves in `{r['case']}`: {stance_text(ctx, s)}", [s]
     return None
 
 
+def by_split_text(ctx, p, q):
+    """A split whose condition is plain text cannot be placed against the other case; like differing plain-text
+    conditions, it may separate the rows, unchecked."""
+    r = next((r for r in (p, q) if r["stance"] == "split" and isinstance(r.get("conditions"), str)), None)
+    return r and ("unchecked", f"by the split `{r['id']}`: '{r['conditions']}' (not placed against the other case)", [])
+
+
+def by_variant(ctx, p, q):
+    """A split reading that puts both rows on their sides; one whose condition is plain text is unchecked."""
+    for r, other in ((p, q), (q, p)):
+        v = scoped_variant(ctx, r, other)
+        if v:
+            kind = "explained" if clauses(v) else "unchecked"
+            return kind, f"by the split reading {stance_text(ctx, v)}: '{condition_text(v)}'", [v]
+    return None
+
+
+def scope_note(p, q):
+    """Which rows carry a condition that did not separate them. A split's own condition is already placed by the
+    clash note, so only a non-split row's is named."""
+    scoped = [r for r in (p, q) if r.get("conditions")]
+    if len(scoped) == 2:
+        return [f"both rows are scoped ('{condition_text(p)}' / '{condition_text(q)}'), but no feature they share "
+                "separates them"]
+    return [f"only `{r['id']}` is scoped ('{condition_text(r)}'); the other row is unqualified"
+            for r in scoped if r["stance"] != "split"]
+
+
 def one_sided(p, q):
-    notes = [f"only `{r['id']}` is scoped ('{condition_text(r)}'); the other row is unqualified" for r in (p, q) if r.get("conditions")]
+    notes = scope_note(p, q)
     notes += [f"`{r['id']}` is only raised as possible" for r in (p, q) if r.get("certainty") == "possible"]
-    return "; ".join(notes) or "no condition, status or variant row separates the cases"
+    return "; ".join(notes) or "no condition, status or variant row separates the two rows"
 
 
-def explain(ctx, p, q):
-    """(kind, reason, rows cited) for an opposed pair of one authority; the first answer wins."""
-    for check in (by_shadow, by_status, by_block, by_features, by_conditions, by_variant):
+def explain(ctx, p, q, note=None):
+    """(kind, reason, rows cited) for a clashing pair of one authority; the first answer wins. `note` says how the
+    stances clash, when it is not plain yesh against ein."""
+    for check in (by_shadow, by_status, by_block, by_features, by_conditions, by_variant, by_split_text,
+                  by_sugya_doubt):
         found = check(ctx, p, q)
         if found:
             return found
-    return "unanswered", one_sided(p, q), []
+    return "unanswered", "; ".join(filter(None, [note, one_sided(p, q)])), []
 
 
 # --- rules --------------------------------------------------------------
@@ -306,12 +512,84 @@ def tension(ctx, rule, kind, reason, rows, cited=(), link=None):
             "cases": [r["case"] for r in rows], "reason": reason, "link": link, "refs": refs}
 
 
+def split_side(ctx, split, other):
+    """The side of a structured split (`yesh` or `ein`) that other's case falls on, or None if it can't be placed."""
+    sides = clauses(split)
+    return next((s for s in sorted(DEFINITE) if s in sides and satisfies(sides[s], case_features(ctx, other))), None)
+
+
+def split_clash(ctx, split, other):
+    side = split_side(ctx, split, other)
+    if side == other["stance"]:
+        return None
+    if side:
+        return f"`{other['case']}` falls on the {side} side of the split `{split['id']}`"
+    return f"`{other['case']}` cannot be placed on a side of the split `{split['id']}`"
+
+
+def gemara_doubt(row):
+    """A safek the text itself leaves open (teiku): the doubt is the Gemara's, not a stance set against his others."""
+    return row["stance"] == "safek" and row["status"] == "teiku"
+
+
+def clash(ctx, p, q):
+    """None if p's and q's stances can both hold; else how they pull apart ('' for plain yesh against ein)."""
+    if stances_clash(p["stance"], q["stance"]) and not (gemara_doubt(p) or gemara_doubt(q)):
+        unsure = next((r for r in (p, q) if r["stance"] == "safek"), None)
+        if unsure:
+            return f"`{unsure['id']}` is unsure (safek) where the other row is definite"
+        return ""
+    split = next((r for r in (p, q) if r["stance"] == "split"), None)
+    other = q if split is p else p
+    return split_clash(ctx, split, other) if split and other["stance"] in DEFINITE else None
+
+
+def same_case_pair(ctx, p, q):
+    """Two of one authority's own rulings in one case, on one branch, whose stances clash and that no link relates
+    (one sure and the other unsure, or a split whose side for this case is not the other's stance). Rulings that agree are not a tension,
+    and an opposed yesh/ein pair is left to unlinked_rivals."""
+    if p["case"] != q["case"] or not p["according_to"] == q["according_to"] == "self":
+        return False
+    if "via" in p or "via" in q or opposed(p, q) or branch_clash(p, q) or linked(ctx, p, q):
+        return False
+    return clash(ctx, p, q) is not None
+
+
+def linked(ctx, p, q):
+    return any({l["from"], l["to"]} == {p["id"], q["id"]} for l in ctx["links"])
+
+
+def code_against_premise(ctx, p, q):
+    """A code that rules like a row whose premise it rules against in the premise's own case."""
+    inherited = next((r for r in (p, q) if r.get("by_code")), None)
+    other = q if inherited is p else p
+    if not inherited or "via" in other or frame_gap(p, q):
+        return None
+    note = clash(ctx, p, q)
+    return None if note is None else ("inherited", note)
+
+
+def pair_rule(ctx, p, q):
+    """(rule, note) for two rows of one authority that may contradict, or None."""
+    if p["case"] == q["case"]:
+        if same_case_pair(ctx, p, q):
+            return "same_case", f"two clashing rulings in his own words in one case that no link relates: {clash(ctx, p, q)}"
+        return code_against_premise(ctx, p, q)
+    note, gap = clash(ctx, p, q), frame_gap(p, q)
+    across = gap == "different readers" and cross_reader(ctx, p, q) and not branch_clash(p, q)
+    if note is None or (gap and not across):
+        return None
+    rule = "inherited" if "via" in p or "via" in q else "cross_reader" if across else "same_authority"
+    return rule, note
+
+
 def same_authority_tensions(ctx):
     out = []
     for p, q in combinations(ctx["rows"], 2):
-        if p["authority"] == q["authority"] and p["case"] != q["case"] and opposed(p, q) and not frame_gap(p, q):
-            rule = "inherited" if "via" in p or "via" in q else "same_authority"
-            kind, reason, cited = explain(ctx, p, q)
+        found = p["authority"] == q["authority"] and pair_rule(ctx, p, q)
+        if found:
+            rule, note = found
+            kind, reason, cited = explain(ctx, p, q, note)
             out.append(tension(ctx, rule, kind, reason, [p, q], cited))
     return out
 
@@ -352,13 +630,13 @@ def link_problem(l, a, b):
 
 
 def unlinked_rivals(ctx):
-    linked = {frozenset((l["from"], l["to"])) for l in ctx["links"]}
-    pairs = [(p, q) for p, q in combinations(ctx["m"]["positions"], 2)
-             if same_spot(p, q["authority"], q["case"]) and opposed(p, q) and live(p) and live(q)
-             and p["according_to"] == q["according_to"] and p.get("branch") == q.get("branch")
-             and frozenset((p["id"], q["id"])) not in linked]
+    pairs = {frozenset((l["from"], l["to"])) for l in ctx["links"]}
+    rivals = [(p, q) for p, q in combinations(ctx["m"]["positions"], 2)
+              if same_spot(p, q["authority"], q["case"]) and opposed(p, q) and live(p) and live(q)
+              and p["according_to"] == q["according_to"] and p.get("branch") == q.get("branch")
+              and frozenset((p["id"], q["id"])) not in pairs]
     return [tension(ctx, "link_structure", "unanswered", "rival rows of one reading that no link connects", [p, q])
-            for p, q in pairs]
+            for p, q in rivals]
 
 
 def link_structure_tensions(ctx):
@@ -455,16 +733,34 @@ def shared_authorities(maps):
     return {a: {k: sorted(v) for k, v in by.items()} for a, by in holders.items() if len(by) > 1}
 
 
+def external_conflicts(ctx, x, rows):
+    """(clashing, unplaced): the authority's live rows in the mapped principle whose stance clashes with the
+    proposition's, by the same rules as within a principle (a teiku safek does not clash), and, against a definite
+    claim, the split rows, which a general claim with no case cannot be placed against. A split or missing stance is
+    not compared, and a safek claim is not compared with a split."""
+    if x.get("stance") in (None, "split"):
+        return [], []
+    claim = x | {"case": None, "status": "maskana"}
+    rows = [p for p in rows if live(p)]
+    unplaced = [p["id"] for p in rows if p["stance"] == "split" and x["stance"] in DEFINITE]
+    return [p["id"] for p in rows if p["stance"] != "split" and clash(ctx, claim, p) is not None], unplaced
+
+
 def external_checks(maps):
-    """depends_on targets in another loaded principle: the authority's rows there, for a reader to compare."""
+    """depends_on targets in another loaded principle: the authority's rows there, and those that clash with the
+    proposition's stance, if it has one."""
     loaded = {m["principle"]["id"]: m for m in maps}
+    targets = {x["principle"] for m in maps for x in m.get("external_propositions", [])} & loaded.keys()
+    contexts = {pid: context(loaded[pid]) for pid in targets}
     out = []
     for m in maps:
         for x in m.get("external_propositions", []):
             target = loaded.get(x["principle"])
-            rows = [p["id"] for p in target["positions"] if p["authority"] == x["authority"]] if target else []
+            rows = [p for p in target["positions"] if p["authority"] == x["authority"]] if target else []
+            conflicts, unplaced = external_conflicts(contexts[x["principle"]], x, rows) if target else ([], [])
             out.append({"principle": m["principle"]["id"], "external": x["id"], "target": x["principle"],
-                        "loaded": bool(target), "authority": x["authority"], "rows": rows})
+                        "loaded": bool(target), "authority": x["authority"], "rows": [p["id"] for p in rows],
+                        "stance": x.get("stance"), "conflicts": conflicts, "unplaced": unplaced})
     return out
 
 
@@ -552,19 +848,23 @@ SECTIONS = {
     "false_positive": ("Known false positives", "A reviewer checked these against the text. Each gives the reason, "
                                                 "and the field the map would need for the engine to see it."),
     "explained": ("Explained", "Something in the map appears to separate the two rows."),
+    "unchecked": ("Unchecked", "A split's plain-text condition may separate the two rows, but the engine cannot place "
+                               "the other case on a side of it."),
     "answered": ("Answered", "One side is dropped in the map, or blocked by a defeats_inference that binds the other side."),
 }
 
-INTRO = """These are machine-generated candidates, not findings. `tools/find_tensions.py` looks for places where one authority seems to hold opposite views in two cases (accepting the principle, `yesh`, in one and rejecting it, `ein`, in the other), the way the Gemara asks a kashya, and for inferences that lean on a weak premise. It sees only what the map records: stances, who reports them, branches, statuses, conditions and links. It does not read the Gemara, so every candidate needs a reader to check it against the sugya. The file is regenerated from the JSON; do not edit it by hand.
+INTRO = """These are machine-generated candidates, not findings. `tools/find_tensions.py` looks for places where one authority's stances in two cases seem to clash (accepting the principle, `yesh`, in one and rejecting it, `ein`, in the other; sure in one and unsure, `safek`, in the other; or a `split` that the other case falls on the wrong side of), the way the Gemara asks a kashya, and for inferences that lean on a weak premise. It sees only what the map records: stances, who reports them, branches, statuses, conditions and links. It does not read the Gemara, so every candidate needs a reader to check it against the sugya. The file is regenerated from the JSON; do not edit it by hand.
 
 ## How to read this page
 
 - Each row is shown as `id` (stance in `case`, per whose reading, status). An id with `<=` is derived: the first row's authority, committed to the second row's stance because that authority follows it.
 - **Unanswered**: nothing in the map separates the rows.
 - **Known false positive**: a reviewer checked the candidate against the text and found no contradiction.
-- **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a split reading limits one side, a row's condition is written against a case feature (such as `law_level` or `hangs_on`) and the other row's case falls outside it, or both rows carry different plain-text conditions (there the engine only sees that the texts differ; it does not check that they exclude each other).
+- **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a structured split reading places both cases on their sides, a code rules out of a doubt the Talmud itself leaves open in that case (a Tanna's, an Amora's or the anonymous Gemara's teiku safek, from a source), a row's condition is written against a case feature (such as `law_level` or `hangs_on`) and the other row's case falls outside it, or both rows carry different plain-text conditions (there the engine only sees that the texts differ; it does not check that they exclude each other).
+- **Unchecked**: a split (or split variant) whose condition is plain text may separate them, but the engine cannot place the other case on one of its sides.
 - **Answered**: one side is rejected, reversed, hava_amina or deflected, or is blocked by a defeats_inference from the same reading, the anonymous Gemara, or a settled conclusion.
-- Rules: `same_authority` (one authority, two cases), `inherited` (through a follower), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
+- Stances clash when one row is `yesh` and the other `ein`; when one is `safek` (the authority is unsure) and the other definite, unless the text itself leaves the safek open (teiku); or when one is `split` and the other row's case does not fall on the split's side of the same stance.
+- Rules: `same_authority` (one authority, two cases), `cross_reader` (the same, across two Amoraim's readings of him), `same_case` (two of his own rulings in one case whose stances clash and that no link relates), `inherited` (through a follower, or a code that rules like one), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
 - The `contradicts` links are the known contradictions: the Gemara's own, and those a commentator such as Tosafot raises (`raised_by`). The engine never reads them; they are the answer key for the recall tables, one per raiser."""
 
 
@@ -584,16 +884,28 @@ def md_principle(p, shared, external, names):
     return out + md_cross(p["id"], shared, external, names)
 
 
+def external_verdict(x):
+    if not x["stance"]:
+        return "no stance recorded, so not compared"
+    if x["stance"] == "split":
+        return "split stance; not compared"
+    clashing = ", ".join(f"`{r}`" for r in x["conflicts"])
+    verdict = f"clashes with {clashing}" if clashing else "no live row clashes"
+    unplaced = ", ".join(f"`{r}`" for r in x["unplaced"])
+    return f"against its stance ({x['stance']}): {verdict}" + (f"; split rows not placed: {unplaced}" if unplaced else "")
+
+
 def md_cross(pid, shared, external, names):
     out = ["", "## Across principles", "",
-           "Stances are not compared across principles. These are pointers for a reader.", ""]
+           "Rows are compared across principles only where an external proposition here records a stance on a mapped "
+           "principle; the rest are pointers for a reader.", ""]
     for a, by in shared.items():
         if pid in by:
             held = ", ".join(f"`{k}` ({', '.join(v)})" for k, v in by.items())
             out.append(f"- {names.get(a, a)} has positions in {held}.")
     for x in (x for x in external if x["principle"] == pid):
         rows = ", ".join(f"`{r}`" for r in x["rows"]) or "none"
-        status = f"mapped; rows there: {rows}" if x["loaded"] else "not mapped yet, so not checked"
+        status = f"mapped; rows there: {rows}; {external_verdict(x)}" if x["loaded"] else "not mapped yet, so not checked"
         out.append(f"- depends_on `{x['external']}` ({names.get(x['authority'], x['authority'])} on `{x['target']}`): {status}.")
     return out if out[-1] != "" else out + ["None."]
 

@@ -16,7 +16,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from mapdata import (AUTHORITIES, authority_rows, DATA, PRINCIPLES, case_files, case_path, clauses, excluded_by,
+from mapdata import (AUTHORITIES, authority_rows, CODES, DATA, PRINCIPLES, case_files, case_path, clauses, excluded_by,
                      load_principle, principle_dirs, read_json, used_authority_ids)
 from text import TRACTATES, segment_hebrew
 
@@ -33,8 +33,8 @@ LINK_ENDS = {
 }
 SAME_AUTHORITY_AND_CASE = {"reverses_attribution", "alternative_reading"}
 RULES_LIKE_TIERS = {"explicit", "commentator"}
-CODES = {"rambam", "shulchan_arukh"}  # SCHEMA.md, "Codes": the only authorities a rules_like link starts from
 RULES_LIKE_ONLY = ("according_to", "stance_note")
+EXTERNAL_STANCES = {"yesh", "ein", "split", "safek"}  # an external proposition's optional stance on its principle
 SPLIT_SIDES = {"yesh", "ein"}  # a split code may rule like either side, each in its own domain
 REQUIRED = {
     "authorities": {"id", "name", "he", "era"},
@@ -310,7 +310,9 @@ def check_link(l, nodes, eras):
 def check_external(x, eras):
     label = f"external {x['id']}"
     errors = check_source(label, x["refs"], x["quote_he"])
-    return errors + ([] if x["authority"] in eras else [f"{label}: unknown authority {x['authority']}"])
+    checks = [(x["authority"] in eras, f"unknown authority {x['authority']}"),
+              ("stance" not in x or (isinstance(x["stance"], str) and x["stance"] in EXTERNAL_STANCES), f"bad stance {x.get('stance')}")]
+    return errors + [f"{label}: {msg}" for ok, msg in checks if not ok]
 
 
 def check_ids(m):

@@ -5,7 +5,7 @@ Run from tools/: python3 -m unittest test_find_tensions
 import unittest
 from unittest import mock
 
-from check_map import raised_by_errors
+from check_map import check_external, raised_by_errors
 import find_tensions as ft
 from find_tensions import (by_raiser, external_checks, find_tensions, md_principle, new_candidates,
                             recall, shared_authorities, summary)
@@ -20,7 +20,7 @@ def link(type, frm, to, **extra):
     return {"id": f"l_{frm}_{type}_{to}", "type": type, "from": frm, "to": to, "refs": ["Ref link"], **extra}
 
 
-ERAS = {"tos": "Rishon", "amora": "Amora"}
+ERAS = {"tos": "Rishon", "amora": "Amora", "amora2": "Amora"}
 
 
 def make_map(positions, links=(), pid="p1", external=(), features=None):
@@ -41,7 +41,7 @@ class SameAuthority(unittest.TestCase):
 
     def test_same_case_and_non_stances_are_not_compared(self):
         m = make_map([pos("a", "x", "c1", "yesh"), pos("b", "x", "c1", "ein", according_to="r"),
-                      pos("c", "x", "c2", "not_this_principle"), pos("d", "x", "c3", "split")])
+                      pos("c", "x", "c2", "not_this_principle")])
         self.assertEqual(kinds(m), {})
 
     def test_dropped_side_is_answered(self):
@@ -71,10 +71,10 @@ class SameAuthority(unittest.TestCase):
         self.assertEqual(t["kind"], "unanswered")
         self.assertIn("only `b` is scoped", t["reason"])
 
-    def test_scoped_variant_explains(self):
+    def test_plain_text_variant_is_unchecked(self):
         m = make_map([pos("a", "x", "c1", "yesh"), pos("a2", "x", "c1", "split", conditions="rabbinic only"),
                       pos("b", "x", "c2", "ein")], [link("alternative_reading", "a2", "a")])
-        self.assertEqual(kinds(m)[frozenset({"a", "b"})], "explained")
+        self.assertEqual(kinds(m)[frozenset({"a", "b"})], "unchecked")
 
     def test_live_block_answers_but_standoff_does_not(self):
         rows = [pos("a", "x", "c1", "yesh"), pos("b", "x", "c2", "ein"), pos("w", "x", "c2", "not_this_principle")]
@@ -358,12 +358,335 @@ class Features(unittest.TestCase):
         rows[2]["conditions"] = reversed_split
         self.assertEqual(kinds(m)[frozenset({"a", "b"})], "explained")
 
+    def test_when_row_against_a_split_uses_the_opposite_side(self):
+        split = {"conditions": {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"]}, "text": "t"},
+                 "conditions_evidence": "stam_attributes"}
+        # ein in rabbinic law, against a split that says yesh in rabbinic law: a real clash, though the split's own
+        # case (torah) lies outside the ein row's `when`.
+        clash = [pos("s", "x", "c1", "split", **split), pos("a", "x", "c2", "ein", **when(level=["rabbinic"]))]
+        self.assertEqual(self.kind(*clash), "unanswered")
+        # ein in Torah law, against a split that says ein in Torah law: the split's yesh side is rabbinic only.
+        fits = [pos("s", "x", "c1", "split", **split), pos("a", "x", "c3", "ein", **when(level=["torah"]))]
+        self.assertEqual(self.kind(*fits), "explained")
+
+    def test_split_variant_does_not_explain_a_safek(self):
+        split = {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"]}, "text": "t"}
+        rows = [pos("a", "x", "c1", "safek"), pos("b", "x", "c2", "yesh"),
+                pos("v", "x", "c1", "split", conditions=split, conditions_evidence="stam_attributes")]
+        m = make_map(rows, [link("alternative_reading", "v", "a")], features=self.FEATURES)
+        self.assertEqual(kinds(m)[frozenset({"a", "b"})], "unanswered")
+
     def test_split_needs_the_features_set(self):
         split = {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"]}, "text": "t"}
         rows = [pos("a", "x", "c3", "yesh"), pos("b", "x", "c4", "ein"),
                 pos("v", "x", "c3", "split", conditions=split, conditions_evidence="stam_attributes")]
         m = make_map(rows, [link("alternative_reading", "v", "a")], features=self.FEATURES)
         self.assertEqual(kinds(m)[frozenset({"a", "b"})], "unanswered")
+
+
+class Polarity(unittest.TestCase):
+    FEATURES = {"c1": {"level": "torah"}, "c2": {"level": "rabbinic"}, "c3": {}}
+    SPLIT = {"conditions": {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"]}, "text": "t"},
+             "conditions_evidence": "stam_attributes"}
+
+    def found(self, rows):
+        return {frozenset(t["ids"]): t for t in find_tensions(make_map(rows, features=self.FEATURES))}
+
+    def test_safek_against_definite(self):
+        t = self.found([pos("a", "x", "c1", "safek"), pos("b", "x", "c2", "yesh")])[frozenset({"a", "b"})]
+        self.assertEqual(t["kind"], "unanswered")
+        self.assertIn("`a` is unsure (safek)", t["reason"])
+
+    def test_teiku_safek_and_two_safeks_do_not_clash(self):
+        self.assertEqual(self.found([pos("a", "x", "c1", "safek", status="teiku"), pos("b", "x", "c2", "ein")]), {})
+        self.assertEqual(self.found([pos("a", "x", "c1", "safek"), pos("b", "x", "c2", "safek")]), {})
+
+    def doubt_kind(self, doubt):
+        rows = [pos("a", "rambam", "c1", "safek", according_to="self"), doubt,
+                pos("b", "rambam", "c2", "ein", according_to="self")]
+        return self.found(rows)[frozenset({"a", "b"})]
+
+    def test_code_safek_in_a_teiku_sugya_is_explained(self):
+        t = self.doubt_kind(pos("z", "y", "c1", "safek", status="teiku", evidence="stam_attributes"))
+        self.assertEqual(t["kind"], "explained")
+        self.assertIn("doubt the sugya leaves", t["reason"])
+        amora = pos("z", "amora", "c1", "safek", according_to="self", status="teiku", evidence="explicit")
+        self.assertEqual(self.doubt_kind(amora)["kind"], "explained")
+
+    def test_sugya_doubt_needs_a_talmudic_teiku_from_a_source(self):
+        not_teiku = pos("z", "y", "c1", "safek", evidence="stam_attributes")
+        inferred = pos("z", "y", "c1", "safek", status="teiku", evidence="llm_inferred")
+        commentator = pos("z", "tos", "c1", "safek", according_to="self", status="teiku", evidence="explicit")
+        code = pos("z", "shulchan_arukh", "c1", "safek", according_to="self", status="teiku", evidence="explicit")
+        for doubt in (not_teiku, inferred, commentator, code):
+            self.assertEqual(self.doubt_kind(doubt)["kind"], "unanswered", doubt)
+
+    def test_split_on_the_matching_side_does_not_clash(self):
+        self.assertEqual(self.found([pos("s", "x", "c3", "split", **self.SPLIT), pos("b", "x", "c2", "yesh")]), {})
+
+    def test_split_on_the_other_side_clashes(self):
+        t = self.found([pos("s", "x", "c3", "split", **self.SPLIT), pos("b", "x", "c1", "yesh")])[frozenset({"s", "b"})]
+        self.assertEqual(t["kind"], "unanswered")
+        self.assertIn("`c1` falls on the ein side of the split `s`", t["reason"])
+
+    def test_unplaced_structured_split_stays_unanswered(self):
+        t = self.found([pos("s", "x", "c1", "split", **self.SPLIT), pos("b", "x", "c3", "yesh")])[frozenset({"s", "b"})]
+        self.assertEqual(t["kind"], "unanswered")
+        self.assertIn("cannot be placed", t["reason"])
+
+    def test_plain_text_split_is_unchecked(self):
+        rows = [pos("s", "x", "c1", "split", conditions="yes in Syria, no in the Land"), pos("b", "x", "c2", "ein")]
+        t = self.found(rows)[frozenset({"s", "b"})]
+        self.assertEqual(t["kind"], "unchecked")
+        self.assertIn("by the split `s`", t["reason"])
+
+    def test_split_against_split_or_safek_is_not_compared(self):
+        rows = [pos("s", "x", "c1", "split", conditions="one"), pos("t", "x", "c2", "split", conditions="two"),
+                pos("u", "x", "c3", "safek")]
+        self.assertEqual(self.found(rows), {})
+
+
+    def test_split_against_a_conditioned_row_is_not_explained_by_text(self):
+        plain_split = [pos("s", "x", "c1", "split", conditions="yes in Syria, no in the Land"),
+                       pos("b", "x", "c2", "ein", conditions="only in the Land", conditions_evidence="stam_attributes")]
+        self.assertEqual(self.found(plain_split)[frozenset({"s", "b"})]["kind"], "unchecked")
+        wrong_side = [pos("s", "x", "c3", "split", **self.SPLIT),
+                      pos("b", "x", "c1", "yesh", conditions="only here", conditions_evidence="stam_attributes")]
+        t = self.found(wrong_side)[frozenset({"s", "b"})]
+        self.assertEqual(t["kind"], "unanswered")
+        self.assertIn("falls on the ein side", t["reason"])
+
+    def test_agrees_compares_the_sides_of_two_splits(self):
+        rows = [pos("p", "y", "c1", "split", **self.SPLIT),
+                pos("same", "x", "c1", "split", **self.SPLIT),
+                pos("rev", "x", "c1", "split", conditions={"yesh": {"level": ["torah"]}, "ein": {"level": ["rabbinic"]},
+                                                           "text": "t"}, conditions_evidence="stam_attributes"),
+                pos("txt", "x", "c1", "split", conditions="plain"), pos("ptxt", "y", "c1", "split", conditions="plain")]
+        ctx = ft.context(make_map(rows, features=self.FEATURES))
+        get = {r["id"]: r for r in rows}
+        self.assertTrue(ft.agrees(ctx, get["same"], get["p"]))
+        self.assertFalse(ft.agrees(ctx, get["rev"], get["p"]))
+        self.assertFalse(ft.agrees(ctx, get["txt"], get["ptxt"]))
+
+
+class CrossReader(unittest.TestCase):
+    def test_two_amoraim_readings_are_compared(self):
+        m = make_map([pos("a", "x", "c1", "ein", according_to="amora"), pos("b", "x", "c2", "yesh", according_to="amora2")])
+        self.assertEqual([(t["rule"], t["kind"]) for t in find_tensions(m)], [("cross_reader", "unanswered")])
+
+    def test_amora_against_commentator_is_not(self):
+        m = make_map([pos("a", "x", "c1", "ein", according_to="amora"), pos("b", "x", "c2", "yesh", according_to="tos")])
+        self.assertEqual(find_tensions(m), [])
+
+    def test_branches_still_clash(self):
+        m = make_map([pos("a", "x", "c1", "ein", according_to="amora", branch="B1"),
+                      pos("b", "x", "c2", "yesh", according_to="amora2", branch="B2")])
+        self.assertEqual(find_tensions(m), [])
+
+
+class OneSided(unittest.TestCase):
+    def test_both_scoped_says_so_once(self):
+        rows = [pos("a", "x", "c3", "ein", **when("one", level=["torah"])),
+                pos("b", "x", "c4", "yesh", **when("two", trigger=["own"]))]
+        reason = find_tensions(make_map(rows))[0]["reason"]
+        self.assertIn("both rows are scoped ('one' / 'two')", reason)
+        self.assertNotIn("unqualified", reason)
+
+
+class SameCase(unittest.TestCase):
+    def test_agreeing_own_rulings_are_not_flagged(self):
+        rows = [pos("a", "x", "c1", "ein", according_to="self"), pos("b", "x", "c1", "ein", according_to="self")]
+        self.assertEqual(find_tensions(make_map(rows)), [])
+
+    def test_safek_against_yesh_in_one_case(self):
+        rows = [pos("a", "x", "c1", "safek", according_to="self"), pos("b", "x", "c1", "yesh", according_to="self")]
+        t = find_tensions(make_map(rows))
+        self.assertEqual([(x["rule"], x["kind"]) for x in t], [("same_case", "unanswered")])
+        self.assertNotIn("separates the cases", t[0]["reason"])
+
+    def test_not_this_principle_and_branches_are_not(self):
+        ntp = [pos("a", "x", "c1", "not_this_principle", according_to="self"), pos("b", "x", "c1", "yesh", according_to="self")]
+        self.assertEqual(find_tensions(make_map(ntp)), [])
+        branches = [pos("a", "x", "c1", "safek", according_to="self", branch="B1"),
+                    pos("b", "x", "c1", "yesh", according_to="self", branch="B2")]
+        self.assertEqual(find_tensions(make_map(branches)), [])
+
+    def test_linked_or_reported_rows_are_not(self):
+        rows = [pos("a", "x", "c1", "safek", according_to="self"), pos("b", "x", "c1", "ein", according_to="self")]
+        self.assertEqual(find_tensions(make_map(rows, [link("alternative_reading", "b", "a")])), [])
+        rows = [pos("a", "x", "c1", "safek", according_to="self"), pos("b", "x", "c1", "ein")]
+        self.assertEqual(find_tensions(make_map(rows)), [])
+
+    def test_inherited_row_in_its_own_case_is_not(self):
+        rows = [pos("a", "x", "c1", "yesh", according_to="self"), pos("p", "y", "c1", "yesh", according_to="self")]
+        self.assertEqual(find_tensions(make_map(rows, [link("follows_from", "a", "p")])), [])
+
+
+    def test_a_row_does_not_stand_in_for_its_own_pair(self):
+        rows = [pos("a", "x", "c1", "safek", according_to="self", branch="B1"),
+                pos("b", "x", "c1", "yesh", according_to="self")]
+        self.assertEqual([(t["rule"], t["kind"]) for t in find_tensions(make_map(rows))], [("same_case", "unanswered")])
+
+
+    def test_a_reader_may_replace_a_premise_with_its_own_row(self):
+        rows = [pos("a", "x", "c1", "yesh", according_to="amora"), pos("b", "x", "c2", "ein"),
+                pos("c", "x", "c1", "ein")]
+        t = kinds(make_map(rows, [link("follows_from", "b", "c")]))
+        self.assertEqual(t[frozenset({"a", "b"})], "explained")
+
+
+class RulesLike(unittest.TestCase):
+    def rows(self):
+        return [pos("t", "y", "c1", "yesh"), pos("p", "z", "c2", "yesh"),
+                pos("r", "rambam", "c1", "yesh", according_to="self"), pos("o", "rambam", "c3", "ein", according_to="self")]
+
+    def test_code_inherits_the_premise_of_the_row_it_follows(self):
+        m = make_map(self.rows(), [link("follows_from", "t", "p"), link("rules_like", "r", "t")])
+        t = [t for t in find_tensions(m) if t["rule"] == "inherited"]
+        self.assertEqual([set(x["ids"]) for x in t], [{"r<=p", "o"}])
+        self.assertIn("Ref link", t[0]["refs"])
+
+    def test_same_sage_premise_is_inherited_by_its_own_link(self):
+        rows = self.rows() + [pos("t2", "y", "c2", "yesh"), pos("f", "w", "c4", "ein")]
+        links = [link("follows_from", "t", "t2"), link("follows_from", "f", "t2", refs=["Ref other"]),
+                 link("rules_like", "r", "t")]
+        t = [t for t in find_tensions(make_map(rows, links)) if "r<=t2" in t["ids"]]
+        self.assertEqual([set(x["ids"]) for x in t], [{"r<=t2", "o"}])
+        self.assertNotIn("Ref other", t[0]["refs"])
+
+    def test_own_ruling_in_the_premise_case(self):
+        links = [link("follows_from", "t", "p"), link("rules_like", "r", "t")]
+        agrees = self.rows() + [pos("own", "rambam", "c2", "yesh", according_to="self")]
+        self.assertFalse(any(t["rule"] == "inherited" for t in find_tensions(make_map(agrees, links))))
+        clashes = self.rows() + [pos("own", "rambam", "c2", "ein", according_to="self")]
+        found = [set(t["ids"]) for t in find_tensions(make_map(clashes, links)) if t["rule"] == "inherited"]
+        self.assertIn({"r<=p", "own"}, found)
+
+    def test_non_clashing_own_row_is_not_agreement(self):
+        links = [link("follows_from", "t", "p"), link("rules_like", "r", "t")]
+        for stance, extra in (("not_this_principle", {}), ("split", {"conditions": "plain text"})):
+            rows = self.rows() + [pos("own", "rambam", "c2", stance, according_to="self", **extra)]
+            found = [set(t["ids"]) for t in find_tensions(make_map(rows, links)) if t["rule"] == "inherited"]
+            self.assertIn({"r<=p", "o"}, found, stance)
+
+    def test_split_on_the_premise_side_is_agreement(self):
+        links = [link("follows_from", "t", "p"), link("rules_like", "r", "t")]
+        split = {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"]}, "text": "t"}
+        rows = self.rows() + [pos("own", "rambam", "c2", "split", according_to="self", conditions=split)]
+        found = lambda level: [t for t in find_tensions(make_map(rows, links, features={"c2": {"level": level}}))
+                               if t["rule"] == "inherited"]
+        self.assertEqual(found("rabbinic"), [])
+        self.assertTrue(found("torah"))
+
+    def test_premise_chain_keeps_to_one_branch(self):
+        rows = [pos("t", "y", "c1", "yesh", branch="B1"), pos("t2", "y", "c2", "yesh", branch="B2"),
+                pos("r", "rambam", "c1", "yesh", according_to="self"), pos("o", "rambam", "c3", "ein", according_to="self")]
+        links = [link("follows_from", "t", "t2"), link("rules_like", "r", "t")]
+        self.assertFalse(any(t["rule"] == "inherited" for t in find_tensions(make_map(rows, links))))
+
+    def test_premise_chain_keeps_to_one_reader(self):
+        rows = [pos("t", "y", "c1", "yesh", according_to="r1"), pos("t2", "y", "c2", "yesh", according_to="r2"),
+                pos("r", "rambam", "c1", "yesh", according_to="self"), pos("o", "rambam", "c3", "ein", according_to="self")]
+        links = [link("follows_from", "t", "t2"), link("rules_like", "r", "t")]
+        self.assertFalse(any(t["rule"] == "inherited" for t in find_tensions(make_map(rows, links))))
+
+    def test_code_hop_reported_once(self):
+        rows = self.rows() + [pos("t3", "y", "c1", "yesh", according_to="self")]
+        links = [link("follows_from", "t", "p"), link("follows_from", "t3", "p"), link("rules_like", "r", "t"),
+                 link("rules_like", "r", "t3")]
+        found = [t for t in find_tensions(make_map(rows, links)) if t["rule"] == "inherited"]
+        self.assertEqual([set(t["ids"]) for t in found], [{"r<=p", "o"}])
+
+    def test_stance_note_takes_the_outcome_only(self):
+        m = make_map(self.rows(), [link("follows_from", "t", "p"), link("rules_like", "r", "t", stance_note="n")])
+        self.assertFalse(any(t["rule"] == "inherited" for t in find_tensions(m)))
+
+
+    def test_own_ruling_on_another_branch(self):
+        rows = [pos("t", "y", "c1", "yesh"), pos("p", "z", "c2", "yesh"),
+                pos("r", "rambam", "c1", "yesh", according_to="self", branch="B1"),
+                pos("o", "rambam", "c3", "ein", according_to="self", branch="B1")]
+        links = [link("follows_from", "t", "p"), link("rules_like", "r", "t")]
+        inherited = lambda extra: [set(t["ids"]) for t in find_tensions(make_map(rows + extra, links))
+                                   if t["rule"] == "inherited"]
+        agrees_elsewhere = [pos("own", "rambam", "c2", "yesh", according_to="self", branch="B2")]
+        self.assertIn({"r<=p", "o"}, inherited(agrees_elsewhere))
+        clashes_elsewhere = [pos("own", "rambam", "c2", "ein", according_to="self", branch="B2")]
+        self.assertNotIn({"r<=p", "own"}, inherited(clashes_elsewhere))
+
+    def test_own_branch_row_does_not_shadow_itself(self):
+        rows = self.rows() + [pos("own", "rambam", "c2", "ein", according_to="self", branch="B1")]
+        m = make_map(rows, [link("follows_from", "t", "p"), link("rules_like", "r", "t")])
+        t = next(t for t in find_tensions(m) if set(t["ids"]) == {"r<=p", "own"})
+        self.assertEqual(t["kind"], "unanswered")
+
+    def chain(self, rows):
+        links = [link("follows_from", a["id"], b["id"]) for a, b in zip(rows, rows[1:])]
+        return ft.premises(ft.context(make_map(rows, links)), rows[0]["id"])
+
+    def test_premise_chain_keeps_to_one_reader_over_many_hops(self):
+        rows = [pos("t1", "y", "c1", "yesh"), pos("t2", "y", "c2", "yesh", according_to="amora"),
+                pos("t3", "y", "c3", "yesh"), pos("t4", "y", "c4", "yesh", according_to="amora2")]
+        self.assertEqual(self.chain(rows), ["t1", "t2", "t3"])
+
+    def test_premise_chain_keeps_to_one_branch_over_many_hops(self):
+        rows = [pos("t1", "y", "c1", "yesh"), pos("t2", "y", "c2", "yesh", branch="B1"),
+                pos("t3", "y", "c3", "yesh"), pos("t4", "y", "c4", "yesh", branch="B2")]
+        self.assertEqual(self.chain(rows), ["t1", "t2", "t3"])
+
+    def test_inherited_teiku_premise_stays_teiku(self):
+        rows = [pos("a", "x", "c1", "yesh", according_to="self"), pos("o", "x", "c3", "ein", according_to="self"),
+                pos("b", "y", "c2", "safek", according_to="self", status="teiku")]
+        found = [set(t["ids"]) for t in find_tensions(make_map(rows, [link("follows_from", "a", "b")]))]
+        self.assertNotIn({"a<=b", "o"}, found)
+
+
+class ExternalStance(unittest.TestCase):
+    def maps(self, **stance):
+        x = {"id": "e1", "principle": "p2", "authority": "x", "claim": "...", "refs": [], **stance}
+        m1 = make_map([pos("a", "x", "c1", "yesh")], pid="p1", external=[x])
+        m2 = make_map([pos("q", "x", "k1", "ein"), pos("r", "x", "k2", "yesh"),
+                       pos("s", "x", "k3", "ein", status="rejected")], pid="p2")
+        return [m1, m2]
+
+    def test_clashing_rows(self):
+        self.assertEqual(external_checks(self.maps(stance="yesh"))[0]["conflicts"], ["q"])
+
+    def test_no_stance_no_comparison(self):
+        self.assertEqual(external_checks(self.maps())[0]["conflicts"], [])
+
+    def test_teiku_row_does_not_clash(self):
+        maps = self.maps(stance="yesh")
+        maps[1]["positions"].append(pos("t", "x", "k4", "safek", status="teiku"))
+        maps[1]["positions"].append(pos("u", "x", "k5", "safek"))
+        self.assertEqual(external_checks(maps)[0]["conflicts"], ["q", "u"])
+
+    def test_split_stance_is_not_compared(self):
+        x = external_checks(self.maps(stance="split"))[0]
+        self.assertEqual(x["conflicts"], [])
+        self.assertEqual(ft.external_verdict(x), "split stance; not compared")
+
+    def test_split_row_is_listed_as_not_placed(self):
+        maps = self.maps(stance="yesh")
+        maps[1]["positions"].append(pos("s", "x", "k4", "split", conditions="plain"))
+        x = external_checks(maps)[0]
+        self.assertEqual([x["conflicts"], x["unplaced"]], [["q"], ["s"]])
+        self.assertIn("split rows not placed: `s`", ft.external_verdict(x))
+
+    def test_safek_claim_leaves_split_rows_unlisted(self):
+        maps = self.maps(stance="safek")
+        maps[1]["positions"].append(pos("s", "x", "k4", "split", conditions="plain"))
+        self.assertEqual(external_checks(maps)[0]["unplaced"], [])
+
+    def test_checker_rejects_a_non_string_stance(self):
+        x = {"id": "e1", "authority": "x", "refs": ["Berakhot 2a:1"], "quote_he": "", "stance": ["yesh"]}
+        with mock.patch("check_map.check_source", return_value=[]):
+            self.assertEqual(len(check_external(x, {"x": "Amora"})), 1)
+
+    def test_checker_rejects_a_bad_stance(self):
+        x = {"id": "e1", "authority": "x", "refs": ["Berakhot 2a:1"], "quote_he": "", "stance": "maybe"}
+        with mock.patch("check_map.check_source", return_value=[]):
+            self.assertEqual(check_external(x, {"x": "Amora"}), ["external e1: bad stance maybe"])
 
 
 class Report(unittest.TestCase):

@@ -38,7 +38,7 @@ points the right way, or whether the map is complete. That is left to review.
 | `cases` | `{id, title, summary, refs, features, features_note}`. A case is the concrete situation a sugya rules on. `title` is optional: a short English label of two to five words ("Kutim wine", "Get if I die") that the viewer shows in place of the daf. `features` and `features_note` are optional; see Features below. |
 | `positions` | See below. |
 | `links` | See below. |
-| `external_propositions` | Optional. `{id, principle, claim, authority, refs, quote_he}`: a statement about another principle that a position here depends on. A stub, not a map of that principle; `principle` is that principle's future slug and need not be in `principles.json` yet. |
+| `external_propositions` | Optional. `{id, principle, claim, authority, refs, quote_he, stance}`: a statement about another principle that a position here depends on. A stub, not a map of that principle; `principle` is that principle's future slug and need not be in `principles.json` yet. `stance` is optional: where the claim is a stance on that principle itself (`yesh`, `ein`, `split` or `safek`), `tools/find_tensions.py` compares it with the authority's rows there once that principle is mapped. |
 | `open_questions` | `{q, refs}`: questions the map surfaces. |
 | `excluded_hits` | `{ref, reason}`: search hits that are not this principle. |
 
@@ -118,6 +118,27 @@ two rows' cases fall on the sides their stances claim. Two structured
 conditions are never compared as text: if their features don't separate the
 rows, the tension stays unanswered.
 
+A `split` row clashes with a `yesh` or `ein` row of the same authority in
+another case unless that case falls on the split's side of the same stance. With
+structured sides the finder places the case by its features; a case it cannot
+place stays unanswered. A split whose condition is plain text cannot be placed,
+so the finder reports the pair as `unchecked`, apart from what it explains.
+Against a split, a `when` row is compared with the split's opposite side only,
+not with the split's own case.
+A `safek` row clashes with any `yesh` or `ein` row of the same authority, unless
+its status is `teiku` (the doubt is the text's, not the authority's). A code's
+`safek` is explained only where the Talmud itself leaves the same case open: a
+`teiku` safek of a Tanna, an Amora or the anonymous Gemara (in their own words
+or as reader), from a source rather than `llm_inferred`. Another code's or a
+commentator's doubt, or a contested one, does not explain it.
+A `safek` row is not compared with a `split` row (nor a split with a split):
+neither is a definite stance the other could be placed against.
+The finder also has no way to see that an `ein` holds only to be stringent. By
+the Ran (Ran on Gittin 12b:16, quoted in Beit Yosef, Even HaEzer 131:6:1),
+Torah law's "no bereira" is a stringency, so a strict `ein` and a doubtful
+`safek` in Torah law are one rule; pairs a reviewer settled that way are listed
+in `KNOWN_FALSE_POSITIVES` in `tools/find_tensions.py`.
+
 ## Evidence tiers
 
 Strongest first. A tier says who stands behind the row, and the checker
@@ -193,7 +214,7 @@ the ruling; a commentator's reading is `according_to` that commentator.
 | `rules_like` | position → position | `from` (a code) rules like `to` (the row whose side the halacha follows). Same case, different authorities. |
 
 Only a code's row starts a `rules_like` link: `rambam` or `shulchan_arukh`
-(`CODES` in `tools/check_map.py`). Other authorities who rule, such as the Rema
+(`CODES` in `tools/mapdata.py`). Other authorities who rule, such as the Rema
 or the Rif, are not codes here; their rulings are positions like any other, and
 a new code needs an entry in `CODES` and in this section.
 
