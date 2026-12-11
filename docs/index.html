@@ -108,7 +108,7 @@ svg.links marker path { stroke: none; opacity: 1; }
 .pill { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); }
 .pill.asked { border-color: var(--safek); color: var(--safek); }
 .stance { color: #fff; border: 0; background: var(--c); }
-.linkbtn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline; }
+.linkbtn { display: inline; vertical-align: top; font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline; }
 .refs a { margin-right: 8px; white-space: nowrap; }
 .refs a.daf { margin-left: -5px; font-size: 0.8em; color: #888; }
 .empty { color: var(--muted); }
@@ -180,6 +180,24 @@ table.opmx { border-collapse: collapse; font-size: 13px; width: 100%; }
   body:not([data-view="grid"]) .legend { display: none; }
 }
 body:not([data-view="grid"]) .gridonly { display: none; }
+/* What if: a simulation, never the text. Dashed amber frames everything it touches. */
+.simbar { max-width: 1400px; margin: 0 auto; padding: 0 16px 10px; }
+.simbar[hidden] { display: none; }
+.simbox { border: 2px dashed var(--split); background: color-mix(in srgb, var(--split) 12%, var(--panel)); border-radius: 10px; padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+.simbox p { margin: 0; flex: 1 1 40ch; }
+.simbox .muted { display: block; font-size: 13px; }
+.simbtn, .simbox button { font: inherit; font-size: 13px; border: 1px solid var(--split); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 3px 10px; cursor: pointer; }
+.simtag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--split); border: 1px dashed var(--split); border-radius: 4px; padding: 0 5px; }
+.simnote { border-left: 3px dashed var(--split); padding: 4px 10px; margin: 10px 0; font-size: 14px; }
+body.simulating[data-view="grid"] #view, .simframe { outline: 2px dashed var(--split); outline-offset: -1px; }
+.chip.sim-fallen { opacity: .5; background-image: linear-gradient(135deg, transparent 38%, var(--ink) 38% 62%, transparent 62%); }
+.chip.sim-assumed { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--split); }
+.chip.sim-unsupported { opacity: .75; outline: 2px dashed var(--split); outline-offset: 1px; }
+.chip.sim-unmoored { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--ein); }
+.mix.sim-hit { box-shadow: 0 0 0 2px var(--split); }
+svg.links path.sim { stroke-width: 3; opacity: 1; }
+ol.hops { margin: 4px 0; padding-left: 20px; font-size: 14px; }
+.simbox details summary, #detail details summary { cursor: pointer; color: var(--muted); font-size: 13px; }
 footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13px; color: var(--muted); }
 </style>
 </head>
@@ -196,6 +214,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
       <p><b>Less reliable:</b> which side a reading puts someone on, where the sugya ends up (the status), and the links between positions. Least reliable: rows marked <i>model-inferred</i>, where the Gemara does not say it outright and the reading is the model's own (drawn dotted or dashed; the "Hide model-inferred" checkbox hides them). The Tensions tab lists what the map records: its open questions, the self-contradictions the Gemara or a commentator raises (with how each is answered), and the disputes. They carry the same caveats as the rest of the map. A script also looks for contradictions the map doesn't record yet; those machine candidates are unchecked, and are linked from the Tensions tab as questions to take to the text, not findings.</p>
       <p><b>What is missing.</b> Only the Bavli: its Tannaim and Amoraim, plus Tosafot (its own views and the questions it asks, marked "asked by Tosafot"), and on ברירה and דבר שלא בא לעולם the rulings of the Rambam and the Shulchan Arukh with whom each rules like. No Yerushalmi; other Rishonim and Acharonim appear only where a row cites them. Sugyot were found by searching for the term, so a sugya that uses the idea without the word may be missing.</p>
       <p><b>Good for:</b> finding the sugyot on a topic, seeing the shape of a machloket across Shas, and questions to bring to your learning. <b>Not for:</b> practical halacha (ask a rav), replacing learning the sugya inside, or citing as an authority on what someone holds.</p>
+      <p><b>What if.</b> A position's details may offer "What if this holds?" or "What if this falls?". That is a simulation: it follows only the links the map already records. A row is pushed aside only by a link that blocks or swaps it. A row that commits to a fallen row falls with it; a row the Gemara proves from a fallen row only loses that proof, and stays standing; a row that merely agrees with it is untouched. It follows links downward only: assuming a row does not assume the premises it rests on, and it cannot follow claims about another principle. The Gemara does not draw these conclusions, and nothing is added to the map. While it is on, a banner says so and a dashed amber frame marks what it changes; the Tensions tab and the table across the principle stay as the map records them.</p>
       <p><b>Found a mistake?</b> <a href="https://github.com/TorahApp/eilu-veilu/issues">Open an issue</a> with the reference and what the text says.</p>
     </div>
   </details>
@@ -215,6 +234,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
   <label class="gridonly"><input type="checkbox" id="all-links"> Show all links</label>
   <div class="legend" id="legend"></div>
 </div>
+<div class="simbar" id="sim" hidden></div>
 <main>
   <div id="view" class="card"></div>
   <aside id="detail" class="card"><p class="empty">Pick a dot to see who holds what, whose reading it is, and the source. Pick a name or a column to see everything for that authority or case.</p></aside>
@@ -224,6 +244,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
   <a href="https://github.com/Shaun-Regenbaum/talmud">talmud.dev</a>, built on Sefaria's person topics.
   Data and source: <a href="https://github.com/TorahApp/eilu-veilu">github.com/TorahApp/eilu-veilu</a>.
 </footer>
+<script src="propagate.js"></script>
 <script>
 const STANCE = {
   yesh: ["var(--yesh)", "Yesh: holds it"], ein: ["var(--ein)", "Ein: rejects it"],
@@ -253,7 +274,8 @@ const OUTCOME = { answered: "Answered", teyuvta: "Refuted (teyuvta)", teiku: "Le
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const state = { tab: "grid", sel: null, opCase: "", q: "" };
+// sim: the "What if" scenario, { mode: "assume" | "drop", id }, or null.
+const state = { tab: "grid", sel: null, opCase: "", q: "", sim: null };
 // Per principle: what a cold visit selects, and the "Start here" picks. Each is "<kind>:<id>".
 const START = {
   bereira: { start: "position:p_yochanan_barrel", picks: [
@@ -370,13 +392,17 @@ function chipClass(p) {
   if (!FINAL.has(p.status)) cls.push("faded");
   if (p.status === "contested") cls.push("soft");
   if (p.evidence === "llm_inferred") cls.push("ai");
+  const mark = simMark(p.id);
+  if (mark) cls.push(SIM_CLASS[mark]);
   return cls.join(" ");
 }
 function chip(p) {
-  const label = `${byId[p.authority].name}: ${stanceInfo(p.stance)[1]} (${STATUS[p.status]}), ${caseFull(byId[p.case])}`;
+  const mark = simMark(p.id);
+  const label = `${byId[p.authority].name}: ${stanceInfo(p.stance)[1]} (${STATUS[p.status]}), ${caseFull(byId[p.case])}${mark ? `. Simulation, not the text: ${SIM_MARK[mark]}` : ""}`;
   return `<button class="${chipClass(p)}" style="--c:${stanceInfo(p.stance)[0]}" data-pos="${esc(p.id)}" title="${esc(label)}" aria-label="${esc(label)}"></button>`;
 }
 
+const SIM_LEGEND = [["sim-assumed", "assumed"], ["sim-fallen", "falls"], ["sim-unsupported", "loses its support"], ["sim-unmoored", "code unmoored"]];
 function renderLegend() {
   const stances = Object.entries(STANCE).map(([, [c, l]]) => `<span><i class="chip" style="--c:${c}"></i>${l}</span>`);
   const marks = [
@@ -384,6 +410,7 @@ function renderLegend() {
     `<span><i class="chip faded" style="--c:var(--other)"></i>Not the conclusion</span>`,
     `<span><i class="chip ai" style="--c:var(--other)"></i>Model-inferred</span>`,
   ];
+  if (SIM) marks.push(...SIM_LEGEND.map(([cls, label]) => `<span><i class="chip ${cls}" style="--c:var(--other)"></i>Simulated: ${label}</span>`));
   $("#legend").innerHTML = stances.concat(marks).join("");
 }
 
@@ -434,7 +461,8 @@ function mixHtml(key, s) {
   const lines = counts.map(([st, xs]) => `${stanceInfo(st)[1]} (${xs.length}): ${[...new Set(xs.map(who))].join(", ")}`);
   const title = [`${s.rowLabel} · ${s.colLabel}`, ...lines].join("\n");
   const bar = counts.map(([st, xs]) => `<i style="flex:${xs.length};background:${stanceInfo(st)[0]}"></i>`).join("");
-  return `<button class="mix" data-sum="${esc(key)}" title="${esc(title)}" aria-label="${esc(title)}"><span class="bar">${bar}</span>${s.ps.length}</button>`;
+  const hit = s.ps.some(p => simMark(p.id)) ? " sim-hit" : "";
+  return `<button class="mix${hit}" data-sum="${esc(key)}" title="${esc(title)}" aria-label="${esc(title)}"><span class="bar">${bar}</span>${s.ps.length}</button>`;
 }
 
 // Build the grid's HTML and its model (GRID: summary cells and where folded rows are drawn).
@@ -509,7 +537,7 @@ function gridEl(id) {
 
 function linksToDraw() {
   const id = state.sel?.kind === "position" ? state.sel.id : null;
-  const mine = l => $("#all-links").checked || l.from === id || l.to === id;
+  const mine = l => $("#all-links").checked || l.from === id || l.to === id || SIM?.links.has(l.id);
   return M.links.filter(l => mine(l) && linkShown(l));
 }
 function centerOf(el, box) {
@@ -538,7 +566,7 @@ function drawLinks() {
     if (!colors.includes(color)) colors.push(color);
     // Stop at the target dot's edge, back along the arc's last tangent, so the arrowhead is not under the dot.
     const [ex, ey] = [x2 + ARROW_GAP / Math.SQRT2, y2 - ARROW_GAP / Math.SQRT2];
-    return `<path d="M${x1},${y1} C${x1 + bend},${y1 - bend} ${x2 + bend},${y2 - bend} ${ex},${ey}" stroke="${color}" marker-end="url(#arrow-${colors.indexOf(color)})" ${l.evidence === "llm_inferred" ? 'stroke-dasharray="4 3"' : ""}/>`;
+    return `<path ${SIM?.links.has(l.id) ? 'class="sim" ' : ""}d="M${x1},${y1} C${x1 + bend},${y1 - bend} ${x2 + bend},${y2 - bend} ${ex},${ey}" stroke="${color}" marker-end="url(#arrow-${colors.indexOf(color)})" ${l.evidence === "llm_inferred" ? 'stroke-dasharray="4 3"' : ""}/>`;
   });
   const markers = colors.map((c, i) => `<marker id="arrow-${i}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:${c}"/></marker>`);
   svg.innerHTML = `<defs>${markers.join("")}</defs>${paths.join("")}`;
@@ -574,6 +602,7 @@ function positionDetail(p) {
   const out = M.links.filter(l => l.from === p.id), inn = M.links.filter(l => l.to === p.id);
   return `<h2>${esc(a.name)} <span class="he">${esc(a.he)}</span></h2>
     <div class="muted">${esc(generationLabel(a))}${sage?.places?.length ? " · " + esc(sage.places.join(", ")) : ""}${a.sage ? ` · <a href="https://www.sefaria.org/topics/${encodeURIComponent(a.sage)}" target="_blank" rel="noopener">Sefaria</a>` : ""}</div>
+    ${simHere(p)}
     <div class="quote he">${esc(p.quote_he)}</div>
     <dl>
       <dt>Stance</dt><dd><span class="pill stance" style="--c:${stanceInfo(p.stance)[0]}">${esc(stanceInfo(p.stance)[1])}</span>${p.conditions ? ` <span class="muted">${esc(p.conditions.text ?? p.conditions)}</span>` : ""}</dd>
@@ -585,6 +614,7 @@ function positionDetail(p) {
       <dt>Sources</dt><dd>${refLinks(p.refs)}</dd>
     </dl>
     ${p.note ? `<p>${esc(p.note)}</p>` : ""}
+    ${simActions(p)}
     ${out.length + inn.length ? `<h3>Links</h3><ul>${out.map(l => linkLine(l, true)).join("")}${inn.map(l => linkLine(l, false)).join("")}</ul>` : ""}`;
 }
 function positionItem(p, show) {
@@ -613,7 +643,7 @@ function summaryDetail(s) {
   return `<h2>${esc(s.rowLabel)}</h2><div class="muted">${esc(s.colLabel)} · folded, click its heading to unfold</div>
     ${groups.map(([st, xs]) => `<h3><span class="pill stance" style="--c:${stanceInfo(st)[0]}">${esc(stanceInfo(st)[1])}</span> ${xs.length}</h3><ul>${xs.map(p => positionItem(p, show)).join("")}</ul>`).join("")}`;
 }
-const DETAIL = { position: positionDetail, case: caseDetail, authority: authorityDetail, summary: summaryDetail };
+const DETAIL = { position: positionDetail, case: caseDetail, authority: authorityDetail, summary: summaryDetail, sim: simDetail };
 const EMPTY_DETAIL = `<p class="empty">Pick a dot to see who holds what, whose reading it is, and the source.</p>`;
 
 // Scroll the grid (not the page) so the selected element is in view.
@@ -629,15 +659,177 @@ function select(kind, id, scroll = false) {
   const pool = kind === "summary" ? GRID.sum : Object.hasOwn(POOL, kind) ? POOL[kind] : {};
   const item = Object.hasOwn(DETAIL, kind) && Object.hasOwn(pool, id) ? pool[id] : null;
   document.querySelectorAll(".chip.sel, .mix.sel, th.case.sel").forEach(el => el.classList.remove("sel"));
-  if (!item) { state.sel = null; $("#detail").innerHTML = EMPTY_DETAIL; return state.tab === "grid" && drawLinks(); }
+  if (!item) { state.sel = null; $("#detail").innerHTML = EMPTY_DETAIL; $("#detail").classList.remove("simframe"); return state.tab === "grid" && drawLinks(); }
   state.sel = { kind, id };
   $("#detail").innerHTML = DETAIL[kind](item);
+  $("#detail").classList.toggle("simframe", kind === "sim" || (kind === "position" && !!simMark(id)));
   const el = kind === "summary" ? $(`[data-sum="${CSS.escape(id)}"]`) : kind === "authority" ? null : gridEl(id);
   el?.classList.add("sel");
   revealInGrid(el);
   if (state.tab === "grid") drawLinks();
   if (scroll && matchMedia("(max-width: 960px)").matches) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
 }
+
+// --- What if: a simulation of what the map's own links imply, never the text. docs/propagate.js
+// holds the rules (the same as tools/propagate.py). It adds nothing to the map.
+let SIM = null;
+const SIM_MARK = { assumed: "assumed to hold", dropped: "assumed to fall", superseded: "pushed aside",
+  collapsed: "falls: it commits to a row that falls", unsupported: "loses its support: the Gemara's proof for it falls, nothing refutes it",
+  unmoored: "the reading it is cited against is pushed aside" };
+const SIM_CLASS = { assumed: "sim-assumed", dropped: "sim-fallen", superseded: "sim-fallen", collapsed: "sim-fallen",
+  unsupported: "sim-unsupported", unmoored: "sim-unmoored" };
+const SIM_FALLEN = new Set(["dropped", "superseded", "collapsed"]);
+const SIM_RULE = { defeats_inference: "the assumed row blocks its inference", reverses_attribution: "the assumed row reverses its reading" };
+// Statuses of a row the text only raises: the Gemara does not conclude it.
+const RAISED_ONLY = new Set(["contested", "hava_amina"]);
+const parseSim = s => { const [mode, id] = String(s || "").split(/:(.*)/); return (mode === "assume" || mode === "drop") && id ? { mode, id } : null; };
+const scenario = s => s.mode === "assume" ? [[s.id], []] : [[], [s.id]];
+const hideAi = () => $("#hide-ai").checked;
+const aiLink = l => l.evidence === "llm_inferred";
+// The map the simulation reads: without model-inferred links when they are hidden.
+const simInput = () => hideAi() ? { ...M, links: M.links.filter(l => !aiLink(l)) } : M;
+const simulate = s => propagate(simInput(), ...scenario(s));
+const chainLinks = r => [...Object.values(r.collapsed), ...Object.values(r.unsupported)].flatMap(x => x.via_chain);
+function simLinks(r) {
+  return new Set([...Object.values(r.superseded).map(x => x.link), ...chainLinks(r), ...r.unmoored.map(u => u.link_id)].filter(Boolean));
+}
+const rowShown = id => visible(byId[id]);  // the same filters as the grid: search, layers, final only, model-inferred
+// A position of this map, as against an external proposition a depends_on link points at.
+const isRow = id => Object.hasOwn(POOL.position || {}, id);
+// Only a live row can fall: dropping a row the Gemara already set aside changes nothing.
+const canDrop = p => FINAL.has(p.status);
+// Recompute the scenario for the current map; a stale, unknown or undroppable row ends it.
+function runSim() {
+  const p = state.sim && POOL.position?.[state.sim.id];
+  if (state.sim && (!p || (state.sim.mode === "drop" && !canDrop(p)))) state.sim = null;
+  if (!state.sim && state.sel?.kind === "sim") state.sel = { kind: "position", id: state.sel.id };
+  SIM = state.sim ? simulate(state.sim) : null;
+  if (SIM) SIM.links = simLinks(SIM);
+  POOL.sim = SIM ? { [state.sim.id]: SIM } : {};
+  document.body.classList.toggle("simulating", !!SIM);
+  renderSimBar();
+  renderLegend();
+}
+function simMark(id) {
+  if (!SIM) return null;
+  if (id === state.sim.id) return state.sim.mode === "assume" ? "assumed" : "dropped";
+  const hit = ["superseded", "collapsed", "unsupported"].find(k => Object.hasOwn(SIM[k], id));
+  return hit || (SIM.unmoored.some(u => u.id === id) ? "unmoored" : null);
+}
+const readingOf = p => p.according_to === "self" ? "in his own words" : `as ${authorityName(p.according_to)} reads him`;
+const sameRow = (p, q, keys) => keys.every(k => p[k] === q[k]);
+const lower = t => t.charAt(0).toLowerCase() + t.slice(1);
+const tiedWith = (p, keys) => M.positions.some(q => q.id !== p.id && sameRow(p, q, keys));
+// A row named by authority, case, stance and reader; status, then condition, when that still leaves two alike.
+function simSubject(p) {
+  const keys = ["authority", "case", "stance", "according_to"];
+  const parts = [`${byId[p.authority].name} on ${caseLabel(byId[p.case])}`, lower(stanceInfo(p.stance)[1]), readingOf(p)];
+  if (tiedWith(p, keys)) parts.push(lower(STATUS[p.status] || p.status));
+  if (tiedWith(p, [...keys, "status"]) && p.conditions) parts.push(p.conditions.text ?? p.conditions);
+  return parts.join(", ");
+}
+const simVerb = s => s.mode === "assume" ? "holds" : "falls";
+// A row named in full, as a button when the page shows it; an external proposition by its claim.
+const simRow = id => !isRow(id) ? (byId[id] ? endpoint(id) : esc(id)) : rowShown(id) ? `<button class="linkbtn" data-go="position:${esc(id)}">${esc(simSubject(byId[id]))}</button>`
+  : `${esc(simSubject(byId[id]))} <span class="muted">(hidden by your filters)</span>`;
+const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+// The rows a scenario touches, by kind; the codes unmoored counted once each.
+const simTouched = r => ({ fall: [...Object.keys(r.superseded), ...Object.keys(r.collapsed)], unsupported: Object.keys(r.unsupported),
+  codes: [...new Set(r.unmoored.map(u => u.id))] });
+// The rows a scenario touches that the page shows, and how many more the filters hide.
+function shownCounts(r) {
+  const t = simTouched(r), all = [...t.fall, ...t.unsupported, ...t.codes];
+  const shown = ids => ids.filter(rowShown).length;
+  return { fall: shown(t.fall), unsupported: shown(t.unsupported), codes: shown(t.codes), hidden: all.length - shown(all) };
+}
+const simShownSize = r => { const n = shownCounts(r); return n.fall + n.unsupported + n.codes; };
+// The banner's counts, with the model-inferred steps among the links it follows.
+const simCounts = r => ({ ...shownCounts(r), ai: [...r.links].filter(i => aiLink(M.links.find(l => l.id === i))).length });
+// Extra banner lines: what the simulation cannot see, and when the text only raises the assumed reading.
+function simCaveats(r) {
+  const p = byId[state.sim.id], out = [];
+  if (state.sim.mode === "assume" && (p.certainty === "possible" || RAISED_ONLY.has(p.status)))
+    out.push(`The text only raises this reading (${p.certainty === "possible" ? "as a possibility" : STATUS[p.status].toLowerCase()}); it does not conclude it.`);
+  if (r.external.length) out.push(`It also commits to ${plural(r.external.length, "claim")} about another principle, outside this map; the simulation cannot follow ${r.external.length === 1 ? "it" : "them"}.`);
+  if (state.sim.mode === "assume") out.push("It follows links downward only: the row's own premises are not assumed with it.");
+  return out;
+}
+function renderSimBar() {
+  const bar = $("#sim");
+  bar.hidden = !SIM;
+  if (!SIM) return void (bar.innerHTML = "");
+  const n = simCounts(SIM);
+  const ai = n.ai ? `, ${plural(n.ai, "step")} model-inferred` : "";
+  const hidden = n.hidden ? ` ${plural(n.hidden, n.fall + n.unsupported + n.codes ? "more row" : "row")} hidden by your filters.` : "";
+  bar.innerHTML = `<div class="simbox" role="status"><span class="simtag">Simulation</span>
+    <p><b>Not in the text.</b> What if this reading ${simVerb(state.sim)}: ${esc(simSubject(byId[state.sim.id]))}? Following only the map's own links:
+      ${plural(n.fall, "row")} ${n.fall === 1 ? "falls" : "fall"}, ${plural(n.unsupported, "row")} ${n.unsupported === 1 ? "loses its" : "lose their"} support, ${plural(n.codes, "code")} unmoored${ai}.${hidden}
+      ${simCaveats(SIM).map(c => `<span class="muted">${esc(c)}</span>`).join("")}
+      <span class="muted">The Gemara does not draw these conclusions. Each step follows a link the map records, but the Gemara's reasoning may not carry over; check every one against its source.</span></p>
+    <button data-go="sim:${esc(state.sim.id)}">Steps</button><button data-sim="reset">End simulation</button></div>`;
+}
+// On a narrow screen the banner sits above the grid: bring it into view when a simulation starts.
+function showSimBar() {
+  const box = $("#sim").getBoundingClientRect();
+  if (box.top < 0 || box.bottom > innerHeight) $("#sim").scrollIntoView({ block: "start" });
+}
+function startSim(spec) {
+  const was = state.sim?.id;
+  state.sim = spec === "reset" ? null : parseSim(spec);
+  if (state.sim) state.sel = { kind: "sim", id: state.sim.id };
+  else if (state.sel?.kind === "sim") state.sel = { kind: "position", id: was };
+  render();
+  if (state.sim) showSimBar();
+}
+// One step: the cited link, with its quote and refs, so the reader can check that it carries over.
+function hopLine(id) {
+  const l = M.links.find(x => x.id === id);
+  const tag = aiLink(l) ? ' <span class="pill">model-inferred</span>' : "";
+  return `<li>${simRow(l.from)} ${esc(linkInfo(l)[1])} ${simRow(l.to)}. <span class="he">${esc(l.quote_he)}</span> ${refLinks(l.refs)}${tag}</li>`;
+}
+// The immediate step, and the rest of a long chain folded away.
+function chainSteps(ids) {
+  const rest = ids.slice(1);
+  return `<ol class="hops">${hopLine(ids[0])}</ol>${rest.length ? `<details><summary>${plural(rest.length, "more step")} back to the root</summary><ol class="hops" start="2">${rest.map(id => hopLine(id)).join("")}</ol></details>` : ""}`;
+}
+const simSection = (title, items) => `<h3>${esc(title)} (${items.length})</h3>${items.length ? `<ul>${items.join("")}</ul>` : `<p class="empty">None.</p>`}`;
+const chainItem = verb => x => `<li>${simRow(x.id)} <span class="muted">${verb}, ${plural(x.via_chain.length, "step")} from</span> ${simRow(x.root)}${chainSteps(x.via_chain)}</li>`;
+// When a split code still has a backer, but only for the other side of its split.
+const otherSide = (u, id) => byId[u.id].stance === "split" && byId[id].stance !== byId[u.target_id].stance;
+function backers(u) {
+  if (!u.still_backed_by.length) return "with no other row it is cited against";
+  const one = id => `${simRow(id)}${otherSide(u, id) ? ' <span class="muted">(the other side of its split only)</span>' : ""}`;
+  return `still cited against ${u.still_backed_by.map(one).join(", ")}`;
+}
+function simDetail(r) {
+  const sup = Object.values(r.superseded).map(x => `<li>${simRow(x.id)} <span class="muted">${esc(SIM_RULE[x.rule])}</span><ol class="hops">${hopLine(x.link)}</ol></li>`);
+  const col = Object.values(r.collapsed).map(chainItem("falls: it commits to a row that falls"));
+  const uns = Object.values(r.unsupported).map(chainItem("loses its support: the Gemara's proof for it falls"));
+  const unm = r.unmoored.map(u => `<li>${simRow(u.id)} <span class="muted">its ruling stands, but the reading it is cited against is pushed aside; ${backers(u)}</span><ol class="hops">${hopLine(u.link_id)}</ol></li>`);
+  const ext = r.external.map(x => `<li>${simRow(x.to)} <span class="muted">a claim about another principle: not followed</span><ol class="hops">${hopLine(x.link_id)}</ol></li>`);
+  return `<h2><span class="simtag">Simulation</span> What if this ${simVerb(state.sim)}?</h2>
+    <p class="simnote"><b>Not in the text.</b> This takes as ${state.sim.mode === "assume" ? "the conclusion" : "fallen"}: ${esc(simSubject(byId[state.sim.id]))}. It follows the links the map records, one step at a time. A row that commits to a fallen row falls with it; a row the Gemara proves from it only loses that proof. The Gemara does not say any of this; a link may not carry over the way the simulation assumes, so check each step against its source.</p>
+    ${simCaveats(r).map(c => `<p class="simnote">${esc(c)}</p>`).join("")}
+    ${state.sim.mode === "assume" ? simSection("Pushed aside", sup) : ""}${simSection("Falls with it", col)}${simSection("Loses its support", uns)}${simSection("Codes unmoored", unm)}
+    ${ext.length ? simSection("Not followed", ext) : ""}
+    <p><button class="simbtn" data-sim="reset">End simulation</button></p>`;
+}
+// The note on a row the current simulation touches.
+function simHere(p) {
+  const mark = simMark(p.id);
+  return mark ? `<p class="simnote"><span class="simtag">Simulation</span> Here this row: ${esc(SIM_MARK[mark])}. Not in the text. <button class="linkbtn" data-go="sim:${esc(state.sim.id)}">See the steps</button></p>` : "";
+}
+// "What if" buttons, offered only where the scenario would change a row the page shows, and not for the one running.
+function simActions(p) {
+  const active = s => state.sim?.mode === s.mode && state.sim.id === s.id;
+  const acts = [["assume", "What if this holds?"], ["drop", "What if this falls?"]]
+    .filter(([mode]) => mode === "assume" || canDrop(p))
+    .filter(([mode]) => !active({ mode, id: p.id }) && simShownSize(simulate({ mode, id: p.id })));
+  return acts.length ? `<h3>What if</h3><p class="muted">A simulation of what the map's links imply. Not in the text.</p>
+    <div class="row">${acts.map(([mode, label]) => `<button class="simbtn" data-sim="${mode}:${esc(p.id)}">${label}</button>`).join("")}</div>` : "";
+}
+// A line for a section the simulation does not change.
+const simUnchanged = what => SIM ? `<p class="simnote"><span class="simtag">Simulation</span> ${esc(what)}</p>` : "";
 
 function renderTensions() {
   const named = l => [l.from, l.to].some(id => byId[byId[id]?.authority] && nameMatches(byId[byId[id].authority]));
@@ -657,6 +849,7 @@ function renderTensions() {
       ${l.resolution ? `<div>${resolutionHtml(l.resolution)}</div>` : ""}</section>`;
   const candidates = `https://github.com/TorahApp/eilu-veilu/blob/main/docs/data/${encodeURIComponent(M.principle.id)}/tensions.md`;
   $("#view").innerHTML = `<div class="list">
+    ${simUnchanged("Tensions shown are the map's, not the simulation's.")}
     <p class="muted">The questions, contradictions and disputes recorded in the map. A script also looks for contradictions the map does not record:
       <a href="${esc(candidates)}" target="_blank" rel="noopener">machine candidates (unchecked)</a>, each a question to take to the text.</p>
     <h2>Open questions</h2>${(M.open_questions || []).map(q => `<section>${esc(q.q)}<div>${refLinks(q.refs)}</div></section>`).join("")}
@@ -667,8 +860,10 @@ function renderTensions() {
 }
 
 function opinionItem(p) {
-  const tags = [authorityName(p.according_to), STATUS[p.status] || p.status, p.evidence === "llm_inferred" && "model-inferred"].filter(Boolean);
-  return `<li class="${FINAL.has(p.status) ? "" : "faded"}"><button class="linkbtn" data-go="position:${esc(p.id)}">${esc(byId[p.authority].name)}</button>
+  const mark = simMark(p.id);
+  const tags = [authorityName(p.according_to), STATUS[p.status] || p.status, p.evidence === "llm_inferred" && "model-inferred",
+    mark && `simulated: ${SIM_MARK[mark]}`].filter(Boolean);
+  return `<li class="${FINAL.has(p.status) && !SIM_FALLEN.has(mark) ? "" : "faded"}"><button class="linkbtn" data-go="position:${esc(p.id)}">${esc(byId[p.authority].name)}</button>
     <br><span class="muted">${esc(tags.join(" · "))}</span></li>`;
 }
 function opinionCase(c, ps, stances) {
@@ -722,10 +917,11 @@ function renderOpinions() {
   $("#view").innerHTML = `<div class="list">
     <h2>Across the principle</h2>
     <p class="muted">Each authority's stances and the cases they come from. Those who switch come first: they hold one stance in one case and a different one, with no overlap, in another.</p>
+    ${simUnchanged("This table is the map as recorded; the simulation does not change it. Case by case below marks the rows it touches.")}
     ${opinionMatrix(ps, stances)}
-    <h2 id="op-cases">Case by case</h2>
+    <div class="${SIM ? "simframe" : ""}"><h2 id="op-cases">Case by case</h2>
     <div class="opbar"><label class="muted">Case <select id="op-case"><option value="">All cases</option>${options}</select></label></div>
-    ${cases.map(c => opinionCase(c, ps.filter(p => p.case === c.id), stances)).join("")}</div>`;
+    ${cases.map(c => opinionCase(c, ps.filter(p => p.case === c.id), stances)).join("")}</div></div>`;
 }
 
 const RENDER = { grid: renderGrid, opinion: renderOpinions, tensions: renderTensions };
@@ -745,6 +941,7 @@ function writeHash(pushFrom) {
   if (state.opCase) h.set("case", state.opCase);
   fold.forEach(k => h.append("f", k));
   if (state.sel) h.set("sel", `${state.sel.kind}:${state.sel.id}`);
+  if (state.sim) h.set("sim", `${state.sim.mode}:${state.sim.id}`);
   Object.entries(CHECKS).forEach(([k, s]) => $(s).checked && h.set(k, "1"));
   if ($("#filter").value.trim()) h.set("q", $("#filter").value.trim());
   Object.keys(LAYERS).filter(k => !layers.has(k)).forEach(k => h.append("hide", k));
@@ -759,6 +956,7 @@ function readHash() {
   fold.clear(); h.getAll("f").forEach(k => fold.add(k));
   state.tab = TABS.includes(h.get("tab")) ? h.get("tab") : defaultTab();
   state.opCase = h.get("case") || "";
+  state.sim = parseSim(h.get("sim"));
   Object.entries(CHECKS).forEach(([k, s]) => { $(s).checked = h.get(k) === "1"; });
   $("#filter").value = h.get("q") || ""; state.q = normName($("#filter").value.trim());
   layers.clear(); Object.keys(LAYERS).filter(k => !h.getAll("hide").includes(k)).forEach(k => layers.add(k));
@@ -778,6 +976,7 @@ function render() {
   [...fold].filter(k => !keys.has(k)).forEach(k => fold.delete(k));
   if (!M.cases.some(c => c.id === state.opCase)) state.opCase = "";
   document.body.dataset.view = state.tab;
+  runSim();
   if (state.tab !== "grid") gridHtml(); // a folded summary can be selected from any tab
   RENDER[state.tab]();
   select(state.sel?.kind, state.sel?.id);
@@ -809,6 +1008,7 @@ function assemble(principle, caseDocs, registry) {
 // Drop the current map and its view, so a failed load leaves nothing stale behind.
 function clearMap() {
   M = null; byId = {}; POOL = {}; state.sel = null; GRID = { sum: {}, posCell: {}, caseCol: {} };
+  SIM = null; document.body.classList.remove("simulating"); renderSimBar(); renderLegend();
   $("#view").innerHTML = ""; $("#detail").innerHTML = EMPTY_DETAIL; $("#starts").innerHTML = "";
   $("#title-he").textContent = ""; $("#lede").textContent = "Loading…";
 }
@@ -837,8 +1037,9 @@ async function load(name, sel) {
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab],[data-layer]");
+  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab],[data-layer],[data-sim]");
   if (!t) return;
+  if (t.dataset.sim) return startSim(t.dataset.sim);
   if (t.dataset.layer) {
     const k = t.dataset.layer;
     if (layers.has(k) && layers.size === 1) return; // keep at least one layer
@@ -902,7 +1103,7 @@ async function init() {
   $("#principle").value = id;
   await load(id, id === want ? sel : undefined);
 }
-$("#principle").addEventListener("change", e => load(e.target.value).catch(showLoadError));
+$("#principle").addEventListener("change", e => { state.sim = null; load(e.target.value).catch(showLoadError); });
 renderLegend();
 renderLayers();
 init().catch(showLoadError);

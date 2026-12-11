@@ -5,7 +5,7 @@ Run from tools/: python3 -m unittest test_check_map
 import unittest
 from unittest import mock
 
-from check_map import (check_feature_schema, check_quotes, check_resolution, check_starts, check_symmetric,
+from check_map import (basis_checks, check_feature_schema, check_quotes, check_resolution, check_starts, check_symmetric,
                        condition_errors, feature_errors, optional_text_errors, quote_errors, sage_names, title_errors,
                        viewer_start_errors, parse_start, table_selectors)
 
@@ -34,6 +34,19 @@ class FeatureSchema(unittest.TestCase):
         self.assertEqual(feature_errors("c", {"level": "torah"}, SCHEMA), [])
         self.assertEqual(feature_errors("c", {"level": "x", "kind": "y"}, SCHEMA),
                          ["c: bad value 'x' for feature level", "c: unknown feature kind"])
+
+
+class Basis(unittest.TestCase):
+    def failed(self, **link):
+        return [msg for ok, msg in basis_checks(link) if not ok]
+
+    def test_follows_from_takes_either_basis_or_none(self):
+        for extra in ({}, {"basis": "derivation"}, {"basis": "agreement"}):
+            self.assertEqual(self.failed(type="follows_from", **extra), [])
+
+    def test_bad_or_misplaced_basis(self):
+        self.assertEqual(self.failed(type="follows_from", basis="x"), ["bad basis x"])
+        self.assertEqual(self.failed(type="depends_on", basis="agreement"), ["only follows_from has a basis"])
 
 
 class CaseTitle(unittest.TestCase):

@@ -53,6 +53,7 @@ MIN_NAME_LETTERS = 3  # a one-word quote of a shorter name (רב, כרב) says t
 # ordinary words through (הרבה, מרבה).
 NAME_PREFIX = "[ודכל]{0,3}"
 HONORIFICS = {"רבי", "רבן", "מר"}  # titles that name no one in particular, even where an authority is called by one
+BASES = ("derivation", "agreement")
 SPLIT_SIDES = {"yesh", "ein"}  # a split code may rule like either side, each in its own domain
 REQUIRED = {
     "authorities": {"id", "name", "he", "era"},
@@ -302,6 +303,12 @@ def rules_like_stances(l, a, b):
     ]
 
 
+def basis_checks(l):
+    """Only follows_from has a `basis`: derivation (the default) or agreement."""
+    return [(l["type"] == "follows_from" or "basis" not in l, "only follows_from has a basis"),
+            (l.get("basis", BASES[0]) in BASES, f"bad basis {l.get('basis')}")]
+
+
 def check_link(l, nodes, eras):
     label = f"link {l['id']}"
     errors = check_source(label, l["refs"], l["quote_he"])
@@ -316,7 +323,7 @@ def check_link(l, nodes, eras):
         (l["evidence"] in TIERS, f"bad evidence {l['evidence']}"),
         (l.get("status", "maskana") in STATUSES, f"bad status {l.get('status')}"),
         ((l["type"] == "contradicts") == ("resolution" in l), "contradicts, and only contradicts, has a resolution"),
-    ]
+    ] + basis_checks(l)
     if ends_ok and kind == "positions" and l["to"] in nodes["positions"]:
         a, b = nodes["positions"][l["from"]], nodes["positions"][l["to"]]
         checks += endpoint_checks(l["type"], a, b) + rules_like_from_code(l["type"], a) + rules_like_stances(l, a, b)

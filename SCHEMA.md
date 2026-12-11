@@ -166,7 +166,7 @@ endpoints.
 
 | Type | From → to | Meaning |
 |------|-----------|---------|
-| `follows_from` | position → position | `from` is derived from `to` (לטעמיה). `to` is the premise. |
+| `follows_from` | position → position | `from` is derived from `to`, or agrees with it (לטעמיה): see `basis` below. `to` is the premise. |
 | `opposes` | position → position | Two sides of one machloket: same case, different authorities. |
 | `contradicts` | position → position | Same authority, apparent self-contradiction (a kashya). Carries a `resolution`, and may say who raised it (`raised_by`). |
 | `defeats_inference` | position → position | `from` blocks the inference that produced `to` (דילמא שאני התם). |
@@ -192,6 +192,16 @@ Only `contradicts` has a `resolution: {outcome, refs, evidence, according_to, no
   reading is dropped), `teiku` or `open`.
 - `evidence` and `according_to` say whose answer it is. An answer that is ours
   is `llm_inferred` and may omit `according_to`.
+
+Only `follows_from` has `basis`, which says what kind of support it records:
+- `derivation` (the default): the Gemara derives `from` from `to` (e.g.
+  "דהא שמעינן ליה לר' יהודה דלית ליה ברירה"). Without `to`, `from` loses its proof.
+- `agreement`: `from` has its own source, and the Gemara notes that it matches
+  `to` (ואזדא לטעמיה, a list of sages who hold alike). It carries no proof.
+
+`tools/find_tensions.py` treats both alike: an agreement still shares the
+premise. `tools/propagate.py` passes a premise's fall on only through a
+derivation.
 
 A `(from, type, to)` triple appears at most once.
 

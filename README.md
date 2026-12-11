@@ -71,6 +71,7 @@ python3 tools/extract_passages.py ברירה > docs/data/bereira/passages.json
 python3 tools/check_map.py docs/data/bereira
 python3 tools/render_md.py docs/data/bereira   # regenerate map.md's tables
 python3 tools/find_tensions.py                 # regenerate each tensions.md
+python3 tools/propagate.py docs/data/bereira --assume p_yehuda_kutim_wineskin  # what-if simulation, not the text
 python3 -m unittest discover -s tools -p 'test_*.py'  # all the tests
 python3 tools/privacy_check.py
 ```
