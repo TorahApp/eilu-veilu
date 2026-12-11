@@ -21,6 +21,7 @@ below; the checker and `tools/render_md.py` work on that.
 - that ids are unique and every reference points at a real row;
 - that every ref exists and each quote occurs in its refs;
 - that each evidence tier fits whose reading it is;
+- that a `rules_like` link joins rows of agreeing stances, or says why not;
 - that case features and structured conditions use the principle's
   `feature_schema`, and that a structured condition does not exclude its own
   case.
@@ -42,7 +43,7 @@ points the right way, or whether the map is complete. That is left to review.
 | `excluded_hits` | `{ref, reason}`: search hits that are not this principle. |
 
 Refs use Sefaria segment form: `Beitzah 37b:11` for the Bavli, and
-`Tosafot on Eruvin 37b:14:1` (amud, comment, paragraph) for Tosafot. Quotes are
+`Tosafot on Eruvin 37b:14:1` (amud, comment, paragraph) for Tosafot. Where Sefaria prints the Ran on the Rif's pages (Gittin), his ref is the Rif page and comment, `Ran on Gittin 12b:16`. Quotes are
 exact substrings of a ref's Hebrew or Aramaic, nikud stripped. The repo stores refs, quotes and our own
 English annotations, never a translation.
 
@@ -200,6 +201,10 @@ A `rules_like` link must say whose statement it is: `according_to: self` with
 `explicit` when the code names the sage or gives an outcome only that side
 gives, or a commentator id with `commentator` when, say, the Maggid Mishneh or
 the Beit Yosef names the source. It is never `llm_inferred`: where no text says
-whom the code follows, there is no link. A code ruling that seems to contradict
+whom the code follows, there is no link. Its two ends normally share a stance; a `split` code
+may rule like a `yesh` or an `ein` row, each in its own domain. Any other
+pairing (say, a code that takes a sage's outcome for a reason that is not this
+principle) needs `stance_note`, a short line saying why the stances differ.
+Only `rules_like` has `stance_note`. A code ruling that seems to contradict
 its ruling on another case is a `contradicts` link only when a commentator
 raises it (`raised_by`).

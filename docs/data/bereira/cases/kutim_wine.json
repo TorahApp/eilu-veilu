@@ -213,7 +213,14 @@
    "authority": "rambam",
    "case": "kutim_wine",
    "stance": "ein",
-   "conditions": "Torah-law matters (here, wine that is tevel by Torah law)",
+   "conditions": {
+    "when": {
+     "law_level": [
+      "torah"
+     ]
+    },
+    "text": "Torah-law matters (here, wine that is tevel by Torah law)"
+   },
    "conditions_evidence": "explicit",
    "according_to": "self",
    "status": "maskana",

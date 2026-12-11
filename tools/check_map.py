@@ -34,6 +34,8 @@ LINK_ENDS = {
 SAME_AUTHORITY_AND_CASE = {"reverses_attribution", "alternative_reading"}
 RULES_LIKE_TIERS = {"explicit", "commentator"}
 CODES = {"rambam", "shulchan_arukh"}  # SCHEMA.md, "Codes": the only authorities a rules_like link starts from
+RULES_LIKE_ONLY = ("according_to", "stance_note")
+SPLIT_SIDES = {"yesh", "ein"}  # a split code may rule like either side, each in its own domain
 REQUIRED = {
     "authorities": {"id", "name", "he", "era"},
     "cases": {"id", "summary", "refs"},
@@ -53,7 +55,9 @@ SA_COMMENTARIES = "(Siftei Kohen|Turei Zahav|Me'irat Einayim|Beur HaGra|Be'ur Ha
 LOC = r"\d+(:\d+){1,2}"
 REF = re.compile("^(" + "|".join([
     rf"{TRACTATE} \d+[ab]:\d+",
+    # Commentary printed on the Talmud page (Ran on Nedarim): daf, Gemara segment, comment.
     rf"(Rashi|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
+    rf"Ran on {TRACTATE} \d+[ab]:\d+",  # Ran on the Rif (e.g. Gittin): the folio is the Rif's, not the Talmud's; then the comment
     rf"{MISHNEH_TORAH} \d+:\d+",
     rf"{RAMBAM_COMMENTARIES} on {MISHNEH_TORAH} \d+:\d+:\d+",
     rf"{SHULCHAN_ARUKH} \d+:\d+",
@@ -114,7 +118,7 @@ def attribution_errors(label, row, eras, field="according_to"):
 def rules_like_errors(label, l, eras):
     """Only rules_like says whose reading the link is: the code's own words (explicit) or a named commentator."""
     if l["type"] != "rules_like":
-        return [] if "according_to" not in l else [f"{label}: only rules_like has according_to"]
+        return [f"{label}: only rules_like has {k}" for k in RULES_LIKE_ONLY if k in l]
     if "according_to" not in l:
         return [f"{label}: rules_like needs according_to"]
     if l["evidence"] not in RULES_LIKE_TIERS:
@@ -261,6 +265,23 @@ def rules_like_from_code(link_type, a):
              f"rules_like must start at a code ({', '.join(sorted(CODES))}), not {a['authority']}")]
 
 
+def stances_agree(code, target):
+    return code == target or (code == "split" and target in SPLIT_SIDES)
+
+
+def rules_like_stances(l, a, b):
+    """A code that rules like a row of another stance says why in `stance_note`, and only then has one."""
+    if l["type"] != "rules_like":
+        return []
+    agree, has_note = stances_agree(a["stance"], b["stance"]), "stance_note" in l
+    joins = f"rules_like joins stance {a['stance']} to stance {b['stance']}"
+    return [
+        (agree or is_text(l.get("stance_note")), f"{joins}: say why in stance_note"),
+        (not has_note or is_text(l["stance_note"]), "stance_note must be non-empty text"),
+        (not (agree and has_note), f"{joins}, which agree: drop stance_note"),
+    ]
+
+
 def check_link(l, nodes, eras):
     label = f"link {l['id']}"
     errors = check_source(label, l["refs"], l["quote_he"])
@@ -277,8 +298,8 @@ def check_link(l, nodes, eras):
         ((l["type"] == "contradicts") == ("resolution" in l), "contradicts, and only contradicts, has a resolution"),
     ]
     if ends_ok and kind == "positions" and l["to"] in nodes["positions"]:
-        checks += endpoint_checks(l["type"], nodes["positions"][l["from"]], nodes["positions"][l["to"]])
-        checks += rules_like_from_code(l["type"], nodes["positions"][l["from"]])
+        a, b = nodes["positions"][l["from"]], nodes["positions"][l["to"]]
+        checks += endpoint_checks(l["type"], a, b) + rules_like_from_code(l["type"], a) + rules_like_stances(l, a, b)
     if "resolution" in l:
         errors += check_resolution(label, l["resolution"], eras)
     if l["evidence"] in TIERS:

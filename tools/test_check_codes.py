@@ -22,18 +22,18 @@ class RefPattern(unittest.TestCase):
                     "Shulchan Arukh, Yoreh De'ah 331:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1:1",
                     "Kessef Mishneh on Mishneh Torah, Rest on a Holiday 5:20:1", "Beit Yosef, Orach Chayim 397:10:1",
                     "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 209:4:1", "Be'ur HaGra on Shulchan Arukh, Choshen Mishpat 209:4",
-                    "Magen Avraham 397:12", "Mishnah Berurah 397:30"]:
+                    "Magen Avraham 397:12", "Mishnah Berurah 397:30", "Ran on Gittin 12b:16", "Ran on Nedarim 46b:3:2"]:
             self.assertRegex(ref, REF)
 
     def test_rejects_malformed(self):
         for ref in ["Mishneh Torah, Sales 22", "Mishneh Torah Sales 22:1", "Shulchan Arukh, Orach Chaim 397:10",
                     "Shulchan Arukh, Choshen Mishpat 209:4:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1",
-                    "Rashi on Mishneh Torah, Sales 22:1:1"]:
+                    "Rashi on Mishneh Torah, Sales 22:1:1", "Tosafot on Eruvin 37b:14"]:
             self.assertNotRegex(ref, REF)
 
 
-def pos(id, authority, case="c1"):
-    return {"id": id, "authority": authority, "case": case}
+def pos(id, authority, case="c1", stance="yesh"):
+    return {"id": id, "authority": authority, "case": case, "stance": stance}
 
 
 def nodes(*positions):
@@ -82,10 +82,43 @@ class RulesLike(unittest.TestCase):
         self.assertIn("link l: rules_like must start at a code (rambam, shulchan_arukh), not rav",
                       link_errors(link, pos("a", "rav"), pos("b", "shmuel")))
 
+    def test_stances_must_agree_or_be_explained(self):
+        link = rules_like(evidence="explicit", according_to="self")
+        msg = "link l: rules_like joins stance ein to stance not_this_principle: say why in stance_note"
+        self.assertIn(msg, link_errors(link, pos("a", "rambam", stance="ein"), pos("b", "rav", stance="not_this_principle")))
+        explained = rules_like(evidence="explicit", according_to="self", stance_note="Same outcome, other reason.")
+        self.assertNotIn(msg, link_errors(explained, pos("a", "rambam", stance="ein"),
+                                          pos("b", "rav", stance="not_this_principle")))
+
+    def test_stance_note_must_be_text(self):
+        args = (pos("a", "rambam", stance="ein"), pos("b", "rav", stance="not_this_principle"))
+        for note in ("", "  ", None, 3, ["x"]):
+            errors = link_errors(rules_like(evidence="explicit", according_to="self", stance_note=note), *args)
+            self.assertIn("link l: stance_note must be non-empty text", errors)
+            self.assertIn("link l: rules_like joins stance ein to stance not_this_principle: say why in stance_note",
+                          errors)
+
+    def test_no_stance_note_when_stances_agree(self):
+        msg = "link l: rules_like joins stance ein to stance ein, which agree: drop stance_note"
+        args = (pos("a", "rambam", stance="ein"), pos("b", "rav", stance="ein"))
+        self.assertIn(msg, link_errors(rules_like(evidence="explicit", according_to="self", stance_note="Why."), *args))
+        self.assertTrue(any("drop stance_note" in e for e in link_errors(
+            rules_like(evidence="explicit", according_to="self", stance_note=""), *args)))
+        self.assertEqual(link_errors(rules_like(evidence="explicit", according_to="self"), *args), [])
+
+    def test_split_code_may_follow_either_side(self):
+        link = rules_like(evidence="explicit", according_to="self")
+        for side in ("yesh", "ein"):
+            self.assertEqual(link_errors(link, pos("a", "rambam", stance="split"), pos("b", "rav", stance=side)), [])
+        self.assertTrue(any("stance_note" in e for e in link_errors(
+            link, pos("a", "rambam", stance="yesh"), pos("b", "rav", stance="split"))))
+
     def test_according_to_only_on_rules_like(self):
         link = {"id": "l", "type": "opposes", "from": "a", "to": "b", "refs": [], "quote_he": "x",
                 "evidence": "explicit", "according_to": "self"}
         self.assertIn("link l: only rules_like has according_to", link_errors(link, pos("a", "rav"), pos("b", "shmuel")))
+        self.assertIn("link l: only rules_like has stance_note",
+                      link_errors(link | {"stance_note": "x"}, pos("a", "rav"), pos("b", "shmuel")))
 
 
 class CodeRefsText(unittest.TestCase):

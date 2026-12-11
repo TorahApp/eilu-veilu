@@ -44,6 +44,15 @@
    "authority": "rambam",
    "case": "maaser_coin",
    "stance": "yesh",
+   "conditions": {
+    "when": {
+     "law_level": [
+      "rabbinic"
+     ]
+    },
+    "text": "rabbinic matters (the Kessef Mishneh: terumah nowadays is rabbinic)"
+   },
+   "conditions_evidence": "commentator",
    "according_to": "kesef_mishneh",
    "status": "maskana",
    "evidence": "commentator",
@@ -52,7 +61,7 @@
     "Kessef Mishneh on Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:16:1"
    ],
    "quote_he": "ולי נראה דרבינו לטעמיה אזיל שתרומה בזמן הזה דרבנן",
-   "note": "The redemption on whichever sela comes out takes effect. Kesef Mishneh's own reading: the Rambam relies on bereira because tithes nowadays are rabbinic."
+   "note": "The redemption on whichever sela comes out takes effect. Kesef Mishneh's own reading: the Rambam follows his own view, since terumah nowadays is rabbinic (תרומה בזמן הזה דרבנן), so bereira applies."
   },
   {
    "id": "p_rambam_coin_corcos",
@@ -148,8 +157,20 @@
     ],
     "evidence": "commentator",
     "according_to": "kesef_mishneh",
-    "note": "Kesef Mishneh: tithes nowadays are rabbinic, so bereira applies. R. Yosef Corcos instead says the case needs no bereira."
+    "note": "Kesef Mishneh: the Rambam follows his own view that terumah nowadays is rabbinic, so bereira applies. R. Yosef Corcos instead says the case needs no bereira."
    }
+  },
+  {
+   "id": "l_p_rambam_coin_corcos_alternative_reading_p_rambam_coin",
+   "type": "alternative_reading",
+   "from": "p_rambam_coin_corcos",
+   "to": "p_rambam_coin",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Second Tithes and Fourth Year's Fruit 4:16:1"
+   ],
+   "quote_he": "ולי נראה דרבינו לטעמיה אזיל",
+   "evidence": "commentator",
+   "note": "The Kesef Mishneh gives R. Yosef Corcos's answer (no bereira needed), then his own (bereira, as the Rambam holds terumah nowadays is rabbinic)."
   }
  ]
 }

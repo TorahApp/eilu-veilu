@@ -89,6 +89,7 @@ def link_line(l, nodes, names):
     text += f" Raised by {reader(l.get('raised_by', 'stam'), names)}." if l["type"] == "contradicts" else ""
     text += f" Per {reader(l['according_to'], names)}." if l["type"] == "rules_like" else ""
     text += f" {l['note']}" if l.get("note") else ""
+    text += f" Stances differ: {l['stance_note']}" if l.get("stance_note") else ""
     return text + (resolution_text(l["resolution"], names) if "resolution" in l else "")
 
 

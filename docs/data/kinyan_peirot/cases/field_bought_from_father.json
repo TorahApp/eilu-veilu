@@ -87,6 +87,22 @@
     "Arakhin 26b:21"
    ],
    "quote_he": "בעלמא לרבי שמעון ורבי יהודה קנין פירות כקנין הגוף דמי"
+  },
+  {
+   "id": "p_rambam_father_field",
+   "authority": "rambam",
+   "case": "field_bought_from_father",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 4:28",
+    "Arakhin 26b:15",
+    "Gittin 48a:9"
+   ],
+   "quote_he": "שדה שאינה ראויה להיות שדה אחזה יצאת זו שראויה לו ליורשה",
+   "note": "It counts as an inherited field whether he consecrated it before or after his father died. The Rambam quotes the verse reading that the Mishna (Arakhin 26b:15) and the baraita (Gittin 48a:9) give in the name of R. Yehuda and R. Shimon: a field fit to be inherited is excluded. He does not mention owning the produce, nor Rav Nachman bar Yitzchak's point that the reading rests on the verse's extra word (Gittin 48a:13). Reading the ruling as outside this principle is ours."
   }
  ],
  "links": [
@@ -174,6 +190,36 @@
     "note": "Rav Nachman bar Yitzchak's 'in general they hold it' is only a deflection: he means the Mishna proves nothing. Tosafot on Bava Batra also read Arakhin as naming R. Shimon alone; our printed Arakhin 26b:21 names both."
    },
    "note": "Rav Nachman bar Yitzchak has R. Yehuda hold yes in general; the slave baraita has him hold no."
+  },
+  {
+   "id": "l_p_rambam_father_field_rules_like_p_yehuda_father_field_rnby",
+   "type": "rules_like",
+   "from": "p_rambam_father_field",
+   "to": "p_yehuda_father_field_rnby",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 4:28",
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 4:28:1"
+   ],
+   "quote_he": "ופסק כרבי יהודה ור\"ש לגבי ר\"מ",
+   "evidence": "commentator",
+   "note": "The Kessef Mishneh says only that he rules like R. Yehuda and R. Shimon against R. Meir. The Rambam quotes their verse reading from the Mishna (Arakhin 26b:15), not Rav Nachman bar Yitzchak's extra-word drasha (Gittin 48a:13). The link points at the Rav Nachman bar Yitzchak row because that is the sugya's last word on these Tannaim (the verse, not the principle, decides this case); tying the Rambam to that reading is ours.",
+   "stance_note": "He takes their outcome and their reading of the verse; on Rav Nachman bar Yitzchak's account the principle, which they hold in general, plays no part in this ruling."
+  },
+  {
+   "id": "l_p_rambam_father_field_rules_like_p_shimon_father_field_rnby",
+   "type": "rules_like",
+   "from": "p_rambam_father_field",
+   "to": "p_shimon_father_field_rnby",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 4:28",
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 4:28:1"
+   ],
+   "quote_he": "ופסק כרבי יהודה ור\"ש לגבי ר\"מ",
+   "evidence": "commentator",
+   "note": "The Kessef Mishneh says only that he rules like R. Yehuda and R. Shimon against R. Meir. The Rambam quotes their verse reading from the Mishna (Arakhin 26b:15), not Rav Nachman bar Yitzchak's extra-word drasha (Gittin 48a:13). The link points at the Rav Nachman bar Yitzchak row because that is the sugya's last word on these Tannaim (the verse, not the principle, decides this case); tying the Rambam to that reading is ours.",
+   "stance_note": "As for R. Yehuda: same outcome, from their reading of the verse, not from the principle."
   }
  ]
 }

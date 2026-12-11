@@ -127,7 +127,7 @@
    "authority": "rambam",
    "case": "partners_vow_courtyard",
    "stance": "yesh",
-   "conditions": "only where the courtyard is too small to divide; where it can be divided, both are forbidden until they divide",
+   "conditions": "only where the courtyard is too small to divide",
    "conditions_evidence": "explicit",
    "according_to": "self",
    "status": "maskana",
@@ -136,7 +136,41 @@
     "Mishneh Torah, Vows 7:4"
    ],
    "quote_he": "כל אחד ואחד נכנס לביתו והוא אומר בתוך שלי אני נכנס",
-   "note": "Uses R. Eliezer ben Yaakov's 'I enter my own share', which Ravina explains by bereira; calling it yesh is ours. The Ran explains the Rambam's permission after division by presumed terms of the partnership, not bereira."
+   "note": "Uses R. Eliezer ben Yaakov's 'I enter my own share', which Ravina explains by bereira; calling it yesh is ours. The Rambam's ruling for a divisible courtyard is a separate row."
+  },
+  {
+   "id": "p_rambam_courtyard_divided",
+   "authority": "rambam",
+   "case": "partners_vow_courtyard",
+   "stance": "yesh",
+   "conditions": "a courtyard large enough to divide, once divided: before that both are forbidden",
+   "conditions_evidence": "explicit",
+   "according_to": "ran",
+   "status": "hava_amina",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Vows 7:4",
+    "Ran on Nedarim 46b:3:2"
+   ],
+   "quote_he": "אלמא ס\"ל ז\"ל דלאחר חלוקה שרי",
+   "note": "The premise of the question the Ran answers (Ran on Nedarim 46b:3:2). The argument is the Rashba's, quoted by the Ran: permitting each partner his share after division would be bereira, which Torah law does not have, so even then both stay forbidden. The Ran applies it to the Rambam, who does permit each partner his share after division (Vows 7:4, 'until they divide, and each enters his share'). The Ran's answer takes the ruling out of bereira (the next row), so this reading is only the question's premise."
+  },
+  {
+   "id": "p_rambam_courtyard_divided_ran",
+   "authority": "rambam",
+   "case": "partners_vow_courtyard",
+   "stance": "not_this_principle",
+   "conditions": "a courtyard large enough to divide, once divided: before that both are forbidden",
+   "conditions_evidence": "explicit",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Nedarim 46b:3:2",
+    "Mishneh Torah, Vows 7:4"
+   ],
+   "quote_he": "דאע\"ג דקיי\"ל דבדאורייתא אין ברירה אפ\"ה אנן סהדי שע\"מ כן נשתתפו",
+   "note": "The Ran's answer: Torah law has no bereira, but it is self-evident that they entered the partnership on terms that neither could forbid the other's share after division. The permission rests on the partnership's presumed terms, not on bereira."
   },
   {
    "id": "p_sa_courtyard",
@@ -247,9 +281,21 @@
    "note": "Beit Yosef: the permission for an indivisible courtyard follows R. Eliezer ben Yaakov; at 226:1:1 he gives the scope as 'the dispute is over an indivisible courtyard', which is Rav Yosef's report."
   },
   {
-   "id": "l_p_rambam_courtyard_contradicts_p_rambam_gentile",
+   "id": "l_rambam_courtyard_divided_ran_answer",
+   "type": "alternative_reading",
+   "from": "p_rambam_courtyard_divided_ran",
+   "to": "p_rambam_courtyard_divided",
+   "refs": [
+    "Ran on Nedarim 46b:3:2"
+   ],
+   "quote_he": "ונ\"ל בטעמו ז\"ל דאע\"ג דקיי\"ל דבדאורייתא אין ברירה",
+   "evidence": "commentator",
+   "note": "The Ran replaces the bereira reading his question assumes with his own explanation of the Rambam."
+  },
+  {
+   "id": "l_p_rambam_courtyard_divided_contradicts_p_rambam_gentile",
    "type": "contradicts",
-   "from": "p_rambam_courtyard",
+   "from": "p_rambam_courtyard_divided",
    "to": "p_rambam_gentile",
    "raised_by": "ran",
    "refs": [
@@ -257,9 +303,9 @@
     "Mishneh Torah, Vows 7:4",
     "Mishneh Torah, Heave Offerings 1:21"
    ],
-   "quote_he": "ונ\"ל בטעמו ז\"ל דאע\"ג דקיי\"ל דבדאורייתא אין",
+   "quote_he": "אלמא ס\"ל ז\"ל דלאחר חלוקה שרי",
    "evidence": "commentator",
-   "note": "The Ran infers from Vows 7:4 that the Rambam permits each partner his share after division, which looks like bereira in a Torah-law vow, against the rule that Torah law has no bereira (which the Rambam states in Heave Offerings 1:21).",
+   "note": "The Ran infers from Vows 7:4 ('until they divide, and each enters his share') that the Rambam permits each partner his share after division, which looks like bereira in a Torah-law vow, against the rule that Torah law has no bereira (which the Rambam states in Heave Offerings 1:21).",
    "resolution": {
     "outcome": "answered",
     "refs": [
