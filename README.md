@@ -1,2 +1,65 @@
 # eilu-veilu
-EXPERIMENTAL: Try to graph/map out opinions within Torah
+
+EXPERIMENTAL: Try to graph/map out opinions within Torah.
+
+A map of shitot: who holds what on a Talmudic principle, where the Gemara
+carries one view from one sugya to another, and where an authority seems to
+contradict himself.
+
+The name is from Eruvin 13b: *eilu va'eilu divrei Elokim chayim*, "these and
+these are the words of the living God". The goal is to map disagreements, not
+to decide them. Nothing here is psak.
+
+## How it works
+
+- Each principle (starting with *bereira*, retroactive clarification) gets a
+  map in `docs/data/<principle>/map.json`. It lists authorities, cases, positions
+  and the links between them.
+- Every position and link cites the segments it comes from and quotes the
+  Aramaic exactly. It also says whose reading it is (the authority himself,
+  the anonymous Gemara, a named Amora or a commentator) and how strong the
+  evidence is. Rows that are our own reading are labelled model-inferred; a
+  person checking a row does not upgrade it, only a source does.
+- The map covers selected sugyot, found by searching for the word ברירה. A
+  sugya that uses the idea without the word may be missing.
+- [SCHEMA.md](SCHEMA.md) defines the format. `tools/check_map.py` checks the
+  shape, that every ref exists, that each quote occurs in its refs, and that
+  each evidence tier fits whose reading it is. It cannot check that a quote
+  supports the claim, so the content still needs review.
+
+## Viewer
+
+`docs/index.html` is a static page (no build step) served by GitHub Pages from
+`docs/`. It shows a grid of authorities by case, with each position coloured by
+stance and faded when it is not where the sugya ends up. Pick a position to see
+the quote, whose reading it is, the evidence tier and the links to other
+positions. The Tensions tab lists the open questions, self-contradictions and
+disputes. To try it locally: `python3 -m http.server -d docs`.
+
+## Running the tools
+
+The tools read the Bavli's Aramaic from the public
+[TorahLM](https://torahlm.org) API and cache each amud under `.cache/`. Python
+3.10+ and no dependencies.
+
+```bash
+python3 tools/extract_passages.py ברירה > docs/data/bereira/passages.json
+python3 tools/check_map.py docs/data/bereira/map.json
+python3 tools/render_md.py docs/data/bereira/map.json   # regenerate map.md's tables
+python3 tools/privacy_check.py
+```
+
+## Sources and licensing
+
+Refs follow Sefaria's segment numbering. The repo stores refs, short quotes
+and our own annotations, not translations. The English translation the text
+comes with is CC BY-NC and is not redistributed here.
+
+Sage names, generations and places in `docs/data/sages.json` come from the
+registry in [talmud.dev](https://github.com/Shaun-Regenbaum/talmud)
+(`rabbi-places.json`), which is built from Sefaria's person topics.
+`tools/build_sages.py` regenerates it and records the registry commit it read.
+
+## Status
+
+Early and unreviewed. Expect errors; corrections with a source are welcome.

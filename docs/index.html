@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eilu-veilu: map of shitot</title>
+<meta name="description" content="Who holds what on a Talmudic principle, case by case, with the Gemara's own links between sugyot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #fbfaf7; --panel: #ffffff; --ink: #1d1b16; --muted: #6b665b; --line: #e4e0d6; --hover: #f1eee6;
+  --yesh: #1f8a70; --ein: #c8453a; --split: #c98a12; --safek: #7a6bb5; --other: #8f897c;
+  --accent: #2a5db0; --focus: #2a5db0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15161a; --panel: #1d1f24; --ink: #ece9e1; --muted: #a29d91; --line: #30333a; --hover: #262930;
+    --yesh: #3fb896; --ein: #e06a5e; --split: #e0a83a; --safek: #a497dc; --other: #8a8578; --accent: #7aa7f0; --focus: #7aa7f0;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15161a; --panel: #1d1f24; --ink: #ece9e1; --muted: #a29d91; --line: #30333a; --hover: #262930;
+  --yesh: #3fb896; --ein: #e06a5e; --split: #e0a83a; --safek: #a497dc; --other: #8a8578; --accent: #7aa7f0; --focus: #7aa7f0;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; }
+a { color: var(--accent); }
+.he { font-family: "Frank Ruhl Libre", serif; direction: rtl; unicode-bidi: isolate; }
+header { padding: 20px 16px 8px; max-width: 1400px; margin: 0 auto; }
+h1 { margin: 0; font-size: 22px; font-weight: 600; }
+h1 .he { font-size: 24px; margin-left: 8px; color: var(--muted); font-weight: 400; }
+.lede { margin: 6px 0 0; color: var(--muted); max-width: 70ch; }
+.warn { margin: 10px 0 0; font-size: 13px; color: var(--muted); border-left: 3px solid var(--split); padding-left: 10px; max-width: 80ch; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 10px 16px; max-width: 1400px; margin: 0 auto; }
+.tabs { display: flex; gap: 4px; }
+.tabs button, .controls select { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 5px 12px; cursor: pointer; }
+.tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.controls label { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+main { max-width: 1400px; margin: 0 auto; padding: 0 16px 40px; display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px; }
+@media (max-width: 960px) { main { grid-template-columns: minmax(0, 1fr); } }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+#view { min-width: 0; }
+.scroller { overflow: auto; max-height: 78vh; position: relative; border-radius: 10px; }
+table.grid { border-collapse: separate; border-spacing: 0; font-size: 13px; position: relative; }
+.grid th, .grid td { border-bottom: 1px solid var(--line); padding: 0; }
+.grid thead th { position: sticky; top: 0; background: var(--panel); z-index: 2; font-weight: 500; color: var(--muted); }
+.grid thead tr:nth-child(2) th { top: 26px; }
+.grid th.tractate { text-align: left; padding: 4px 6px; border-left: 1px solid var(--line); white-space: nowrap; font-size: 12px; }
+.grid th.case { height: 92px; width: 30px; min-width: 30px; vertical-align: bottom; cursor: pointer; }
+.grid th.case div { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; padding: 6px 0; margin: 0 auto; font-size: 12px; }
+.grid th.case:hover div, .grid th.case.sel div { color: var(--ink); }
+.grid th.name { position: sticky; left: 0; background: var(--panel); z-index: 1; text-align: left; padding: 4px 10px; white-space: nowrap; font-weight: 500; min-width: 190px; cursor: pointer; }
+.grid thead th.name { z-index: 3; }
+.grid th.name small { color: var(--muted); font-weight: 400; margin-left: 6px; }
+.grid tr.era th { background: var(--hover); position: sticky; left: 0; text-align: left; padding: 3px 10px; font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.grid td { text-align: center; height: 30px; width: 30px; }
+.grid td.first { border-left: 1px solid var(--line); }
+.grid tr:hover th.name, .grid tr:hover td { background: var(--hover); }
+.chips { display: inline-flex; gap: 2px; }
+.chip { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--c); background: var(--c); padding: 0; cursor: pointer; display: inline-block; }
+.chip.soft { background: transparent; }
+.chip.faded { opacity: .35; }
+.chip.ai { border-style: dotted; background: transparent; }
+.chip.sel { outline: 3px solid var(--focus); outline-offset: 1px; }
+.chip.linked { outline: 2px solid var(--ink); outline-offset: 1px; }
+.chip:focus-visible { outline: 3px solid var(--focus); }
+svg.links { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+svg.links path { fill: none; stroke-width: 1.6; opacity: .85; }
+#detail { padding: 16px; align-self: start; position: sticky; top: 12px; max-height: 92vh; overflow: auto; }
+@media (max-width: 960px) { #detail { position: static; max-height: none; } }
+#detail h2 { margin: 0 0 4px; font-size: 17px; }
+#detail h3 { margin: 16px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+#detail .quote { font-size: 20px; line-height: 1.6; margin: 10px 0; padding: 8px 12px; background: var(--hover); border-radius: 8px; }
+#detail dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; margin: 8px 0; font-size: 14px; }
+#detail dt { color: var(--muted); }
+#detail dd { margin: 0; }
+#detail ul { padding-left: 18px; margin: 4px 0; }
+#detail li { margin: 3px 0; }
+.pill { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); }
+.stance { color: #fff; border: 0; background: var(--c); }
+.linkbtn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline; }
+.refs a { margin-right: 8px; white-space: nowrap; }
+.empty { color: var(--muted); }
+.list { padding: 8px 16px 16px; }
+.list section { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.list section:last-child { border-bottom: 0; }
+.list h2 { font-size: 15px; margin: 16px 0 4px; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.muted { color: var(--muted); }
+@media (max-width: 600px) {
+  .grid th.name { min-width: 0; max-width: 120px; white-space: normal; font-size: 12px; padding: 3px 6px; }
+  .grid th.name small { display: none; }
+  .scroller { max-height: 70vh; }
+}
+footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>eilu-veilu <span class="he" id="title-he"></span></h1>
+  <p class="lede" id="lede">Loading…</p>
+  <p class="warn">Experimental and not reviewed by a rav. Every row cites the Gemara and quotes it; check the source before relying on anything here. Nothing here is psak.</p>
+</header>
+<div class="controls">
+  <select id="principle" aria-label="Principle"></select>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="grid">Grid</button>
+    <button role="tab" aria-selected="false" data-tab="tensions">Tensions</button>
+  </div>
+  <label><input type="checkbox" id="final-only"> Final positions only</label>
+  <label><input type="checkbox" id="hide-ai"> Hide model-inferred</label>
+  <label><input type="checkbox" id="all-links"> Show all links</label>
+  <div class="legend" id="legend"></div>
+</div>
+<main>
+  <div id="view" class="card"></div>
+  <aside id="detail" class="card"><p class="empty">Pick a dot to see who holds what, whose reading it is, and the source. Pick a name or a column to see everything for that authority or case.</p></aside>
+</main>
+<footer>
+  Text from <a href="https://torahlm.org">TorahLM</a> (Sefaria's Vilna text). Sage names and generations from the registry in
+  <a href="https://github.com/Shaun-Regenbaum/talmud">talmud.dev</a>, built on Sefaria's person topics.
+  Data and source: <a href="https://github.com/TorahApp/eilu-veilu">github.com/TorahApp/eilu-veilu</a>.
+</footer>
+<script>
+const MAPS = ["bereira"];
+const STANCE = {
+  yesh: ["var(--yesh)", "Yesh: holds it"], ein: ["var(--ein)", "Ein: rejects it"],
+  split: ["var(--split)", "Split: depends on the domain"], safek: ["var(--safek)", "In doubt"],
+  not_this_principle: ["var(--other)", "Rests on something else"],
+};
+const STATUS = {
+  maskana: "Conclusion", contested: "Contested", hava_amina: "Initial assumption", rejected: "Rejected",
+  deflected: "Deflected", reversed: "Reversed reading", teiku: "Left unresolved",
+};
+const FINAL = new Set(["maskana", "contested", "teiku"]);
+const TIER = {
+  explicit: "His own words", amora_attributes: "Attributed by a named Amora",
+  stam_attributes: "Attributed by the anonymous Gemara", commentator: "Attributed by a commentator",
+  llm_inferred: "Model-inferred, not yet checked",
+};
+const LINK = {
+  follows_from: ["var(--accent)", "follows from"], opposes: ["var(--ein)", "disputes"],
+  contradicts: ["var(--split)", "seems to contradict"], defeats_inference: ["var(--other)", "blocks the inference to"],
+  reverses_attribution: ["var(--safek)", "reverses the reading of"], depends_on: ["var(--yesh)", "depends on"],
+  same_dispute_as: ["var(--accent)", "is the same dispute as"], alternative_reading: ["var(--muted)", "is another reading of"],
+};
+const linkInfo = l => LINK[l.type] || ["var(--other)", l.type.replaceAll("_", " ")];
+const OUTCOME = { answered: "Answered", teyuvta: "Refuted (teyuvta)", teiku: "Left unresolved (teiku)", open: "Open" };
+
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const state = { tab: "grid", sel: null };
+let M, SAGES, byId;
+
+function generationRank(a) {
+  const g = SAGES[a.sage]?.generation || "";
+  const m = g.match(/^(tanna|amora-(?:ey|bavel))-(\d)/);
+  if (g === "zugim") return 0;
+  if (m) return (m[1] === "tanna" ? 0 : 10) + Number(m[2]);
+  return a.era === "Tanna" ? 6.5 : 16;
+}
+function generationLabel(a) {
+  const g = SAGES[a.sage]?.generation;
+  if (!g) return a.era;
+  const [kind, place, n] = g.split("-");
+  if (kind === "tanna") return `Tanna, gen. ${place}`;
+  if (kind === "amora") return `${place === "ey" ? "Eretz Yisrael" : "Bavel"} Amora, gen. ${n}`;
+  return g;
+}
+const textUrl = ref => { const i = ref.lastIndexOf(" "); return `https://torahlm.org/web/book/${encodeURIComponent(ref.slice(0, i))}/r/${encodeURIComponent(ref.slice(i + 1))}`; };
+const refLinks = refs => `<span class="refs">${(refs || []).map(r => `<a href="${esc(textUrl(r))}" target="_blank" rel="noopener">${esc(r)}</a>`).join("")}</span>`;
+const tractate = c => c.refs[0].replace(/ \S+$/, "");
+const caseLabel = c => c.refs[0].replace(/:\d+$/, "");
+const authorityName = id => id === "self" ? "his own words" : id === "stam" ? "the anonymous Gemara" : (byId[id]?.name || id);
+
+function visible(p) {
+  if ($("#final-only").checked && !FINAL.has(p.status)) return false;
+  if ($("#hide-ai").checked && p.evidence === "llm_inferred") return false;
+  return true;
+}
+function chipClass(p) {
+  const cls = ["chip"];
+  if (!FINAL.has(p.status)) cls.push("faded");
+  if (p.status === "contested") cls.push("soft");
+  if (p.evidence === "llm_inferred") cls.push("ai");
+  return cls.join(" ");
+}
+function chip(p) {
+  const label = `${byId[p.authority].name}: ${STANCE[p.stance][1]} (${STATUS[p.status]}), ${caseLabel(byId[p.case])}`;
+  return `<button class="${chipClass(p)}" style="--c:${STANCE[p.stance][0]}" data-pos="${esc(p.id)}" title="${esc(label)}" aria-label="${esc(label)}"></button>`;
+}
+
+function renderLegend() {
+  const stances = Object.entries(STANCE).map(([, [c, l]]) => `<span><i class="chip" style="--c:${c}"></i>${l}</span>`);
+  const marks = [
+    `<span><i class="chip soft" style="--c:var(--other)"></i>Contested</span>`,
+    `<span><i class="chip faded" style="--c:var(--other)"></i>Not the conclusion</span>`,
+    `<span><i class="chip ai" style="--c:var(--other)"></i>Model-inferred</span>`,
+  ];
+  $("#legend").innerHTML = stances.concat(marks).join("");
+}
+
+function renderGrid() {
+  const cases = M.cases;
+  const eraRank = a => ({ Tanna: 0, Amora: 1, Rishon: 2, Acharon: 3 })[a.era] ?? 4;
+  const authorities = [...M.authorities].sort((a, b) => eraRank(a) - eraRank(b) || generationRank(a) - generationRank(b) || a.name.localeCompare(b.name));
+  const cell = {};
+  M.positions.filter(visible).forEach(p => (cell[`${p.authority}|${p.case}`] ||= []).push(p));
+  const groups = [], firsts = new Set();
+  cases.forEach((c, i) => {
+    const t = tractate(c);
+    if (groups.at(-1)?.t === t) return groups.at(-1).n++;
+    groups.push({ t, n: 1 }); firsts.add(i);
+  });
+  const daf = c => caseLabel(c).slice(tractate(c).length + 1);
+  const cellHtml = (a, c) => { const ps = cell[`${a.id}|${c.id}`]; return ps ? `<span class="chips">${ps.map(chip).join("")}</span>` : ""; };
+  let html = `<div class="scroller"><table class="grid"><thead><tr><th class="name" rowspan="2">Authority</th>`;
+  html += groups.map(g => `<th class="tractate" colspan="${g.n}">${esc(g.t)}</th>`).join("") + `</tr><tr>`;
+  html += cases.map(c => `<th class="case" data-case="${esc(c.id)}" title="${esc(c.summary)}"><div>${esc(daf(c))}</div></th>`).join("");
+  html += `</tr></thead><tbody>`;
+  let era = null;
+  authorities.forEach(a => {
+    if (a.era !== era) { era = a.era; html += `<tr class="era"><th colspan="${cases.length + 1}">${esc(era)}im</th></tr>`; }
+    html += `<tr><th class="name" data-auth="${esc(a.id)}">${esc(a.name)}<small>${esc(generationLabel(a))}</small></th>`;
+    html += cases.map((c, i) => `<td class="${firsts.has(i) ? "first" : ""}">${cellHtml(a, c)}</td>`).join("");
+    html += `</tr>`;
+  });
+  html += `</tbody></table><svg class="links"></svg></div>`;
+  $("#view").innerHTML = html;
+  drawLinks();
+}
+
+function linksToDraw() {
+  if ($("#all-links").checked) return M.links;
+  const id = state.sel?.kind === "position" ? state.sel.id : null;
+  return id ? M.links.filter(l => l.from === id || l.to === id) : [];
+}
+function centerOf(el, box) {
+  const r = el.getBoundingClientRect();
+  return [r.left - box.left + r.width / 2 + box.sl, r.top - box.top + r.height / 2 + box.st];
+}
+function drawLinks() {
+  const scroller = $(".scroller"), svg = $("svg.links");
+  if (!scroller || !svg) return;
+  const b = scroller.getBoundingClientRect();
+  const box = { left: b.left, top: b.top, sl: scroller.scrollLeft, st: scroller.scrollTop };
+  const table = $("table.grid");
+  svg.setAttribute("width", table.scrollWidth); svg.setAttribute("height", table.scrollHeight);
+  document.querySelectorAll(".chip.linked").forEach(el => el.classList.remove("linked"));
+  svg.innerHTML = linksToDraw().map(l => {
+    const ends = [l.from, l.to].map(id => $(`[data-pos="${CSS.escape(id)}"]`) || $(`th.case[data-case="${CSS.escape(id)}"]`));
+    if (ends.some(e => !e)) return "";
+    ends.forEach(e => e.classList.contains("chip") && e.classList.add("linked"));
+    const [[x1, y1], [x2, y2]] = ends.map(e => centerOf(e, box));
+    const bend = Math.min(120, Math.hypot(x2 - x1, y2 - y1) / 3);
+    const [color] = linkInfo(l);
+    return `<path d="M${x1},${y1} C${x1 + bend},${y1 - bend} ${x2 + bend},${y2 - bend} ${x2},${y2}" stroke="${color}" ${l.evidence === "llm_inferred" ? 'stroke-dasharray="4 3"' : ""}/>`;
+  }).join("");
+}
+
+const isEditorial = r => r.evidence === "llm_inferred";
+function resolutionHtml(r) {
+  const whose = isEditorial(r) ? "Our reading, not the Gemara's" : `Answer of ${authorityName(r.according_to)}`;
+  return `<span class="pill">${esc(OUTCOME[r.outcome])}</span> <span class="muted">${esc(whose)}.</span> ${esc(r.note || "")} ${refLinks(r.refs)}`;
+}
+function scopeHtml(row) {
+  const parts = [row.branch && `Within: ${row.branch}`, row.status && row.status !== "maskana" && STATUS[row.status],
+                 row.certainty === "possible" && "Only raised as a possibility (perhaps)"].filter(Boolean);
+  return parts.length ? `<span class="muted">${esc(parts.join(" · "))}</span>` : "";
+}
+function endpoint(id) {
+  const t = byId[id];
+  if (t?.claim) return `<span>${esc(byId[t.authority].name)}: ${esc(t.claim)} <span class="he">${esc(t.quote_he)}</span> ${refLinks(t.refs)}</span>`;
+  const [kind, name] = t?.authority ? ["position", `${byId[t.authority].name} on ${caseLabel(byId[t.case])}`] : ["case", caseLabel(t)];
+  return `<button class="linkbtn" data-go="${kind}:${esc(id)}">${esc(name)}</button>`;
+}
+function linkLine(l, fromSide) {
+  const verb = esc(linkInfo(l)[1]);
+  const sentence = fromSide ? `This ${verb} ${endpoint(l.to)}` : `${endpoint(l.from)} ${verb} this`;
+  const res = l.resolution ? `<br>${resolutionHtml(l.resolution)}` : "";
+  const scope = scopeHtml(l);
+  return `<li>${sentence}. <span class="he">${esc(l.quote_he)}</span> ${refLinks(l.refs)}${l.evidence === "llm_inferred" ? ' <span class="pill">model-inferred</span>' : ""}${scope ? "<br>" + scope : ""}${l.note ? `<br><span class="muted">${esc(l.note)}</span>` : ""}${res}</li>`;
+}
+
+function positionDetail(p) {
+  const a = byId[p.authority], c = byId[p.case], sage = SAGES[a.sage];
+  const out = M.links.filter(l => l.from === p.id), inn = M.links.filter(l => l.to === p.id);
+  return `<h2>${esc(a.name)} <span class="he">${esc(a.he)}</span></h2>
+    <div class="muted">${esc(generationLabel(a))}${sage?.places?.length ? " · " + esc(sage.places.join(", ")) : ""}${a.sage ? ` · <a href="https://www.sefaria.org/topics/${encodeURIComponent(a.sage)}" target="_blank" rel="noopener">Sefaria</a>` : ""}</div>
+    <div class="quote he">${esc(p.quote_he)}</div>
+    <dl>
+      <dt>Stance</dt><dd><span class="pill stance" style="--c:${STANCE[p.stance][0]}">${esc(STANCE[p.stance][1])}</span>${p.conditions ? ` <span class="muted">${esc(p.conditions)}</span>` : ""}</dd>
+      <dt>Case</dt><dd><button class="linkbtn" data-go="case:${esc(c.id)}">${esc(c.summary)}</button></dd>
+      <dt>Reading of</dt><dd>${esc(authorityName(p.according_to))}</dd>
+      <dt>Status</dt><dd>${esc(STATUS[p.status])}${p.branch ? ` <span class="muted">within: ${esc(p.branch)}</span>` : ""}</dd>
+      ${p.certainty === "possible" ? `<dt>Certainty</dt><dd>Only raised as a possibility (perhaps)</dd>` : ""}
+      <dt>Evidence</dt><dd>${esc(TIER[p.evidence])}</dd>
+      <dt>Sources</dt><dd>${refLinks(p.refs)}</dd>
+    </dl>
+    ${p.note ? `<p>${esc(p.note)}</p>` : ""}
+    ${out.length + inn.length ? `<h3>Links</h3><ul>${out.map(l => linkLine(l, true)).join("")}${inn.map(l => linkLine(l, false)).join("")}</ul>` : ""}`;
+}
+function positionItem(p, show) {
+  return `<li><button class="linkbtn" data-go="position:${esc(p.id)}">${esc(show(p))}</button>: <span class="pill stance" style="--c:${STANCE[p.stance][0]}">${esc(p.stance.replaceAll("_", " "))}</span> <span class="muted">${esc(STATUS[p.status])}, ${esc(authorityName(p.according_to))}</span></li>`;
+}
+function caseDetail(c) {
+  const ps = M.positions.filter(p => p.case === c.id);
+  const ls = M.links.filter(l => l.from === c.id || l.to === c.id);
+  return `<h2>${esc(caseLabel(c))}</h2><p>${esc(c.summary)}</p><div>${refLinks(c.refs)}</div>
+    <h3>Positions</h3><ul>${ps.map(p => positionItem(p, q => byId[q.authority].name)).join("")}</ul>
+    ${ls.length ? `<h3>Links</h3><ul>${ls.map(l => linkLine(l, l.from === c.id)).join("")}</ul>` : ""}`;
+}
+function authorityDetail(a) {
+  const ps = M.positions.filter(p => p.authority === a.id);
+  const reads = M.positions.filter(p => p.according_to === a.id);
+  return `<h2>${esc(a.name)} <span class="he">${esc(a.he)}</span></h2><div class="muted">${esc(generationLabel(a))}</div>
+    <h3>His positions</h3>${ps.length ? `<ul>${ps.map(p => positionItem(p, q => caseLabel(byId[q.case]))).join("")}</ul>` : `<p class="empty">None recorded.</p>`}
+    ${reads.length ? `<h3>His readings of others</h3><ul>${reads.map(p => positionItem(p, q => `${byId[q.authority].name}, ${caseLabel(byId[q.case])}`)).join("")}</ul>` : ""}`;
+}
+
+function select(kind, id) {
+  state.sel = { kind, id };
+  const item = byId[id];
+  $("#detail").innerHTML = kind === "position" ? positionDetail(item) : kind === "case" ? caseDetail(item) : authorityDetail(item);
+  document.querySelectorAll(".chip.sel, th.case.sel").forEach(el => el.classList.remove("sel"));
+  const el = kind === "position" ? $(`[data-pos="${CSS.escape(id)}"]`) : kind === "case" ? $(`th.case[data-case="${CSS.escape(id)}"]`) : null;
+  el?.classList.add("sel");
+  if (state.tab === "grid") drawLinks();
+  if (matchMedia("(max-width: 960px)").matches) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function renderTensions() {
+  const contra = M.links.filter(l => l.type === "contradicts");
+  const opp = M.links.filter(l => l.type === "opposes");
+  const pos = id => byId[id];
+  const side = id => `${byId[pos(id).authority].name} (${caseLabel(byId[pos(id).case])})`;
+  const item = l => `<section><div class="row"><button class="linkbtn" data-go="position:${esc(l.from)}">${esc(side(l.from))}</button>
+      <span class="muted">${esc(linkInfo(l)[1])}</span>
+      <button class="linkbtn" data-go="position:${esc(l.to)}">${esc(side(l.to))}</button></div>
+      <div class="he">${esc(l.quote_he)}</div>${refLinks(l.refs)} ${scopeHtml(l)}
+      ${l.resolution ? `<div>${resolutionHtml(l.resolution)}</div>` : ""}</section>`;
+  $("#view").innerHTML = `<div class="list">
+    <h2>Open questions</h2>${(M.open_questions || []).map(q => `<section>${esc(q.q)}<div>${refLinks(q.refs)}</div></section>`).join("")}
+    <h2>Self-contradictions the Gemara raises (${contra.length})</h2>${contra.map(item).join("")}
+    <h2>Disputes (${opp.length})</h2>${opp.map(item).join("")}</div>`;
+}
+
+function render() {
+  state.tab === "grid" ? renderGrid() : renderTensions();
+  if (state.sel) select(state.sel.kind, state.sel.id);
+}
+
+async function load(name) {
+  const [map, sages] = await Promise.all([`data/${name}/map.json`, "data/sages.json"].map(u => fetch(u).then(r => { if (!r.ok) throw new Error(`${u}: HTTP ${r.status}`); return r.json(); })));
+  M = map; SAGES = sages.sages; state.sel = null;
+  $("#detail").innerHTML = `<p class="empty">Pick a dot to see who holds what, whose reading it is, and the source.</p>`;
+  byId = Object.fromEntries([...M.authorities, ...M.cases, ...M.positions, ...(M.external_propositions || [])].map(x => [x.id, x]));
+  $("#title-he").textContent = M.principle.he;
+  $("#lede").textContent = `${M.principle.en} ${M.positions.length} positions of ${M.authorities.length} authorities across ${M.cases.length} cases, and ${M.links.length} links between them, each marked with whose reading it is.`;
+  render();
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-pos],[data-go],th.case,th.name[data-auth],[data-tab]");
+  if (!t) return;
+  if (t.dataset.tab) {
+    state.tab = t.dataset.tab;
+    document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b === t));
+    return render();
+  }
+  if (t.dataset.pos) return select("position", t.dataset.pos);
+  if (t.dataset.go) { const [kind, id] = t.dataset.go.split(/:(.*)/); return select(kind, id); }
+  if (t.dataset.case) return select("case", t.dataset.case);
+  if (t.dataset.auth) return select("authority", t.dataset.auth);
+});
+["#final-only", "#hide-ai", "#all-links"].forEach(s => $(s).addEventListener("change", render));
+addEventListener("resize", () => state.tab === "grid" && drawLinks());
+document.addEventListener("scroll", e => e.target.classList?.contains("scroller") && drawLinks(), true);
+$("#principle").innerHTML = MAPS.map(m => `<option value="${m}">${m}</option>`).join("");
+$("#principle").addEventListener("change", e => load(e.target.value).catch(err => { $("#lede").textContent = `Could not load the map (${err.message}).`; }));
+renderLegend();
+load(MAPS[0]).catch(e => { $("#lede").textContent = `Could not load the map (${e.message}).`; });
+</script>
+</body>
+</html>

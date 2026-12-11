@@ -1,0 +1,205 @@
+"""Validate docs/data/<principle>/map.json against SCHEMA.md.
+
+Usage: python3 tools/check_map.py docs/data/bereira/map.json
+Prints every problem and exits 1 if there are any.
+
+It checks shape, ids, that every ref exists, that each quote occurs in its
+refs, and that a row's evidence tier fits whose reading it is. It cannot check
+that a quote supports the claim, that a link's direction is right, or that the
+map is complete.
+"""
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+from text import TRACTATES, segment_hebrew
+
+STATUSES = {"maskana", "hava_amina", "rejected", "reversed", "deflected", "contested", "teiku"}
+TIERS = {"explicit", "amora_attributes", "stam_attributes", "commentator", "llm_inferred"}
+OUTCOMES = {"answered", "teyuvta", "teiku", "open"}
+ERAS = {"Tanna", "Amora", "Rishon", "Acharon"}
+CERTAINTIES = {"possible", "asserted"}
+LINK_ENDS = {
+    "follows_from": "positions", "opposes": "positions", "contradicts": "positions",
+    "defeats_inference": "positions", "reverses_attribution": "positions",
+    "alternative_reading": "positions", "depends_on": "positions",
+    "same_dispute_as": "cases",
+}
+SAME_AUTHORITY_AND_CASE = {"reverses_attribution", "alternative_reading"}
+REQUIRED = {
+    "authorities": {"id", "name", "he", "era"},
+    "cases": {"id", "summary", "refs"},
+    "positions": {"id", "authority", "case", "stance", "according_to", "status", "evidence", "refs", "quote_he"},
+    "links": {"id", "type", "from", "to", "refs", "quote_he", "evidence"},
+    "open_questions": {"q", "refs"},
+    "excluded_hits": {"ref", "reason"},
+    "external_propositions": {"id", "principle", "claim", "authority", "refs", "quote_he"},
+}
+OPTIONAL_SECTIONS = {"external_propositions"}
+REF = re.compile(rf"^({'|'.join(TRACTATES)}) \d+[ab]:\d+$")
+
+
+def preflight(m):
+    """Missing top-level keys or row fields. The deeper checks assume there are none."""
+    errors = [f"missing top-level key {k}" for k in ["principle", *REQUIRED] if k not in m and k not in OPTIONAL_SECTIONS]
+    errors += [f"principle: missing {f}" for f in ("id", "he", "en", "stances") if f not in m.get("principle", {})]
+    for section, fields in REQUIRED.items():
+        for i, row in enumerate(m.get(section, [])):
+            errors += [f"{section}[{i}] ({row.get('id', '?')}): missing {f}" for f in sorted(fields - row.keys())]
+    return errors
+
+
+def check_source(label, refs, quote=None, require_quote=True):
+    """Every ref well-formed and present; the quote (required unless told otherwise) inside one of them."""
+    if not isinstance(refs, list) or not refs:
+        return [f"{label}: no refs"]
+    bad = [r for r in refs if not REF.match(r)]
+    if bad:
+        return [f"{label}: malformed ref {r}" for r in bad]
+    texts = [segment_hebrew(r) for r in refs]
+    errors = [f"{label}: missing ref {r}" for r, t in zip(refs, texts) if t is None]
+    if require_quote and not quote:
+        errors.append(f"{label}: no quote_he")
+    elif quote and not any(quote in t for t in texts if t):
+        errors.append(f"{label}: quote not in its refs: {quote}")
+    return errors
+
+
+def tier_fits(evidence, according_to, eras):
+    """Does the evidence tier match whose reading it is? `eras` maps authority id to era."""
+    era = eras.get(according_to)
+    return {
+        "explicit": according_to == "self",
+        "amora_attributes": era == "Amora",
+        "stam_attributes": according_to == "stam",
+        "commentator": era in {"Rishon", "Acharon"},
+        "llm_inferred": True,
+    }[evidence]
+
+
+def attribution_errors(label, row, eras):
+    reader, evidence = row.get("according_to"), row["evidence"]
+    if evidence not in TIERS:
+        return [f"{label}: bad evidence {evidence}"]
+    if reader is not None and reader not in eras and reader not in {"self", "stam"}:
+        return [f"{label}: bad according_to {reader}"]
+    return [] if tier_fits(evidence, reader, eras) else [f"{label}: evidence {evidence} does not fit according_to {reader}"]
+
+
+def check_position(p, m, eras, cases):
+    label = f"position {p['id']}"
+    stances = set(m["principle"]["stances"]) | {"not_this_principle"}
+    checks = [
+        (p["authority"] in eras, f"unknown authority {p['authority']}"),
+        (p["case"] in cases, f"unknown case {p['case']}"),
+        (p["stance"] in stances, f"bad stance {p['stance']}"),
+        (p["status"] in STATUSES, f"bad status {p['status']}"),
+        ("conditions" not in p or p.get("conditions_evidence") in TIERS, "conditions need conditions_evidence"),
+        (p.get("certainty", "asserted") in CERTAINTIES, f"bad certainty {p.get('certainty')}"),
+        (p.get("branch", "x") != "", "empty branch"),
+    ]
+    return (check_source(label, p["refs"], p["quote_he"]) + attribution_errors(label, p, eras)
+            + [f"{label}: {msg}" for ok, msg in checks if not ok])
+
+
+def check_resolution(label, res, eras):
+    label = f"{label} resolution"
+    if res.get("outcome") not in OUTCOMES:
+        return [f"{label}: outcome must be one of {sorted(OUTCOMES)}"]
+    missing = [k for k in ("evidence", "note") if k not in res]
+    if missing:
+        return [f"{label}: missing {', '.join(missing)}"]
+    return check_source(label, res.get("refs"), require_quote=False) + attribution_errors(label, res, eras)
+
+
+def endpoint_checks(link_type, a, b):
+    same = a["authority"] == b["authority"] and a["case"] == b["case"]
+    return [
+        (link_type != "contradicts" or a["authority"] == b["authority"], "contradicts needs one authority"),
+        (link_type != "opposes" or (a["case"] == b["case"] and a["authority"] != b["authority"]),
+         "opposes needs one case, two authorities"),
+        (link_type not in SAME_AUTHORITY_AND_CASE or same, f"{link_type} needs one authority and one case"),
+    ]
+
+
+def check_link(l, nodes, eras):
+    label = f"link {l['id']}"
+    errors = check_source(label, l["refs"], l["quote_he"])
+    kind = LINK_ENDS.get(l["type"])
+    if kind is None:
+        return errors + [f"{label}: bad type {l['type']}"]
+    targets = nodes[kind] | (nodes["external"] if l["type"] == "depends_on" else {})
+    ends_ok = l["from"] in nodes[kind] and l["to"] in targets
+    checks = [
+        (ends_ok, f"{l['type']} must join two {kind}"),
+        (l["from"] != l["to"], "a link cannot join a row to itself"),
+        (l["evidence"] in TIERS, f"bad evidence {l['evidence']}"),
+        (l.get("status", "maskana") in STATUSES, f"bad status {l.get('status')}"),
+        ((l["type"] == "contradicts") == ("resolution" in l), "contradicts, and only contradicts, has a resolution"),
+    ]
+    if ends_ok and kind == "positions" and l["to"] in nodes["positions"]:
+        checks += endpoint_checks(l["type"], nodes["positions"][l["from"]], nodes["positions"][l["to"]])
+    if "resolution" in l:
+        errors += check_resolution(label, l["resolution"], eras)
+    return errors + [f"{label}: {msg}" for ok, msg in checks if not ok]
+
+
+def check_external(x, eras):
+    label = f"external {x['id']}"
+    errors = check_source(label, x["refs"], x["quote_he"])
+    return errors + ([] if x["authority"] in eras else [f"{label}: unknown authority {x['authority']}"])
+
+
+def check_ids(m):
+    sections = ("authorities", "cases", "positions", "links", "external_propositions")
+    ids = Counter(x["id"] for k in sections for x in m.get(k, []))
+    triples = Counter((l["from"], l["type"], l["to"]) for l in m["links"])
+    return [f"duplicate id {i}" for i, n in ids.items() if n > 1] + \
+           [f"duplicate link {t}" for t, n in triples.items() if n > 1]
+
+
+def check_authorities(m):
+    path = Path(__file__).resolve().parent.parent / "docs" / "data" / "sages.json"
+    known = json.loads(path.read_text())["sages"] if path.exists() else {}
+    return [f"authority {a['id']}: bad era {a['era']}" for a in m["authorities"] if a["era"] not in ERAS] + \
+           [f"authority {a['id']}: sage {a['sage']} not in sages.json (run tools/build_sages.py)"
+            for a in m["authorities"] if a.get("sage") and a["sage"] not in known]
+
+
+def check_unused(m):
+    rows = m["positions"] + m.get("external_propositions", [])
+    used = {p["authority"] for p in rows} | {p["according_to"] for p in m["positions"]} | \
+        {l["resolution"].get("according_to") for l in m["links"] if "resolution" in l}
+    case_used = {p["case"] for p in m["positions"]} | {e for l in m["links"] for e in (l["from"], l["to"])}
+    return [f"unused authority {a['id']}" for a in m["authorities"] if a["id"] not in used] + \
+           [f"unused case {c['id']}" for c in m["cases"] if c["id"] not in case_used]
+
+
+def check_map(m):
+    errors = preflight(m)
+    if errors:
+        return errors
+    eras = {a["id"]: a["era"] for a in m["authorities"]}
+    cases = {c["id"] for c in m["cases"]}
+    externals = {x["id"]: x for x in m.get("external_propositions", [])}
+    nodes = {"positions": {p["id"]: p for p in m["positions"]}, "cases": dict.fromkeys(cases), "external": externals}
+    return (
+        check_ids(m) + check_unused(m) + check_authorities(m)
+        + [e for c in m["cases"] for e in check_source(f"case {c['id']}", c["refs"], require_quote=False)]
+        + [e for p in m["positions"] for e in check_position(p, m, eras, cases)]
+        + [e for l in m["links"] for e in check_link(l, nodes, eras)]
+        + [e for x in externals.values() for e in check_external(x, eras)]
+        + [e for i, q in enumerate(m["open_questions"])
+           for e in check_source(f"open question {i}", q["refs"], require_quote=False)]
+        + [e for h in m["excluded_hits"] for e in check_source(f"excluded hit {h['ref']}", [h["ref"]], require_quote=False)]
+    )
+
+
+if __name__ == "__main__":
+    m = json.loads(Path(sys.argv[1]).read_text())
+    errors = check_map(m)
+    print("\n".join(errors) or "OK")
+    print({k: len(m.get(k, [])) for k in ("authorities", "cases", "positions", "links", "external_propositions")})
+    sys.exit(1 if errors else 0)
