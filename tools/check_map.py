@@ -156,7 +156,23 @@ def check_case(c, schema):
     errors = check_source(label, c["refs"], require_quote=False)
     if "features" in c:
         errors += feature_errors(label, c["features"], schema)
-    return errors + ([] if is_text(c.get("features_note", "x")) else [f"{label}: empty features_note"])
+    return errors + optional_text_errors(label, c, ("title", "features_note")) + title_errors(label, c)
+
+
+def optional_text_errors(label, row, fields):
+    """Each optional field, when present, is a non-empty string."""
+    return [f"{label}: empty {f}" for f in fields if not is_text(row.get(f, "x"))]
+
+
+TITLE_WORDS = range(2, 6)
+
+
+def title_errors(label, row):
+    """A title, when present, is a short label of two to five words."""
+    title = row.get("title")
+    if not is_text(title) or len(title.split()) in TITLE_WORDS:
+        return []
+    return [f"{label}: title {title!r} is not two to five words"]
 
 
 def clause_errors(label, name, clause, schema):

@@ -34,7 +34,7 @@ points the right way, or whether the map is complete. That is left to review.
 |-----|---------------|
 | `principle` | `{id, he, en, stances}`. `stances` lists the positions one can hold on it: `yesh`, `ein`, `split` (yes in one domain, no in another), `safek` (the authority is unsure in this case). |
 | `authorities` | `{id, name, he, era, sage}`. `era` is `Tanna`, `Amora`, `Rishon` or `Acharon`. `sage` is optional: the slug in `docs/data/sages.json` (built by `tools/build_sages.py`). Stored in `authorities.json`; a principle's map has the ones it uses. A sage of the transitional generation takes the era of the registry's generation: `tanna-6` is `Tanna`, so R. Chiya and R. Hoshaya are Tannaim here, though some scholars count R. Hoshaya as an Amora. |
-| `cases` | `{id, summary, refs, features, features_note}`. A case is the concrete situation a sugya rules on. `features` and `features_note` are optional; see Features below. |
+| `cases` | `{id, title, summary, refs, features, features_note}`. A case is the concrete situation a sugya rules on. `title` is optional: a short English label of two to five words ("Kutim wine", "Get if I die") that the viewer shows in place of the daf. `features` and `features_note` are optional; see Features below. |
 | `positions` | See below. |
 | `links` | See below. |
 | `external_propositions` | Optional. `{id, principle, claim, authority, refs, quote_he}`: a statement about another principle that a position here depends on. A stub, not a map of that principle; `principle` is that principle's future slug and need not be in `principles.json` yet. |

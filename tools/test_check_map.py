@@ -4,7 +4,7 @@ Run from tools/: python3 -m unittest test_check_map
 """
 import unittest
 
-from check_map import check_feature_schema, condition_errors, feature_errors
+from check_map import check_feature_schema, condition_errors, feature_errors, optional_text_errors, title_errors
 
 SCHEMA = {"level": ["torah", "rabbinic"], "trigger": ["own", "others"]}
 
@@ -31,6 +31,24 @@ class FeatureSchema(unittest.TestCase):
         self.assertEqual(feature_errors("c", {"level": "torah"}, SCHEMA), [])
         self.assertEqual(feature_errors("c", {"level": "x", "kind": "y"}, SCHEMA),
                          ["c: bad value 'x' for feature level", "c: unknown feature kind"])
+
+
+class CaseTitle(unittest.TestCase):
+    def test_title_is_optional(self):
+        self.assertEqual(optional_text_errors("c", {}, ("title",)), [])
+        self.assertEqual(optional_text_errors("c", {"title": "Get if I die"}, ("title",)), [])
+
+    def test_title_must_be_text(self):
+        self.assertEqual(optional_text_errors("c", {"title": " "}, ("title",)), ["c: empty title"])
+        self.assertEqual(optional_text_errors("c", {"title": 3}, ("title",)), ["c: empty title"])
+
+    def test_title_is_two_to_five_words(self):
+        self.assertEqual(title_errors("c", {}), [])
+        self.assertEqual(title_errors("c", {"title": "Kutim wine"}), [])
+        self.assertEqual(title_errors("c", {"title": "Slave sold for the fine"}), [])
+        self.assertEqual(title_errors("c", {"title": "Wine"}), ["c: title 'Wine' is not two to five words"])
+        self.assertEqual(title_errors("c", {"title": "One two three four five six"}),
+                         ["c: title 'One two three four five six' is not two to five words"])
 
 
 class Conditions(unittest.TestCase):

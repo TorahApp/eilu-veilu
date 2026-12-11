@@ -51,6 +51,9 @@ details.warn[open] .more { display: none; }
 .tabs { display: flex; gap: 4px; }
 .tabs button, .controls select { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 5px 12px; cursor: pointer; }
 .tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.layers { display: inline-flex; gap: 4px; align-items: center; font-size: 14px; color: var(--muted); }
+.layers button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); border-radius: 99px; padding: 3px 10px; cursor: pointer; text-decoration: line-through; }
+.layers button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); text-decoration: none; }
 .controls label { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
 .controls select { max-width: 100%; text-overflow: ellipsis; }
 .controls input[type="search"] { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 5px 10px; width: 14em; max-width: 100%; }
@@ -70,14 +73,15 @@ table.grid { border-collapse: separate; border-spacing: 0; font-size: 13px; posi
 .grid thead th { position: sticky; top: 0; background: var(--panel); z-index: 2; font-weight: 500; color: var(--muted); }
 .grid thead tr:nth-child(2) th { top: 26px; }
 .grid th.tractate { text-align: left; padding: 4px 6px; border-left: 1px solid var(--line); white-space: nowrap; font-size: 12px; }
-.grid th.case { height: 92px; width: 30px; min-width: 30px; vertical-align: bottom; cursor: pointer; }
-.grid th.case div { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; padding: 6px 0; margin: 0 auto; font-size: 12px; }
+.grid th.case { height: 156px; width: 38px; min-width: 38px; vertical-align: bottom; cursor: pointer; }
+.grid th.case div { writing-mode: vertical-rl; transform: rotate(180deg); height: 144px; padding: 6px 3px; margin: 0 auto; font-size: 12px; line-height: 1.15; text-align: left; }
+.grid th.case div small { display: block; font-size: 10px; opacity: .8; }
 .grid th.case:hover div, .grid th.case.sel div { color: var(--ink); }
 .grid th.name { position: sticky; left: 0; background: var(--panel); z-index: 1; text-align: left; padding: 4px 10px; white-space: nowrap; font-weight: 500; min-width: 190px; cursor: pointer; }
 .grid thead th.name { z-index: 3; }
 .grid th.name small { color: var(--muted); font-weight: 400; margin-left: 6px; }
 .grid tr.era th { background: var(--hover); position: sticky; left: 0; text-align: left; padding: 3px 10px; font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
-.grid td { text-align: center; height: 30px; width: 30px; }
+.grid td { text-align: center; height: 30px; width: 38px; }
 .grid td.first { border-left: 1px solid var(--line); }
 .grid tr:hover th.name, .grid tr:hover td { background: var(--hover); }
 .chips { display: inline-flex; gap: 2px; }
@@ -90,6 +94,7 @@ table.grid { border-collapse: separate; border-spacing: 0; font-size: 13px; posi
 .chip:focus-visible { outline: 3px solid var(--focus); }
 svg.links { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
 svg.links path { fill: none; stroke-width: 1.6; opacity: .85; }
+svg.links marker path { stroke: none; opacity: 1; }
 #detail { padding: 16px; align-self: start; position: sticky; top: 12px; max-height: 92vh; overflow: auto; }
 @media (max-width: 960px) { #detail { position: static; max-height: none; } }
 #detail h2 { margin: 0 0 4px; font-size: 17px; }
@@ -174,6 +179,7 @@ table.opmx { border-collapse: collapse; font-size: 13px; width: 100%; }
   .controls label { font-size: 13px; }
   body:not([data-view="grid"]) .legend { display: none; }
 }
+body:not([data-view="grid"]) .gridonly { display: none; }
 footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13px; color: var(--muted); }
 </style>
 </head>
@@ -187,7 +193,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
       <p><b>What it is.</b> For one principle at a time, the sugyot in the Bavli that use it, what each Tanna and Amora holds there, whose reading of him that is, and how the Gemara connects one case to another: where a view follows from another, where it is rejected, and where someone seems to contradict himself.</p>
       <p><b>How it was made.</b> An AI model read the Gemara and drafted the map. Other AI models reviewed it against the text. Scripts check that every reference exists and that every Hebrew/Aramaic quote really appears in the segment it cites. No person has yet reviewed the content.</p>
       <p><b>More reliable:</b> the references and the quotes (checked mechanically against the text), and positions marked as the authority's own words.</p>
-      <p><b>Less reliable:</b> which side a reading puts someone on, where the sugya ends up (the status), and the links between positions. Least reliable: rows marked <i>model-inferred</i>, where the Gemara does not say it outright and the reading is the model's own (drawn dotted or dashed; the "Hide model-inferred" checkbox hides them). The Tensions tab is machine-generated: each item is a question to take to the text, not a finding.</p>
+      <p><b>Less reliable:</b> which side a reading puts someone on, where the sugya ends up (the status), and the links between positions. Least reliable: rows marked <i>model-inferred</i>, where the Gemara does not say it outright and the reading is the model's own (drawn dotted or dashed; the "Hide model-inferred" checkbox hides them). The Tensions tab lists what the map records: its open questions, the self-contradictions the Gemara or a commentator raises (with how each is answered), and the disputes. They carry the same caveats as the rest of the map. A script also looks for contradictions the map doesn't record yet; those machine candidates are unchecked, and are linked from the Tensions tab as questions to take to the text, not findings.</p>
       <p><b>What is missing.</b> Only the Bavli: its Tannaim and Amoraim, plus Tosafot (its own views and the questions it asks, marked "asked by Tosafot"), and on ברירה and דבר שלא בא לעולם the rulings of the Rambam and the Shulchan Arukh with whom each rules like. No Yerushalmi; other Rishonim and Acharonim appear only where a row cites them. Sugyot were found by searching for the term, so a sugya that uses the idea without the word may be missing.</p>
       <p><b>Good for:</b> finding the sugyot on a topic, seeing the shape of a machloket across Shas, and questions to bring to your learning. <b>Not for:</b> practical halacha (ask a rav), replacing learning the sugya inside, or citing as an authority on what someone holds.</p>
       <p><b>Found a mistake?</b> <a href="https://github.com/TorahApp/eilu-veilu/issues">Open an issue</a> with the reference and what the text says.</p>
@@ -203,9 +209,10 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
     <button role="tab" aria-selected="false" data-tab="tensions">Tensions</button>
   </div>
   <input type="search" id="filter" placeholder="Filter names: Meir, מאיר" aria-label="Filter authorities by name">
+  <div class="layers" id="layers" role="group" aria-label="Layers to show">Show</div>
   <label><input type="checkbox" id="final-only"> Final positions only</label>
   <label><input type="checkbox" id="hide-ai"> Hide model-inferred</label>
-  <label><input type="checkbox" id="all-links"> Show all links</label>
+  <label class="gridonly"><input type="checkbox" id="all-links"> Show all links</label>
   <div class="legend" id="legend"></div>
 </div>
 <main>
@@ -257,6 +264,44 @@ const START = {
   kinyan_peirot: { start: "position:p_yochanan_produce", picks: [
     ["Self-contradiction", "position:p_yehuda_father_field_rnby"], ["Kashya", "position:p_wife_baraita_yochanan_v1"], ["Rival readings", "authority:r_shimon"]] },
 };
+// Layers a reader can hide. Tannaim and Amoraim are the Bavli; a Rishon who comments on the Gemara
+// itself is with Tosafot; every other Rishon or Acharon is a code or a code's commentator.
+const LAYERS = {
+  bavli: ["Bavli", "Tannaim, Amoraim and the anonymous Gemara"],
+  tosafot: ["Tosafot", "Tosafot, and Rashi and the Ran on the Gemara. Their questions between two Bavli rows are listed in the Tensions tab, with the Bavli rows hidden from the grid."],
+  codes: ["Codes", "Rambam, Shulchan Arukh, Rema and their commentators"],
+};
+const TALMUDIC = new Set(["Tanna", "Amora"]);
+const ON_THE_GEMARA = new Set(["tosafot", "rashi", "ran"]);
+const layers = new Set(Object.keys(LAYERS));
+const authLayer = a => TALMUDIC.has(a.era) ? "bavli" : ON_THE_GEMARA.has(a.id) ? "tosafot" : "codes";
+// A Bavli sage's position as a later commentator reads it (Tosafot's reading of R. Yose) is in that commentator's layer.
+function posLayer(p) {
+  const own = authLayer(byId[p.authority]), reader = byId[p.according_to];
+  return own === "bavli" && reader?.era && !TALMUDIC.has(reader.era) ? authLayer(reader) : own;
+}
+const inLayers = p => layers.has(posLayer(p));
+// A link is about what it joins. An end that is a code's or a commentator's position puts the link in
+// that layer (the Ran's question between two Rambam rows is about the Rambam). When both ends are the
+// Bavli's (or cases), a question a commentator raises is in the raiser's layer; anything else is the Bavli's.
+const endLayer = id => byId[id]?.authority ? posLayer(byId[id]) : "bavli";
+function linkLayer(l) {
+  const ends = [l.from, l.to].map(endLayer);
+  const later = ends.includes("codes") ? "codes" : ends.includes("tosafot") ? "tosafot" : null;
+  const raiser = byId[raiserOf(l)];
+  return later || (raiser?.era ? authLayer(raiser) : "bavli");
+}
+const linkShown = l => layers.has(linkLayer(l));
+const layerNames = keys => keys.map(k => LAYERS[k][0]).join(", ");
+function renderLayers() {
+  $("#layers").innerHTML = "Show" + Object.entries(LAYERS).map(([k, [label, title]]) =>
+    `<button data-layer="${k}" title="${esc(title)}">${esc(label)}</button>`).join("");
+}
+// The last layer shown can't be hidden, so its button says so.
+const syncLayers = () => document.querySelectorAll("[data-layer]").forEach(b => {
+  b.setAttribute("aria-pressed", layers.has(b.dataset.layer));
+  b.setAttribute("aria-disabled", layers.size === 1 && layers.has(b.dataset.layer));
+});
 const NARROW = "(max-width: 699px)";
 const defaultTab = () => matchMedia(NARROW).matches ? "opinion" : "grid";
 let M, SAGES, byId;
@@ -290,7 +335,10 @@ const hasDaf = ref => /^\d+[ab]$/.test(splitRef(ref)[1].split(":")[0]);
 const dafLink = r => hasDaf(r) ? ` <a class="daf" href="${esc(dafUrl(r))}" target="_blank" rel="noopener" title="Open the page in the daf viewer">daf</a>` : "";
 const refLinks = refs => `<span class="refs">${(refs || []).map(r => `<a href="${esc(textUrl(r))}" target="_blank" rel="noopener">${esc(r)}</a>${dafLink(r)}`).join("")}</span>`;
 const tractate = c => c.refs[0].replace(/ \S+$/, "");
-const caseLabel = c => c.refs[0].replace(/:\d+$/, "");
+const dafLabel = c => c.refs[0].replace(/:\d+$/, "");
+const caseLabel = c => c.title || dafLabel(c);
+// The label with its daf, for tooltips, headings and menus.
+const caseFull = c => c.title ? `${c.title} (${dafLabel(c)})` : dafLabel(c);
 // Who asks a "contradicts" question: the anonymous Gemara (default), the sage himself, or a later authority.
 const raiserOf = l => l.raised_by || "stam";
 const askedBy = l => l.type === "contradicts" && raiserOf(l) !== "stam" && raiserOf(l) !== "self"
@@ -298,10 +346,19 @@ const askedBy = l => l.type === "contradicts" && raiserOf(l) !== "stam" && raise
 const authorityName = id => id === "self" ? "his own words" : id === "stam" ? "the anonymous Gemara" : (byId[id]?.name || id);
 
 const normName = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0591-\u05c7]/g, "");
-const noMatch = () => `<p class="list empty">No authority's name matches “${esc($("#filter").value.trim())}”.</p>`;
 const nameMatches = a => !state.q || normName(a.name).includes(state.q) || normName(a.he).includes(state.q);
+// Why no row is left: the search, the hidden layers, or the checkboxes.
+function emptyState() {
+  const q = $("#filter").value.trim();
+  const named = M.positions.filter(p => nameMatches(byId[p.authority]));
+  const hidden = Object.keys(LAYERS).filter(k => !layers.has(k));
+  const why = !named.length ? `No authority whose name matches “${q}” has a position here.`
+    : !named.some(inLayers) ? `${q ? `Every position by a name matching “${q}”` : "Every position here"} is in a hidden layer (${layerNames(hidden)}). Turn one on above.`
+    : "The checkboxes above hide every position here.";
+  return `<p class="list empty">${esc(why)}</p>`;
+}
 function visible(p) {
-  if (!nameMatches(byId[p.authority])) return false;
+  if (!nameMatches(byId[p.authority]) || !inLayers(p)) return false;
   if ($("#final-only").checked && !FINAL.has(p.status)) return false;
   if ($("#hide-ai").checked && p.evidence === "llm_inferred") return false;
   return true;
@@ -314,7 +371,7 @@ function chipClass(p) {
   return cls.join(" ");
 }
 function chip(p) {
-  const label = `${byId[p.authority].name}: ${stanceInfo(p.stance)[1]} (${STATUS[p.status]}), ${caseLabel(byId[p.case])}`;
+  const label = `${byId[p.authority].name}: ${stanceInfo(p.stance)[1]} (${STATUS[p.status]}), ${caseFull(byId[p.case])}`;
   return `<button class="${chipClass(p)}" style="--c:${stanceInfo(p.stance)[0]}" data-pos="${esc(p.id)}" title="${esc(label)}" aria-label="${esc(label)}"></button>`;
 }
 
@@ -330,9 +387,11 @@ function renderLegend() {
 
 const ERA_RANK = { Tanna: 0, Amora: 1, Rishon: 2, Acharon: 3 };
 const genLabel = a => SAGES[a.sage]?.generation ? generationLabel(a) : "Generation not recorded";
+// The authorities with at least one position on view, so no row is empty.
 function sortedAuthorities() {
   const eraRank = a => ERA_RANK[a.era] ?? 4;
-  return M.authorities.filter(nameMatches).sort((a, b) => eraRank(a) - eraRank(b) || generationRank(a) - generationRank(b)
+  const shown = new Set(M.positions.filter(visible).map(p => p.authority));
+  return M.authorities.filter(a => shown.has(a.id)).sort((a, b) => eraRank(a) - eraRank(b) || generationRank(a) - generationRank(b)
     || genLabel(a).localeCompare(genLabel(b)) || a.name.localeCompare(b.name));
 }
 // Consecutive runs of items that share keyOf(item): [{key, items}].
@@ -344,7 +403,9 @@ function runs(items, keyOf) {
 function rowGroups() {
   return runs(sortedAuthorities(), a => a.era).map(e => ({
     era: e.key, fkey: `era:${e.key}`, auths: e.items,
-    gens: runs(e.items, genLabel).map(g => ({ label: g.key, fkey: `gen:${e.key}|${g.key}`, auths: g.items })),
+    // Generations are recorded for Tannaim and Amoraim only; a later era is one run with no heading.
+    gens: TALMUDIC.has(e.key) ? runs(e.items, genLabel).map(g => ({ label: g.key, fkey: `gen:${e.key}|${g.key}`, auths: g.items }))
+      : [{ label: null, fkey: null, auths: e.items }],
   }));
 }
 // One column per case. A folded tractate becomes a single column, at its first run,
@@ -375,6 +436,11 @@ function mixHtml(key, s) {
 }
 
 // Build the grid's HTML and its model (GRID: summary cells and where folded rows are drawn).
+// A case's column header: its title over the daf, or the daf alone. The tractate is in the row above.
+function caseHead(c, tr) {
+  const daf = esc(dafLabel(c).slice(tr.length + 1));
+  return c.title ? `${esc(c.title)}<small>${daf}</small>` : daf;
+}
 function gridHtml() {
   const cell = {};
   M.positions.filter(visible).forEach(p => (cell[`${p.authority}|${p.case}`] ||= []).push(p));
@@ -403,22 +469,22 @@ function gridHtml() {
   html += runs(cols, c => c.fkey).map(g => `<th class="tractate" colspan="${g.items.length}" ${foldAttrs(g.key)} title="${g.items[0].folded ? "Unfold" : "Fold into one column"}">${caret(g.items[0].folded)}${esc(g.items[0].tr)}</th>`).join("") + `</tr><tr>`;
   html += cols.map(col => col.folded
     ? `<th class="case trfold" ${foldAttrs(col.fkey)} title="${esc(`${col.tr}: ${nCases(col.cases.length)} folded. Click to unfold.`)}"><div>${nCases(col.cases.length)}</div></th>`
-    : `<th class="case" data-case="${esc(col.cases[0].id)}" title="${esc(col.cases[0].summary)}"><div>${esc(caseLabel(col.cases[0]).slice(col.tr.length + 1))}</div></th>`).join("");
+    : `<th class="case" data-case="${esc(col.cases[0].id)}" title="${esc(col.cases[0].summary)}"><div>${caseHead(col.cases[0], col.tr)}</div></th>`).join("");
   html += `</tr></thead><tbody>`;
   rowGroups().forEach(e => {
     const eraName = `${e.era}im`;
     if (fold.has(e.fkey)) return html += foldedRow("era", e.fkey, eraName, e.auths);
     html += header("era", e.fkey, eraName);
     e.gens.forEach(g => {
-      if (fold.has(g.fkey)) return html += foldedRow("gen", g.fkey, g.label, g.auths);
-      html += header("gen", g.fkey, g.label);
+      if (g.fkey && fold.has(g.fkey)) return html += foldedRow("gen", g.fkey, g.label, g.auths);
+      if (g.fkey) html += header("gen", g.fkey, g.label);
       g.auths.forEach(a => {
         html += row("", `a:${a.id}`, `<th class="name" data-auth="${esc(a.id)}">${esc(a.name)}<small>${esc(generationLabel(a))}</small></th>`, a.name, [a]);
       });
     });
   });
   html += `</tbody></table><svg class="links"></svg></div>`;
-  return M.authorities.some(nameMatches) ? html : noMatch();
+  return sortedAuthorities().length ? html : emptyState();
 }
 function renderGrid() {
   $("#view").innerHTML = gridHtml();
@@ -427,7 +493,7 @@ function renderGrid() {
 function foldAll(on) {
   fold.clear();
   if (on) {
-    rowGroups().forEach(e => e.gens.forEach(g => fold.add(g.fkey)));
+    rowGroups().forEach(e => e.gens.forEach(g => fold.add(g.fkey || e.fkey)));
     runs(M.cases, tractate).forEach(g => fold.add(`tr:${g.key}`));
   }
 }
@@ -440,14 +506,15 @@ function gridEl(id) {
 }
 
 function linksToDraw() {
-  if ($("#all-links").checked) return M.links;
   const id = state.sel?.kind === "position" ? state.sel.id : null;
-  return id ? M.links.filter(l => l.from === id || l.to === id) : [];
+  const mine = l => $("#all-links").checked || l.from === id || l.to === id;
+  return M.links.filter(l => mine(l) && linkShown(l));
 }
 function centerOf(el, box) {
   const r = el.getBoundingClientRect();
   return [r.left - box.left + r.width / 2 + box.sl, r.top - box.top + r.height / 2 + box.st];
 }
+const ARROW_GAP = 8;
 function drawLinks() {
   const scroller = $(".scroller"), svg = $("svg.links");
   if (!scroller || !svg) return;
@@ -456,15 +523,23 @@ function drawLinks() {
   const table = $("table.grid");
   svg.setAttribute("width", table.scrollWidth); svg.setAttribute("height", table.scrollHeight);
   document.querySelectorAll(".linked").forEach(el => el.classList.remove("linked"));
-  svg.innerHTML = linksToDraw().map(l => {
+  const colors = [];
+  const paths = linksToDraw().map(l => {
     const ends = [l.from, l.to].map(gridEl);
     if (ends.some(e => !e) || ends[0] === ends[1]) return "";
     ends.forEach(e => e.matches(".chip, .mix") && e.classList.add("linked"));
     const [[x1, y1], [x2, y2]] = ends.map(e => centerOf(e, box));
-    const bend = Math.min(120, Math.hypot(x2 - x1, y2 - y1) / 3);
+    // At least twice the gap: a shorter bend puts the end past the control point and flips the arrowhead.
+    // Two dots in one cell then get a small arch.
+    const bend = Math.max(ARROW_GAP * 2, Math.min(120, Math.hypot(x2 - x1, y2 - y1) / 3));
     const [color] = linkInfo(l);
-    return `<path d="M${x1},${y1} C${x1 + bend},${y1 - bend} ${x2 + bend},${y2 - bend} ${x2},${y2}" stroke="${color}" ${l.evidence === "llm_inferred" ? 'stroke-dasharray="4 3"' : ""}/>`;
-  }).join("");
+    if (!colors.includes(color)) colors.push(color);
+    // Stop at the target dot's edge, back along the arc's last tangent, so the arrowhead is not under the dot.
+    const [ex, ey] = [x2 + ARROW_GAP / Math.SQRT2, y2 - ARROW_GAP / Math.SQRT2];
+    return `<path d="M${x1},${y1} C${x1 + bend},${y1 - bend} ${x2 + bend},${y2 - bend} ${ex},${ey}" stroke="${color}" marker-end="url(#arrow-${colors.indexOf(color)})" ${l.evidence === "llm_inferred" ? 'stroke-dasharray="4 3"' : ""}/>`;
+  });
+  const markers = colors.map((c, i) => `<marker id="arrow-${i}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:${c}"/></marker>`);
+  svg.innerHTML = `<defs>${markers.join("")}</defs>${paths.join("")}`;
 }
 
 const isEditorial = r => r.evidence === "llm_inferred";
@@ -517,7 +592,7 @@ function caseDetail(c) {
   const ps = M.positions.filter(p => p.case === c.id);
   const ls = M.links.filter(l => l.from === c.id || l.to === c.id);
   const feats = Object.entries(c.features || {}).map(([k, v]) => `${k}: ${v}`).join(", ");
-  return `<h2>${esc(caseLabel(c))}</h2><p>${esc(c.summary)}</p><div>${refLinks(c.refs)}</div>
+  return `<h2>${esc(caseLabel(c))}</h2>${c.title ? `<div class="muted">${esc(dafLabel(c))}</div>` : ""}<p>${esc(c.summary)}</p><div>${refLinks(c.refs)}</div>
     ${feats ? `<p class="muted">Features: ${esc(feats)}${c.features_note ? `. ${esc(c.features_note)}` : ""}</p>` : ""}
     <h3>Positions</h3><ul>${ps.map(p => positionItem(p, q => byId[q.authority].name)).join("")}</ul>
     ${ls.length ? `<h3>Links</h3><ul>${ls.map(l => linkLine(l, l.from === c.id)).join("")}</ul>` : ""}`;
@@ -563,11 +638,13 @@ function select(kind, id, scroll = false) {
 }
 
 function renderTensions() {
-  const shown = l => [l.from, l.to].some(id => byId[byId[id]?.authority] && nameMatches(byId[byId[id].authority]));
+  const named = l => [l.from, l.to].some(id => byId[byId[id]?.authority] && nameMatches(byId[byId[id].authority]));
+  const shown = l => named(l) && linkShown(l);
   const contra = M.links.filter(l => l.type === "contradicts" && shown(l));
   const raisers = [...new Set(contra.map(raiserOf))].sort((x, y) => (x !== "stam") - (y !== "stam"));
   const contraTitle = r => r === "stam" ? "Self-contradictions the Gemara raises"
-    : r === "self" ? "Contradictions the sage himself notes" : `Questions ${byId[r]?.name || r} asks on the Gemara's sages`;
+    : r === "self" ? "Contradictions the sage himself notes"
+    : `Questions ${byId[r]?.name || r} asks on ${contra.some(l => raiserOf(l) === r && linkLayer(l) === "codes") ? "the codes" : "the Gemara's sages"}`;
   const opp = M.links.filter(l => l.type === "opposes" && shown(l));
   const pos = id => byId[id];
   const side = id => `${byId[pos(id).authority].name} (${caseLabel(byId[pos(id).case])})`;
@@ -576,11 +653,15 @@ function renderTensions() {
       <button class="linkbtn" data-go="position:${esc(l.to)}">${esc(side(l.to))}</button></div>
       <div class="he">${esc(l.quote_he)}</div>${refLinks(l.refs)} ${scopeHtml(l)}
       ${l.resolution ? `<div>${resolutionHtml(l.resolution)}</div>` : ""}</section>`;
+  const candidates = `https://github.com/TorahApp/eilu-veilu/blob/main/docs/data/${encodeURIComponent(M.principle.id)}/tensions.md`;
   $("#view").innerHTML = `<div class="list">
+    <p class="muted">The questions, contradictions and disputes recorded in the map. A script also looks for contradictions the map does not record:
+      <a href="${esc(candidates)}" target="_blank" rel="noopener">machine candidates (unchecked)</a>, each a question to take to the text.</p>
     <h2>Open questions</h2>${(M.open_questions || []).map(q => `<section>${esc(q.q)}<div>${refLinks(q.refs)}</div></section>`).join("")}
     ${raisers.map(r => { const xs = contra.filter(l => raiserOf(l) === r);
       return `<h2>${esc(contraTitle(r))} (${xs.length})</h2>${xs.map(item).join("")}`; }).join("")}
-    <h2>Disputes (${opp.length})</h2>${opp.map(item).join("")}</div>`;
+    <h2>Disputes (${opp.length})</h2>${opp.map(item).join("")}
+    ${!contra.length && !opp.length ? `<p class="empty">No question or dispute is in the layers shown.</p>` : ""}</div>`;
 }
 
 function opinionItem(p) {
@@ -594,7 +675,7 @@ function opinionCase(c, ps, stances) {
     return `<div class="stcol" style="--c:${stanceInfo(st)[0]}"><h4>${esc(stanceInfo(st)[1])} <span class="muted">${xs.length}</span></h4>
       ${xs.length ? `<ul>${xs.map(opinionItem).join("")}</ul>` : `<p class="empty">None</p>`}</div>`;
   };
-  return `<section><div><button class="linkbtn" data-go="case:${esc(c.id)}">${esc(caseLabel(c))}</button> <span class="muted">${esc(c.summary)}</span></div>
+  return `<section><div><button class="linkbtn" data-go="case:${esc(c.id)}">${esc(caseFull(c))}</button> <span class="muted">${esc(c.summary)}</span></div>
     <div class="stcols" style="--n:${stances.length}">${stances.map(col).join("")}</div></section>`;
 }
 const disjoint = (x, y) => [...x].every(v => !y.has(v));
@@ -633,9 +714,9 @@ function opinionMatrix(ps, stances) {
 function renderOpinions() {
   const ps = M.positions.filter(visible);
   const stances = stanceOrder(ps);
-  if (!ps.length && state.q) return void ($("#view").innerHTML = noMatch());
-  const cases = M.cases.filter(c => (!state.opCase || c.id === state.opCase) && (!state.q || ps.some(p => p.case === c.id)));
-  const options = M.cases.map(c => `<option value="${esc(c.id)}"${c.id === state.opCase ? " selected" : ""}>${esc(caseLabel(c))}</option>`).join("");
+  if (!ps.length) return void ($("#view").innerHTML = emptyState());
+  const cases = M.cases.filter(c => state.opCase ? c.id === state.opCase : ps.some(p => p.case === c.id));
+  const options = M.cases.map(c => `<option value="${esc(c.id)}"${c.id === state.opCase ? " selected" : ""}>${esc(caseFull(c))}</option>`).join("");
   $("#view").innerHTML = `<div class="list">
     <h2>Across the principle</h2>
     <p class="muted">Each authority's stances and the cases they come from. Those who switch come first: they hold one stance in one case and a different one, with no overlap, in another.</p>
@@ -648,7 +729,13 @@ function renderOpinions() {
 const RENDER = { grid: renderGrid, opinion: renderOpinions, tensions: renderTensions };
 const TABS = Object.keys(RENDER);
 const parseSel = s => { const [kind, id] = String(s || "").split(/:(.*)/); return Object.hasOwn(DETAIL, kind) && id ? { kind, id } : null; };
-const startSel = name => parseSel(START[name]?.start);
+// The principle's starting point, unless the layers hide it.
+function startSel(name) {
+  const s = parseSel(START[name]?.start), p = POOL.position?.[s?.id];
+  return p && !inLayers(p) ? null : s;
+}
+// The checkboxes, by their hash key. Absent from the hash means unchecked, so old URLs keep working.
+const CHECKS = { final: "#final-only", noai: "#hide-ai", links: "#all-links" };
 // pushFrom: the hash before an explicit user action. When the action changed it, the change gets
 // its own history entry, so Back steps through it; otherwise the entry is just normalised.
 function writeHash(pushFrom) {
@@ -656,6 +743,9 @@ function writeHash(pushFrom) {
   if (state.opCase) h.set("case", state.opCase);
   fold.forEach(k => h.append("f", k));
   if (state.sel) h.set("sel", `${state.sel.kind}:${state.sel.id}`);
+  Object.entries(CHECKS).forEach(([k, s]) => $(s).checked && h.set(k, "1"));
+  if ($("#filter").value.trim()) h.set("q", $("#filter").value.trim());
+  Object.keys(LAYERS).filter(k => !layers.has(k)).forEach(k => h.append("hide", k));
   const url = `#${h}`;
   if (pushFrom && pushFrom !== url) { history.replaceState(null, "", pushFrom); history.pushState(null, "", url); }
   else history.replaceState(null, "", url);
@@ -667,11 +757,23 @@ function readHash() {
   fold.clear(); h.getAll("f").forEach(k => fold.add(k));
   state.tab = TABS.includes(h.get("tab")) ? h.get("tab") : defaultTab();
   state.opCase = h.get("case") || "";
+  Object.entries(CHECKS).forEach(([k, s]) => { $(s).checked = h.get(k) === "1"; });
+  $("#filter").value = h.get("q") || ""; state.q = normName($("#filter").value.trim());
+  layers.clear(); Object.keys(LAYERS).filter(k => !h.getAll("hide").includes(k)).forEach(k => layers.add(k));
+  if (!layers.size) Object.keys(LAYERS).forEach(k => layers.add(k));
+  syncLayers();
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === state.tab));
   return { p: h.get("p"), sel: h.has("sel") ? parseSel(h.get("sel")) : undefined };
 }
+// Fold keys for every era, generation and tractate of the map; a key in the hash that is none of these is stale.
+function foldKeys() {
+  return new Set([...M.authorities.flatMap(a => TALMUDIC.has(a.era) ? [`era:${a.era}`, `gen:${a.era}|${genLabel(a)}`] : [`era:${a.era}`]),
+    ...M.cases.map(c => `tr:${tractate(c)}`)]);
+}
 function render() {
   if (!M) return;
+  const keys = foldKeys();
+  [...fold].filter(k => !keys.has(k)).forEach(k => fold.delete(k));
   if (!M.cases.some(c => c.id === state.opCase)) state.opCase = "";
   document.body.dataset.view = state.tab;
   if (state.tab !== "grid") gridHtml(); // a folded summary can be selected from any tab
@@ -720,11 +822,12 @@ async function load(name, sel) {
   const dir = `data/${encodeURIComponent(name)}`;
   const [registry, sages, principle] = await getAll(["data/authorities.json", "data/sages.json", `${dir}/principle.json`]);
   const caseDocs = await getAll(principle.cases.map(c => `${dir}/cases/${encodeURIComponent(c)}.json`));
-  M = assemble(principle, caseDocs, registry); SAGES = sages.sages; state.sel = sel === undefined ? startSel(name) : sel;
+  M = assemble(principle, caseDocs, registry); SAGES = sages.sages;
   $("#detail").innerHTML = EMPTY_DETAIL;
   byId = Object.fromEntries([...M.authorities, ...M.cases, ...M.positions, ...(M.external_propositions || [])].map(x => [x.id, x]));
   const index = xs => Object.fromEntries(xs.map(x => [x.id, x]));
   POOL = { position: index(M.positions), case: index(M.cases), authority: index(M.authorities) };
+  state.sel = sel === undefined ? startSel(name) : sel;
   $("#title-he").textContent = M.principle.he;
   renderStarts();
   $("#lede").textContent = `${M.principle.en} ${M.positions.length} positions of ${M.authorities.length} authorities across ${M.cases.length} cases, and ${M.links.length} links between them, each marked with whose reading it is.`;
@@ -732,8 +835,16 @@ async function load(name, sel) {
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab]");
+  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab],[data-layer]");
   if (!t) return;
+  if (t.dataset.layer) {
+    const k = t.dataset.layer;
+    if (layers.has(k) && layers.size === 1) return; // keep at least one layer
+    layers.has(k) ? layers.delete(k) : layers.add(k);
+    if (state.sel?.kind === "position" && byId[state.sel.id] && !inLayers(byId[state.sel.id])) state.sel = null;
+    syncLayers();
+    return render();
+  }
   if (t.dataset.tab) {
     state.tab = t.dataset.tab;
     document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b === t));
@@ -760,6 +871,8 @@ let navFrom = "";
   document.addEventListener(type, () => { navFrom = location.hash; }, true);
   document.addEventListener(type, () => M && writeHash(navFrom));
 });
+// Typing replaces the current history entry (render's writeHash has no pushFrom) on purpose: one
+// entry per keystroke would make Back step through every letter.
 $("#filter").addEventListener("input", e => { state.q = normName(e.target.value.trim()); render(); });
 ["#final-only", "#hide-ai", "#all-links"].forEach(s => $(s).addEventListener("change", render));
 document.addEventListener("change", e => { if (e.target.id === "op-case") { state.opCase = e.target.value; render(); } });
@@ -789,6 +902,7 @@ async function init() {
 }
 $("#principle").addEventListener("change", e => load(e.target.value).catch(showLoadError));
 renderLegend();
+renderLayers();
 init().catch(showLoadError);
 </script>
 </body>

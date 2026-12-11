@@ -129,7 +129,8 @@ def inferred_section(m, nodes, names):
 
 def case_line(c):
     feats = ", ".join(f"{k}: {v}" for k, v in c.get("features", {}).items())
-    return f"- `{c['id']}`: {c['summary']} ({refs(c['refs'])})" + (f" Features: {feats}." if feats else "")
+    title = f" **{c['title']}**." if c.get("title") else ""
+    return f"- `{c['id']}`:{title} {c['summary']} ({refs(c['refs'])})" + (f" Features: {feats}." if feats else "")
 
 
 def generated(m):
