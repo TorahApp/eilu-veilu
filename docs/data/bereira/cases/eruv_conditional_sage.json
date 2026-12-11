@@ -2,6 +2,10 @@
  "case": {
   "id": "eruv_conditional_sage",
   "summary": "Eruv conditioned on which sage arrives (east or west); and the case where sages come from both sides.",
+  "features": {
+   "law_level": "rabbinic"
+  },
+  "features_note": "An eruv, rabbinic: R. Yochanan rejects bereira here 'even in rabbinic law' (Beitzah 38a:2). Hangs_on is left out: the sage's coming hangs on others, but choosing when both come hangs on his own choice (Eruvin 36b:4).",
   "refs": [
    "Eruvin 36b:4",
    "Eruvin 36b:9",
@@ -64,7 +68,15 @@
    "authority": "r_yochanan",
    "case": "eruv_conditional_sage",
    "stance": "ein",
-   "conditions": "even in rabbinic law",
+   "conditions": {
+    "when": {
+     "law_level": [
+      "torah",
+      "rabbinic"
+     ]
+    },
+    "text": "even in rabbinic law"
+   },
    "conditions_evidence": "stam_attributes",
    "according_to": "stam",
    "status": "maskana",

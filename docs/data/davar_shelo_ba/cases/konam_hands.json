@@ -2,6 +2,10 @@
  "case": {
   "id": "konam_hands",
   "summary": "A wife vows 'konam, what I make for your mouth': the first Tanna says the husband need not annul; R. Akiva says he should, in case she produces more than she owes him; R. Yochanan ben Nuri says he should, in case he divorces her and she becomes forbidden to him.",
+  "features": {
+   "act": "neder"
+  },
+  "features_note": "A vow (konam, Nedarim 85a:6). No one receives; whether the vow falls on her hands or on what they make is the dispute itself, so object is left out.",
   "refs": [
    "Nedarim 85a:6",
    "Nedarim 85a:7",
@@ -93,7 +97,19 @@
    "authority": "shmuel",
    "case": "konam_hands",
    "stance": "split",
-   "conditions": "yes for konamot (vows); no for ordinary consecration, where he rules like R. Yochanan HaSandlar",
+   "conditions": {
+    "yesh": {
+     "act": [
+      "neder"
+     ]
+    },
+    "ein": {
+     "act": [
+      "hekdesh"
+     ]
+    },
+    "text": "yes for konamot (vows); no for ordinary consecration, where he rules like R. Yochanan HaSandlar"
+   },
    "conditions_evidence": "amora_attributes",
    "according_to": "rav_yosef",
    "status": "rejected",
@@ -110,7 +126,14 @@
    "authority": "r_yochanan_b_nuri",
    "case": "konam_hands",
    "stance": "yesh",
-   "conditions": "only for konamot (vows), not ordinary consecration",
+   "conditions": {
+    "when": {
+     "act": [
+      "neder"
+     ]
+    },
+    "text": "only for konamot (vows), not ordinary consecration"
+   },
    "conditions_evidence": "amora_attributes",
    "according_to": "rav_yosef",
    "status": "rejected",

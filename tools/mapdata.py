@@ -17,6 +17,7 @@ DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
 AUTHORITIES = DATA / "authorities.json"
 PRINCIPLES = DATA / "principles.json"
 PRINCIPLE_FIELDS = ("id", "he", "en", "stances")
+OPTIONAL_PRINCIPLE_FIELDS = ("feature_schema",)
 LISTS = ("open_questions", "excluded_hits", "external_propositions")
 
 
@@ -58,7 +59,7 @@ def used_authority_ids(m):
 def assemble(principle, case_docs, registry):
     """One dict in the old map.json shape, authorities filtered to those used."""
     m = {
-        "principle": {k: principle[k] for k in PRINCIPLE_FIELDS},
+        "principle": {k: principle[k] for k in (*PRINCIPLE_FIELDS, *OPTIONAL_PRINCIPLE_FIELDS) if k in principle},
         "cases": [d["case"] for d in case_docs],
         "positions": [p for d in case_docs for p in d["positions"]],
         "links": [l for d in case_docs for l in d["links"]] + principle.get("links", []),
@@ -71,3 +72,27 @@ def load_principle(principle_dir):
     principle = read_json(Path(principle_dir) / "principle.json")
     case_docs = [read_json(case_path(principle_dir, c)) for c in principle["cases"]]
     return assemble(principle, case_docs, read_json(AUTHORITIES))
+
+
+# --- conditions and case features (SCHEMA.md, v0.6) ----------------------
+
+def condition_text(row):
+    """A row's conditions as prose: the string itself, or the `text` of a structured condition."""
+    c = row.get("conditions")
+    return c.get("text") if isinstance(c, dict) else c
+
+
+def clauses(row):
+    """{stance or 'when': {feature: [values]}} from a structured condition; {} for none or a plain string."""
+    c = row.get("conditions")
+    return {k: v for k, v in c.items() if k != "text"} if isinstance(c, dict) else {}
+
+
+def satisfies(clause, features):
+    """Does the case positively set every feature the clause names, to an allowed value? Missing is not a match."""
+    return all(k in features and features[k] in allowed for k, allowed in clause.items())
+
+
+def excluded_by(clause, features):
+    """The first feature the case has whose value the clause does not allow, or None."""
+    return next((k for k, allowed in clause.items() if k in features and features[k] not in allowed), None)

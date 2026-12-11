@@ -2,6 +2,10 @@
  "case": {
   "id": "get_dying_shmuel",
   "summary": "Shmuel's enactment for a dying man's get: 'if I do not die it is no get; if I die it is a get'.",
+  "features": {
+   "hangs_on": "others"
+  },
+  "features_note": "Tosafot on Beitzah 37b:8:1: Shmuel's enactment is תולה בדעת אחרים.",
   "refs": [
    "Gittin 75b:3"
   ]
@@ -12,7 +16,14 @@
    "authority": "shmuel",
    "case": "get_dying_shmuel",
    "stance": "yesh",
-   "conditions": "where the outcome hangs on someone else or an outside event, not on his own later choice",
+   "conditions": {
+    "when": {
+     "hangs_on": [
+      "others"
+     ]
+    },
+    "text": "where the outcome hangs on someone else or an outside event, not on his own later choice"
+   },
    "conditions_evidence": "commentator",
    "according_to": "tosafot",
    "status": "maskana",

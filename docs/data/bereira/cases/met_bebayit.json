@@ -2,6 +2,10 @@
  "case": {
   "id": "met_bebayit",
   "summary": "A corpse in a house with many doorways: deciding later which doorway it will leave by keeps the others pure.",
+  "features": {
+   "law_level": "torah"
+  },
+  "features_note": "Tum'ah: the Torah side of the split at Beitzah 38a:3.",
   "refs": [
    "Beitzah 10a:14",
    "Beitzah 10a:15",
@@ -61,7 +65,14 @@
    "authority": "r_hoshaya",
    "case": "met_bebayit",
    "stance": "ein",
-   "conditions": "Torah law (tum'ah)",
+   "conditions": {
+    "when": {
+     "law_level": [
+      "torah"
+     ]
+    },
+    "text": "Torah law (tum'ah)"
+   },
    "conditions_evidence": "stam_attributes",
    "according_to": "stam",
    "status": "maskana",

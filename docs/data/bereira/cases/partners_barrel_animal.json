@@ -2,6 +2,11 @@
  "case": {
   "id": "partners_barrel_animal",
   "summary": "Two partners who bought a barrel and an animal together: whose techum governs each share on Yom Tov.",
+  "features": {
+   "hangs_on": "own_choice",
+   "law_level": "rabbinic"
+  },
+  "features_note": "Rabbinic: Beitzah 38a:3 reconciles R. Oshaya's yesh here as rabbinic law. Own choice: Tosafot on Beitzah 37b:8:1 (תולה בדעת עצמו כי הכא).",
   "refs": [
    "Beitzah 37b:8",
    "Beitzah 37b:9",
@@ -63,7 +68,19 @@
    "authority": "r_hoshaya",
    "case": "partners_barrel_animal",
    "stance": "split",
-   "conditions": "rejects bereira in Torah law, accepts it in rabbinic law",
+   "conditions": {
+    "yesh": {
+     "law_level": [
+      "rabbinic"
+     ]
+    },
+    "ein": {
+     "law_level": [
+      "torah"
+     ]
+    },
+    "text": "rejects bereira in Torah law, accepts it in rabbinic law"
+   },
    "conditions_evidence": "stam_attributes",
    "according_to": "stam",
    "status": "maskana",
@@ -79,7 +96,15 @@
    "authority": "r_yochanan",
    "case": "partners_barrel_animal",
    "stance": "ein",
-   "conditions": "in Torah and rabbinic law alike",
+   "conditions": {
+    "when": {
+     "law_level": [
+      "torah",
+      "rabbinic"
+     ]
+    },
+    "text": "in Torah and rabbinic law alike"
+   },
    "conditions_evidence": "stam_attributes",
    "according_to": "self",
    "status": "maskana",
@@ -125,7 +150,19 @@
    "authority": "mar_zutra",
    "case": "partners_barrel_animal",
    "stance": "split",
-   "conditions": "rejects bereira in Torah law, accepts it in rabbinic law",
+   "conditions": {
+    "yesh": {
+     "law_level": [
+      "rabbinic"
+     ]
+    },
+    "ein": {
+     "law_level": [
+      "torah"
+     ]
+    },
+    "text": "rejects bereira in Torah law, accepts it in rabbinic law"
+   },
    "conditions_evidence": "llm_inferred",
    "according_to": "self",
    "status": "maskana",

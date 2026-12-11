@@ -2,6 +2,12 @@
  "case": {
   "id": "recipient_not_born",
   "summary": "Transfer to someone not yet born: a gift to a fetus, or a debt or a ketubah clause for children yet to be born.",
+  "features": {
+   "act": "kinyan",
+   "object": "owned",
+   "recipient": "not_in_world"
+  },
+  "features_note": "A gift of existing property to one not yet born: לדבר שאינו בעולם (Bava Batra 141b:6, Gittin 13b:11, Bava Batra 131a:8).",
   "refs": [
    "Gittin 13b:10",
    "Gittin 13b:11",
@@ -21,6 +27,15 @@
    "authority": "r_meir",
    "case": "recipient_not_born",
    "stance": "ein",
+   "conditions": {
+    "when": {
+     "recipient": [
+      "not_in_world"
+     ]
+    },
+    "text": "rejects it only toward a recipient not yet in the world (לדבר שאינו בעולם)"
+   },
+   "conditions_evidence": "stam_attributes",
    "according_to": "stam",
    "status": "maskana",
    "evidence": "stam_attributes",
@@ -36,6 +51,15 @@
    "authority": "r_meir",
    "case": "recipient_not_born",
    "stance": "ein",
+   "conditions": {
+    "when": {
+     "recipient": [
+      "not_in_world"
+     ]
+    },
+    "text": "rejects it only toward a recipient not yet in the world (לדבר שאינו בעולם)"
+   },
+   "conditions_evidence": "amora_attributes",
    "according_to": "rav_ashi",
    "status": "maskana",
    "evidence": "amora_attributes",
@@ -51,6 +75,15 @@
    "authority": "r_meir",
    "case": "recipient_not_born",
    "stance": "ein",
+   "conditions": {
+    "when": {
+     "recipient": [
+      "not_in_world"
+     ]
+    },
+    "text": "rejects it only toward a recipient not yet in the world (לדבר שאינו בעולם)"
+   },
+   "conditions_evidence": "amora_attributes",
    "according_to": "rav_papa",
    "status": "maskana",
    "evidence": "amora_attributes",

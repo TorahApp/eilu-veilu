@@ -20,6 +20,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 43 
 - **Stance**: `yesh` (accepts ברירה), `ein` (rejects it), `split` (accepts it in some domain only; see the conditions), `safek` (the authority is unsure in this case), `not_this_principle` (as the Gemara ends up explaining it, the ruling neither rests on nor proves a stance on ברירה). *(possible)* marks a row the text only raises as a "perhaps".
 - **According to**: whose reading this is. The same Tanna can appear several times, once per reading. Rival readings are separate rows and never merged.
 - **Status**: `maskana` is where the sugya ends; `hava_amina` is an interim proposal; `rejected` is refuted; `reversed` is the text as written before an *ipuch* (name swap); `deflected` is an inference the Gemara pushes off; `contested` means rival readings stand side by side, or other sugyot disagree; `teiku` is left unresolved. A status *within* a branch holds only inside that line of argument.
+- **Features**: where the principle has a `feature_schema`, a case lists the features the Gemara gives it (as `key: value`), and a condition may be written against them; `tools/find_tensions.py` uses them to tell which rows can meet.
 - **Evidence**: `explicit` (the authority's own words), `amora_attributes` (a named Amora reads him so), `stam_attributes` (the anonymous Gemara reads him so), `commentator`, `llm_inferred` (our own reading; see the list at the end).
 
 ## Positions by authority
@@ -297,31 +298,31 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 43 
 
 ## Cases
 
-- `kutim_wine`: Buying untithed wine from Kutim on Friday at dusk: name now the portions 'that I will separate' later and drink at once. (Eruvin 36b:13; Eruvin 37a:1; Yoma 55b:6; Yoma 56b:1; Sukkah 24a:6; Gittin 25a:15; Gittin 25b:1; Bava Kamma 69b:1; Bava Kamma 69b:2; Chullin 14a:7)
-- `eruv_conditional_sage`: Eruv conditioned on which sage arrives (east or west); and the case where sages come from both sides. (Eruvin 36b:4; Eruvin 36b:9; Eruvin 36b:10; Eruvin 36b:11)
-- `eruv_five_people`: 'I set an eruv for whichever of you five I choose': valid only if the choice is made before dark. (Eruvin 37b:9)
-- `eruv_all_shabbatot`: An eruv set for every Shabbat of the year, to use if he wishes: what if he decides only after dark? (Eruvin 37b:11)
+- `kutim_wine`: Buying untithed wine from Kutim on Friday at dusk: name now the portions 'that I will separate' later and drink at once. (Eruvin 36b:13; Eruvin 37a:1; Yoma 55b:6; Yoma 56b:1; Sukkah 24a:6; Gittin 25a:15; Gittin 25b:1; Bava Kamma 69b:1; Bava Kamma 69b:2; Chullin 14a:7) Features: hangs_on: own_choice, law_level: torah, stipulation: explicit.
+- `eruv_conditional_sage`: Eruv conditioned on which sage arrives (east or west); and the case where sages come from both sides. (Eruvin 36b:4; Eruvin 36b:9; Eruvin 36b:10; Eruvin 36b:11) Features: law_level: rabbinic.
+- `eruv_five_people`: 'I set an eruv for whichever of you five I choose': valid only if the choice is made before dark. (Eruvin 37b:9) Features: hangs_on: own_choice, law_level: rabbinic.
+- `eruv_all_shabbatot`: An eruv set for every Shabbat of the year, to use if he wishes: what if he decides only after dark? (Eruvin 37b:11) Features: hangs_on: own_choice, law_level: rabbinic.
 - `kinim_two_women`: Two women's bird-offerings bought together or handed to the kohen together: the kohen picks which is olah and which chatat. (Eruvin 37a:4; Eruvin 37a:5)
 - `amhaaretz_bundle`: An am ha'aretz asks a chaver to buy him one bundle of vegetables: must the chaver tithe it? (Eruvin 37b:2; Eruvin 37b:3)
 - `maaser_coin`: Redeeming second tithe at home onto 'a sela that will come up in my hand from the purse'. (Eruvin 37b:4; Eruvin 37b:5; Eruvin 37b:6; Eruvin 37b:7)
 - `shared_barrel_eruv`: Two courtyards that make their eruv with one barrel of wine bought in partnership. (Eruvin 71b:3; Eruvin 71b:4; Eruvin 71b:5; Eruvin 71b:6)
 - `shituf_techumin`: A shituf barrel set out 'for all my townsmen': only those who accepted before dark may use it. (Eruvin 82a:10; Eruvin 82a:13; Eruvin 82a:14)
-- `partners_barrel_animal`: Two partners who bought a barrel and an animal together: whose techum governs each share on Yom Tov. (Beitzah 37b:8; Beitzah 37b:9; Beitzah 37b:10; Beitzah 37b:11; Beitzah 38a:3; Beitzah 38a:4)
-- `met_bebayit`: A corpse in a house with many doorways: deciding later which doorway it will leave by keeps the others pure. (Beitzah 10a:14; Beitzah 10a:15; Beitzah 10a:16; Beitzah 10a:17; Beitzah 10a:18; Beitzah 37b:12; Beitzah 37b:13; Beitzah 37b:14)
+- `partners_barrel_animal`: Two partners who bought a barrel and an animal together: whose techum governs each share on Yom Tov. (Beitzah 37b:8; Beitzah 37b:9; Beitzah 37b:10; Beitzah 37b:11; Beitzah 38a:3; Beitzah 38a:4) Features: hangs_on: own_choice, law_level: rabbinic.
+- `met_bebayit`: A corpse in a house with many doorways: deciding later which doorway it will leave by keeps the others pure. (Beitzah 10a:14; Beitzah 10a:15; Beitzah 10a:16; Beitzah 10a:17; Beitzah 10a:18; Beitzah 37b:12; Beitzah 37b:13; Beitzah 37b:14) Features: law_level: torah.
 - `dovecote_yt`: Designating pigeons in a dovecote for Yom Tov: Beit Hillel require him to stand and say 'this one and this one I will take'. (Beitzah 10a:10; Beitzah 10a:13; Beitzah 10a:14; Beitzah 10a:18)
-- `brothers_divided`: Brothers who divided an inheritance: heirs (each share was his from the start) or buyers from one another? (Beitzah 37b:16; Gittin 25a:4; Bekhorot 57a:1; Bava Kamma 69b:5; Bava Kamma 9a:14; Bava Batra 107a:2; Kiddushin 42b:2)
-- `brothers_kalbon_maaser`: Brother-partners and animal tithe: after they split the flock, is each share treated as his from the start? (Beitzah 39b:5; Beitzah 39b:6; Beitzah 39b:7; Beitzah 39b:8; Beitzah 39b:9; Bekhorot 56b:16; Bekhorot 56b:19; Bekhorot 56b:21)
+- `brothers_divided`: Brothers who divided an inheritance: heirs (each share was his from the start) or buyers from one another? (Beitzah 37b:16; Gittin 25a:4; Bekhorot 57a:1; Bava Kamma 69b:5; Bava Kamma 9a:14; Bava Batra 107a:2; Kiddushin 42b:2) Features: stipulation: none.
+- `brothers_kalbon_maaser`: Brother-partners and animal tithe: after they split the flock, is each share treated as his from the start? (Beitzah 39b:5; Beitzah 39b:6; Beitzah 39b:7; Beitzah 39b:8; Beitzah 39b:9; Bekhorot 56b:16; Bekhorot 56b:19; Bekhorot 56b:21) Features: stipulation: none.
 - `partners_dog_maaser`: Partners split the animals: one took ten, the other nine and a dog. The animals 'opposite' the dog are forbidden. (Temurah 30a:7; Temurah 30a:13; Bekhorot 57a:4; Bekhorot 57a:5)
 - `water_drawn_for_other`: Water drawn from a public well and handed to someone else on Yom Tov: whose techum does it follow? (Beitzah 39a:14; Beitzah 39a:15; Beitzah 39b:5; Beitzah 39b:10)
 - `pesach_wife`: A wife spending the first festival at her father's, when both husband and father slaughtered for her: she eats where she wishes. (Pesachim 87a:1; Pesachim 87a:3)
 - `pesach_orphan`: An orphan for whom several guardians slaughtered: he eats where he wishes. (Pesachim 87a:2; Pesachim 88a:6)
-- `pesach_sons_first`: 'I slaughter the Pesach for whichever of my sons reaches Jerusalem first.' (Pesachim 89a:15; Pesachim 89a:16; Pesachim 89a:17; Pesachim 89a:18; Gittin 25a:8; Gittin 25a:9; Gittin 25a:10)
+- `pesach_sons_first`: 'I slaughter the Pesach for whichever of my sons reaches Jerusalem first.' (Pesachim 89a:15; Pesachim 89a:16; Pesachim 89a:17; Pesachim 89a:18; Gittin 25a:8; Gittin 25a:9; Gittin 25a:10) Features: hangs_on: others.
 - `temple_chests`: The thirteen Temple collection chests: R. Yehuda holds the bird-offering money was all for olot, lest it fund a chatat whose owner died. (Yoma 55b:2; Yoma 55b:3; Yoma 55b:4; Yoma 55b:5; Yoma 56b:8)
-- `get_whichever_i_want`: Telling the scribe 'write, and I will divorce whichever wife I choose': the get is invalid. (Gittin 24b:2; Gittin 24b:9; Gittin 25a:2; Gittin 25a:3; Zevachim 3a:5; Zevachim 3a:6)
-- `get_first_out_door`: Telling the scribe 'write it for whichever wife goes out the door first' (the choice rests on someone else's act). (Gittin 25a:7)
-- `get_if_i_die`: A get given 'if I die': in the meantime she is a married woman, and once he dies it is a get. (Gittin 25b:2; Gittin 25b:3; Gittin 73a:21; Gittin 73b:1)
-- `get_dying_shmuel`: Shmuel's enactment for a dying man's get: 'if I do not die it is no get; if I die it is a get'. (Gittin 75b:3)
-- `kiddushin_father_consents`: Betrothal 'on condition that my father agrees'. (Gittin 25b:5; Gittin 26a:1)
+- `get_whichever_i_want`: Telling the scribe 'write, and I will divorce whichever wife I choose': the get is invalid. (Gittin 24b:2; Gittin 24b:9; Gittin 25a:2; Gittin 25a:3; Zevachim 3a:5; Zevachim 3a:6) Features: hangs_on: own_choice.
+- `get_first_out_door`: Telling the scribe 'write it for whichever wife goes out the door first' (the choice rests on someone else's act). (Gittin 25a:7) Features: hangs_on: others.
+- `get_if_i_die`: A get given 'if I die': in the meantime she is a married woman, and once he dies it is a get. (Gittin 25b:2; Gittin 25b:3; Gittin 73a:21; Gittin 73b:1) Features: hangs_on: others.
+- `get_dying_shmuel`: Shmuel's enactment for a dying man's get: 'if I do not die it is no get; if I die it is a get'. (Gittin 75b:3) Features: hangs_on: others.
+- `kiddushin_father_consents`: Betrothal 'on condition that my father agrees'. (Gittin 25b:5; Gittin 26a:1) Features: hangs_on: others.
 - `gentile_partner_field`: A field owned in partnership by a Jew and a gentile: is the gentile's share of the produce exempt from tithes? (Gittin 47a:17; Gittin 47b:1; Gittin 47b:2; Chullin 135b:3; Chullin 135b:4)
 - `tree_on_border`: A tree growing partly in the Land of Israel and partly outside it: how is its fruit tithed? (Bava Batra 27b:3; Bava Batra 27b:4; Bava Batra 27b:5; Bava Batra 27b:7; Bava Batra 27b:8)
 - `yevama_vows`: May a yavam annul the vows of a woman awaiting yibbum when there are two yevamim? (Nedarim 74a:1; Nedarim 74a:5; Nedarim 74a:6)
@@ -329,7 +330,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 43 
 - `animal_slaughtered_yt`: Slaughtering a live animal on Yom Tov for R. Yehuda, who requires food to be designated the day before. (Chullin 14a:2; Chullin 14a:3; Chullin 14a:4; Chullin 14a:5; Chullin 14a:6)
 - `pit_bucket`: One drawing water from a pit lets another take over: from when is the first man free of liability for the open pit? (Bava Kamma 51b:15; Bava Kamma 51b:16; Bava Kamma 51b:17; Bava Kamma 51b:18)
 - `partners_vow_courtyard`: Partners in a courtyard who vowed not to benefit from each other: may each enter the courtyard? (Nedarim 45b:1; Nedarim 46a:2; Bava Kamma 51b:19; Bava Kamma 51b:20; Nedarim 46b:1; Nedarim 46b:3; Nedarim 46b:4)
-- `poor_gleanings_hefker`: An owner declares ownerless 'whatever the poor gather': said in the morning (for what they will gather) or in the evening (for what they gathered). (Bava Kamma 69a:14; Bava Kamma 69a:15; Bava Kamma 69a:16; Bava Kamma 69a:17)
+- `poor_gleanings_hefker`: An owner declares ownerless 'whatever the poor gather': said in the morning (for what they will gather) or in the evening (for what they gathered). (Bava Kamma 69a:14; Bava Kamma 69a:15; Bava Kamma 69a:16; Bava Kamma 69a:17) Features: hangs_on: others.
 - `tsnuim_redemption`: The scrupulous leave coins and say 'whatever is gathered from this vineyard is redeemed on these coins'. (Bava Kamma 69a:9; Bava Kamma 69a:12; Bava Kamma 69a:13; Bava Kamma 69b:3; Bava Kamma 69b:4; Bava Kamma 69b:6)
 
 ## Links between positions and sugyot

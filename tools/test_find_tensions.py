@@ -3,9 +3,11 @@
 Run from tools/: python3 -m unittest test_find_tensions
 """
 import unittest
+from unittest import mock
 
 from check_map import raised_by_errors
-from find_tensions import (KNOWN_FALSE_POSITIVES, by_raiser, external_checks, find_tensions, md_principle, new_candidates,
+import find_tensions as ft
+from find_tensions import (by_raiser, external_checks, find_tensions, md_principle, new_candidates,
                             recall, shared_authorities, summary)
 
 
@@ -21,9 +23,9 @@ def link(type, frm, to, **extra):
 ERAS = {"tos": "Rishon", "amora": "Amora"}
 
 
-def make_map(positions, links=(), pid="p1", external=()):
+def make_map(positions, links=(), pid="p1", external=(), features=None):
     authorities = sorted({p["authority"] for p in positions} | {p["according_to"] for p in positions} | set(ERAS))
-    return {"principle": {"id": pid},
+    return {"principle": {"id": pid}, "cases": [{"id": c, "features": f} for c, f in (features or {}).items()],
             "authorities": [{"id": a, "name": a} | ({"era": ERAS[a]} if a in ERAS else {}) for a in authorities],
             "positions": list(positions), "links": list(links), "external_propositions": list(external)}
 
@@ -309,10 +311,59 @@ class ReviewFixes(unittest.TestCase):
         self.assertTrue({"Ref w", "Ref link"} <= set(t["refs"]))
 
     def test_known_false_positive(self):
-        (pid, pair), _ = next(iter(KNOWN_FALSE_POSITIVES.items()))
-        a, b = sorted(pair)
-        m = make_map([pos(a, "x", "c1", "yesh"), pos(b, "x", "c2", "ein")], pid=pid)
-        self.assertEqual(find_tensions(m)[0]["kind"], "false_positive")
+        entry = {("p1", frozenset({"a", "b"})): {"reason": "checked", "field": "f"}}
+        with mock.patch.dict(ft.KNOWN_FALSE_POSITIVES, entry):
+            m = make_map([pos("a", "x", "c1", "yesh"), pos("b", "x", "c2", "ein")])
+            self.assertEqual(find_tensions(m)[0]["kind"], "false_positive")
+
+
+def when(text="t", **clause):
+    return {"conditions": {"when": clause, "text": text}, "conditions_evidence": "stam_attributes"}
+
+
+class Features(unittest.TestCase):
+    FEATURES = {"c1": {"level": "torah"}, "c2": {"level": "rabbinic"}, "c3": {}, "c4": {}}
+
+    def kind(self, a, b):
+        return kinds(make_map([a, b], features=self.FEATURES))[frozenset({a["id"], b["id"]})]
+
+    def test_case_outside_when_explains(self):
+        a = pos("a", "x", "c1", "ein", **when(level=["torah"]))
+        t = find_tensions(make_map([a, pos("b", "x", "c2", "yesh")], features=self.FEATURES))[0]
+        self.assertEqual((t["kind"], "`level`" in t["reason"]), ("explained", True))
+
+    def test_case_inside_when_stays(self):
+        self.assertEqual(self.kind(pos("a", "x", "c1", "ein", **when(level=["torah", "rabbinic"])),
+                                   pos("b", "x", "c2", "yesh")), "unanswered")
+
+    def test_missing_feature_stays(self):
+        self.assertEqual(self.kind(pos("a", "x", "c1", "ein", **when(level=["torah"])), pos("b", "x", "c3", "yesh")),
+                         "unanswered")
+
+    def test_disjoint_whens_explain(self):
+        self.assertEqual(self.kind(pos("a", "x", "c3", "ein", **when(level=["torah"])),
+                                   pos("b", "x", "c4", "yesh", **when(level=["rabbinic"]))), "explained")
+
+    def test_two_whens_on_different_features_are_not_compared_as_text(self):
+        self.assertEqual(self.kind(pos("a", "x", "c3", "ein", **when("one", level=["torah"])),
+                                   pos("b", "x", "c4", "yesh", **when("two", trigger=["own"]))), "unanswered")
+
+    def test_split_variant_must_fit_the_cases(self):
+        split = {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"]}, "text": "t"}
+        rows = [pos("a", "x", "c1", "yesh"), pos("b", "x", "c2", "ein"),
+                pos("v", "x", "c1", "split", conditions=split, conditions_evidence="stam_attributes")]
+        reversed_split = {**split, "yesh": split["ein"], "ein": split["yesh"]}
+        m = make_map(rows, [link("alternative_reading", "v", "a")], features=self.FEATURES)
+        self.assertEqual(kinds(m)[frozenset({"a", "b"})], "unanswered")
+        rows[2]["conditions"] = reversed_split
+        self.assertEqual(kinds(m)[frozenset({"a", "b"})], "explained")
+
+    def test_split_needs_the_features_set(self):
+        split = {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"]}, "text": "t"}
+        rows = [pos("a", "x", "c3", "yesh"), pos("b", "x", "c4", "ein"),
+                pos("v", "x", "c3", "split", conditions=split, conditions_evidence="stam_attributes")]
+        m = make_map(rows, [link("alternative_reading", "v", "a")], features=self.FEATURES)
+        self.assertEqual(kinds(m)[frozenset({"a", "b"})], "unanswered")
 
 
 class Report(unittest.TestCase):
