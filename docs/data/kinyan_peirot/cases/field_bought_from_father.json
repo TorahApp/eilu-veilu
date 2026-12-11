@@ -1,0 +1,178 @@
+{
+ "case": {
+  "id": "field_bought_from_father",
+  "summary": "One who buys a field from his father and consecrates it, and the father dies before or after: is it treated as an inherited field (sdeh achuza) or a bought one?",
+  "refs": [
+   "Gittin 48a:8",
+   "Gittin 48a:9",
+   "Gittin 48a:10",
+   "Arakhin 26b:14",
+   "Arakhin 26b:15",
+   "Arakhin 26b:17",
+   "Arakhin 26b:18",
+   "Arakhin 26b:21",
+   "Arakhin 27a:1"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_meir_father_field",
+   "authority": "r_meir",
+   "case": "field_bought_from_father",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 48a:11",
+    "Arakhin 26b:19"
+   ],
+   "quote_he": "דרבי מאיר סבר: קנין פירות כקנין הגוף דמי",
+   "note": "Rav Nachman bar Yitzchak's answer changes the reading of R. Yehuda and R. Shimon only."
+  },
+  {
+   "id": "p_yehuda_father_field_stam",
+   "authority": "r_yehuda",
+   "case": "field_bought_from_father",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 48a:12",
+    "Arakhin 26b:20"
+   ],
+   "quote_he": "רבי יהודה ורבי שמעון סברי: קנין פירות לאו כקנין הגוף דמי"
+  },
+  {
+   "id": "p_shimon_father_field_stam",
+   "authority": "r_shimon",
+   "case": "field_bought_from_father",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 48a:12",
+    "Arakhin 26b:20"
+   ],
+   "quote_he": "רבי יהודה ורבי שמעון סברי: קנין פירות לאו כקנין הגוף דמי"
+  },
+  {
+   "id": "p_yehuda_father_field_rnby",
+   "authority": "r_yehuda",
+   "case": "field_bought_from_father",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 48a:13",
+    "Arakhin 26b:21"
+   ],
+   "quote_he": "בעלמא קסברי רבי יהודה ורבי שמעון קנין פירות כקנין הגוף דמי",
+   "note": "In general they hold it; here they learn from the verse's extra word. Arakhin 26b:21 names R. Shimon first."
+  },
+  {
+   "id": "p_shimon_father_field_rnby",
+   "authority": "r_shimon",
+   "case": "field_bought_from_father",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 48a:13",
+    "Arakhin 26b:21"
+   ],
+   "quote_he": "בעלמא לרבי שמעון ורבי יהודה קנין פירות כקנין הגוף דמי"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_yehuda_father",
+   "type": "opposes",
+   "from": "p_meir_father_field",
+   "to": "p_yehuda_father_field_stam",
+   "refs": [
+    "Gittin 48a:11",
+    "Gittin 48a:12"
+   ],
+   "quote_he": "מאי, לאו בהא קמיפלגי",
+   "evidence": "stam_attributes",
+   "status": "deflected"
+  },
+  {
+   "id": "l_meir_shimon_father",
+   "type": "opposes",
+   "from": "p_meir_father_field",
+   "to": "p_shimon_father_field_stam",
+   "refs": [
+    "Gittin 48a:11",
+    "Gittin 48a:12"
+   ],
+   "quote_he": "מאי, לאו בהא קמיפלגי",
+   "evidence": "stam_attributes",
+   "status": "deflected"
+  },
+  {
+   "id": "l_rnby_defeats_yehuda_father",
+   "type": "defeats_inference",
+   "from": "p_yehuda_father_field_rnby",
+   "to": "p_yehuda_father_field_stam",
+   "refs": [
+    "Gittin 48a:13"
+   ],
+   "quote_he": "קרא אשכחו ודרוש",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rnby_defeats_shimon_father",
+   "type": "defeats_inference",
+   "from": "p_shimon_father_field_rnby",
+   "to": "p_shimon_father_field_stam",
+   "refs": [
+    "Gittin 48a:13"
+   ],
+   "quote_he": "קרא אשכחו ודרוש",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_father_field_kitanaei",
+   "type": "same_dispute_as",
+   "from": "field_bought_from_father",
+   "to": "field_sold_jubilee",
+   "refs": [
+    "Gittin 48a:8"
+   ],
+   "quote_he": "לימא כתנאי",
+   "evidence": "stam_attributes",
+   "status": "deflected",
+   "note": "Proposed right after the jubilee case; Rav Nachman bar Yitzchak pushes it off. In Arakhin the same reading is raised for the Mishna alone, without R. Yochanan and Reish Lakish."
+  },
+  {
+   "id": "l_tos_yehuda_father_vs_slave",
+   "type": "contradicts",
+   "from": "p_yehuda_father_field_rnby",
+   "to": "p_yehuda_slave",
+   "refs": [
+    "Tosafot on Gittin 48a:13:1",
+    "Tosafot on Bava Batra 50a:10:1"
+   ],
+   "quote_he": "דרבי יהודה אית ליה בהחובל",
+   "evidence": "commentator",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Gittin 48a:13:1",
+     "Tosafot on Bava Batra 50a:10:1"
+    ],
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "Rav Nachman bar Yitzchak's 'in general they hold it' is only a deflection: he means the Mishna proves nothing. Tosafot on Bava Batra also read Arakhin as naming R. Shimon alone; our printed Arakhin 26b:21 names both."
+   },
+   "note": "Rav Nachman bar Yitzchak has R. Yehuda hold yes in general; the slave baraita has him hold no."
+  }
+ ]
+}

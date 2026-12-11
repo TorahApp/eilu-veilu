@@ -1,0 +1,86 @@
+{
+ "case": {
+  "id": "slave_sold_with_service",
+  "summary": "One sells his slave on condition that the slave serve him thirty days. If a master strikes the slave and he dies after a day or two, which master gets the special law (יום או יומים)?",
+  "refs": [
+   "Bava Kamma 90a:4",
+   "Bava Batra 50a:7"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_meir_slave",
+   "authority": "r_meir",
+   "case": "slave_sold_with_service",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 90a:5",
+    "Bava Batra 50a:8",
+    "Bava Batra 50a:9"
+   ],
+   "quote_he": "ראשון ישנו בדין יום או יומים, מפני שהוא תחתיו. קסבר: קנין פירות – כקנין הגוף דמי"
+  },
+  {
+   "id": "p_yehuda_slave",
+   "authority": "r_yehuda",
+   "case": "slave_sold_with_service",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 90a:6",
+    "Bava Batra 50a:10"
+   ],
+   "quote_he": "שני ישנו בדין יום או יומים, מפני שהוא כספו. קסבר: קנין פירות – לאו כקנין הגוף דמי"
+  },
+  {
+   "id": "p_yose_slave",
+   "authority": "r_yose",
+   "case": "slave_sold_with_service",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 90a:7",
+    "Bava Batra 50b:1"
+   ],
+   "quote_he": "מספקא ליה קנין פירות אי כקנין הגוף דמי אי לאו כקנין הגוף דמי",
+   "note": "Both masters get the law: in a doubt about life, rule leniently."
+  },
+  {
+   "id": "p_elazar_slave",
+   "authority": "r_elazar_slave_service",
+   "case": "slave_sold_with_service",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 90a:8",
+    "Bava Kamma 90a:9",
+    "Bava Batra 50b:2",
+    "Bava Batra 50b:3"
+   ],
+   "quote_he": "כספו המיוחד לו",
+   "note": "Neither master gets the law. Rava gives the reason: 'his money' means money that is his alone. That this puts him outside the yes/no of the principle is our reading. Bava Kamma names him R. Eliezer, Bava Batra R. Elazar."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_yehuda_slave",
+   "type": "opposes",
+   "from": "p_meir_slave",
+   "to": "p_yehuda_slave",
+   "refs": [
+    "Bava Kamma 90a:4"
+   ],
+   "quote_he": "המוכר עבדו לאחר, ופסק עמו על מנת שישמשנו שלשים יום",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "case": {
+  "id": "achrecha_gift",
+  "summary": "'My property is yours, and after you so-and-so's': the first sold it. Does the second take it back from the buyers?",
+  "refs": [
+   "Bava Batra 137a:1",
+   "Bava Batra 137a:2",
+   "Bava Batra 137a:4",
+   "Bava Batra 137a:15"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rebbi_achrecha",
+   "authority": "rebbi",
+   "case": "achrecha_gift",
+   "stance": "ein",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 137a:1",
+    "Bava Batra 137a:15"
+   ],
+   "quote_he": "דמר סבר: קנין פירות כקנין הגוף דמי, ומר סבר: קנין פירות לאו כקנין הגוף דמי",
+   "note": "Rebbi: the second takes it back from the buyers. Rav Nachman bar Yitzchak says the dispute is this principle but not which side is whose; that the first's sale fails because he owns only the produce is our reading."
+  },
+  {
+   "id": "p_rashbag_achrecha",
+   "authority": "rashbag",
+   "case": "achrecha_gift",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 137a:1",
+    "Bava Batra 137a:15"
+   ],
+   "quote_he": "דמר סבר: קנין פירות כקנין הגוף דמי, ומר סבר: קנין פירות לאו כקנין הגוף דמי",
+   "note": "Rabban Shimon ben Gamliel: the second gets only what the first left. Which side is whose is our reading."
+  },
+  {
+   "id": "p_yochanan_achrecha",
+   "authority": "r_yochanan",
+   "case": "achrecha_gift",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 137a:6"
+   ],
+   "quote_he": "אמר רבי יוחנן: הלכה כרבן שמעון בן גמליאל",
+   "note": "He rules like Rabban Shimon ben Gamliel. Reading that as yesh rests on our reading of which side is whose; it fits his stance elsewhere. His ruling could also rest on 'after you is different' (Bava Batra 136b:11), which Reish Lakish uses to answer R. Yochanan's challenge from this kind of gift."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rebbi_rashbag_achrecha",
+   "type": "opposes",
+   "from": "p_rashbag_achrecha",
+   "to": "p_rebbi_achrecha",
+   "refs": [
+    "Bava Batra 137a:1",
+    "Bava Batra 137a:15"
+   ],
+   "quote_he": "עד כאן לא פליגי רבי ורבן שמעון בן גמליאל התם, אלא דמר סבר: קנין פירות כקנין הגוף דמי, ומר סבר: קנין פירות לאו כקנין הגוף דמי",
+   "evidence": "amora_attributes",
+   "note": "Rav Nachman bar Yitzchak says this dispute is about the principle. Which side is yesh is ours (see the two rows)."
+  },
+  {
+   "id": "l_yochanan_follows_rashbag_achrecha",
+   "type": "follows_from",
+   "from": "p_yochanan_achrecha",
+   "to": "p_rashbag_achrecha",
+   "refs": [
+    "Bava Batra 137a:6"
+   ],
+   "quote_he": "הלכה כרבן שמעון בן גמליאל",
+   "evidence": "explicit",
+   "note": "He endorses Rabban Shimon ben Gamliel by name. That the ruling carries a stance on this principle is our reading (see his row)."
+  }
+ ]
+}

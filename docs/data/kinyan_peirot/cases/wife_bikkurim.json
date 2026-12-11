@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "wife_bikkurim",
+  "summary": "A baraita: from 'and to your household', a man brings his wife's bikkurim and reads. Does that show that owning the produce is owning the land? The Gemara gives two versions of who raised it against whom.",
+  "refs": [
+   "Gittin 47b:9",
+   "Gittin 47b:10",
+   "Gittin 47b:11"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_wife_baraita_yochanan_v1",
+   "authority": "baraita_ulveitecha",
+   "case": "wife_bikkurim",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "deflected",
+   "branch": "First version (Gittin 47b:9-10)",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 47b:9"
+   ],
+   "quote_he": "מלמד, שאדם מביא ביכורי אשתו, וקורא",
+   "note": "R. Yochanan raises the baraita against Reish Lakish: the husband owns only the produce, yet he reads. Neither speaker says the formula; the Gemara states it for their dispute at Gittin 47b:8."
+  },
+  {
+   "id": "p_wife_baraita_rl_v1",
+   "authority": "baraita_ulveitecha",
+   "case": "wife_bikkurim",
+   "stance": "not_this_principle",
+   "according_to": "reish_lakish",
+   "status": "maskana",
+   "branch": "First version (Gittin 47b:9-10)",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 47b:10"
+   ],
+   "quote_he": "שאני התם, דכתיב ״ולביתך״",
+   "note": "Reish Lakish: the husband reads because of the verse 'and to your household', not because owning the produce counts as owning the land."
+  },
+  {
+   "id": "p_wife_baraita_rl_v2",
+   "authority": "baraita_ulveitecha",
+   "case": "wife_bikkurim",
+   "stance": "not_this_principle",
+   "according_to": "reish_lakish",
+   "status": "deflected",
+   "branch": "Second version, איכא דאמרי (Gittin 47b:11)",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 47b:11"
+   ],
+   "quote_he": "התם הוא דכתיב ״ולביתך״, אבל בעלמא – לא",
+   "note": "Here Reish Lakish raises the baraita against R. Yochanan: the verse is needed for the wife, so elsewhere a buyer of the produce does not read."
+  },
+  {
+   "id": "p_wife_baraita_yochanan_v2",
+   "authority": "baraita_ulveitecha",
+   "case": "wife_bikkurim",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "branch": "Second version, איכא דאמרי (Gittin 47b:11)",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 47b:11"
+   ],
+   "quote_he": "טעמא דידי נמי מהכא קאמינא",
+   "note": "R. Yochanan answers that this verse is the source of his own ruling: the husband, who owns the produce, reads, and so does any buyer of the produce."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wife_rl_blocks_yochanan_v1",
+   "type": "defeats_inference",
+   "from": "p_wife_baraita_rl_v1",
+   "to": "p_wife_baraita_yochanan_v1",
+   "branch": "First version (Gittin 47b:9-10)",
+   "refs": [
+    "Gittin 47b:10"
+   ],
+   "quote_he": "שאני התם",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_wife_yochanan_blocks_rl_v2",
+   "type": "defeats_inference",
+   "from": "p_wife_baraita_yochanan_v2",
+   "to": "p_wife_baraita_rl_v2",
+   "branch": "Second version, איכא דאמרי (Gittin 47b:11)",
+   "refs": [
+    "Gittin 47b:11"
+   ],
+   "quote_he": "טעמא דידי נמי מהכא קאמינא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_wife_versions_yochanan",
+   "type": "alternative_reading",
+   "from": "p_wife_baraita_yochanan_v2",
+   "to": "p_wife_baraita_yochanan_v1",
+   "refs": [
+    "Gittin 47b:11"
+   ],
+   "quote_he": "ואיכא דאמרי",
+   "evidence": "stam_attributes",
+   "note": "The second version reverses who raises the baraita. R. Yochanan reads it as his source in both; only in the first is his reading deflected."
+  },
+  {
+   "id": "l_wife_versions_rl",
+   "type": "alternative_reading",
+   "from": "p_wife_baraita_rl_v2",
+   "to": "p_wife_baraita_rl_v1",
+   "refs": [
+    "Gittin 47b:11"
+   ],
+   "quote_he": "ואיכא דאמרי",
+   "evidence": "stam_attributes",
+   "note": "Reish Lakish reads the verse as special to the wife in both versions; only in the second does R. Yochanan answer him."
+  }
+ ]
+}

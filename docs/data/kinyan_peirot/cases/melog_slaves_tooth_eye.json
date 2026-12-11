@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "melog_slaves_tooth_eye",
+  "summary": "Slaves of a wife's melog property go free for a tooth or an eye: one baraita says when the wife strikes them but not the husband, another says neither.",
+  "refs": [
+   "Bava Kamma 89b:11",
+   "Bava Kamma 89b:12",
+   "Bava Kamma 89b:13",
+   "Bava Kamma 90a:2",
+   "Bava Kamma 90a:3"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_baraita_wife_melog",
+   "authority": "baraita_melog_wife",
+   "case": "melog_slaves_tooth_eye",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 89b:11",
+    "Bava Kamma 89b:12"
+   ],
+   "quote_he": "סברוה, דכולי עלמא – קנין פירות לאו כקנין הגוף דמי",
+   "note": "The Gemara's first assumption, kept by its first two answers (before and after the enactment at Usha; Rava's rule on liens). Its third answer has the baraitot disagree on this principle without saying which holds what."
+  },
+  {
+   "id": "p_baraita_neither_melog",
+   "authority": "baraita_melog_neither",
+   "case": "melog_slaves_tooth_eye",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 89b:11",
+    "Bava Kamma 89b:12"
+   ],
+   "quote_he": "סברוה, דכולי עלמא – קנין פירות לאו כקנין הגוף דמי",
+   "note": "See the other baraita's row. In the third answer one of the two must hold yesh; the Gemara does not say which."
+  },
+  {
+   "id": "p_baraita_neither_melog_tos",
+   "authority": "baraita_melog_neither",
+   "case": "melog_slaves_tooth_eye",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "branch": "third answer",
+   "refs": [
+    "Tosafot on Bava Batra 50a:9:1"
+   ],
+   "quote_he": "אלמא הא דחשיב קנין פירות כקנין הגוף דמי לא מהני שיצא לאיש אלא לענין שלא יצא לאשה",
+   "note": "Tosafot, on the third answer as our text has it: this baraita holds yes, and the only effect is that the slave does not go free to the wife."
+  },
+  {
+   "id": "p_baraita_neither_melog_rib",
+   "authority": "baraita_melog_neither",
+   "case": "melog_slaves_tooth_eye",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "branch": "third answer",
+   "refs": [
+    "Tosafot on Bava Batra 50a:9:1",
+    "Tosafot on Bava Kamma 90a:4:1"
+   ],
+   "quote_he": "לא לאיש ולא לאשה כר' אלעזר",
+   "note": "Tosafot cite R. Yitzchak b. Baruch, who reads the third answer without 'they dispute this principle': the 'neither' baraita follows R. Elazar (his money alone), and the 'wife' baraita R. Yehuda."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_melog_slaves_same_as_slave_service",
+   "type": "same_dispute_as",
+   "from": "melog_slaves_tooth_eye",
+   "to": "slave_sold_with_service",
+   "refs": [
+    "Bava Kamma 90a:3",
+    "Bava Kamma 90a:4"
+   ],
+   "quote_he": "ובפלוגתא דהני תנאי",
+   "evidence": "stam_attributes",
+   "status": "contested",
+   "note": "The Gemara's third answer ('or if you like'); the first two keep both baraitot on 'no'."
+  },
+  {
+   "id": "l_neither_melog_tos_vs_stam",
+   "type": "alternative_reading",
+   "from": "p_baraita_neither_melog_tos",
+   "to": "p_baraita_neither_melog",
+   "refs": [
+    "Bava Kamma 90a:3",
+    "Tosafot on Bava Batra 50a:9:1"
+   ],
+   "quote_he": "ובקנין פירות כקנין הגוף דמי קמיפלגי מר סבר כקנין הגוף דמי ומר סבר לאו כקנין הגוף דמי",
+   "evidence": "commentator",
+   "branch": "third answer",
+   "note": "Tosafot read the third answer as our text has it: the baraitot dispute this principle, so the 'neither' baraita holds yes."
+  },
+  {
+   "id": "l_neither_melog_rib_vs_tos",
+   "type": "alternative_reading",
+   "from": "p_baraita_neither_melog_rib",
+   "to": "p_baraita_neither_melog_tos",
+   "refs": [
+    "Tosafot on Bava Batra 50a:9:1"
+   ],
+   "quote_he": "לא לאיש ולא לאשה כר' אלעזר",
+   "evidence": "commentator",
+   "branch": "third answer"
+  },
+  {
+   "id": "l_neither_melog_rib_follows_elazar",
+   "type": "follows_from",
+   "from": "p_baraita_neither_melog_rib",
+   "to": "p_elazar_slave",
+   "refs": [
+    "Tosafot on Bava Batra 50a:9:1",
+    "Tosafot on Bava Kamma 90a:4:1"
+   ],
+   "quote_he": "לא לאיש ולא לאשה כר' אלעזר",
+   "evidence": "commentator",
+   "status": "contested",
+   "branch": "third answer",
+   "note": "On R. Yitzchak b. Baruch's reading, which both Tosafot cite."
+  }
+ ]
+}

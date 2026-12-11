@@ -1,0 +1,83 @@
+{
+ "case": {
+  "id": "borrowed_from_wife",
+  "summary": "One borrows an animal from a wife's property while her husband works for him (or the reverse): is it borrowing 'with the owner', exempt from liability?",
+  "refs": [
+   "Bava Metzia 96a:15",
+   "Bava Metzia 96a:17"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_ramibc_borrowed",
+   "authority": "rami_bar_chama",
+   "case": "borrowed_from_wife",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Metzia 96a:9",
+    "Bava Metzia 96a:15",
+    "Bava Metzia 96a:17"
+   ],
+   "quote_he": "קנין פירות כקנין גוף דמי, או לא",
+   "note": "Asked in the series that opens with Rami bar Chama (96a:9); that this question is his is our reading of the sequence. There is no teiku: Rav Acha b. Rav Avya maps the question onto the dispute of R. Yochanan and Reish Lakish (96a:17), so it stays as contested as that dispute."
+  },
+  {
+   "id": "p_yochanan_borrowed",
+   "authority": "r_yochanan",
+   "case": "borrowed_from_wife",
+   "stance": "yesh",
+   "according_to": "rav_acha_b_rav_avya",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 96a:17",
+    "Bava Metzia 96a:18",
+    "Bava Metzia 96a:19"
+   ],
+   "quote_he": "בעל – פלוגתא דרבי יוחנן וריש לקיש"
+  },
+  {
+   "id": "p_rl_borrowed",
+   "authority": "reish_lakish",
+   "case": "borrowed_from_wife",
+   "stance": "ein",
+   "according_to": "rav_acha_b_rav_avya",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 96a:17",
+    "Bava Metzia 96a:18",
+    "Bava Metzia 96a:19"
+   ],
+   "quote_he": "בעל – פלוגתא דרבי יוחנן וריש לקיש"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_rl_borrowed",
+   "type": "opposes",
+   "from": "p_yochanan_borrowed",
+   "to": "p_rl_borrowed",
+   "refs": [
+    "Bava Metzia 96a:17"
+   ],
+   "quote_he": "בעל – פלוגתא דרבי יוחנן וריש לקיש",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_borrowed_same_as_produce",
+   "type": "same_dispute_as",
+   "from": "borrowed_from_wife",
+   "to": "field_sold_for_produce",
+   "refs": [
+    "Bava Metzia 96a:17",
+    "Bava Metzia 96a:18"
+   ],
+   "quote_he": "בעל – פלוגתא דרבי יוחנן וריש לקיש. דאיתמר: המוכר שדהו לחבירו לפירות",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

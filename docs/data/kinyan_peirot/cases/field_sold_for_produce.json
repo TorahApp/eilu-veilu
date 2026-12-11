@@ -1,0 +1,63 @@
+{
+ "case": {
+  "id": "field_sold_for_produce",
+  "summary": "One who sells his field for its produce: does the buyer bring bikkurim and also read the declaration ('the land You gave me')?",
+  "refs": [
+   "Gittin 47b:7",
+   "Gittin 47b:8",
+   "Bava Batra 136b:4",
+   "Bava Batra 136b:5",
+   "Bava Metzia 96a:18",
+   "Bava Metzia 96a:19"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_produce",
+   "authority": "r_yochanan",
+   "case": "field_sold_for_produce",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 47b:7",
+    "Gittin 47b:8",
+    "Bava Batra 136b:5",
+    "Bava Metzia 96a:19"
+   ],
+   "quote_he": "רבי יוחנן אמר מביא וקורא – קנין פירות כקנין הגוף דמי",
+   "note": "He rules that the buyer brings and reads; the Gemara gives the reason. Bava Batra 136b:5 and Bava Metzia 96a:19 restate it."
+  },
+  {
+   "id": "p_rl_produce",
+   "authority": "reish_lakish",
+   "case": "field_sold_for_produce",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 47b:7",
+    "Gittin 47b:8",
+    "Bava Batra 136b:5",
+    "Bava Metzia 96a:19"
+   ],
+   "quote_he": "ריש לקיש אמר מביא ואינו קורא – קנין פירות לאו כקנין הגוף דמי",
+   "note": "He rules that the buyer brings but does not read. The Gemara argues it back and forth (Gittin 47b:9-14) without deciding."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_rl_produce",
+   "type": "opposes",
+   "from": "p_yochanan_produce",
+   "to": "p_rl_produce",
+   "refs": [
+    "Gittin 47b:7"
+   ],
+   "quote_he": "המוכר שדהו לפירות, רבי יוחנן אמר: מביא וקורא. ריש לקיש אמר: מביא ואינו קורא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

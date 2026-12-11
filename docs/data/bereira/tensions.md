@@ -125,13 +125,19 @@ One side is dropped in the map, or blocked by a defeats_inference that binds the
 
 Stances are not compared across principles. These are pointers for a reader.
 
-- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh).
-- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle).
+- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh).
+- R. Yehuda (bar Ilai) has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (ein, yesh).
+- R. Yose has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (safek).
+- R. Shimon has positions in `bereira` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, yesh).
+- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh).
 - Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
-- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh).
+- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh).
 - Rav Nachman has positions in `bereira` (ein, not_this_principle, yesh), `davar_shelo_ba` (ein, split).
 - Rav Sheshet has positions in `bereira` (not_this_principle), `davar_shelo_ba` (yesh).
-- Rebbi has positions in `bereira` (ein, not_this_principle), `davar_shelo_ba` (yesh).
+- Rav Yehuda has positions in `bereira` (ein), `kinyan_peirot` (ein).
+- Rebbi has positions in `bereira` (ein, not_this_principle), `davar_shelo_ba` (yesh), `kinyan_peirot` (ein).
+- Rabban Shimon ben Gamliel has positions in `bereira` (not_this_principle, yesh), `kinyan_peirot` (yesh).
+- Rava has positions in `bereira` (safek), `kinyan_peirot` (ein).
 - R. Eliezer ben Yaakov has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
 - Rav Huna has positions in `bereira` (not_this_principle, yesh), `davar_shelo_ba` (ein, yesh).
-- depends_on `x_yochanan_kinyan_peirot` (R. Yochanan on `kinyan_peirot`): not mapped yet, so not checked.
+- depends_on `x_yochanan_kinyan_peirot` (R. Yochanan on `kinyan_peirot`): mapped; rows there: `p_yochanan_produce`, `p_yochanan_jubilee`, `p_yochanan_brothers_yosef`, `p_yochanan_son_sells`, `p_yochanan_achrecha`, `p_yochanan_borrowed`.

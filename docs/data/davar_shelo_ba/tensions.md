@@ -75,13 +75,13 @@ None.
 
 Stances are not compared across principles. These are pointers for a reader.
 
-- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh).
-- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle).
+- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh).
+- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh).
 - Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
-- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh).
+- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh).
 - Rav Nachman has positions in `bereira` (ein, not_this_principle, yesh), `davar_shelo_ba` (ein, split).
 - Rav Sheshet has positions in `bereira` (not_this_principle), `davar_shelo_ba` (yesh).
-- Rebbi has positions in `bereira` (ein, not_this_principle), `davar_shelo_ba` (yesh).
+- Rebbi has positions in `bereira` (ein, not_this_principle), `davar_shelo_ba` (yesh), `kinyan_peirot` (ein).
 - R. Eliezer ben Yaakov has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
 - Rav Huna has positions in `bereira` (not_this_principle, yesh), `davar_shelo_ba` (ein, yesh).
 - depends_on `x_meir_devarav` (R. Meir on `ein_adam_motzi_devarav_levatala`): not mapped yet, so not checked.

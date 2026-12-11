@@ -1,0 +1,110 @@
+{
+ "case": {
+  "id": "son_sells_after_death_gift",
+  "summary": "A father writes his property to his son 'after death' (the son owns the land now, the father eats the produce). The son sells it in the father's lifetime and dies first: does the buyer acquire when the father dies?",
+  "refs": [
+   "Bava Batra 136a:4",
+   "Bava Batra 136a:5",
+   "Bava Batra 136a:15",
+   "Bava Batra 136b:1",
+   "Bava Kamma 88b:5",
+   "Yevamot 36b:2",
+   "Yevamot 36b:3"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_son_sells",
+   "authority": "r_yochanan",
+   "case": "son_sells_after_death_gift",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 136b:1",
+    "Bava Batra 136b:2",
+    "Bava Kamma 88b:6",
+    "Bava Kamma 88b:7",
+    "Yevamot 36b:3",
+    "Yevamot 36b:4"
+   ],
+   "quote_he": "רבי יוחנן אמר: לא קנה לוקח – קנין פירות כקנין הגוף דמי",
+   "note": "The father's right to the produce makes him the owner, so the son sold what was not his (Bava Kamma 88b:7). Bava Batra 136b:6: he needed to say it here too, lest one think a father waives his rights for his son."
+  },
+  {
+   "id": "p_rl_son_sells",
+   "authority": "reish_lakish",
+   "case": "son_sells_after_death_gift",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 136b:1",
+    "Bava Batra 136b:3",
+    "Bava Kamma 88b:8",
+    "Bava Kamma 88b:9",
+    "Yevamot 36b:3",
+    "Yevamot 36b:5"
+   ],
+   "quote_he": "וריש לקיש אמר: קנה לוקח – קנין פירות לאו כקנין הגוף דמי",
+   "note": "R. Yochanan's challenge from 'my property to you, and after you to so-and-so' is answered: 'after you' is different (Bava Batra 136b:8-11)."
+  },
+  {
+   "id": "p_rava_son_sells",
+   "authority": "rava",
+   "case": "son_sells_after_death_gift",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Yevamot 36a:15",
+    "Yevamot 36b:2",
+    "Yevamot 36b:3",
+    "Yevamot 36b:5"
+   ],
+   "quote_he": "הלכתא כוותיה דריש לקיש בהני תלת",
+   "note": "Rava rules like Reish Lakish in three cases, this one among them. He rules on the case; that the ruling carries Reish Lakish's reason (Yevamot 36b:5) is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_rl_son_sells",
+   "type": "opposes",
+   "from": "p_yochanan_son_sells",
+   "to": "p_rl_son_sells",
+   "refs": [
+    "Bava Kamma 88b:5"
+   ],
+   "quote_he": "רבי יוחנן אמר: לא קנה לוקח, ריש לקיש אמר: קנה לוקח",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_son_sells_same_as_produce",
+   "type": "same_dispute_as",
+   "from": "son_sells_after_death_gift",
+   "to": "field_sold_for_produce",
+   "refs": [
+    "Bava Batra 136b:4",
+    "Bava Batra 136b:5"
+   ],
+   "quote_he": "והא איפליגו בה חדא זימנא",
+   "evidence": "stam_attributes",
+   "note": "The Gemara asks why they disputed twice and answers that each case was needed (Bava Batra 136b:6-7)."
+  },
+  {
+   "id": "l_rava_follows_rl_son_sells",
+   "type": "follows_from",
+   "from": "p_rava_son_sells",
+   "to": "p_rl_son_sells",
+   "refs": [
+    "Yevamot 36a:15"
+   ],
+   "quote_he": "הלכתא כוותיה דריש לקיש בהני תלת",
+   "evidence": "explicit",
+   "note": "He endorses Reish Lakish by name. That his ruling carries Reish Lakish's reason is our reading (see his row)."
+  }
+ ]
+}
