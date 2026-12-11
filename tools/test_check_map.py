@@ -2,12 +2,17 @@
 
 Run from tools/: python3 -m unittest test_check_map
 """
+import json
+import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
-from check_map import (basis_checks, check_feature_schema, check_quotes, check_resolution, check_starts, check_symmetric,
-                       condition_errors, feature_errors, optional_text_errors, quote_errors, sage_names, title_errors,
-                       viewer_start_errors, parse_start, table_selectors)
+from check_map import (basis_checks, check_authority_index, check_feature_schema, check_link, check_quotes,
+                       check_resolution, check_starts, check_symmetric, condition_errors, feature_errors,
+                       optional_text_errors, quote_errors, sage_names, title_errors, viewer_start_errors,
+                       parse_start, table_selectors)
+from mapdata import authority_index, format_json
 
 SCHEMA = {"level": ["torah", "rabbinic"], "trigger": ["own", "others"]}
 
@@ -234,6 +239,62 @@ class Resolution(unittest.TestCase):
                          ["link l resolution: note must be non-empty text"])
         self.assertEqual(check_resolution("link l", {"outcome": "open"}, self.ERAS),
                          ["link l resolution: missing evidence, note"])
+        self.assertEqual(check_resolution("link l", "not a dict", self.ERAS),
+                         ["link l resolution: must be an object"])
+
+    def test_optional_quote_checked_when_present(self):
+        self.assertEqual(self.errors(evidence="llm_inferred", refs=["Gittin 25a:14"], quote_he="טקסט"), [])
+        self.assertEqual(self.errors(evidence="llm_inferred", refs=["Gittin 25a:14"], quote_he="אחר"),
+                         ["link l resolution: quote not in its refs: אחר"])
+        self.assertEqual(self.errors(evidence="llm_inferred", refs=["Gittin 25a:14"], quote_he=""),
+                         ["link l resolution: quote_he must be non-empty text"])
+
+
+@mock.patch("check_map.segment_hebrew", lambda ref: "אבג דהו")
+class PremiseResolution(unittest.TestCase):
+    ERAS = {"rambam": "Rishon", "rav": "Amora", "shmuel": "Amora", "lechem_mishneh": "Acharon"}
+    NODES = {
+        "positions": {
+            "a": {"id": "a", "authority": "rambam", "case": "c1", "stance": "ein"},
+            "b": {"id": "b", "authority": "rav", "case": "c1", "stance": "ein"},
+            "c": {"id": "c", "authority": "shmuel", "case": "c2", "stance": "ein"},
+            "d": {"id": "d", "authority": "rav", "case": "c1", "stance": "not_this_principle"},
+        },
+        "cases": {"c1": {}, "c2": {}},
+        "external": {},
+    }
+    RES = {"outcome": "answered", "refs": ["Gittin 48a:14"], "quote_he": "אבג דהו",
+           "evidence": "commentator", "according_to": "lechem_mishneh", "note": "answer"}
+
+    def link(self, ltype, frm="a", to="b", **extra):
+        return {"id": "l", "type": ltype, "from": frm, "to": to, "refs": ["Gittin 48a:14"], "quote_he": "אבג דהו",
+                "evidence": "stam_attributes", **extra}
+
+    def test_allowed_on_rules_like_without_stance_note_and_derivation_follows_from(self):
+        rl = self.link("rules_like", according_to="self", evidence="explicit", premise_resolution=self.RES)
+        self.assertEqual(check_link(rl, self.NODES, self.ERAS), [])
+        for extra in ({}, {"basis": "derivation"}):
+            ff = self.link("follows_from", frm="a", to="c", premise_resolution=self.RES, **extra)
+            self.assertEqual(check_link(ff, self.NODES, self.ERAS), [], extra)
+
+    def test_rejected_on_stance_note_agreement_or_other_link_types(self):
+        rl_note = self.link("rules_like", to="d", according_to="self", evidence="explicit",
+                            stance_note="outcome only", premise_resolution=self.RES)
+        agree = self.link("follows_from", frm="a", to="c", basis="agreement", premise_resolution=self.RES)
+        opp = self.link("opposes", premise_resolution=self.RES)
+        for bad in (rl_note, agree, opp):
+            self.assertIn("link l: only rules_like (without stance_note) or derivation follows_from has a premise_resolution",
+                          check_link(bad, self.NODES, self.ERAS))
+
+    def test_validates_premise_resolution_fields_and_quote(self):
+        bad_res = self.RES | {"quote_he": "לא נמצא"}
+        rl = self.link("rules_like", according_to="self", evidence="explicit", premise_resolution=bad_res)
+        self.assertEqual(check_link(rl, self.NODES, self.ERAS),
+                         ["link l premise_resolution: quote not in its refs: לא נמצא"])
+        m = {"positions": [p | {"quote_he": "אבג דהו"} for p in self.NODES["positions"].values()],
+             "links": [self.link("follows_from", frm="a", to="c", premise_resolution=self.RES | {"quote_he": "מילה"})]}
+        self.assertEqual(check_quotes(m, {}),
+                         ["link l premise_resolution: quote_he 'מילה' is one word; quote at least 2 or name the sage"])
 
 
 DETAIL = "const DETAIL = { position: positionDetail, case: caseDetail, authority: authorityDetail, summary: summaryDetail };\n"
@@ -350,6 +411,37 @@ class ViewerStarts(unittest.TestCase):
     def test_unknown_ids(self):
         m = {"principle": {"id": "alpha"}, "positions": [{"id": "p1"}], "authorities": [{"id": "r_meir"}], "cases": []}
         self.assertEqual(check_starts(m, viewer_starts(VIEWER)), ["index.html START alpha: unknown position p2"])
+
+
+class AuthorityIndex(unittest.TestCase):
+    def test_orders_live_stances_and_keeps_dropped_only_principle_empty(self):
+        m1 = {"principle": {"id": "p1", "stances": ["yesh", "ein", "split", "safek"]},
+              "positions": [{"authority": "rambam", "stance": "not_this_principle", "status": "maskana"},
+                            {"authority": "rambam", "stance": "ein", "status": "maskana"},
+                            {"authority": "rambam", "stance": "yesh", "status": "rejected"},
+                            {"authority": "r_meir", "stance": "yesh", "status": "maskana"},
+                            {"authority": "rabba", "stance": "ein", "status": "hava_amina"}]}
+        m2 = {"principle": {"id": "p2", "stances": ["yesh", "ein"]},
+              "positions": [{"authority": "rambam", "stance": "yesh", "status": "contested"},
+                            {"authority": "rabba", "stance": "yesh", "status": "maskana"}]}
+        self.assertEqual(authority_index([m1, m2]), {
+            "r_meir": {"p1": ["yesh"]},
+            "rabba": {"p1": [], "p2": ["yesh"]},
+            "rambam": {"p1": ["ein", "not_this_principle"], "p2": ["yesh"]},
+        })
+
+    def test_check_authority_index_fresh_stale_order_drift_and_missing(self):
+        expected = {"r_meir": {"p1": ["yesh"]}, "rambam": {"p1": ["ein"]}}
+        cmd = "python3 tools/render_md.py docs/data/<principle>"
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "authority_index.json"
+            self.assertEqual(check_authority_index(p, expected), [f"authority_index.json: missing (run {cmd})"])
+            p.write_text(format_json(expected))
+            self.assertEqual(check_authority_index(p, expected), [])
+            p.write_text(format_json({"rambam": {"p1": ["ein"]}, "r_meir": {"p1": ["yesh"]}}))
+            self.assertEqual(check_authority_index(p, expected), [f"authority_index.json: stale (run {cmd})"])
+            p.write_text(format_json({"r_meir": {"p1": ["yesh"]}, "rambam": {"p1": ["yesh"]}}))
+            self.assertEqual(check_authority_index(p, expected), [f"authority_index.json: stale (run {cmd})"])
 
 
 if __name__ == "__main__":

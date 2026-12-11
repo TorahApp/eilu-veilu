@@ -60,8 +60,13 @@ Across principles the report lists shared authorities and depends_on targets
 for a reader to check; an external proposition with a definite or safek
 `stance` is compared, by the same clash rules, with its authority's live rows
 in the target principle, if that is mapped (a split row there is listed as not
-placed, and a split stance is not compared); it always
-loads every principle for that part, even when reporting on one.
+placed, and a split stance is not compared), with the live rows there of any
+other authority whose live row directly `depends_on` it, and with those of any
+authority (other than the proposition's) whose live row follows that dependent
+row one hop through a `rules_like` without `stance_note` or a derivation
+`follows_from` (marked `answered` when the follow link carries a
+`premise_resolution` with outcome `answered`); it always loads every principle
+for that part, even when reporting on one.
 """
 import argparse
 import json
@@ -69,14 +74,14 @@ import sys
 from itertools import combinations
 from pathlib import Path
 
-from mapdata import AUTHORITIES, CODES, DATA, clauses, condition_text, excluded_by, load_principle, principle_dirs, read_json, satisfies
-from render_md import reader
+from mapdata import (AUTHORITIES, CODES, DATA, DROPPED, clauses, condition_text, excluded_by, is_derivation, live,
+                     load_principle, principle_dirs, read_json, satisfies)
+from render_md import reader, resolution_text
 
 REPO = DATA.parent.parent
 POLARITY = {"yesh": 1, "ein": -1}
 DEFINITE = set(POLARITY)
 OPPOSITE = {"yesh": "ein", "ein": "yesh"}
-DROPPED = {"rejected", "reversed", "hava_amina", "deflected"}
 BASE_READERS = {"self", "stam"}
 TALMUD_ERAS = {"Tanna", "Amora"}
 GEMARA = "stam"
@@ -120,10 +125,6 @@ def stances_clash(a, b):
     return pair == DEFINITE or ("safek" in pair and len(pair & DEFINITE) == 1)
 
 
-def live(row):
-    return row.get("status", "maskana") not in DROPPED
-
-
 def plain(row):
     return row["according_to"] in BASE_READERS
 
@@ -159,8 +160,13 @@ def frame_gap(p, q):
     return "different branches" if branch_clash(p, q) else None
 
 
+def one_branch(*rows):
+    """At most one distinct non-empty branch across every element of a chain."""
+    return len({r.get("branch") for r in rows if r.get("branch")}) <= 1
+
+
 def branch_clash(p, q):
-    return bool(p.get("branch") and q.get("branch") and p["branch"] != q["branch"])
+    return not one_branch(p, q)
 
 
 def context(m):
@@ -746,12 +752,17 @@ def external_conflicts(ctx, x, rows):
     return [p["id"] for p in rows if p["stance"] != "split" and clash(ctx, claim, p) is not None], unplaced
 
 
+def target_contexts(maps):
+    """(loaded maps by id, contexts for loaded principles named by any external proposition)."""
+    loaded = {m["principle"]["id"]: m for m in maps}
+    targets = {x["principle"] for m in maps for x in m.get("external_propositions", [])} & loaded.keys()
+    return loaded, {pid: context(loaded[pid]) for pid in targets}
+
+
 def external_checks(maps):
     """depends_on targets in another loaded principle: the authority's rows there, and those that clash with the
     proposition's stance, if it has one."""
-    loaded = {m["principle"]["id"]: m for m in maps}
-    targets = {x["principle"] for m in maps for x in m.get("external_propositions", [])} & loaded.keys()
-    contexts = {pid: context(loaded[pid]) for pid in targets}
+    loaded, contexts = target_contexts(maps)
     out = []
     for m in maps:
         for x in m.get("external_propositions", []):
@@ -761,6 +772,77 @@ def external_checks(maps):
             out.append({"principle": m["principle"]["id"], "external": x["id"], "target": x["principle"],
                         "loaded": bool(target), "authority": x["authority"], "rows": [p["id"] for p in rows],
                         "stance": x.get("stance"), "conflicts": conflicts, "unplaced": unplaced})
+    return out
+
+
+def follower_commits(l, q, p):
+    """Does a live link q -> p carry p's cross-principle premises onto q? A rules_like without stance_note does; a
+    derivation follows_from under one reading does. Branch compatibility across the chain is checked by one_branch."""
+    if not live(l):
+        return False
+    if l["type"] == "rules_like":
+        return "stance_note" not in l
+    return is_derivation(l) and not frame_gap(q, p)
+
+
+def external_dependents(m):
+    """(p, l2, x) for each live depends_on from a live position p to an external proposition x."""
+    pos = {r["id"]: r for r in m["positions"]}
+    exts = {x["id"]: x for x in m.get("external_propositions", [])}
+    for l2 in m["links"]:
+        if l2["type"] == "depends_on" and live(l2) and l2["from"] in pos and l2["to"] in exts:
+            p, x = pos[l2["from"]], exts[l2["to"]]
+            if live(p) and one_branch(p, l2):
+                yield p, l2, x
+
+
+def commitment(m, target, ctx, p, l2, x, q=None, l1=None):
+    """One cross-principle clash for holder (q if 1-hop, else p) against x's stance in target, or None."""
+    holder = q or p
+    if holder["authority"] == x["authority"]:
+        return None
+    rows = [r for r in target["positions"] if r["authority"] == holder["authority"]]
+    conflicts, unplaced = external_conflicts(ctx, x, rows)
+    if not conflicts:
+        return None
+    target_pos = {r["id"]: r for r in target["positions"]}
+    res = l1.get("premise_resolution") if l1 else None
+    srcs = [s for s in (q, l1, p, l2, x, res, *(target_pos[i] for i in conflicts)) if s]
+    refs = list(dict.fromkeys(r for src in srcs for r in src.get("refs", [])))
+    kind = "answered" if res and res["outcome"] == "answered" else "unanswered"
+    return {"principle": m["principle"]["id"], "authority": holder["authority"], "row": holder["id"],
+            "link": l1["id"] if l1 else None, "link_type": l1["type"] if l1 else None,
+            "follows": p["id"] if q else None, "depends_link": l2["id"], "external": x["id"],
+            "target": x["principle"], "stance": x["stance"], "conflicts": conflicts, "unplaced": unplaced,
+            "kind": kind, "resolution": res, "refs": refs}
+
+
+def inherited_commitments(maps):
+    """Cross-principle commitments through a live depends_on to an external proposition x with a stance on a loaded
+    principle T: directly on p (when p's authority differs from x's), and inherited one hop by a live row q
+    following p via a rules_like without stance_note or a derivation follows_from (when q's authority differs from
+    x's)."""
+    loaded, contexts = target_contexts(maps)
+    out = []
+    for m in maps:
+        pos = {r["id"]: r for r in m["positions"]}
+        for p, l2, x in external_dependents(m):
+            target = loaded.get(x["principle"])
+            if not target:
+                continue
+            ctx = contexts[x["principle"]]
+            direct = commitment(m, target, ctx, p, l2, x)
+            if direct:
+                out.append(direct)
+            for l1 in m["links"]:
+                if l1["to"] != p["id"] or l1["from"] not in pos:
+                    continue
+                q = pos[l1["from"]]
+                if not live(q) or not follower_commits(l1, q, p) or not one_branch(q, l1, p, l2):
+                    continue
+                hit = commitment(m, target, ctx, p, l2, x, q, l1)
+                if hit:
+                    out.append(hit)
     return out
 
 
@@ -776,7 +858,8 @@ def analyse(requested):
     dirs = list(dict.fromkeys(Path(d).resolve() for d in [*principle_dirs(), *requested]))
     maps = {d: load_principle(d) for d in dirs}
     result = {"principles": [], "shared_authorities": shared_authorities(maps.values()),
-              "external": external_checks(maps.values())}
+              "external": external_checks(maps.values()),
+              "inherited_commitments": inherited_commitments(maps.values())}
     out_dirs = {}
     for d in (Path(d).resolve() for d in requested):
         m, found = maps[d], find_tensions(maps[d])
@@ -873,7 +956,7 @@ def md_section(kind, items):
     return ["", f"### {title} ({len(items)})", "", intro, ""] + ([md_candidate(t) for t in items] or ["None."])
 
 
-def md_principle(p, shared, external, names):
+def md_principle(p, shared, external, names, inherited):
     cands = p["candidates"]
     out = [f"# Tensions in {p['he']} (`{p['id']}`)", "", INTRO]
     out += md_recalls(p["recall"], names)
@@ -881,7 +964,7 @@ def md_principle(p, shared, external, names):
             ", ".join(f"{n} {SECTIONS[k][0].lower()}" for k, n in counts(cands, "kind", KINDS).items()) + "."]
     for kind in KINDS:
         out += md_section(kind, [t for t in cands if t["kind"] == kind])
-    return out + md_cross(p["id"], shared, external, names)
+    return out + md_cross(p["id"], shared, external, names, inherited)
 
 
 def external_verdict(x):
@@ -895,10 +978,24 @@ def external_verdict(x):
     return f"against its stance ({x['stance']}): {verdict}" + (f"; split rows not placed: {unplaced}" if unplaced else "")
 
 
-def md_cross(pid, shared, external, names):
+def md_inherited_commitment(c, names):
+    clashing = ", ".join(f"`{r}`" for r in c["conflicts"])
+    unplaced = ", ".join(f"`{r}`" for r in c["unplaced"])
+    extra = f"; split rows not placed: {unplaced}" if unplaced else ""
+    refs = "; ".join(c["refs"])
+    via = (f"`{c['link_type']}` `{c['follows']}`, which `depends_on` `{c['external']}`"
+           if c["follows"] else f"`depends_on` `{c['external']}`")
+    answer = resolution_text(c["resolution"], names, "Premise resolution") if c["resolution"] else ""
+    return (f"- **{names.get(c['authority'], c['authority'])}** ({c['kind']}): `{c['row']}` ({via}, "
+            f"`{c['target']}` = {c['stance']}) appears to clash in `{c['target']}` "
+            f"with {clashing}{extra}.{answer} Refs: {refs}.")
+
+
+def md_cross(pid, shared, external, names, inherited):
     out = ["", "## Across principles", "",
            "Rows are compared across principles only where an external proposition here records a stance on a mapped "
-           "principle; the rest are pointers for a reader.", ""]
+           "principle (directly, or inherited through `depends_on` and one hop of `rules_like` without `stance_note` or "
+           "a derivation `follows_from`); the rest are pointers for a reader.", ""]
     for a, by in shared.items():
         if pid in by:
             held = ", ".join(f"`{k}` ({', '.join(v)})" for k, v in by.items())
@@ -907,6 +1004,16 @@ def md_cross(pid, shared, external, names):
         rows = ", ".join(f"`{r}`" for r in x["rows"]) or "none"
         status = f"mapped; rows there: {rows}; {external_verdict(x)}" if x["loaded"] else "not mapped yet, so not checked"
         out.append(f"- depends_on `{x['external']}` ({names.get(x['authority'], x['authority'])} on `{x['target']}`): {status}.")
+    inh = [c for c in inherited if c["principle"] == pid]
+    if inh:
+        if out[-1] != "":
+            out.append("")
+        out += ["### Inherited commitments", "",
+                "Machine candidates: a live row depends on (directly or one hop through a follow link) an external "
+                "proposition whose stance on a mapped principle appears to clash with that authority's live rows there. "
+                "Check against the text; a known answer may exist in the commentaries.",
+                ""]
+        out += [md_inherited_commitment(c, names) for c in inh]
     return out if out[-1] != "" else out + ["None."]
 
 
@@ -914,7 +1021,8 @@ def write_reports(result, dirs):
     names = {k: v["name"] for k, v in read_json(AUTHORITIES).items()}
     for p in result["principles"]:
         path = dirs[p["id"]] / REPORT
-        path.write_text("\n".join(md_principle(p, result["shared_authorities"], result["external"], names)) + "\n")
+        path.write_text("\n".join(md_principle(p, result["shared_authorities"], result["external"], names,
+                                               result["inherited_commitments"])) + "\n")
         print(f"wrote {display_path(path)}", file=sys.stderr)
 
 
@@ -925,7 +1033,8 @@ def summary(result):
         rec = "; ".join(f"{k} {recall_line(g)}" for k, g in groups.items()) or "n/a (no contradicts links)"
         lines.append(f"{p['id']}: recall {rec}; new candidates {len(p['candidates'])} {counts(p['candidates'], 'kind', KINDS)}")
         lines += [f"  missed {r['link']} ({r['raised_by']})" for r in p["recall"] if not r["found"]]
-    return "\n".join(lines + [f"shared authorities: {len(result['shared_authorities'])}"])
+    return "\n".join(lines + [f"shared authorities: {len(result['shared_authorities'])}",
+                              f"inherited cross-principle commitments: {len(result['inherited_commitments'])}"])
 
 
 def main(argv=None):

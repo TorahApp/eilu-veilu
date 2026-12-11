@@ -153,7 +153,7 @@ One side is dropped in the map, or blocked by a defeats_inference that binds the
 
 ## Across principles
 
-Rows are compared across principles only where an external proposition here records a stance on a mapped principle; the rest are pointers for a reader.
+Rows are compared across principles only where an external proposition here records a stance on a mapped principle (directly, or inherited through `depends_on` and one hop of `rules_like` without `stance_note` or a derivation `follows_from`); the rest are pointers for a reader.
 
 - R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh), `gorem_lemamon` (yesh).
 - R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh).

@@ -331,7 +331,7 @@ One side is dropped in the map, or blocked by a defeats_inference that binds the
 
 ## Across principles
 
-Rows are compared across principles only where an external proposition here records a stance on a mapped principle; the rest are pointers for a reader.
+Rows are compared across principles only where an external proposition here records a stance on a mapped principle (directly, or inherited through `depends_on` and one hop of `rules_like` without `stance_note` or a derivation `follows_from`); the rest are pointers for a reader.
 
 - R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh), `gorem_lemamon` (yesh).
 - R. Yehuda (bar Ilai) has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (ein, yesh).
@@ -351,3 +351,9 @@ Rows are compared across principles only where an external proposition here reco
 - R. Eliezer ben Yaakov has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
 - Rav Huna has positions in `bereira` (not_this_principle, yesh), `davar_shelo_ba` (ein, yesh).
 - depends_on `x_yochanan_kinyan_peirot` (R. Yochanan on `kinyan_peirot`): mapped; rows there: `p_yochanan_produce`, `p_yochanan_jubilee`, `p_yochanan_brothers_yosef`, `p_yochanan_son_sells`, `p_yochanan_achrecha`, `p_yochanan_borrowed`; against its stance (yesh): no live row clashes.
+
+### Inherited commitments
+
+Machine candidates: a live row depends on (directly or one hop through a follow link) an external proposition whose stance on a mapped principle appears to clash with that authority's live rows there. Check against the text; a known answer may exist in the commentaries.
+
+- **Rambam (Mishneh Torah)** (answered): `p_rambam_brothers_yovel` (`rules_like` `p_yochanan_brothers`, which `depends_on` `x_yochanan_kinyan_peirot`, `kinyan_peirot` = yesh) appears to clash in `kinyan_peirot` with `p_rambam_produce`, `p_rambam_jubilee`, `p_rambam_son_sells`, `p_rambam_borrowed`. Premise resolution: **answered**, answer of Lechem Mishneh (R. Avraham di Boton) (Lechem Mishneh on Mishneh Torah, Ownerless Property and Gifts 12:13:1): Lechem Mishneh asks how the Rambam can rule brothers return shares at the Jubilee while rejecting kinyan peirot as kinyan haguf, and proposes that each brother also grants the other a share in the land itself in exchange for the same, since both want each to bring bikkurim and recite (anan sahadei); thus Rava rejects Rav Yosef's argument and the Rambam follows Rava. Refs: Mishneh Torah, Sabbatical Year and the Jubilee 11:20; Kessef Mishneh on Mishneh Torah, Sabbatical Year and the Jubilee 11:20:1; Bava Kamma 69b:5; Beitzah 37b:16; Bava Kamma 69b:4; Gittin 48a:14; Gittin 48a:15; Lechem Mishneh on Mishneh Torah, Ownerless Property and Gifts 12:13:1; Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 4:6; Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 4:7; Kessef Mishneh on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 4:7:1; Mishneh Torah, Ownerless Property and Gifts 12:13; Mishneh Torah, Borrowing and Deposit 2:6.

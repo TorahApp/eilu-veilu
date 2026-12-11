@@ -45,12 +45,11 @@ import json
 from pathlib import Path
 
 from find_tensions import find_tensions, live
-from mapdata import load_principle
+from mapdata import is_derivation, load_principle
 from render_md import reader
 
 NOTICE = "Simulation, not the text: what the map's own links imply if the assumption holds."
 DISPLACES = ("defeats_inference", "reverses_attribution")
-DERIVATION = "derivation"
 
 
 # --- scenario -------------------------------------------------------------
@@ -90,7 +89,7 @@ def supersede(m, pos, assume):
 
 def carries(l):
     """Whether a link passes a premise's fall on: every depends_on, and a follows_from that is a derivation."""
-    return l["type"] == "depends_on" or l.get("basis", DERIVATION) == DERIVATION
+    return l["type"] == "depends_on" or is_derivation(l)
 
 
 def leaning(m, pos, types):

@@ -328,7 +328,7 @@ const syncLayers = () => document.querySelectorAll("[data-layer]").forEach(b => 
 });
 const NARROW = "(max-width: 699px)";
 const defaultTab = () => matchMedia(NARROW).matches ? "opinion" : "grid";
-let M, SAGES, byId;
+let M, SAGES, byId, PRINCIPLES = {}, AUTH_INDEX = {};
 // What a selection of each kind may point at: { position: {id: row}, case: ..., authority: ... }.
 let POOL = {};
 // Folded groups. Keys: "era:<era>", "gen:<era>|<generation>", "tr:<tractate>".
@@ -584,14 +584,22 @@ function scopeHtml(row) {
 }
 function endpoint(id) {
   const t = byId[id];
-  if (t?.claim) return `<span>${esc(byId[t.authority].name)}: ${esc(t.claim)} <span class="he">${esc(t.quote_he)}</span> ${refLinks(t.refs)}</span>`;
+  if (t?.claim) {
+    const target = PRINCIPLES[t.principle];
+    const hasAuth = Object.hasOwn(AUTH_INDEX[t.authority] || {}, t.principle);
+    const hash = `#p=${encodeURIComponent(t.principle)}${hasAuth ? `&sel=authority:${encodeURIComponent(t.authority)}` : ""}`;
+    const dest = target
+      ? ` (in <a href="${hash}" title="${esc(target.en || "")}"><span class="he">${esc(target.he)}</span></a>)`
+      : "";
+    return `<span>${esc(byId[t.authority].name)}: ${esc(t.claim)} <span class="he">${esc(t.quote_he)}</span> ${refLinks(t.refs)}${dest}</span>`;
+  }
   const [kind, name] = t?.authority ? ["position", `${byId[t.authority].name} on ${caseLabel(byId[t.case])}`] : ["case", caseLabel(t)];
   return `<button class="linkbtn" data-go="${kind}:${esc(id)}">${esc(name)}</button>`;
 }
 function linkLine(l, fromSide) {
   const verb = esc(linkInfo(l)[1]);
   const sentence = fromSide ? `This ${verb} ${endpoint(l.to)}` : `${endpoint(l.from)} ${verb} this`;
-  const res = l.resolution ? `<br>${resolutionHtml(l.resolution)}` : "";
+  const res = [l.resolution, l.premise_resolution].map((r, i) => r ? `<br>${i ? "On the premise it inherits from another principle: " : ""}${resolutionHtml(r)}` : "").join("");
   const per = l.according_to ? ` <span class="muted">(per ${esc(authorityName(l.according_to))})</span>` : "";
   const scope = scopeHtml(l);
   return `<li>${sentence}${per}.${askedBy(l)} <span class="he">${esc(l.quote_he)}</span> ${refLinks(l.refs)}${l.evidence === "llm_inferred" ? ' <span class="pill">model-inferred</span>' : ""}${scope ? "<br>" + scope : ""}${l.note ? `<br><span class="muted">${esc(l.note)}</span>` : ""}${res}</li>`;
@@ -632,9 +640,12 @@ function caseDetail(c) {
 function authorityDetail(a) {
   const ps = M.positions.filter(p => p.authority === a.id);
   const reads = M.positions.filter(p => p.according_to === a.id);
+  const across = Object.entries(AUTH_INDEX[a.id] || {}).filter(([pid]) => pid !== M.principle.id && PRINCIPLES[pid]);
+  const acrossItem = ([pid, stances]) => `<li><a href="#p=${encodeURIComponent(pid)}&sel=authority:${encodeURIComponent(a.id)}" title="${esc(PRINCIPLES[pid].en || "")}"><span class="he">${esc(PRINCIPLES[pid].he)}</span></a> ${stances.length ? stances.map(st => `<span class="pill stance" style="--c:${stanceInfo(st)[0]}">${esc(st.replaceAll("_", " "))}</span>`).join(" ") : `<span class="muted">only dropped readings</span>`}</li>`;
   return `<h2>${esc(a.name)} <span class="he">${esc(a.he)}</span></h2><div class="muted">${esc(generationLabel(a))}</div>
     <h3>His positions</h3>${ps.length ? `<ul>${ps.map(p => positionItem(p, q => caseLabel(byId[q.case]))).join("")}</ul>` : `<p class="empty">None recorded.</p>`}
-    ${reads.length ? `<h3>His readings of others</h3><ul>${reads.map(p => positionItem(p, q => `${byId[q.authority].name}, ${caseLabel(byId[q.case])}`)).join("")}</ul>` : ""}`;
+    ${reads.length ? `<h3>His readings of others</h3><ul>${reads.map(p => positionItem(p, q => `${byId[q.authority].name}, ${caseLabel(byId[q.case])}`)).join("")}</ul>` : ""}
+    ${across.length ? `<h3>In other principles</h3><ul>${across.map(acrossItem).join("")}</ul>` : ""}`;
 }
 
 function summaryDetail(s) {
@@ -970,7 +981,7 @@ function foldKeys() {
   return new Set([...M.authorities.flatMap(a => TALMUDIC.has(a.era) ? [`era:${a.era}`, `gen:${a.era}|${genLabel(a)}`] : [`era:${a.era}`]),
     ...M.cases.map(c => `tr:${tractate(c)}`)]);
 }
-function render() {
+function render(scroll = false) {
   if (!M) return;
   const keys = foldKeys();
   [...fold].filter(k => !keys.has(k)).forEach(k => fold.delete(k));
@@ -979,7 +990,7 @@ function render() {
   runSim();
   if (state.tab !== "grid") gridHtml(); // a folded summary can be selected from any tab
   RENDER[state.tab]();
-  select(state.sel?.kind, state.sel?.id);
+  select(state.sel?.kind, state.sel?.id, scroll);
   writeHash();
 }
 
@@ -1000,6 +1011,7 @@ function assemble(principle, caseDocs, registry) {
   };
   const used = new Set([...m.positions, ...m.external_propositions].map(r => r.authority)
     .concat(m.positions.map(p => p.according_to), m.links.map(l => l.resolution?.according_to),
+      m.links.map(l => l.premise_resolution?.according_to),
       m.links.map(l => l.according_to), m.links.map(l => l.raised_by)));
   m.authorities = Object.entries(registry).filter(([id]) => used.has(id)).map(([id, a]) => ({ id, ...a }));
   return m;
@@ -1019,7 +1031,7 @@ function renderStarts() {
   $("#starts").innerHTML = picks.length ? `<span class="muted">Start here:</span>${picks.map(([label, s]) =>
     `<button data-go="${esc(`${s.kind}:${s.id}`)}">${esc(label)}: ${esc(who(s))}</button>`).join("")}` : "";
 }
-async function load(name, sel) {
+async function load(name, sel, scroll = false) {
   clearMap();
   const dir = `data/${encodeURIComponent(name)}`;
   const [registry, sages, principle] = await getAll(["data/authorities.json", "data/sages.json", `${dir}/principle.json`]);
@@ -1033,7 +1045,7 @@ async function load(name, sel) {
   $("#title-he").textContent = M.principle.he;
   renderStarts();
   $("#lede").textContent = `${M.principle.en} ${M.positions.length} positions of ${M.authorities.length} authorities across ${M.cases.length} cases, and ${M.links.length} links between them, each marked with whose reading it is.`;
-  render();
+  render(scroll);
 }
 
 document.addEventListener("click", e => {
@@ -1072,12 +1084,12 @@ document.addEventListener("click", e => {
 let navFrom = "";
 ["click", "change"].forEach(type => {
   document.addEventListener(type, () => { navFrom = location.hash; }, true);
-  document.addEventListener(type, () => M && writeHash(navFrom));
+  document.addEventListener(type, e => M && !(type === "click" && e.target.closest?.('a[href^="#"]')) && writeHash(navFrom));
 });
 // Typing replaces the current history entry (render's writeHash has no pushFrom) on purpose: one
 // entry per keystroke would make Back step through every letter.
 $("#filter").addEventListener("input", e => { state.q = normName(e.target.value.trim()); render(); });
-["#final-only", "#hide-ai", "#all-links"].forEach(s => $(s).addEventListener("change", render));
+["#final-only", "#hide-ai", "#all-links"].forEach(s => $(s).addEventListener("change", () => render()));
 document.addEventListener("change", e => { if (e.target.id === "op-case") { state.opCase = e.target.value; render(); } });
 document.addEventListener("keydown", e => {
   const t = e.target.closest?.("[data-fold]");
@@ -1086,22 +1098,24 @@ document.addEventListener("keydown", e => {
 addEventListener("hashchange", () => {
   const { p: want, sel } = readHash();
   const known = [...$("#principle").options].some(o => o.value === want);
-  if (known && want !== M?.principle.id) { $("#principle").value = want; return load(want, sel).catch(showLoadError); }
+  if (known && want !== M?.principle.id) { $("#principle").value = want; return load(want, sel, !!sel).catch(showLoadError); }
   if (!M) return;
   state.sel = sel === undefined ? startSel(M.principle.id) : sel;
-  render();
+  render(!!sel);
 });
 addEventListener("resize", () => state.tab === "grid" && drawLinks());
 document.addEventListener("scroll", e => e.target.classList?.contains("scroller") && drawLinks(), true);
 async function init() {
-  const principles = await getJson("data/principles.json");
+  const [principles, authIndex] = await getAll(["data/principles.json", "data/authority_index.json"]);
   if (!Array.isArray(principles) || !principles.length) throw new Error("data/principles.json lists no principles");
+  PRINCIPLES = Object.fromEntries(principles.map(p => [p.id, p]));
+  AUTH_INDEX = authIndex || {};
   const label = p => p.he && p.en ? `${p.he} · ${p.en.split(":")[0]}` : p.id;
   $("#principle").innerHTML = principles.map(p => `<option value="${esc(p.id)}">${esc(label(p))}</option>`).join("");
   const { p: want, sel } = readHash();
   const id = principles.some(p => p.id === want) ? want : principles[0].id;
   $("#principle").value = id;
-  await load(id, id === want ? sel : undefined);
+  await load(id, id === want ? sel : undefined, id === want && !!sel);
 }
 $("#principle").addEventListener("change", e => { state.sim = null; load(e.target.value).catch(showLoadError); });
 renderLegend();

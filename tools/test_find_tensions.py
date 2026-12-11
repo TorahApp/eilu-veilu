@@ -7,8 +7,9 @@ from unittest import mock
 
 from check_map import check_external, raised_by_errors
 import find_tensions as ft
-from find_tensions import (by_raiser, external_checks, find_tensions, md_principle, new_candidates,
-                            recall, shared_authorities, summary)
+from find_tensions import (by_raiser, external_checks, find_tensions, inherited_commitments, md_principle,
+                            new_candidates, recall, shared_authorities, summary)
+from mapdata import load_principle, principle_dirs
 
 
 def pos(id, authority, case, stance, according_to="stam", status="maskana", **extra):
@@ -152,11 +153,11 @@ class RecallByRaiser(unittest.TestCase):
         m = make_map(self.rows(), [self.known("a", "b"), self.known("a", "c", raised_by="tos")])
         found = find_tensions(m)
         p = {"id": "p1", "he": "", "recall": recall(m, found), "candidates": new_candidates(m, found)}
-        text = "\n".join(md_principle(p, {}, [], {"tos": "Tosafot"}))
+        text = "\n".join(md_principle(p, {}, [], {"tos": "Tosafot"}, []))
         self.assertIn("## Recall on the Gemara's own contradictions", text)
         self.assertIn("## Recall on Tosafot's contradictions", text)
         self.assertIn("`c`*", text)
-        line = summary({"principles": [p], "shared_authorities": {}})
+        line = summary({"principles": [p], "shared_authorities": {}, "inherited_commitments": []})
         self.assertIn("stam 1 of 1 (100%); tos 1 of 1 (100%)", line)
 
     def test_found_through_a_cited_row(self):
@@ -689,12 +690,142 @@ class ExternalStance(unittest.TestCase):
             self.assertEqual(check_external(x, {"x": "Amora"}), ["external e1: bad stance maybe"])
 
 
+class InheritedCrossPrinciple(unittest.TestCase):
+    def pair(self, *, l1_type="rules_like", l1_extra=None, l2_extra=None, p_extra=None, q_extra=None,
+             p_auth="sage", q_auth="rambam", x_auth="sage", target_id="p2", target_rows=None,
+             extra_links=(), extra_positions=()):
+        x = {"id": "x1", "principle": target_id, "authority": x_auth, "claim": "...", "stance": "yesh",
+             "refs": ["Ref x1"]}
+        m1 = make_map(
+            [pos("p", p_auth, "c1", "ein", **(p_extra or {})),
+             pos("q", q_auth, "c1", "ein", according_to="self", **(q_extra or {})), *extra_positions],
+            [link("depends_on", "p", "x1", refs=["Ref dep"], **(l2_extra or {})),
+             link(l1_type, "q", "p", refs=["Ref follow"], **(l1_extra or {})), *extra_links],
+            pid="p1", external=[x])
+        if target_rows is None:
+            target_rows = [pos("t1", q_auth, "k1", "ein", according_to="self"),
+                           pos("t2", q_auth, "k2", "ein", status="rejected", according_to="self")]
+        m2 = make_map(target_rows, pid="p2")
+        return [m1, m2]
+
+    def test_direct_rules_like_clash(self):
+        found = inherited_commitments(self.pair())
+        self.assertEqual(len(found), 1)
+        c = found[0]
+        self.assertEqual([c["principle"], c["authority"], c["row"], c["link_type"], c["follows"],
+                          c["external"], c["target"], c["stance"], c["conflicts"], c["kind"]],
+                         ["p1", "rambam", "q", "rules_like", "p", "x1", "p2", "yesh", ["t1"], "unanswered"])
+        self.assertTrue({"Ref q", "Ref follow", "Ref p", "Ref dep", "Ref x1", "Ref t1"} <= set(c["refs"]))
+
+    def test_stance_note_rules_like_produces_no_candidate(self):
+        self.assertEqual(inherited_commitments(self.pair(l1_extra={"stance_note": "takes outcome only"})), [])
+
+    def test_follows_from_derivation_and_agreement(self):
+        self.assertEqual(len(inherited_commitments(self.pair(l1_type="follows_from"))), 1)
+        self.assertEqual(len(inherited_commitments(self.pair(l1_type="follows_from", l1_extra={"basis": "derivation"}))), 1)
+        self.assertEqual(inherited_commitments(self.pair(l1_type="follows_from", l1_extra={"basis": "agreement"})), [])
+
+    def test_one_hop_only(self):
+        maps = self.pair(
+            l1_type="follows_from",
+            extra_positions=[pos("r", "other", "c2", "ein")],
+            extra_links=[link("follows_from", "r", "q")],
+            target_rows=[pos("t1", "other", "k1", "ein")])
+        self.assertEqual(inherited_commitments(maps), [])
+
+    def test_dead_intermediate_follower_or_links_produce_no_candidate(self):
+        for status in ("rejected", "hava_amina"):
+            self.assertEqual(inherited_commitments(self.pair(p_extra={"status": status})), [], ("p", status))
+            self.assertEqual(inherited_commitments(self.pair(q_extra={"status": status})), [], ("q", status))
+            self.assertEqual(inherited_commitments(self.pair(l1_extra={"status": status})), [], ("l1", status))
+            self.assertEqual(inherited_commitments(self.pair(l2_extra={"status": status})), [], ("l2", status))
+
+    def test_conflicting_branches_across_chain(self):
+        for kw in ({"q_extra": {"branch": "B1"}, "l1_extra": {"branch": "B2"}},
+                   {"l1_extra": {"branch": "B1"}, "p_extra": {"branch": "B2"}},
+                   {"l1_extra": {"branch": "B1"}, "l2_extra": {"branch": "B2"}},
+                   {"q_extra": {"branch": "B1"}, "l2_extra": {"branch": "B2"}},
+                   {"p_extra": {"branch": "B1"}, "l2_extra": {"branch": "B2"}}):
+            self.assertEqual(inherited_commitments(self.pair(**kw)), [], kw)
+        same = self.pair(q_extra={"branch": "B1"}, l1_extra={"branch": "B1"},
+                         p_extra={"branch": "B1"}, l2_extra={"branch": "B1"})
+        self.assertEqual(len(inherited_commitments(same)), 1)
+
+    def test_same_authority_derivation_and_zero_hop_p_authority_check(self):
+        maps = self.pair(l1_type="follows_from", p_auth="rambam", q_auth="rambam", x_auth="sage",
+                         p_extra={"according_to": "self"})
+        found = inherited_commitments(maps)
+        self.assertEqual([(c["row"], c["follows"], c["authority"], c["conflicts"]) for c in found],
+                         [("p", None, "rambam", ["t1"]), ("q", "p", "rambam", ["t1"])])
+
+    def test_zero_hop_p_authority_check_without_follower_and_no_x_duplicate(self):
+        x = {"id": "x1", "principle": "p2", "authority": "sage", "claim": "...", "stance": "yesh", "refs": ["Ref x1"]}
+        m1 = make_map([pos("p", "rambam", "c1", "ein", according_to="self")],
+                      [link("depends_on", "p", "x1", refs=["Ref dep"])], pid="p1", external=[x])
+        m2 = make_map([pos("t1", "rambam", "k1", "ein", according_to="self"),
+                       pos("t2", "sage", "k2", "ein")], pid="p2")
+        found = inherited_commitments([m1, m2])
+        self.assertEqual(len(found), 1)
+        c = found[0]
+        self.assertEqual([c["row"], c["follows"], c["link"], c["authority"], c["conflicts"], c["kind"]],
+                         ["p", None, None, "rambam", ["t1"], "unanswered"])
+        p_rep = {"id": "p1", "he": "", "recall": [], "candidates": []}
+        md = "\n".join(md_principle(p_rep, {}, [], {"rambam": "Rambam"}, found))
+        self.assertIn("**Rambam** (unanswered): `p` (`depends_on` `x1`, `p2` = yesh) appears to clash in `p2` with `t1`.", md)
+        # When p shares x's authority, external_checks covers it directly, so inherited_commitments emits nothing.
+        self.assertEqual(inherited_commitments(self.pair(p_auth="sage", q_auth="sage", x_auth="sage")), [])
+
+    def test_answered_vs_unanswered_kind(self):
+        ans = {"outcome": "answered", "refs": ["Ref LM"], "evidence": "commentator",
+               "according_to": "lm", "note": "known answer"}
+        hit = inherited_commitments(self.pair(l1_extra={"premise_resolution": ans}))[0]
+        self.assertEqual(hit["kind"], "answered")
+        self.assertEqual(hit["resolution"], ans)
+        self.assertIn("Ref LM", hit["refs"])
+        open_res = ans | {"outcome": "open"}
+        self.assertEqual(inherited_commitments(self.pair(l1_extra={"premise_resolution": open_res}))[0]["kind"],
+                         "unanswered")
+
+    def test_unloaded_target_principle_produces_no_candidate_and_no_error(self):
+        self.assertEqual(inherited_commitments(self.pair(target_id="unmapped_principle")), [])
+
+    def test_teiku_safek_target_row_does_not_clash(self):
+        maps = self.pair(target_rows=[pos("t1", "rambam", "k1", "safek", status="teiku", according_to="self")])
+        self.assertEqual(inherited_commitments(maps), [])
+
+    def test_markdown_includes_inherited_commitments(self):
+        ans = {"outcome": "answered", "refs": ["Ref LM"], "evidence": "commentator",
+               "according_to": "lm", "note": "known answer"}
+        found = inherited_commitments(self.pair(l1_extra={"premise_resolution": ans}))
+        p = {"id": "p1", "he": "", "recall": [], "candidates": []}
+        text = "\n".join(md_principle(p, {}, [], {"rambam": "Rambam", "lm": "Lechem Mishneh"}, found))
+        self.assertIn("### Inherited commitments", text)
+        self.assertIn("known answer may exist in the commentaries", text)
+        self.assertIn("**Rambam** (answered): `q` (`rules_like` `p`, which `depends_on` `x1`, `p2` = yesh) "
+                      "appears to clash in `p2` with `t1`.", text)
+        self.assertIn("Premise resolution: **answered**, answer of Lechem Mishneh (Ref LM): known answer", text)
+        self.assertIn("Refs: ", text)
+
+    def test_real_data_rambam_brothers_yovel_case(self):
+        maps = [load_principle(d) for d in principle_dirs()]
+        found = inherited_commitments(maps)
+        hit = [c for c in found if c["row"] == "p_rambam_brothers_yovel"]
+        self.assertEqual(len(hit), 1)
+        c = hit[0]
+        self.assertEqual([c["principle"], c["authority"], c["follows"], c["external"], c["target"], c["stance"], c["kind"]],
+                         ["bereira", "rambam", "p_yochanan_brothers", "x_yochanan_kinyan_peirot", "kinyan_peirot",
+                          "yesh", "answered"])
+        self.assertEqual(c["resolution"]["according_to"], "lechem_mishneh")
+        self.assertEqual(c["conflicts"],
+                         ["p_rambam_produce", "p_rambam_jubilee", "p_rambam_son_sells", "p_rambam_borrowed"])
+
+
 class Report(unittest.TestCase):
     def test_empty_map(self):
         m = make_map([])
         found = find_tensions(m)
         p = {"id": "p1", "he": "", "recall": recall(m, found), "candidates": new_candidates(m, found)}
-        text = "\n".join(md_principle(p, {}, [], {}))
+        text = "\n".join(md_principle(p, {}, [], {}, []))
         self.assertIn("no `contradicts` links", text)
         self.assertIn("None.", text)
 

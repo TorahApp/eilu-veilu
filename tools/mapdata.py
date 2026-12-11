@@ -15,22 +15,38 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
 AUTHORITIES = DATA / "authorities.json"
+AUTHORITY_INDEX = DATA / "authority_index.json"
 PRINCIPLES = DATA / "principles.json"
 PRINCIPLE_FIELDS = ("id", "he", "en", "stances")
 OPTIONAL_PRINCIPLE_FIELDS = ("feature_schema",)
 LISTS = ("open_questions", "excluded_hits", "external_propositions")
 CODES = {"rambam", "shulchan_arukh"}  # SCHEMA.md, "Codes": the only authorities a rules_like link starts from
 INFERRED = "llm_inferred"  # the evidence tier for our own reading
+DROPPED = {"rejected", "reversed", "hava_amina", "deflected"}
+BASES = ("derivation", "agreement")
+
+
+def live(row):
+    return row.get("status", "maskana") not in DROPPED
+
+
+def is_derivation(link):
+    """A follows_from link whose basis is derivation (the default when absent)."""
+    return link["type"] == "follows_from" and link.get("basis", BASES[0]) == BASES[0]
 
 
 def read_json(path):
     return json.loads(Path(path).read_text())
 
 
-def write_json(path, data):
+def format_json(data):
     """Pretty-printed, one field per line, so diffs stay small."""
+    return json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+
+
+def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+    path.write_text(format_json(data))
 
 
 def case_path(principle_dir, case_id):
@@ -56,7 +72,7 @@ def used_authority_ids(m):
     rows = m["positions"] + m.get("external_propositions", [])
     return {r["authority"] for r in rows} | {p["according_to"] for p in m["positions"]} | \
         {l.get("raised_by") for l in m["links"]} | {l.get("according_to") for l in m["links"]} | \
-        {l["resolution"].get("according_to") for l in m["links"] if "resolution" in l}
+        {l[k].get("according_to") for l in m["links"] for k in ("resolution", "premise_resolution") if k in l}
 
 
 def assemble(principle, case_docs, registry):
@@ -75,6 +91,30 @@ def load_principle(principle_dir):
     principle = read_json(Path(principle_dir) / "principle.json")
     case_docs = [read_json(case_path(principle_dir, c)) for c in principle["cases"]]
     return assemble(principle, case_docs, read_json(AUTHORITIES))
+
+
+def authority_index(maps):
+    """{authority_id: {principle_id: [live stances]}} for every authority with positions in at least one principle.
+    Principles follow map order; stances follow each principle's declared order, then not_this_principle. An authority
+    whose rows in a principle are all dropped keeps the principle with an empty list."""
+    out = {}
+    for m in maps:
+        pid = m["principle"]["id"]
+        order = [*m["principle"]["stances"], "not_this_principle"]
+        by_auth = {}
+        for p in m["positions"]:
+            held = by_auth.setdefault(p["authority"], set())
+            if live(p):
+                held.add(p["stance"])
+        for auth, held in by_auth.items():
+            ordered = [s for s in order if s in held] + sorted(held - set(order))
+            out.setdefault(auth, {})[pid] = ordered
+    return dict(sorted(out.items()))
+
+
+def build_authority_index():
+    """The authority index across every principle listed in principles.json."""
+    return authority_index(load_principle(d) for d in principle_dirs())
 
 
 # --- conditions and case features (SCHEMA.md, v0.6) ----------------------
@@ -106,7 +146,7 @@ def excluded_by(clause, features):
 def cited_refs(m):
     """Every ref the map already cites anywhere, its excluded search hits included."""
     rows = m["cases"] + m["positions"] + m["links"] + m.get("external_propositions", []) + m["open_questions"] + \
-        [l["resolution"] for l in m["links"] if "resolution" in l]
+        [l[k] for l in m["links"] for k in ("resolution", "premise_resolution") if k in l]
     return {r for row in rows for r in row.get("refs", [])} | {h["ref"] for h in m["excluded_hits"]}
 
 

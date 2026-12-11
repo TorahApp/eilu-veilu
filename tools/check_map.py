@@ -20,8 +20,9 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from mapdata import (AUTHORITIES, authority_rows, CODES, DATA, PRINCIPLES, case_files, case_path, clauses, excluded_by,
-                     load_principle, principle_dirs, read_json, used_authority_ids)
+from mapdata import (AUTHORITIES, AUTHORITY_INDEX, authority_rows, build_authority_index, CODES, DATA, PRINCIPLES,
+                     case_files, case_path, clauses, excluded_by, format_json, is_derivation, load_principle,
+                     principle_dirs, read_json, used_authority_ids)
 from text import TRACTATES, segment_hebrew
 
 VIEWER = DATA.parent / "index.html"
@@ -53,7 +54,6 @@ MIN_NAME_LETTERS = 3  # a one-word quote of a shorter name (רב, כרב) says t
 # ordinary words through (הרבה, מרבה).
 NAME_PREFIX = "[ודכל]{0,3}"
 HONORIFICS = {"רבי", "רבן", "מר"}  # titles that name no one in particular, even where an authority is called by one
-BASES = ("derivation", "agreement")
 SPLIT_SIDES = {"yesh", "ein"}  # a split code may rule like either side, each in its own domain
 REQUIRED = {
     "authorities": {"id", "name", "he", "era"},
@@ -256,8 +256,10 @@ def check_position(p, m, eras, cases):
     return errors + [f"{label}: {msg}" for ok, msg in checks if not ok]
 
 
-def check_resolution(label, res, eras):
-    label = f"{label} resolution"
+def check_resolution(label, res, eras, field="resolution"):
+    label = f"{label} {field}"
+    if not isinstance(res, dict):
+        return [f"{label}: must be an object"]
     if res.get("outcome") not in OUTCOMES:
         return [f"{label}: outcome must be one of {sorted(OUTCOMES)}"]
     missing = [k for k in ("evidence", "note") if k not in res]
@@ -265,7 +267,11 @@ def check_resolution(label, res, eras):
         return [f"{label}: missing {', '.join(missing)}"]
     if not is_text(res["note"]):
         return [f"{label}: note must be non-empty text"]
-    return check_source(label, res.get("refs"), require_quote=False) + attribution_errors(label, res, eras)
+    quote = res["quote_he"] if is_text(res.get("quote_he")) else None
+    errors = check_source(label, res.get("refs"), quote, require_quote=False)
+    if "quote_he" in res and quote is None:
+        errors.append(f"{label}: quote_he must be non-empty text")
+    return errors + attribution_errors(label, res, eras)
 
 
 def endpoint_checks(link_type, a, b):
@@ -306,7 +312,11 @@ def rules_like_stances(l, a, b):
 def basis_checks(l):
     """Only follows_from has a `basis`: derivation (the default) or agreement."""
     return [(l["type"] == "follows_from" or "basis" not in l, "only follows_from has a basis"),
-            (l.get("basis", BASES[0]) in BASES, f"bad basis {l.get('basis')}")]
+            (l["type"] != "follows_from" or is_derivation(l) or l.get("basis") == "agreement", f"bad basis {l.get('basis')}")]
+
+
+def can_inherit_premise(l):
+    return (l["type"] == "rules_like" and "stance_note" not in l) or is_derivation(l)
 
 
 def check_link(l, nodes, eras):
@@ -323,12 +333,16 @@ def check_link(l, nodes, eras):
         (l["evidence"] in TIERS, f"bad evidence {l['evidence']}"),
         (l.get("status", "maskana") in STATUSES, f"bad status {l.get('status')}"),
         ((l["type"] == "contradicts") == ("resolution" in l), "contradicts, and only contradicts, has a resolution"),
+        ("premise_resolution" not in l or can_inherit_premise(l),
+         "only rules_like (without stance_note) or derivation follows_from has a premise_resolution"),
     ] + basis_checks(l)
     if ends_ok and kind == "positions" and l["to"] in nodes["positions"]:
         a, b = nodes["positions"][l["from"]], nodes["positions"][l["to"]]
         checks += endpoint_checks(l["type"], a, b) + rules_like_from_code(l["type"], a) + rules_like_stances(l, a, b)
     if "resolution" in l:
         errors += check_resolution(label, l["resolution"], eras)
+    if "premise_resolution" in l:
+        errors += check_resolution(label, l["premise_resolution"], eras, field="premise_resolution")
     if l["evidence"] in TIERS:
         errors += raised_by_errors(label, l, eras) + rules_like_errors(label, l, eras)
     return errors + [f"{label}: {msg}" for ok, msg in checks if not ok]
@@ -379,8 +393,15 @@ def check_quotes(m, names):
     ends = {r["id"]: r for r in m["positions"] + externals}
     rows = [("position", p) for p in m["positions"]] + [("link", l) for l in m["links"]] + \
         [("external", x) for x in externals]
-    return [e for kind, r in rows for e in quote_errors(
+    errors = [e for kind, r in rows for e in quote_errors(
         f"{kind} {r['id']}", r["quote_he"], {names[a] for a in row_authorities(r, ends) if a in names})]
+    for l in m["links"]:
+        row_names = {names[a] for a in row_authorities(l, ends) if a in names}
+        for field in ("resolution", "premise_resolution"):
+            res = l.get(field)
+            if isinstance(res, dict) and is_text(res.get("quote_he")):
+                errors += quote_errors(f"link {l['id']} {field}", res["quote_he"], row_names)
+    return errors
 
 
 def check_symmetric(links):
@@ -609,13 +630,25 @@ def check_map(m):
     )
 
 
+def check_authority_index(path=AUTHORITY_INDEX, expected=None):
+    """authority_index.json exists and matches the live positions across every principle."""
+    path = Path(path)
+    cmd = "python3 tools/render_md.py docs/data/<principle>"
+    if not path.exists():
+        return [f"{path.name}: missing (run {cmd})"]
+    want = build_authority_index() if expected is None else expected
+    if path.read_text() != format_json(want):
+        return [f"{path.name}: stale (run {cmd})"]
+    return []
+
+
 if __name__ == "__main__":
     errors = check_layout(sys.argv[1])
     if errors:
         print("\n".join(errors))
         sys.exit(1)
     m = load_principle(sys.argv[1])
-    errors = check_registry() + check_map(m) + viewer_start_errors(m)
+    errors = check_registry() + check_authority_index() + check_map(m) + viewer_start_errors(m)
     print("\n".join(errors) or "OK")
     print({k: len(m.get(k, [])) for k in ("authorities", "cases", "positions", "links", "external_propositions")})
     sys.exit(1 if errors else 0)
