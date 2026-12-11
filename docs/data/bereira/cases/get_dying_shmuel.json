@@ -34,7 +34,64 @@
    ],
    "quote_he": "אלמא אית ליה ברירה",
    "note": "Tosafot read Shmuel's enactment as resting on bereira: his death, unknown when the get was given, establishes that the conditional get is valid."
+  },
+  {
+   "id": "p_rambam_dying",
+   "authority": "rambam",
+   "case": "get_dying_shmuel",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Divorce 9:20"
+   ],
+   "quote_he": "אם לא מתי לא יהיה גט ואם מתי יהיה גט",
+   "note": "Gives Shmuel's double-condition formula; she is divorced when he dies, provided the get reached her before. The bereira reading is Tosafot's on Shmuel, carried over by us. Maggid Mishneh notes the Rambam's version lacks 'from now' and finds that hard."
+  },
+  {
+   "id": "p_sa_dying",
+   "authority": "shulchan_arukh",
+   "case": "get_dying_shmuel",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 145:5"
+   ],
+   "quote_he": "אם לא מתי לא יהיה גט ואם מתי יהא גט מעכשיו",
+   "note": "Same enactment, with 'from now' added. The bereira reading is carried over from Tosafot by us."
   }
  ],
- "links": []
+ "links": [
+  {
+   "id": "l_p_rambam_dying_rules_like_p_shmuel_get_tosafot",
+   "type": "rules_like",
+   "from": "p_rambam_dying",
+   "to": "p_shmuel_get_tosafot",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Divorce 9:20",
+    "Maggid Mishneh on Mishneh Torah, Divorce 9:20:1"
+   ],
+   "quote_he": "אתקין שמואל בגיטא דשכיב מרע",
+   "evidence": "commentator",
+   "note": "Maggid Mishneh gives Shmuel's enactment as the source of this halakha."
+  },
+  {
+   "id": "l_p_sa_dying_rules_like_p_shmuel_get_tosafot",
+   "type": "rules_like",
+   "from": "p_sa_dying",
+   "to": "p_shmuel_get_tosafot",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 145:5",
+    "Beit Yosef, Even HaEzer 145:6:1"
+   ],
+   "quote_he": "אתקין שמואל בגיטא דש\"מ אם לא מתי לא יהא גט",
+   "evidence": "commentator",
+   "note": "Beit Yosef gives Shmuel's enactment as the source."
+  }
+ ]
 }

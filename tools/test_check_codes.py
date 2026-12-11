@@ -1,0 +1,110 @@
+"""Tests for the ref patterns and the rules_like link checks in check_map.py.
+
+Run from tools/: python3 -m unittest test_check_codes
+"""
+import json
+import os
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from check_map import REF, check_link
+from text import daf_segments, segment_hebrew
+
+ERAS = {"rambam": "Rishon", "shulchan_arukh": "Acharon", "maggid_mishneh": "Rishon", "rav": "Amora", "shmuel": "Amora"}
+
+
+class RefPattern(unittest.TestCase):
+    def test_accepts_codes_and_commentaries(self):
+        for ref in ["Beitzah 37b:8", "Tosafot on Eruvin 37b:14:1", "Rashi on Eruvin 82a:14:1", "Mishneh Torah, Sales 22:1",
+                    "Mishneh Torah, Rest on a Holiday 5:20", "Shulchan Arukh, Choshen Mishpat 209:4",
+                    "Shulchan Arukh, Yoreh De'ah 331:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1:1",
+                    "Kessef Mishneh on Mishneh Torah, Rest on a Holiday 5:20:1", "Beit Yosef, Orach Chayim 397:10:1",
+                    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 209:4:1", "Be'ur HaGra on Shulchan Arukh, Choshen Mishpat 209:4",
+                    "Magen Avraham 397:12", "Mishnah Berurah 397:30"]:
+            self.assertRegex(ref, REF)
+
+    def test_rejects_malformed(self):
+        for ref in ["Mishneh Torah, Sales 22", "Mishneh Torah Sales 22:1", "Shulchan Arukh, Orach Chaim 397:10",
+                    "Shulchan Arukh, Choshen Mishpat 209:4:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1",
+                    "Rashi on Mishneh Torah, Sales 22:1:1"]:
+            self.assertNotRegex(ref, REF)
+
+
+def pos(id, authority, case="c1"):
+    return {"id": id, "authority": authority, "case": case}
+
+
+def nodes(*positions):
+    return {"positions": {p["id"]: p for p in positions}, "cases": {"c1": None, "c2": None}, "external": {}}
+
+
+def rules_like(**extra):
+    # refs left empty so check_source fails without fetching; the tests look only at the other messages.
+    return {"id": "l", "type": "rules_like", "from": "a", "to": "b", "refs": [], "quote_he": "x", **extra}
+
+
+def link_errors(link, *positions):
+    return [e for e in check_link(link, nodes(*positions), ERAS) if "no refs" not in e]
+
+
+class RulesLike(unittest.TestCase):
+    def test_code_following_an_amora_by_a_commentator(self):
+        link = rules_like(evidence="commentator", according_to="maggid_mishneh")
+        self.assertEqual(link_errors(link, pos("a", "rambam"), pos("b", "rav")), [])
+
+    def test_code_in_own_words(self):
+        link = rules_like(evidence="explicit", according_to="self")
+        self.assertEqual(link_errors(link, pos("a", "shulchan_arukh"), pos("b", "rav")), [])
+
+    def test_needs_according_to(self):
+        self.assertIn("link l: rules_like needs according_to",
+                      link_errors(rules_like(evidence="explicit"), pos("a", "rambam"), pos("b", "rav")))
+
+    def test_no_model_inferred_rules_like(self):
+        errors = link_errors(rules_like(evidence="llm_inferred", according_to="self"), pos("a", "rambam"), pos("b", "rav"))
+        self.assertTrue(any("rules_like evidence must be one of" in e for e in errors))
+
+    def test_tier_must_fit_reader(self):
+        errors = link_errors(rules_like(evidence="commentator", according_to="self"), pos("a", "rambam"), pos("b", "rav"))
+        self.assertIn("link l: evidence commentator does not fit according_to self", errors)
+
+    def test_one_case_two_authorities(self):
+        link = rules_like(evidence="explicit", according_to="self")
+        self.assertIn("link l: rules_like needs one case, two authorities",
+                      link_errors(link, pos("a", "rambam"), pos("b", "rav", case="c2")))
+        self.assertIn("link l: rules_like needs one case, two authorities",
+                      link_errors(link, pos("a", "rambam"), pos("b", "rambam")))
+
+    def test_only_a_code_rules_like(self):
+        link = rules_like(evidence="explicit", according_to="self")
+        self.assertIn("link l: rules_like must start at a code (rambam, shulchan_arukh), not rav",
+                      link_errors(link, pos("a", "rav"), pos("b", "shmuel")))
+
+    def test_according_to_only_on_rules_like(self):
+        link = {"id": "l", "type": "opposes", "from": "a", "to": "b", "refs": [], "quote_he": "x",
+                "evidence": "explicit", "according_to": "self"}
+        self.assertIn("link l: only rules_like has according_to", link_errors(link, pos("a", "rav"), pos("b", "shmuel")))
+
+
+class CodeRefsText(unittest.TestCase):
+    """segment_hebrew splits a code ref into book and chapter the same way as a Bavli ref (book, amud)."""
+
+    def test_reads_a_code_ref(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for book, chapter, loc in [("Mishneh Torah, Sales", "22", "22:1"),
+                                       ("Maggid Mishneh on Mishneh Torah, Sales", "22", "22:1:1")]:
+                path = Path(tmp) / book / "r" / f"{chapter}.json"
+                path.parent.mkdir(parents=True)
+                path.write_text(json.dumps({"segments": {loc: {"he": ["<b>אֵין</b> אָדָם"]}}}))
+            daf_segments.cache_clear()
+            with mock.patch.dict(os.environ, {"BAVLI_DATA_DIR": tmp}):
+                self.assertEqual(segment_hebrew("Mishneh Torah, Sales 22:1"), "אין אדם")
+                self.assertEqual(segment_hebrew("Maggid Mishneh on Mishneh Torah, Sales 22:1:1"), "אין אדם")
+                self.assertIsNone(segment_hebrew("Mishneh Torah, Sales 22:2"))
+            daf_segments.cache_clear()
+
+
+if __name__ == "__main__":
+    unittest.main()

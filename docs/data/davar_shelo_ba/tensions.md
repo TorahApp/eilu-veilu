@@ -20,11 +20,27 @@ The engine ignores the `contradicts` links and rediscovers 1 of 1 (100%) of the 
 |---|---|---|---|---|
 | `l_shmuel_surplus_konam` | `p_shmuel_surplus` / `p_shmuel_konam` | answered | yes | answered: `p_shmuel_konam` is hava_amina |
 
+## Recall on Ran (R. Nissim of Gerona)'s contradictions
+
+The engine ignores the `contradicts` links and rediscovers 0 of 1 (0%) of the contradictions Ran (R. Nissim of Gerona) raises.
+
+| Known contradiction | Rows | Outcome | Found | How the engine reads it |
+|---|---|---|---|---|
+| `l_p_rambam_konam_neder_contradicts_p_rambam_surplus` | `p_rambam_konam_neder` / `p_rambam_surplus` | answered | no |  |
+
+## Recall on Rema (R. Moshe Isserles)'s contradictions
+
+The engine ignores the `contradicts` links and rediscovers 0 of 1 (0%) of the contradictions Rema (R. Moshe Isserles) raises.
+
+| Known contradiction | Rows | Outcome | Found | How the engine reads it |
+|---|---|---|---|---|
+| `l_p_sa_hekdesh_price_contradicts_p_sa_hekdesh_price_land` | `p_sa_hekdesh_price` / `p_sa_hekdesh_price_land` | answered | no |  |
+
 ## New candidates
 
-25 pairs that no `contradicts` link records: 7 unanswered, 0 known false positives, 18 explained, 0 answered.
+26 pairs that no `contradicts` link records: 8 unanswered, 0 known false positives, 18 explained, 0 answered.
 
-### Unanswered (7)
+### Unanswered (8)
 
 Nothing in the map separates the two rows: a real kashya, a repeat of one, or a sign that the map is missing a row or a condition.
 
@@ -35,6 +51,7 @@ Nothing in the map separates the two rows: a real kashya, a repeat of one, or a 
 - **Rav Huna** (inherited): `p_huna_fetus` (ein in `recipient_not_born`, per own words, contested) vs `p_huna_palm_nby<=p_rav_field_nby` (yesh in `field_when_i_buy`, per Rav Nachman bar Yitzchak, contested). No condition, status or variant row separates the cases. Refs: Bava Batra 141b:3; Bava Batra 142a:1; Bava Batra 142a:2; Yevamot 93a:4; Yevamot 93a:7.
 - **R. Meir** (same_authority): `p_meir_keifel_rbc` (ein in `deposit_double_payment`, per Rami bar Chama, maskana) vs `p_meir_daikni` (yesh in `daikni_lien`, per the Gemara, maskana). Only `p_meir_keifel_rbc` is scoped ('here, because a theft, a found thief and a payment are not bound to come; dates are'); the other row is unqualified. Refs: Bava Metzia 33b:13; Bava Metzia 34a:1; Bava Batra 157a:6; Bava Batra 157b:1; Bava Batra 157b:4; Bava Batra 157b:7.
 - **R. Meir** (same_authority): `p_meir_keifel_rbc` (ein in `deposit_double_payment`, per Rami bar Chama, maskana) vs `p_meir_yakir` (yesh in `firstborn_yakir`, per the Gemara, maskana). Only `p_meir_keifel_rbc` is scoped ('here, because a theft, a found thief and a payment are not bound to come; dates are'); the other row is unqualified. Refs: Bava Metzia 33b:13; Bava Metzia 34a:1; Bava Batra 127b:10; Bava Batra 127b:11; Kiddushin 78b:13.
+- **Rema (R. Moshe Isserles) / Shulchan Arukh (R. Yosef Karo)** (link_structure): `p_rema_konam` (ein in `konam_hands`, per Taz (Turei Zahav, R. David HaLevi Segal), maskana) vs `p_sa_konam` (split in `konam_hands`, per Beit Yosef (R. Yosef Karo), maskana). Link `l_rema_sa_konam`. Opposes across different readers: the dispute may come from mixing readings. Refs: Shulchan Arukh, Yoreh De'ah 234:71; Turei Zahav on Shulchan Arukh, Yoreh De'ah 234:64; Beit Yosef, Yoreh De'ah 234:95:1.
 
 ### Known false positives (0)
 
@@ -77,6 +94,8 @@ Stances are not compared across principles. These are pointers for a reader.
 
 - R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh).
 - R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh).
+- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split).
+- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split).
 - Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
 - Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh).
 - Rav Nachman has positions in `bereira` (ein, not_this_principle, yesh), `davar_shelo_ba` (ein, split).

@@ -44,6 +44,39 @@
    ],
    "quote_he": "של גוי – פטור, ושל ישראל – חייב",
    "note": "Splitting the crop by owner fits yesh; the name-to-side mapping is ours."
+  },
+  {
+   "id": "p_rambam_gentile",
+   "authority": "rambam",
+   "case": "gentile_partner_field",
+   "stance": "split",
+   "conditions": "ein where tithes are Torah law (the Land of Israel); yesh where they are rabbinic (Syria)",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 1:20",
+    "Mishneh Torah, Heave Offerings 1:21"
+   ],
+   "quote_he": "בארץ ישראל שהמעשרות של תורה ובשל תורה אין בררה",
+   "note": "In the Land of Israel every stalk of the gentile's share is a mix of tevel and chullin; in Syria, where tithes are rabbinic, the gentile's share is exempt. Kesef Mishneh (1:20:2) reads it the same way."
+  },
+  {
+   "id": "p_sa_gentile",
+   "authority": "shulchan_arukh",
+   "case": "gentile_partner_field",
+   "stance": "split",
+   "conditions": "ein where tithes are Torah law (the Land of Israel); yesh where they are rabbinic (Syria); today, the Land of Israel counts as rabbinic",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:11"
+   ],
+   "quote_he": "בא\"י שהמעשרות של תורה ובשל תורה אין ברירה",
+   "note": "Copies the Rambam, then adds his own view that today, when tithes in the Land of Israel are rabbinic, the gentile's share there is exempt too."
   }
  ],
  "links": [
@@ -59,6 +92,59 @@
    "quote_he": "דמר סבר יש ברירה, ומר סבר אין ברירה",
    "evidence": "stam_attributes",
    "note": "That they split on bereira is the Gemara's; which side is whose is ours."
+  },
+  {
+   "id": "l_p_rambam_gentile_rules_like_p_rebbi_gentile",
+   "type": "rules_like",
+   "from": "p_rambam_gentile",
+   "to": "p_rebbi_gentile",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 1:20"
+   ],
+   "quote_he": "הרי טבל וחלין מערבין בכל קלח וקלח",
+   "evidence": "explicit",
+   "note": "For the Land of Israel the Rambam gives Rebbi's outcome in Rebbi's words. Kesef Mishneh: 'ופסק רבינו בארץ שהיא דאורייתא כמ\"ד אין ברירה'."
+  },
+  {
+   "id": "l_p_rambam_gentile_rules_like_p_rashbag_gentile",
+   "type": "rules_like",
+   "from": "p_rambam_gentile",
+   "to": "p_rashbag_gentile",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 1:21"
+   ],
+   "quote_he": "חלקו של עכו\"ם פטור מכלום",
+   "evidence": "explicit",
+   "note": "For Syria the Rambam gives Rabban Shimon ben Gamliel's outcome: the gentile's share is exempt."
+  },
+  {
+   "id": "l_p_sa_gentile_rules_like_p_rebbi_gentile",
+   "type": "rules_like",
+   "from": "p_sa_gentile",
+   "to": "p_rebbi_gentile",
+   "according_to": "gra",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:11",
+    "Be'ur HaGra on Shulchan Arukh, Yoreh De'ah 331:26"
+   ],
+   "quote_he": "וקי\"ל בא\"י כרבי דאין ברירה",
+   "evidence": "commentator",
+   "note": "The Gra names Rebbi as the view followed in the Land of Israel."
+  },
+  {
+   "id": "l_p_sa_gentile_rules_like_p_rashbag_gentile",
+   "type": "rules_like",
+   "from": "p_sa_gentile",
+   "to": "p_rashbag_gentile",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:11"
+   ],
+   "quote_he": "חלקו של עובד כוכבים פטור מכלום",
+   "evidence": "explicit",
+   "note": "In Syria, and in his own addition for the Land of Israel today, the Shulchan Arukh gives Rabban Shimon ben Gamliel's outcome."
   }
  ]
 }

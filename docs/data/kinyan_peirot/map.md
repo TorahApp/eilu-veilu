@@ -20,6 +20,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 23 
 - **Stance**: `yesh` (accepts קנין פירות כקנין הגוף דמי), `ein` (rejects it), `split` (accepts it in some domain only; see the conditions), `safek` (the authority is unsure in this case), `not_this_principle` (as the Gemara ends up explaining it, the ruling neither rests on nor proves a stance on קנין פירות כקנין הגוף דמי). *(possible)* marks a row the text only raises as a "perhaps".
 - **According to**: whose reading this is. The same Tanna can appear several times, once per reading. Rival readings are separate rows and never merged.
 - **Status**: `maskana` is where the sugya ends; `hava_amina` is an interim proposal; `rejected` is refuted; `reversed` is the text as written before an *ipuch* (name swap); `deflected` is an inference the Gemara pushes off; `contested` means rival readings stand side by side, or other sugyot disagree; `teiku` is left unresolved. A status *within* a branch holds only inside that line of argument.
+- **Features**: where the principle has a `feature_schema`, a case lists the features the Gemara gives it (as `key: value`), and a condition may be written against them; `tools/find_tensions.py` uses them to tell which rows can meet.
 - **Evidence**: `explicit` (the authority's own words), `amora_attributes` (a named Amora reads him so), `stam_attributes` (the anonymous Gemara reads him so), `commentator`, `llm_inferred` (our own reading; see the list at the end).
 
 ## Positions by authority
@@ -168,7 +169,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 23 
 
 ## Links between positions and sugyot
 
-`contradicts` is within one authority and carries a resolution, marked as the Gemara's or as ours. `opposes` is a plain dispute on one case. `defeats_inference`: the first row blocks the inference that produced the second. `reverses_attribution`: the first row is the swapped reading of the second. `alternative_reading`: another reading of the same authority in the same case. `depends_on`: a commitment to a claim about another principle.
+`contradicts` is within one authority and carries a resolution, marked as the Gemara's or as ours. `opposes` is a plain dispute on one case. `defeats_inference`: the first row blocks the inference that produced the second. `reverses_attribution`: the first row is the swapped reading of the second. `alternative_reading`: another reading of the same authority in the same case. `depends_on`: a commitment to a claim about another principle. `rules_like`: a code (Rambam, Shulchan Arukh) rules like the second row, by its own words or by a named commentator.
 
 ### opposes
 

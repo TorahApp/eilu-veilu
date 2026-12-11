@@ -185,6 +185,36 @@
    ],
    "quote_he": "המזכה לעובר קנה",
    "note": "Said before ten, to Rav Chana of Baghdad. The Gemara rules against him in the same segment. Reading it as yes is ours: he may count a fetus as an existing recipient (compare Rav Sheshet, 142a:3). Either way it sits beside his ruling like R. Yochanan HaSandlar on the wife's surplus (Nedarim 85b:1)."
+  },
+  {
+   "id": "p_rambam_unborn",
+   "authority": "rambam",
+   "case": "recipient_not_born",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 22:10",
+    "Mishneh Torah, Sales 22:11",
+    "Mishneh Torah, Ownerless Property and Gifts 8:5"
+   ],
+   "quote_he": "כך אין אדם מקנה למי שלא בא לעולם. ואפלו עבר הרי הוא כמי שלא בא לעולם",
+   "note": "One cannot transfer to someone not yet in existence, and a fetus counts as not yet in existence; a gift to one's own fetus is the exception, because a man's mind is close to his son (Sales 22:10; for a dying man, Gifts 8:5). Sons a wife has not yet conceived get nothing (22:11), as at Bava Batra 142b:8. He does not mention 'when she gives birth'."
+  },
+  {
+   "id": "p_sa_unborn",
+   "authority": "shulchan_arukh",
+   "case": "recipient_not_born",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 210:1"
+   ],
+   "quote_he": "אין אדם מקנה למי שלא בא לעולם לפיכך המזכה לעובר של אחר לא קנה ואפילו אמר לכשיולד יזכה",
+   "note": "Adds what the Rambam leaves out: even 'when it is born' does not work, against Rav Nachman. A gift to his own fetus works if his wife is already pregnant. The Rema's gloss (a dissenting view following the Rosh, and a view limiting the own-son rule to a dying man) is not part of this row."
   }
  ],
  "links": [
@@ -223,6 +253,35 @@
    "quote_he": "והלכתא: המזכה לעובר לא קנה",
    "evidence": "llm_inferred",
    "note": "The Gemara sets Shmuel's ruling after R. Yochanan's and rules like R. Yochanan."
+  },
+  {
+   "id": "l_p_rambam_unborn_rules_like_p_yochanan_fetus",
+   "type": "rules_like",
+   "from": "p_rambam_unborn",
+   "to": "p_yochanan_fetus",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Sales 22:10",
+    "Maggid Mishneh on Mishneh Torah, Sales 22:10:1",
+    "Maggid Mishneh on Mishneh Torah, Sales 22:10:2"
+   ],
+   "quote_he": "פסק כר\"י דאמר הכין",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh: the rule that a fetus does not acquire is the Gemara's 'והלכתא' at Bava Batra 142b, and the own-son exception is R. Yochanan's."
+  },
+  {
+   "id": "l_p_sa_unborn_rules_like_p_yochanan_fetus",
+   "type": "rules_like",
+   "from": "p_sa_unborn",
+   "to": "p_yochanan_fetus",
+   "according_to": "gra",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 210:1",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 210:2"
+   ],
+   "quote_he": "כר' יוחנן שם",
+   "evidence": "commentator",
+   "note": "The Gra on 'even if he said when it is born': like R. Yochanan, whom he reads as agreeing with Rav Huna, and not like Rav Nachman."
   }
  ]
 }
