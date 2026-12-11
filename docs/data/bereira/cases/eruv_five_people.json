@@ -2,6 +2,11 @@
  "case": {
   "id": "eruv_five_people",
   "summary": "'I set an eruv for whichever of you five I choose': valid only if the choice is made before dark.",
+  "features": {
+   "hangs_on": "own_choice",
+   "law_level": "rabbinic"
+  },
+  "features_note": "'Whichever of you I choose'; אפילו בדרבנן (Eruvin 37b:9).",
   "refs": [
    "Eruvin 37b:9"
   ]
@@ -12,7 +17,15 @@
    "authority": "tanna_five_people",
    "case": "eruv_five_people",
    "stance": "ein",
-   "conditions": "even in rabbinic law",
+   "conditions": {
+    "when": {
+     "law_level": [
+      "torah",
+      "rabbinic"
+     ]
+    },
+    "text": "even in rabbinic law"
+   },
    "conditions_evidence": "amora_attributes",
    "according_to": "rava",
    "status": "maskana",

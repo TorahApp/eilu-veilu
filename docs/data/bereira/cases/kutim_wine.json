@@ -2,6 +2,12 @@
  "case": {
   "id": "kutim_wine",
   "summary": "Buying untithed wine from Kutim on Friday at dusk: name now the portions 'that I will separate' later and drink at once.",
+  "features": {
+   "hangs_on": "own_choice",
+   "law_level": "torah",
+   "stipulation": "explicit"
+  },
+  "features_note": "תולה בדעת עצמו (Gittin 25a:14-15). Torah law: Eruvin 37b:13 sets R. Shimon's ruling here against his eruv ruling as Torah against rabbinic. He states the condition in advance, which Tosafot (Bava Kamma 69b:6:1) call מתנה בפירוש.",
   "refs": [
    "Eruvin 36b:13",
    "Eruvin 37a:1",
@@ -84,7 +90,14 @@
    "authority": "r_yehuda",
    "case": "kutim_wine",
    "stance": "ein",
-   "conditions": "only where the outcome depends on his own later choice",
+   "conditions": {
+    "when": {
+     "hangs_on": [
+      "own_choice"
+     ]
+    },
+    "text": "only where the outcome depends on his own later choice"
+   },
    "conditions_evidence": "amora_attributes",
    "according_to": "rav_mesharshya",
    "status": "contested",
@@ -160,7 +173,14 @@
    "authority": "r_yochanan",
    "case": "kutim_wine",
    "stance": "yesh",
-   "conditions": "where one stipulates explicitly",
+   "conditions": {
+    "when": {
+     "stipulation": [
+      "explicit"
+     ]
+    },
+    "text": "where one stipulates explicitly"
+   },
    "conditions_evidence": "commentator",
    "according_to": "tosafot",
    "status": "maskana",

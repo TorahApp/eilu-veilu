@@ -1,4 +1,4 @@
-# Map schema (v0.5)
+# Map schema (v0.6)
 
 ## Files
 
@@ -6,7 +6,7 @@
 |------|---------------|
 | `docs/data/authorities.json` | Every authority, shared by all principles: `{id: {name, he, era, sage}}`. Ids are global. |
 | `docs/data/principles.json` | The principles, for the viewer's picker: `[{id, he, en}]`. |
-| `docs/data/<principle>/principle.json` | `id`, `he`, `en`, `stances`; `cases`, the ordered list of case ids (the viewer's column order); `open_questions`, `excluded_hits`, `external_propositions`; and `links` whose `from` is an external proposition, if any. |
+| `docs/data/<principle>/principle.json` | `id`, `he`, `en`, `stances`; optionally `feature_schema` (below); `cases`, the ordered list of case ids (the viewer's column order); `open_questions`, `excluded_hits`, `external_propositions`; and `links` whose `from` is an external proposition, if any. |
 | `docs/data/<principle>/cases/<case_id>.json` | `{case, positions, links}`: the case, its positions, and the links whose `from` is this case or one of its positions. |
 
 Files are JSON with `indent=1`, so a diff shows one field per line.
@@ -20,7 +20,10 @@ below; the checker and `tools/render_md.py` work on that.
 - the shape: required fields and allowed values;
 - that ids are unique and every reference points at a real row;
 - that every ref exists and each quote occurs in its refs;
-- that each evidence tier fits whose reading it is.
+- that each evidence tier fits whose reading it is;
+- that case features and structured conditions use the principle's
+  `feature_schema`, and that a structured condition does not exclude its own
+  case.
 
 It does not check meaning: whether a quote supports a claim, whether a link
 points the right way, or whether the map is complete. That is left to review.
@@ -31,7 +34,7 @@ points the right way, or whether the map is complete. That is left to review.
 |-----|---------------|
 | `principle` | `{id, he, en, stances}`. `stances` lists the positions one can hold on it: `yesh`, `ein`, `split` (yes in one domain, no in another), `safek` (the authority is unsure in this case). |
 | `authorities` | `{id, name, he, era, sage}`. `era` is `Tanna`, `Amora`, `Rishon` or `Acharon`. `sage` is optional: the slug in `docs/data/sages.json` (built by `tools/build_sages.py`). Stored in `authorities.json`; a principle's map has the ones it uses. A sage of the transitional generation takes the era of the registry's generation: `tanna-6` is `Tanna`, so R. Chiya and R. Hoshaya are Tannaim here, though some scholars count R. Hoshaya as an Amora. |
-| `cases` | `{id, summary, refs}`. A case is the concrete situation a sugya rules on. |
+| `cases` | `{id, summary, refs, features, features_note}`. A case is the concrete situation a sugya rules on. `features` and `features_note` are optional; see Features below. |
 | `positions` | See below. |
 | `links` | See below. |
 | `external_propositions` | Optional. `{id, principle, claim, authority, refs, quote_he}`: a statement about another principle that a position here depends on. A stub, not a map of that principle; `principle` is that principle's future slug and need not be in `principles.json` yet. |
@@ -51,7 +54,7 @@ An authority's stance on the principle in one case, as some reader reports it.
 |-------|---------|
 | `id`, `authority`, `case` | Unique id; whose position; the case it is about. |
 | `stance` | One of `principle.stances`, or `not_this_principle`: the ruling, as the Gemara ends up explaining it, neither rests on nor proves a stance on this principle. It does not mean the authority rejects it. |
-| `conditions` | Optional: the stance holds only in some domain. Needs `conditions_evidence` (a tier). |
+| `conditions` | Optional: the stance holds only in some domain. Needs `conditions_evidence` (a tier). A plain string, or a structured condition written against the principle's features (below). |
 | `according_to` | Who reports it: `self` (the authority's own words), `stam` (the anonymous Gemara), or an authority id (an Amora's reading, a commentator). |
 | `status` | Where it ends up: `maskana`, `hava_amina`, `rejected`, `reversed`, `deflected`, `contested`, `teiku` (the text leaves it unresolved; compare the `safek` stance). |
 | `certainty` | Optional. `possible` when the text only raises it (דילמא, "perhaps"); default `asserted`. |
@@ -61,6 +64,58 @@ An authority's stance on the principle in one case, as some reader reports it.
 
 Rival readings of one authority are separate rows, never merged. They may share
 `according_to` when one reader offers both (link them with `alternative_reading`).
+
+## Features
+
+New in v0.6, and optional throughout: a principle without `feature_schema`
+still validates, and its conditions stay plain strings.
+
+`principle.feature_schema` names the features along which the Gemara
+distinguishes the principle's cases, each with its allowed values:
+
+```json
+"feature_schema": {
+ "hangs_on": ["own_choice", "others"],
+ "law_level": ["torah", "rabbinic"],
+ "stipulation": ["explicit", "none"]
+}
+```
+
+A case may set any of them, one value each, plus `features_note` saying where
+each value comes from. Leave a feature out when the text doesn't settle it; a
+missing feature never separates two rows.
+
+```json
+"features": {"hangs_on": "own_choice", "law_level": "torah", "stipulation": "explicit"},
+"features_note": "He decides later which portion is terumah (Gittin 25a:14-15); tevel is Torah law (Eruvin 37b:13)."
+```
+
+A position's `conditions` may then be structured. On a `yesh`, `ein`, `safek`
+or `not_this_principle` row, `when` lists the values for which the stance
+holds; `text` is the same condition in prose:
+
+```json
+"conditions": {"when": {"law_level": ["torah"]}, "text": "in Torah law"}
+```
+
+On a `split` row, `yesh` and `ein` say where each side holds. The two must
+exclude each other on at least one feature they share:
+
+```json
+"conditions": {"yesh": {"law_level": ["rabbinic"]}, "ein": {"law_level": ["torah"]},
+               "text": "accepts it in rabbinic law, not in Torah law"}
+```
+
+A clause with several features holds only where all of them match. The checker
+rejects a structured condition that excludes its own case: a `when` the row's
+case falls outside, or a split whose case fits neither side.
+
+`tools/find_tensions.py` treats a tension as explained when one row's `when`
+excludes the other row's case, or when the two rows' `when` clauses allow no
+common value of some feature. A split reading answers a tension only if the
+two rows' cases fall on the sides their stances claim. Two structured
+conditions are never compared as text: if their features don't separate the
+rows, the tension stays unanswered.
 
 ## Evidence tiers
 

@@ -2,6 +2,11 @@
  "case": {
   "id": "eruv_all_shabbatot",
   "summary": "An eruv set for every Shabbat of the year, to use if he wishes: what if he decides only after dark?",
+  "features": {
+   "hangs_on": "own_choice",
+   "law_level": "rabbinic"
+  },
+  "features_note": "'If I wish, I go' (Eruvin 37b:11); the rabbinic side of the split at 37b:13.",
   "refs": [
    "Eruvin 37b:11"
   ]
@@ -104,7 +109,19 @@
    "authority": "r_shimon",
    "case": "eruv_all_shabbatot",
    "stance": "split",
-   "conditions": "rejects bereira in Torah law, accepts it in rabbinic law",
+   "conditions": {
+    "yesh": {
+     "law_level": [
+      "rabbinic"
+     ]
+    },
+    "ein": {
+     "law_level": [
+      "torah"
+     ]
+    },
+    "text": "rejects bereira in Torah law, accepts it in rabbinic law"
+   },
    "conditions_evidence": "stam_attributes",
    "according_to": "stam",
    "status": "rejected",

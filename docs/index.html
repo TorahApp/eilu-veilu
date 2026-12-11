@@ -492,7 +492,7 @@ function positionDetail(p) {
     <div class="muted">${esc(generationLabel(a))}${sage?.places?.length ? " · " + esc(sage.places.join(", ")) : ""}${a.sage ? ` · <a href="https://www.sefaria.org/topics/${encodeURIComponent(a.sage)}" target="_blank" rel="noopener">Sefaria</a>` : ""}</div>
     <div class="quote he">${esc(p.quote_he)}</div>
     <dl>
-      <dt>Stance</dt><dd><span class="pill stance" style="--c:${stanceInfo(p.stance)[0]}">${esc(stanceInfo(p.stance)[1])}</span>${p.conditions ? ` <span class="muted">${esc(p.conditions)}</span>` : ""}</dd>
+      <dt>Stance</dt><dd><span class="pill stance" style="--c:${stanceInfo(p.stance)[0]}">${esc(stanceInfo(p.stance)[1])}</span>${p.conditions ? ` <span class="muted">${esc(p.conditions.text ?? p.conditions)}</span>` : ""}</dd>
       <dt>Case</dt><dd><button class="linkbtn" data-go="case:${esc(c.id)}">${esc(c.summary)}</button></dd>
       <dt>Reading of</dt><dd>${esc(authorityName(p.according_to))}</dd>
       <dt>Status</dt><dd>${esc(STATUS[p.status])}${p.branch ? ` <span class="muted">within: ${esc(p.branch)}</span>` : ""}</dd>
@@ -509,7 +509,9 @@ function positionItem(p, show) {
 function caseDetail(c) {
   const ps = M.positions.filter(p => p.case === c.id);
   const ls = M.links.filter(l => l.from === c.id || l.to === c.id);
+  const feats = Object.entries(c.features || {}).map(([k, v]) => `${k}: ${v}`).join(", ");
   return `<h2>${esc(caseLabel(c))}</h2><p>${esc(c.summary)}</p><div>${refLinks(c.refs)}</div>
+    ${feats ? `<p class="muted">Features: ${esc(feats)}${c.features_note ? `. ${esc(c.features_note)}` : ""}</p>` : ""}
     <h3>Positions</h3><ul>${ps.map(p => positionItem(p, q => byId[q.authority].name)).join("")}</ul>
     ${ls.length ? `<h3>Links</h3><ul>${ls.map(l => linkLine(l, l.from === c.id)).join("")}</ul>` : ""}`;
 }

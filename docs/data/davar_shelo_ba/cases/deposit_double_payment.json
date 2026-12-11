@@ -2,6 +2,13 @@
  "case": {
   "id": "deposit_double_payment",
   "summary": "A bailee pays for a stolen animal rather than swear; when the thief is found, the double payment goes to the bailee. How does the owner transfer a payment that does not exist yet?",
+  "features": {
+   "act": "kinyan",
+   "object": "not_in_world",
+   "recipient": "in_world",
+   "likelihood": "contingent"
+  },
+  "features_note": "A double payment not yet owed; מי יימר דמגנבא (Bava Metzia 34a:1).",
   "refs": [
    "Bava Metzia 33b:9",
    "Bava Metzia 33b:13",
@@ -29,7 +36,14 @@
    "authority": "r_meir",
    "case": "deposit_double_payment",
    "stance": "ein",
-   "conditions": "here, because a theft, a found thief and a payment are not bound to come; dates are",
+   "conditions": {
+    "when": {
+     "likelihood": [
+      "contingent"
+     ]
+    },
+    "text": "here, because a theft, a found thief and a payment are not bound to come; dates are"
+   },
    "conditions_evidence": "amora_attributes",
    "according_to": "rami_bar_chama",
    "status": "maskana",

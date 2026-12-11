@@ -16,8 +16,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from mapdata import (AUTHORITIES, authority_rows, DATA, PRINCIPLES, case_files, case_path, load_principle, principle_dirs,
-                     read_json, used_authority_ids)
+from mapdata import (AUTHORITIES, authority_rows, DATA, PRINCIPLES, case_files, case_path, clauses, excluded_by,
+                     load_principle, principle_dirs, read_json, used_authority_ids)
 from text import TRACTATES, segment_hebrew
 
 STATUSES = {"maskana", "hava_amina", "rejected", "reversed", "deflected", "contested", "teiku"}
@@ -103,6 +103,74 @@ def raised_by_errors(label, l, eras):
     return attribution_errors(label, l | {"raised_by": l.get("raised_by", "stam")}, eras, field="raised_by")
 
 
+def is_text(x):
+    return isinstance(x, str) and x.strip() != ""
+
+
+def check_feature_schema(schema):
+    """`feature_schema` maps each feature name to its allowed values: non-empty, unique strings."""
+    if not isinstance(schema, dict):
+        return ["principle: feature_schema must map feature names to lists of values"]
+    return [f"principle: feature {k} needs a list of unique, non-empty string values" for k, v in schema.items()
+            if not is_text(k) or not isinstance(v, list) or not v or not all(map(is_text, v)) or len(set(v)) != len(v)]
+
+
+def feature_errors(label, features, schema):
+    """Unknown feature names or values. A case need not set every feature."""
+    if not isinstance(features, dict):
+        return [f"{label}: features must map feature names to values"]
+    return [f"{label}: unknown feature {k}" if k not in schema else f"{label}: bad value {v!r} for feature {k}"
+            for k, v in features.items() if k not in schema or v not in schema[k]]
+
+
+def check_case(c, schema):
+    label = f"case {c['id']}"
+    errors = check_source(label, c["refs"], require_quote=False)
+    if "features" in c:
+        errors += feature_errors(label, c["features"], schema)
+    return errors + ([] if is_text(c.get("features_note", "x")) else [f"{label}: empty features_note"])
+
+
+def clause_errors(label, name, clause, schema):
+    """A clause maps features to the values it allows: {feature: [values]}."""
+    if not isinstance(clause, dict) or not clause:
+        return [f"{label}: conditions.{name} must map features to lists of values"]
+    lists = [f"{label}: conditions.{name}.{k} must be a non-empty list" for k, v in clause.items()
+             if not isinstance(v, list) or not v]
+    return lists or [e for k, vs in clause.items() for v in vs
+                     for e in feature_errors(f"{label}: conditions.{name}", {k: v}, schema)]
+
+
+def structured_condition_errors(label, p, schema, features):
+    """{when, text}, or {yesh, ein, text} on a split stance; every feature in the schema; consistent with its case."""
+    c = p["conditions"]
+    expected = {"yesh", "ein"} if p["stance"] == "split" else {"when"}
+    if not is_text(c.get("text")) or set(c) - {"text"} != expected:
+        return [f"{label}: structured conditions on a {p['stance']} stance need text and exactly {sorted(expected)}"]
+    errors = [e for k in sorted(expected) for e in clause_errors(label, k, c[k], schema)]
+    if errors:
+        return errors
+    if p["stance"] == "split":
+        yesh, ein = c["yesh"], c["ein"]
+        if not any(set(yesh[k]).isdisjoint(ein[k]) for k in yesh.keys() & ein.keys()):
+            errors.append(f"{label}: conditions.yesh and conditions.ein must exclude each other on some feature")
+        if excluded_by(yesh, features) and excluded_by(ein, features):
+            errors.append(f"{label}: its own case fits neither conditions.yesh nor conditions.ein")
+    elif excluded_by(c["when"], features):
+        errors.append(f"{label}: conditions.when excludes its own case on {excluded_by(c['when'], features)}")
+    return errors
+
+
+def condition_errors(label, p, schema, features):
+    """A plain string, or a structured condition written against the principle's feature_schema."""
+    c = p["conditions"]
+    if isinstance(c, str):
+        return [] if is_text(c) else [f"{label}: empty conditions"]
+    if not isinstance(c, dict):
+        return [f"{label}: conditions must be a string or an object"]
+    return structured_condition_errors(label, p, schema, features)
+
+
 def check_position(p, m, eras, cases):
     label = f"position {p['id']}"
     stances = set(m["principle"]["stances"]) | {"not_this_principle"}
@@ -115,8 +183,10 @@ def check_position(p, m, eras, cases):
         (p.get("certainty", "asserted") in CERTAINTIES, f"bad certainty {p.get('certainty')}"),
         (p.get("branch", "x") != "", "empty branch"),
     ]
-    return (check_source(label, p["refs"], p["quote_he"]) + attribution_errors(label, p, eras)
-            + [f"{label}: {msg}" for ok, msg in checks if not ok])
+    errors = check_source(label, p["refs"], p["quote_he"]) + attribution_errors(label, p, eras)
+    if "conditions" in p and p["case"] in cases:
+        errors += condition_errors(label, p, m["principle"].get("feature_schema", {}), cases[p["case"]])
+    return errors + [f"{label}: {msg}" for ok, msg in checks if not ok]
 
 
 def check_resolution(label, res, eras):
@@ -260,12 +330,16 @@ def check_map(m):
     if errors:
         return errors
     eras = {a["id"]: a["era"] for a in m["authorities"]}
-    cases = {c["id"] for c in m["cases"]}
+    schema = m["principle"].get("feature_schema", {})
+    errors = check_feature_schema(schema)
+    if errors:
+        return errors
+    cases = {c["id"]: c.get("features", {}) for c in m["cases"]}
     externals = {x["id"]: x for x in m.get("external_propositions", [])}
-    nodes = {"positions": {p["id"]: p for p in m["positions"]}, "cases": dict.fromkeys(cases), "external": externals}
+    nodes = {"positions": {p["id"]: p for p in m["positions"]}, "cases": cases, "external": externals}
     return (
         check_ids(m) + check_unused(m) + check_authorities(m)
-        + [e for c in m["cases"] for e in check_source(f"case {c['id']}", c["refs"], require_quote=False)]
+        + [e for c in m["cases"] for e in check_case(c, schema)]
         + [e for p in m["positions"] for e in check_position(p, m, eras, cases)]
         + [e for l in m["links"] for e in check_link(l, nodes, eras)]
         + [e for x in externals.values() for e in check_external(x, eras)]

@@ -23,7 +23,8 @@ Rules (all on the reassembled map from mapdata.load_principle):
 
 Each tension gets a kind: `unanswered` (nothing in the map separates the rows),
 `explained` (the reader's own row for the other case, a premise that reading
-replaces, differing conditions, or a split variant row), `answered` (one side is
+replaces, a structured condition whose features exclude the other row's case,
+differing plain-text conditions, or a split variant row), `answered` (one side is
 rejected, reversed, hava_amina or deflected, or blocked by a defeats_inference
 from the same reading or a settled one), or `false_positive` (listed in
 KNOWN_FALSE_POSITIVES after a reviewer checked the text).
@@ -42,7 +43,7 @@ import sys
 from itertools import combinations
 from pathlib import Path
 
-from mapdata import AUTHORITIES, DATA, load_principle, principle_dirs, read_json
+from mapdata import AUTHORITIES, DATA, clauses, condition_text, excluded_by, load_principle, principle_dirs, read_json, satisfies
 from render_md import reader
 
 REPO = DATA.parent.parent
@@ -58,16 +59,11 @@ KINDS = ("unanswered", "false_positive", "explained", "answered")
 REPORT = "tensions.md"
 
 # Candidates a reviewer checked against the text and found to be false positives,
-# keyed by (principle, pair of position ids). `field` names what the map would
-# need for the engine to see it without this list.
-KNOWN_FALSE_POSITIVES = {
-    ("bereira", frozenset({"p_yehuda_kutim_mesharshya", "p_yehuda_gleanings"})): {
-        "reason": "Rav Mesharshya limits R. Yehuda's rejection to a case that hangs on his own later choice "
-                  "(תולה בדעת עצמו, Gittin 25a:14-15). What the poor will glean hangs on others (תולה בדעת אחרים, "
-                  "Bava Kamma 69a:14), where Rav Mesharshya has R. Yehuda accept bereira, so the two rows agree",
-        "field": "a case feature such as `trigger: own_choice | others | event`, with conditions written against it",
-    },
-}
+# keyed by (principle, frozenset of the two position ids) -> {"reason", "field"}.
+# `field` names what the map would need for the engine to see it without this
+# list. Empty since the `hangs_on` case feature resolves the one entry it had
+# (Rav Mesharshya's R. Yehuda on Kutim wine vs the poor's gleanings).
+KNOWN_FALSE_POSITIVES = {}
 
 
 # --- rows ---------------------------------------------------------------
@@ -117,7 +113,8 @@ def context(m):
     """The map, with `contradicts` set aside as the answer key."""
     ctx = {"m": m, "pos": {p["id"]: p for p in m["positions"]},
            "links": [l for l in m["links"] if l["type"] != "contradicts"],
-           "names": {a["id"]: a["name"] for a in m["authorities"]}}
+           "names": {a["id"]: a["name"] for a in m["authorities"]},
+           "features": {c["id"]: c.get("features", {}) for c in m.get("cases", [])}}
     pairs = block_pairs(ctx)
     ctx["blocked"], ctx["standoff"] = blockers(ctx, pairs), standoffs(ctx, pairs)
     ctx["rows"] = m["positions"] + inherited_rows(ctx)
@@ -202,12 +199,23 @@ def premise_shadow(ctx, a, b):
     return None
 
 
+def case_features(ctx, row):
+    return ctx["features"].get(row["case"], {})
+
+
+def split_fits(ctx, v, row, other):
+    """Do the split's structured clauses (if any) put row and other on the sides their stances claim?
+    A case that lacks a feature the side names does not fit: missing features never separate rows."""
+    sides = clauses(v)
+    return all(satisfies(sides.get(r["stance"], {}), case_features(ctx, r)) for r in (row, other))
+
+
 def scoped_variant(ctx, row, other):
     """A live split reading of row (alternative_reading) with a condition, in other's reading."""
     ids = {l["to"] if l["from"] == row["id"] else l["from"] for l in position_links(ctx, {"alternative_reading"})
            if row["id"] in (l["from"], l["to"])}
     return next((v for v in (ctx["pos"][i] for i in sorted(ids)) if live(v) and v["stance"] == "split"
-                 and v.get("conditions") and not frame_gap(v, other)), None)
+                 and v.get("conditions") and not frame_gap(v, other) and split_fits(ctx, v, row, other)), None)
 
 
 def by_shadow(ctx, p, q):
@@ -235,9 +243,30 @@ def by_block(ctx, p, q):
     return None
 
 
+def feature_gap(ctx, r, other):
+    """(feature, allowed values) where r's structured condition excludes other: other's case has a value outside it,
+    or other's own condition allows none of the same values."""
+    when, theirs = clauses(r).get("when", {}), clauses(other).get("when", {})
+    k = excluded_by(when, case_features(ctx, other))
+    k = k or next((k for k in sorted(when.keys() & theirs.keys()) if set(when[k]).isdisjoint(theirs[k])), None)
+    return k and (k, when[k])
+
+
+def by_features(ctx, p, q):
+    for r, other in ((p, q), (q, p)):
+        gap = feature_gap(ctx, r, other)
+        if gap:
+            k, allowed = gap
+            theirs = case_features(ctx, other).get(k) or "/".join(clauses(other)["when"][k])
+            return ("explained", f"by case feature `{k}`: `{r['id']}` holds only where it is {'/'.join(allowed)}, "
+                                 f"and `{other['case']}` is {theirs}", [])
+    return None
+
+
 def by_conditions(ctx, p, q):
-    conds = [r.get("conditions") for r in (p, q)]
-    if all(conds) and conds[0] != conds[1]:
+    """Differing condition texts, unless both rows are structured: by_features alone compares those."""
+    conds = [condition_text(r) for r in (p, q)]
+    if all(conds) and conds[0] != conds[1] and not (clauses(p) and clauses(q)):
         return "explained", f"by condition: '{conds[0]}' vs '{conds[1]}' (not checked for overlap)", []
     return None
 
@@ -246,19 +275,19 @@ def by_variant(ctx, p, q):
     for r, other in ((p, q), (q, p)):
         v = scoped_variant(ctx, r, other)
         if v:
-            return "explained", f"by the split reading {stance_text(ctx, v)}: '{v['conditions']}'", [v]
+            return "explained", f"by the split reading {stance_text(ctx, v)}: '{condition_text(v)}'", [v]
     return None
 
 
 def one_sided(p, q):
-    notes = [f"only `{r['id']}` is scoped ('{r['conditions']}'); the other row is unqualified" for r in (p, q) if r.get("conditions")]
+    notes = [f"only `{r['id']}` is scoped ('{condition_text(r)}'); the other row is unqualified" for r in (p, q) if r.get("conditions")]
     notes += [f"`{r['id']}` is only raised as possible" for r in (p, q) if r.get("certainty") == "possible"]
     return "; ".join(notes) or "no condition, status or variant row separates the cases"
 
 
 def explain(ctx, p, q):
     """(kind, reason, rows cited) for an opposed pair of one authority; the first answer wins."""
-    for check in (by_shadow, by_status, by_block, by_conditions, by_variant):
+    for check in (by_shadow, by_status, by_block, by_features, by_conditions, by_variant):
         found = check(ctx, p, q)
         if found:
             return found
@@ -533,7 +562,7 @@ INTRO = """These are machine-generated candidates, not findings. `tools/find_ten
 - Each row is shown as `id` (stance in `case`, per whose reading, status). An id with `<=` is derived: the first row's authority, committed to the second row's stance because that authority follows it.
 - **Unanswered**: nothing in the map separates the rows.
 - **Known false positive**: a reviewer checked the candidate against the text and found no contradiction.
-- **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a split reading limits one side, or both rows carry different conditions (the engine only sees that the condition texts differ; it does not check that they exclude each other).
+- **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a split reading limits one side, a row's condition is written against a case feature (such as `law_level` or `hangs_on`) and the other row's case falls outside it, or both rows carry different plain-text conditions (there the engine only sees that the texts differ; it does not check that they exclude each other).
 - **Answered**: one side is rejected, reversed, hava_amina or deflected, or is blocked by a defeats_inference from the same reading, the anonymous Gemara, or a settled conclusion.
 - Rules: `same_authority` (one authority, two cases), `inherited` (through a follower), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
 - The `contradicts` links are the known contradictions: the Gemara's own, and those a commentator such as Tosafot raises (`raised_by`). The engine never reads them; they are the answer key for the recall tables, one per raiser."""

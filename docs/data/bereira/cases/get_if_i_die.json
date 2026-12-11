@@ -2,6 +2,10 @@
  "case": {
   "id": "get_if_i_die",
   "summary": "A get given 'if I die': in the meantime she is a married woman, and once he dies it is a get.",
+  "features": {
+   "hangs_on": "others"
+  },
+  "features_note": "תולה בדעת אחרים (Gittin 25b:2).",
   "refs": [
    "Gittin 25b:2",
    "Gittin 25b:3",
@@ -15,7 +19,14 @@
    "authority": "r_yehuda",
    "case": "get_if_i_die",
    "stance": "yesh",
-   "conditions": "only where the outcome hangs on someone else or an outside event",
+   "conditions": {
+    "when": {
+     "hangs_on": [
+      "others"
+     ]
+    },
+    "text": "only where the outcome hangs on someone else or an outside event"
+   },
    "conditions_evidence": "amora_attributes",
    "according_to": "rav_mesharshya",
    "status": "contested",
