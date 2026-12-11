@@ -1,0 +1,64 @@
+# Tensions in קנין פירות כקנין הגוף דמי (`kinyan_peirot`)
+
+These are machine-generated candidates, not findings. `tools/find_tensions.py` looks for places where one authority seems to hold opposite views in two cases (accepting the principle, `yesh`, in one and rejecting it, `ein`, in the other), the way the Gemara asks a kashya, and for inferences that lean on a weak premise. It sees only what the map records: stances, who reports them, branches, statuses, conditions and links. It does not read the Gemara, so every candidate needs a reader to check it against the sugya. The file is regenerated from the JSON; do not edit it by hand.
+
+## How to read this page
+
+- Each row is shown as `id` (stance in `case`, per whose reading, status). An id with `<=` is derived: the first row's authority, committed to the second row's stance because that authority follows it.
+- **Unanswered**: nothing in the map separates the rows.
+- **Known false positive**: a reviewer checked the candidate against the text and found no contradiction.
+- **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a split reading limits one side, or both rows carry different conditions (the engine only sees that the condition texts differ; it does not check that they exclude each other).
+- **Answered**: one side is rejected, reversed, hava_amina or deflected, or is blocked by a defeats_inference from the same reading, the anonymous Gemara, or a settled conclusion.
+- Rules: `same_authority` (one authority, two cases), `inherited` (through a follower), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
+- The `contradicts` links are the known contradictions: the Gemara's own, and those a commentator such as Tosafot raises (`raised_by`). The engine never reads them; they are the answer key for the recall tables, one per raiser.
+
+## Recall on Tosafot's contradictions
+
+The engine ignores the `contradicts` links and rediscovers 1 of 1 (100%) of the contradictions Tosafot raises.
+
+| Known contradiction | Rows | Outcome | Found | How the engine reads it |
+|---|---|---|---|---|
+| `l_tos_yehuda_father_vs_slave` | `p_yehuda_father_field_rnby` / `p_yehuda_slave` | answered | yes | unanswered: no condition, status or variant row separates the cases |
+
+## New candidates
+
+0 pairs that no `contradicts` link records: 0 unanswered, 0 known false positives, 0 explained, 0 answered.
+
+### Unanswered (0)
+
+Nothing in the map separates the two rows: a real kashya, a repeat of one, or a sign that the map is missing a row or a condition.
+
+None.
+
+### Known false positives (0)
+
+A reviewer checked these against the text. Each gives the reason, and the field the map would need for the engine to see it.
+
+None.
+
+### Explained (0)
+
+Something in the map appears to separate the two rows.
+
+None.
+
+### Answered (0)
+
+One side is dropped in the map, or blocked by a defeats_inference that binds the other side.
+
+None.
+
+## Across principles
+
+Stances are not compared across principles. These are pointers for a reader.
+
+- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh).
+- R. Yehuda (bar Ilai) has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (ein, yesh).
+- R. Yose has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (safek).
+- R. Shimon has positions in `bereira` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, yesh).
+- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh).
+- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh).
+- Rav Yehuda has positions in `bereira` (ein), `kinyan_peirot` (ein).
+- Rebbi has positions in `bereira` (ein, not_this_principle), `davar_shelo_ba` (yesh), `kinyan_peirot` (ein).
+- Rabban Shimon ben Gamliel has positions in `bereira` (not_this_principle, yesh), `kinyan_peirot` (yesh).
+- Rava has positions in `bereira` (safek), `kinyan_peirot` (ein).
