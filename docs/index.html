@@ -32,6 +32,11 @@ h1 { margin: 0; font-size: 22px; font-weight: 600; }
 h1 .he { font-size: 24px; margin-left: 8px; color: var(--muted); font-weight: 400; }
 .lede { margin: 6px 0 0; color: var(--muted); max-width: 70ch; }
 .warn { margin: 10px 0 0; font-size: 13px; color: var(--muted); border-left: 3px solid var(--split); padding-left: 10px; max-width: 80ch; }
+details.warn summary { cursor: pointer; list-style: none; }
+details.warn summary::-webkit-details-marker { display: none; }
+details.warn .more { color: var(--accent); text-decoration: underline; white-space: nowrap; }
+details.warn[open] .more { display: none; }
+.about-body p { margin: 8px 0 0; }
 .controls { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 10px 16px; max-width: 1400px; margin: 0 auto; }
 .tabs { display: flex; gap: 4px; }
 .tabs button, .controls select { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 5px 12px; cursor: pointer; }
@@ -146,7 +151,18 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
 <header>
   <h1>eilu-veilu <span class="he" id="title-he"></span></h1>
   <p class="lede" id="lede">Loading…</p>
-  <p class="warn">Experimental and not reviewed by a rav. Every row cites the Gemara and quotes it; check the source before relying on anything here. Nothing here is psak.</p>
+  <details class="warn" id="about">
+    <summary><b>An experiment, not a reference.</b> An AI-drafted map of who holds what in the Gemara. It has not been checked by a talmid chacham, it will have mistakes, and nothing here is psak. Check every row against the source it links to. <span class="more">What to trust, and why</span></summary>
+    <div class="about-body">
+      <p><b>What it is.</b> For one principle at a time, the sugyot in the Bavli that use it, what each Tanna and Amora holds there, whose reading of him that is, and how the Gemara connects one case to another: where a view follows from another, where it is rejected, and where someone seems to contradict himself.</p>
+      <p><b>How it was made.</b> An AI model read the Gemara and drafted the map. Other AI models reviewed it against the text. Scripts check that every reference exists and that every Hebrew/Aramaic quote really appears in the segment it cites. No person has yet reviewed the content.</p>
+      <p><b>More reliable:</b> the references and the quotes (checked mechanically against the text), and positions marked as the authority's own words.</p>
+      <p><b>Less reliable:</b> which side a reading puts someone on, where the sugya ends up (the status), and the links between positions. Least reliable: rows marked <i>model-inferred</i>, where the Gemara does not say it outright and the reading is the model's own (drawn dotted or dashed; the "Hide model-inferred" checkbox hides them). The Tensions tab is machine-generated: each item is a question to take to the text, not a finding.</p>
+      <p><b>What is missing.</b> Only the Bavli, and only Tannaim and Amoraim. No Yerushalmi, Rishonim, Rambam, Shulchan Arukh or Acharonim yet. Sugyot were found by searching for the term, so a sugya that uses the idea without the word may be missing.</p>
+      <p><b>Good for:</b> finding the sugyot on a topic, seeing the shape of a machloket across Shas, and questions to bring to your learning. <b>Not for:</b> practical halacha (ask a rav), replacing learning the sugya inside, or citing as an authority on what someone holds.</p>
+      <p><b>Found a mistake?</b> <a href="https://github.com/TorahApp/eilu-veilu/issues">Open an issue</a> with the reference and what the text says.</p>
+    </div>
+  </details>
 </header>
 <div class="controls">
   <select id="principle" aria-label="Principle"></select>
