@@ -24,7 +24,15 @@ below; the checker and `tools/render_md.py` work on that.
 - that a `rules_like` link joins rows of agreeing stances, or says why not;
 - that case features and structured conditions use the principle's
   `feature_schema`, and that a structured condition does not exclude its own
-  case.
+  case;
+- that every `quote_he` has at least two Hebrew words, unless its one word is a
+  Gemara term (ורמינהי, תניתוה, קשיא, ...) or is a sage's name with at most a
+  few prefix letters (וכדרבא);
+- that an `opposes`, `same_dispute_as` or `alternative_reading` link is stored
+  in one direction only;
+- that the viewer's `START` table in `docs/index.html` has one entry per
+  principle, holds nothing the checker cannot parse, and names only rows that
+  exist.
 
 It does not check meaning: whether a quote supports a claim, whether a link
 points the right way, or whether the map is complete. That is left to review.

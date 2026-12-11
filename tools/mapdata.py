@@ -20,6 +20,7 @@ PRINCIPLE_FIELDS = ("id", "he", "en", "stances")
 OPTIONAL_PRINCIPLE_FIELDS = ("feature_schema",)
 LISTS = ("open_questions", "excluded_hits", "external_propositions")
 CODES = {"rambam", "shulchan_arukh"}  # SCHEMA.md, "Codes": the only authorities a rules_like link starts from
+INFERRED = "llm_inferred"  # the evidence tier for our own reading
 
 
 def read_json(path):
@@ -98,3 +99,29 @@ def satisfies(clause, features):
 def excluded_by(clause, features):
     """The first feature the case has whose value the clause does not allow, or None."""
     return next((k for k, allowed in clause.items() if k in features and features[k] not in allowed), None)
+
+
+# --- read-only reports (coverage, audit, upgrade queues) -----------------
+
+def cited_refs(m):
+    """Every ref the map already cites anywhere, its excluded search hits included."""
+    rows = m["cases"] + m["positions"] + m["links"] + m.get("external_propositions", []) + m["open_questions"] + \
+        [l["resolution"] for l in m["links"] if "resolution" in l]
+    return {r for row in rows for r in row.get("refs", [])} | {h["ref"] for h in m["excluded_hits"]}
+
+
+def write_report(path, text):
+    """Write a report anywhere but docs/data/: reports only propose edits, they never make them."""
+    path = Path(path).resolve()
+    if path.is_relative_to(DATA):
+        raise SystemExit(f"refusing to write a report into {DATA.name}/: {path.name}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text if text.endswith("\n") else text + "\n")
+
+
+def emit(text, out=None):
+    """A report to `out` (outside docs/data/) or to stdout."""
+    if out:
+        write_report(out, text)
+    else:
+        print(text, end="" if text.endswith("\n") else "\n")

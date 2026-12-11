@@ -1,9 +1,12 @@
-"""Read Bavli segments (Hebrew/Aramaic only, no nikud or markup).
+"""Read segments (Hebrew/Aramaic only, no nikud or markup) of the Bavli, and of any other book the API lays out
+by daf or chapter (the codes and their commentaries).
 
 By default the text comes from the public TorahLM API (torahlm.org) and is
 cached under .cache/. Set BAVLI_DATA_DIR to a local folder in the same per-daf
 JSON layout (<Tractate>/r/<daf>.json) to read from disk instead. There, a
-missing tractate is an error and a missing daf is simply absent.
+missing tractate is an error and a missing daf is simply absent. That folder holds
+only the Bavli: with BAVLI_DATA_DIR set, a ref to any other book (a code or a
+commentary) raises FileNotFoundError, so the codes checks need the API.
 """
 import json
 import os
@@ -27,6 +30,14 @@ TRACTATES = [
 ]
 NIKUD = re.compile(r"[֑-ׇ]")
 MARKUP = re.compile(r"<[^>]+>|\*\*")
+
+
+AMUD = re.compile(r"(\d+)([ab])")
+
+
+def loc_key(loc):
+    """A place as numbers, for ordering: '25b:3' -> (51, 3) (an amud counts two per daf), '9:19:1' -> (9, 19, 1)."""
+    return tuple(int(a[1]) * 2 + (a[2] == "b") if (a := AMUD.fullmatch(part)) else int(part) for part in loc.split(":"))
 
 
 def plain(text):
@@ -88,7 +99,21 @@ def daf_segments(tractate, daf):
     return {s["ref"]: plain(" ".join(filter(None, s.get("he", [])))) for s in data["segments"]}
 
 
+def parent_segments(ref):
+    """(book, loc, {loc: hebrew}) for the amud or chapter holding `ref` ('Beitzah 37b:11', 'Shulchan Arukh, ... 209:4')."""
+    book, loc = ref.rsplit(" ", 1)
+    return book, loc, daf_segments(book, loc.split(":")[0])
+
+
 def segment_hebrew(ref):
-    """Hebrew of 'Beitzah 37b:11', or None if the ref doesn't exist."""
-    tractate, loc = ref.rsplit(" ", 1)
-    return daf_segments(tractate, loc.split(":")[0]).get(loc)
+    """Hebrew of 'Beitzah 37b:11' (or any segment ref), or None if the ref doesn't exist."""
+    _, loc, segments = parent_segments(ref)
+    return segments.get(loc)
+
+
+def segment_window(ref, before=1, after=3):
+    """[(ref, hebrew)] for `ref` and up to `before`/`after` neighbours on the same amud or chapter."""
+    book, loc, segments = parent_segments(ref)
+    locs = list(segments)
+    i = locs.index(loc)
+    return [(f"{book} {k}", segments[k]) for k in locs[max(0, i - before):i + after + 1]]

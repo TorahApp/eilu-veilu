@@ -7,10 +7,14 @@ It first checks the file layout: every case listed in principle.json has its
 file and vice versa, file names match case ids, each position and link sits in
 its case's file, and every authority in authorities.json is used by some
 principle. On the reassembled map it then checks shape, ids, that every ref exists, that each quote occurs in its
-refs, and that a row's evidence tier fits whose reading it is. It cannot check
+refs, that each quote is at least two words (or a Gemara term, or names a sage),
+that a symmetric link is stored in one direction only, that a row's evidence
+tier fits whose reading it is, and that the viewer's START table
+(docs/index.html) parses cleanly and names real rows. It cannot check
 that a quote supports the claim, that a link's direction is right, or that the
 map is complete.
 """
+import json
 import re
 import sys
 from collections import Counter
@@ -19,6 +23,8 @@ from pathlib import Path
 from mapdata import (AUTHORITIES, authority_rows, CODES, DATA, PRINCIPLES, case_files, case_path, clauses, excluded_by,
                      load_principle, principle_dirs, read_json, used_authority_ids)
 from text import TRACTATES, segment_hebrew
+
+VIEWER = DATA.parent / "index.html"
 
 STATUSES = {"maskana", "hava_amina", "rejected", "reversed", "deflected", "contested", "teiku"}
 TIERS = {"explicit", "amora_attributes", "stam_attributes", "commentator", "llm_inferred"}
@@ -35,6 +41,18 @@ SAME_AUTHORITY_AND_CASE = {"reverses_attribution", "alternative_reading"}
 RULES_LIKE_TIERS = {"explicit", "commentator"}
 RULES_LIKE_ONLY = ("according_to", "stance_note")
 EXTERNAL_STANCES = {"yesh", "ein", "split", "safek"}  # an external proposition's optional stance on its principle
+SYMMETRIC_LINKS = {"opposes", "same_dispute_as", "alternative_reading"}  # stored once, in one direction
+HEBREW_WORD = re.compile(r"[\u05d0-\u05ea][\u05d0-\u05ea\"'״׳]*")
+QUOTE_MARKS = "\"'״׳"  # may close a quoted word ('״איפוך״'); stripped before the word is checked
+MIN_QUOTE_WORDS = 2
+# One-word quotes that still pin the link: the Gemara's own terms for raising, pressing or settling one.
+ONE_WORD_TERMS = {"ורמינהי", "ורמינהו", "תניתוה", "איפוך", "כתנאי", "לטעמיה", "לטעמייהו", "ולטעמיה", "ולטעמייהו",
+                  "תיובתא", "קשיא", "תיקו", "ותסברא", "לימא", "מיתיבי"}
+MIN_NAME_LETTERS = 3  # a one-word quote of a shorter name (רב, כרב) says too little to pin the row
+# Letters that may prefix a sage's name in a one-word quote: וכדרבא, דרבא, כרבא, לרבא. Not ה or מ, which would let
+# ordinary words through (הרבה, מרבה).
+NAME_PREFIX = "[ודכל]{0,3}"
+HONORIFICS = {"רבי", "רבן", "מר"}  # titles that name no one in particular, even where an authority is called by one
 SPLIT_SIDES = {"yesh", "ein"}  # a split code may rule like either side, each in its own domain
 REQUIRED = {
     "authorities": {"id", "name", "he", "era"},
@@ -244,6 +262,8 @@ def check_resolution(label, res, eras):
     missing = [k for k in ("evidence", "note") if k not in res]
     if missing:
         return [f"{label}: missing {', '.join(missing)}"]
+    if not is_text(res["note"]):
+        return [f"{label}: note must be non-empty text"]
     return check_source(label, res.get("refs"), require_quote=False) + attribution_errors(label, res, eras)
 
 
@@ -313,6 +333,162 @@ def check_external(x, eras):
     checks = [(x["authority"] in eras, f"unknown authority {x['authority']}"),
               ("stance" not in x or (isinstance(x["stance"], str) and x["stance"] in EXTERNAL_STANCES), f"bad stance {x.get('stance')}")]
     return errors + [f"{label}: {msg}" for ok, msg in checks if not ok]
+
+
+def sage_names(authorities):
+    """{authority id: one-word Hebrew name} of the sages (registry rows with a `sage`) whose name can stand as a
+    row's whole quote. Generic rows (חכמים, רבנן, ברייתא) have no `sage`, and a title (רבי) is no one's name."""
+    return {a["id"]: a["he"] for a in authorities if a.get("sage") and " " not in a["he"]
+            and len(a["he"]) >= MIN_NAME_LETTERS and a["he"] not in HONORIFICS}
+
+
+def names_sage(word, names):
+    """Is `word` a sage's name, whole, with at most a few prefix letters (וכדרבא names רבא; הרבה does not)?"""
+    return any(re.fullmatch(NAME_PREFIX + re.escape(n), word) for n in names)
+
+
+def quote_errors(label, quote, names):
+    """A quote with no Hebrew word fails. One of fewer than two Hebrew words is too thin to pin a row, unless it is a
+    Gemara term or names one of `names`, the row's own sages. An empty quote is check_source's to report."""
+    words = [w.rstrip(QUOTE_MARKS) for w in HEBREW_WORD.findall(quote or "")]
+    if quote and not words:
+        return [f"{label}: quote_he {quote!r} has no Hebrew word"]
+    if not words or len(words) >= MIN_QUOTE_WORDS or words[0] in ONE_WORD_TERMS or names_sage(words[0], names):
+        return []
+    return [f"{label}: quote_he {quote!r} is one word; quote at least {MIN_QUOTE_WORDS} or name the sage"]
+
+
+def row_authorities(row, ends):
+    """The authorities a row is about: its own, or for a link those of its two ends (`ends`: id -> row)."""
+    if "authority" in row:
+        return {row["authority"]}
+    return {ends[e]["authority"] for e in (row["from"], row["to"]) if e in ends}
+
+
+def check_quotes(m, names):
+    """quote_errors on every row, a one-word name passing only when it is the name of the row's own authority (for
+    a link, either end's): a lone רבא does not pin a row about Abaye. `names`: sage_names()."""
+    externals = m.get("external_propositions", [])
+    ends = {r["id"]: r for r in m["positions"] + externals}
+    rows = [("position", p) for p in m["positions"]] + [("link", l) for l in m["links"]] + \
+        [("external", x) for x in externals]
+    return [e for kind, r in rows for e in quote_errors(
+        f"{kind} {r['id']}", r["quote_he"], {names[a] for a in row_authorities(r, ends) if a in names})]
+
+
+def check_symmetric(links):
+    """An opposes, same_dispute_as or alternative_reading link is stored once, not in both directions."""
+    triples = {(l["from"], l["type"], l["to"]) for l in links if l["type"] in SYMMETRIC_LINKS}
+    return [f"{t} link {a} -> {b} is also stored as {b} -> {a}" for a, t, b in sorted(triples)
+            if (b, t, a) in triples and a < b]
+
+
+START_BLOCK = re.compile(r"^const START = (\{\n.*?^\});", re.M | re.S)
+DETAIL_BLOCK = re.compile(r"^const DETAIL = \{(.*?)\};", re.M)  # the kinds the viewer can select (parseSel)
+JS_KEY = re.compile(r"(\w+)\s*:")  # an unquoted key, matched only outside string literals
+JS_STRING = re.compile(r'("(?:[^"\\]|\\.)*")')  # a double-quoted literal, left untouched
+TRAILING_COMMA = re.compile(r",(\s*[}\]])")
+SELECTOR = re.compile(r"(\w+):(.+)")  # "kind:id", split at the first colon as parseSel does
+PICK_KINDS = ("position", "authority", "case")  # the viewer's POOL: a pick of another kind is dropped
+ENTRY_KEYS = {"start", "picks"}
+
+
+def unique_keys(pairs):
+    """json object_pairs_hook: a key given twice is an error, not silently the last one."""
+    keys = Counter(k for k, _ in pairs)
+    twice = [k for k, n in keys.items() if n > 1]
+    if twice:
+        raise ValueError(f"{', '.join(twice)} listed twice")
+    return dict(pairs)
+
+
+def parse_start(html):
+    """The viewer's START table as {principle: {start, picks}}, read as JSON once its keys are quoted and trailing
+    commas dropped, so anything it cannot read is an error. (None, [error]) when absent or unreadable."""
+    block = START_BLOCK.search(html)
+    if not block:
+        return None, [f"{VIEWER.name}: no START table found"]
+    parts = JS_STRING.split(block.group(1))  # odd indices are string literals
+    as_json = "".join(p if i % 2 else TRAILING_COMMA.sub(r"\1", JS_KEY.sub(r'"\1":', p)) for i, p in enumerate(parts))
+    try:  # a checker reports bad input instead of crashing on it
+        table = json.loads(as_json, object_pairs_hook=unique_keys)
+    except ValueError as e:
+        return None, [f"index.html START: cannot parse: {e}"]
+    return table, []
+
+
+def detail_kinds(html):
+    """The selector kinds the viewer's DETAIL table accepts (position, case, authority, summary)."""
+    block = DETAIL_BLOCK.search(html)
+    return set(re.findall(r"(\w+):", block.group(1))) if block else set()
+
+
+def selector_errors(label, sel, kinds):
+    """A "kind:id" string whose kind is one of `kinds`."""
+    parsed = SELECTOR.fullmatch(sel) if isinstance(sel, str) else None
+    if not parsed or parsed[1] not in kinds:
+        return [f"{label} {sel!r} is not a {'|'.join(sorted(kinds))}:<id> selector"]
+    return []
+
+
+def pick_errors(label, picks):
+    """picks is a list of [label, selector] pairs, each selector of a kind the viewer can show as a pick."""
+    if not isinstance(picks, list):
+        return [f"{label}: picks must be a list"]
+    shaped = [(i, p) for i, p in enumerate(picks) if isinstance(p, list) and len(p) == 2 and is_text(p[0])]
+    errors = [f"{label}: pick {i} must be [label, selector]" for i, p in enumerate(picks) if (i, p) not in shaped]
+    return errors + [e for i, p in shaped for e in selector_errors(f"{label}: pick {i}", p[1], PICK_KINDS)]
+
+
+def start_entry_errors(name, entry, start_kinds):
+    """An entry is {start, picks?}: start a selector the viewer can open, each pick a selector it can list."""
+    label = f"index.html START {name}"
+    if not isinstance(entry, dict):
+        return [f"{label}: must be an object with start and picks"]
+    errors = [f"{label}: unknown key {k}" for k in sorted(entry.keys() - ENTRY_KEYS)]
+    errors += [f"{label}: missing start"] if "start" not in entry else \
+        selector_errors(f"{label}: start", entry["start"], start_kinds)
+    return errors + pick_errors(label, entry.get("picks", []))
+
+
+def start_table_errors(table, principle_ids, start_kinds):
+    """The START table has one clean entry per principle in principles.json, and no other."""
+    errors = [f"index.html START: {n} is not in principles.json" for n in table if n not in principle_ids]
+    errors += [f"index.html START: no entry for {p}" for p in principle_ids if p not in table]
+    return errors + [e for n, entry in table.items() for e in start_entry_errors(n, entry, start_kinds)]
+
+
+def entry_selectors(entry):
+    """[(kind, id)] of an entry's start and picks, those that parse."""
+    sels = [entry.get("start")] + [p[1] for p in entry.get("picks", []) if isinstance(p, list) and len(p) == 2]
+    return [tuple(m.groups()) for s in sels if isinstance(s, str) and (m := SELECTOR.fullmatch(s))]
+
+
+def table_selectors(table):
+    """{principle id: [(kind, id), ...]} over a parsed START table's entries."""
+    return {name: entry_selectors(e) for name, e in table.items() if isinstance(e, dict)}
+
+
+def check_starts(m, starts):
+    """Every position, authority or case the viewer's START names for this principle is in its map. A summary
+    selector names a grid cell, not a row, so it is not checked here."""
+    known = {"position": {p["id"] for p in m["positions"]}, "authority": {a["id"] for a in m["authorities"]},
+             "case": {c["id"] for c in m["cases"]}}
+    return [f"index.html START {m['principle']['id']}: unknown {kind} {i}"
+            for kind, i in starts.get(m["principle"]["id"], []) if kind in known and i not in known[kind]]
+
+
+def viewer_start_errors(m, html=None):
+    """The START table in docs/index.html (or `html`) parses cleanly and names only rows of this principle's map."""
+    html = VIEWER.read_text() if html is None else html
+    table, errors = parse_start(html)
+    if errors:
+        return errors
+    kinds = detail_kinds(html)
+    if not kinds:
+        return [f"{VIEWER.name}: no DETAIL table found (the kinds a START selector may name)"]
+    ids = [p["id"] for p in read_json(PRINCIPLES)]
+    return start_table_errors(table, ids, kinds) or check_starts(m, table_selectors(table))  # ids only once well formed
 
 
 def check_ids(m):
@@ -414,7 +590,8 @@ def check_map(m):
     externals = {x["id"]: x for x in m.get("external_propositions", [])}
     nodes = {"positions": {p["id"]: p for p in m["positions"]}, "cases": cases, "external": externals}
     return (
-        check_ids(m) + check_unused(m) + check_authorities(m)
+        check_ids(m) + check_unused(m) + check_authorities(m) + check_symmetric(m["links"])
+        + check_quotes(m, sage_names(m["authorities"]))
         + [e for c in m["cases"] for e in check_case(c, schema)]
         + [e for p in m["positions"] for e in check_position(p, m, eras, cases)]
         + [e for l in m["links"] for e in check_link(l, nodes, eras)]
@@ -431,7 +608,7 @@ if __name__ == "__main__":
         print("\n".join(errors))
         sys.exit(1)
     m = load_principle(sys.argv[1])
-    errors = check_registry() + check_map(m)
+    errors = check_registry() + check_map(m) + viewer_start_errors(m)
     print("\n".join(errors) or "OK")
     print({k: len(m.get(k, [])) for k in ("authorities", "cases", "positions", "links", "external_propositions")})
     sys.exit(1 if errors else 0)

@@ -71,9 +71,24 @@ python3 tools/extract_passages.py ברירה > docs/data/bereira/passages.json
 python3 tools/check_map.py docs/data/bereira
 python3 tools/render_md.py docs/data/bereira   # regenerate map.md's tables
 python3 tools/find_tensions.py                 # regenerate each tensions.md
-(cd tools && python3 -m unittest test_find_tensions)
+python3 -m unittest discover -s tools -p 'test_*.py'  # all the tests
 python3 tools/privacy_check.py
 ```
+
+Three read-only reports help find and check work. They print to stdout (or
+`--out`, never under `docs/data/`) and change no data:
+
+```bash
+python3 tools/discover_coverage.py docs/data/bereira  # cross-referenced passages the map lacks
+python3 tools/audit_claims.py docs/data/bereira       # blind audit queue (JSONL): rows, context, flags
+python3 tools/upgrade_inferred.py docs/data/bereira   # llm_inferred rows and the commentaries on their refs
+```
+
+The cross-references come from Sefaria's public links API (refs and titles
+only, no text), cached under `.cache/links/`; the coverage report counts the
+undated links it can't file. `audit_claims.py --codes-only` keeps the Rambam,
+Shulchan Arukh and Rema rows. A listed passage or flag is a place to read, not
+a finding.
 
 ## Sources and licensing
 
