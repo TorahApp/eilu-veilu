@@ -1,0 +1,95 @@
+{
+ "case": {
+  "id": "field_when_i_buy",
+  "summary": "'The field I am buying, when I buy it, is yours from now': Rav says the other party acquires it.",
+  "refs": [
+   "Yevamot 93a:7",
+   "Bava Metzia 16b:2",
+   "Bava Metzia 16b:3",
+   "Bava Metzia 16b:4"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rav_field_nby",
+   "authority": "rav",
+   "case": "field_when_i_buy",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 93a:4",
+    "Yevamot 93a:7"
+   ],
+   "quote_he": "ורב כרבי ינאי"
+  },
+  {
+   "id": "p_rav_field_rava",
+   "authority": "rav",
+   "case": "field_when_i_buy",
+   "stance": "yesh",
+   "conditions": "only an unspecified field, not 'this field'",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 16b:3"
+   ],
+   "quote_he": "מסתברא מלתא דרב בשדה סתם",
+   "note": "Rava: for 'this field' there is no knowing that its owner will ever sell it to him."
+  },
+  {
+   "id": "p_rav_field_stam",
+   "authority": "rav",
+   "case": "field_when_i_buy",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 16b:4",
+    "Bava Metzia 16b:7"
+   ],
+   "quote_he": "מכדי רב כמאן אמרה לשמעתיה",
+   "note": "Rav said it even of 'this field', following R. Meir: a woman is like 'this field', and R. Meir says she is betrothed."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_field_stam_vs_rava",
+   "type": "alternative_reading",
+   "from": "p_rav_field_stam",
+   "to": "p_rav_field_rava",
+   "refs": [
+    "Bava Metzia 16b:4"
+   ],
+   "quote_he": "והאלהים! אמר רב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_field_follows_meir",
+   "type": "follows_from",
+   "from": "p_rav_field_stam",
+   "to": "p_meir_conv_stam",
+   "refs": [
+    "Bava Metzia 16b:4"
+   ],
+   "quote_he": "כרבי מאיר, דאמר: אדם מקנה דבר שלא בא לעולם",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_nby_rav_field_nby",
+   "type": "follows_from",
+   "from": "p_rav_field_nby",
+   "to": "p_yannai_tithe",
+   "refs": [
+    "Yevamot 93a:4"
+   ],
+   "quote_he": "ורב כרבי ינאי",
+   "evidence": "amora_attributes",
+   "note": "Rav Nachman bar Yitzchak's chain of teachers who hold one can transfer what is not yet in existence."
+  }
+ ]
+}

@@ -34,7 +34,7 @@ points the right way, or whether the map is complete. That is left to review.
 | `cases` | `{id, summary, refs}`. A case is the concrete situation a sugya rules on. |
 | `positions` | See below. |
 | `links` | See below. |
-| `external_propositions` | Optional. `{id, principle, claim, authority, refs, quote_he}`: a statement about another principle that a position here depends on. A stub, not a map of that principle. |
+| `external_propositions` | Optional. `{id, principle, claim, authority, refs, quote_he}`: a statement about another principle that a position here depends on. A stub, not a map of that principle; `principle` is that principle's future slug and need not be in `principles.json` yet. |
 | `open_questions` | `{q, refs}`: questions the map surfaces. |
 | `excluded_hits` | `{ref, reason}`: search hits that are not this principle. |
 

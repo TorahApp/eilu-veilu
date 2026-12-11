@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "palm_fruits_sale",
+  "summary": "Selling the dates a palm will bear: can the seller retract before, or after, the fruit comes into being?",
+  "refs": [
+   "Yevamot 93a:5",
+   "Yevamot 93a:6",
+   "Bava Metzia 66b:18",
+   "Bava Metzia 66b:19"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_huna_palm_nby",
+   "authority": "rav_huna",
+   "case": "palm_fruits_sale",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 93a:4",
+    "Yevamot 93a:5"
+   ],
+   "quote_he": "רב הונא כרב",
+   "note": "Rav Huna: before the fruit exists the seller may retract; once it exists he may not. Rav Nachman bar Yitzchak puts him at the head of the chain that ends at R. Akiva."
+  },
+  {
+   "id": "p_nachman_palm",
+   "authority": "rav_nachman",
+   "case": "palm_fruits_sale",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Yevamot 93a:6",
+    "Bava Metzia 66b:18",
+    "Bava Metzia 66b:19"
+   ],
+   "quote_he": "אמר רב נחמן: מודינא דאי שמיט ואכיל",
+   "note": "He lets the seller retract even after the fruit exists, but if the buyer already took and ate it, it is not taken from him. Reading this as ein is ours."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_huna_nachman_palm",
+   "type": "opposes",
+   "from": "p_huna_palm_nby",
+   "to": "p_nachman_palm",
+   "refs": [
+    "Yevamot 93a:6"
+   ],
+   "quote_he": "ורב נחמן אמר: אף משבאו לעולם",
+   "evidence": "llm_inferred",
+   "note": "The dispute is stated; reading it as yesh against ein is ours."
+  },
+  {
+   "id": "l_nby_huna_palm_nby",
+   "type": "follows_from",
+   "from": "p_huna_palm_nby",
+   "to": "p_rav_field_nby",
+   "refs": [
+    "Yevamot 93a:4"
+   ],
+   "quote_he": "רב הונא כרב",
+   "evidence": "amora_attributes",
+   "note": "Rav Nachman bar Yitzchak's chain of teachers who hold one can transfer what is not yet in existence."
+  }
+ ]
+}

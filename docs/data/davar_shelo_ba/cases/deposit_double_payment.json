@@ -1,0 +1,98 @@
+{
+ "case": {
+  "id": "deposit_double_payment",
+  "summary": "A bailee pays for a stolen animal rather than swear; when the thief is found, the double payment goes to the bailee. How does the owner transfer a payment that does not exist yet?",
+  "refs": [
+   "Bava Metzia 33b:9",
+   "Bava Metzia 33b:13",
+   "Bava Metzia 34a:1",
+   "Bava Metzia 34a:4"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_mishna_keifel_rbc",
+   "authority": "mishna_bm_33b",
+   "case": "deposit_double_payment",
+   "stance": "yesh",
+   "according_to": "rami_bar_chama",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 33b:13"
+   ],
+   "quote_he": "והא אין אדם מקנה דבר שלא בא לעולם",
+   "note": "Rami bar Chama's challenge: as written, the Mishna has the owner transfer a payment not yet in existence."
+  },
+  {
+   "id": "p_meir_keifel_rbc",
+   "authority": "r_meir",
+   "case": "deposit_double_payment",
+   "stance": "ein",
+   "conditions": "here, because a theft, a found thief and a payment are not bound to come; dates are",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rami_bar_chama",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 33b:13",
+    "Bava Metzia 34a:1"
+   ],
+   "quote_he": "הני מילי כגון פירות דקל דעבידי דאתו",
+   "note": "Even R. Meir allows only what is bound to come, like dates; a theft, a found thief and a payment are not. Rava does not dispute this: he answers by reading the Mishna as a transfer of the cow itself."
+  },
+  {
+   "id": "p_mishna_keifel_rava",
+   "authority": "mishna_bm_33b",
+   "case": "deposit_double_payment",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 34a:1"
+   ],
+   "quote_he": "לכשתגנב ותרצה ותשלמני הרי פרתי קנויה לך מעכשיו",
+   "note": "The owner transfers the cow itself, which exists; R. Zeira adds 'except its wool and offspring'."
+  },
+  {
+   "id": "p_mishna_keifel_rava2",
+   "authority": "mishna_bm_33b",
+   "case": "deposit_double_payment",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 34a:4",
+    "Bava Metzia 34a:5"
+   ],
+   "quote_he": "סמוך לגניבתה קנויה לך",
+   "note": "The second version of Rava ('some say')."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_defeats_rbc",
+   "type": "defeats_inference",
+   "from": "p_mishna_keifel_rava",
+   "to": "p_mishna_keifel_rbc",
+   "refs": [
+    "Bava Metzia 34a:1"
+   ],
+   "quote_he": "אמר רבא: נעשה כאומר לו",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rava_two_versions",
+   "type": "alternative_reading",
+   "from": "p_mishna_keifel_rava2",
+   "to": "p_mishna_keifel_rava",
+   "refs": [
+    "Bava Metzia 34a:4"
+   ],
+   "quote_he": "איכא דאמרי, אמר רבא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

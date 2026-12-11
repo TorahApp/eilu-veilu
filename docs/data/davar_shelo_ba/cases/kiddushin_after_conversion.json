@@ -1,0 +1,132 @@
+{
+ "case": {
+  "id": "kiddushin_after_conversion",
+  "summary": "'Be betrothed to me after I convert / after you convert / after your husband dies / after your yavam does chalitza': the Mishna says she is not betrothed; a baraita adds R. Meir, who says she is.",
+  "refs": [
+   "Kiddushin 62a:9",
+   "Kiddushin 63a:2",
+   "Kiddushin 63a:3",
+   "Yevamot 93b:4",
+   "Bava Metzia 16b:5",
+   "Bava Metzia 16b:6",
+   "Ketubot 58b:11"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_conv",
+   "authority": "rabbanan_r_meir",
+   "case": "kiddushin_after_conversion",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Kiddushin 63a:2"
+   ],
+   "quote_he": "אינה מקודשת",
+   "note": "The first Tanna's words give only the ruling; reading it as ein is ours. Elsewhere the Gemara names R. Meir's opponents as Rabbanan who say one cannot transfer what is not yet in existence (Bava Batra 79b:3, Bava Batra 157a:6, Gittin 43a:2), but it never says they are the first Tanna of this baraita. Here Rebbi explains the Sages' 'not betrothed' as because of enmity (Kiddushin 63a:3), and the Gemara explains the Mishna's list by R. Yochanan's 'not in his hands' (Kiddushin 62a:14)."
+  },
+  {
+   "id": "p_sandlar_conv",
+   "authority": "r_yochanan_hasandlar",
+   "case": "kiddushin_after_conversion",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Kiddushin 63a:2"
+   ],
+   "quote_he": "רבי יוחנן הסנדלר אומר: אינה מקודשת",
+   "note": "His words give only the ruling; reading it as ein is ours. He takes the same side on the wife's surplus, where the Gemara does read it as ein (Nedarim 85b:1)."
+  },
+  {
+   "id": "p_meir_conv_abaye",
+   "authority": "r_meir",
+   "case": "kiddushin_after_conversion",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 62b:11",
+    "Kiddushin 63a:2"
+   ],
+   "quote_he": "רבי אליעזר בן יעקב, ורבי, ורבי מאיר כולהו סבירא להו"
+  },
+  {
+   "id": "p_meir_conv_nby",
+   "authority": "r_meir",
+   "case": "kiddushin_after_conversion",
+   "stance": "yesh",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 93a:4",
+    "Yevamot 93b:4"
+   ],
+   "quote_he": "ורבי כרבי מאיר, ורבי מאיר כרבי אליעזר בן יעקב",
+   "note": "Part of Rav Nachman bar Yitzchak's chain from Rav Huna back to R. Akiva."
+  },
+  {
+   "id": "p_meir_conv_stam",
+   "authority": "r_meir",
+   "case": "kiddushin_after_conversion",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 16b:4",
+    "Bava Metzia 16b:7",
+    "Ketubot 58b:11",
+    "Ketubot 58b:12"
+   ],
+   "quote_he": "כרבי מאיר, דאמר: אדם מקנה דבר שלא בא לעולם",
+   "note": "Bava Metzia 16b compares the woman to 'this field'. Ketubot 58b:12: from this baraita we learn R. Meir's view, not from the wife's surplus."
+  },
+  {
+   "id": "p_rebbi_conv",
+   "authority": "rebbi",
+   "case": "kiddushin_after_conversion",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 63a:3",
+    "Kiddushin 63a:4"
+   ],
+   "quote_he": "רבי יהודה הנשיא אומר: מקודשת",
+   "note": "He adds that the Sages said 'not betrothed' only because of enmity. The Gemara asks why Abaye did not count him and answers that he is the Rebbi already counted."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_rabbanan_conv",
+   "type": "opposes",
+   "from": "p_meir_conv_stam",
+   "to": "p_rabbanan_conv",
+   "refs": [
+    "Kiddushin 63a:2"
+   ],
+   "quote_he": "רבי מאיר אומר: מקודשת",
+   "evidence": "llm_inferred",
+   "note": "The baraita sets them against each other; that they disagree about this principle is our reading of the first Tanna."
+  },
+  {
+   "id": "l_nby_meir_conv_nby",
+   "type": "follows_from",
+   "from": "p_meir_conv_nby",
+   "to": "p_reby_terumah_nby",
+   "refs": [
+    "Yevamot 93a:4"
+   ],
+   "quote_he": "ורבי מאיר כרבי אליעזר בן יעקב",
+   "evidence": "amora_attributes",
+   "note": "Rav Nachman bar Yitzchak's chain of teachers who hold one can transfer what is not yet in existence."
+  }
+ ]
+}

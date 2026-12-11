@@ -17,7 +17,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 42 
 
 ## How to read the tables
 
-- **Stance**: `yesh` (accepts bereira), `ein` (rejects it), `split` (accepts it in some domain only; see the conditions), `safek` (the authority is unsure in this case), `not_this_principle` (as the Gemara ends up explaining it, the ruling neither rests on nor proves a stance on bereira). *(possible)* marks a row the text only raises as a "perhaps".
+- **Stance**: `yesh` (accepts ברירה), `ein` (rejects it), `split` (accepts it in some domain only; see the conditions), `safek` (the authority is unsure in this case), `not_this_principle` (as the Gemara ends up explaining it, the ruling neither rests on nor proves a stance on ברירה). *(possible)* marks a row the text only raises as a "perhaps".
 - **According to**: whose reading this is. The same Tanna can appear several times, once per reading. Rival readings are separate rows and never merged.
 - **Status**: `maskana` is where the sugya ends; `hava_amina` is an interim proposal; `rejected` is refuted; `reversed` is the text as written before an *ipuch* (name swap); `deflected` is an inference the Gemara pushes off; `contested` means rival readings stand side by side, or other sugyot disagree; `teiku` is left unresolved. A status *within* a branch holds only inside that line of argument.
 - **Evidence**: `explicit` (the authority's own words), `amora_attributes` (a named Amora reads him so), `stam_attributes` (the anonymous Gemara reads him so), `commentator`, `llm_inferred` (our own reading; see the list at the end).
@@ -444,7 +444,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 42 
 
 ## What is our own reading
 
-18 of 98 positions, 5 of 71 links and 1 resolution are marked `llm_inferred`. The Gemara does not tie these to bereira by name, or does not say which side is whose, or does not give this answer; the reading is ours and needs checking against the commentators. A review does not raise a row's tier; only a source does.
+18 of 98 positions, 5 of 71 links and 1 resolution are marked `llm_inferred`. The Gemara does not tie these to ברירה by name, or does not say which side is whose, or does not give this answer; the reading is ours and needs checking against the commentators. A review does not raise a row's tier; only a source does.
 
 - Shmuel on `partners_barrel_animal` (ein): Shmuel's reason is never stated; 37b:9 says that without bereira even the barrel is forbidden, which is his ruling.
 - Mar Zutra on `partners_barrel_animal` (split): He rules like R. Oshaya by name. Reading that as the Torah/rabbinic split concluded one line earlier (38a:3) is ours; 'own words' here means his ruling, not a formulation of the split.
