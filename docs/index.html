@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>eilu-veilu: map of shitot</title>
 <meta name="description" content="Who holds what on a Talmudic principle, case by case, with the Gemara's own links between sugyot.">
+<meta property="og:title" content="eilu-veilu: a map of shitot">
+<meta property="og:description" content="Who holds what on a Talmudic principle, case by case, with the Gemara's own links between sugyot, its kashyot and where an authority seems to contradict himself.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eilu.torahapp.org/">
+<meta property="og:image" content="https://eilu.torahapp.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The eilu-veilu viewer: a grid of authorities by case, coloured by stance, with one position's quote and links open.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;600&family=Inter:wght@400;500;600&display=swap">
 <style>
@@ -42,6 +52,12 @@ details.warn[open] .more { display: none; }
 .tabs button, .controls select { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 5px 12px; cursor: pointer; }
 .tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .controls label { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.controls select { max-width: 100%; text-overflow: ellipsis; }
+.controls input[type="search"] { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 5px 10px; width: 14em; max-width: 100%; }
+.starts { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; padding: 10px 16px 0; max-width: 1400px; margin: 0 auto; font-size: 13px; }
+.starts:empty { display: none; }
+.starts button { font: inherit; font-size: 13px; border: 1px solid var(--accent); background: var(--panel); color: var(--accent); border-radius: 99px; padding: 3px 12px; cursor: pointer; }
+.starts button:hover { background: var(--hover); }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); }
 .legend span { display: inline-flex; align-items: center; gap: 5px; }
 main { max-width: 1400px; margin: 0 auto; padding: 0 16px 40px; display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px; }
@@ -144,6 +160,19 @@ table.opmx { border-collapse: collapse; font-size: 13px; width: 100%; }
   .opmx td:empty { display: none; }
   .opmx td::before { content: attr(data-label) ": "; color: var(--c); font-size: 12px; font-weight: 600; }
 }
+@media (max-width: 699px) {
+  .controls { gap: 8px 12px; }
+  .controls > select, .controls input[type="search"] { flex: 1 1 100%; width: auto; }
+  .tabs { flex: 1 1 100%; }
+  .tabs button { flex: 1; padding: 6px 4px; }
+  #detail { padding: 12px; }
+  #detail .quote { font-size: 18px; }
+  #detail dl { grid-template-columns: minmax(0, 1fr); }
+  #detail dt { margin-top: 4px; }
+  .refs a { white-space: normal; }
+  .controls label { font-size: 13px; }
+  body:not([data-view="grid"]) .legend { display: none; }
+}
 footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13px; color: var(--muted); }
 </style>
 </head>
@@ -164,6 +193,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
     </div>
   </details>
 </header>
+<div class="starts" id="starts"></div>
 <div class="controls">
   <select id="principle" aria-label="Principle"></select>
   <div class="tabs" role="tablist">
@@ -171,6 +201,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
     <button role="tab" aria-selected="false" data-tab="opinion">By opinion</button>
     <button role="tab" aria-selected="false" data-tab="tensions">Tensions</button>
   </div>
+  <input type="search" id="filter" placeholder="Filter names: Meir, מאיר" aria-label="Filter authorities by name">
   <label><input type="checkbox" id="final-only"> Final positions only</label>
   <label><input type="checkbox" id="hide-ai"> Hide model-inferred</label>
   <label><input type="checkbox" id="all-links"> Show all links</label>
@@ -213,8 +244,19 @@ const OUTCOME = { answered: "Answered", teyuvta: "Refuted (teyuvta)", teiku: "Le
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const state = { tab: "grid", sel: null, opCase: "" };
+const state = { tab: "grid", sel: null, opCase: "", q: "" };
+// Per principle: what a cold visit selects, and the "Start here" picks. Each is "<kind>:<id>".
+const START = {
+  bereira: { start: "position:p_yochanan_barrel", picks: [
+    ["Self-contradiction", "position:p_yehuda_gleanings"], ["Kashya", "position:p_hoshaya_barrel"], ["Switch", "authority:r_shimon"]] },
+  davar_shelo_ba: { start: "position:p_rabs_cistern_stam", picks: [
+    ["Self-contradiction", "position:p_shmuel_surplus"], ["Kashya", "position:p_ybn_konam_rhbry"], ["Switch", "authority:r_meir"]] },
+};
+const NARROW = "(max-width: 699px)";
+const defaultTab = () => matchMedia(NARROW).matches ? "opinion" : "grid";
 let M, SAGES, byId;
+// What a selection of each kind may point at: { position: {id: row}, case: ..., authority: ... }.
+let POOL = {};
 // Folded groups. Keys: "era:<era>", "gen:<era>|<generation>", "tr:<tractate>".
 const fold = new Set();
 // What the last grid render produced: summary cells, and where a folded position or case is drawn.
@@ -243,7 +285,11 @@ const tractate = c => c.refs[0].replace(/ \S+$/, "");
 const caseLabel = c => c.refs[0].replace(/:\d+$/, "");
 const authorityName = id => id === "self" ? "his own words" : id === "stam" ? "the anonymous Gemara" : (byId[id]?.name || id);
 
+const normName = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0591-\u05c7]/g, "");
+const noMatch = () => `<p class="list empty">No authority's name matches “${esc($("#filter").value.trim())}”.</p>`;
+const nameMatches = a => !state.q || normName(a.name).includes(state.q) || normName(a.he).includes(state.q);
 function visible(p) {
+  if (!nameMatches(byId[p.authority])) return false;
   if ($("#final-only").checked && !FINAL.has(p.status)) return false;
   if ($("#hide-ai").checked && p.evidence === "llm_inferred") return false;
   return true;
@@ -274,7 +320,7 @@ const ERA_RANK = { Tanna: 0, Amora: 1, Rishon: 2, Acharon: 3 };
 const genLabel = a => SAGES[a.sage]?.generation ? generationLabel(a) : "Generation not recorded";
 function sortedAuthorities() {
   const eraRank = a => ERA_RANK[a.era] ?? 4;
-  return [...M.authorities].sort((a, b) => eraRank(a) - eraRank(b) || generationRank(a) - generationRank(b)
+  return M.authorities.filter(nameMatches).sort((a, b) => eraRank(a) - eraRank(b) || generationRank(a) - generationRank(b)
     || genLabel(a).localeCompare(genLabel(b)) || a.name.localeCompare(b.name));
 }
 // Consecutive runs of items that share keyOf(item): [{key, items}].
@@ -316,7 +362,8 @@ function mixHtml(key, s) {
   return `<button class="mix" data-sum="${esc(key)}" title="${esc(title)}" aria-label="${esc(title)}"><span class="bar">${bar}</span>${s.ps.length}</button>`;
 }
 
-function renderGrid() {
+// Build the grid's HTML and its model (GRID: summary cells and where folded rows are drawn).
+function gridHtml() {
   const cell = {};
   M.positions.filter(visible).forEach(p => (cell[`${p.authority}|${p.case}`] ||= []).push(p));
   GRID = { sum: {}, posCell: {}, caseCol: {} };
@@ -359,7 +406,10 @@ function renderGrid() {
     });
   });
   html += `</tbody></table><svg class="links"></svg></div>`;
-  $("#view").innerHTML = html;
+  return M.authorities.some(nameMatches) ? html : noMatch();
+}
+function renderGrid() {
+  $("#view").innerHTML = gridHtml();
   drawLinks();
 }
 function foldAll(on) {
@@ -474,22 +524,33 @@ function summaryDetail(s) {
 const DETAIL = { position: positionDetail, case: caseDetail, authority: authorityDetail, summary: summaryDetail };
 const EMPTY_DETAIL = `<p class="empty">Pick a dot to see who holds what, whose reading it is, and the source.</p>`;
 
-function select(kind, id) {
-  const pool = kind === "summary" ? GRID.sum : byId;
-  const item = Object.hasOwn(pool, id) && Object.hasOwn(DETAIL, kind) ? pool[id] : null;
+// Scroll the grid (not the page) so the selected element is in view.
+function revealInGrid(el) {
+  const sc = el?.closest(".scroller");
+  if (!sc) return;
+  const b = sc.getBoundingClientRect(), r = el.getBoundingClientRect();
+  const stickyLeft = $("th.name", sc)?.offsetWidth || 0, stickyTop = $("thead", sc)?.offsetHeight || 0;
+  if (r.left < b.left + stickyLeft || r.right > b.right) sc.scrollLeft += r.left - b.left - stickyLeft - (b.width - stickyLeft) / 2;
+  if (!el.closest("thead") && (r.top < b.top + stickyTop || r.bottom > b.bottom)) sc.scrollTop += r.top - b.top - stickyTop - (b.height - stickyTop) / 2;
+}
+function select(kind, id, scroll = false) {
+  const pool = kind === "summary" ? GRID.sum : Object.hasOwn(POOL, kind) ? POOL[kind] : {};
+  const item = Object.hasOwn(DETAIL, kind) && Object.hasOwn(pool, id) ? pool[id] : null;
   document.querySelectorAll(".chip.sel, .mix.sel, th.case.sel").forEach(el => el.classList.remove("sel"));
   if (!item) { state.sel = null; $("#detail").innerHTML = EMPTY_DETAIL; return state.tab === "grid" && drawLinks(); }
   state.sel = { kind, id };
   $("#detail").innerHTML = DETAIL[kind](item);
   const el = kind === "summary" ? $(`[data-sum="${CSS.escape(id)}"]`) : kind === "authority" ? null : gridEl(id);
   el?.classList.add("sel");
+  revealInGrid(el);
   if (state.tab === "grid") drawLinks();
-  if (matchMedia("(max-width: 960px)").matches) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
+  if (scroll && matchMedia("(max-width: 960px)").matches) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function renderTensions() {
-  const contra = M.links.filter(l => l.type === "contradicts");
-  const opp = M.links.filter(l => l.type === "opposes");
+  const shown = l => [l.from, l.to].some(id => byId[byId[id]?.authority] && nameMatches(byId[byId[id].authority]));
+  const contra = M.links.filter(l => l.type === "contradicts" && shown(l));
+  const opp = M.links.filter(l => l.type === "opposes" && shown(l));
   const pos = id => byId[id];
   const side = id => `${byId[pos(id).authority].name} (${caseLabel(byId[pos(id).case])})`;
   const item = l => `<section><div class="row"><button class="linkbtn" data-go="position:${esc(l.from)}">${esc(side(l.from))}</button>
@@ -553,7 +614,8 @@ function opinionMatrix(ps, stances) {
 function renderOpinions() {
   const ps = M.positions.filter(visible);
   const stances = stanceOrder(ps);
-  const cases = M.cases.filter(c => !state.opCase || c.id === state.opCase);
+  if (!ps.length && state.q) return void ($("#view").innerHTML = noMatch());
+  const cases = M.cases.filter(c => (!state.opCase || c.id === state.opCase) && (!state.q || ps.some(p => p.case === c.id)));
   const options = M.cases.map(c => `<option value="${esc(c.id)}"${c.id === state.opCase ? " selected" : ""}>${esc(caseLabel(c))}</option>`).join("");
   $("#view").innerHTML = `<div class="list">
     <h2>Across the principle</h2>
@@ -566,27 +628,36 @@ function renderOpinions() {
 
 const RENDER = { grid: renderGrid, opinion: renderOpinions, tensions: renderTensions };
 const TABS = Object.keys(RENDER);
-function writeHash() {
-  const h = new URLSearchParams({ p: M.principle.id });
-  if (state.tab !== "grid") h.set("tab", state.tab);
+const parseSel = s => { const [kind, id] = String(s || "").split(/:(.*)/); return Object.hasOwn(DETAIL, kind) && id ? { kind, id } : null; };
+const startSel = name => parseSel(START[name]?.start);
+// pushFrom: the hash before an explicit user action. When the action changed it, the change gets
+// its own history entry, so Back steps through it; otherwise the entry is just normalised.
+function writeHash(pushFrom) {
+  const h = new URLSearchParams({ p: M.principle.id, tab: state.tab });
   if (state.opCase) h.set("case", state.opCase);
   fold.forEach(k => h.append("f", k));
-  history.replaceState(null, "", `#${h}`);
+  if (state.sel) h.set("sel", `${state.sel.kind}:${state.sel.id}`);
+  const url = `#${h}`;
+  if (pushFrom && pushFrom !== url) { history.replaceState(null, "", pushFrom); history.pushState(null, "", url); }
+  else history.replaceState(null, "", url);
 }
-// Apply the URL hash to the view state; returns the principle it names, if any.
+// Apply the URL hash to the view state. Returns the principle it names and the selection it asks
+// for: null for a bad sel, undefined when there is none (the principle's starting point applies).
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
   fold.clear(); h.getAll("f").forEach(k => fold.add(k));
-  state.tab = TABS.includes(h.get("tab")) ? h.get("tab") : "grid";
+  state.tab = TABS.includes(h.get("tab")) ? h.get("tab") : defaultTab();
   state.opCase = h.get("case") || "";
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === state.tab));
-  return h.get("p");
+  return { p: h.get("p"), sel: h.has("sel") ? parseSel(h.get("sel")) : undefined };
 }
 function render() {
   if (!M) return;
   if (!M.cases.some(c => c.id === state.opCase)) state.opCase = "";
+  document.body.dataset.view = state.tab;
+  if (state.tab !== "grid") gridHtml(); // a folded summary can be selected from any tab
   RENDER[state.tab]();
-  if (state.sel) select(state.sel.kind, state.sel.id);
+  select(state.sel?.kind, state.sel?.id);
   writeHash();
 }
 
@@ -613,19 +684,29 @@ function assemble(principle, caseDocs, registry) {
 
 // Drop the current map and its view, so a failed load leaves nothing stale behind.
 function clearMap() {
-  M = null; byId = {}; state.sel = null; GRID = { sum: {}, posCell: {}, caseCol: {} };
-  $("#view").innerHTML = ""; $("#detail").innerHTML = EMPTY_DETAIL;
+  M = null; byId = {}; POOL = {}; state.sel = null; GRID = { sum: {}, posCell: {}, caseCol: {} };
+  $("#view").innerHTML = ""; $("#detail").innerHTML = EMPTY_DETAIL; $("#starts").innerHTML = "";
   $("#title-he").textContent = ""; $("#lede").textContent = "Loading…";
 }
-async function load(name) {
+function renderStarts() {
+  const picks = (START[M.principle.id]?.picks || []).map(([label, s]) => [label, parseSel(s)])
+    .filter(([, s]) => s && Object.hasOwn(POOL[s.kind] || {}, s.id));
+  const who = s => { const x = byId[s.id]; return (byId[x.authority] || x).name.replace(/ \(.*\)$/, ""); };
+  $("#starts").innerHTML = picks.length ? `<span class="muted">Start here:</span>${picks.map(([label, s]) =>
+    `<button data-go="${esc(`${s.kind}:${s.id}`)}">${esc(label)}: ${esc(who(s))}</button>`).join("")}` : "";
+}
+async function load(name, sel) {
   clearMap();
   const dir = `data/${encodeURIComponent(name)}`;
   const [registry, sages, principle] = await getAll(["data/authorities.json", "data/sages.json", `${dir}/principle.json`]);
   const caseDocs = await getAll(principle.cases.map(c => `${dir}/cases/${encodeURIComponent(c)}.json`));
-  M = assemble(principle, caseDocs, registry); SAGES = sages.sages; state.sel = null;
+  M = assemble(principle, caseDocs, registry); SAGES = sages.sages; state.sel = sel === undefined ? startSel(name) : sel;
   $("#detail").innerHTML = EMPTY_DETAIL;
   byId = Object.fromEntries([...M.authorities, ...M.cases, ...M.positions, ...(M.external_propositions || [])].map(x => [x.id, x]));
+  const index = xs => Object.fromEntries(xs.map(x => [x.id, x]));
+  POOL = { position: index(M.positions), case: index(M.cases), authority: index(M.authorities) };
   $("#title-he").textContent = M.principle.he;
+  renderStarts();
   $("#lede").textContent = `${M.principle.en} ${M.positions.length} positions of ${M.authorities.length} authorities across ${M.cases.length} cases, and ${M.links.length} links between them, each marked with whose reading it is.`;
   render();
 }
@@ -640,18 +721,26 @@ document.addEventListener("click", e => {
   }
   if (t.dataset.fold) { fold.has(t.dataset.fold) ? fold.delete(t.dataset.fold) : fold.add(t.dataset.fold); return render(); }
   if (t.dataset.foldall) { foldAll(t.dataset.foldall === "fold"); return render(); }
-  if (t.dataset.sum) return select("summary", t.dataset.sum);
-  if (t.dataset.pos) return select("position", t.dataset.pos);
+  if (t.dataset.sum) return select("summary", t.dataset.sum, true);
+  if (t.dataset.pos) return select("position", t.dataset.pos, true);
   if (t.dataset.go) {
     const [kind, id] = t.dataset.go.split(/:(.*)/);
     if (kind === "case" && state.tab === "opinion") { state.opCase = id; render(); }
-    select(kind, id);
+    select(kind, id, true);
     if (kind === "case" && state.tab === "opinion" && !matchMedia("(max-width: 960px)").matches) $("#op-cases").scrollIntoView({ block: "start" });
     return;
   }
-  if (t.dataset.case) return select("case", t.dataset.case);
-  if (t.dataset.auth) return select("authority", t.dataset.auth);
+  if (t.dataset.case) return select("case", t.dataset.case, true);
+  if (t.dataset.auth) return select("authority", t.dataset.auth, true);
 });
+// Every user click or choice lands in the hash, so the page can be shared as it stands, and
+// each one that changes the view is a history entry. Hash writes never fire hashchange.
+let navFrom = "";
+["click", "change"].forEach(type => {
+  document.addEventListener(type, () => { navFrom = location.hash; }, true);
+  document.addEventListener(type, () => M && writeHash(navFrom));
+});
+$("#filter").addEventListener("input", e => { state.q = normName(e.target.value.trim()); render(); });
 ["#final-only", "#hide-ai", "#all-links"].forEach(s => $(s).addEventListener("change", render));
 document.addEventListener("change", e => { if (e.target.id === "op-case") { state.opCase = e.target.value; render(); } });
 document.addEventListener("keydown", e => {
@@ -659,21 +748,24 @@ document.addEventListener("keydown", e => {
   if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); t.click(); }
 });
 addEventListener("hashchange", () => {
-  const want = readHash();
+  const { p: want, sel } = readHash();
   const known = [...$("#principle").options].some(o => o.value === want);
-  if (known && want !== M?.principle.id) { $("#principle").value = want; return load(want).catch(showLoadError); }
-  if (M) render();
+  if (known && want !== M?.principle.id) { $("#principle").value = want; return load(want, sel).catch(showLoadError); }
+  if (!M) return;
+  state.sel = sel === undefined ? startSel(M.principle.id) : sel;
+  render();
 });
 addEventListener("resize", () => state.tab === "grid" && drawLinks());
 document.addEventListener("scroll", e => e.target.classList?.contains("scroller") && drawLinks(), true);
 async function init() {
   const principles = await getJson("data/principles.json");
   if (!Array.isArray(principles) || !principles.length) throw new Error("data/principles.json lists no principles");
-  $("#principle").innerHTML = principles.map(p => `<option value="${esc(p.id)}">${esc(p.id)}</option>`).join("");
-  const want = readHash();
+  const label = p => p.he && p.en ? `${p.he} · ${p.en.split(":")[0]}` : p.id;
+  $("#principle").innerHTML = principles.map(p => `<option value="${esc(p.id)}">${esc(label(p))}</option>`).join("");
+  const { p: want, sel } = readHash();
   const id = principles.some(p => p.id === want) ? want : principles[0].id;
   $("#principle").value = id;
-  await load(id);
+  await load(id, id === want ? sel : undefined);
 }
 $("#principle").addEventListener("change", e => load(e.target.value).catch(showLoadError));
 renderLegend();
