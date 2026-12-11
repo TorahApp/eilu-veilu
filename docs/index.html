@@ -101,6 +101,7 @@ svg.links path { fill: none; stroke-width: 1.6; opacity: .85; }
 #detail ul { padding-left: 18px; margin: 4px 0; }
 #detail li { margin: 3px 0; }
 .pill { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); }
+.pill.asked { border-color: var(--safek); color: var(--safek); }
 .stance { color: #fff; border: 0; background: var(--c); }
 .linkbtn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline; }
 .refs a { margin-right: 8px; white-space: nowrap; }
@@ -187,7 +188,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
       <p><b>How it was made.</b> An AI model read the Gemara and drafted the map. Other AI models reviewed it against the text. Scripts check that every reference exists and that every Hebrew/Aramaic quote really appears in the segment it cites. No person has yet reviewed the content.</p>
       <p><b>More reliable:</b> the references and the quotes (checked mechanically against the text), and positions marked as the authority's own words.</p>
       <p><b>Less reliable:</b> which side a reading puts someone on, where the sugya ends up (the status), and the links between positions. Least reliable: rows marked <i>model-inferred</i>, where the Gemara does not say it outright and the reading is the model's own (drawn dotted or dashed; the "Hide model-inferred" checkbox hides them). The Tensions tab is machine-generated: each item is a question to take to the text, not a finding.</p>
-      <p><b>What is missing.</b> Only the Bavli, and only Tannaim and Amoraim. No Yerushalmi, Rishonim, Rambam, Shulchan Arukh or Acharonim yet. Sugyot were found by searching for the term, so a sugya that uses the idea without the word may be missing.</p>
+      <p><b>What is missing.</b> Only the Bavli: its Tannaim and Amoraim, plus Tosafot on ברירה (Tosafot's own views and the questions it asks on the Amoraim, marked "asked by Tosafot"). No Yerushalmi, Rambam, Shulchan Arukh, other Rishonim or Acharonim yet. Sugyot were found by searching for the term, so a sugya that uses the idea without the word may be missing.</p>
       <p><b>Good for:</b> finding the sugyot on a topic, seeing the shape of a machloket across Shas, and questions to bring to your learning. <b>Not for:</b> practical halacha (ask a rav), replacing learning the sugya inside, or citing as an authority on what someone holds.</p>
       <p><b>Found a mistake?</b> <a href="https://github.com/TorahApp/eilu-veilu/issues">Open an issue</a> with the reference and what the text says.</p>
     </div>
@@ -248,7 +249,8 @@ const state = { tab: "grid", sel: null, opCase: "", q: "" };
 // Per principle: what a cold visit selects, and the "Start here" picks. Each is "<kind>:<id>".
 const START = {
   bereira: { start: "position:p_yochanan_barrel", picks: [
-    ["Self-contradiction", "position:p_yehuda_gleanings"], ["Kashya", "position:p_hoshaya_barrel"], ["Switch", "authority:r_shimon"]] },
+    ["Self-contradiction", "position:p_yehuda_gleanings"], ["Kashya", "position:p_hoshaya_barrel"], ["Switch", "authority:r_shimon"],
+    ["Tosafot's question", "position:p_shmuel_barrel"]] },
   davar_shelo_ba: { start: "position:p_rabs_cistern_stam", picks: [
     ["Self-contradiction", "position:p_shmuel_surplus"], ["Kashya", "position:p_ybn_konam_rhbry"], ["Switch", "authority:r_meir"]] },
 };
@@ -283,6 +285,10 @@ const dafUrl = ref => { const [book, loc] = splitRef(ref); const amud = loc.spli
 const refLinks = refs => `<span class="refs">${(refs || []).map(r => `<a href="${esc(textUrl(r))}" target="_blank" rel="noopener">${esc(r)}</a> <a class="daf" href="${esc(dafUrl(r))}" target="_blank" rel="noopener" title="Open the page in the daf viewer">daf</a>`).join("")}</span>`;
 const tractate = c => c.refs[0].replace(/ \S+$/, "");
 const caseLabel = c => c.refs[0].replace(/:\d+$/, "");
+// Who asks a "contradicts" question: the anonymous Gemara (default), the sage himself, or a later authority.
+const raiserOf = l => l.raised_by || "stam";
+const askedBy = l => l.type === "contradicts" && raiserOf(l) !== "stam" && raiserOf(l) !== "self"
+  ? ` <span class="pill asked">asked by ${esc(byId[raiserOf(l)]?.name || raiserOf(l))}</span>` : "";
 const authorityName = id => id === "self" ? "his own words" : id === "stam" ? "the anonymous Gemara" : (byId[id]?.name || id);
 
 const normName = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0591-\u05c7]/g, "");
@@ -476,7 +482,7 @@ function linkLine(l, fromSide) {
   const sentence = fromSide ? `This ${verb} ${endpoint(l.to)}` : `${endpoint(l.from)} ${verb} this`;
   const res = l.resolution ? `<br>${resolutionHtml(l.resolution)}` : "";
   const scope = scopeHtml(l);
-  return `<li>${sentence}. <span class="he">${esc(l.quote_he)}</span> ${refLinks(l.refs)}${l.evidence === "llm_inferred" ? ' <span class="pill">model-inferred</span>' : ""}${scope ? "<br>" + scope : ""}${l.note ? `<br><span class="muted">${esc(l.note)}</span>` : ""}${res}</li>`;
+  return `<li>${sentence}.${askedBy(l)} <span class="he">${esc(l.quote_he)}</span> ${refLinks(l.refs)}${l.evidence === "llm_inferred" ? ' <span class="pill">model-inferred</span>' : ""}${scope ? "<br>" + scope : ""}${l.note ? `<br><span class="muted">${esc(l.note)}</span>` : ""}${res}</li>`;
 }
 
 function positionDetail(p) {
@@ -550,17 +556,21 @@ function select(kind, id, scroll = false) {
 function renderTensions() {
   const shown = l => [l.from, l.to].some(id => byId[byId[id]?.authority] && nameMatches(byId[byId[id].authority]));
   const contra = M.links.filter(l => l.type === "contradicts" && shown(l));
+  const raisers = [...new Set(contra.map(raiserOf))].sort((x, y) => (x !== "stam") - (y !== "stam"));
+  const contraTitle = r => r === "stam" ? "Self-contradictions the Gemara raises"
+    : r === "self" ? "Contradictions the sage himself notes" : `Questions ${byId[r]?.name || r} asks on the Gemara's sages`;
   const opp = M.links.filter(l => l.type === "opposes" && shown(l));
   const pos = id => byId[id];
   const side = id => `${byId[pos(id).authority].name} (${caseLabel(byId[pos(id).case])})`;
   const item = l => `<section><div class="row"><button class="linkbtn" data-go="position:${esc(l.from)}">${esc(side(l.from))}</button>
-      <span class="muted">${esc(linkInfo(l)[1])}</span>
+      <span class="muted">${esc(linkInfo(l)[1])}</span>${askedBy(l)}
       <button class="linkbtn" data-go="position:${esc(l.to)}">${esc(side(l.to))}</button></div>
       <div class="he">${esc(l.quote_he)}</div>${refLinks(l.refs)} ${scopeHtml(l)}
       ${l.resolution ? `<div>${resolutionHtml(l.resolution)}</div>` : ""}</section>`;
   $("#view").innerHTML = `<div class="list">
     <h2>Open questions</h2>${(M.open_questions || []).map(q => `<section>${esc(q.q)}<div>${refLinks(q.refs)}</div></section>`).join("")}
-    <h2>Self-contradictions the Gemara raises (${contra.length})</h2>${contra.map(item).join("")}
+    ${raisers.map(r => { const xs = contra.filter(l => raiserOf(l) === r);
+      return `<h2>${esc(contraTitle(r))} (${xs.length})</h2>${xs.map(item).join("")}`; }).join("")}
     <h2>Disputes (${opp.length})</h2>${opp.map(item).join("")}</div>`;
 }
 
