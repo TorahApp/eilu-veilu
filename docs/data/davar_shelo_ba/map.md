@@ -261,7 +261,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 32 
 
 ### contradicts
 
-- Shmuel on `wife_surplus` (ein, per the Gemara) -> Shmuel on `konam_hands` (yesh, per the Gemara). Nedarim 85a:9; Nedarim 85b:1; Ketubot 59a:7. Resolution: **answered**, answer of Rav Huna b. R. Yehoshua (Ketubot 59a:12; Nedarim 85b:6; Ketubot 59b:4): The ruling like R. Yochanan ben Nuri is not about this principle: she vowed on her hands, which exist. Rav Yosef's answer (konamot differ) falls to Abaye first. In Ketubot, after this answer is pressed, Rav Ashi gives another: a konam is a sanctity of the body.
+- Shmuel on `wife_surplus` (ein, per the Gemara) -> Shmuel on `konam_hands` (yesh, per the Gemara). Nedarim 85a:9; Nedarim 85b:1; Ketubot 59a:7. Raised by the Gemara. Resolution: **answered**, answer of Rav Huna b. R. Yehoshua (Ketubot 59a:12; Nedarim 85b:6; Ketubot 59b:4): The ruling like R. Yochanan ben Nuri is not about this principle: she vowed on her hands, which exist. Rav Yosef's answer (konamot differ) falls to Abaye first. In Ketubot, after this answer is pressed, Rav Ashi gives another: a konam is a sanctity of the body.
 
 ## Open questions
 

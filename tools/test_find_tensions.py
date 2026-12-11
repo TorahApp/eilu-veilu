@@ -4,8 +4,9 @@ Run from tools/: python3 -m unittest test_find_tensions
 """
 import unittest
 
-from find_tensions import (KNOWN_FALSE_POSITIVES, external_checks, find_tensions, md_principle, new_candidates, recall,
-                            shared_authorities)
+from check_map import raised_by_errors
+from find_tensions import (KNOWN_FALSE_POSITIVES, by_raiser, external_checks, find_tensions, md_principle, new_candidates,
+                            recall, shared_authorities, summary)
 
 
 def pos(id, authority, case, stance, according_to="stam", status="maskana", **extra):
@@ -17,9 +18,13 @@ def link(type, frm, to, **extra):
     return {"id": f"l_{frm}_{type}_{to}", "type": type, "from": frm, "to": to, "refs": ["Ref link"], **extra}
 
 
+ERAS = {"tos": "Rishon", "amora": "Amora"}
+
+
 def make_map(positions, links=(), pid="p1", external=()):
-    authorities = sorted({p["authority"] for p in positions} | {p["according_to"] for p in positions})
-    return {"principle": {"id": pid}, "authorities": [{"id": a, "name": a} for a in authorities],
+    authorities = sorted({p["authority"] for p in positions} | {p["according_to"] for p in positions} | set(ERAS))
+    return {"principle": {"id": pid},
+            "authorities": [{"id": a, "name": a} | ({"era": ERAS[a]} if a in ERAS else {}) for a in authorities],
             "positions": list(positions), "links": list(links), "external_propositions": list(external)}
 
 
@@ -113,6 +118,99 @@ class SelfTest(unittest.TestCase):
         cands = new_candidates(m, found)
         self.assertEqual([frozenset(t["ids"]) for t in cands], [frozenset({"a", "c"})])
         self.assertEqual(cands[0]["echoes"], "l_a_contradicts_b")
+
+
+class RecallByRaiser(unittest.TestCase):
+    def rows(self):
+        return [pos("a", "x", "c1", "yesh"), pos("b", "x", "c2", "ein"), pos("c", "x", "c3", "ein", according_to="tos"),
+                pos("d", "x", "c4", "ein"), pos("e", "x", "c5", "yesh", according_to="amora")]
+
+    def known(self, frm, to, **extra):
+        return link("contradicts", frm, to, resolution={"outcome": "answered"}, **extra)
+
+    def test_gemara_and_commentator_are_scored_apart(self):
+        m = make_map(self.rows(), [self.known("a", "b"), self.known("a", "c", raised_by="tos"),
+                                   self.known("e", "d", raised_by="amora")])
+        groups = by_raiser(recall(m, find_tensions(m)))
+        self.assertEqual(list(groups), ["stam", "tos"])
+        self.assertEqual([r["link"] for r in groups["stam"]], ["l_a_contradicts_b", "l_e_contradicts_d"])
+
+    def test_commentator_row_is_marked_as_its_own(self):
+        m = make_map(self.rows(), [self.known("a", "c", raised_by="tos")])
+        r = recall(m, find_tensions(m))[0]
+        self.assertEqual([r["found"], r["own_rows"]], [True, ["c"]])
+
+    def test_commentator_links_are_not_new_candidates(self):
+        m = make_map(self.rows(), [self.known("a", "c", raised_by="tos")])
+        cands = {frozenset(t["ids"]) for t in new_candidates(m, find_tensions(m))}
+        self.assertNotIn(frozenset({"a", "c"}), cands)
+        self.assertIn(frozenset({"a", "b"}), cands)
+
+    def test_report_and_summary_have_one_recall_per_raiser(self):
+        m = make_map(self.rows(), [self.known("a", "b"), self.known("a", "c", raised_by="tos")])
+        found = find_tensions(m)
+        p = {"id": "p1", "he": "", "recall": recall(m, found), "candidates": new_candidates(m, found)}
+        text = "\n".join(md_principle(p, {}, [], {"tos": "Tosafot"}))
+        self.assertIn("## Recall on the Gemara's own contradictions", text)
+        self.assertIn("## Recall on Tosafot's contradictions", text)
+        self.assertIn("`c`*", text)
+        line = summary({"principles": [p], "shared_authorities": {}})
+        self.assertIn("stam 1 of 1 (100%); tos 1 of 1 (100%)", line)
+
+    def test_found_through_a_cited_row(self):
+        # f rests on k, and k is in a standoff with w: the tension on (f, k) cites w, so a kashya on (f, w) is found.
+        rows = [pos("f", "x", "c2", "ein"), pos("k", "x", "c1", "ein"), pos("w", "x", "c1", "not_this_principle")]
+        links = [link("follows_from", "f", "k"), link("defeats_inference", "w", "k"), link("defeats_inference", "k", "w"),
+                 link("contradicts", "f", "w", resolution={"outcome": "answered"}, raised_by="tos")]
+        m = make_map(rows, links)
+        r = recall(m, find_tensions(m))[0]
+        self.assertEqual([r["found"], r["cited"]], [True, True])
+
+    def standoff_map(self, f_extra, w_extra):
+        rows = [pos("f", "x", "c2", "ein", **f_extra), pos("k", "x", "c1", "ein", according_to="r1"),
+                pos("w", "x", "c1", "yesh", **w_extra)]
+        links = [link("follows_from", "f", "k"), link("defeats_inference", "w", "k"), link("defeats_inference", "k", "w"),
+                 link("contradicts", "f", "w", resolution={"outcome": "answered"}, raised_by="tos")]
+        return make_map(rows, links)
+
+    def test_cited_row_under_another_reader_does_not_count(self):
+        m = self.standoff_map({"according_to": "r1"}, {"according_to": "r2"})
+        self.assert_cited_but_not_credited(m)
+
+    def test_cited_row_on_another_branch_does_not_count(self):
+        m = self.standoff_map({"branch": "B1"}, {"branch": "B2"})
+        self.assert_cited_but_not_credited(m)
+
+    def assert_cited_but_not_credited(self, m):
+        found = find_tensions(m)
+        self.assertTrue(any(t["kind"] == "unanswered" and t["cited"] == ["w"] for t in found))
+        self.assertFalse(recall(m, found)[0]["found"])
+
+    def test_cited_rows_of_an_explained_pair_do_not_count(self):
+        rows = [pos("a", "x", "c1", "yesh", according_to="r"), pos("b", "x", "c2", "ein"),
+                pos("b2", "x", "c2", "not_this_principle", according_to="r")]
+        m = make_map(rows, [link("contradicts", "a", "b2", resolution={"outcome": "answered"}, raised_by="tos")])
+        self.assertFalse(recall(m, find_tensions(m))[0]["found"])
+
+
+class RaisedByCheck(unittest.TestCase):
+    def kashya(self, **extra):
+        return {"type": "contradicts", "evidence": "llm_inferred", **extra}
+
+    def test_absent_raiser_defaults_to_the_gemara(self):
+        self.assertEqual(raised_by_errors("l", self.kashya(evidence="stam_attributes"), {}), [])
+
+    def test_null_or_non_string_raiser_is_rejected(self):
+        for bad in (None, 3, ["tos"]):
+            self.assertTrue(raised_by_errors("l", self.kashya(raised_by=bad), {"tos": "Rishon"}), bad)
+
+    def test_commentator_kashya_needs_a_commentator_raiser(self):
+        eras = {"tos": "Rishon"}
+        self.assertEqual(raised_by_errors("l", self.kashya(evidence="commentator", raised_by="tos"), eras), [])
+        self.assertTrue(raised_by_errors("l", self.kashya(evidence="commentator"), eras))
+
+    def test_raiser_only_on_contradicts(self):
+        self.assertTrue(raised_by_errors("l", {"type": "opposes", "evidence": "llm_inferred", "raised_by": "stam"}, {}))
 
 
 class AcrossPrinciples(unittest.TestCase):

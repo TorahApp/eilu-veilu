@@ -1,4 +1,4 @@
-# Map schema (v0.4)
+# Map schema (v0.5)
 
 ## Files
 
@@ -30,7 +30,7 @@ points the right way, or whether the map is complete. That is left to review.
 | Key | What it holds |
 |-----|---------------|
 | `principle` | `{id, he, en, stances}`. `stances` lists the positions one can hold on it: `yesh`, `ein`, `split` (yes in one domain, no in another), `safek` (the authority is unsure in this case). |
-| `authorities` | `{id, name, he, era, sage}`. `era` is `Tanna`, `Amora`, `Rishon` or `Acharon`. `sage` is optional: the slug in `docs/data/sages.json` (built by `tools/build_sages.py`). Stored in `authorities.json`; a principle's map has the ones it uses. |
+| `authorities` | `{id, name, he, era, sage}`. `era` is `Tanna`, `Amora`, `Rishon` or `Acharon`. `sage` is optional: the slug in `docs/data/sages.json` (built by `tools/build_sages.py`). Stored in `authorities.json`; a principle's map has the ones it uses. A sage of the transitional generation takes the era of the registry's generation: `tanna-6` is `Tanna`, so R. Chiya and R. Hoshaya are Tannaim here, though some scholars count R. Hoshaya as an Amora. |
 | `cases` | `{id, summary, refs}`. A case is the concrete situation a sugya rules on. |
 | `positions` | See below. |
 | `links` | See below. |
@@ -38,8 +38,9 @@ points the right way, or whether the map is complete. That is left to review.
 | `open_questions` | `{q, refs}`: questions the map surfaces. |
 | `excluded_hits` | `{ref, reason}`: search hits that are not this principle. |
 
-Refs use Sefaria segment form: `Beitzah 37b:11`. Quotes are exact substrings
-of a ref's Aramaic, nikud stripped. The repo stores refs, quotes and our own
+Refs use Sefaria segment form: `Beitzah 37b:11` for the Bavli, and
+`Tosafot on Eruvin 37b:14:1` (amud, comment, paragraph) for Tosafot. Quotes are
+exact substrings of a ref's Hebrew or Aramaic, nikud stripped. The repo stores refs, quotes and our own
 English annotations, never a translation.
 
 ## Positions
@@ -82,7 +83,7 @@ endpoints.
 |------|-----------|---------|
 | `follows_from` | position → position | `from` is derived from `to` (לטעמיה). `to` is the premise. |
 | `opposes` | position → position | Two sides of one machloket: same case, different authorities. |
-| `contradicts` | position → position | Same authority, apparent self-contradiction. Carries a `resolution`. |
+| `contradicts` | position → position | Same authority, apparent self-contradiction (a kashya). Carries a `resolution`, and may say who raised it (`raised_by`). |
 | `defeats_inference` | position → position | `from` blocks the inference that produced `to` (דילמא שאני התם). |
 | `reverses_attribution` | position → position | `from` is the swapped reading (איפוך) of `to`. Same authority and case. |
 | `alternative_reading` | position → position | `from` is another reading of the same authority in the same case, e.g. a qualified version or a second report. |
@@ -91,6 +92,15 @@ endpoints.
 
 Every link has `id`, `type`, `from`, `to`, `refs`, `quote_he`, `evidence`, and
 optionally `note`, `status` (as for positions; default `maskana`) and `branch`.
+
+Only `contradicts` has `raised_by`: who asks the kashya. It is `stam` (the
+Gemara itself; the default when absent), `self`, or an authority id, e.g.
+`tosafot` for a question Tosafot raise against two rows. The link's `evidence`
+must fit `raised_by` as a tier fits `according_to` (`stam_attributes` for the
+Gemara, `commentator` for Tosafot), unless it is `llm_inferred`. This keeps the
+Gemara's kashyot and a commentator's apart: `tools/find_tensions.py` scores its
+recall on each separately. A Tanna or Amora who raises one counts with the
+Gemara's.
 
 Only `contradicts` has a `resolution: {outcome, refs, evidence, according_to, note}`:
 - `outcome` is `answered`, `teyuvta` (the challenge stands and the challenged

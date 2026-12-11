@@ -48,9 +48,10 @@ def authority_rows(registry):
 
 
 def used_authority_ids(m):
-    """Every authority a principle names: as holder, as reader, or as the source of an answer."""
+    """Every authority a principle names: as holder, as reader, as who raised a kashya, or as the source of an answer."""
     rows = m["positions"] + m.get("external_propositions", [])
     return {r["authority"] for r in rows} | {p["according_to"] for p in m["positions"]} | \
+        {l.get("raised_by") for l in m["links"]} | \
         {l["resolution"].get("according_to") for l in m["links"] if "resolution" in l}
 
 
