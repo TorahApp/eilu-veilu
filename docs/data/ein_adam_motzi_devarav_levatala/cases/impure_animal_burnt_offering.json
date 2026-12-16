@@ -1,0 +1,96 @@
+{
+ "case": {
+  "id": "impure_animal_burnt_offering",
+  "title": "Unspecified or unfit offering",
+  "summary": "The Mishna rules that saying 'this is in place of a burnt offering' (without specifying one) or declaring an impure or blemished animal 'a burnt offering' accomplishes nothing. Rav Yehuda citing Rav says the Mishna is not like R. Meir, who holds a person does not utter words in vain; Rashi and Tosafot's primary reading both apply Rav to the first clause, while Tosafot's 'some explain' applies it to the second.",
+  "refs": [
+   "Temurah 27b:14",
+   "Temurah 27b:15",
+   "Temurah 27b:16"
+  ],
+  "features": {
+   "wording": "harei_zo",
+   "owner": "own"
+  },
+  "features_note": "The speaker points directly at his own animals: 'הרי זו תחת עולה' / 'הרי אלו עולה' (Temurah 27b:14-15; cf. 'שיש לי בבית', 27b:14; Rambam, Substitution 2:1: 'על בהמת חלין שיש לו')."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_impure_rav",
+   "authority": "mishna_temurah_27b",
+   "case": "impure_animal_burnt_offering",
+   "stance": "ein",
+   "according_to": "rav",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Temurah 27b:14",
+    "Temurah 27b:15",
+    "Temurah 27b:16",
+    "Rashi on Temurah 27b:16:1",
+    "Tosafot on Temurah 27b:16:1"
+   ],
+   "quote_he": "אמר רב יהודה אמר רב: מתניתין דלא כרבי מאיר",
+   "note": "Both Rashi (27b:16:1) and Tosafot's primary reading (27b:16:1) put Rav on the first clause ('in place of a burnt offering' or 'sin offering'); Tosafot's 'some explain' (יש מפרשים) puts Rav on the second clause (declaring an impure or blemished animal 'a burnt offering')."
+  },
+  {
+   "id": "p_meir_impure_rav",
+   "authority": "r_meir",
+   "case": "impure_animal_burnt_offering",
+   "stance": "yesh",
+   "according_to": "rav",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Temurah 27b:16",
+    "Rashi on Temurah 27b:16:1",
+    "Tosafot on Temurah 27b:16:1"
+   ],
+   "quote_he": "דאי כרבי מאיר — הא אין אדם מוציא דבריו לבטלה",
+   "note": "Both commentators read Rav on the first clause ('in place of a burnt offering/sin offering'): Rashi (27b:16:1) says R. Meir obligates him to give its value ('נותן דמיו'), whereas Tosafot's first reading (27b:16:1) says he meant the offering he has at home ('דעתיה אחטאת שיש לו בבית'). Tosafot's 'some explain' reads Rav on the second clause (impure or blemished animal), where R. Meir treats 'burnt offering' as consecrating its value ('לשם דמים')."
+  },
+  {
+   "id": "p_rambam_impure",
+   "authority": "rambam",
+   "case": "impure_animal_burnt_offering",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Substitution 2:1",
+    "Mishneh Torah, Sacrificial Procedure 15:6",
+    "Kessef Mishneh on Mishneh Torah, Substitution 2:1:1",
+    "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 15:6:1"
+   ],
+   "quote_he": "אבל אם אמר על בהמת חלין הרי זו תחת עולה או הרי זו תחת חטאת לא אמר כלום",
+   "note": "Rules like the anonymous Mishna of Temurah 27b on both clauses: saying 'in place of a burnt offering' without specifying one (Substitution 2:1) and declaring an impure animal 'a burnt offering' (Sacrificial Procedure 15:6) accomplish nothing. Neither the Rambam nor Kesef Mishneh names this principle directly."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mishna_meir_impure",
+   "type": "opposes",
+   "from": "p_mishna_impure_rav",
+   "to": "p_meir_impure_rav",
+   "refs": [
+    "Temurah 27b:16"
+   ],
+   "quote_he": "מתניתין דלא כרבי מאיר, דאי כרבי מאיר — הא אין אדם מוציא דבריו לבטלה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_impure_rules_like_mishna",
+   "type": "rules_like",
+   "from": "p_rambam_impure",
+   "to": "p_mishna_impure_rav",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Substitution 2:1:1",
+    "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 15:6:1"
+   ],
+   "quote_he": "משנה בס״פ כיצד מערימין",
+   "evidence": "commentator"
+  }
+ ]
+}

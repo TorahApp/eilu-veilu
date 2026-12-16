@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "consecrating_self",
+  "title": "One who consecrates himself",
+  "summary": "A baraita rules that one who consecrates himself continues to work and eat, having consecrated only his monetary value. The Gemara proves this baraita reflects R. Meir's principle, because unlike a slave a free person does not stand to be sold, so Rabbanan cannot read the consecration as intending value.",
+  "refs": [
+   "Gittin 39a:1",
+   "Gittin 39a:2",
+   "Gittin 39a:3"
+  ],
+  "features": {
+   "wording": "harei_zo",
+   "owner": "own"
+  },
+  "features_note": "He consecrates himself directly ('שהקדיש עצמו', Gittin 39a:2) rather than pledging his value with 'upon me'."
+ },
+ "positions": [
+  {
+   "id": "p_meir_self",
+   "authority": "r_meir",
+   "case": "consecrating_self",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 39a:1",
+    "Gittin 39a:2"
+   ],
+   "quote_he": "הא מני – רבי מאיר היא, דאמר: אין אדם מוציא דבריו לבטלה",
+   "note": "The baraita ('one who consecrates himself... consecrated only his value') fits R. Meir because a free person does not stand to be sold, so only this principle converts the statement into a pledge of value (Rashi 39a:2:1)."
+  },
+  {
+   "id": "p_rabbanan_self",
+   "authority": "rabbanan_arakhin_5a",
+   "case": "consecrating_self",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 39a:3"
+   ],
+   "quote_he": "אלא אי אמרת רבנן היא, בשלמא עבדו – לדמי קאי, אלא איהו – לדמי קאי",
+   "note": "Rabbanan cannot explain the baraita's clause on consecrating oneself: while a slave stands to be sold for money, a free person does not, so without R. Meir's principle the consecration fails."
+  },
+  {
+   "id": "p_rambam_self",
+   "authority": "rambam",
+   "case": "consecrating_self",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 6:20",
+    "Mishneh LaMelech on Mishneh Torah, Appraisals and Devoted Property 6:20:1"
+   ],
+   "quote_he": "המקדיש את עצמו לא הקדיש אלא דמיו והרי הוא חיב בדמי עצמו. ומתר לו לעשות ולאכל שהרי לא נתקדש גופו כעבד",
+   "note": "The Rambam rules that one who consecrates himself owes his value, giving his own explanation ('שהרי לא נתקדש גופו כעבד') without naming this principle. Filed as according_to self with llm_inferred because the Rambam states the ruling directly, while the Mishneh LaMelech (6:20:1, citing Gittin 39a) traces it to R. Meir."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_rabbanan_self",
+   "type": "opposes",
+   "from": "p_meir_self",
+   "to": "p_rabbanan_self",
+   "refs": [
+    "Gittin 39a:2",
+    "Gittin 39a:3"
+   ],
+   "quote_he": "אי אמרת בשלמא רבי מאיר היא – שפיר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_self_rules_like_meir",
+   "type": "rules_like",
+   "from": "p_rambam_self",
+   "to": "p_meir_self",
+   "according_to": "mishneh_lamelech",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Appraisals and Devoted Property 6:20:1"
+   ],
+   "quote_he": "בפ\"ד דגיטין (דף ל\"ט) מוקמינן לה כרבי מאיר דאית ליה אין אדם מוציא דבריו לבטלה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_self_vs_under_month",
+   "type": "contradicts",
+   "from": "p_rambam_self",
+   "to": "p_rambam_under_month",
+   "raised_by": "mishneh_lamelech",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Appraisals and Devoted Property 6:20:1"
+   ],
+   "quote_he": "וצ\"ע דרבינו פסק בפ\"א מהלכות אלו דלא כרבי מאיר",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Mishneh LaMelech on Mishneh Torah, Appraisals and Devoted Property 6:20:1"
+    ],
+    "quote_he": "וצ\"ע דרבינו פסק בפ\"א מהלכות אלו דלא כרבי מאיר",
+    "evidence": "commentator",
+    "according_to": "mishneh_lamelech",
+    "note": "The Mishneh LaMelech leaves open how the Rambam can follow the baraita of Gittin 39a (attributed to R. Meir) when he rules against R. Meir in Appraisals 1:3."
+   }
+  },
+  {
+   "id": "l_rambam_self_vs_vessel",
+   "type": "contradicts",
+   "from": "p_rambam_self",
+   "to": "p_rambam_vessel",
+   "raised_by": "mishneh_lamelech",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Appraisals and Devoted Property 6:20:1"
+   ],
+   "quote_he": "וצ\"ע דרבינו פסק בפ\"א מהלכות אלו דלא כרבי מאיר",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Mishneh LaMelech on Mishneh Torah, Appraisals and Devoted Property 6:20:1"
+    ],
+    "quote_he": "וצ\"ע דרבינו פסק בפ\"א מהלכות אלו דלא כרבי מאיר",
+    "evidence": "commentator",
+    "according_to": "mishneh_lamelech",
+    "note": "The Mishneh LaMelech cites chapter 1, where Appraisals 1:3 explicitly covers valuing a vessel alongside an under-month infant ('הרי זה כאומר ערך כלי זה עלי ואינו חיב כלום'), and leaves open how that squares with following the Gittin 39a baraita on consecrating oneself."
+   }
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "case": {
+  "id": "vessel_valuation",
+  "title": "Valuing a vessel",
+  "summary": "Rav Gidel citing Rav rules that one who says 'the valuation (erekh) of this vessel is upon me' pays its value. The Gemara assigns this to R. Meir alone, not Rabbanan, and in Sanhedrin 15a Rav uses it to explain movable valuations.",
+  "refs": [
+   "Arakhin 5a:19",
+   "Arakhin 5a:20",
+   "Arakhin 5a:21",
+   "Arakhin 5b:1",
+   "Arakhin 5b:2",
+   "Sanhedrin 14b:14",
+   "Sanhedrin 15a:1"
+  ],
+  "features": {
+   "wording": "alai"
+  },
+  "features_note": "The speaker uses personal obligation wording, 'ערך כלי עלי' (Arakhin 5a:19, Sanhedrin 15a:1)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_vessel",
+   "authority": "rav",
+   "case": "vessel_valuation",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 5a:19",
+    "Sanhedrin 14b:14",
+    "Sanhedrin 15a:1"
+   ],
+   "quote_he": "האומר ״ערך כלי עלי״ נותן דמים — כרבי מאיר",
+   "note": "Reported by Rav Gidel citing Rav; in Sanhedrin 15a:1 Rav gives the same reasoning ('a person knows a vessel has no valuation and intends its value'). Tosafot (Gittin 39a:1:1, Sanhedrin 15a:1:1) say Rav spoke only on R. Meir's view and did not hold it himself."
+  },
+  {
+   "id": "p_rav_vessel_tosafot",
+   "authority": "rav",
+   "case": "vessel_valuation",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Gittin 39a:1:1",
+    "Tosafot on Sanhedrin 15a:1:1"
+   ],
+   "quote_he": "אליבא דר\"מ קאמר וליה לא סבירא ליה",
+   "note": "Tosafot answer the clash with Rav in Gittin 38b:8 by reading Rav in Arakhin 5a and Sanhedrin 15a as stating R. Meir's view without adopting it himself."
+  },
+  {
+   "id": "p_meir_vessel",
+   "authority": "r_meir",
+   "case": "vessel_valuation",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 5a:19",
+    "Arakhin 5b:2"
+   ],
+   "quote_he": "טעמא דרבי מאיר דאין אדם מוציא דבריו לבטלה, לא שנא הכא ולא שנא הכא",
+   "note": "Shows R. Meir's ruling on an under-month infant is not a rabbinic decree for a one-month infant, but the general principle."
+  },
+  {
+   "id": "p_rabbanan_vessel",
+   "authority": "rabbanan_arakhin_5a",
+   "case": "vessel_valuation",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 5a:19",
+    "Arakhin 5a:20",
+    "Arakhin 5a:21"
+   ],
+   "quote_he": "מהו דתימא, אפילו כרבנן",
+   "note": "Even though no one could mistake a vessel for having a fixed valuation, Rabbanan still reject the pledge because a person can utter words in vain (Rashi 5a:20:1)."
+  },
+  {
+   "id": "p_rambam_vessel",
+   "authority": "rambam",
+   "case": "vessel_valuation",
+   "stance": "ein",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 1:3",
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 1:3:1"
+   ],
+   "quote_he": "ורבנן סברי אדם מוציא דבריו לבטלה כמאן אזלא הא דאמר רב גידל אמר רב האומר ערך כלי עלי נותן דמים כר\"מ וידוע דהלכה כחכמים",
+   "note": "Rambam rules valuing a vessel owes nothing (Appraisals 1:3); Kesef Mishneh (1:3:1) cites the Arakhin 5a dispute over this principle and notes the halacha follows Chachamim."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_vessel_follows_meir",
+   "type": "follows_from",
+   "from": "p_rav_vessel",
+   "to": "p_meir_vessel",
+   "refs": [
+    "Arakhin 5a:19"
+   ],
+   "quote_he": "כמאן אזלא הא דאמר רב גידל אמר רב: האומר ״ערך כלי עלי״ נותן דמים — כרבי מאיר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_vessel_tosafot_alt",
+   "type": "alternative_reading",
+   "from": "p_rav_vessel_tosafot",
+   "to": "p_rav_vessel",
+   "refs": [
+    "Tosafot on Gittin 39a:1:1",
+    "Tosafot on Sanhedrin 15a:1:1"
+   ],
+   "quote_he": "אליבא דר\"מ קאמר וליה לא סבירא ליה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_meir_vessel_follows_under_month",
+   "type": "follows_from",
+   "from": "p_meir_vessel",
+   "to": "p_meir_under_month",
+   "refs": [
+    "Arakhin 5b:2"
+   ],
+   "quote_he": "טעמא דרבי מאיר דאין אדם מוציא דבריו לבטלה, לא שנא הכא ולא שנא הכא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_rabbanan_vessel",
+   "type": "opposes",
+   "from": "p_meir_vessel",
+   "to": "p_rabbanan_vessel",
+   "refs": [
+    "Arakhin 5a:19",
+    "Arakhin 5a:20"
+   ],
+   "quote_he": "פשיטא דכרבי מאיר אתיא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_vessel_rules_like_rabbanan",
+   "type": "rules_like",
+   "from": "p_rambam_vessel",
+   "to": "p_rabbanan_vessel",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 1:3:1"
+   ],
+   "quote_he": "האומר ערך כלי עלי נותן דמים כר\"מ וידוע דהלכה כחכמים",
+   "evidence": "commentator"
+  }
+ ]
+}

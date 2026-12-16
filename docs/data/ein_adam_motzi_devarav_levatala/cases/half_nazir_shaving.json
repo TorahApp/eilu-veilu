@@ -1,0 +1,118 @@
+{
+ "case": {
+  "id": "half_nazir_shaving",
+  "title": "Shaving half a nazir",
+  "summary": "A man vows 'I take upon myself to shave half a nazir' (to supply half a nazir's offerings), and another echoes him. R. Meir obligates each to supply a full nazir's offerings; Chachamim obligate each for half. Rashi ties R. Meir to empty words, while Rava frames the dispute around 'a vow with its opening'.",
+  "refs": [
+   "Nazir 12b:7",
+   "Nazir 12b:8",
+   "Nazir 12b:9"
+  ],
+  "features": {
+   "wording": "alai"
+  },
+  "features_note": "Personal obligation wording: 'הרי עלי לגלח חצי נזיר' (Nazir 12b:7)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_half_nazir_rashi",
+   "authority": "r_meir",
+   "case": "half_nazir_shaving",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Nazir 12b:7",
+    "Rashi on Nazir 12b:7:2"
+   ],
+   "quote_he": "שלא מצינו נזיר לחצאין ולא קרבן לחצאין והוא סבר אין אדם מוציא דבריו לבטלה",
+   "note": "Rashi explains R. Meir's Mishna ruling directly by this principle: since there is no half-nazir, he must supply a full nazir's offerings."
+  },
+  {
+   "id": "p_meir_half_nazir_rava",
+   "authority": "r_meir",
+   "case": "half_nazir_shaving",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nazir 12b:9"
+   ],
+   "quote_he": "רבי מאיר סבר: כיון דאמר ״הרי עלי״ — איחייב אכוליה קרבן נזירות, וכי קאמר חצי נזירות — לאו כל כמיניה",
+   "note": "Rava explains that all agree 'half the offerings of a nazir' obligates half and 'the offerings of half a nazir' obligates a full set; they dispute the ambiguous phrasing 'to shave half a nazir', where R. Meir holds him to his opening obligation."
+  },
+  {
+   "id": "p_chachamim_half_nazir_rava",
+   "authority": "chachamim_nazir_12b",
+   "case": "half_nazir_shaving",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nazir 12b:7",
+    "Nazir 12b:9"
+   ],
+   "quote_he": "ורבנן סברי: נדר ופתח עמו הוא",
+   "note": "Chachamim read 'half a nazir' as qualifying the opening obligation so each pays half."
+  },
+  {
+   "id": "p_rambam_half_nazir",
+   "authority": "rambam",
+   "case": "half_nazir_shaving",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Nazariteship 8:18",
+    "Mishneh Torah, Nazariteship 8:20",
+    "Kessef Mishneh on Mishneh Torah, Nazariteship 8:18:2",
+    "Kessef Mishneh on Mishneh Torah, Nazariteship 8:20:1"
+   ],
+   "quote_he": "אמר הרי עלי חצי קרבנות נזיר. או אם אמר הרי עלי לגלח חצי נזיר. הרי זה מביא חצי הקרבנות לאיזה נזיר שירצה",
+   "note": "Rules like Chachamim and Rava's distinction (Nazariteship 8:18, and 8:20 for two men echoing each other) that 'to shave half a nazir' obligates half the offerings, while 'the offerings of half a nazir' obligates a full set."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_half_nazir_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_half_nazir_rashi",
+   "to": "p_meir_half_nazir_rava",
+   "refs": [
+    "Nazir 12b:9",
+    "Rashi on Nazir 12b:7:2"
+   ],
+   "quote_he": "שלא מצינו נזיר לחצאין ולא קרבן לחצאין והוא סבר אין אדם מוציא דבריו לבטלה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_meir_chachamim_half_nazir",
+   "type": "opposes",
+   "from": "p_meir_half_nazir_rava",
+   "to": "p_chachamim_half_nazir_rava",
+   "refs": [
+    "Nazir 12b:7",
+    "Nazir 12b:9"
+   ],
+   "quote_he": "רבי מאיר סבר: כיון דאמר ״הרי עלי״ — איחייב אכוליה קרבן נזירות, וכי קאמר חצי נזירות — לאו כל כמיניה. ורבנן סברי: נדר ופתח עמו הוא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_half_nazir_rules_like_chachamim",
+   "type": "rules_like",
+   "from": "p_rambam_half_nazir",
+   "to": "p_chachamim_half_nazir_rava",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Nazariteship 8:18:2",
+    "Kessef Mishneh on Mishneh Torah, Nazariteship 8:20:1"
+   ],
+   "quote_he": "וחכ\"א זה מגלח חצי נזיר וזה מגלח חצי נזיר",
+   "evidence": "commentator"
+  }
+ ]
+}

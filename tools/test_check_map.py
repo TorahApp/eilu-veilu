@@ -104,6 +104,12 @@ class Conditions(unittest.TestCase):
         self.assertEqual(errors("split", split, {"level": "rabbinic", "trigger": "others"}),
                          ["p: its own case fits neither conditions.yesh nor conditions.ein"])
 
+    def test_multi_feature_split_with_partial_case_features(self):
+        split = {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"], "trigger": ["others"]}, "text": "t"}
+        self.assertEqual(errors("split", split, {"trigger": "others"}), [])
+        self.assertEqual(errors("split", split, {"level": "torah", "trigger": "own"}),
+                         ["p: its own case fits neither conditions.yesh nor conditions.ein"])
+
     def test_needs_text_and_lists(self):
         self.assertEqual(len(errors("ein", {"when": {"level": ["torah"]}})), 1)
         self.assertEqual(errors("ein", {"when": {"level": "torah"}, "text": "t"}),

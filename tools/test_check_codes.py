@@ -22,13 +22,15 @@ class RefPattern(unittest.TestCase):
                     "Shulchan Arukh, Yoreh De'ah 331:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1:1",
                     "Kessef Mishneh on Mishneh Torah, Rest on a Holiday 5:20:1", "Beit Yosef, Orach Chayim 397:10:1",
                     "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 209:4:1", "Be'ur HaGra on Shulchan Arukh, Choshen Mishpat 209:4",
-                    "Magen Avraham 397:12", "Mishnah Berurah 397:30", "Ran on Gittin 12b:16", "Ran on Nedarim 46b:3:2"]:
+                    "Magen Avraham 397:12", "Mishnah Berurah 397:30", "Ran on Gittin 12b:16", "Ran on Nedarim 46b:3:2",
+                    "Tosafot Rid on Pesachim 53a:1"]:
             self.assertRegex(ref, REF)
 
     def test_rejects_malformed(self):
         for ref in ["Mishneh Torah, Sales 22", "Mishneh Torah Sales 22:1", "Shulchan Arukh, Orach Chaim 397:10",
                     "Shulchan Arukh, Choshen Mishpat 209:4:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1",
-                    "Rashi on Mishneh Torah, Sales 22:1:1", "Tosafot on Eruvin 37b:14"]:
+                    "Rashi on Mishneh Torah, Sales 22:1:1", "Tosafot on Eruvin 37b:14",
+                    "Tosafot Rid on Pesachim 53a"]:
             self.assertNotRegex(ref, REF)
 
 

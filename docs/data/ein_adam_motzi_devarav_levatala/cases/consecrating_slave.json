@@ -1,0 +1,138 @@
+{
+ "case": {
+  "id": "consecrating_slave",
+  "title": "Consecrating one's slave",
+  "summary": "Rabba citing Rav rules that one who consecrates his slave frees him, since he neither consecrated the slave's body nor specified value. Rav Yosef says Rav spoke of declaring a slave ownerless, because consecrating a slave can intend his value; the Gemara deflects a baraita that consecrating a slave consecrates his value as R. Meir's view.",
+  "refs": [
+   "Gittin 38b:8",
+   "Gittin 38b:9",
+   "Gittin 38b:16",
+   "Gittin 39a:1"
+  ],
+  "features": {
+   "wording": "harei_zo",
+   "owner": "own"
+  },
+  "features_note": "He consecrates his own slave directly ('המקדיש עבדו', Gittin 38b:8) without saying 'upon me' (Rashi 38b:8:2: 'היה לו לומר דמי עבדי עלי')."
+ },
+ "positions": [
+  {
+   "id": "p_rav_slave_rabba",
+   "authority": "rav",
+   "case": "consecrating_slave",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "branch": "Rabba's version of Rav (Gittin 38b:8)",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 38b:8",
+    "Gittin 39a:1"
+   ],
+   "quote_he": "המקדיש עבדו, יצא לחירות. מאי טעמא? גופיה – לא קדיש; לדמי – לא קאמר",
+   "note": "Rabba's version of Rav: consecrating a slave does not take effect for value, so the Gemara (39a:1) deflects the contrary baraita as R. Meir's view. Tosafot (Gittin 39a:1:1, Sanhedrin 15a:1:1) note this shows Rav does not follow R. Meir."
+  },
+  {
+   "id": "p_rav_slave_yosef",
+   "authority": "rav",
+   "case": "consecrating_slave",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "branch": "Rav Yosef's version of Rav (Gittin 38b:9)",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 38b:9"
+   ],
+   "quote_he": "מאן דאמר מפקיר – אבל מקדיש לא, דלמא לדמי קאמר",
+   "note": "Rav Yosef's version, explained by the Gemara: Rav spoke of declaring a slave ownerless, not consecrating him, since consecrating a slave might intend his monetary value (as a slave stands to be sold, 39a:3)."
+  },
+  {
+   "id": "p_rambam_slave",
+   "authority": "rambam",
+   "case": "consecrating_slave",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 6:17",
+    "Mishneh Torah, Slaves 8:13",
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 6:17:1"
+   ],
+   "quote_he": "וכל המקדיש עבדו ושפחתו הכנענים או המקדיש כל נכסיו והיו בהן עבדים הרי גופן קדש",
+   "note": "The Rambam rules that consecrating a slave consecrates the slave's body (Appraisals 6:17) and applies Rav's freedom ruling only to declaring a slave ownerless (Slaves 8:13). Kesef Mishneh (6:17:1) explains that the Rambam follows Rav Yosef's version against Rabba, without naming this principle directly."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_slave_alt",
+   "type": "alternative_reading",
+   "from": "p_rav_slave_yosef",
+   "to": "p_rav_slave_rabba",
+   "refs": [
+    "Gittin 38b:9"
+   ],
+   "quote_he": "ורב יוסף אמר רב: המפקיר עבדו, יצא לחירות",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_slave_vs_vessel",
+   "type": "contradicts",
+   "from": "p_rav_slave_rabba",
+   "to": "p_rav_vessel",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Gittin 39a:1:1",
+    "Tosafot on Sanhedrin 15a:1:1"
+   ],
+   "quote_he": "הכא משמע דרב דלא כר\"מ והא דאמר בפ\"ק דערכין (דף ה.) האומר ערך כלי עלי נותן דמיו כר\"מ",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Gittin 39a:1:1",
+     "Tosafot on Sanhedrin 15a:1:1"
+    ],
+    "quote_he": "אליבא דר\"מ קאמר וליה לא סבירא ליה",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "Tosafot answer that Rav in Arakhin 5a and Sanhedrin 15a was stating R. Meir's view without adopting it himself. Tosafot on Sanhedrin 15a:1:1 add a second answer: Gittin 38b has two versions of Rav, one about consecrating and one about declaring ownerless."
+   }
+  },
+  {
+   "id": "l_rav_slave_vs_limb",
+   "type": "contradicts",
+   "from": "p_rav_slave_rabba",
+   "to": "p_rav_limb",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Gittin 39a:1:1"
+   ],
+   "quote_he": "וכן בפ' האומר משקלי עלי (ערכין כ.) דתנן ערך ידי ורגלי עלי לא אמר כלום ואמר רב עלה נותן דמיה",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Gittin 39a:1:1"
+    ],
+    "quote_he": "אליבא דר\"מ קאמר וליה לא סבירא ליה",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "Rav was only stating the implication of R. Meir's view in Arakhin 20a, not ruling that way himself."
+   }
+  },
+  {
+   "id": "l_rambam_slave_rules_like_yosef",
+   "type": "rules_like",
+   "from": "p_rambam_slave",
+   "to": "p_rav_slave_yosef",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 6:17:1"
+   ],
+   "quote_he": "משום דרב יוסף פליג ארבה ואמר דלא אמר רב הכי",
+   "evidence": "commentator"
+  }
+ ]
+}

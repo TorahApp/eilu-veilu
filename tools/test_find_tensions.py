@@ -435,6 +435,21 @@ class Polarity(unittest.TestCase):
         self.assertEqual(t["kind"], "unanswered")
         self.assertIn("cannot be placed", t["reason"])
 
+    def test_multi_feature_split_requires_all_side_features(self):
+        features = {"c1": {"owner": "others"}, "c2": {"wording": "alai", "owner": "own"},
+                    "c3": {"wording": "harei_zo", "owner": "own"}, "c4": {"wording": "harei_zo", "owner": "others"}}
+        split = {"conditions": {"yesh": {"wording": ["alai"]},
+                                "ein": {"wording": ["harei_zo"], "owner": ["others"]}, "text": "t"},
+                 "conditions_evidence": "amora_attributes"}
+        def check(rows):
+            return {frozenset(t["ids"]): t for t in find_tensions(make_map(rows, features=features))}
+        self.assertEqual(check([pos("s", "x", "c1", "split", **split), pos("b", "x", "c2", "yesh")]), {})
+        self.assertEqual(check([pos("s", "x", "c1", "split", **split), pos("b", "x", "c4", "ein")]), {})
+        own_ein = check([pos("s", "x", "c1", "split", **split), pos("b", "x", "c3", "ein")])[frozenset({"s", "b"})]
+        self.assertIn("cannot be placed", own_ein["reason"])
+        other_yesh = check([pos("s", "x", "c1", "split", **split), pos("b", "x", "c4", "yesh")])[frozenset({"s", "b"})]
+        self.assertIn("falls on the ein side", other_yesh["reason"])
+
     def test_plain_text_split_is_unchecked(self):
         rows = [pos("s", "x", "c1", "split", conditions="yes in Syria, no in the Land"), pos("b", "x", "c2", "ein")]
         t = self.found(rows)[frozenset({"s", "b"})]

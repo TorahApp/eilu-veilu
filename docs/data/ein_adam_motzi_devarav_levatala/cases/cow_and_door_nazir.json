@@ -1,0 +1,187 @@
+{
+ "case": {
+  "id": "cow_and_door_nazir",
+  "title": "Cow or door nazirite vow",
+  "summary": "A man says 'this cow said I am a nazir if I stand' or 'this door says I am a nazir if I open': Beit Shammai say he is a nazir, Beit Hillel say he is not. Rami bar Chama reads 'from its meat if it stands on its own', tying Beit Shammai to figs (empty words). Rava rejects 'on its own' and shifts the condition to 'if it does not stand' (10b:3), while retaining Beit Shammai's 'from its meat' premise.",
+  "refs": [
+   "Nazir 10a:2",
+   "Nazir 10a:3",
+   "Nazir 10a:4",
+   "Nazir 10a:8",
+   "Nazir 10b:1",
+   "Nazir 10b:2",
+   "Nazir 10b:3",
+   "Nazir 10b:4",
+   "Nazir 10b:5"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_bsh_cow_rami",
+   "authority": "beit_shammai",
+   "case": "cow_and_door_nazir",
+   "stance": "yesh",
+   "according_to": "rami_bar_chama",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nazir 10a:3",
+    "Nazir 10a:4",
+    "Rashi on Nazir 10a:2:1"
+   ],
+   "quote_he": "בית שמאי דאמרי ״מן הגרוגרות ומן הדבילה״ — הוי נזיר, הכא נמי, כי אמר ״מבשרה״ — הוי נזיר",
+   "note": "Rami bar Chama explains the Mishna as 'I am a nazir from its meat if it stands on its own', following Beit Shammai's stance on figs (empty words, Rashi 10a:2:1). Rava rejects the 'on its own' construction at 10a:8 while keeping 'from its meat' in his conclusion (10b:3-5)."
+  },
+  {
+   "id": "p_bh_cow_rami",
+   "authority": "beit_hillel",
+   "case": "cow_and_door_nazir",
+   "stance": "not_this_principle",
+   "according_to": "rami_bar_chama",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nazir 10a:3",
+    "Nazir 10a:4"
+   ],
+   "quote_he": "והלכו בית שמאי לשיטתן ובית הלל לשיטתן",
+   "note": "Rami bar Chama pairs Beit Hillel's exemption with their figs ruling."
+  },
+  {
+   "id": "p_bsh_cow_rava_ha",
+   "authority": "beit_shammai",
+   "case": "cow_and_door_nazir",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nazir 10b:1",
+    "Nazir 10b:2"
+   ],
+   "quote_he": "ואמר: ״הריני נזיר מיין אם לא עמדה״, ועמדה מאליה",
+   "note": "Rava's first attempt reads the vow as an ordinary nazirite vow from wine, turning solely on the standing condition; rejected at 10b:2 from R. Yehuda's gloss in the Mishna."
+  },
+  {
+   "id": "p_bsh_cow_rava",
+   "authority": "beit_shammai",
+   "case": "cow_and_door_nazir",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nazir 10b:3",
+    "Nazir 10b:5",
+    "Tosafot on Nazir 10b:2:1"
+   ],
+   "quote_he": "אלא כגון דאמר ״הריני נזיר מבשרה אם לא עמדה״, ועמדה מאליה",
+   "note": "In his conclusion (10b:3), Rava returns to 'I am a nazir from its meat', so Beit Shammai still rely on their figs premise (empty words) alongside disputing the condition (10b:5: 'לדידכו דאמריתו הוי נזיר'; Tosafot 10b:2:1: 'ונחלקו נמי כי נדר מן הבשר אי הוי נזיר לכל מילי')."
+  },
+  {
+   "id": "p_bh_cow_rava",
+   "authority": "beit_hillel",
+   "case": "cow_and_door_nazir",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nazir 10b:3",
+    "Nazir 10b:4",
+    "Nazir 10b:5"
+   ],
+   "quote_he": "ובית הלל סברי: תורפיה דהאי גברא משום דרביעא, והא קמת",
+   "note": "Beit Hillel hold he would not be a nazir from meat even if the cow stayed down, and argue on Beit Shammai's own premise (10b:5) that his condition was met once it stood up."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bsh_cow_follows_figs",
+   "type": "follows_from",
+   "from": "p_bsh_cow_rami",
+   "to": "p_bsh_figs",
+   "status": "rejected",
+   "refs": [
+    "Nazir 10a:4"
+   ],
+   "quote_he": "בית שמאי דאמרי ״מן הגרוגרות ומן הדבילה״ — הוי נזיר, הכא נמי, כי אמר ״מבשרה״ — הוי נזיר",
+   "evidence": "amora_attributes",
+   "note": "Rava rejected only Rami bar Chama's 'if it stands on its own' (מאליה) construction at 10a:8; his own conclusion at 10b:3-5 keeps the 'from its meat' tie to Beit Shammai on figs."
+  },
+  {
+   "id": "l_bsh_bh_cow_rami",
+   "type": "opposes",
+   "from": "p_bsh_cow_rami",
+   "to": "p_bh_cow_rami",
+   "status": "rejected",
+   "refs": [
+    "Nazir 10a:4"
+   ],
+   "quote_he": "כי אמר ״מבשרה״ — הוי נזיר. ובית הלל אומרים: לא הוי נזיר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_bsh_cow_rava_follows_figs",
+   "type": "follows_from",
+   "basis": "agreement",
+   "from": "p_bsh_cow_rava",
+   "to": "p_bsh_figs",
+   "refs": [
+    "Nazir 10b:4",
+    "Nazir 10b:5",
+    "Tosafot on Nazir 10b:2:1"
+   ],
+   "quote_he": "לדידכו דאמריתו הוי נזיר",
+   "evidence": "stam_attributes",
+   "note": "Rava's conclusion keeps 'from its meat' (10b:3), so Beit Shammai's naziriteship still agrees with their figs ruling (10b:4-5, Tosafot 10b:2:1)."
+  },
+  {
+   "id": "l_bsh_cow_rava_ha_alt",
+   "type": "alternative_reading",
+   "from": "p_bsh_cow_rava",
+   "to": "p_bsh_cow_rava_ha",
+   "refs": [
+    "Nazir 10b:2",
+    "Nazir 10b:3"
+   ],
+   "quote_he": "פרה מי קא מתפיס בה מידי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_bsh_cow_rava_alt",
+   "type": "alternative_reading",
+   "from": "p_bsh_cow_rava",
+   "to": "p_bsh_cow_rami",
+   "refs": [
+    "Nazir 10a:8"
+   ],
+   "quote_he": "אמר רבא: מי קתני ״אם עמדה מאליה״",
+   "evidence": "amora_attributes",
+   "note": "Rava rejects only Rami bar Chama's 'on its own' (מאליה) wording, shifting the condition to 'if it does not stand' while retaining 'from its meat' at 10b:3."
+  },
+  {
+   "id": "l_bh_cow_rava_alt",
+   "type": "alternative_reading",
+   "from": "p_bh_cow_rava",
+   "to": "p_bh_cow_rami",
+   "refs": [
+    "Nazir 10b:5"
+   ],
+   "quote_he": "לטעמייהו דבית שמאי קאמרי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_bsh_bh_cow_rava",
+   "type": "opposes",
+   "from": "p_bsh_cow_rava",
+   "to": "p_bh_cow_rava",
+   "refs": [
+    "Nazir 10b:3",
+    "Nazir 10b:5"
+   ],
+   "quote_he": "לדידכו דאמריתו הוי נזיר, אודו לן מיהת דתורפיה דהדין גברא משום דרביעא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

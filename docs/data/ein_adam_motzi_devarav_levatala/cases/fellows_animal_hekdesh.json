@@ -1,0 +1,147 @@
+{
+ "case": {
+  "id": "fellows_animal_hekdesh",
+  "title": "Consecrating another's animal",
+  "summary": "Rabba bar Yosef (or Rav Yeiva bar Yose) citing Rav rules that one who consecrates another's animal pays its value. The Gemara assigns this to R. Meir, and Rav Ashi limits it to wording of personal obligation ('upon me'), not designating another's animal ('this one').",
+  "refs": [
+   "Arakhin 5b:3",
+   "Arakhin 5b:4",
+   "Arakhin 5b:5",
+   "Arakhin 5b:6"
+  ],
+  "features": {
+   "owner": "others"
+  },
+  "features_note": "The animal belongs to another person ('בהמת חבירו', Arakhin 5b:3); Rav Ashi splits the case by wording ('עלי' vs 'הרי זו', 5b:6)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_fellows_animal",
+   "authority": "rav",
+   "case": "fellows_animal_hekdesh",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 5b:3",
+    "Arakhin 5b:4",
+    "Arakhin 5b:5"
+   ],
+   "quote_he": "המקדיש בהמת חבירו נותן דמיה? כמאן — כרבי מאיר",
+   "note": "Knowing he cannot consecrate an animal he does not own, he intends its value (Rashi 5b:3:1), not 'when the owner sells it to me'."
+  },
+  {
+   "id": "p_rav_fellows_animal_tosafot",
+   "authority": "rav",
+   "case": "fellows_animal_hekdesh",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Arakhin 5b:4",
+    "Tosafot on Gittin 39a:1:1",
+    "Tosafot on Sanhedrin 15a:1:1"
+   ],
+   "quote_he": "אליבא דר\"מ קאמר וליה לא סבירא ליה",
+   "note": "Tosafot resolve Rav's Arakhin rulings (5a:19, 20a:16) against Gittin 38b:8 by saying Rav spoke only on R. Meir's view without adopting it himself; Arakhin 5b:4 treats this ruling as an extension of 5a:19, so the same reading applies here."
+  },
+  {
+   "id": "p_meir_fellows_animal",
+   "authority": "r_meir",
+   "case": "fellows_animal_hekdesh",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 5b:3",
+    "Arakhin 5b:5"
+   ],
+   "quote_he": "כמאן — כרבי מאיר",
+   "note": "The Gemara assigns the ruling to R. Meir's principle."
+  },
+  {
+   "id": "p_rav_fellows_animal_ashi",
+   "authority": "rav",
+   "case": "fellows_animal_hekdesh",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "wording": [
+      "alai"
+     ]
+    },
+    "ein": {
+     "wording": [
+      "harei_zo"
+     ],
+     "owner": [
+      "others"
+     ]
+    },
+    "text": "applies when he says 'upon me' (personal obligation), not when he says 'this one' about another person's animal"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Arakhin 5b:6",
+    "Rashi on Arakhin 5b:6:1",
+    "Rashi on Arakhin 5b:6:2"
+   ],
+   "quote_he": "והוא דאמר ״עלי״, אבל אמר ״הרי זו״ — לא",
+   "note": "Rav Ashi limits Rav's ruling (on R. Meir's view) regarding another person's animal: personal obligation wording obligates him in its value, while pointing at another's animal directly does nothing (Rashi 5b:6:1-2)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_fellows_follows_meir",
+   "type": "follows_from",
+   "from": "p_rav_fellows_animal",
+   "to": "p_meir_fellows_animal",
+   "refs": [
+    "Arakhin 5b:3"
+   ],
+   "quote_he": "כמאן — כרבי מאיר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_fellows_follows_vessel",
+   "type": "follows_from",
+   "basis": "agreement",
+   "from": "p_rav_fellows_animal",
+   "to": "p_rav_vessel",
+   "refs": [
+    "Arakhin 5b:4"
+   ],
+   "quote_he": "הא אמרה רב חדא זימנא, דאמר רב גידל אמר רב: האומר ״ערך כלי עלי״ נותן דמיו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_fellows_tosafot_alt",
+   "type": "alternative_reading",
+   "from": "p_rav_fellows_animal_tosafot",
+   "to": "p_rav_fellows_animal",
+   "refs": [
+    "Tosafot on Gittin 39a:1:1",
+    "Tosafot on Sanhedrin 15a:1:1"
+   ],
+   "quote_he": "אליבא דר\"מ קאמר וליה לא סבירא ליה",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_rav_fellows_ashi_alt",
+   "type": "alternative_reading",
+   "from": "p_rav_fellows_animal_ashi",
+   "to": "p_rav_fellows_animal",
+   "refs": [
+    "Arakhin 5b:6"
+   ],
+   "quote_he": "אמר רב אשי: והוא דאמר ״עלי״, אבל אמר ״הרי זו״ — לא",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

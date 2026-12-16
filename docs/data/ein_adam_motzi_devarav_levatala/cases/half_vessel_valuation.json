@@ -1,0 +1,69 @@
+{
+ "case": {
+  "id": "half_vessel_valuation",
+  "title": "Valuing half a vessel",
+  "summary": "A baraita disputes one who pledges half the valuation of a vessel: R. Meir says he pays its value, while Chachamim say he has said nothing. Rava (the text of 20a:29 names Rava and Abaye together) explains that these Chachamim agree with R. Meir on empty words, yet exempt because vowing half a vessel is not the normal way to vow.",
+  "refs": [
+   "Arakhin 20a:27",
+   "Arakhin 20a:28",
+   "Arakhin 20a:29",
+   "Arakhin 20a:30"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_meir_half_vessel",
+   "authority": "r_meir",
+   "case": "half_vessel_valuation",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 20a:27"
+   ],
+   "quote_he": "בשלמא רבי מאיר קסבר אין אדם מוציא דבריו לבטלה, לא שנא כולו ולא שנא חציו",
+   "note": "R. Meir applies the principle equally to a whole vessel and to half of one (Tosafot 20a:27:1 emend the baraita to 'the valuation of half a vessel')."
+  },
+  {
+   "id": "p_chachamim_half_vessel_rava",
+   "authority": "chachamim_arakhin_20a",
+   "case": "half_vessel_valuation",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Arakhin 20a:29",
+    "Arakhin 20a:30"
+   ],
+   "quote_he": "רבנן דהכא כרבי מאיר סברי לה, וסברי לה כרבי׳ שמעון. סברי לה כרבי מאיר, דאמר: ״אין אדם מוציא דבריו לבטלה״",
+   "note": "Filed under Rava as the sage being visited (Arakhin 20a:27), though the text of 20a:29 names Rava and Abaye together ('אמר להו רבא ואביי'). These Chachamim accept R. Meir's principle (so a whole vessel obligates) and exempt half a vessel only because they also hold R. Shimon's rule that an irregular vow does not take effect."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_chachamim_half_vessel_follows_meir",
+   "type": "follows_from",
+   "basis": "agreement",
+   "from": "p_chachamim_half_vessel_rava",
+   "to": "p_meir_half_vessel",
+   "refs": [
+    "Arakhin 20a:29"
+   ],
+   "quote_he": "סברי לה כרבי מאיר, דאמר: ״אין אדם מוציא דבריו לבטלה״",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_chachamim_half_vessel_depends_shimon",
+   "type": "depends_on",
+   "from": "p_chachamim_half_vessel_rava",
+   "to": "x_shimon_hitnadev",
+   "refs": [
+    "Arakhin 20a:30"
+   ],
+   "quote_he": "וסברי לה כרבי שמעון, דאמר שלא התנדב כדרך המתנדבים",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

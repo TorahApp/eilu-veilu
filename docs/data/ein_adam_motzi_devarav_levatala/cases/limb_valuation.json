@@ -1,0 +1,156 @@
+{
+ "case": {
+  "id": "limb_valuation",
+  "title": "Valuing a non-vital limb",
+  "summary": "The Mishna rules that saying 'the valuation of my hand or foot is upon me' is nothing. Rav Gidel citing Rav adds 'yet he gives its monetary value', which the Gemara divides between Rabbanan and R. Meir.",
+  "refs": [
+   "Arakhin 20a:8",
+   "Arakhin 20a:16",
+   "Arakhin 20a:17",
+   "Arakhin 20a:18",
+   "Arakhin 20a:19"
+  ],
+  "features": {
+   "wording": "alai",
+   "owner": "own"
+  },
+  "features_note": "The speaker uses personal obligation wording about his own limbs: 'ערך ידי וערך רגלי עלי' (Arakhin 20a:8, 20a:16)."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_limb",
+   "authority": "rabbanan_arakhin_5a",
+   "case": "limb_valuation",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 20a:8",
+    "Arakhin 20a:17",
+    "Rashi on Arakhin 20a:17:1"
+   ],
+   "quote_he": "לא אמר כלום לרבנן",
+   "note": "Rashi (20a:17:1) ties this directly to Rabbanan of Arakhin 5a who hold a person utters words in vain."
+  },
+  {
+   "id": "p_meir_limb",
+   "authority": "r_meir",
+   "case": "limb_valuation",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 20a:17",
+    "Arakhin 20a:18",
+    "Arakhin 20a:19"
+   ],
+   "quote_he": "ונותן דמיה לרבי מאיר",
+   "note": "Even though one might err by analogy to a vital organ ('valuation of my head or liver'), R. Meir still treats the pledge as intending the limb's value."
+  },
+  {
+   "id": "p_rav_limb",
+   "authority": "rav",
+   "case": "limb_valuation",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 20a:16",
+    "Arakhin 20a:17"
+   ],
+   "quote_he": "אמר רב גידל אמר רב: ונותן דמיה",
+   "note": "Assigned to R. Meir; Tosafot (Gittin 39a:1:1) cite this alongside valuing a vessel and explain that Rav spoke only on R. Meir's view."
+  },
+  {
+   "id": "p_rav_limb_tosafot",
+   "authority": "rav",
+   "case": "limb_valuation",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Gittin 39a:1:1"
+   ],
+   "quote_he": "אליבא דר\"מ קאמר וליה לא סבירא ליה",
+   "note": "Tosafot apply the same resolution to Rav in Arakhin 20a:16: Rav was stating R. Meir's view without adopting it himself."
+  },
+  {
+   "id": "p_rambam_limb",
+   "authority": "rambam",
+   "case": "limb_valuation",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 2:1",
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 2:1:1"
+   ],
+   "quote_he": "האומר ערך ידי או ערך עיני או רגלי עלי או שאמר ערך יד זה או עינו עלי לא אמר כלום",
+   "note": "Rules like the Mishna (Rabbanan) that he owes nothing, not even the limb's value; neither the Rambam nor Kesef Mishneh (2:1:1) names this principle directly."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_rabbanan_limb",
+   "type": "opposes",
+   "from": "p_meir_limb",
+   "to": "p_rabbanan_limb",
+   "refs": [
+    "Arakhin 20a:17"
+   ],
+   "quote_he": "לא אמר כלום לרבנן, ונותן דמיה לרבי מאיר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_limb_follows_meir",
+   "type": "follows_from",
+   "from": "p_rav_limb",
+   "to": "p_meir_limb",
+   "refs": [
+    "Arakhin 20a:17"
+   ],
+   "quote_he": "ונותן דמיה לרבי מאיר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_limb_follows_vessel",
+   "type": "follows_from",
+   "basis": "agreement",
+   "from": "p_rav_limb",
+   "to": "p_rav_vessel",
+   "refs": [
+    "Arakhin 20a:18"
+   ],
+   "quote_he": "הא אמרה חדא זימנא, דאמר רב גידל אמר רב: האומר ״ערך כלי זה עלי״ נותן דמיו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_limb_tosafot_alt",
+   "type": "alternative_reading",
+   "from": "p_rav_limb_tosafot",
+   "to": "p_rav_limb",
+   "refs": [
+    "Tosafot on Gittin 39a:1:1"
+   ],
+   "quote_he": "אליבא דר\"מ קאמר וליה לא סבירא ליה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_limb_rules_like_rabbanan",
+   "type": "rules_like",
+   "from": "p_rambam_limb",
+   "to": "p_rabbanan_limb",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 2:1:1"
+   ],
+   "quote_he": "ערך ידי וערך רגלי עלי לא אמר כלום",
+   "evidence": "commentator"
+  }
+ ]
+}

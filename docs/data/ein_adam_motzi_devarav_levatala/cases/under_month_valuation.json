@@ -1,0 +1,85 @@
+{
+ "case": {
+  "id": "under_month_valuation",
+  "title": "Under-month infant valuation",
+  "summary": "Torah valuations begin at one month of age. A baraita disputes one who pledges the valuation (erekh) of an infant under a month old: R. Meir says he pays the child's market value, while Chachamim say he has said nothing.",
+  "refs": [
+   "Arakhin 5a:16",
+   "Arakhin 5a:17",
+   "Arakhin 5a:18"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_meir_under_month",
+   "authority": "r_meir",
+   "case": "under_month_valuation",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 5a:17",
+    "Arakhin 5a:18"
+   ],
+   "quote_he": "רבי מאיר סבר: אין אדם מוציא דבריו לבטלה, יודע שאין ערכין לפחות מבן חדש, וגמר ואמר לשם דמים",
+   "note": "The locus classicus for the principle: knowing an infant under a month has no fixed valuation, he intended to pledge market value."
+  },
+  {
+   "id": "p_rabbanan_under_month",
+   "authority": "rabbanan_arakhin_5a",
+   "case": "under_month_valuation",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Arakhin 5a:17",
+    "Arakhin 5a:18"
+   ],
+   "quote_he": "ורבנן סברי: אדם מוציא דבריו לבטלה",
+   "note": "Chachamim say he has said nothing, holding that a person can utter words in vain."
+  },
+  {
+   "id": "p_rambam_under_month",
+   "authority": "rambam",
+   "case": "under_month_valuation",
+   "stance": "ein",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 1:3",
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 1:3:1"
+   ],
+   "quote_he": "ר\"מ סבר אין אדם מוציא דבריו לבטלה יודע שאין ערכין לפחות מבן חדש וגמר ואמר לשם דמים ורבנן סברי אדם מוציא דבריו לבטלה",
+   "note": "Rambam rules he owes nothing (Appraisals 1:3); Kesef Mishneh (1:3:1) cites the Arakhin 5a dispute over this principle and notes the halacha follows Chachamim."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_rabbanan_under_month",
+   "type": "opposes",
+   "from": "p_meir_under_month",
+   "to": "p_rabbanan_under_month",
+   "refs": [
+    "Arakhin 5a:17",
+    "Arakhin 5a:18"
+   ],
+   "quote_he": "רבי מאיר אומר: נותן דמיו, וחכמים אומרים: לא אמר כלום",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_under_month_rules_like_rabbanan",
+   "type": "rules_like",
+   "from": "p_rambam_under_month",
+   "to": "p_rabbanan_under_month",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Appraisals and Devoted Property 1:3:1"
+   ],
+   "quote_he": "וידוע דהלכה כחכמים",
+   "evidence": "commentator"
+  }
+ ]
+}
