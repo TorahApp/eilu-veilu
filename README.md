@@ -29,7 +29,7 @@ to decide them. Nothing here is psak.
   the anonymous Gemara, a named Amora or a commentator) and how strong the
   evidence is. Rows that are our own reading are labelled model-inferred; a
   person checking a row does not upgrade it, only a source does.
-- The map covers selected sugyot, found by searching for the word ברירה. A
+- The map covers selected sugyot, found by searching for each principle's term. A
   sugya that uses the idea without the word may be missing.
 - [SCHEMA.md](SCHEMA.md) defines the format. `tools/check_map.py` checks the
   shape, that every ref exists, that each quote occurs in its refs, and that
@@ -118,6 +118,16 @@ Sage names, generations and places in `docs/data/sages.json` come from the
 registry in [talmud.dev](https://github.com/Shaun-Regenbaum/talmud)
 (`rabbi-places.json`), which is built from Sefaria's person topics.
 `tools/build_sages.py` regenerates it and records the registry commit it read.
+
+## Related work
+
+[Shulchan Aruch Lab](https://matanpaul.github.io/lean-shulchan-aruch/)
+([source](https://github.com/matanpaul/lean-shulchan-aruch)) models the
+Shulchan Arukh in Lean 4, one seif at a time, and for Orach Chayim so far
+checks the encoded rules of each seif against each other (MIT-licensed code).
+This
+map works from the other end: one principle followed through the Bavli, and
+the codes that rule on it.
 
 ## Status
 
