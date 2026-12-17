@@ -2,6 +2,7 @@ name: Lean proofs
 
 on:
   push:
+    branches: [main]
     paths:
       - "lean/**"
       - "docs/data/**"
@@ -21,7 +22,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # The repository uses SHA-256 object IDs, which actions/checkout cannot fetch.
+      - name: Check out
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}"
+          git fetch -q --depth=1 origin "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
       - name: Generated Lean files match a fresh export
         run: python3 tools/export_lean.py --check
       - name: Install elan (pinned to v4.5.0; the toolchain comes from lean/lean-toolchain)
