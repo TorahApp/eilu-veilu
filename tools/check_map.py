@@ -24,6 +24,7 @@ from build_code_index import build_code_index, is_code_ref, parse_code_ref, rend
 from mapdata import (AUTHORITIES, AUTHORITY_INDEX, CODE_INDEX, CODE_INDEX_MD, CODES, DATA, EXPECTED, PRINCIPLES,
                      authority_rows, build_authority_index, case_files, case_path, clauses, excluded_by, format_json,
                      is_derivation, load_principle, principle_dirs, read_json, used_authority_ids)
+from export_lean import stale_lean
 from stance_logic import stale_outputs
 from text import TRACTATES, segment_hebrew
 
@@ -711,7 +712,7 @@ if __name__ == "__main__":
         sys.exit(1)
     m = load_principle(sys.argv[1])
     errors = (check_registry() + check_authority_index() + check_code_index() + check_expected_file(sys.argv[1])
-              + stale_outputs(sys.argv[1]) + check_map(m) + viewer_start_errors(m))
+              + stale_outputs(sys.argv[1]) + stale_lean(sys.argv[1]) + check_map(m) + viewer_start_errors(m))
     print("\n".join(errors) or "OK")
     print({k: len(m.get(k, [])) for k in ("authorities", "cases", "positions", "links", "external_propositions")})
     sys.exit(1 if errors else 0)

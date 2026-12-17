@@ -401,12 +401,15 @@ def named_in_readings(ctx, ends):
         {g for e in ends for c in clauses(e).values() for g in c}
 
 
+def end_fits(ctx, e, S):
+    """(fit status under S, frame) for each frame of e's reading, best first."""
+    found = [(fit_status(clash_pairs(f["atoms"]), S, f["space"], f["key"]), f) for f in end_frames(ctx, e)]
+    return sorted(found, key=lambda sf: FIT_ORDER.index(sf[0]))
+
+
 def whole_frames(ctx, ends, S):
     """For each end, whether S also fits the whole of its reading (the best of its frames)."""
-    def best(e):
-        found = [fit_status(clash_pairs(f["atoms"]), S, f["space"], f["key"]) for f in end_frames(ctx, e)]
-        return min(found, key=FIT_ORDER.index) if found else "no_frame"
-    return {e["id"]: best(e) for e in ends}
+    return {e["id"]: (end_fits(ctx, e, S) or [("no_frame", None)])[0][0] for e in ends}
 
 
 def parted_by(pairs, feats, sp):
@@ -439,17 +442,27 @@ def separation(ctx, link, ends, pairs, sp):
     return {"separation": "if_filled", "fills": fill_keys(fill)}
 
 
+def link_ends(ctx, link):
+    return [ctx["pos"][link["from"]], ctx["pos"][link["to"]]]
+
+
+def link_atoms(ctx, link):
+    """Each end's atoms (None for a plain-text split), their clashing pairs and their space."""
+    atoms = [row_atoms(e, ctx["features"].get(e["case"], {}), ctx["schema"]) for e in link_ends(ctx, link)]
+    if None in atoms:
+        return atoms, None, None
+    return atoms, clash_pairs(atoms[0], atoms[1]), space(atoms[0] + atoms[1], ctx["schema"])
+
+
 def audit_link(ctx, link):
     """The recorded answer's kind, then how the features part the two ends (never a claim that the answer uses it)."""
-    ends = [ctx["pos"][link["from"]], ctx["pos"][link["to"]]]
+    ends = link_ends(ctx, link)
     flags = {"possible": True} if any(e.get("certainty") == "possible" for e in ends) else {}
     if any(e["stance"] == "not_this_principle" for e in ends):
         return {"kind": "not_a_stance_clash"} | flags
-    atoms = [row_atoms(e, ctx["features"].get(e["case"], {}), ctx["schema"]) for e in ends]
-    if None in atoms:
+    atoms, pairs, sp = link_atoms(ctx, link)
+    if pairs is None:
         return {"kind": "unchecked"} | flags
-    pairs = clash_pairs(atoms[0], atoms[1])
-    sp = space(atoms[0] + atoms[1], ctx["schema"])
     found = separation(ctx, link, ends, pairs, sp) if pairs else {"separation": "no_clash"}
     dropped = next((e for e in ends if not live(e)), None)
     if dropped:

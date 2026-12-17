@@ -1,0 +1,34 @@
+name: Lean proofs
+
+on:
+  push:
+    paths:
+      - "lean/**"
+      - "docs/data/**"
+      - "tools/**"
+      - ".github/workflows/lean.yml"
+  pull_request:
+    paths:
+      - "lean/**"
+      - "docs/data/**"
+      - "tools/**"
+      - ".github/workflows/lean.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generated Lean files match a fresh export
+        run: python3 tools/export_lean.py --check
+      - name: Install elan (pinned to v4.5.0; the toolchain comes from lean/lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/36ddaff586712bd1b667caf5ee2a55137eb5a89a/elan-init.sh \
+            | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: lake build
+        working-directory: lean
+        run: lake build

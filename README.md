@@ -106,6 +106,61 @@ results (`logic`).
 silently change a reading. When a change is intended, run
 `python3 tools/find_tensions.py --update-expected` and review the diff.
 
+## Lean proofs of the logic check
+
+`lean/` is a Lean 4 package with no dependencies. It re-checks the logic
+check's results. `lean/EiluVeilu/Core.lean` defines the model. Each case
+feature has a finite domain. One shared choice (a completion) gives every
+unrecorded (case, feature) value one value, inside what that case's own rows
+allow. A rule reads only the features in a set S. Lean computes the regions,
+the allowed values and the clashing pairs itself from the encoded rows and
+cases. It states three claims separately, each with a proof that some allowed
+completion exists:
+
+- fits as recorded: one rule over S gives every row its stance under every
+  completion;
+- fits if filled: the given fill uses allowed values, and one rule over S gives
+  every row its stance under every completion that keeps the fill;
+- no completion fits: under every completion, no rule over S does, even a rule
+  chosen for that completion. A core of clashing pairs is the certificate.
+
+It also states how the features part the two ends of a `contradicts` link, and
+whether a dropped row, put back, clashes with the rest of its reading under
+every completion. Every claim is proved by `decide +kernel` on a computable
+check. Theorems proved by hand in `Core.lean` connect each check to the claim
+it stands for, so a passing build proves the claims themselves.
+
+`tools/export_lean.py` writes one file per principle,
+`lean/EiluVeilu/<Principle>.lean`, from the same functions `stance_logic.py`
+uses, a few hundred theorems in all. They cover every fit in
+`logic.json`, that each fitting set loses its fit when any one feature is
+dropped, each reading no completion fits, each link's separation and its ends'
+whole-reading fits, and each dropped row put back. `tools/check_map.py` and a
+test fail when a committed file is stale.
+
+The proofs certify the computation over the data as encoded in those files.
+They do not certify that a reading, a row's stance, a condition or a case value
+is right. These parts stay in Python, unchecked by Lean:
+
+- how a reading's rows are assembled: which rows count, which reader's row
+  replaces which, branches and alternative readings;
+- that the list of smallest fitting sets is complete;
+- that a fill is the smallest one, or that a fill is needed at all
+  (`FitsIfFilled` does not assert that the reading fails to fit as recorded);
+- the degenerate flag, and which features a reading names;
+- a link's kind and the `by` field.
+
+The Lean model treats a row's values as a region of points. `stance_logic.py`
+has a separate rule that two unsplit rows of one case always meet. In the model
+that rule follows whenever the case's recorded value lies inside both rows'
+conditions, and every row in the data meets that today. A claim that rested on
+the rule alone would fail the build.
+
+```bash
+python3 tools/export_lean.py           # regenerate lean/EiluVeilu/*.lean
+cd lean && lake build                  # check every proof (toolchain pinned in lean-toolchain)
+```
+
 ## Running the tools
 
 The tools read the Bavli's Aramaic from the public
@@ -119,6 +174,7 @@ python3 tools/render_md.py docs/data/bereira   # regenerate map.md's tables and 
 python3 tools/build_code_index.py              # regenerate code_index.json and code_index.md
 python3 tools/find_tensions.py                 # regenerate each tensions.md
 python3 tools/stance_logic.py                  # regenerate each logic.md and logic.json
+python3 tools/export_lean.py                   # regenerate the Lean proofs in lean/ (then: cd lean && lake build)
 python3 tools/stance_logic.py docs/data/bereira --frame r_yehuda/rav_mesharshya  # one reading in detail
 python3 tools/propagate.py docs/data/bereira --assume p_yehuda_kutim_wineskin  # what-if simulation, not the text
 python3 -m unittest discover -s tools -p 'test_*.py'  # all the tests
@@ -162,9 +218,11 @@ registry in [talmud.dev](https://github.com/Shaun-Regenbaum/talmud)
 ([source](https://github.com/matanpaul/lean-shulchan-aruch)) models the
 Shulchan Arukh in Lean 4, one seif at a time, and for Orach Chayim so far
 checks the encoded rules of each seif against each other (MIT-licensed code).
-This
-map works from the other end: one principle followed through the Bavli, and
-the codes that rule on it.
+This map works from the other end: one principle followed through the Bavli,
+and the codes that rule on it. The Lean proofs here take two ideas from it:
+supported / pending / excluded statuses (fits as recorded, fits if filled, no
+completion fits), and claims checked by `decide` against a computable function
+that a hand-proved theorem ties to its meaning. No code is copied.
 
 ## Status
 
