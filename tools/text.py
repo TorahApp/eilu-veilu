@@ -11,6 +11,7 @@ commentary) raises FileNotFoundError, so the codes checks need the API.
 import json
 import os
 import re
+import time
 import urllib.parse
 import urllib.request
 from functools import cache
@@ -19,6 +20,7 @@ from pathlib import Path
 API = "https://torahlm.org/json/book/"
 USER_AGENT = "eilu-veilu (+https://github.com/TorahApp/eilu-veilu)"
 TIMEOUT = 30
+PAUSE = 0.1  # seconds after an uncached API request, to stay polite
 CACHE = Path(__file__).resolve().parent.parent / ".cache"
 TRACTATES = [
     "Berakhot", "Shabbat", "Eruvin", "Pesachim", "Yoma", "Sukkah", "Beitzah",
@@ -28,6 +30,100 @@ TRACTATES = [
     "Avodah Zarah", "Horayot", "Zevachim", "Menachot", "Chullin", "Bekhorot",
     "Arakhin", "Temurah", "Keritot", "Meilah", "Tamid", "Niddah",
 ]
+SHULCHAN_ARUKH = [
+    "Shulchan Arukh, Orach Chayim",
+    "Shulchan Arukh, Yoreh De'ah",
+    "Shulchan Arukh, Even HaEzer",
+    "Shulchan Arukh, Choshen Mishpat",
+]
+# The 84 books of halakhot; the introductory works (the transmission and the list of commandments) are left out.
+MISHNEH_TORAH = [
+    "Mishneh Torah, Foundations of the Torah",
+    "Mishneh Torah, Human Dispositions",
+    "Mishneh Torah, Torah Study",
+    "Mishneh Torah, Foreign Worship and Customs of the Nations",
+    "Mishneh Torah, Repentance",
+    "Mishneh Torah, Reading the Shema",
+    "Mishneh Torah, Prayer and the Priestly Blessing",
+    "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll",
+    "Mishneh Torah, Fringes",
+    "Mishneh Torah, Blessings",
+    "Mishneh Torah, Circumcision",
+    "Mishneh Torah, The Order of Prayer",
+    "Mishneh Torah, Sabbath",
+    "Mishneh Torah, Eruvin",
+    "Mishneh Torah, Rest on the Tenth of Tishrei",
+    "Mishneh Torah, Rest on a Holiday",
+    "Mishneh Torah, Leavened and Unleavened Bread",
+    "Mishneh Torah, Shofar, Sukkah and Lulav",
+    "Mishneh Torah, Sheqel Dues",
+    "Mishneh Torah, Sanctification of the New Month",
+    "Mishneh Torah, Fasts",
+    "Mishneh Torah, Scroll of Esther and Hanukkah",
+    "Mishneh Torah, Marriage",
+    "Mishneh Torah, Divorce",
+    "Mishneh Torah, Levirate Marriage and Release",
+    "Mishneh Torah, Virgin Maiden",
+    "Mishneh Torah, Woman Suspected of Infidelity",
+    "Mishneh Torah, Forbidden Intercourse",
+    "Mishneh Torah, Forbidden Foods",
+    "Mishneh Torah, Ritual Slaughter",
+    "Mishneh Torah, Oaths",
+    "Mishneh Torah, Vows",
+    "Mishneh Torah, Nazariteship",
+    "Mishneh Torah, Appraisals and Devoted Property",
+    "Mishneh Torah, Diverse Species",
+    "Mishneh Torah, Gifts to the Poor",
+    "Mishneh Torah, Heave Offerings",
+    "Mishneh Torah, Tithes",
+    "Mishneh Torah, Second Tithes and Fourth Year's Fruit",
+    "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary",
+    "Mishneh Torah, Sabbatical Year and the Jubilee",
+    "Mishneh Torah, The Chosen Temple",
+    "Mishneh Torah, Vessels of the Sanctuary and Those Who Serve Therein",
+    "Mishneh Torah, Admission into the Sanctuary",
+    "Mishneh Torah, Things Forbidden on the Altar",
+    "Mishneh Torah, Sacrificial Procedure",
+    "Mishneh Torah, Daily Offerings and Additional Offerings",
+    "Mishneh Torah, Sacrifices Rendered Unfit",
+    "Mishneh Torah, Service on the Day of Atonement",
+    "Mishneh Torah, Trespass",
+    "Mishneh Torah, Paschal Offering",
+    "Mishneh Torah, Festival Offering",
+    "Mishneh Torah, Firstlings",
+    "Mishneh Torah, Offerings for Unintentional Transgressions",
+    "Mishneh Torah, Offerings for Those with Incomplete Atonement",
+    "Mishneh Torah, Substitution",
+    "Mishneh Torah, Defilement by a Corpse",
+    "Mishneh Torah, Red Heifer",
+    "Mishneh Torah, Defilement by Leprosy",
+    "Mishneh Torah, Those Who Defile Bed or Seat",
+    "Mishneh Torah, Other Sources of Defilement",
+    "Mishneh Torah, Defilement of Foods",
+    "Mishneh Torah, Vessels",
+    "Mishneh Torah, Immersion Pools",
+    "Mishneh Torah, Damages to Property",
+    "Mishneh Torah, Theft",
+    "Mishneh Torah, Robbery and Lost Property",
+    "Mishneh Torah, One Who Injures a Person or Property",
+    "Mishneh Torah, Murderer and the Preservation of Life",
+    "Mishneh Torah, Sales",
+    "Mishneh Torah, Ownerless Property and Gifts",
+    "Mishneh Torah, Neighbors",
+    "Mishneh Torah, Agents and Partners",
+    "Mishneh Torah, Slaves",
+    "Mishneh Torah, Hiring",
+    "Mishneh Torah, Borrowing and Deposit",
+    "Mishneh Torah, Creditor and Debtor",
+    "Mishneh Torah, Plaintiff and Defendant",
+    "Mishneh Torah, Inheritances",
+    "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction",
+    "Mishneh Torah, Testimony",
+    "Mishneh Torah, Rebels",
+    "Mishneh Torah, Mourning",
+    "Mishneh Torah, Kings and Wars",
+]
+CODE_BOOKS = SHULCHAN_ARUKH + MISHNEH_TORAH
 NIKUD = re.compile(r"[֑-ׇ]")
 MARKUP = re.compile(r"<[^>]+>|\*\*")
 
@@ -64,6 +160,7 @@ def download(path):
         body = response.read()
     if "data" not in json.loads(body):
         raise ValueError(f"no 'data' in the response for {url}")
+    time.sleep(PAUSE)
     return body
 
 
@@ -81,11 +178,13 @@ def fetch_json(path, cache_file):
 
 
 def dafs(tractate):
+    """The amudim of a Bavli tractate, or the simanim / chapters of a code. Named /s/ appendices are skipped
+    (in the Shulchan Arukh, Even HaEzer's Seder HaGet and Seder Halitzah)."""
     if local_dir():
         names = local_tractate_dir(tractate).glob("*.json")
-        return sorted((p.stem for p in names), key=lambda d: (int(d[:-1]), d[-1]))
+        return sorted((p.stem for p in names), key=loc_key)
     toc = fetch_json(tractate, CACHE / tractate / "toc.json")["toc"]
-    return [ref for section in toc for ref in section["refs"]]
+    return [ref for section in toc if not section.get("path") for ref in section["refs"]]
 
 
 @cache

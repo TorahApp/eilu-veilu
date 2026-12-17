@@ -166,6 +166,33 @@ def check_feature_schema(schema):
             if not is_text(k) or not isinstance(v, list) or not v or not all(map(is_text, v)) or len(set(v)) != len(v)]
 
 
+def regex_error(pattern):
+    """The re.error message if `pattern` does not compile, or None."""
+    try:  # a checker reports bad input instead of crashing on it
+        re.compile(pattern)
+    except re.error as e:
+        return str(e)
+    return None
+
+
+def check_search_terms(terms):
+    """`search_terms` is a non-empty list of unique Hebrew phrases or valid regexes."""
+    if not isinstance(terms, list) or not terms:
+        return ["principle: search_terms must be a non-empty list of Hebrew phrases or regexes"]
+    errors = []
+    for t in terms:
+        if not is_text(t) or not HEBREW_WORD.search(t):
+            errors.append(f"principle: search_terms entry {t!r} must be a non-empty Hebrew phrase or regex")
+        elif err := regex_error(t):
+            errors.append(f"principle: search_terms regex {t!r} is invalid: {err}")
+        elif re.search(t, ""):
+            errors.append(f"principle: search_terms regex {t!r} matches the empty string")
+    strings = [t for t in terms if isinstance(t, str)]
+    if len(set(strings)) != len(strings):
+        errors.append("principle: search_terms must not repeat entries")
+    return errors
+
+
 def feature_errors(label, features, schema):
     """Unknown feature names or values. A case need not set every feature."""
     if not isinstance(features, dict):
@@ -620,6 +647,7 @@ def check_map(m):
     return (
         check_ids(m) + check_unused(m) + check_authorities(m) + check_symmetric(m["links"])
         + check_quotes(m, sage_names(m["authorities"]))
+        + (check_search_terms(m["principle"]["search_terms"]) if "search_terms" in m["principle"] else [])
         + [e for c in m["cases"] for e in check_case(c, schema)]
         + [e for p in m["positions"] for e in check_position(p, m, eras, cases)]
         + [e for l in m["links"] for e in check_link(l, nodes, eras)]

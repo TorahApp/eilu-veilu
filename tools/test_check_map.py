@@ -9,9 +9,9 @@ from pathlib import Path
 from unittest import mock
 
 from check_map import (basis_checks, check_authority_index, check_feature_schema, check_link, check_quotes,
-                       check_resolution, check_starts, check_symmetric, condition_errors, feature_errors,
-                       optional_text_errors, quote_errors, sage_names, title_errors, viewer_start_errors,
-                       parse_start, table_selectors)
+                       check_resolution, check_search_terms, check_starts, check_symmetric, condition_errors,
+                       feature_errors, optional_text_errors, quote_errors, sage_names, title_errors,
+                       viewer_start_errors, parse_start, table_selectors)
 from mapdata import authority_index, format_json
 
 SCHEMA = {"level": ["torah", "rabbinic"], "trigger": ["own", "others"]}
@@ -39,6 +39,19 @@ class FeatureSchema(unittest.TestCase):
         self.assertEqual(feature_errors("c", {"level": "torah"}, SCHEMA), [])
         self.assertEqual(feature_errors("c", {"level": "x", "kind": "y"}, SCHEMA),
                          ["c: bad value 'x' for feature level", "c: unknown feature kind"])
+
+
+class SearchTerms(unittest.TestCase):
+    def test_valid_phrases_and_regexes(self):
+        self.assertEqual(check_search_terms(["ברירה", "יש ברירה", "קניי?ן פי?רות"]), [])
+
+    def test_rejects_empty_non_list_non_hebrew_bad_regex_and_duplicates(self):
+        self.assertEqual(len(check_search_terms([])), 1)
+        self.assertIn("empty string", check_search_terms(["ברירה|"])[0])
+        self.assertEqual(len(check_search_terms("ברירה")), 1)
+        self.assertEqual(len(check_search_terms(["", "  ", "english", 3, ["ברירה"]])), 5)
+        self.assertTrue(any("invalid" in e for e in check_search_terms(["(ברירה"])))
+        self.assertTrue(any("repeat" in e for e in check_search_terms(["ברירה", "ברירה"])))
 
 
 class Basis(unittest.TestCase):
