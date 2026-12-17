@@ -183,5 +183,143 @@
    "shmuel",
    "shulchan_arukh"
   ]
+ },
+ "logic": {
+  "beyond_schema": [],
+  "contradicts": {
+   "l_p_rambam_konam_neder_contradicts_p_rambam_surplus": {
+    "kind": "unchecked"
+   },
+   "l_p_sa_hekdesh_price_contradicts_p_sa_hekdesh_price_land": {
+    "kind": "unchecked"
+   },
+   "l_shmuel_surplus_konam": {
+    "kind": "dropped_end",
+    "row": "p_shmuel_konam",
+    "separation": "unnamed",
+    "features": [
+     "act"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shmuel_surplus": "fits",
+     "p_shmuel_konam": "fits"
+    },
+    "reinstated": {
+     "kind": "no_conflict",
+     "on": "schema",
+     "against": []
+    }
+   }
+  },
+  "drops": {},
+  "fill_queue_top": [
+   "artisan_partnership.likelihood",
+   "field_when_i_buy.likelihood",
+   "loan_transfer.likelihood",
+   "marriage_psikah.likelihood",
+   "recipient_not_born.likelihood",
+   "cistern_dovecote_hekdesh.likelihood",
+   "wife_surplus.likelihood",
+   "hekdesh_future_price.likelihood",
+   "firstborn_yakir.object"
+  ],
+  "frames": {
+   "r_meir/plain": [
+    "{recipient}: 0 fills",
+    "{object}: 2 fills",
+    "{likelihood}: 4 fills"
+   ],
+   "r_meir/abaye": [
+    "{recipient}: 0 fills",
+    "{object}: 3 fills",
+    "{likelihood}: 5 fills"
+   ],
+   "r_meir/rami_bar_chama": [
+    "{act, object}: 1 fills",
+    "{act, likelihood}: 3 fills",
+    "{object, likelihood}: 3 fills"
+   ],
+   "r_meir/rav": [
+    "{recipient}: 0 fills",
+    "{object}: 3 fills",
+    "{likelihood}: 5 fills"
+   ],
+   "r_meir/rav_ashi": [
+    "{recipient}: 0 fills",
+    "{object}: 2 fills",
+    "{likelihood}: 4 fills"
+   ],
+   "r_meir/rav_chisda": [
+    "{recipient}: 0 fills",
+    "{object}: 3 fills",
+    "{likelihood}: 5 fills"
+   ],
+   "r_meir/rav_nachman_b_yitzchak": [
+    "{recipient}: 0 fills",
+    "{object}: 2 fills",
+    "{likelihood}: 4 fills"
+   ],
+   "r_meir/rav_papa": [
+    "{recipient}: 0 fills",
+    "{object}: 2 fills",
+    "{likelihood}: 4 fills"
+   ],
+   "r_meir/reish_lakish": [
+    "{recipient}: 0 fills",
+    "{object}: 2 fills",
+    "{likelihood}: 3 fills"
+   ],
+   "rambam/plain": [
+    "{likelihood}: 8 fills"
+   ],
+   "rambam/beit_yosef": [
+    "{likelihood}: 8 fills"
+   ],
+   "rambam/gra": [
+    "{likelihood}: 7 fills"
+   ],
+   "rambam/kesef_mishneh": [
+    "{act, likelihood}: 5 fills",
+    "{object, likelihood}: 7 fills"
+   ],
+   "rambam/maggid_mishneh": [
+    "{likelihood}: 8 fills"
+   ],
+   "rav_huna/rav_nachman_b_yitzchak": [
+    "{object}: 0 fills",
+    "{recipient}: 0 fills",
+    "{likelihood}: 1 fills"
+   ],
+   "rema/plain": [
+    "{act}: 0 fills",
+    "{object}: 1 fills",
+    "{likelihood}: 2 fills"
+   ],
+   "rema/turei_zahav": [
+    "{act}: 0 fills (degenerate)",
+    "{object}: 2 fills",
+    "{likelihood}: 3 fills"
+   ],
+   "shmuel/plain": [
+    "{act}: 0 fills",
+    "{object}: 0 fills",
+    "{recipient}: 0 fills",
+    "{likelihood}: 2 fills"
+   ],
+   "shulchan_arukh/plain": [
+    "{act}: 0 fills",
+    "{likelihood}: 9 fills"
+   ],
+   "shulchan_arukh/beit_yosef": [
+    "{act}: 0 fills",
+    "{recipient, likelihood}: 2 fills",
+    "{object, likelihood}: 7 fills"
+   ],
+   "shulchan_arukh/rema": [
+    "{act}: 0 fills",
+    "{likelihood}: 8 fills"
+   ]
+  }
  }
 }

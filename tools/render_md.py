@@ -32,6 +32,11 @@ def reader(who, names):
     return {"self": "own words", "stam": "the Gemara", None: "ours"}.get(who) or names[who]
 
 
+def row_label(row, names):
+    """`id` (stance in `case`, per reader, status)."""
+    return f"`{row['id']}` ({row['stance']} in `{row['case']}`, per {reader(row['according_to'], names)}, {row['status']})"
+
+
 def plural(n, word):
     return f"{n} {word}" + ("" if n == 1 else "s")
 

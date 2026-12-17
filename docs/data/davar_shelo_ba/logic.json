@@ -1,0 +1,2265 @@
+{
+ "principle": "davar_shelo_ba",
+ "schema": {
+  "act": [
+   "kinyan",
+   "kiddushin",
+   "hekdesh",
+   "neder",
+   "terumah"
+  ],
+  "object": [
+   "owned",
+   "not_owned",
+   "not_in_world"
+  ],
+  "recipient": [
+   "in_world",
+   "not_in_world",
+   "none"
+  ],
+  "likelihood": [
+   "bound_to_come",
+   "contingent"
+  ]
+ },
+ "possible": false,
+ "left_out": [
+  "p_beroka_unborn",
+  "p_rami_vow_self"
+ ],
+ "frames": {
+  "r_akiva/rav_nachman_b_yitzchak": {
+   "authority": "r_akiva",
+   "reader": "rav_nachman_b_yitzchak",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_akiva_konam_nby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chiya/rav_nachman_b_yitzchak": {
+   "authority": "r_chiya",
+   "reader": "rav_nachman_b_yitzchak",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_chiya_tithe"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_elazar_b_r_shimon/plain [Rabba's second account (Bava Batra 79b:1)]": {
+   "authority": "r_elazar_b_r_shimon",
+   "reader": "plain",
+   "branch": "Rabba's second account (Bava Batra 79b:1)",
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rabs_cistern_stam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer_b_yaakov/abaye": {
+   "authority": "r_eliezer_b_yaakov",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_reby_terumah_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer_b_yaakov/rabba": {
+   "authority": "r_eliezer_b_yaakov",
+   "reader": "rabba",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_reby_terumah_rabba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer_b_yaakov/rav_nachman_b_yitzchak": {
+   "authority": "r_eliezer_b_yaakov",
+   "reader": "rav_nachman_b_yitzchak",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_reby_terumah_nby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer_b_yaakov/rav_yosef": {
+   "authority": "r_eliezer_b_yaakov",
+   "reader": "rav_yosef",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_reby_terumah_yosef"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient"
+   ],
+   "rows": [
+    "p_meir_conv_stam",
+    "p_meir_daikni",
+    "p_meir_surplus_stam",
+    "p_meir_unborn_stam",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_conv_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_surplus_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_in_world",
+      "kiddushin_after_conversion.object": "not_in_world"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "contingent",
+      "firstborn_yakir.likelihood": "contingent",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "contingent"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/abaye": {
+   "authority": "r_meir",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient"
+   ],
+   "rows": [
+    "p_meir_conv_abaye",
+    "p_meir_daikni",
+    "p_meir_hekdesh_abaye",
+    "p_meir_surplus_stam",
+    "p_meir_unborn_stam",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_conv_abaye",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_hekdesh_abaye",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_surplus_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_in_world",
+      "hekdesh_future_price.object": "not_in_world",
+      "kiddushin_after_conversion.object": "not_in_world"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "contingent",
+      "firstborn_yakir.likelihood": "contingent",
+      "hekdesh_future_price.likelihood": "contingent",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "contingent"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rami_bar_chama": {
+   "authority": "r_meir",
+   "reader": "rami_bar_chama",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient",
+    "likelihood"
+   ],
+   "rows": [
+    "p_meir_conv_stam",
+    "p_meir_daikni",
+    "p_meir_keifel_rbc",
+    "p_meir_surplus_stam",
+    "p_meir_unborn_stam",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_keifel_rbc",
+     "p_meir_conv_stam"
+    ],
+    [
+     "p_meir_keifel_rbc",
+     "p_meir_surplus_stam"
+    ],
+    [
+     "p_meir_keifel_rbc",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_keifel_rbc",
+     "p_meir_yakir"
+    ],
+    [
+     "p_meir_conv_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_surplus_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act",
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_owned"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "act",
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "bound_to_come",
+      "firstborn_yakir.likelihood": "bound_to_come",
+      "recipient_not_born.likelihood": "contingent"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object",
+      "likelihood"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_owned",
+      "kiddushin_after_conversion.object": "not_owned",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav": {
+   "authority": "r_meir",
+   "reader": "rav",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient"
+   ],
+   "rows": [
+    "p_meir_conv_stam",
+    "p_meir_daikni",
+    "p_meir_hekdesh_rav",
+    "p_meir_surplus_stam",
+    "p_meir_unborn_stam",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_hekdesh_rav",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_conv_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_surplus_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_in_world",
+      "hekdesh_future_price.object": "not_in_world",
+      "kiddushin_after_conversion.object": "not_in_world"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "contingent",
+      "firstborn_yakir.likelihood": "contingent",
+      "hekdesh_future_price.likelihood": "contingent",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "contingent"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav_ashi": {
+   "authority": "r_meir",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient"
+   ],
+   "rows": [
+    "p_meir_conv_stam",
+    "p_meir_daikni",
+    "p_meir_surplus_stam",
+    "p_meir_unborn_ashi",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_unborn_ashi",
+     "p_meir_conv_stam"
+    ],
+    [
+     "p_meir_unborn_ashi",
+     "p_meir_surplus_stam"
+    ],
+    [
+     "p_meir_unborn_ashi",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_ashi",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_in_world",
+      "kiddushin_after_conversion.object": "not_in_world"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "contingent",
+      "firstborn_yakir.likelihood": "contingent",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "contingent"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav_chisda": {
+   "authority": "r_meir",
+   "reader": "rav_chisda",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient"
+   ],
+   "rows": [
+    "p_meir_conv_stam",
+    "p_meir_daikni",
+    "p_meir_hekdesh_chisda",
+    "p_meir_surplus_stam",
+    "p_meir_unborn_stam",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_hekdesh_chisda",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_conv_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_surplus_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_in_world",
+      "hekdesh_future_price.object": "not_in_world",
+      "kiddushin_after_conversion.object": "not_in_world"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "contingent",
+      "firstborn_yakir.likelihood": "contingent",
+      "hekdesh_future_price.likelihood": "contingent",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "contingent"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav_nachman_b_yitzchak": {
+   "authority": "r_meir",
+   "reader": "rav_nachman_b_yitzchak",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient"
+   ],
+   "rows": [
+    "p_meir_conv_nby",
+    "p_meir_daikni",
+    "p_meir_surplus_stam",
+    "p_meir_unborn_stam",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_conv_nby",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_surplus_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_in_world",
+      "kiddushin_after_conversion.object": "not_in_world"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "contingent",
+      "firstborn_yakir.likelihood": "contingent",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "contingent"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav_papa": {
+   "authority": "r_meir",
+   "reader": "rav_papa",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient"
+   ],
+   "rows": [
+    "p_meir_conv_stam",
+    "p_meir_daikni",
+    "p_meir_surplus_stam",
+    "p_meir_unborn_papa",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_unborn_papa",
+     "p_meir_conv_stam"
+    ],
+    [
+     "p_meir_unborn_papa",
+     "p_meir_surplus_stam"
+    ],
+    [
+     "p_meir_unborn_papa",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_papa",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_in_world",
+      "kiddushin_after_conversion.object": "not_in_world"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "contingent",
+      "firstborn_yakir.likelihood": "contingent",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "contingent"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/reish_lakish": {
+   "authority": "r_meir",
+   "reader": "reish_lakish",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "recipient"
+   ],
+   "rows": [
+    "p_meir_conv_stam",
+    "p_meir_daikni",
+    "p_meir_unborn_stam",
+    "p_meir_yakir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_conv_stam",
+     "p_meir_unborn_stam"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_daikni"
+    ],
+    [
+     "p_meir_unborn_stam",
+     "p_meir_yakir"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "firstborn_yakir.object": "not_in_world",
+      "kiddushin_after_conversion.object": "not_in_world"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "daikni_lien.likelihood": "contingent",
+      "firstborn_yakir.likelihood": "contingent",
+      "recipient_not_born.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yannai/rav_nachman_b_yitzchak": {
+   "authority": "r_yannai",
+   "reader": "rav_nachman_b_yitzchak",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_yannai_tithe"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_yochanan_fetus"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan_hasandlar/plain": {
+   "authority": "r_yochanan_hasandlar",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_sandlar_conv",
+    "p_sandlar_surplus"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_r_meir/plain": {
+   "authority": "rabbanan_r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rabbanan_conv"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rambam_artisan",
+    "p_rambam_cistern",
+    "p_rambam_field",
+    "p_rambam_hekdesh_price",
+    "p_rambam_knas",
+    "p_rambam_loan",
+    "p_rambam_palm",
+    "p_rambam_psikah",
+    "p_rambam_surplus",
+    "p_rambam_unborn"
+   ],
+   "unplaced": [
+    "p_rambam_daikni"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_surplus",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_field",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_unborn",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_cistern"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_hekdesh_price"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_loan"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_psikah"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
+      "field_when_i_buy.likelihood": "bound_to_come",
+      "hekdesh_future_price.likelihood": "bound_to_come",
+      "loan_transfer.likelihood": "bound_to_come",
+      "marriage_psikah.likelihood": "bound_to_come",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/beit_yosef": {
+   "authority": "rambam",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rambam_artisan",
+    "p_rambam_cistern",
+    "p_rambam_field",
+    "p_rambam_hekdesh_price",
+    "p_rambam_knas",
+    "p_rambam_loan",
+    "p_rambam_palm",
+    "p_rambam_psikah",
+    "p_rambam_surplus",
+    "p_rambam_unborn"
+   ],
+   "unplaced": [
+    "p_rambam_konam_neder",
+    "p_rambam_daikni"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_surplus",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_field",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_unborn",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_cistern"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_hekdesh_price"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_loan"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_psikah"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
+      "field_when_i_buy.likelihood": "bound_to_come",
+      "hekdesh_future_price.likelihood": "bound_to_come",
+      "loan_transfer.likelihood": "bound_to_come",
+      "marriage_psikah.likelihood": "bound_to_come",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/gra": {
+   "authority": "rambam",
+   "reader": "gra",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rambam_artisan",
+    "p_rambam_cistern",
+    "p_rambam_field",
+    "p_rambam_knas",
+    "p_rambam_loan",
+    "p_rambam_palm",
+    "p_rambam_psikah",
+    "p_rambam_surplus",
+    "p_rambam_unborn"
+   ],
+   "unplaced": [
+    "p_rambam_hekdesh_price_gra",
+    "p_rambam_daikni"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_surplus",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_field",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_unborn",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_cistern"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_loan"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_psikah"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
+      "field_when_i_buy.likelihood": "bound_to_come",
+      "loan_transfer.likelihood": "bound_to_come",
+      "marriage_psikah.likelihood": "bound_to_come",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/kesef_mishneh": {
+   "authority": "rambam",
+   "reader": "kesef_mishneh",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rambam_artisan",
+    "p_rambam_cistern",
+    "p_rambam_conv",
+    "p_rambam_field",
+    "p_rambam_hekdesh_price",
+    "p_rambam_knas",
+    "p_rambam_loan",
+    "p_rambam_palm",
+    "p_rambam_psikah",
+    "p_rambam_surplus",
+    "p_rambam_terumah",
+    "p_rambam_unborn"
+   ],
+   "unplaced": [
+    "p_rambam_daikni"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_conv",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_terumah",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_surplus",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_field",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_unborn",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_cistern"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_hekdesh_price"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_loan"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_psikah"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act",
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "field_when_i_buy.likelihood": "bound_to_come",
+      "loan_transfer.likelihood": "bound_to_come",
+      "marriage_psikah.likelihood": "bound_to_come",
+      "recipient_not_born.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object",
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
+      "hekdesh_future_price.object": "not_owned",
+      "kiddushin_after_conversion.object": "not_owned",
+      "loan_transfer.likelihood": "bound_to_come",
+      "terumah_attached_bed.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rambam_artisan",
+    "p_rambam_cistern",
+    "p_rambam_field",
+    "p_rambam_hekdesh_price",
+    "p_rambam_knas",
+    "p_rambam_loan",
+    "p_rambam_palm",
+    "p_rambam_psikah",
+    "p_rambam_surplus",
+    "p_rambam_unborn"
+   ],
+   "unplaced": [
+    "p_rambam_daikni"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_surplus",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_field",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_unborn",
+     "p_rambam_knas"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_cistern"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_hekdesh_price"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_loan"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_psikah"
+    ],
+    [
+     "p_rambam_knas",
+     "p_rambam_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
+      "field_when_i_buy.likelihood": "bound_to_come",
+      "hekdesh_future_price.likelihood": "bound_to_come",
+      "loan_transfer.likelihood": "bound_to_come",
+      "marriage_psikah.likelihood": "bound_to_come",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/plain": {
+   "authority": "rav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rav_field_stam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/rav_nachman_b_yitzchak": {
+   "authority": "rav",
+   "reader": "rav_nachman_b_yitzchak",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rav_field_nby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_acha_b_r_ika/gra": {
+   "authority": "rav_acha_b_r_ika",
+   "reader": "gra",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_acha_ika_loan"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/plain": {
+   "authority": "rav_huna",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_huna_fetus"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/rav_nachman_b_yitzchak": {
+   "authority": "rav_huna",
+   "reader": "rav_nachman_b_yitzchak",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_huna_fetus",
+    "p_huna_palm_nby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_huna_palm_nby",
+     "p_huna_fetus"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "recipient_not_born.likelihood": "contingent"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_nachman/plain": {
+   "authority": "rav_nachman",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_nachman_loan",
+    "p_nachman_palm"
+   ],
+   "unplaced": [
+    "p_nachman_fetus"
+   ],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_sheshet/plain": {
+   "authority": "rav_sheshet",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_sheshet_fetus"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/plain": {
+   "authority": "rav_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "act",
+    "recipient"
+   ],
+   "rows": [
+    "p_yosef_vow_self"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rebbi/plain": {
+   "authority": "rebbi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rebbi_conv"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rebbi/abaye": {
+   "authority": "rebbi",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rebbi_conv",
+    "p_rebbi_slave_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rebbi/rav_nachman_b_yitzchak": {
+   "authority": "rebbi",
+   "reader": "rav_nachman_b_yitzchak",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rebbi_conv",
+    "p_rebbi_slave_nby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rema_artisan",
+    "p_rema_hekdesh_price"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_hekdesh_price",
+     "p_rema_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "hekdesh_future_price.object": "not_owned"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "contingent",
+      "hekdesh_future_price.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/sma": {
+   "authority": "rema",
+   "reader": "sma",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rema_hekdesh_price"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/turei_zahav": {
+   "authority": "rema",
+   "reader": "turei_zahav",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_rema_artisan",
+    "p_rema_hekdesh_price",
+    "p_rema_konam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_konam",
+     "p_rema_artisan"
+    ],
+    [
+     "p_rema_hekdesh_price",
+     "p_rema_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {
+      "hekdesh_future_price.object": "not_owned",
+      "konam_hands.object": "not_owned"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "contingent",
+      "hekdesh_future_price.likelihood": "bound_to_come",
+      "konam_hands.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_shmuel_fetus",
+    "p_shmuel_surplus"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_surplus",
+     "p_shmuel_fetus"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "recipient"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "recipient_not_born.likelihood": "contingent",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "act",
+    "recipient"
+   ],
+   "rows": [
+    "p_sa_artisan",
+    "p_sa_field",
+    "p_sa_hekdesh_price",
+    "p_sa_hekdesh_price_land",
+    "p_sa_loan",
+    "p_sa_palm",
+    "p_sa_psikah",
+    "p_sa_surplus",
+    "p_sa_terumah",
+    "p_sa_unborn",
+    "p_sa_vow_self"
+   ],
+   "unplaced": [
+    "p_sa_daikni"
+   ],
+   "clashing_pairs": [
+    [
+     "p_sa_surplus",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_field",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_terumah",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_unborn",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_hekdesh_price",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_hekdesh_price_land",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_loan"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_psikah"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "field_when_i_buy.likelihood": "bound_to_come",
+      "hekdesh_future_price.likelihood": "bound_to_come",
+      "loan_transfer.likelihood": "bound_to_come",
+      "marriage_psikah.likelihood": "bound_to_come",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "terumah_attached_bed.likelihood": "bound_to_come",
+      "vow_on_self_future.likelihood": "contingent",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/beit_yosef": {
+   "authority": "shulchan_arukh",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "act",
+    "recipient"
+   ],
+   "rows": [
+    "p_sa_artisan",
+    "p_sa_conv",
+    "p_sa_field",
+    "p_sa_hekdesh_price",
+    "p_sa_hekdesh_price_land",
+    "p_sa_loan",
+    "p_sa_palm",
+    "p_sa_psikah",
+    "p_sa_surplus",
+    "p_sa_terumah",
+    "p_sa_unborn",
+    "p_sa_vow_self"
+   ],
+   "unplaced": [
+    "p_sa_konam",
+    "p_sa_daikni"
+   ],
+   "clashing_pairs": [
+    [
+     "p_sa_conv",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_surplus",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_field",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_terumah",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_unborn",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_hekdesh_price",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_hekdesh_price_land",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_loan"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_psikah"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "recipient",
+      "likelihood"
+     ],
+     "fill": {
+      "terumah_attached_bed.likelihood": "bound_to_come",
+      "vow_on_self_future.likelihood": "contingent"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object",
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "hekdesh_future_price.object": "not_owned",
+      "kiddushin_after_conversion.object": "not_owned",
+      "loan_transfer.likelihood": "bound_to_come",
+      "terumah_attached_bed.likelihood": "bound_to_come",
+      "vow_on_self_future.likelihood": "contingent",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/rema": {
+   "authority": "shulchan_arukh",
+   "reader": "rema",
+   "branch": null,
+   "kept": [],
+   "declared": [
+    "act",
+    "recipient"
+   ],
+   "rows": [
+    "p_sa_artisan",
+    "p_sa_field",
+    "p_sa_loan",
+    "p_sa_palm",
+    "p_sa_psikah",
+    "p_sa_surplus",
+    "p_sa_terumah",
+    "p_sa_unborn",
+    "p_sa_vow_self"
+   ],
+   "unplaced": [
+    "p_sa_hekdesh_price_rema",
+    "p_sa_daikni"
+   ],
+   "clashing_pairs": [
+    [
+     "p_sa_surplus",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_field",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_terumah",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_unborn",
+     "p_sa_vow_self"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_loan"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_psikah"
+    ],
+    [
+     "p_sa_vow_self",
+     "p_sa_artisan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "likelihood"
+     ],
+     "fill": {
+      "artisan_partnership.likelihood": "bound_to_come",
+      "field_when_i_buy.likelihood": "bound_to_come",
+      "loan_transfer.likelihood": "bound_to_come",
+      "marriage_psikah.likelihood": "bound_to_come",
+      "recipient_not_born.likelihood": "bound_to_come",
+      "terumah_attached_bed.likelihood": "bound_to_come",
+      "vow_on_self_future.likelihood": "contingent",
+      "wife_surplus.likelihood": "bound_to_come"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tanna_kamma_bb_79a/plain [Rabba's second account (Bava Batra 79b:1)]": {
+   "authority": "tanna_kamma_bb_79a",
+   "reader": "plain",
+   "branch": "Rabba's second account (Bava Batra 79b:1)",
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_tk_cistern_stam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tanna_kamma_konam/plain": {
+   "authority": "tanna_kamma_konam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "declared": [],
+   "rows": [
+    "p_tk_konam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_p_rambam_konam_neder_contradicts_p_rambam_surplus": {
+   "kind": "unchecked"
+  },
+  "l_p_sa_hekdesh_price_contradicts_p_sa_hekdesh_price_land": {
+   "kind": "unchecked"
+  },
+  "l_shmuel_surplus_konam": {
+   "kind": "dropped_end",
+   "row": "p_shmuel_konam",
+   "separation": "unnamed",
+   "features": [
+    "act"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shmuel_surplus": "fits",
+    "p_shmuel_konam": "fits"
+   },
+   "reinstated": {
+    "kind": "no_conflict",
+    "on": "schema",
+    "against": []
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_akiva_konam_stam",
+   "frame": "r_akiva/plain",
+   "kind": "no_conflict",
+   "S": [
+    "act",
+    "object",
+    "recipient",
+    "likelihood"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_keifel_rbc",
+   "frame": "mishna_bm_33b/rami_bar_chama",
+   "kind": "no_conflict",
+   "S": [
+    "act",
+    "object",
+    "recipient",
+    "likelihood"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rav_field_rava",
+   "frame": "rav/rava",
+   "kind": "no_conflict",
+   "S": [
+    "act",
+    "object",
+    "recipient",
+    "likelihood"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_shmuel_konam",
+   "frame": "shmuel/plain",
+   "kind": "no_conflict",
+   "S": [
+    "act",
+    "object",
+    "recipient",
+    "likelihood"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_shmuel_konam_yosef",
+   "frame": "shmuel/rav_yosef",
+   "kind": "no_conflict",
+   "S": [
+    "act"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_ybn_konam_yosef",
+   "frame": "r_yochanan_b_nuri/rav_yosef",
+   "kind": "no_conflict",
+   "S": [
+    "act"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "artisan_partnership.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/gra",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "field_when_i_buy.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/gra",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "loan_transfer.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/gra",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "marriage_psikah.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/gra",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "recipient_not_born.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/gra",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "cistern_dovecote_hekdesh.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/gra",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "wife_surplus.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/gra",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "hekdesh_future_price.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "firstborn_yakir.object",
+   "value": "not_owned",
+   "needed_by": [
+    "r_meir/rami_bar_chama"
+   ]
+  }
+ ]
+}

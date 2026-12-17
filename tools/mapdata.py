@@ -14,6 +14,7 @@ import json
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
+REPO = DATA.parent.parent
 AUTHORITIES = DATA / "authorities.json"
 AUTHORITY_INDEX = DATA / "authority_index.json"
 PRINCIPLES = DATA / "principles.json"
@@ -25,6 +26,9 @@ CODES = {"rambam", "shulchan_arukh"}  # SCHEMA.md, "Codes": the only authorities
 INFERRED = "llm_inferred"  # the evidence tier for our own reading
 DROPPED = {"rejected", "reversed", "hava_amina", "deflected"}
 BASES = ("derivation", "agreement")
+BASE_READERS = {"self", "stam"}  # the plain reading: the authority's own words and the anonymous Gemara
+POLARITY = {"yesh": 1, "ein": -1}
+DEFINITE = set(POLARITY)
 
 
 def live(row):
@@ -34,6 +38,32 @@ def live(row):
 def is_derivation(link):
     """A follows_from link whose basis is derivation (the default when absent)."""
     return link["type"] == "follows_from" and link.get("basis", BASES[0]) == BASES[0]
+
+
+def stances_clash(a, b):
+    """Two stances that cannot both hold of one authority with nothing to separate them: yesh against ein, or a
+    definite stance against safek (sure in one case, unsure in the other). Split is placed per case by the callers."""
+    pair = {a, b}
+    return pair == DEFINITE or ("safek" in pair and len(pair & DEFINITE) == 1)
+
+
+def gemara_doubt(row):
+    """A safek the text itself leaves open (teiku): the doubt is the Gemara's, not a stance set against his others."""
+    return row["stance"] == "safek" and row["status"] == "teiku"
+
+
+def one_branch(*rows):
+    """At most one distinct non-empty branch across every element of a chain."""
+    return len({r.get("branch") for r in rows if r.get("branch")}) <= 1
+
+
+def branch_clash(p, q):
+    return not one_branch(p, q)
+
+
+def display_path(d):
+    d = Path(d).resolve()
+    return str(d.relative_to(REPO)) if d.is_relative_to(REPO) else d.name
 
 
 def read_json(path):

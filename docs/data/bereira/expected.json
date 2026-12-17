@@ -457,5 +457,519 @@
    "shmuel",
    "shulchan_arukh"
   ]
+ },
+ "logic": {
+  "beyond_schema": [],
+  "contradicts": {
+   "l_abba_vs_ayo": {
+    "kind": "dropped_end",
+    "row": "p_yehuda_animal_abba",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "schema",
+     "against": [],
+     "fills": [
+      "animal_slaughtered_yt.hangs_on",
+      "eruv_conditional_sage.hangs_on",
+      "temple_chests.hangs_on"
+     ]
+    },
+    "fills": [
+     "animal_slaughtered_yt.law_level"
+    ]
+   },
+   "l_bh_dovecote_vs_met": {
+    "kind": "dropped_end",
+    "row": "p_bh_met_plain",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "schema",
+     "against": [],
+     "fills": [
+      "dovecote_yt.law_level"
+     ]
+    },
+    "fills": [
+     "dovecote_yt.law_level"
+    ]
+   },
+   "l_hoshaya_barrel_vs_met": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "law_level"
+    ],
+    "by": "values",
+    "frames": {
+     "p_hoshaya_barrel": "fits",
+     "p_hoshaya_met": "fits"
+    }
+   },
+   "l_nachman_water_vs_tithe": {
+    "kind": "dropped_end",
+    "row": "p_nachman_water_yesh",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "schema",
+     "against": [],
+     "fills": [
+      "water_drawn_for_other.law_level"
+     ]
+    },
+    "fills": [
+     "water_drawn_for_other.law_level"
+    ]
+   },
+   "l_p_rambam_brothers_yovel_contradicts_p_rambam_whichever": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "brothers_divided.hangs_on"
+    ]
+   },
+   "l_p_rambam_coin_contradicts_p_rambam_kutim": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "law_level"
+    ],
+    "by": "values_and_conditions",
+    "frames": {
+     "p_rambam_coin": "no_fit",
+     "p_rambam_kutim": "fits_if_filled"
+    }
+   },
+   "l_p_rambam_courtyard_divided_contradicts_p_rambam_gentile": {
+    "kind": "unchecked"
+   },
+   "l_p_rambam_kalbon_contradicts_p_rambam_dog_lm": {
+    "kind": "unresolved",
+    "separation": "if_filled",
+    "fills": [
+     "partners_dog_maaser.law_level"
+    ]
+   },
+   "l_p_rambam_kalbon_contradicts_p_rambam_whichever": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "brothers_kalbon_maaser.hangs_on"
+    ]
+   },
+   "l_p_rambam_kinim_contradicts_p_rambam_kutim": {
+    "kind": "not_a_stance_clash"
+   },
+   "l_shimon_shab_vs_kutim": {
+    "kind": "dropped_end",
+    "row": "p_shimon_shab_written",
+    "via": "swap",
+    "separation": "unnamed",
+    "features": [
+     "law_level"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shimon_shab_written": "fits",
+     "p_shimon_kutim_stam": "fits"
+    },
+    "reinstated": {
+     "kind": "no_conflict",
+     "on": "schema",
+     "against": []
+    }
+   },
+   "l_tos_meir_kutim_vs_brothers": {
+    "kind": "answered",
+    "separation": "unnamed",
+    "features": [
+     "stipulation"
+    ],
+    "by": "values",
+    "frames": {
+     "p_meir_kutim": "fits",
+     "p_meir_brothers_rava": "fits"
+    }
+   },
+   "l_tos_rav_yehuda_vs_die": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "eruv_conditional_sage.hangs_on"
+    ]
+   },
+   "l_tos_rav_yehuda_vs_gleanings": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "eruv_conditional_sage.hangs_on"
+    ]
+   },
+   "l_tos_rav_yehuda_vs_wineskin": {
+    "kind": "not_a_stance_clash",
+    "possible": true
+   },
+   "l_tos_shimon_yosef_vs_kiddushin": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "hangs_on"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shimon_shab_ipuch": "fits",
+     "p_shimon_kid_mesharshya": "fits"
+    }
+   },
+   "l_tos_shmuel_barrel_vs_get": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "hangs_on"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shmuel_barrel": "fits",
+     "p_shmuel_get_tosafot": "fits_if_filled"
+    }
+   },
+   "l_tos_yehuda_chests_vs_die": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "temple_chests.hangs_on"
+    ]
+   },
+   "l_tos_yehuda_chests_vs_gleanings": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "temple_chests.hangs_on"
+    ]
+   },
+   "l_tos_yochanan_kutim_vs_brothers": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "stipulation"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yochanan_kutim_tosafot": "fits_if_filled",
+     "p_yochanan_brothers": "fits"
+    },
+    "possible": true
+   },
+   "l_tos_yose_coin_vs_die": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "maaser_coin.hangs_on"
+    ]
+   },
+   "l_tos_yose_kutim_vs_die": {
+    "kind": "answered",
+    "separation": "unnamed",
+    "features": [
+     "hangs_on"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yose_kutim": "fits",
+     "p_yose_die_tosafot": "fits_if_filled"
+    }
+   },
+   "l_yehuda_gleanings_vs_kutim": {
+    "kind": "unresolved",
+    "separation": "unnamed",
+    "features": [
+     "hangs_on"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yehuda_gleanings": "fits_if_filled",
+     "p_yehuda_kutim_stam": "fits_if_filled"
+    }
+   },
+   "l_yochanan_ipuch_vs_brothers": {
+    "kind": "dropped_end",
+    "row": "p_yochanan_barrel_ipuch",
+    "via": "swap",
+    "separation": "named",
+    "features": [
+     "law_level"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yochanan_barrel_ipuch": "no_fit",
+     "p_yochanan_brothers": "fits"
+    },
+    "reinstated": {
+     "kind": "conflicts",
+     "on": "named",
+     "against": [
+      "p_yochanan_ayo"
+     ]
+    }
+   },
+   "l_yochanan_tsnuim_vs_brothers": {
+    "kind": "dropped_end",
+    "row": "p_yochanan_tsnuim",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts",
+     "on": "named",
+     "against": [
+      "p_yochanan_ayo"
+     ]
+    },
+    "fills": [
+     "tsnuim_redemption.law_level"
+    ]
+   },
+   "l_yose_bundle_vs_kutim": {
+    "kind": "dropped_end",
+    "row": "p_yose_bundle_written",
+    "via": "swap",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "schema",
+     "against": [],
+     "fills": [
+      "amhaaretz_bundle.hangs_on",
+      "maaser_coin.hangs_on"
+     ]
+    },
+    "fills": [
+     "amhaaretz_bundle.hangs_on"
+    ]
+   },
+   "l_yose_coin_vs_kutim": {
+    "kind": "dropped_end",
+    "row": "p_yose_coin_written",
+    "via": "swap",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "schema",
+     "against": [],
+     "fills": [
+      "amhaaretz_bundle.hangs_on",
+      "maaser_coin.hangs_on"
+     ]
+    },
+    "fills": [
+     "maaser_coin.hangs_on"
+    ]
+   },
+   "l_yose_kinim_vs_kutim": {
+    "kind": "dropped_end",
+    "row": "p_yose_kinim_stam",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "schema",
+     "against": [],
+     "fills": [
+      "amhaaretz_bundle.hangs_on",
+      "kinim_two_women.hangs_on",
+      "maaser_coin.hangs_on"
+     ]
+    },
+    "fills": [
+     "kinim_two_women.hangs_on"
+    ]
+   }
+  },
+  "drops": {
+   "p_bh_met_plain": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "dovecote_yt.law_level"
+    ]
+   },
+   "p_nachman_water_yesh": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "water_drawn_for_other.law_level"
+    ]
+   },
+   "p_rambam_courtyard_divided": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "partners_vow_courtyard.law_level"
+    ]
+   },
+   "p_yehuda_animal_abba": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "animal_slaughtered_yt.hangs_on",
+     "eruv_conditional_sage.hangs_on",
+     "temple_chests.hangs_on"
+    ]
+   },
+   "p_yochanan_barrel_ipuch": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_yochanan_ayo"
+    ]
+   },
+   "p_yochanan_tsnuim": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_yochanan_ayo"
+    ]
+   },
+   "p_yose_bundle_written": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "amhaaretz_bundle.hangs_on",
+     "maaser_coin.hangs_on"
+    ]
+   },
+   "p_yose_coin_written": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "amhaaretz_bundle.hangs_on",
+     "maaser_coin.hangs_on"
+    ]
+   },
+   "p_yose_kinim_stam": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "amhaaretz_bundle.hangs_on",
+     "kinim_two_women.hangs_on",
+     "maaser_coin.hangs_on"
+    ]
+   }
+  },
+  "fill_queue_top": [
+   "pit_bucket.law_level",
+   "eruv_conditional_sage.hangs_on",
+   "partners_vow_courtyard.law_level",
+   "temple_chests.hangs_on",
+   "brothers_divided.hangs_on",
+   "brothers_kalbon_maaser.hangs_on",
+   "maaser_coin.hangs_on",
+   "get_whichever_i_want.stipulation",
+   "met_bebayit.hangs_on",
+   "partners_dog_maaser.law_level"
+  ],
+  "frames": {
+   "mar_zutra/plain": [
+    "{law_level}: 0 fills"
+   ],
+   "r_hoshaya/plain #p_hoshaya_barrel": [
+    "{law_level}: 0 fills",
+    "{hangs_on}: 1 fills",
+    "{stipulation}: 2 fills"
+   ],
+   "r_hoshaya/plain #p_hoshaya_split": [
+    "{law_level}: 0 fills"
+   ],
+   "r_meir/rava": [
+    "{stipulation}: 0 fills",
+    "{hangs_on}: 1 fills"
+   ],
+   "r_shimon/rav_mesharshya": [
+    "{hangs_on}: 0 fills",
+    "{law_level}: 1 fills",
+    "{stipulation}: 1 fills"
+   ],
+   "r_yehuda/plain": [
+    "{hangs_on}: 2 fills",
+    "{stipulation}: 3 fills"
+   ],
+   "r_yehuda/rav": [
+    "{hangs_on}: 2 fills",
+    "{stipulation}: 3 fills"
+   ],
+   "r_yehuda/rav_mesharshya": [
+    "{hangs_on}: 2 fills",
+    "{stipulation}: 4 fills"
+   ],
+   "r_yehuda/rava": [
+    "{hangs_on}: 2 fills",
+    "{law_level}: 3 fills",
+    "{stipulation}: 4 fills"
+   ],
+   "r_yehuda/tosafot": [
+    "{hangs_on}: 2 fills",
+    "{stipulation}: 3 fills"
+   ],
+   "r_yehuda/ulla": [
+    "{stipulation}: 3 fills",
+    "{hangs_on, law_level}: 3 fills"
+   ],
+   "r_yose/tosafot": [
+    "{hangs_on}: 2 fills",
+    "{law_level}: 3 fills",
+    "{stipulation}: 3 fills"
+   ],
+   "rambam/plain": [
+    "{law_level}: 2 fills",
+    "{hangs_on, stipulation}: 10 fills"
+   ],
+   "rambam/beit_yosef": [
+    "{law_level}: 2 fills",
+    "{hangs_on, stipulation}: 12 fills"
+   ],
+   "rambam/kesef_mishneh #p_rambam_bundle": [
+    "{hangs_on, law_level}: 7 fills",
+    "{law_level, stipulation}: 11 fills",
+    "{hangs_on, stipulation}: 17 fills"
+   ],
+   "rambam/kesef_mishneh #p_rambam_bundle_pihm": [
+    "{hangs_on, law_level}: 7 fills",
+    "{law_level, stipulation}: 10 fills",
+    "{hangs_on, stipulation}: 15 fills"
+   ],
+   "rambam/lechem_mishneh": [
+    "{law_level}: 3 fills",
+    "{hangs_on, stipulation}: 12 fills"
+   ],
+   "rambam/maggid_mishneh": [
+    "{hangs_on, stipulation}: 13 fills"
+   ],
+   "rambam/r_yosef_corcos": [
+    "{law_level}: 2 fills",
+    "{hangs_on, stipulation}: 10 fills"
+   ],
+   "rambam/ran": [
+    "{hangs_on, law_level, stipulation}: 6 fills"
+   ],
+   "shmuel/tosafot": [
+    "{hangs_on}: 1 fills",
+    "{stipulation}: 2 fills"
+   ],
+   "shulchan_arukh/plain": [
+    "{law_level}: 1 fills",
+    "{hangs_on}: 2 fills",
+    "{stipulation}: 2 fills"
+   ],
+   "shulchan_arukh/beit_yosef": [
+    "{law_level, stipulation}: 4 fills",
+    "{hangs_on, stipulation}: 14 fills"
+   ]
+  }
  }
 }

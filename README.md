@@ -77,10 +77,25 @@ commitments" in `tensions.md` (`answered` where the follow link carries a
 `premise_resolution`, otherwise `unanswered` machine candidates to check against
 the text; a known answer may exist in the commentaries).
 
+## Checking each reading as a rule
+
+`tools/stance_logic.py` asks whether each reading of an authority (his own words
+and the anonymous Gemara's, or one named reader's) could be a single rule
+written in the principle's case features (`feature_schema`). It looks for the
+smallest sets of features that separate every two clashing rows, under one
+shared choice of the case values the map does not record. It reports the
+readings no choice fits, how the features part the two ends of each
+`contradicts` link, what each dropped row conflicts with when put back, and a
+reading list of unrecorded case values that a fit would need. It writes
+`docs/data/<principle>/logic.md` and `logic.json`. A proposed distinction or a
+missing value is the checker's question, not the Gemara's answer: a value goes
+into the data only with a source.
+
 Each principle keeps a `docs/data/<principle>/expected.json` snapshot of every
 `contradicts` link (found, cited, kind, rule, `raised_by`), every new candidate by
-kind and rule, and the cross-principle checks (shared authorities, external
-conflicts and unplaced splits, and inherited commitments).
+kind and rule, the cross-principle checks (shared authorities, external
+conflicts and unplaced splits, and inherited commitments), and the logic check's
+results (`logic`).
 `tools/test_expected.py` diffs the live output against it so edits cannot
 silently change a reading. When a change is intended, run
 `python3 tools/find_tensions.py --update-expected` and review the diff.
@@ -96,6 +111,8 @@ python3 tools/extract_passages.py ברירה > docs/data/bereira/passages.json
 python3 tools/check_map.py docs/data/bereira
 python3 tools/render_md.py docs/data/bereira   # regenerate map.md's tables and authority_index.json
 python3 tools/find_tensions.py                 # regenerate each tensions.md
+python3 tools/stance_logic.py                  # regenerate each logic.md and logic.json
+python3 tools/stance_logic.py docs/data/bereira --frame r_yehuda/rav_mesharshya  # one reading in detail
 python3 tools/propagate.py docs/data/bereira --assume p_yehuda_kutim_wineskin  # what-if simulation, not the text
 python3 -m unittest discover -s tools -p 'test_*.py'  # all the tests
 python3 tools/privacy_check.py

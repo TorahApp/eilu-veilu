@@ -75,15 +75,13 @@ import sys
 from itertools import combinations
 from pathlib import Path
 
-from mapdata import (AUTHORITIES, CODES, DATA, DROPPED, EXPECTED, clauses, condition_text, excluded_by, is_derivation,
-                     live, load_principle, principle_dirs, read_json, satisfies, write_json)
-from render_md import reader, resolution_text
+from mapdata import (AUTHORITIES, BASE_READERS, CODES, DATA, DEFINITE, DROPPED, EXPECTED, POLARITY, branch_clash,
+                     clauses, condition_text, display_path, excluded_by, gemara_doubt, is_derivation, live,
+                     load_principle, one_branch, principle_dirs, read_json, satisfies, stances_clash, write_json)
+from render_md import resolution_text, row_label
+import stance_logic
 
-REPO = DATA.parent.parent
-POLARITY = {"yesh": 1, "ein": -1}
-DEFINITE = set(POLARITY)
 OPPOSITE = {"yesh": "ein", "ein": "yesh"}
-BASE_READERS = {"self", "stam"}
 TALMUD_ERAS = {"Tanna", "Amora"}
 GEMARA = "stam"
 INFERENCE_LINKS = {"follows_from", "depends_on"}
@@ -119,13 +117,6 @@ def opposed(p, q):
     return a is not None and b is not None and a == -b
 
 
-def stances_clash(a, b):
-    """Two stances that cannot both hold of one authority with nothing to separate them: yesh against ein, or a
-    definite stance against safek (sure in one case, unsure in the other). Split is placed per case by clash()."""
-    pair = {a, b}
-    return pair == DEFINITE or ("safek" in pair and len(pair & DEFINITE) == 1)
-
-
 def plain(row):
     return row["according_to"] in BASE_READERS
 
@@ -159,15 +150,6 @@ def frame_gap(p, q):
     if p["according_to"] != q["according_to"] and not (plain(p) or plain(q)):
         return "different readers"
     return "different branches" if branch_clash(p, q) else None
-
-
-def one_branch(*rows):
-    """At most one distinct non-empty branch across every element of a chain."""
-    return len({r.get("branch") for r in rows if r.get("branch")}) <= 1
-
-
-def branch_clash(p, q):
-    return not one_branch(p, q)
 
 
 def context(m):
@@ -319,13 +301,12 @@ def inherited_rows(ctx):
 # --- explanations -------------------------------------------------------
 
 def stance_text(ctx, row):
-    who = reader(row["according_to"], ctx["names"])
-    return f"`{row['id']}` ({row['stance']} in `{row['case']}`, per {who}, {row['status']})"
+    return row_label(row, ctx["names"])
 
 
 def shadow(ctx, p, q, skip=()):
     """A live row of p's reading or branch, other than q and the ids in skip, that stands in for q: same authority
-    and case as q."""
+    and case as q. Whole-case, whatever the conditions; stance_logic.covers keeps a row about another sub-situation."""
     keys = [k for k in ("according_to", "branch") if p.get(k) and p.get(k) != q.get(k)]
     keys = [k for k in keys if not (k == "according_to" and plain(p))]
     return next((r for k in keys for r in ctx["m"]["positions"] if same_spot(r, q["authority"], q["case"])
@@ -532,11 +513,6 @@ def split_clash(ctx, split, other):
     if side:
         return f"`{other['case']}` falls on the {side} side of the split `{split['id']}`"
     return f"`{other['case']}` cannot be placed on a side of the split `{split['id']}`"
-
-
-def gemara_doubt(row):
-    """A safek the text itself leaves open (teiku): the doubt is the Gemara's, not a stance set against his others."""
-    return row["stance"] == "safek" and row["status"] == "teiku"
 
 
 def clash(ctx, p, q):
@@ -849,13 +825,9 @@ def inherited_commitments(maps):
 
 # --- output -------------------------------------------------------------
 
-def display_path(d):
-    d = Path(d).resolve()
-    return str(d.relative_to(REPO)) if d.is_relative_to(REPO) else d.name
-
-
 def analyse(requested):
-    """(result, {principle id: dir}) for the requested dirs; cross-principle checks use every principle."""
+    """(result, {principle id: dir}) for the requested dirs; cross-principle checks use every principle. Each
+    principle also carries stance_logic's snapshot, for expected.json."""
     dirs = list(dict.fromkeys(Path(d).resolve() for d in [*principle_dirs(), *requested]))
     maps = {d: load_principle(d) for d in dirs}
     result = {"principles": [], "shared_authorities": shared_authorities(maps.values()),
@@ -867,7 +839,8 @@ def analyse(requested):
         pid = m["principle"]["id"]
         out_dirs[pid] = d
         result["principles"].append({"id": pid, "he": m["principle"]["he"], "dir": display_path(d),
-                                     "recall": recall(m, found), "candidates": new_candidates(m, found)})
+                                     "recall": recall(m, found), "candidates": new_candidates(m, found),
+                                     "logic": stance_logic.snapshot(m)})
     return result, out_dirs
 
 
@@ -1050,6 +1023,7 @@ def expected_snapshot(p, result):
             "inherited": inh,
             "shared_authorities": sorted(a for a, by in result["shared_authorities"].items() if pid in by),
         },
+        "logic": p["logic"],
     }
 
 

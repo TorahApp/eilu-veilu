@@ -66,5 +66,103 @@
    "rav",
    "shulchan_arukh"
   ]
+ },
+ "logic": {
+  "beyond_schema": [
+   "rambam/plain: p_rambam_impure, p_rambam_self",
+   "rambam/kesef_mishneh: p_rambam_impure, p_rambam_self",
+   "rav/tosafot_rid [Rabba's version of Rav (Gittin 38b:8)]: p_rav_pesach_rid, p_rav_slave_rabba"
+  ],
+  "contradicts": {
+   "l_bsh_lentils_contradicts_figs": {
+    "kind": "dropped_end",
+    "row": "p_bsh_lentils_chizkiyah",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "schema",
+     "against": [],
+     "fills": [
+      "nazir_from_figs.wording"
+     ]
+    },
+    "fills": [
+     "nazir_from_figs.wording"
+    ]
+   },
+   "l_rambam_self_vs_under_month": {
+    "kind": "unresolved",
+    "separation": "if_filled",
+    "fills": [
+     "under_month_valuation.wording"
+    ]
+   },
+   "l_rambam_self_vs_vessel": {
+    "kind": "unresolved",
+    "separation": "unnamed",
+    "features": [
+     "wording"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rambam_self": "no_fit",
+     "p_rambam_vessel": "no_fit"
+    }
+   },
+   "l_rav_slave_vs_limb": {
+    "kind": "reader_shadow",
+    "row": "p_rav_limb_tosafot",
+    "separation": "unnamed",
+    "features": [
+     "wording"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rav_slave_rabba": "fits_if_filled",
+     "p_rav_limb": "fits"
+    }
+   },
+   "l_rav_slave_vs_vessel": {
+    "kind": "reader_shadow",
+    "row": "p_rav_vessel_tosafot",
+    "separation": "unnamed",
+    "features": [
+     "wording"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rav_slave_rabba": "fits_if_filled",
+     "p_rav_vessel": "fits"
+    }
+   }
+  },
+  "drops": {
+   "p_bsh_lentils_chizkiyah": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "nazir_from_figs.wording"
+    ]
+   }
+  },
+  "fill_queue_top": [
+   "fellows_animal_hekdesh.wording",
+   "under_month_valuation.wording"
+  ],
+  "frames": {
+   "rambam/plain": [],
+   "rambam/kesef_mishneh": [],
+   "rav/plain [Rabba's version of Rav (Gittin 38b:8)]": [
+    "{wording}: 1 fills"
+   ],
+   "rav/rav_ashi [Rabba's version of Rav (Gittin 38b:8)]": [
+    "{wording}: 0 fills"
+   ],
+   "rav/rav_ashi [Rav Yosef's version of Rav (Gittin 38b:9)]": [
+    "{wording}: 0 fills"
+   ],
+   "rav/tosafot_rid [Rabba's version of Rav (Gittin 38b:8)]": []
+  }
  }
 }

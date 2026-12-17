@@ -42,6 +42,13 @@ def commitment(principle, row, external, kind, conflicts):
     return {"principle": principle} | commitment_entry(row, external, kind, conflicts)
 
 
+LOGIC = {"beyond_schema": [],
+         "contradicts": {"l_a": {"kind": "answered", "separation": "named", "features": ["f"], "by": "values"},
+                         "l_b": {"kind": "answered", "separation": "recorded", "features": ["f", "g"],
+                                 "by": "values_and_conditions"}},
+         "drops": {}, "fill_queue_top": ["c.f"], "frames": {"x/plain": ["{f}: 0 fills"]}}
+
+
 def sample_result():
     p = {
         "id": "p1",
@@ -58,6 +65,7 @@ def sample_result():
             {"kind": "unanswered", "rule": "same_authority", "ids": ["p_y", "p_x"]},
             {"kind": "answered", "rule": "cross_reader", "ids": ["p_2", "p_1"]},
         ],
+        "logic": LOGIC,
     }
     return {
         "principles": [p],
@@ -129,6 +137,7 @@ class ExpectedSnapshot(unittest.TestCase):
                 ],
                 "shared_authorities": ["r_meir", "r_yose"],
             },
+            "logic": LOGIC,
         })
 
 
