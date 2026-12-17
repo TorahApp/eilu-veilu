@@ -1,0 +1,111 @@
+{
+ "case": {
+  "id": "loan_transfer",
+  "title": "Transferring an oral loan",
+  "summary": "A loan is given to be spent and therefore no longer exists as a physical object: can a healthy creditor transfer an oral loan or write an authorization (harsha'ah) to collect it?",
+  "features": {
+   "act": "kinyan",
+   "object": "not_in_world",
+   "recipient": "in_world"
+  },
+  "features_note": "Because a loan is given to be spent (Kiddushin 47a:10), the codes classify it as not existing in the world (אינה בעולם / דבר שאינו בעולם, MT Sales 22:9, Agents 3:7, SA CM 211:7).",
+  "refs": [
+   "Bava Batra 147b:6",
+   "Bava Batra 148a:1",
+   "Bava Batra 148a:2",
+   "Kiddushin 47a:10",
+   "Gittin 14a:4"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_nachman_loan",
+   "authority": "rav_nachman",
+   "case": "loan_transfer",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 147b:6",
+    "Bava Batra 148a:1"
+   ],
+   "quote_he": "ואף על גב דליתיה בבריא",
+   "note": "Rav Nachman (reported by Rava) rules only that a dying man's gift of his oral loan takes effect. The ein is the stam's premise about him: it challenges the ruling at 147b:6-148a:1 assuming a healthy person cannot transfer an oral loan ('ואף על גב דליתיה בבריא'). Rav Papa's answer ('הואיל ויורש יורשה', 148a:1) keeps that premise; Rav Acha b. R. Ika (148a:2) qualifies it with ma'amad sheloshtan. The Gemara does not name davar shelo ba here; reading the bar as ein follows the Rambam (Sales 22:9, Agents and Partners 3:7) and the Shulchan Arukh (CM 211:7)."
+  },
+  {
+   "id": "p_acha_ika_loan",
+   "authority": "rav_acha_b_r_ika",
+   "case": "loan_transfer",
+   "stance": "ein",
+   "according_to": "gra",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Batra 148a:2",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 211:9"
+   ],
+   "quote_he": "במעמד שלשתן – קנה",
+   "note": "Rav Acha b. R. Ika's own words are that a healthy person can transfer an oral loan ('הלואה איתא בבריא'), via ma'amad sheloshtan, citing Rav Huna in Rav's name. That no other kinyan works is the Gra's inference (CM 211:9: 'אלמא ליתא בבריא אלא במעמד שלשתן אבל בקנין אחר לא'); reading that bar as ein on davar shelo ba follows the codes."
+  },
+  {
+   "id": "p_rambam_loan",
+   "authority": "rambam",
+   "case": "loan_transfer",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 22:9",
+    "Mishneh Torah, Agents and Partners 3:7"
+   ],
+   "quote_he": "מפני שהמלוה להוצאה נתנה ואין אדם מקנה לחברו דבר שאינו בעולם",
+   "note": "Unlike a deposit (which exists in its owner's domain), a loan is given to be spent (Kiddushin 47a:10) and therefore does not exist in the world, so it cannot be transferred or made the subject of a harsha'ah by Talmudic law. Two workarounds exist: ma'amad sheloshtan (a rule without a rationale, Gittin 14a:4) and transferring a loan document by writing and delivery (where the document itself is transferred). Agents and Partners 3:7 also records the Geonic enactment permitting harsha'ah on a loan while criticizing its four-cubits-in-Israel fiction."
+  },
+  {
+   "id": "p_sa_loan",
+   "authority": "shulchan_arukh",
+   "case": "loan_transfer",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 211:7"
+   ],
+   "quote_he": "אבל המלוה הואיל ולהוצאה ניתנה אינה בעולם ואין אדם יכול להקנותה אלא במעמד שלשתן",
+   "note": "Copies Rambam Sales 22:9: a loan does not exist in the world because it is given to be spent, so it can be transferred only via ma'amad sheloshtan or writing and delivery of a loan document."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_p_rambam_loan_rules_like_p_nachman_loan",
+   "type": "rules_like",
+   "from": "p_rambam_loan",
+   "to": "p_nachman_loan",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Mishneh Torah, Agents and Partners 3:7",
+    "Kessef Mishneh on Mishneh Torah, Agents and Partners 3:7:2"
+   ],
+   "quote_he": "הכי משמע בבתרא פרק מי שמת",
+   "evidence": "commentator",
+   "note": "Kesef Mishneh traces the Rambam's rule that a healthy person cannot transfer a loan except by ma'amad sheloshtan or document delivery to the Rav Nachman passage at Bava Batra 148a."
+  },
+  {
+   "id": "l_p_sa_loan_rules_like_p_acha_ika_loan",
+   "type": "rules_like",
+   "from": "p_sa_loan",
+   "to": "p_acha_ika_loan",
+   "according_to": "gra",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 211:7",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 211:9"
+   ],
+   "quote_he": "אלמא ליתא בבריא אלא במעמד שלשתן אבל בקנין אחר לא",
+   "evidence": "commentator",
+   "note": "Beur HaGra cites the stam's challenge on Rav Nachman and Rav Acha b. R. Ika's answer at Bava Batra 147b-148a to conclude that a healthy person cannot transfer an oral loan except by ma'amad sheloshtan."
+  }
+ ]
+}

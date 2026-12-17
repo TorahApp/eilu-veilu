@@ -89,7 +89,7 @@ Rows are compared across principles only where an external proposition here reco
 - R. Yose has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (safek), `ein_adam_motzi_devarav_levatala` (not_this_principle, yesh).
 - R. Shimon has positions in `bereira` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, yesh), `gorem_lemamon` (not_this_principle, split, yesh), `ein_adam_motzi_devarav_levatala` (not_this_principle).
 - Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (ein, not_this_principle), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, yesh).
-- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle), `ein_adam_motzi_devarav_levatala` (not_this_principle).
+- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle), `ein_adam_motzi_devarav_levatala` (not_this_principle).
 - Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, split, yesh).
 - Beit Hillel has positions in `bereira` (ein, not_this_principle, yesh), `ein_adam_motzi_devarav_levatala` (not_this_principle).
 - depends_on `x_bsh_ein_sheelah` (Beit Shammai on `sheelah_behekdesh`): not mapped yet, so not checked.

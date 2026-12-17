@@ -1,0 +1,121 @@
+{
+ "case": {
+  "id": "body_sold_for_produce",
+  "title": "Selling body for its produce",
+  "summary": "Selling or giving an existing tree, field, dovecote, or beehive for its future produce (or doves and honey): valid because the body itself exists, not a transfer of what does not yet exist.",
+  "features": {
+   "act": "kinyan",
+   "object": "owned",
+   "recipient": "in_world"
+  },
+  "features_note": "The tree, dovecote, or beehive already exists and is owned; the buyer acquires the body for its future produce (Bava Batra 80a:1, 147b:5; MT Sales 23:1, 23:9).",
+  "refs": [
+   "Bava Batra 80a:1",
+   "Bava Batra 147b:5"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_mishna_dovecote",
+   "authority": "mishna_bb_80a",
+   "case": "body_sold_for_produce",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 80a:1"
+   ],
+   "quote_he": "הלוקח פירות שובך מחבירו – מפריח בריכה ראשונה. פירות כוורת – נוטל שלשה נחילים",
+   "note": "Validates buying the yield of a dovecote or beehive without mentioning davar shelo ba. Reading it as selling the existing dovecote or beehive for its yield rather than transferring future offspring follows the Rambam (Sales 23:9; Maggid Mishneh 23:9:1) and Shulchan Arukh (CM 213:1; Beit Yosef 213:1:1)."
+  },
+  {
+   "id": "p_nachman_body_produce",
+   "authority": "rav_nachman",
+   "case": "body_sold_for_produce",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 147b:5"
+   ],
+   "quote_he": "עד שיאמר: ״תנו בית זה לפלוני וידור בו״; ״תנו דקל זה לפלוני ויאכל פירותיו״",
+   "note": "Reported by Rava: 'let him eat the dates of this palm' fails, but giving the palm itself to eat its dates works. Reading this as acquiring the existing body for its future produce rather than transferring davar shelo ba follows the Rambam (Sales 23:1; Maggid Mishneh 23:1:1) and Rashbam (per Beit Yosef CM 212:1:1); Beit Yosef notes that the Rashbam explains 'יאכל פירות' as davar shelo ba, while the Rambam (Sales 22) calls it an intangible right ('אין בו ממש'). The failing half ('let him eat the dates') is the palm-fruit sale itself; see palm_fruits_sale. This row covers only giving the palm to eat its fruit."
+  },
+  {
+   "id": "p_rambam_body_produce",
+   "authority": "rambam",
+   "case": "body_sold_for_produce",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 23:1",
+    "Mishneh Torah, Sales 23:2",
+    "Mishneh Torah, Sales 23:9"
+   ],
+   "quote_he": "מקנה אדם הגוף לפרותיו בין במכר בין במתנה בין במתנת שכיב מרע. ואין זה מקנה דבר שלא בא לעולם שהרי הגוף מצוי ומקנה לפרות",
+   "note": "Explicitly distinguishes transferring an existing body (tree, field, sheep, dovecote, beehive) for its produce from transferring what does not yet exist (Sales 23:1-2); Sales 23:9 applies the same explanation to the Mishna's dovecote and beehive sales."
+  },
+  {
+   "id": "p_sa_body_produce",
+   "authority": "shulchan_arukh",
+   "case": "body_sold_for_produce",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 213:1"
+   ],
+   "quote_he": "המוכר פירות שובך או פירות כוורת לחבירו קנה ואין זה מוכר דשלב\"ל",
+   "note": "Copies Rambam Sales 23:9: buying a dovecote's or beehive's yield works because the buyer acquires the dovecote or beehive itself for its yield, not unborn doves or future honey (cf. CM 212:1 on giving a tree's body to eat its dates)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_p_rambam_body_produce_rules_like_p_nachman_body_produce",
+   "type": "rules_like",
+   "from": "p_rambam_body_produce",
+   "to": "p_nachman_body_produce",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Sales 23:1",
+    "Maggid Mishneh on Mishneh Torah, Sales 23:1:1"
+   ],
+   "quote_he": "שם בפרק מי שמת",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh cites only 'פרק מי שמת (בבא בתרא דף קמ\"ח)' as the source for Sales 23:1."
+  },
+  {
+   "id": "l_p_rambam_body_produce_rules_like_p_mishna_dovecote",
+   "type": "rules_like",
+   "from": "p_rambam_body_produce",
+   "to": "p_mishna_dovecote",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Sales 23:9",
+    "Maggid Mishneh on Mishneh Torah, Sales 23:9:1"
+   ],
+   "quote_he": "זה פשוט במשנה שבפ' המוכר את הספינה",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh cites the Mishna at Bava Batra 80a and notes that the Rambam supplies the reason why it is not davar shelo ba."
+  },
+  {
+   "id": "l_p_sa_body_produce_rules_like_p_mishna_dovecote",
+   "type": "rules_like",
+   "from": "p_sa_body_produce",
+   "to": "p_mishna_dovecote",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 213:1",
+    "Beit Yosef, Choshen Mishpat 213:1:1"
+   ],
+   "quote_he": "והוא נלמד מדתנן בפרק המוכר את הספינה",
+   "evidence": "commentator",
+   "note": "The Beit Yosef derives the dovecote and beehive rule from Bava Batra 80a and follows the Rambam's explanation."
+  }
+ ]
+}

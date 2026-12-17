@@ -1,0 +1,105 @@
+{
+ "case": {
+  "id": "artisan_partnership",
+  "title": "Artisans partnering on future earnings",
+  "summary": "Two tailors or weavers agree to share whatever each earns from his craft: Rambam and Shulchan Arukh invalidate it as transferring what does not yet exist; Rema cites Rishonim who uphold mutual artisan partnerships. Mapped although no sugya names the principle, because Rishonim dispute the ruling (the Ra'avad, the Rosh and others against the Rambam).",
+  "features": {
+   "act": "kinyan",
+   "object": "not_in_world",
+   "recipient": "in_world"
+  },
+  "features_note": "Two artisans agreeing to split future wages from their craft (MT Agents and Partners 4:2, SA CM 176:3).",
+  "refs": [
+   "Mishneh Torah, Agents and Partners 4:2",
+   "Shulchan Arukh, Choshen Mishpat 176:3"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rambam_artisan",
+   "authority": "rambam",
+   "case": "artisan_partnership",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Agents and Partners 4:2"
+   ],
+   "quote_he": "אין כאן שתפות כלל שאין אדם מקנה לחברו דבר שלא בא לעולם",
+   "note": "Even with a kinyan, tailors or weavers cannot form a partnership over future wages, because one cannot transfer what does not yet exist; it works only if they pool money to buy cloth or yarn together and share the profits of their joint capital."
+  },
+  {
+   "id": "p_sa_artisan",
+   "authority": "shulchan_arukh",
+   "case": "artisan_partnership",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 176:3"
+   ],
+   "quote_he": "אין כאן שותפות כלל שאין אדם מקנה דבר שלא בא לעולם",
+   "note": "Copies the Rambam verbatim; Beit Yosef (CM 176:3-4) cites the Rambam and defends him against the Ra'avad's objection."
+  },
+  {
+   "id": "p_rema_artisan",
+   "authority": "rema",
+   "case": "artisan_partnership",
+   "stance": "yesh",
+   "conditions": "in a mutual partnership where both artisans work and bind themselves to share future earnings (some say even without a kinyan; some allow retraction for future earnings)",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 176:3"
+   ],
+   "quote_he": "וי\"א דיכולין להקנות זה לזה אפי' בדבר שלא בא לעולם",
+   "note": "Cites Ra'avad, Rosh, Rashba, and Itur (with a kinyan; Sma 176:9 reads this as taking hold on their existing bodies, see p_rema_artisan_sma), Mordekhai and Hagahot Maimoniot (even without a kinyan, via mutual benefit), the Ran (who, per Beit Yosef CM 176:4:1, explains it through 'נעשו שכירים זה לזה' and 'כמגביה מציאה לחבירו'), and Nimukei Yosef / Rivash citing Ramban and Rashba (who allow retraction for future earnings). Limits this to mutual partnerships where both work; a one-sided promise of outside profits needs a full kinyan. Also cross-referenced at CM 209:8 for mutual future-gift agreements."
+  },
+  {
+   "id": "p_rema_artisan_sma",
+   "authority": "rema",
+   "case": "artisan_partnership",
+   "stance": "not_this_principle",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 176:9",
+    "Shulchan Arukh, Choshen Mishpat 176:3",
+    "Shulchan Arukh, Yoreh De'ah 234:71"
+   ],
+   "quote_he": "הקנין חל על גופם ששיעבדו כל א' נפשו לחבירו",
+   "note": "Sma explains the Rema's gloss by saying that because the artisans' bodies already exist in the world, the kinyan takes hold on their bodies as each binds himself to work for the other, like a slave or 'let my hands be consecrated', rather than transferring what does not yet exist. This also squares the Rema with himself: in YD 234:71 he limits a wife's vow on her future handiwork to the wording 'יקדשו ידי לעושיהם', which binds her existing hands, the same mechanism the Sma uses here."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_p_rema_artisan_sma_alternative_reading_p_rema_artisan",
+   "type": "alternative_reading",
+   "from": "p_rema_artisan_sma",
+   "to": "p_rema_artisan",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 176:9"
+   ],
+   "quote_he": "הקנין חל על גופם ששיעבדו כל א' נפשו לחבירו",
+   "evidence": "commentator",
+   "note": "Sma reads the Rema's gloss as binding the artisans' existing bodies rather than transferring future wages not yet in existence."
+  },
+  {
+   "id": "l_rema_sa_artisan",
+   "type": "opposes",
+   "from": "p_rema_artisan",
+   "to": "p_sa_artisan",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 176:3"
+   ],
+   "quote_he": "וי\"א דיכולין להקנות זה לזה אפי' בדבר שלא בא לעולם",
+   "evidence": "explicit",
+   "note": "The Rema glosses Karo directly with the Rishonim who validate mutual artisan partnerships over future earnings."
+  }
+ ]
+}

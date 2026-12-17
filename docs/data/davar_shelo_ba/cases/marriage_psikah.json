@@ -1,0 +1,49 @@
+{
+ "case": {
+  "id": "marriage_psikah",
+  "title": "Dowry promises upon betrothal",
+  "summary": "Parents' dowry promises made at betrothal bind by speech alone, with no formal kinyan (devarim haniknim ba'amirah, Ketubot 102a), yet Rambam and Shulchan Arukh still require the promised goods to be in their possession. Mapped although no sugya names the principle, because a Rishon disputes the ruling (the Itur, per the Beit Yosef).",
+  "features": {
+   "act": "kinyan",
+   "object": "not_owned",
+   "recipient": "in_world"
+  },
+  "features_note": "Dowry items promised upon betrothal without being in the parent's possession (MT Gifts 6:17, SA EH 51:1).",
+  "refs": [
+   "Ketubot 102a:2",
+   "Mishneh Torah, Ownerless Property and Gifts 6:17",
+   "Shulchan Arukh, Even HaEzer 51:1"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_rambam_psikah",
+   "authority": "rambam",
+   "case": "marriage_psikah",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ownerless Property and Gifts 6:17"
+   ],
+   "quote_he": "וצריכין שיהיו הדברים שהן פוסקין מצויין ברשותו. שאין אדם מקנה דבר שלא בא לעולם כמו שבארנו",
+   "note": "Ketubot 102a:2 (Rav Gidal citing Rav) allows betrothal dowry promises to bind by speech alone, waiving a formal kinyan; the Rambam adds that the acquisition takes effect only at the wedding (\"ואין קונין באמירה זו עד שעת נשואין\"), and explicitly limits this to items already in the parents' possession because one cannot transfer what does not yet exist (Maggid Mishneh 6:17:2 refers back to Sales 22)."
+  },
+  {
+   "id": "p_sa_psikah",
+   "authority": "shulchan_arukh",
+   "case": "marriage_psikah",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 51:1"
+   ],
+   "quote_he": "והוא שיהיו הדברים שפסקו מצויים ברשותם שאין אדם מקנה דבר שלא בא לעולם",
+   "note": "Copies the Rambam against the Itur (Beit Yosef EH 51:1:1): speech replaces kinyan for first-marriage dowry promises, but does not override the rule against transferring what is not in one's possession."
+  }
+ ],
+ "links": []
+}

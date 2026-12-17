@@ -73,10 +73,28 @@
     "Mishneh Torah, Appraisals and Devoted Property 6:26",
     "Mishneh Torah, Appraisals and Devoted Property 6:31",
     "Mishneh Torah, Sales 22:15",
-    "Mishneh Torah, Sales 22:16"
+    "Mishneh Torah, Sales 22:16",
+    "Mishneh Torah, Sales 22:17"
    ],
    "quote_he": "אין אדם מקדיש דבר שלא בא לעולם",
-   "note": "One cannot consecrate what does not yet exist (6:26), against R. Meir. The words bind as a vow, so he must consecrate it when it comes (6:31; Sales 22:15: 'אף על פי שאינו מתקדש לפי שאינו בעולם'), and 'since that is so' a dying man's 'all the rent of this house to the poor' is acquired by the poor (Sales 22:16). The obligation and the poor's claim rest on the vow, not on the consecration taking hold. He does not record 'when its price comes' or 'when the rent comes' in those words; at 6:30 he rules the leased house itself consecrated."
+   "note": "One cannot consecrate what does not yet exist (6:26), against R. Meir. The words bind as a vow, so he must consecrate it when it comes (6:31; Sales 22:15: 'אף על פי שאינו מתקדש לפי שאינו בעולם'; Sales 22:17: 'מצוה לקים דבריו'), and 'since that is so' a dying man's 'all the rent of this house to the poor' is acquired by the poor (Sales 22:16). The obligation and the poor's claim rest on vow law, not on the consecration taking hold. He does not record 'when its price comes' or 'when the rent comes' in those words; at 6:30 he rules the leased house itself consecrated."
+  },
+  {
+   "id": "p_rambam_hekdesh_price_gra",
+   "authority": "rambam",
+   "case": "hekdesh_future_price",
+   "stance": "split",
+   "conditions": "consecration takes hold on future property for hekdesh and charity pledges (so a dying man's pledge binds heirs), unlike ordinary sales",
+   "conditions_evidence": "commentator",
+   "according_to": "gra",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 212:20",
+    "Mishneh Torah, Sales 22:16"
+   ],
+   "quote_he": "ולשיטתו שחל ההקדש",
+   "note": "Beur HaGra reads the Rambam's ruling that the poor acquire a dying man's future fruit or rent as resting on the view that the consecration itself takes hold, unlike the dissenting view where only a personal duty to fulfill a vow arises and the heirs are exempt."
   },
   {
    "id": "p_sa_hekdesh_price",
@@ -90,7 +108,40 @@
     "Shulchan Arukh, Choshen Mishpat 212:7"
    ],
    "quote_he": "אע\"פ שאינו מתקדש לפי שאינו בעול' ה\"ז חייב לקיים דברו",
-   "note": "Copies the Rambam: not consecrated because it does not exist; the words bind as a vow, and 'since that is so' a dying man's 'כל שכר בית זה לעניים' is acquired by the poor. The vow is a separate obligation, not the consecration taking hold. The Rema disagrees (following the Rosh) and is not part of this row."
+   "note": "Copies the Rambam: not consecrated because it does not exist; the words bind as a vow, and 'since that is so' a dying man's 'כל שכר בית זה לעניים' is acquired by the poor. The vow is a separate obligation, not the consecration taking hold. Beit Yosef (CM 212:8:1) explains that the poor do not acquire by transfer, that the obligation rests on vow law, and that the Rambam is not at odds with the Rosh. The Rema's dissenting gloss is in p_rema_hekdesh_price, and his reading of 212:7 is in p_sa_hekdesh_price_rema."
+  },
+  {
+   "id": "p_sa_hekdesh_price_rema",
+   "authority": "shulchan_arukh",
+   "case": "hekdesh_future_price",
+   "stance": "split",
+   "conditions": "direct consecration wording ('יהיה הקדש') and a dying man's charity pledge bind on what does not yet exist in 212:7, unlike ordinary transfers",
+   "conditions_evidence": "commentator",
+   "according_to": "rema",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 212:9",
+    "Shulchan Arukh, Choshen Mishpat 212:7"
+   ],
+   "quote_he": "שסתם לעיל כדברי הרמב\"ם",
+   "note": "The Rema reads CM 212:7 as ruling unconditionally like the Rambam that direct consecration wording ('יהיה הקדש') binds on what does not yet exist, putting 212:7 at odds with CM 212:9 (which follows the Rosh)."
+  },
+  {
+   "id": "p_rema_hekdesh_price",
+   "authority": "rema",
+   "case": "hekdesh_future_price",
+   "stance": "ein",
+   "conditions": "only a living vower's explicit future promise ('I will give it') binds as a vow; direct consecration or a dying man's pledge of future fruit fails",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 212:7"
+   ],
+   "quote_he": "וי\"א דלא קנו ההקדש ולא הצדקה כלום דאין אדם מקדיש דבר שלא בא לעולם וממילא דבריו בטלים",
+   "note": "Adopts the Tur in the Rosh's name (for direct consecration failing while a living vower's promissory 'אתננו' binds as a vow) and the Mordekhai, Perek Mi Shemet (for a dying man's pledge failing because no living vower remains), declaring this view primary ('וסברא האחרונה היא עיקר'). He agrees with the Geonim (whom the Rambam rejected in Sales 22:17) only that the poor do not acquire what does not yet exist; unlike the Geonim, he holds that a living person's promissory vow binds."
   },
   {
    "id": "p_sa_hekdesh_price_land",
@@ -131,9 +182,34 @@
    "evidence": "stam_attributes"
   },
   {
+   "id": "l_p_rambam_hekdesh_price_gra_alternative_reading_p_rambam_hekdesh_price",
+   "type": "alternative_reading",
+   "from": "p_rambam_hekdesh_price_gra",
+   "to": "p_rambam_hekdesh_price",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 212:20"
+   ],
+   "quote_he": "ולשיטתו שחל ההקדש",
+   "evidence": "commentator",
+   "note": "Beur HaGra reads the Rambam's dying-man charity ruling as consecration taking hold of future property, whereas the Rambam's own wording and Beit Yosef (CM 212:8:1) ground it in vow law."
+  },
+  {
+   "id": "l_p_sa_hekdesh_price_rema_alternative_reading_p_sa_hekdesh_price",
+   "type": "alternative_reading",
+   "from": "p_sa_hekdesh_price_rema",
+   "to": "p_sa_hekdesh_price",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 212:9",
+    "Shulchan Arukh, Choshen Mishpat 212:7"
+   ],
+   "quote_he": "שסתם לעיל כדברי הרמב\"ם",
+   "evidence": "commentator",
+   "note": "The Rema reads CM 212:7 as following the Rambam, so that direct 'יהיה הקדש' wording and a dying man's pledge to the poor bind, against the Rosh; the Beit Yosef (CM 212:8:1) instead reads the Rambam as agreeing with the Rosh, with only a promise ('אתן') binding, and as vow law."
+  },
+  {
    "id": "l_p_sa_hekdesh_price_contradicts_p_sa_hekdesh_price_land",
    "type": "contradicts",
-   "from": "p_sa_hekdesh_price",
+   "from": "p_sa_hekdesh_price_rema",
    "to": "p_sa_hekdesh_price_land",
    "raised_by": "rema",
    "refs": [
@@ -152,6 +228,32 @@
     "according_to": "sma",
     "note": "The Sma: the vow takes hold only on things that come by themselves, like a cow's young or a tree's fruit; buying land is not in his hands and does not come by itself. The Shach (212:12:1) accepts the Rema's charge against a different distinction, and a gloss there sides with the Rema."
    }
+  },
+  {
+   "id": "l_rema_sa_hekdesh_price",
+   "type": "opposes",
+   "from": "p_rema_hekdesh_price",
+   "to": "p_sa_hekdesh_price_rema",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 212:7"
+   ],
+   "quote_he": "וי\"א דלא קנו ההקדש ולא הצדקה כלום",
+   "evidence": "explicit",
+   "note": "The Rema glosses Karo directly and concludes that the Rosh and Mordekhai's dissenting view is primary ('וסברא האחרונה היא עיקר'), opposing CM 212:7 as he reads it."
+  },
+  {
+   "id": "l_rema_rambam_hekdesh_price",
+   "type": "opposes",
+   "from": "p_rema_hekdesh_price",
+   "to": "p_rambam_hekdesh_price_gra",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 212:7",
+    "Mishneh Torah, Sales 22:15",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 212:20"
+   ],
+   "quote_he": "פליג על הרמב\"ם בשני דברים",
+   "evidence": "commentator",
+   "note": "Beur HaGra notes that the Rema's gloss disputes the Rambam on both direct consecration wording and a dying man's charity pledge, reading the Rambam as holding that consecration takes hold."
   }
  ]
 }

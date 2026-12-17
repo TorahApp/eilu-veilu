@@ -53,7 +53,13 @@
   "daikni_lien",
   "hekdesh_future_price",
   "levite_tithe_reserved",
-  "firstborn_yakir"
+  "firstborn_yakir",
+  "vow_on_self_future",
+  "body_sold_for_produce",
+  "son_sells_after_death_gift",
+  "loan_transfer",
+  "marriage_psikah",
+  "artisan_partnership"
  ],
  "open_questions": [
   {
@@ -105,6 +111,42 @@
     "Yevamot 93a:6",
     "Bava Batra 142b:7"
    ]
+  },
+  {
+   "q": "Personal obligation (chiyuv) on what does not yet exist: Karo rules (CM 60:6, from Ba'al HaTerumot) that obligating oneself personally works even where a sale or gift fails, because one binds one's person rather than transferring the object (Beit Yosef CM 60:10, 60:15, deriving it from the daikni lien at Bava Batra 157b and guarantor law rather than a dedicated Bavli sugya). How does this boundary square with the general ban on transferring future property, and with the Rema's gloss there on admission (hoda'at ba'al din)?",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 60:6",
+    "Beit Yosef, Choshen Mishpat 60:10:1",
+    "Beit Yosef, Choshen Mishpat 60:15:1",
+    "Bava Batra 157b:8"
+   ]
+  },
+  {
+   "q": "Rema on shtar chatzi zakhar (CM 281:7): a code applies the principle with no sugya of its own; not mapped.",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 281:7"
+   ]
+  },
+  {
+   "q": "Selling three years of future orlah fruit to a gentile (YD 294:15): a code applies the principle with no sugya of its own; not mapped.",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 294:15"
+   ]
+  },
+  {
+   "q": "Transferring an unborn fetus to a gentile for bechor exemption (YD 320:6): a code applies the principle with no sugya of its own; not mapped.",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 320:6"
+   ]
+  },
+  {
+   "q": "Reserving future produce for a third party (CM 209:7's opening, Bava Batra 148a:3-4, Sales 23:4) could be its own case.",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 209:7",
+    "Bava Batra 148a:3",
+    "Bava Batra 148a:4",
+    "Mishneh Torah, Sales 23:4"
+   ]
   }
  ],
  "excluded_hits": [
@@ -115,10 +157,6 @@
   {
    "ref": "Bava Kamma 69a:3",
    "reason": "R. Yochanan: neither thief nor owner can consecrate stolen property before the owner despairs. About possession, not existence."
-  },
-  {
-   "ref": "Nedarim 47a:4",
-   "reason": "Rami bar Chama on a konam's exchanged produce: a vow on produce that exists, extended to what replaces it. Mentions the principle only as an analogy; not mapped."
   },
   {
    "ref": "Kiddushin 62b:3",
@@ -133,12 +171,24 @@
    "reason": "'What I inherit from my father, what my net brings up': a baraita Rav Sheshet uses against Rami bar Chama on a different question (a sale with a guarantee). Not mapped yet."
   },
   {
-   "ref": "Bava Batra 147b:5",
-   "reason": "A dying man's 'let him eat the dates of this palm': about the wording of a gift, though it echoes the dates case. Not mapped."
-  },
-  {
    "ref": "Chagigah 16a:11",
    "reason": "'Better had he not come into the world': the words, not the principle."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 66:1",
+   "reason": "Cross-reference pointer only: Rema directs the reader to Choshen Mishpat 60 on encumbering future property for a ketubah; the substantive ruling is mapped under daikni_lien."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 209:1",
+   "reason": "Siman heading mentions davar shelo ba (covering seifim 4-8); seif 1 itself concerns an unmeasured existing quantity (davar she-eino mesuyam)."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 212:1",
+   "reason": "Siman heading mentions consecrating davar shelo ba (covering seifim 7-9); seif 1 itself is Rav Nachman's palm ruling, read as 'דבר שאין בו ממש'."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 9:2",
+   "reason": "Advance-sale ribbit (poskin al hapeirot, Bava Metzia 74a): produce lacking three processing steps is treated as if not yet in existence for the yesh lo ribbit exception, not for transferring davar shelo ba."
   }
  ],
  "external_propositions": [
@@ -183,6 +233,30 @@
     "Ketubot 59b:4"
    ],
    "quote_he": "מפקיעין מידי שיעבוד"
+  },
+  {
+   "id": "x_yochanan_kinyan_peirot_dsb",
+   "principle": "kinyan_peirot",
+   "authority": "r_yochanan",
+   "claim": "Owning the produce is like owning the body of the land (kinyan peirot k'kinyan haguf).",
+   "refs": [
+    "Bava Kamma 88b:7",
+    "Bava Batra 136b:2"
+   ],
+   "quote_he": "קנין פירות – כקנין הגוף דמי",
+   "stance": "yesh"
+  },
+  {
+   "id": "x_rl_kinyan_peirot_dsb",
+   "principle": "kinyan_peirot",
+   "authority": "reish_lakish",
+   "claim": "Owning the produce is not like owning the body of the land (kinyan peirot lav k'kinyan haguf).",
+   "refs": [
+    "Bava Kamma 88b:9",
+    "Bava Batra 136b:3"
+   ],
+   "quote_he": "קנין פירות לאו כקנין הגוף דמי",
+   "stance": "ein"
   }
  ]
 }

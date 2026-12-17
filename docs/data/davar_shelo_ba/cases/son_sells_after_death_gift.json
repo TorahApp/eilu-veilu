@@ -1,0 +1,147 @@
+{
+ "case": {
+  "id": "son_sells_after_death_gift",
+  "title": "Son sells 'after death' gift",
+  "summary": "A father gifts land to his son 'from today and after death' (keeping the produce for life). The son sells it and dies before his father: is he selling what is not yet his, or does he already own the body?",
+  "features": {
+   "act": "kinyan",
+   "recipient": "in_world"
+  },
+  "features_note": "Sale of gifted land while the father still holds produce rights (Bava Kamma 88b:5-9, Bava Batra 136a:15-136b:3). Whether the land is owned by the son or not yet his depends on kinyan peirot, so object is left out.",
+  "refs": [
+   "Bava Kamma 88b:5",
+   "Bava Kamma 88b:6",
+   "Bava Kamma 88b:7",
+   "Bava Kamma 88b:9",
+   "Bava Batra 136a:15",
+   "Bava Batra 136b:1",
+   "Bava Batra 136b:2",
+   "Bava Batra 136b:3"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_son_sells_dsb",
+   "authority": "r_yochanan",
+   "case": "son_sells_after_death_gift",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 88b:6",
+    "Bava Kamma 88b:7",
+    "Bava Batra 136b:2"
+   ],
+   "quote_he": "וכי זבין – לאו דידיה זבין",
+   "note": "Because kinyan peirot is like owning the body, the father still owns the land during his lifetime, so the son sold what was not his (88b:7). Yet at Bava Kamma 88b:6 R. Yochanan says that if the son outlives his father, the buyer does acquire once the land reaches the son ('וכי מיית האב אית ליה ללוקח – דלא מת הבן בחיי האב, דאתו לידי הבן'); his 'לא קנה' means only that the land never reached the seller when the son died first. The ruling turns on kinyan peirot and whether the land ever entered the seller's hands, not on rejecting davar shelo ba."
+  },
+  {
+   "id": "p_rl_son_sells_dsb",
+   "authority": "reish_lakish",
+   "case": "son_sells_after_death_gift",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 88b:9",
+    "Bava Batra 136b:3"
+   ],
+   "quote_he": "וכי (קא) זבין – דידיה (קא) זבין",
+   "note": "Because kinyan peirot is not like owning the body, the son already owns the land when he sells it, so he sells his own existing property rather than something not yet his. Rava rules like Reish Lakish (Yevamot 36a:15)."
+  },
+  {
+   "id": "p_rambam_son_sells_dsb",
+   "authority": "rambam",
+   "case": "son_sells_after_death_gift",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Ownerless Property and Gifts 12:13"
+   ],
+   "quote_he": "כשימות האב קנה הלוקח. שאין לאב אלא פרות וקנין פרות אינו כקנין הגוף",
+   "note": "Rules like Reish Lakish: the son already owns the body and only produce remains with the father, so the sale stands even if the son dies first. Reading this as ruling out davar shelo ba is ours; Karo states it explicitly at CM 211:5."
+  },
+  {
+   "id": "p_sa_son_sells_dsb",
+   "authority": "shulchan_arukh",
+   "case": "son_sells_after_death_gift",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 211:5",
+    "Shulchan Arukh, Choshen Mishpat 257:5"
+   ],
+   "quote_he": "שאין כאן מקנה דבר שלא בא לעולם כיון שהגוף שלו דקנין פירות שנשאר לאב (לאו) כקנין הגוף דמי",
+   "note": "Explicitly bridges davar shelo ba and kinyan peirot: the son's sale is not a transfer of what does not yet exist because he already owns the body, as the father's produce right is not like ownership of the body."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_rl_son_sells_dsb",
+   "type": "opposes",
+   "from": "p_yochanan_son_sells_dsb",
+   "to": "p_rl_son_sells_dsb",
+   "refs": [
+    "Bava Kamma 88b:5"
+   ],
+   "quote_he": "רבי יוחנן אמר: לא קנה לוקח, ריש לקיש אמר: קנה לוקח",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yochanan_son_sells_kinyan_peirot",
+   "type": "depends_on",
+   "from": "p_yochanan_son_sells_dsb",
+   "to": "x_yochanan_kinyan_peirot_dsb",
+   "refs": [
+    "Bava Kamma 88b:7"
+   ],
+   "quote_he": "קנין פירות – כקנין הגוף דמי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rl_son_sells_kinyan_peirot",
+   "type": "depends_on",
+   "from": "p_rl_son_sells_dsb",
+   "to": "x_rl_kinyan_peirot_dsb",
+   "refs": [
+    "Bava Kamma 88b:9"
+   ],
+   "quote_he": "קנין פירות לאו כקנין הגוף דמי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_p_rambam_son_sells_dsb_rules_like_p_rl_son_sells_dsb",
+   "type": "rules_like",
+   "from": "p_rambam_son_sells_dsb",
+   "to": "p_rl_son_sells_dsb",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Mishneh Torah, Ownerless Property and Gifts 12:13",
+    "Maggid Mishneh on Mishneh Torah, Ownerless Property and Gifts 12:13:6"
+   ],
+   "quote_he": "כר״ל דאמר הכין שם",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh notes that the Rambam follows Reish Lakish, as the halacha is ruled like him in Yevamot."
+  },
+  {
+   "id": "l_p_sa_son_sells_dsb_rules_like_p_rl_son_sells_dsb",
+   "type": "rules_like",
+   "from": "p_sa_son_sells_dsb",
+   "to": "p_rl_son_sells_dsb",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 257:5",
+    "Beit Yosef, Choshen Mishpat 257:5:1"
+   ],
+   "quote_he": "דהא היא חד מתלת שמעתתא דהלכה כר\"ל",
+   "evidence": "commentator",
+   "note": "The Beit Yosef notes that this is one of the three rulings where the halacha follows Reish Lakish."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "case": {
+  "id": "vow_on_self_future",
+  "title": "Vowing on future property",
+  "summary": "Can a person forbid upon himself by a vow (konam) something not yet in existence, to take effect once it comes into existence?",
+  "features": {
+   "act": "neder",
+   "object": "not_in_world",
+   "recipient": "none"
+  },
+  "features_note": "A vow forbidding future things upon oneself (Nedarim 47a:4, 85b:4; SA YD 204:4); no one else receives.",
+  "refs": [
+   "Nedarim 47a:4",
+   "Nedarim 85b:4",
+   "Nedarim 85b:5"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_yosef_vow_self",
+   "authority": "rav_yosef",
+   "case": "vow_on_self_future",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "neder"
+     ],
+     "recipient": [
+      "none"
+     ]
+    },
+    "text": "a person can forbid on himself what does not yet exist, just as he can forbid another's produce on himself"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 85b:4",
+    "Nedarim 85b:5",
+    "Beur HaGra on Shulchan Arukh, Yoreh De'ah 204:7"
+   ],
+   "quote_he": "אוסר נמי דבר שלא בא לעולם עליו",
+   "note": "In the konam_hands sugya, Abaye (85b:5) refutes Rav Yosef's extension to forbidding future produce on someone else, and the Gemara replaces his answer at 85b:6. Treating his premise for forbidding on oneself as surviving to the maskana is Beur HaGra's reading (YD 204:7: 'דעל עצמו נשאר דיוקא דרב יוסף')."
+  },
+  {
+   "id": "p_rami_vow_self",
+   "authority": "rami_bar_chama",
+   "case": "vow_on_self_future",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "neder"
+     ],
+     "recipient": [
+      "none"
+     ]
+    },
+    "text": "on oneself (a person forbids on himself what does not yet exist); his question is about forbidding it on another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 47a:4"
+   ],
+   "quote_he": "אדם אוסר דבר שלא בא לעולם על עצמו",
+   "note": "The premise sits inside one side of Rami bar Chama's question ('מי אמרינן'), whether one can forbid exchanged produce on another; that a person can forbid on himself what does not yet exist becomes the baseline only in the Gra's reading (YD 204:7).",
+   "certainty": "possible"
+  },
+  {
+   "id": "p_sa_vow_self",
+   "authority": "shulchan_arukh",
+   "case": "vow_on_self_future",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "neder"
+     ],
+     "recipient": [
+      "none"
+     ]
+    },
+    "text": "in a vow forbidding something not yet in existence upon oneself"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 204:4"
+   ],
+   "quote_he": "אדם אוסר על עצמו דבר שלא בא לעולם לכשיבא לעולם",
+   "note": "Karo's general rule for vows on oneself. Beur HaGra (YD 204:7) cites Rav Yosef's inference at Nedarim 85b (which survives Abaye's objection for oneself) and Nedarim 47a:4; Shach (YD 204:9:1) notes this holds only for a konam on oneself, not for consecration or forbidding on another."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_p_sa_vow_self_rules_like_p_yosef_vow_self",
+   "type": "rules_like",
+   "from": "p_sa_vow_self",
+   "to": "p_yosef_vow_self",
+   "according_to": "gra",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 204:4",
+    "Beur HaGra on Shulchan Arukh, Yoreh De'ah 204:7"
+   ],
+   "quote_he": "דעל עצמו נשאר דיוקא דרב יוסף",
+   "evidence": "commentator",
+   "note": "Beur HaGra: Rav Yosef's inference at Nedarim 85b stands for forbidding future things on oneself."
+  },
+  {
+   "id": "l_p_sa_vow_self_rules_like_p_rami_vow_self",
+   "type": "rules_like",
+   "from": "p_sa_vow_self",
+   "to": "p_rami_vow_self",
+   "according_to": "gra",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 204:4",
+    "Beur HaGra on Shulchan Arukh, Yoreh De'ah 204:7"
+   ],
+   "quote_he": "וכ\"ה בגמ' שם מ\"ז א'",
+   "evidence": "commentator",
+   "note": "Beur HaGra also cites Rami bar Chama's statement at Nedarim 47a:4."
+  }
+ ]
+}
