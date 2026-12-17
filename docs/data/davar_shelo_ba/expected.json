@@ -215,14 +215,12 @@
   "drops": {},
   "fill_queue_top": [
    "artisan_partnership.likelihood",
-   "field_when_i_buy.likelihood",
    "loan_transfer.likelihood",
-   "marriage_psikah.likelihood",
-   "recipient_not_born.likelihood",
-   "cistern_dovecote_hekdesh.likelihood",
    "wife_surplus.likelihood",
-   "hekdesh_future_price.likelihood",
-   "firstborn_yakir.object"
+   "hekdesh_future_price.object",
+   "firstborn_yakir.object",
+   "kiddushin_after_conversion.object",
+   "terumah_attached_bed.likelihood"
   ],
   "frames": {
    "r_meir/plain": [
@@ -271,20 +269,19 @@
     "{likelihood}: 3 fills"
    ],
    "rambam/plain": [
-    "{likelihood}: 8 fills"
+    "{object, likelihood}: 4 fills"
    ],
    "rambam/beit_yosef": [
-    "{likelihood}: 8 fills"
+    "{object, likelihood}: 4 fills"
    ],
    "rambam/gra": [
-    "{likelihood}: 7 fills"
+    "{object, likelihood}: 3 fills"
    ],
    "rambam/kesef_mishneh": [
-    "{act, likelihood}: 5 fills",
-    "{object, likelihood}: 7 fills"
+    "{object, likelihood}: 6 fills"
    ],
    "rambam/maggid_mishneh": [
-    "{likelihood}: 8 fills"
+    "{object, likelihood}: 4 fills"
    ],
    "rav_huna/rav_nachman_b_yitzchak": [
     "{object}: 0 fills",
@@ -309,7 +306,8 @@
    ],
    "shulchan_arukh/plain": [
     "{act}: 0 fills",
-    "{likelihood}: 9 fills"
+    "{recipient, likelihood}: 2 fills",
+    "{object, likelihood}: 6 fills"
    ],
    "shulchan_arukh/beit_yosef": [
     "{act}: 0 fills",
@@ -318,7 +316,8 @@
    ],
    "shulchan_arukh/rema": [
     "{act}: 0 fills",
-    "{likelihood}: 8 fills"
+    "{recipient, likelihood}: 2 fills",
+    "{object, likelihood}: 5 fills"
    ]
   }
  }

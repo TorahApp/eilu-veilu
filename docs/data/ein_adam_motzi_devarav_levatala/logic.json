@@ -612,9 +612,14 @@
   },
   "l_rambam_self_vs_under_month": {
    "kind": "unresolved",
-   "separation": "if_filled",
-   "fills": {
-    "under_month_valuation.wording": "alai"
+   "separation": "unnamed",
+   "features": [
+    "wording"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_self": "no_fit",
+    "p_rambam_under_month": "no_fit"
    }
   },
   "l_rambam_self_vs_vessel": {
@@ -714,13 +719,6 @@
    "value": "alai",
    "needed_by": [
     "rav/plain [Rabba's version of Rav (Gittin 38b:8)]"
-   ]
-  },
-  {
-   "slot": "under_month_valuation.wording",
-   "value": "alai",
-   "needed_by": [
-    "l_rambam_self_vs_under_month"
    ]
   }
  ]

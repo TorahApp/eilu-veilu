@@ -627,17 +627,6 @@
       "temple_chests.hangs_on": "own_choice"
      },
      "degenerate": false
-    },
-    {
-     "S": [
-      "stipulation"
-     ],
-     "fill": {
-      "eruv_conditional_sage.stipulation": "explicit",
-      "poor_gleanings_hefker.stipulation": "none",
-      "temple_chests.stipulation": "explicit"
-     },
-     "degenerate": false
     }
    ],
    "core": []
@@ -677,17 +666,6 @@
      "fill": {
       "eruv_conditional_sage.hangs_on": "own_choice",
       "temple_chests.hangs_on": "own_choice"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "stipulation"
-     ],
-     "fill": {
-      "eruv_conditional_sage.stipulation": "explicit",
-      "poor_gleanings_hefker.stipulation": "none",
-      "temple_chests.stipulation": "explicit"
      },
      "degenerate": false
     }
@@ -746,18 +724,6 @@
       "temple_chests.hangs_on": "own_choice"
      },
      "degenerate": false
-    },
-    {
-     "S": [
-      "stipulation"
-     ],
-     "fill": {
-      "eruv_conditional_sage.stipulation": "explicit",
-      "get_if_i_die.stipulation": "none",
-      "poor_gleanings_hefker.stipulation": "none",
-      "temple_chests.stipulation": "explicit"
-     },
-     "degenerate": false
     }
    ],
    "core": []
@@ -806,24 +772,13 @@
     },
     {
      "S": [
-      "law_level"
-     ],
-     "fill": {
-      "get_if_i_die.law_level": "torah",
-      "poor_gleanings_hefker.law_level": "torah",
-      "temple_chests.law_level": "rabbinic"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
+      "law_level",
       "stipulation"
      ],
      "fill": {
-      "eruv_conditional_sage.stipulation": "none",
+      "get_if_i_die.law_level": "torah",
       "get_if_i_die.stipulation": "explicit",
-      "poor_gleanings_hefker.stipulation": "explicit",
-      "temple_chests.stipulation": "none"
+      "poor_gleanings_hefker.law_level": "torah"
      },
      "degenerate": false
     }
@@ -867,17 +822,6 @@
       "temple_chests.hangs_on": "own_choice"
      },
      "degenerate": false
-    },
-    {
-     "S": [
-      "stipulation"
-     ],
-     "fill": {
-      "eruv_conditional_sage.stipulation": "explicit",
-      "poor_gleanings_hefker.stipulation": "none",
-      "temple_chests.stipulation": "explicit"
-     },
-     "degenerate": false
     }
    ],
    "core": []
@@ -914,11 +858,7 @@
      "S": [
       "stipulation"
      ],
-     "fill": {
-      "eruv_conditional_sage.stipulation": "explicit",
-      "poor_gleanings_hefker.stipulation": "explicit",
-      "temple_chests.stipulation": "none"
-     },
+     "fill": {},
      "degenerate": false
     },
     {
@@ -928,8 +868,7 @@
      ],
      "fill": {
       "poor_gleanings_hefker.law_level": "rabbinic",
-      "temple_chests.hangs_on": "others",
-      "temple_chests.law_level": "torah"
+      "temple_chests.hangs_on": "others"
      },
      "degenerate": false
     }
@@ -1039,8 +978,7 @@
       "hangs_on"
      ],
      "fill": {
-      "amhaaretz_bundle.hangs_on": "own_choice",
-      "maaser_coin.hangs_on": "own_choice"
+      "amhaaretz_bundle.hangs_on": "own_choice"
      },
      "degenerate": false
     },
@@ -1279,30 +1217,15 @@
    "minimal": [
     {
      "S": [
+      "hangs_on",
       "law_level"
      ],
      "fill": {
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "pit_bucket.law_level": "rabbinic"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "hangs_on",
-      "stipulation"
-     ],
-     "fill": {
-      "brothers_divided.hangs_on": "others",
-      "brothers_kalbon_maaser.hangs_on": "others",
-      "eruv_all_shabbatot.stipulation": "none",
-      "eruv_five_people.stipulation": "none",
-      "met_bebayit.hangs_on": "others",
-      "partners_barrel_animal.stipulation": "none",
-      "partners_vow_courtyard.hangs_on": "own_choice",
-      "partners_vow_courtyard.stipulation": "none",
-      "pit_bucket.hangs_on": "own_choice",
-      "pit_bucket.stipulation": "none"
+      "brothers_divided.hangs_on": "own_choice",
+      "brothers_kalbon_maaser.hangs_on": "own_choice",
+      "met_bebayit.hangs_on": "own_choice",
+      "partners_vow_courtyard.hangs_on": "others",
+      "pit_bucket.hangs_on": "others"
      },
      "degenerate": false
     }
@@ -1483,32 +1406,15 @@
    "minimal": [
     {
      "S": [
+      "hangs_on",
       "law_level"
      ],
      "fill": {
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "pit_bucket.law_level": "rabbinic"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "hangs_on",
-      "stipulation"
-     ],
-     "fill": {
-      "brothers_divided.hangs_on": "others",
-      "brothers_kalbon_maaser.hangs_on": "others",
-      "eruv_all_shabbatot.stipulation": "none",
-      "eruv_five_people.stipulation": "none",
-      "met_bebayit.hangs_on": "others",
-      "partners_barrel_animal.stipulation": "none",
-      "partners_vow_courtyard.hangs_on": "own_choice",
-      "partners_vow_courtyard.stipulation": "none",
-      "pit_bucket.hangs_on": "own_choice",
-      "pit_bucket.stipulation": "none",
-      "shituf_techumin.hangs_on": "own_choice",
-      "shituf_techumin.stipulation": "none"
+      "brothers_divided.hangs_on": "own_choice",
+      "brothers_kalbon_maaser.hangs_on": "own_choice",
+      "met_bebayit.hangs_on": "own_choice",
+      "partners_vow_courtyard.hangs_on": "others",
+      "pit_bucket.hangs_on": "others"
      },
      "degenerate": false
     }
@@ -1770,59 +1676,16 @@
     {
      "S": [
       "hangs_on",
-      "law_level"
+      "law_level",
+      "stipulation"
      ],
      "fill": {
       "brothers_divided.hangs_on": "own_choice",
       "brothers_kalbon_maaser.hangs_on": "own_choice",
       "met_bebayit.hangs_on": "own_choice",
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "pit_bucket.law_level": "rabbinic",
-      "sotah_scrolls_mixed.hangs_on": "others",
-      "sotah_scrolls_mixed.law_level": "torah"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "law_level",
-      "stipulation"
-     ],
-     "fill": {
-      "amhaaretz_bundle.stipulation": "explicit",
-      "eruv_all_shabbatot.stipulation": "explicit",
-      "eruv_five_people.stipulation": "explicit",
-      "maaser_coin.stipulation": "explicit",
-      "partners_barrel_animal.stipulation": "explicit",
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "partners_vow_courtyard.stipulation": "explicit",
-      "pit_bucket.law_level": "rabbinic",
-      "pit_bucket.stipulation": "explicit",
-      "sotah_scrolls_mixed.law_level": "rabbinic",
-      "sotah_scrolls_mixed.stipulation": "none"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "hangs_on",
-      "stipulation"
-     ],
-     "fill": {
-      "amhaaretz_bundle.hangs_on": "own_choice",
-      "amhaaretz_bundle.stipulation": "none",
-      "brothers_divided.hangs_on": "others",
-      "brothers_kalbon_maaser.hangs_on": "others",
-      "eruv_all_shabbatot.stipulation": "none",
-      "eruv_five_people.stipulation": "none",
-      "maaser_coin.hangs_on": "own_choice",
-      "maaser_coin.stipulation": "none",
-      "met_bebayit.hangs_on": "others",
-      "met_bebayit.stipulation": "none",
-      "partners_barrel_animal.stipulation": "none",
-      "partners_vow_courtyard.hangs_on": "own_choice",
+      "partners_vow_courtyard.hangs_on": "others",
       "partners_vow_courtyard.stipulation": "none",
-      "pit_bucket.hangs_on": "own_choice",
+      "pit_bucket.hangs_on": "others",
       "pit_bucket.stipulation": "none",
       "sotah_scrolls_mixed.hangs_on": "others",
       "sotah_scrolls_mixed.stipulation": "explicit"
@@ -2058,56 +1921,16 @@
     {
      "S": [
       "hangs_on",
-      "law_level"
-     ],
-     "fill": {
-      "maaser_coin.hangs_on": "own_choice",
-      "partners_vow_courtyard.hangs_on": "own_choice",
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "pit_bucket.hangs_on": "own_choice",
-      "pit_bucket.law_level": "rabbinic",
-      "sotah_scrolls_mixed.hangs_on": "others",
-      "sotah_scrolls_mixed.law_level": "rabbinic"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
       "law_level",
       "stipulation"
      ],
      "fill": {
-      "eruv_all_shabbatot.stipulation": "explicit",
-      "eruv_five_people.stipulation": "explicit",
-      "maaser_coin.stipulation": "explicit",
-      "partners_barrel_animal.stipulation": "explicit",
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "partners_vow_courtyard.stipulation": "explicit",
-      "pit_bucket.law_level": "rabbinic",
-      "pit_bucket.stipulation": "explicit",
-      "sotah_scrolls_mixed.law_level": "rabbinic",
-      "sotah_scrolls_mixed.stipulation": "none"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "hangs_on",
-      "stipulation"
-     ],
-     "fill": {
-      "brothers_divided.hangs_on": "others",
-      "brothers_kalbon_maaser.hangs_on": "others",
-      "eruv_all_shabbatot.stipulation": "none",
-      "eruv_five_people.stipulation": "none",
-      "maaser_coin.hangs_on": "own_choice",
-      "maaser_coin.stipulation": "none",
-      "met_bebayit.hangs_on": "others",
-      "met_bebayit.stipulation": "none",
-      "partners_barrel_animal.stipulation": "none",
-      "partners_vow_courtyard.hangs_on": "own_choice",
+      "brothers_divided.hangs_on": "own_choice",
+      "brothers_kalbon_maaser.hangs_on": "own_choice",
+      "met_bebayit.hangs_on": "own_choice",
+      "partners_vow_courtyard.hangs_on": "others",
       "partners_vow_courtyard.stipulation": "none",
-      "pit_bucket.hangs_on": "own_choice",
+      "pit_bucket.hangs_on": "others",
       "pit_bucket.stipulation": "none",
       "sotah_scrolls_mixed.hangs_on": "others",
       "sotah_scrolls_mixed.stipulation": "explicit"
@@ -2291,33 +2114,16 @@
    "minimal": [
     {
      "S": [
+      "hangs_on",
       "law_level"
      ],
      "fill": {
-      "partners_dog_maaser.law_level": "rabbinic",
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "pit_bucket.law_level": "rabbinic"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "hangs_on",
-      "stipulation"
-     ],
-     "fill": {
-      "brothers_divided.hangs_on": "others",
-      "brothers_kalbon_maaser.hangs_on": "others",
-      "eruv_all_shabbatot.stipulation": "none",
-      "eruv_five_people.stipulation": "none",
-      "met_bebayit.hangs_on": "others",
-      "partners_barrel_animal.stipulation": "none",
-      "partners_dog_maaser.hangs_on": "own_choice",
-      "partners_dog_maaser.stipulation": "none",
-      "partners_vow_courtyard.hangs_on": "own_choice",
-      "partners_vow_courtyard.stipulation": "none",
-      "pit_bucket.hangs_on": "own_choice",
-      "pit_bucket.stipulation": "none"
+      "brothers_divided.hangs_on": "own_choice",
+      "brothers_kalbon_maaser.hangs_on": "own_choice",
+      "met_bebayit.hangs_on": "own_choice",
+      "partners_dog_maaser.hangs_on": "others",
+      "partners_vow_courtyard.hangs_on": "others",
+      "pit_bucket.hangs_on": "others"
      },
      "degenerate": false
     }
@@ -2520,31 +2326,13 @@
      "p_rambam_courtyard"
     ]
    ],
-   "minimal": [
-    {
-     "S": [
-      "hangs_on",
-      "stipulation"
-     ],
-     "fill": {
-      "brothers_divided.hangs_on": "others",
-      "brothers_kalbon_maaser.hangs_on": "others",
-      "eruv_all_shabbatot.stipulation": "none",
-      "eruv_conditional_sage.hangs_on": "own_choice",
-      "eruv_conditional_sage.stipulation": "none",
-      "eruv_five_people.stipulation": "none",
-      "get_whichever_i_want.stipulation": "none",
-      "met_bebayit.hangs_on": "others",
-      "partners_barrel_animal.stipulation": "none",
-      "partners_vow_courtyard.hangs_on": "own_choice",
-      "partners_vow_courtyard.stipulation": "none",
-      "pit_bucket.hangs_on": "own_choice",
-      "pit_bucket.stipulation": "none"
-     },
-     "degenerate": false
-    }
-   ],
-   "core": []
+   "minimal": [],
+   "core": [
+    [
+     "p_rambam_whichever_mm",
+     "p_rambam_kutim"
+    ]
+   ]
   },
   "rambam/r_yosef_corcos": {
    "authority": "rambam",
@@ -2695,30 +2483,15 @@
    "minimal": [
     {
      "S": [
+      "hangs_on",
       "law_level"
      ],
      "fill": {
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "pit_bucket.law_level": "rabbinic"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "hangs_on",
-      "stipulation"
-     ],
-     "fill": {
-      "brothers_divided.hangs_on": "others",
-      "brothers_kalbon_maaser.hangs_on": "others",
-      "eruv_all_shabbatot.stipulation": "none",
-      "eruv_five_people.stipulation": "none",
-      "met_bebayit.hangs_on": "others",
-      "partners_barrel_animal.stipulation": "none",
-      "partners_vow_courtyard.hangs_on": "own_choice",
-      "partners_vow_courtyard.stipulation": "none",
-      "pit_bucket.hangs_on": "own_choice",
-      "pit_bucket.stipulation": "none"
+      "brothers_divided.hangs_on": "own_choice",
+      "brothers_kalbon_maaser.hangs_on": "own_choice",
+      "met_bebayit.hangs_on": "own_choice",
+      "partners_vow_courtyard.hangs_on": "others",
+      "pit_bucket.hangs_on": "others"
      },
      "degenerate": false
     }
@@ -2916,25 +2689,13 @@
      "p_rambam_courtyard"
     ]
    ],
-   "minimal": [
-    {
-     "S": [
-      "hangs_on",
-      "law_level",
-      "stipulation"
-     ],
-     "fill": {
-      "brothers_divided.hangs_on": "others",
-      "brothers_kalbon_maaser.hangs_on": "others",
-      "get_whichever_i_want.stipulation": "none",
-      "met_bebayit.hangs_on": "others",
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "pit_bucket.law_level": "rabbinic"
-     },
-     "degenerate": false
-    }
-   ],
-   "core": []
+   "minimal": [],
+   "core": [
+    [
+     "p_rambam_whichever",
+     "p_rambam_kutim"
+    ]
+   ]
   },
   "rashbag/plain": {
    "authority": "rashbag",
@@ -3185,15 +2946,6 @@
    "minimal": [
     {
      "S": [
-      "law_level"
-     ],
-     "fill": {
-      "pit_bucket.law_level": "rabbinic"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
       "hangs_on"
      ],
      "fill": {
@@ -3372,37 +3124,16 @@
    "minimal": [
     {
      "S": [
+      "hangs_on",
       "law_level",
       "stipulation"
      ],
      "fill": {
-      "get_first_out_door.stipulation": "explicit",
-      "get_whichever_i_want.stipulation": "explicit",
-      "partners_vow_courtyard.law_level": "rabbinic",
-      "pit_bucket.law_level": "rabbinic"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
-      "hangs_on",
-      "stipulation"
-     ],
-     "fill": {
-      "brothers_divided.hangs_on": "others",
-      "eruv_all_shabbatot.stipulation": "explicit",
-      "eruv_conditional_sage.hangs_on": "own_choice",
-      "eruv_conditional_sage.stipulation": "explicit",
-      "eruv_five_people.stipulation": "explicit",
-      "get_first_out_door.stipulation": "explicit",
-      "get_whichever_i_want.stipulation": "none",
-      "partners_barrel_animal.stipulation": "explicit",
-      "partners_vow_courtyard.hangs_on": "own_choice",
-      "partners_vow_courtyard.stipulation": "explicit",
-      "pit_bucket.hangs_on": "own_choice",
-      "pit_bucket.stipulation": "explicit",
-      "shituf_techumin.hangs_on": "own_choice",
-      "shituf_techumin.stipulation": "explicit"
+      "brothers_divided.hangs_on": "own_choice",
+      "partners_vow_courtyard.hangs_on": "others",
+      "partners_vow_courtyard.stipulation": "none",
+      "pit_bucket.hangs_on": "others",
+      "pit_bucket.stipulation": "none"
      },
      "degenerate": false
     }
@@ -3465,9 +3196,8 @@
     "on": "schema",
     "against": [],
     "fills": [
-     "animal_slaughtered_yt.hangs_on",
-     "eruv_conditional_sage.hangs_on",
-     "temple_chests.hangs_on"
+     "animal_slaughtered_yt.law_level",
+     "animal_slaughtered_yt.stipulation"
     ]
    }
   },
@@ -3517,9 +3247,14 @@
   },
   "l_p_rambam_brothers_yovel_contradicts_p_rambam_whichever": {
    "kind": "answered",
-   "separation": "if_filled",
-   "fills": {
-    "brothers_divided.hangs_on": "others"
+   "separation": "unnamed",
+   "features": [
+    "stipulation"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_brothers_yovel": "no_fit",
+    "p_rambam_whichever": "no_fit"
    }
   },
   "l_p_rambam_coin_contradicts_p_rambam_kutim": {
@@ -3531,7 +3266,7 @@
    "by": "values_and_conditions",
    "frames": {
     "p_rambam_coin": "no_fit",
-    "p_rambam_kutim": "fits_if_filled"
+    "p_rambam_kutim": "no_fit"
    }
   },
   "l_p_rambam_courtyard_divided_contradicts_p_rambam_gentile": {
@@ -3546,9 +3281,14 @@
   },
   "l_p_rambam_kalbon_contradicts_p_rambam_whichever": {
    "kind": "answered",
-   "separation": "if_filled",
-   "fills": {
-    "brothers_kalbon_maaser.hangs_on": "others"
+   "separation": "unnamed",
+   "features": [
+    "stipulation"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_kalbon": "no_fit",
+    "p_rambam_whichever": "no_fit"
    }
   },
   "l_p_rambam_kinim_contradicts_p_rambam_kutim": {
@@ -3636,9 +3376,14 @@
   },
   "l_tos_yehuda_chests_vs_gleanings": {
    "kind": "answered",
-   "separation": "if_filled",
-   "fills": {
-    "temple_chests.hangs_on": "own_choice"
+   "separation": "unnamed",
+   "features": [
+    "stipulation"
+   ],
+   "by": "values",
+   "frames": {
+    "p_yehuda_chests": "no_fit",
+    "p_yehuda_gleanings": "no_fit"
    }
   },
   "l_tos_yochanan_kutim_vs_brothers": {
@@ -3649,16 +3394,21 @@
    ],
    "by": "values",
    "frames": {
-    "p_yochanan_kutim_tosafot": "fits_if_filled",
+    "p_yochanan_kutim_tosafot": "no_fit",
     "p_yochanan_brothers": "fits"
    },
    "possible": true
   },
   "l_tos_yose_coin_vs_die": {
    "kind": "answered",
-   "separation": "if_filled",
-   "fills": {
-    "maaser_coin.hangs_on": "own_choice"
+   "separation": "unnamed",
+   "features": [
+    "hangs_on"
+   ],
+   "by": "values",
+   "frames": {
+    "p_yose_coin_ipuch": "fits",
+    "p_yose_die_tosafot": "fits_if_filled"
    }
   },
   "l_tos_yose_kutim_vs_die": {
@@ -3734,8 +3484,7 @@
     "on": "schema",
     "against": [],
     "fills": [
-     "amhaaretz_bundle.hangs_on",
-     "maaser_coin.hangs_on"
+     "amhaaretz_bundle.hangs_on"
     ]
    }
   },
@@ -3745,7 +3494,7 @@
    "via": "swap",
    "separation": "if_filled",
    "fills": {
-    "maaser_coin.hangs_on": "others"
+    "maaser_coin.law_level": "rabbinic"
    },
    "reinstated": {
     "kind": "conflicts_unless_filled",
@@ -3753,7 +3502,7 @@
     "against": [],
     "fills": [
      "amhaaretz_bundle.hangs_on",
-     "maaser_coin.hangs_on"
+     "maaser_coin.law_level"
     ]
    }
   },
@@ -3770,8 +3519,7 @@
     "against": [],
     "fills": [
      "amhaaretz_bundle.hangs_on",
-     "kinim_two_women.hangs_on",
-     "maaser_coin.hangs_on"
+     "kinim_two_women.hangs_on"
     ]
    }
   }
@@ -3899,15 +3647,18 @@
   {
    "row": "p_rambam_courtyard_divided",
    "frame": "rambam/ran",
-   "kind": "conflicts_unless_filled",
+   "kind": "conflicts",
    "S": [
     "law_level"
    ],
    "on": "named",
-   "fill": {
-    "partners_vow_courtyard.law_level": "rabbinic"
-   },
-   "core": []
+   "fill": {},
+   "core": [
+    [
+     "p_rambam_courtyard_divided",
+     "p_rambam_whichever"
+    ]
+   ]
   },
   {
    "row": "p_rashbag_tree",
@@ -3985,9 +3736,8 @@
    ],
    "on": "schema",
    "fill": {
-    "animal_slaughtered_yt.hangs_on": "others",
-    "eruv_conditional_sage.hangs_on": "own_choice",
-    "temple_chests.hangs_on": "own_choice"
+    "animal_slaughtered_yt.law_level": "rabbinic",
+    "animal_slaughtered_yt.stipulation": "none"
    },
    "core": []
   },
@@ -4047,8 +3797,7 @@
    ],
    "on": "schema",
    "fill": {
-    "amhaaretz_bundle.hangs_on": "others",
-    "maaser_coin.hangs_on": "own_choice"
+    "amhaaretz_bundle.hangs_on": "others"
    },
    "core": []
   },
@@ -4063,8 +3812,8 @@
    ],
    "on": "schema",
    "fill": {
-    "amhaaretz_bundle.hangs_on": "own_choice",
-    "maaser_coin.hangs_on": "others"
+    "amhaaretz_bundle.hangs_on": "others",
+    "maaser_coin.law_level": "rabbinic"
    },
    "core": []
   },
@@ -4080,16 +3829,15 @@
    "on": "schema",
    "fill": {
     "amhaaretz_bundle.hangs_on": "own_choice",
-    "kinim_two_women.hangs_on": "others",
-    "maaser_coin.hangs_on": "own_choice"
+    "kinim_two_women.hangs_on": "others"
    },
    "core": []
   }
  ],
  "fill_queue": [
   {
-   "slot": "pit_bucket.law_level",
-   "value": "rabbinic",
+   "slot": "brothers_divided.hangs_on",
+   "value": "own_choice",
    "needed_by": [
     "rambam/plain",
     "rambam/beit_yosef",
@@ -4097,8 +3845,7 @@
     "rambam/kesef_mishneh #p_rambam_bundle_pihm",
     "rambam/lechem_mishneh",
     "rambam/r_yosef_corcos",
-    "rambam/ran",
-    "shulchan_arukh/plain",
+    "shmuel/tosafot",
     "shulchan_arukh/beit_yosef"
    ]
   },
@@ -4111,14 +3858,13 @@
     "r_yehuda/rav_mesharshya",
     "r_yehuda/rava",
     "r_yehuda/tosafot",
-    "rambam/maggid_mishneh",
     "l_tos_rav_yehuda_vs_die",
     "l_tos_rav_yehuda_vs_gleanings"
    ]
   },
   {
-   "slot": "partners_vow_courtyard.law_level",
-   "value": "rabbinic",
+   "slot": "partners_vow_courtyard.hangs_on",
+   "value": "others",
    "needed_by": [
     "rambam/plain",
     "rambam/beit_yosef",
@@ -4126,8 +3872,44 @@
     "rambam/kesef_mishneh #p_rambam_bundle_pihm",
     "rambam/lechem_mishneh",
     "rambam/r_yosef_corcos",
-    "rambam/ran",
     "shulchan_arukh/beit_yosef"
+   ]
+  },
+  {
+   "slot": "pit_bucket.hangs_on",
+   "value": "others",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/kesef_mishneh #p_rambam_bundle",
+    "rambam/kesef_mishneh #p_rambam_bundle_pihm",
+    "rambam/lechem_mishneh",
+    "rambam/r_yosef_corcos",
+    "shulchan_arukh/beit_yosef"
+   ]
+  },
+  {
+   "slot": "brothers_kalbon_maaser.hangs_on",
+   "value": "own_choice",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/kesef_mishneh #p_rambam_bundle",
+    "rambam/kesef_mishneh #p_rambam_bundle_pihm",
+    "rambam/lechem_mishneh",
+    "rambam/r_yosef_corcos"
+   ]
+  },
+  {
+   "slot": "met_bebayit.hangs_on",
+   "value": "own_choice",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/beit_yosef",
+    "rambam/kesef_mishneh #p_rambam_bundle",
+    "rambam/kesef_mishneh #p_rambam_bundle_pihm",
+    "rambam/lechem_mishneh",
+    "rambam/r_yosef_corcos"
    ]
   },
   {
@@ -4139,88 +3921,38 @@
     "r_yehuda/rav_mesharshya",
     "r_yehuda/rava",
     "r_yehuda/tosafot",
-    "l_tos_yehuda_chests_vs_die",
-    "l_tos_yehuda_chests_vs_gleanings"
+    "l_tos_yehuda_chests_vs_die"
    ]
   },
   {
-   "slot": "brothers_divided.hangs_on",
-   "value": "others",
-   "needed_by": [
-    "rambam/maggid_mishneh",
-    "rambam/ran",
-    "l_p_rambam_brothers_yovel_contradicts_p_rambam_whichever"
-   ]
-  },
-  {
-   "slot": "brothers_kalbon_maaser.hangs_on",
-   "value": "others",
-   "needed_by": [
-    "rambam/maggid_mishneh",
-    "rambam/ran",
-    "l_p_rambam_kalbon_contradicts_p_rambam_whichever"
-   ]
-  },
-  {
-   "slot": "maaser_coin.hangs_on",
-   "value": "own_choice",
-   "needed_by": [
-    "r_yose/tosafot",
-    "rambam/kesef_mishneh #p_rambam_bundle_pihm",
-    "l_tos_yose_coin_vs_die"
-   ]
-  },
-  {
-   "slot": "brothers_divided.hangs_on",
-   "value": "own_choice",
-   "needed_by": [
-    "rambam/kesef_mishneh #p_rambam_bundle",
-    "shmuel/tosafot"
-   ]
-  },
-  {
-   "slot": "get_whichever_i_want.stipulation",
+   "slot": "partners_vow_courtyard.stipulation",
    "value": "none",
    "needed_by": [
-    "rambam/maggid_mishneh",
-    "rambam/ran"
-   ]
-  },
-  {
-   "slot": "met_bebayit.hangs_on",
-   "value": "others",
-   "needed_by": [
-    "rambam/maggid_mishneh",
-    "rambam/ran"
-   ]
-  },
-  {
-   "slot": "partners_dog_maaser.law_level",
-   "value": "rabbinic",
-   "needed_by": [
-    "rambam/lechem_mishneh",
-    "l_p_rambam_kalbon_contradicts_p_rambam_dog_lm"
-   ]
-  },
-  {
-   "slot": "partners_vow_courtyard.hangs_on",
-   "value": "own_choice",
-   "needed_by": [
+    "rambam/kesef_mishneh #p_rambam_bundle",
     "rambam/kesef_mishneh #p_rambam_bundle_pihm",
-    "rambam/maggid_mishneh"
+    "shulchan_arukh/beit_yosef"
    ]
   },
   {
-   "slot": "pit_bucket.hangs_on",
-   "value": "own_choice",
+   "slot": "pit_bucket.stipulation",
+   "value": "none",
    "needed_by": [
+    "rambam/kesef_mishneh #p_rambam_bundle",
     "rambam/kesef_mishneh #p_rambam_bundle_pihm",
-    "rambam/maggid_mishneh"
+    "shulchan_arukh/beit_yosef"
    ]
   },
   {
    "slot": "sotah_scrolls_mixed.hangs_on",
    "value": "others",
+   "needed_by": [
+    "rambam/kesef_mishneh #p_rambam_bundle",
+    "rambam/kesef_mishneh #p_rambam_bundle_pihm"
+   ]
+  },
+  {
+   "slot": "sotah_scrolls_mixed.stipulation",
+   "value": "explicit",
    "needed_by": [
     "rambam/kesef_mishneh #p_rambam_bundle",
     "rambam/kesef_mishneh #p_rambam_bundle_pihm"
@@ -4234,108 +3966,31 @@
    ]
   },
   {
-   "slot": "brothers_kalbon_maaser.hangs_on",
-   "value": "own_choice",
+   "slot": "brothers_divided.hangs_on",
+   "value": "others",
    "needed_by": [
-    "rambam/kesef_mishneh #p_rambam_bundle"
+    "shulchan_arukh/plain"
    ]
   },
   {
-   "slot": "eruv_all_shabbatot.stipulation",
-   "value": "none",
+   "slot": "partners_dog_maaser.hangs_on",
+   "value": "others",
    "needed_by": [
-    "rambam/maggid_mishneh"
+    "rambam/lechem_mishneh"
    ]
   },
   {
-   "slot": "eruv_conditional_sage.stipulation",
-   "value": "explicit",
-   "needed_by": [
-    "r_yehuda/ulla"
-   ]
-  },
-  {
-   "slot": "eruv_conditional_sage.stipulation",
-   "value": "none",
-   "needed_by": [
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
-   "slot": "eruv_five_people.stipulation",
-   "value": "none",
-   "needed_by": [
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
-   "slot": "get_first_out_door.stipulation",
-   "value": "explicit",
-   "needed_by": [
-    "shulchan_arukh/beit_yosef"
-   ]
-  },
-  {
-   "slot": "get_whichever_i_want.stipulation",
-   "value": "explicit",
-   "needed_by": [
-    "shulchan_arukh/beit_yosef"
-   ]
-  },
-  {
-   "slot": "met_bebayit.hangs_on",
-   "value": "own_choice",
-   "needed_by": [
-    "rambam/kesef_mishneh #p_rambam_bundle"
-   ]
-  },
-  {
-   "slot": "partners_barrel_animal.stipulation",
-   "value": "none",
-   "needed_by": [
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
-   "slot": "partners_vow_courtyard.stipulation",
-   "value": "none",
-   "needed_by": [
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
-   "slot": "pit_bucket.stipulation",
-   "value": "none",
-   "needed_by": [
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
-   "slot": "poor_gleanings_hefker.stipulation",
-   "value": "explicit",
-   "needed_by": [
-    "r_yehuda/ulla"
-   ]
-  },
-  {
-   "slot": "sotah_scrolls_mixed.law_level",
+   "slot": "partners_dog_maaser.law_level",
    "value": "rabbinic",
    "needed_by": [
-    "rambam/kesef_mishneh #p_rambam_bundle_pihm"
+    "l_p_rambam_kalbon_contradicts_p_rambam_dog_lm"
    ]
   },
   {
-   "slot": "sotah_scrolls_mixed.law_level",
-   "value": "torah",
+   "slot": "pit_bucket.hangs_on",
+   "value": "own_choice",
    "needed_by": [
-    "rambam/kesef_mishneh #p_rambam_bundle"
-   ]
-  },
-  {
-   "slot": "temple_chests.stipulation",
-   "value": "none",
-   "needed_by": [
-    "r_yehuda/ulla"
+    "shulchan_arukh/plain"
    ]
   }
  ]

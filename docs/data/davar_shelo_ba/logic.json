@@ -953,16 +953,13 @@
    "minimal": [
     {
      "S": [
+      "object",
       "likelihood"
      ],
      "fill": {
       "artisan_partnership.likelihood": "bound_to_come",
-      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
-      "field_when_i_buy.likelihood": "bound_to_come",
-      "hekdesh_future_price.likelihood": "bound_to_come",
+      "hekdesh_future_price.object": "not_owned",
       "loan_transfer.likelihood": "bound_to_come",
-      "marriage_psikah.likelihood": "bound_to_come",
-      "recipient_not_born.likelihood": "bound_to_come",
       "wife_surplus.likelihood": "bound_to_come"
      },
      "degenerate": false
@@ -1033,16 +1030,13 @@
    "minimal": [
     {
      "S": [
+      "object",
       "likelihood"
      ],
      "fill": {
       "artisan_partnership.likelihood": "bound_to_come",
-      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
-      "field_when_i_buy.likelihood": "bound_to_come",
-      "hekdesh_future_price.likelihood": "bound_to_come",
+      "hekdesh_future_price.object": "not_owned",
       "loan_transfer.likelihood": "bound_to_come",
-      "marriage_psikah.likelihood": "bound_to_come",
-      "recipient_not_born.likelihood": "bound_to_come",
       "wife_surplus.likelihood": "bound_to_come"
      },
      "degenerate": false
@@ -1108,15 +1102,12 @@
    "minimal": [
     {
      "S": [
+      "object",
       "likelihood"
      ],
      "fill": {
       "artisan_partnership.likelihood": "bound_to_come",
-      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
-      "field_when_i_buy.likelihood": "bound_to_come",
       "loan_transfer.likelihood": "bound_to_come",
-      "marriage_psikah.likelihood": "bound_to_come",
-      "recipient_not_born.likelihood": "bound_to_come",
       "wife_surplus.likelihood": "bound_to_come"
      },
      "degenerate": false
@@ -1196,26 +1187,11 @@
    "minimal": [
     {
      "S": [
-      "act",
-      "likelihood"
-     ],
-     "fill": {
-      "artisan_partnership.likelihood": "bound_to_come",
-      "field_when_i_buy.likelihood": "bound_to_come",
-      "loan_transfer.likelihood": "bound_to_come",
-      "marriage_psikah.likelihood": "bound_to_come",
-      "recipient_not_born.likelihood": "bound_to_come"
-     },
-     "degenerate": false
-    },
-    {
-     "S": [
       "object",
       "likelihood"
      ],
      "fill": {
       "artisan_partnership.likelihood": "bound_to_come",
-      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
       "hekdesh_future_price.object": "not_owned",
       "kiddushin_after_conversion.object": "not_owned",
       "loan_transfer.likelihood": "bound_to_come",
@@ -1289,16 +1265,13 @@
    "minimal": [
     {
      "S": [
+      "object",
       "likelihood"
      ],
      "fill": {
       "artisan_partnership.likelihood": "bound_to_come",
-      "cistern_dovecote_hekdesh.likelihood": "bound_to_come",
-      "field_when_i_buy.likelihood": "bound_to_come",
-      "hekdesh_future_price.likelihood": "bound_to_come",
+      "hekdesh_future_price.object": "not_owned",
       "loan_transfer.likelihood": "bound_to_come",
-      "marriage_psikah.likelihood": "bound_to_come",
-      "recipient_not_born.likelihood": "bound_to_come",
       "wife_surplus.likelihood": "bound_to_come"
      },
      "degenerate": false
@@ -1808,15 +1781,24 @@
     },
     {
      "S": [
+      "recipient",
+      "likelihood"
+     ],
+     "fill": {
+      "terumah_attached_bed.likelihood": "bound_to_come",
+      "vow_on_self_future.likelihood": "contingent"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object",
       "likelihood"
      ],
      "fill": {
       "artisan_partnership.likelihood": "bound_to_come",
-      "field_when_i_buy.likelihood": "bound_to_come",
-      "hekdesh_future_price.likelihood": "bound_to_come",
+      "hekdesh_future_price.object": "not_owned",
       "loan_transfer.likelihood": "bound_to_come",
-      "marriage_psikah.likelihood": "bound_to_come",
-      "recipient_not_born.likelihood": "bound_to_come",
       "terumah_attached_bed.likelihood": "bound_to_come",
       "vow_on_self_future.likelihood": "contingent",
       "wife_surplus.likelihood": "bound_to_come"
@@ -2005,14 +1987,23 @@
     },
     {
      "S": [
+      "recipient",
+      "likelihood"
+     ],
+     "fill": {
+      "terumah_attached_bed.likelihood": "bound_to_come",
+      "vow_on_self_future.likelihood": "contingent"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "object",
       "likelihood"
      ],
      "fill": {
       "artisan_partnership.likelihood": "bound_to_come",
-      "field_when_i_buy.likelihood": "bound_to_come",
       "loan_transfer.likelihood": "bound_to_come",
-      "marriage_psikah.likelihood": "bound_to_come",
-      "recipient_not_born.likelihood": "bound_to_come",
       "terumah_attached_bed.likelihood": "bound_to_come",
       "vow_on_self_future.likelihood": "contingent",
       "wife_surplus.likelihood": "bound_to_come"
@@ -2182,17 +2173,6 @@
    ]
   },
   {
-   "slot": "field_when_i_buy.likelihood",
-   "value": "bound_to_come",
-   "needed_by": [
-    "rambam/plain",
-    "rambam/beit_yosef",
-    "rambam/gra",
-    "rambam/kesef_mishneh",
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
    "slot": "loan_transfer.likelihood",
    "value": "bound_to_come",
    "needed_by": [
@@ -2204,53 +2184,23 @@
    ]
   },
   {
-   "slot": "marriage_psikah.likelihood",
-   "value": "bound_to_come",
-   "needed_by": [
-    "rambam/plain",
-    "rambam/beit_yosef",
-    "rambam/gra",
-    "rambam/kesef_mishneh",
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
-   "slot": "recipient_not_born.likelihood",
-   "value": "bound_to_come",
-   "needed_by": [
-    "rambam/plain",
-    "rambam/beit_yosef",
-    "rambam/gra",
-    "rambam/kesef_mishneh",
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
-   "slot": "cistern_dovecote_hekdesh.likelihood",
-   "value": "bound_to_come",
-   "needed_by": [
-    "rambam/plain",
-    "rambam/beit_yosef",
-    "rambam/gra",
-    "rambam/maggid_mishneh"
-   ]
-  },
-  {
    "slot": "wife_surplus.likelihood",
    "value": "bound_to_come",
    "needed_by": [
     "rambam/plain",
     "rambam/beit_yosef",
     "rambam/gra",
+    "rambam/kesef_mishneh",
     "rambam/maggid_mishneh"
    ]
   },
   {
-   "slot": "hekdesh_future_price.likelihood",
-   "value": "bound_to_come",
+   "slot": "hekdesh_future_price.object",
+   "value": "not_owned",
    "needed_by": [
     "rambam/plain",
     "rambam/beit_yosef",
+    "rambam/kesef_mishneh",
     "rambam/maggid_mishneh"
    ]
   },
@@ -2259,6 +2209,20 @@
    "value": "not_owned",
    "needed_by": [
     "r_meir/rami_bar_chama"
+   ]
+  },
+  {
+   "slot": "kiddushin_after_conversion.object",
+   "value": "not_owned",
+   "needed_by": [
+    "rambam/kesef_mishneh"
+   ]
+  },
+  {
+   "slot": "terumah_attached_bed.likelihood",
+   "value": "bound_to_come",
+   "needed_by": [
+    "rambam/kesef_mishneh"
    ]
   }
  ]

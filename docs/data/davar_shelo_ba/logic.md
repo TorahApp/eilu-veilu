@@ -175,7 +175,7 @@ Plain-text splits it cannot place: `p_rambam_daikni`.
 
 Smallest feature sets that fit, fewest fills first (each is a competing answer):
 
-- {likelihood}: fits if filled (8 values): `artisan_partnership.likelihood` = bound_to_come, `cistern_dovecote_hekdesh.likelihood` = bound_to_come, `field_when_i_buy.likelihood` = bound_to_come, `hekdesh_future_price.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `marriage_psikah.likelihood` = bound_to_come, `recipient_not_born.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
+- {object, likelihood}: fits if filled (4 values): `artisan_partnership.likelihood` = bound_to_come, `hekdesh_future_price.object` = not_owned, `loan_transfer.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
 
 Rows: `p_rambam_artisan` (ein in `artisan_partnership`, per own words, maskana); `p_rambam_cistern` (ein in `cistern_dovecote_hekdesh`, per own words, maskana) *(model-inferred)*; `p_rambam_field` (ein in `field_when_i_buy`, per own words, maskana); `p_rambam_hekdesh_price` (ein in `hekdesh_future_price`, per own words, maskana); `p_rambam_knas` (safek in `slave_sold_for_fine`, per own words, maskana); `p_rambam_loan` (ein in `loan_transfer`, per own words, maskana); `p_rambam_palm` (ein in `palm_fruits_sale`, per own words, maskana); `p_rambam_psikah` (ein in `marriage_psikah`, per own words, maskana); `p_rambam_surplus` (ein in `wife_surplus`, per own words, maskana); `p_rambam_unborn` (ein in `recipient_not_born`, per own words, maskana).
 
@@ -188,7 +188,7 @@ Plain-text splits it cannot place: `p_rambam_konam_neder`, `p_rambam_daikni`.
 
 Smallest feature sets that fit, fewest fills first (each is a competing answer):
 
-- {likelihood}: fits if filled (8 values): `artisan_partnership.likelihood` = bound_to_come, `cistern_dovecote_hekdesh.likelihood` = bound_to_come, `field_when_i_buy.likelihood` = bound_to_come, `hekdesh_future_price.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `marriage_psikah.likelihood` = bound_to_come, `recipient_not_born.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
+- {object, likelihood}: fits if filled (4 values): `artisan_partnership.likelihood` = bound_to_come, `hekdesh_future_price.object` = not_owned, `loan_transfer.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
 
 Rows: `p_rambam_artisan` (ein in `artisan_partnership`, per own words, maskana); `p_rambam_cistern` (ein in `cistern_dovecote_hekdesh`, per own words, maskana) *(model-inferred)*; `p_rambam_field` (ein in `field_when_i_buy`, per own words, maskana); `p_rambam_hekdesh_price` (ein in `hekdesh_future_price`, per own words, maskana); `p_rambam_knas` (safek in `slave_sold_for_fine`, per own words, maskana); `p_rambam_loan` (ein in `loan_transfer`, per own words, maskana); `p_rambam_palm` (ein in `palm_fruits_sale`, per own words, maskana); `p_rambam_psikah` (ein in `marriage_psikah`, per own words, maskana); `p_rambam_surplus` (ein in `wife_surplus`, per own words, maskana); `p_rambam_unborn` (ein in `recipient_not_born`, per own words, maskana).
 
@@ -201,7 +201,7 @@ Plain-text splits it cannot place: `p_rambam_hekdesh_price_gra`, `p_rambam_daikn
 
 Smallest feature sets that fit, fewest fills first (each is a competing answer):
 
-- {likelihood}: fits if filled (7 values): `artisan_partnership.likelihood` = bound_to_come, `cistern_dovecote_hekdesh.likelihood` = bound_to_come, `field_when_i_buy.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `marriage_psikah.likelihood` = bound_to_come, `recipient_not_born.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
+- {object, likelihood}: fits if filled (3 values): `artisan_partnership.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
 
 Rows: `p_rambam_artisan` (ein in `artisan_partnership`, per own words, maskana); `p_rambam_cistern` (ein in `cistern_dovecote_hekdesh`, per own words, maskana) *(model-inferred)*; `p_rambam_field` (ein in `field_when_i_buy`, per own words, maskana); `p_rambam_knas` (safek in `slave_sold_for_fine`, per own words, maskana); `p_rambam_loan` (ein in `loan_transfer`, per own words, maskana); `p_rambam_palm` (ein in `palm_fruits_sale`, per own words, maskana); `p_rambam_psikah` (ein in `marriage_psikah`, per own words, maskana); `p_rambam_surplus` (ein in `wife_surplus`, per own words, maskana); `p_rambam_unborn` (ein in `recipient_not_born`, per own words, maskana).
 
@@ -214,8 +214,7 @@ Plain-text splits it cannot place: `p_rambam_daikni`.
 
 Smallest feature sets that fit, fewest fills first (each is a competing answer):
 
-- {act, likelihood}: fits if filled (5 values): `artisan_partnership.likelihood` = bound_to_come, `field_when_i_buy.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `marriage_psikah.likelihood` = bound_to_come, `recipient_not_born.likelihood` = bound_to_come
-- {object, likelihood}: fits if filled (7 values): `artisan_partnership.likelihood` = bound_to_come, `cistern_dovecote_hekdesh.likelihood` = bound_to_come, `hekdesh_future_price.object` = not_owned, `kiddushin_after_conversion.object` = not_owned, `loan_transfer.likelihood` = bound_to_come, `terumah_attached_bed.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
+- {object, likelihood}: fits if filled (6 values): `artisan_partnership.likelihood` = bound_to_come, `hekdesh_future_price.object` = not_owned, `kiddushin_after_conversion.object` = not_owned, `loan_transfer.likelihood` = bound_to_come, `terumah_attached_bed.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
 
 Rows: `p_rambam_artisan` (ein in `artisan_partnership`, per own words, maskana); `p_rambam_cistern` (ein in `cistern_dovecote_hekdesh`, per own words, maskana) *(model-inferred)*; `p_rambam_conv` (ein in `kiddushin_after_conversion`, per Kesef Mishneh (R. Yosef Karo), maskana); `p_rambam_field` (ein in `field_when_i_buy`, per own words, maskana); `p_rambam_hekdesh_price` (ein in `hekdesh_future_price`, per own words, maskana); `p_rambam_knas` (safek in `slave_sold_for_fine`, per own words, maskana); `p_rambam_loan` (ein in `loan_transfer`, per own words, maskana); `p_rambam_palm` (ein in `palm_fruits_sale`, per own words, maskana); `p_rambam_psikah` (ein in `marriage_psikah`, per own words, maskana); `p_rambam_surplus` (ein in `wife_surplus`, per own words, maskana); `p_rambam_terumah` (ein in `terumah_attached_bed`, per Kesef Mishneh (R. Yosef Karo), maskana); `p_rambam_unborn` (ein in `recipient_not_born`, per own words, maskana).
 
@@ -228,7 +227,7 @@ Plain-text splits it cannot place: `p_rambam_daikni`.
 
 Smallest feature sets that fit, fewest fills first (each is a competing answer):
 
-- {likelihood}: fits if filled (8 values): `artisan_partnership.likelihood` = bound_to_come, `cistern_dovecote_hekdesh.likelihood` = bound_to_come, `field_when_i_buy.likelihood` = bound_to_come, `hekdesh_future_price.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `marriage_psikah.likelihood` = bound_to_come, `recipient_not_born.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
+- {object, likelihood}: fits if filled (4 values): `artisan_partnership.likelihood` = bound_to_come, `hekdesh_future_price.object` = not_owned, `loan_transfer.likelihood` = bound_to_come, `wife_surplus.likelihood` = bound_to_come
 
 Rows: `p_rambam_artisan` (ein in `artisan_partnership`, per own words, maskana); `p_rambam_cistern` (ein in `cistern_dovecote_hekdesh`, per own words, maskana) *(model-inferred)*; `p_rambam_field` (ein in `field_when_i_buy`, per own words, maskana); `p_rambam_hekdesh_price` (ein in `hekdesh_future_price`, per own words, maskana); `p_rambam_knas` (safek in `slave_sold_for_fine`, per own words, maskana); `p_rambam_loan` (ein in `loan_transfer`, per own words, maskana); `p_rambam_palm` (ein in `palm_fruits_sale`, per own words, maskana); `p_rambam_psikah` (ein in `marriage_psikah`, per own words, maskana); `p_rambam_surplus` (ein in `wife_surplus`, per own words, maskana); `p_rambam_unborn` (ein in `recipient_not_born`, per own words, maskana).
 
@@ -300,7 +299,8 @@ Plain-text splits it cannot place: `p_sa_daikni`.
 Smallest feature sets that fit, fewest fills first (each is a competing answer):
 
 - {act}: fits as recorded
-- {likelihood}: fits if filled (9 values): `artisan_partnership.likelihood` = bound_to_come, `field_when_i_buy.likelihood` = bound_to_come, `hekdesh_future_price.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `marriage_psikah.likelihood` = bound_to_come, `recipient_not_born.likelihood` = bound_to_come, `terumah_attached_bed.likelihood` = bound_to_come, `vow_on_self_future.likelihood` = contingent, `wife_surplus.likelihood` = bound_to_come
+- {recipient, likelihood}: fits if filled (2 values): `terumah_attached_bed.likelihood` = bound_to_come, `vow_on_self_future.likelihood` = contingent
+- {object, likelihood}: fits if filled (6 values): `artisan_partnership.likelihood` = bound_to_come, `hekdesh_future_price.object` = not_owned, `loan_transfer.likelihood` = bound_to_come, `terumah_attached_bed.likelihood` = bound_to_come, `vow_on_self_future.likelihood` = contingent, `wife_surplus.likelihood` = bound_to_come
 
 Rows: `p_sa_artisan` (ein in `artisan_partnership`, per own words, maskana); `p_sa_field` (ein in `field_when_i_buy`, per own words, maskana); `p_sa_hekdesh_price` (ein in `hekdesh_future_price`, per own words, maskana); `p_sa_hekdesh_price_land` (ein in `hekdesh_future_price`, per own words, maskana); `p_sa_loan` (ein in `loan_transfer`, per own words, maskana); `p_sa_palm` (ein in `palm_fruits_sale`, per own words, maskana); `p_sa_psikah` (ein in `marriage_psikah`, per own words, maskana); `p_sa_surplus` (ein in `wife_surplus`, per own words, maskana); `p_sa_terumah` (ein in `terumah_attached_bed`, per own words, maskana) *(model-inferred)*; `p_sa_unborn` (ein in `recipient_not_born`, per own words, maskana); `p_sa_vow_self` (yesh in `vow_on_self_future`, per own words, maskana) [where act is neder, recipient is none].
 
@@ -331,7 +331,8 @@ Plain-text splits it cannot place: `p_sa_hekdesh_price_rema`, `p_sa_daikni`.
 Smallest feature sets that fit, fewest fills first (each is a competing answer):
 
 - {act}: fits as recorded
-- {likelihood}: fits if filled (8 values): `artisan_partnership.likelihood` = bound_to_come, `field_when_i_buy.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `marriage_psikah.likelihood` = bound_to_come, `recipient_not_born.likelihood` = bound_to_come, `terumah_attached_bed.likelihood` = bound_to_come, `vow_on_self_future.likelihood` = contingent, `wife_surplus.likelihood` = bound_to_come
+- {recipient, likelihood}: fits if filled (2 values): `terumah_attached_bed.likelihood` = bound_to_come, `vow_on_self_future.likelihood` = contingent
+- {object, likelihood}: fits if filled (5 values): `artisan_partnership.likelihood` = bound_to_come, `loan_transfer.likelihood` = bound_to_come, `terumah_attached_bed.likelihood` = bound_to_come, `vow_on_self_future.likelihood` = contingent, `wife_surplus.likelihood` = bound_to_come
 
 Rows: `p_sa_artisan` (ein in `artisan_partnership`, per own words, maskana); `p_sa_field` (ein in `field_when_i_buy`, per own words, maskana); `p_sa_loan` (ein in `loan_transfer`, per own words, maskana); `p_sa_palm` (ein in `palm_fruits_sale`, per own words, maskana); `p_sa_psikah` (ein in `marriage_psikah`, per own words, maskana); `p_sa_surplus` (ein in `wife_surplus`, per own words, maskana); `p_sa_terumah` (ein in `terumah_attached_bed`, per own words, maskana) *(model-inferred)*; `p_sa_unborn` (ein in `recipient_not_born`, per own words, maskana); `p_sa_vow_self` (yesh in `vow_on_self_future`, per own words, maskana) [where act is neder, recipient is none].
 
@@ -344,14 +345,12 @@ Unrecorded case values that a fit or a link above needs, most needed first. Each
 | Case.feature | Value | Count | Needed by |
 |---|---|---|---|
 | `artisan_partnership.likelihood` | bound_to_come | 5 | `rambam/plain`, `rambam/beit_yosef`, `rambam/gra`, `rambam/kesef_mishneh`, `rambam/maggid_mishneh` |
-| `field_when_i_buy.likelihood` | bound_to_come | 5 | `rambam/plain`, `rambam/beit_yosef`, `rambam/gra`, `rambam/kesef_mishneh`, `rambam/maggid_mishneh` |
 | `loan_transfer.likelihood` | bound_to_come | 5 | `rambam/plain`, `rambam/beit_yosef`, `rambam/gra`, `rambam/kesef_mishneh`, `rambam/maggid_mishneh` |
-| `marriage_psikah.likelihood` | bound_to_come | 5 | `rambam/plain`, `rambam/beit_yosef`, `rambam/gra`, `rambam/kesef_mishneh`, `rambam/maggid_mishneh` |
-| `recipient_not_born.likelihood` | bound_to_come | 5 | `rambam/plain`, `rambam/beit_yosef`, `rambam/gra`, `rambam/kesef_mishneh`, `rambam/maggid_mishneh` |
-| `cistern_dovecote_hekdesh.likelihood` | bound_to_come | 4 | `rambam/plain`, `rambam/beit_yosef`, `rambam/gra`, `rambam/maggid_mishneh` |
-| `wife_surplus.likelihood` | bound_to_come | 4 | `rambam/plain`, `rambam/beit_yosef`, `rambam/gra`, `rambam/maggid_mishneh` |
-| `hekdesh_future_price.likelihood` | bound_to_come | 3 | `rambam/plain`, `rambam/beit_yosef`, `rambam/maggid_mishneh` |
+| `wife_surplus.likelihood` | bound_to_come | 5 | `rambam/plain`, `rambam/beit_yosef`, `rambam/gra`, `rambam/kesef_mishneh`, `rambam/maggid_mishneh` |
+| `hekdesh_future_price.object` | not_owned | 4 | `rambam/plain`, `rambam/beit_yosef`, `rambam/kesef_mishneh`, `rambam/maggid_mishneh` |
 | `firstborn_yakir.object` | not_owned | 1 | `r_meir/rami_bar_chama` |
+| `kiddushin_after_conversion.object` | not_owned | 1 | `rambam/kesef_mishneh` |
+| `terumah_attached_bed.likelihood` | bound_to_come | 1 | `rambam/kesef_mishneh` |
 
 ## 5. Dropped rows put back
 

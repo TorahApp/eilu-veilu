@@ -421,11 +421,11 @@ class Headlines(unittest.TestCase):
         self.assertEqual(sl.fill_keys(first["fill"]), {"eruv_conditional_sage.hangs_on": "own_choice",
                                                        "temple_chests.hangs_on": "own_choice"})
 
-    def test_rambam_law_level_needs_pit_and_courtyard_rabbinic(self):
-        first = frame(self.bereira, "rambam/plain")["minimal"][0]
-        self.assertEqual(first["S"], ["law_level"])
-        self.assertEqual(sl.fill_keys(first["fill"]), {"partners_vow_courtyard.law_level": "rabbinic",
-                                                       "pit_bucket.law_level": "rabbinic"})
+    def test_rambam_law_level_fails_with_pit_and_courtyard_torah(self):
+        f = frame(self.bereira, "rambam/plain")
+        self.assertEqual(f["declared"], ["law_level"])
+        self.assertIsNone(f["declared_fill"])
+        self.assertEqual(f["minimal"][0]["S"], ["hangs_on", "law_level"])
 
     def test_yochanan_swap_conflicts_with_ayo(self):
         d = next(d for d in self.bereira["drops"] if d["row"] == "p_yochanan_barrel_ipuch")

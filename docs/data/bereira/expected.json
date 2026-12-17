@@ -459,7 +459,10 @@
   ]
  },
  "logic": {
-  "beyond_schema": [],
+  "beyond_schema": [
+   "rambam/maggid_mishneh: p_rambam_kutim, p_rambam_whichever_mm",
+   "rambam/ran: p_rambam_kutim, p_rambam_whichever"
+  ],
   "contradicts": {
    "l_abba_vs_ayo": {
     "kind": "dropped_end",
@@ -470,9 +473,8 @@
      "on": "schema",
      "against": [],
      "fills": [
-      "animal_slaughtered_yt.hangs_on",
-      "eruv_conditional_sage.hangs_on",
-      "temple_chests.hangs_on"
+      "animal_slaughtered_yt.law_level",
+      "animal_slaughtered_yt.stipulation"
      ]
     },
     "fills": [
@@ -525,10 +527,15 @@
    },
    "l_p_rambam_brothers_yovel_contradicts_p_rambam_whichever": {
     "kind": "answered",
-    "separation": "if_filled",
-    "fills": [
-     "brothers_divided.hangs_on"
-    ]
+    "separation": "unnamed",
+    "features": [
+     "stipulation"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rambam_brothers_yovel": "no_fit",
+     "p_rambam_whichever": "no_fit"
+    }
    },
    "l_p_rambam_coin_contradicts_p_rambam_kutim": {
     "kind": "answered",
@@ -539,7 +546,7 @@
     "by": "values_and_conditions",
     "frames": {
      "p_rambam_coin": "no_fit",
-     "p_rambam_kutim": "fits_if_filled"
+     "p_rambam_kutim": "no_fit"
     }
    },
    "l_p_rambam_courtyard_divided_contradicts_p_rambam_gentile": {
@@ -554,10 +561,15 @@
    },
    "l_p_rambam_kalbon_contradicts_p_rambam_whichever": {
     "kind": "answered",
-    "separation": "if_filled",
-    "fills": [
-     "brothers_kalbon_maaser.hangs_on"
-    ]
+    "separation": "unnamed",
+    "features": [
+     "stipulation"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rambam_kalbon": "no_fit",
+     "p_rambam_whichever": "no_fit"
+    }
    },
    "l_p_rambam_kinim_contradicts_p_rambam_kutim": {
     "kind": "not_a_stance_clash"
@@ -644,10 +656,15 @@
    },
    "l_tos_yehuda_chests_vs_gleanings": {
     "kind": "answered",
-    "separation": "if_filled",
-    "fills": [
-     "temple_chests.hangs_on"
-    ]
+    "separation": "unnamed",
+    "features": [
+     "stipulation"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yehuda_chests": "no_fit",
+     "p_yehuda_gleanings": "no_fit"
+    }
    },
    "l_tos_yochanan_kutim_vs_brothers": {
     "kind": "answered",
@@ -657,17 +674,22 @@
     ],
     "by": "values",
     "frames": {
-     "p_yochanan_kutim_tosafot": "fits_if_filled",
+     "p_yochanan_kutim_tosafot": "no_fit",
      "p_yochanan_brothers": "fits"
     },
     "possible": true
    },
    "l_tos_yose_coin_vs_die": {
     "kind": "answered",
-    "separation": "if_filled",
-    "fills": [
-     "maaser_coin.hangs_on"
-    ]
+    "separation": "unnamed",
+    "features": [
+     "hangs_on"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yose_coin_ipuch": "fits",
+     "p_yose_die_tosafot": "fits_if_filled"
+    }
    },
    "l_tos_yose_kutim_vs_die": {
     "kind": "answered",
@@ -739,8 +761,7 @@
      "on": "schema",
      "against": [],
      "fills": [
-      "amhaaretz_bundle.hangs_on",
-      "maaser_coin.hangs_on"
+      "amhaaretz_bundle.hangs_on"
      ]
     },
     "fills": [
@@ -758,11 +779,11 @@
      "against": [],
      "fills": [
       "amhaaretz_bundle.hangs_on",
-      "maaser_coin.hangs_on"
+      "maaser_coin.law_level"
      ]
     },
     "fills": [
-     "maaser_coin.hangs_on"
+     "maaser_coin.law_level"
     ]
    },
    "l_yose_kinim_vs_kutim": {
@@ -775,8 +796,7 @@
      "against": [],
      "fills": [
       "amhaaretz_bundle.hangs_on",
-      "kinim_two_women.hangs_on",
-      "maaser_coin.hangs_on"
+      "kinim_two_women.hangs_on"
      ]
     },
     "fills": [
@@ -802,11 +822,10 @@
     ]
    },
    "p_rambam_courtyard_divided": {
-    "kind": "conflicts_unless_filled",
+    "kind": "conflicts",
     "on": "named",
-    "against": [],
-    "fills": [
-     "partners_vow_courtyard.law_level"
+    "against": [
+     "p_rambam_whichever"
     ]
    },
    "p_yehuda_animal_abba": {
@@ -814,9 +833,8 @@
     "on": "schema",
     "against": [],
     "fills": [
-     "animal_slaughtered_yt.hangs_on",
-     "eruv_conditional_sage.hangs_on",
-     "temple_chests.hangs_on"
+     "animal_slaughtered_yt.law_level",
+     "animal_slaughtered_yt.stipulation"
     ]
    },
    "p_yochanan_barrel_ipuch": {
@@ -838,8 +856,7 @@
     "on": "schema",
     "against": [],
     "fills": [
-     "amhaaretz_bundle.hangs_on",
-     "maaser_coin.hangs_on"
+     "amhaaretz_bundle.hangs_on"
     ]
    },
    "p_yose_coin_written": {
@@ -848,7 +865,7 @@
     "against": [],
     "fills": [
      "amhaaretz_bundle.hangs_on",
-     "maaser_coin.hangs_on"
+     "maaser_coin.law_level"
     ]
    },
    "p_yose_kinim_stam": {
@@ -857,22 +874,21 @@
     "against": [],
     "fills": [
      "amhaaretz_bundle.hangs_on",
-     "kinim_two_women.hangs_on",
-     "maaser_coin.hangs_on"
+     "kinim_two_women.hangs_on"
     ]
    }
   },
   "fill_queue_top": [
-   "pit_bucket.law_level",
-   "eruv_conditional_sage.hangs_on",
-   "partners_vow_courtyard.law_level",
-   "temple_chests.hangs_on",
    "brothers_divided.hangs_on",
+   "eruv_conditional_sage.hangs_on",
+   "partners_vow_courtyard.hangs_on",
+   "pit_bucket.hangs_on",
    "brothers_kalbon_maaser.hangs_on",
-   "maaser_coin.hangs_on",
-   "get_whichever_i_want.stipulation",
    "met_bebayit.hangs_on",
-   "partners_dog_maaser.law_level"
+   "temple_chests.hangs_on",
+   "partners_vow_courtyard.stipulation",
+   "pit_bucket.stipulation",
+   "sotah_scrolls_mixed.hangs_on"
   ],
   "frames": {
    "mar_zutra/plain": [
@@ -896,79 +912,60 @@
     "{stipulation}: 1 fills"
    ],
    "r_yehuda/plain": [
-    "{hangs_on}: 2 fills",
-    "{stipulation}: 3 fills"
+    "{hangs_on}: 2 fills"
    ],
    "r_yehuda/rav": [
-    "{hangs_on}: 2 fills",
-    "{stipulation}: 3 fills"
+    "{hangs_on}: 2 fills"
    ],
    "r_yehuda/rav_mesharshya": [
-    "{hangs_on}: 2 fills",
-    "{stipulation}: 4 fills"
+    "{hangs_on}: 2 fills"
    ],
    "r_yehuda/rava": [
     "{hangs_on}: 2 fills",
-    "{law_level}: 3 fills",
-    "{stipulation}: 4 fills"
+    "{law_level, stipulation}: 3 fills"
    ],
    "r_yehuda/tosafot": [
-    "{hangs_on}: 2 fills",
-    "{stipulation}: 3 fills"
+    "{hangs_on}: 2 fills"
    ],
    "r_yehuda/ulla": [
-    "{stipulation}: 3 fills",
-    "{hangs_on, law_level}: 3 fills"
+    "{stipulation}: 0 fills",
+    "{hangs_on, law_level}: 2 fills"
    ],
    "r_yose/tosafot": [
-    "{hangs_on}: 2 fills",
+    "{hangs_on}: 1 fills",
     "{law_level}: 3 fills",
     "{stipulation}: 3 fills"
    ],
    "rambam/plain": [
-    "{law_level}: 2 fills",
-    "{hangs_on, stipulation}: 10 fills"
+    "{hangs_on, law_level}: 5 fills"
    ],
    "rambam/beit_yosef": [
-    "{law_level}: 2 fills",
-    "{hangs_on, stipulation}: 12 fills"
+    "{hangs_on, law_level}: 5 fills"
    ],
    "rambam/kesef_mishneh #p_rambam_bundle": [
-    "{hangs_on, law_level}: 7 fills",
-    "{law_level, stipulation}: 11 fills",
-    "{hangs_on, stipulation}: 17 fills"
+    "{hangs_on, law_level, stipulation}: 9 fills"
    ],
    "rambam/kesef_mishneh #p_rambam_bundle_pihm": [
-    "{hangs_on, law_level}: 7 fills",
-    "{law_level, stipulation}: 10 fills",
-    "{hangs_on, stipulation}: 15 fills"
+    "{hangs_on, law_level, stipulation}: 9 fills"
    ],
    "rambam/lechem_mishneh": [
-    "{law_level}: 3 fills",
-    "{hangs_on, stipulation}: 12 fills"
+    "{hangs_on, law_level}: 6 fills"
    ],
-   "rambam/maggid_mishneh": [
-    "{hangs_on, stipulation}: 13 fills"
-   ],
+   "rambam/maggid_mishneh": [],
    "rambam/r_yosef_corcos": [
-    "{law_level}: 2 fills",
-    "{hangs_on, stipulation}: 10 fills"
+    "{hangs_on, law_level}: 5 fills"
    ],
-   "rambam/ran": [
-    "{hangs_on, law_level, stipulation}: 6 fills"
-   ],
+   "rambam/ran": [],
    "shmuel/tosafot": [
     "{hangs_on}: 1 fills",
     "{stipulation}: 2 fills"
    ],
    "shulchan_arukh/plain": [
-    "{law_level}: 1 fills",
     "{hangs_on}: 2 fills",
     "{stipulation}: 2 fills"
    ],
    "shulchan_arukh/beit_yosef": [
-    "{law_level, stipulation}: 4 fills",
-    "{hangs_on, stipulation}: 14 fills"
+    "{hangs_on, law_level, stipulation}: 5 fills"
    ]
   }
  }
