@@ -5,6 +5,7 @@ Usage:
   python3 tools/find_tensions.py docs/data/bereira    # report on these principle dirs only
   python3 tools/find_tensions.py --json               # print JSON instead of the summary
   python3 tools/find_tensions.py --no-write           # don't write docs/data/<principle>/tensions.md
+  python3 tools/find_tensions.py --update-expected    # rewrite each principle's expected.json
 
 Rules (all on the reassembled map from mapdata.load_principle):
 - same_authority: one authority, two cases, clashing stances, under one
@@ -74,8 +75,8 @@ import sys
 from itertools import combinations
 from pathlib import Path
 
-from mapdata import (AUTHORITIES, CODES, DATA, DROPPED, clauses, condition_text, excluded_by, is_derivation, live,
-                     load_principle, principle_dirs, read_json, satisfies)
+from mapdata import (AUTHORITIES, CODES, DATA, DROPPED, EXPECTED, clauses, condition_text, excluded_by, is_derivation,
+                     live, load_principle, principle_dirs, read_json, satisfies, write_json)
 from render_md import reader, resolution_text
 
 REPO = DATA.parent.parent
@@ -695,7 +696,7 @@ def recall(m, tensions):
         own = [e for e in (l["from"], l["to"]) if who != GEMARA and pos[e]["according_to"] == who]
         rows.append({"link": l["id"], "from": l["from"], "to": l["to"], "outcome": l["resolution"]["outcome"],
                      "raised_by": who, "own_rows": own, "found": bool(t), "cited": bool(t) and pair not in seen,
-                     "kind": t and t["kind"], "reason": t and t["reason"]})
+                     "kind": t and t["kind"], "rule": t and t["rule"], "reason": t and t["reason"]})
     return rows
 
 
@@ -1017,6 +1018,48 @@ def md_cross(pid, shared, external, names, inherited):
     return out if out[-1] != "" else out + ["None."]
 
 
+def recall_entry(r):
+    return {k: r[k] for k in ("cited", "found", "kind", "raised_by", "rule")}
+
+
+def candidate_id(t):
+    return f"{' vs '.join(sorted(t['ids']))} ({t['rule']})"
+
+
+def external_conflict_entry(x):
+    return {"external": x["external"], "conflicts": sorted(x["conflicts"]), "unplaced": sorted(x["unplaced"])}
+
+
+def inherited_entry(c):
+    keys = ("row", "link", "follows", "depends_link", "external", "target", "kind")
+    return {k: c[k] for k in keys} | {"conflicts": sorted(c["conflicts"]), "unplaced": sorted(c["unplaced"])}
+
+
+def expected_snapshot(p, result):
+    """Stable, id-only regression snapshot for one principle from analyse()'s result."""
+    pid = p["id"]
+    ext = sorted((x for x in result["external"] if x["principle"] == pid and (x["conflicts"] or x["unplaced"])),
+                 key=lambda x: x["external"])
+    inh = sorted((inherited_entry(c) for c in result["inherited_commitments"] if c["principle"] == pid),
+                 key=lambda c: (c["row"], c["link"] or "", c["depends_link"], c["external"]))
+    return {
+        "candidates": {k: sorted(candidate_id(t) for t in p["candidates"] if t["kind"] == k) for k in sorted(KINDS)},
+        "contradicts": {r["link"]: recall_entry(r) for r in sorted(p["recall"], key=lambda r: r["link"])},
+        "cross_principle": {
+            "external_conflicts": [external_conflict_entry(x) for x in ext],
+            "inherited": inh,
+            "shared_authorities": sorted(a for a, by in result["shared_authorities"].items() if pid in by),
+        },
+    }
+
+
+def write_expected(result, dirs):
+    for p in result["principles"]:
+        path = dirs[p["id"]] / EXPECTED
+        write_json(path, expected_snapshot(p, result))
+        print(f"wrote {display_path(path)}", file=sys.stderr)
+
+
 def write_reports(result, dirs):
     names = {k: v["name"] for k, v in read_json(AUTHORITIES).items()}
     for p in result["principles"]:
@@ -1042,10 +1085,13 @@ def main(argv=None):
     ap.add_argument("dirs", nargs="*", type=Path, help="principle dirs to report on (default: all)")
     ap.add_argument("--json", action="store_true", help="print the full result as JSON")
     ap.add_argument("--no-write", action="store_true", help="don't write tensions.md")
+    ap.add_argument("--update-expected", action="store_true", help="rewrite each principle's expected.json")
     args = ap.parse_args(argv)
     result, dirs = analyse(args.dirs or principle_dirs())
     if not args.no_write:
         write_reports(result, dirs)
+    if args.update_expected:
+        write_expected(result, dirs)
     print(json.dumps(result, ensure_ascii=False, indent=1) if args.json else summary(result))
 
 

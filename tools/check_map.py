@@ -20,9 +20,9 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from mapdata import (AUTHORITIES, AUTHORITY_INDEX, authority_rows, build_authority_index, CODES, DATA, PRINCIPLES,
-                     case_files, case_path, clauses, excluded_by, format_json, is_derivation, load_principle,
-                     principle_dirs, read_json, used_authority_ids)
+from mapdata import (AUTHORITIES, AUTHORITY_INDEX, CODES, DATA, EXPECTED, PRINCIPLES, authority_rows,
+                     build_authority_index, case_files, case_path, clauses, excluded_by, format_json, is_derivation,
+                     load_principle, principle_dirs, read_json, used_authority_ids)
 from text import TRACTATES, segment_hebrew
 
 VIEWER = DATA.parent / "index.html"
@@ -642,13 +642,25 @@ def check_authority_index(path=AUTHORITY_INDEX, expected=None):
     return []
 
 
+UPDATE_EXPECTED = "python3 tools/find_tensions.py --update-expected"
+
+
+def check_expected_file(principle_dir):
+    """The principle directory has an expected.json regression snapshot (contents are checked by test_expected.py)."""
+    path = Path(principle_dir) / EXPECTED
+    if not path.is_file():
+        return [f"{path.name}: missing (run {UPDATE_EXPECTED})"]
+    return []
+
+
 if __name__ == "__main__":
     errors = check_layout(sys.argv[1])
     if errors:
         print("\n".join(errors))
         sys.exit(1)
     m = load_principle(sys.argv[1])
-    errors = check_registry() + check_authority_index() + check_map(m) + viewer_start_errors(m)
+    errors = (check_registry() + check_authority_index() + check_expected_file(sys.argv[1])
+              + check_map(m) + viewer_start_errors(m))
     print("\n".join(errors) or "OK")
     print({k: len(m.get(k, [])) for k in ("authorities", "cases", "positions", "links", "external_propositions")})
     sys.exit(1 if errors else 0)

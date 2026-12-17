@@ -77,6 +77,14 @@ commitments" in `tensions.md` (`answered` where the follow link carries a
 `premise_resolution`, otherwise `unanswered` machine candidates to check against
 the text; a known answer may exist in the commentaries).
 
+Each principle keeps a `docs/data/<principle>/expected.json` snapshot of every
+`contradicts` link (found, cited, kind, rule, `raised_by`), every new candidate by
+kind and rule, and the cross-principle checks (shared authorities, external
+conflicts and unplaced splits, and inherited commitments).
+`tools/test_expected.py` diffs the live output against it so edits cannot
+silently change a reading. When a change is intended, run
+`python3 tools/find_tensions.py --update-expected` and review the diff.
+
 ## Running the tools
 
 The tools read the Bavli's Aramaic from the public

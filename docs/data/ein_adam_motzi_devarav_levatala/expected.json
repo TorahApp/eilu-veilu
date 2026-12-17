@@ -1,0 +1,70 @@
+{
+ "candidates": {
+  "answered": [
+   "p_bsh_cow_rami vs p_bsh_lentils_chizkiyah (cross_reader)",
+   "p_bsh_cow_rava vs p_bsh_lentils_chizkiyah (cross_reader)",
+   "p_bsh_figs_ha vs p_bsh_lentils_chizkiyah (same_authority)"
+  ],
+  "explained": [],
+  "false_positive": [],
+  "unanswered": [
+   "p_rambam_impure vs p_rambam_self (same_authority)",
+   "p_rambam_limb vs p_rambam_self (same_authority)",
+   "p_rav_fellows_animal vs p_rav_slave_rabba (same_authority)",
+   "p_rav_fellows_animal<=p_meir_fellows_animal vs p_rav_slave_rabba (inherited)",
+   "p_rav_fellows_animal_ashi vs p_rav_slave_rabba (same_authority)",
+   "p_rav_pesach_rid vs p_rav_slave_rabba (same_authority)"
+  ],
+  "unchecked": []
+ },
+ "contradicts": {
+  "l_bsh_lentils_contradicts_figs": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_rambam_self_vs_under_month": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "mishneh_lamelech",
+   "rule": "same_authority"
+  },
+  "l_rambam_self_vs_vessel": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "mishneh_lamelech",
+   "rule": "same_authority"
+  },
+  "l_rav_slave_vs_limb": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "tosafot",
+   "rule": "same_authority"
+  },
+  "l_rav_slave_vs_vessel": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "tosafot",
+   "rule": "same_authority"
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "beit_hillel",
+   "r_meir",
+   "r_shimon",
+   "r_yose",
+   "rambam",
+   "rav",
+   "shulchan_arukh"
+  ]
+ }
+}

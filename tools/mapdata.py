@@ -17,6 +17,7 @@ DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
 AUTHORITIES = DATA / "authorities.json"
 AUTHORITY_INDEX = DATA / "authority_index.json"
 PRINCIPLES = DATA / "principles.json"
+EXPECTED = "expected.json"
 PRINCIPLE_FIELDS = ("id", "he", "en", "stances")
 OPTIONAL_PRINCIPLE_FIELDS = ("feature_schema",)
 LISTS = ("open_questions", "excluded_hits", "external_propositions")
