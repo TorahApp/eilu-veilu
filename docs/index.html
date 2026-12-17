@@ -180,6 +180,23 @@ table.opmx { border-collapse: collapse; font-size: 13px; width: 100%; }
   body:not([data-view="grid"]) .legend { display: none; }
 }
 body:not([data-view="grid"]) .gridonly { display: none; }
+body[data-view="codes"] .maponly, body[data-view="codes"] #starts { display: none; }
+.codebar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 10px 0 12px; font-size: 13px; }
+.codebar .works { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.codebar button, .codebar select, .codebar input[type="search"] { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 6px; padding: 4px 10px; max-width: 100%; }
+.codebar select { text-overflow: ellipsis; }
+.codebar button { cursor: pointer; }
+.codebar button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.codebar input[type="search"] { width: 15em; max-width: 100%; }
+.code-book { border-top: 1px solid var(--line); padding: 6px 0; }
+.code-book summary { cursor: pointer; font-weight: 600; font-size: 14px; padding: 4px 0; }
+.code-loc { padding: 6px 0 6px 12px; border-left: 2px solid var(--line); margin: 6px 0; }
+.code-loc-head { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; font-size: 14px; }
+.code-loc-links { font-size: 12px; }
+.code-entries { list-style: none; padding: 0; margin: 4px 0 0; }
+.code-entry { padding: 3px 6px; margin: 2px 0; font-size: 13px; border-radius: 6px; }
+.code-entry.sel { background: var(--hover); outline: 2px solid var(--focus); }
+.code-entry .note { margin: 2px 0 0; color: var(--muted); }
 /* What if: a simulation, never the text. Dashed amber frames everything it touches. */
 .simbar { max-width: 1400px; margin: 0 auto; padding: 0 16px 10px; }
 .simbar[hidden] { display: none; }
@@ -226,13 +243,14 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
     <button role="tab" aria-selected="true" data-tab="grid">Grid</button>
     <button role="tab" aria-selected="false" data-tab="opinion">By opinion</button>
     <button role="tab" aria-selected="false" data-tab="tensions">Tensions</button>
+    <button role="tab" aria-selected="false" data-tab="codes">Codes</button>
   </div>
-  <input type="search" id="filter" placeholder="Filter names: Meir, מאיר" aria-label="Filter authorities by name">
-  <div class="layers" id="layers" role="group" aria-label="Layers to show">Show</div>
-  <label><input type="checkbox" id="final-only"> Final positions only</label>
-  <label><input type="checkbox" id="hide-ai"> Hide model-inferred</label>
+  <input type="search" id="filter" class="maponly" placeholder="Filter names: Meir, מאיר" aria-label="Filter authorities by name">
+  <div class="layers maponly" id="layers" role="group" aria-label="Layers to show">Show</div>
+  <label class="maponly"><input type="checkbox" id="final-only"> Final positions only</label>
+  <label class="maponly"><input type="checkbox" id="hide-ai"> Hide model-inferred</label>
   <label class="gridonly"><input type="checkbox" id="all-links"> Show all links</label>
-  <div class="legend" id="legend"></div>
+  <div class="legend maponly" id="legend"></div>
 </div>
 <div class="simbar" id="sim" hidden></div>
 <main>
@@ -276,7 +294,7 @@ const OUTCOME = { answered: "Answered", teyuvta: "Refuted (teyuvta)", teiku: "Le
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // sim: the "What if" scenario, { mode: "assume" | "drop", id }, or null.
-const state = { tab: "grid", sel: null, opCase: "", q: "", sim: null };
+const state = { tab: "grid", sel: null, opCase: "", q: "", sim: null, codeWork: "", codePrinciple: "", codeQ: "" };
 // Per principle: what a cold visit selects, and the "Start here" picks. Each is "<kind>:<id>".
 const START = {
   bereira: { start: "position:p_yochanan_barrel", picks: [
@@ -331,7 +349,7 @@ const syncLayers = () => document.querySelectorAll("[data-layer]").forEach(b => 
 });
 const NARROW = "(max-width: 699px)";
 const defaultTab = () => matchMedia(NARROW).matches ? "opinion" : "grid";
-let M, SAGES, byId, PRINCIPLES = {}, AUTH_INDEX = {};
+let M, SAGES, byId, PRINCIPLES = {}, AUTH_INDEX = {}, CODE_INDEX = {}, CODE_ROLES = {}, ALL_AUTH = {};
 // What a selection of each kind may point at: { position: {id: row}, case: ..., authority: ... }.
 let POOL = {};
 // Folded groups. Keys: "era:<era>", "gen:<era>|<generation>", "tr:<tractate>".
@@ -672,7 +690,7 @@ function revealInGrid(el) {
 function select(kind, id, scroll = false) {
   const pool = kind === "summary" ? GRID.sum : Object.hasOwn(POOL, kind) ? POOL[kind] : {};
   const item = Object.hasOwn(DETAIL, kind) && Object.hasOwn(pool, id) ? pool[id] : null;
-  document.querySelectorAll(".chip.sel, .mix.sel, th.case.sel").forEach(el => el.classList.remove("sel"));
+  document.querySelectorAll(".chip.sel, .mix.sel, th.case.sel, .code-entry.sel").forEach(el => el.classList.remove("sel"));
   if (!item) { state.sel = null; $("#detail").innerHTML = EMPTY_DETAIL; $("#detail").classList.remove("simframe"); return state.tab === "grid" && drawLinks(); }
   state.sel = { kind, id };
   $("#detail").innerHTML = DETAIL[kind](item);
@@ -680,6 +698,7 @@ function select(kind, id, scroll = false) {
   const el = kind === "summary" ? $(`[data-sum="${CSS.escape(id)}"]`) : kind === "authority" ? null : gridEl(id);
   el?.classList.add("sel");
   revealInGrid(el);
+  if (state.tab === "codes") document.querySelectorAll(`.code-entry[data-code-sel="${CSS.escape(`${M.principle.id}|${kind}:${id}`)}"]`).forEach(x => x.classList.add("sel"));
   if (state.tab === "grid") drawLinks();
   if (scroll && matchMedia("(max-width: 960px)").matches) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -733,6 +752,7 @@ function simMark(id) {
 const readingOf = p => p.according_to === "self" ? "in his own words" : `as ${authorityName(p.according_to)} reads him`;
 const sameRow = (p, q, keys) => keys.every(k => p[k] === q[k]);
 const lower = t => t.charAt(0).toLowerCase() + t.slice(1);
+const upper = t => t.charAt(0).toUpperCase() + t.slice(1);
 const tiedWith = (p, keys) => M.positions.some(q => q.id !== p.id && sameRow(p, q, keys));
 // A row named by authority, case, stance and reader; status, then condition, when that still leaves two alike.
 function simSubject(p) {
@@ -938,11 +958,124 @@ function renderOpinions() {
     ${cases.map(c => opinionCase(c, ps.filter(p => p.case === c.id), stances)).join("")}</div></div>`;
 }
 
-const RENDER = { grid: renderGrid, opinion: renderOpinions, tensions: renderTensions };
+const principleLabel = p => p.he && p.en ? `${p.he} · ${p.en.split(":")[0]}` : p.id;
+const codeRole = role => CODE_ROLES[role] || String(role).replaceAll("_", " ");
+const codeCount = work => Object.values(CODE_INDEX[work] || {}).reduce((n, sim) => n + Object.values(sim).reduce((m, s) => m + Object.keys(s).length, 0), 0);
+function codeEntryTarget(e) {
+  if (e.position) return ["position", e.position];
+  if (e.case) return ["case", e.case];
+  return null;
+}
+function codeEntryHash(e) {
+  const h = new URLSearchParams({ p: e.principle });
+  const target = codeEntryTarget(e);
+  if (e.role === "open_question") {
+    h.set("tab", "tensions");
+  } else if (target) {
+    h.set("tab", "codes");
+    if (state.codeWork) h.set("work", state.codeWork);
+    if (state.codePrinciple) h.set("cp", state.codePrinciple);
+    if (state.codeQ.trim()) h.set("cq", state.codeQ.trim());
+    h.set("sel", `${target[0]}:${target[1]}`);
+  } else {
+    h.set("tab", defaultTab());
+  }
+  return `#${h}`;
+}
+function codeEntryMatches(e, ref, q) {
+  if (state.codePrinciple && e.principle !== state.codePrinciple) return false;
+  if (!q) return true;
+  const auth = ALL_AUTH[e.authority]?.name || e.authority || "";
+  const p = PRINCIPLES[e.principle];
+  const hay = [ref, e.principle, p?.he, p?.en, e.case, e.case_title, e.position, e.link, e.external, auth, e.role, codeRole(e.role), e.claim, e.text, e.reason].filter(Boolean).join(" ");
+  return normName(hay).includes(q);
+}
+function codeEntryHtml(e) {
+  const p = PRINCIPLES[e.principle];
+  const pLabel = p ? `<span class="pill" title="${esc(p.en || "")}"><span class="he">${esc(p.he)}</span></span>` : `<span class="pill">${esc(e.principle)}</span>`;
+  const target = codeEntryTarget(e);
+  const selKey = target ? `${e.principle}|${target[0]}:${target[1]}` : "";
+  const isSel = !!(target && M && e.principle === M.principle.id && state.sel?.kind === target[0] && state.sel?.id === target[1]);
+  const href = codeEntryHash(e);
+  let body;
+  if (e.role === "position") {
+    const who = ALL_AUTH[e.authority]?.name || e.authority;
+    const label = e.case_title || e.case;
+    body = `<a href="${esc(href)}">${esc(label)}</a> <span class="muted">${esc(who)}</span> <span class="pill stance" style="--c:${stanceInfo(e.stance)[0]}">${esc(e.stance.replaceAll("_", " "))}</span> <span class="muted">${esc(STATUS[e.status] || e.status)}</span>`;
+  } else if (target) {
+    const label = e.case_title || e.case || e.position;
+    body = `<a href="${esc(href)}">${esc(label)}</a> <span class="pill">${esc(codeRole(e.role))}</span>`;
+  } else if (e.role === "external_proposition") {
+    const who = ALL_AUTH[e.authority]?.name || e.authority;
+    body = `<a href="${esc(href)}">${esc(upper(codeRole(e.role)))}</a> <span class="muted">${esc(who)}</span><div class="note">${esc(e.claim)}</div>`;
+  } else if (e.role === "open_question") {
+    body = `<a href="${esc(href)}">${esc(upper(codeRole(e.role)))}</a><div class="note">${esc(e.text)}</div>`;
+  } else if (e.role === "excluded_hit") {
+    body = `<a href="${esc(href)}">${esc(upper(codeRole(e.role)))}</a><div class="note">${esc(e.reason)}</div>`;
+  } else {
+    body = `<a href="${esc(href)}">${esc(upper(codeRole(e.role)))}</a>`;
+  }
+  return `<li class="code-entry${isSel ? " sel" : ""}"${selKey ? ` data-code-sel="${esc(selKey)}"` : ""}>${pLabel} ${body}</li>`;
+}
+function renderCodeResults() {
+  const q = normName(state.codeQ.trim());
+  const works = Object.keys(CODE_INDEX).filter(w => !state.codeWork || w === state.codeWork);
+  let shownLocs = 0;
+  const sections = works.map(work => {
+    let workLocs = 0;
+    const books = Object.entries(CODE_INDEX[work] || {}).map(([book, simanim]) => {
+      const locs = [];
+      Object.entries(simanim).forEach(([siman, seifim]) => {
+        Object.entries(seifim).forEach(([seif, loc]) => {
+          const entries = loc.entries.filter(e => codeEntryMatches(e, loc.ref, q));
+          if (!entries.length) return;
+          const lab = loc.lab_url ? ` · <a href="${esc(loc.lab_url)}" target="_blank" rel="noopener">Shulchan Aruch Lab</a>` : "";
+          locs.push(`<div class="code-loc"><div class="code-loc-head"><strong>${esc(siman)}:${esc(seif)}</strong>
+            <span class="code-loc-links"><a href="${esc(textUrl(loc.ref))}" target="_blank" rel="noopener">TorahLM</a>${lab}</span></div>
+            <ul class="code-entries">${entries.map(codeEntryHtml).join("")}</ul></div>`);
+        });
+      });
+      workLocs += locs.length;
+      return locs.length ? `<details class="code-book" open><summary>${esc(book)} <span class="muted">(${locs.length})</span></summary>${locs.join("")}</details>` : "";
+    }).filter(Boolean);
+    if (!books.length) return "";
+    shownLocs += workLocs;
+    const unit = work === "Shulchan Arukh" ? ["seif", "seifim"] : ["halakha", "halakhot"];
+    return `<h2>${esc(work)} <span class="muted">(${plural(workLocs, unit[0], unit[1])})</span></h2>${books.join("")}`;
+  }).filter(Boolean);
+  $("#code-count").textContent = plural(shownLocs, "location");
+  $("#code-results").innerHTML = `${simUnchanged("The codes index shows the map as recorded, not the simulation.")}${sections.length ? sections.join("") : `<p class="empty">No cited code locations match these filters.</p>`}`;
+}
+function renderCodes() {
+  const works = Object.keys(CODE_INDEX);
+  const total = works.reduce((n, w) => n + codeCount(w), 0);
+  const pOpts = Object.values(PRINCIPLES).map(p => `<option value="${esc(p.id)}"${p.id === state.codePrinciple ? " selected" : ""}>${esc(principleLabel(p))}</option>`).join("");
+  if (!$("#code-results")) {
+    const workBtns = [["", `All (${total})`], ...works.map(w => [w, `${w} (${codeCount(w)})`])]
+      .map(([v, label]) => `<button type="button" data-code-work="${esc(v)}" aria-pressed="${state.codeWork === v}">${esc(label)}</button>`).join("");
+    $("#view").innerHTML = `<div class="list">
+      <p class="muted">Every Shulchan Arukh and Mishneh Torah location cited across all principles. Pick an entry to open its position or case in the right principle; Shulchan Arukh seifim also link to <a href="https://matanpaul.github.io/lean-shulchan-aruch/" target="_blank" rel="noopener">Shulchan Aruch Lab</a>.</p>
+      <div class="codebar">
+        <div class="works" role="group" aria-label="Code">${workBtns}</div>
+        <select id="code-principle" aria-label="Filter by principle"><option value="">All principles</option>${pOpts}</select>
+        <input type="search" id="code-filter" placeholder="Filter: 209:4, Sales, eruv" aria-label="Filter code locations" value="${esc(state.codeQ)}">
+        <span class="muted" id="code-count"></span>
+      </div>
+      <div id="code-results"></div></div>`;
+  } else {
+    document.querySelectorAll("[data-code-work]").forEach(b => b.setAttribute("aria-pressed", b.dataset.codeWork === state.codeWork));
+    if ($("#code-principle")) $("#code-principle").value = state.codePrinciple;
+    if ($("#code-filter") && document.activeElement !== $("#code-filter")) $("#code-filter").value = state.codeQ;
+  }
+  renderCodeResults();
+}
+
+const RENDER = { grid: renderGrid, opinion: renderOpinions, tensions: renderTensions, codes: renderCodes };
 const TABS = Object.keys(RENDER);
 const parseSel = s => { const [kind, id] = String(s || "").split(/:(.*)/); return Object.hasOwn(DETAIL, kind) && id ? { kind, id } : null; };
-// The principle's starting point, unless the layers hide it.
+// The principle's starting point, unless the layers hide it or the Codes tab is open with no selection.
 function startSel(name) {
+  if (state.tab === "codes") return null;
   const s = parseSel(START[name]?.start), p = POOL.position?.[s?.id];
   return p && !inLayers(p) ? null : s;
 }
@@ -953,6 +1086,11 @@ const CHECKS = { final: "#final-only", noai: "#hide-ai", links: "#all-links" };
 function writeHash(pushFrom) {
   const h = new URLSearchParams({ p: M.principle.id, tab: state.tab });
   if (state.opCase) h.set("case", state.opCase);
+  if (state.tab === "codes") {
+    if (state.codeWork) h.set("work", state.codeWork);
+    if (state.codePrinciple) h.set("cp", state.codePrinciple);
+    if (state.codeQ.trim()) h.set("cq", state.codeQ.trim());
+  }
   fold.forEach(k => h.append("f", k));
   if (state.sel) h.set("sel", `${state.sel.kind}:${state.sel.id}`);
   if (state.sim) h.set("sim", `${state.sim.mode}:${state.sim.id}`);
@@ -966,10 +1104,15 @@ function writeHash(pushFrom) {
 // Apply the URL hash to the view state. Returns the principle it names and the selection it asks
 // for: null for a bad sel, undefined when there is none (the principle's starting point applies).
 function readHash() {
-  const h = new URLSearchParams(location.hash.slice(1));
+  const raw = location.hash.slice(1);
+  const h = new URLSearchParams(raw);
   fold.clear(); h.getAll("f").forEach(k => fold.add(k));
-  state.tab = TABS.includes(h.get("tab")) ? h.get("tab") : defaultTab();
+  const tab = h.get("tab") || (TABS.includes(raw) ? raw : null);
+  state.tab = TABS.includes(tab) ? tab : defaultTab();
   state.opCase = h.get("case") || "";
+  state.codeWork = Object.hasOwn(CODE_INDEX, h.get("work") || "") ? h.get("work") : "";
+  state.codePrinciple = Object.hasOwn(PRINCIPLES, h.get("cp") || "") ? h.get("cp") : "";
+  state.codeQ = h.get("cq") || "";
   state.sim = parseSim(h.get("sim"));
   Object.entries(CHECKS).forEach(([k, s]) => { $(s).checked = h.get(k) === "1"; });
   $("#filter").value = h.get("q") || ""; state.q = normName($("#filter").value.trim());
@@ -1024,7 +1167,9 @@ function assemble(principle, caseDocs, registry) {
 function clearMap() {
   M = null; byId = {}; POOL = {}; state.sel = null; GRID = { sum: {}, posCell: {}, caseCol: {} };
   SIM = null; document.body.classList.remove("simulating"); renderSimBar(); renderLegend();
-  $("#view").innerHTML = ""; $("#detail").innerHTML = EMPTY_DETAIL; $("#starts").innerHTML = "";
+  if (state.tab !== "codes" || !$("#code-results")) $("#view").innerHTML = "";
+  else document.querySelectorAll(".code-entry.sel").forEach(e => e.classList.remove("sel"));
+  $("#detail").innerHTML = EMPTY_DETAIL; $("#starts").innerHTML = "";
   $("#title-he").textContent = ""; $("#lede").textContent = "Loading…";
 }
 function renderStarts() {
@@ -1052,9 +1197,10 @@ async function load(name, sel, scroll = false) {
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab],[data-layer],[data-sim]");
+  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab],[data-layer],[data-sim],[data-code-work]");
   if (!t) return;
   if (t.dataset.sim) return startSim(t.dataset.sim);
+  if (t.dataset.codeWork !== undefined) { state.codeWork = t.dataset.codeWork; return render(); }
   if (t.dataset.layer) {
     const k = t.dataset.layer;
     if (layers.has(k) && layers.size === 1) return; // keep at least one layer
@@ -1082,6 +1228,10 @@ document.addEventListener("click", e => {
   if (t.dataset.case) return select("case", t.dataset.case, true);
   if (t.dataset.auth) return select("authority", t.dataset.auth, true);
 });
+document.addEventListener("change", e => {
+  if (e.target.id === "op-case") { state.opCase = e.target.value; render(); }
+  if (e.target.id === "code-principle") { state.codePrinciple = e.target.value; render(); }
+});
 // Every user click or choice lands in the hash, so the page can be shared as it stands, and
 // each one that changes the view is a history entry. Hash writes never fire hashchange.
 let navFrom = "";
@@ -1092,8 +1242,8 @@ let navFrom = "";
 // Typing replaces the current history entry (render's writeHash has no pushFrom) on purpose: one
 // entry per keystroke would make Back step through every letter.
 $("#filter").addEventListener("input", e => { state.q = normName(e.target.value.trim()); render(); });
+document.addEventListener("input", e => { if (e.target.id === "code-filter") { state.codeQ = e.target.value; renderCodeResults(); writeHash(); } });
 ["#final-only", "#hide-ai", "#all-links"].forEach(s => $(s).addEventListener("change", () => render()));
-document.addEventListener("change", e => { if (e.target.id === "op-case") { state.opCase = e.target.value; render(); } });
 document.addEventListener("keydown", e => {
   const t = e.target.closest?.("[data-fold]");
   if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); t.click(); }
@@ -1109,12 +1259,16 @@ addEventListener("hashchange", () => {
 addEventListener("resize", () => state.tab === "grid" && drawLinks());
 document.addEventListener("scroll", e => e.target.classList?.contains("scroller") && drawLinks(), true);
 async function init() {
-  const [principles, authIndex] = await getAll(["data/principles.json", "data/authority_index.json"]);
+  const [principles, authIndex, codeIndex, allAuth] = await getAll([
+    "data/principles.json", "data/authority_index.json", "data/code_index.json", "data/authorities.json",
+  ]);
   if (!Array.isArray(principles) || !principles.length) throw new Error("data/principles.json lists no principles");
   PRINCIPLES = Object.fromEntries(principles.map(p => [p.id, p]));
   AUTH_INDEX = authIndex || {};
-  const label = p => p.he && p.en ? `${p.he} · ${p.en.split(":")[0]}` : p.id;
-  $("#principle").innerHTML = principles.map(p => `<option value="${esc(p.id)}">${esc(label(p))}</option>`).join("");
+  CODE_INDEX = codeIndex?.works || {};
+  CODE_ROLES = codeIndex?.role_labels || {};
+  ALL_AUTH = allAuth || {};
+  $("#principle").innerHTML = principles.map(p => `<option value="${esc(p.id)}">${esc(principleLabel(p))}</option>`).join("");
   const { p: want, sel } = readHash();
   const id = principles.some(p => p.id === want) ? want : principles[0].id;
   $("#principle").value = id;

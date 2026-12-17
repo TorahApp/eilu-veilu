@@ -20,9 +20,10 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from mapdata import (AUTHORITIES, AUTHORITY_INDEX, CODES, DATA, EXPECTED, PRINCIPLES, authority_rows,
-                     build_authority_index, case_files, case_path, clauses, excluded_by, format_json, is_derivation,
-                     load_principle, principle_dirs, read_json, used_authority_ids)
+from build_code_index import build_code_index, is_code_ref, parse_code_ref, render_code_index_md
+from mapdata import (AUTHORITIES, AUTHORITY_INDEX, CODE_INDEX, CODE_INDEX_MD, CODES, DATA, EXPECTED, PRINCIPLES,
+                     authority_rows, build_authority_index, case_files, case_path, clauses, excluded_by, format_json,
+                     is_derivation, load_principle, principle_dirs, read_json, used_authority_ids)
 from stance_logic import stale_outputs
 from text import TRACTATES, segment_hebrew
 
@@ -67,7 +68,7 @@ REQUIRED = {
 }
 OPTIONAL_SECTIONS = {"external_propositions"}
 TRACTATE = f"({'|'.join(TRACTATES)})"
-MISHNEH_TORAH = r"Mishneh Torah, [A-Z][A-Za-z' ]+"
+MISHNEH_TORAH = r"Mishneh Torah, [A-Z][A-Za-z', ]+"
 SA_SECTION = "(Orach Chayim|Yoreh De'ah|Even HaEzer|Choshen Mishpat)"
 SHULCHAN_ARUKH = f"Shulchan Arukh, {SA_SECTION}"
 RAMBAM_COMMENTARIES = "(Maggid Mishneh|Kessef Mishneh|Lechem Mishneh|Mishneh LaMelech|Sha'ar HaMelekh)"
@@ -101,9 +102,15 @@ def check_source(label, refs, quote=None, require_quote=True):
     """Every ref well-formed and present; the quote (required unless told otherwise) inside one of them."""
     if not isinstance(refs, list) or not refs:
         return [f"{label}: no refs"]
-    bad = [r for r in refs if not REF.match(r)]
+    bad = [
+        f"{label}: code ref {r} cannot be indexed (use single siman:seif or chapter:halakha)"
+        if is_code_ref(r) and not parse_code_ref(r)
+        else f"{label}: malformed ref {r}"
+        for r in refs
+        if (is_code_ref(r) and not parse_code_ref(r)) or not REF.match(r)
+    ]
     if bad:
-        return [f"{label}: malformed ref {r}" for r in bad]
+        return bad
     texts = [segment_hebrew(r) for r in refs]
     errors = [f"{label}: missing ref {r}" for r, t in zip(refs, texts) if t is None]
     if require_quote and not quote:
@@ -659,16 +666,31 @@ def check_map(m):
     )
 
 
-def check_authority_index(path=AUTHORITY_INDEX, expected=None):
-    """authority_index.json exists and matches the live positions across every principle."""
+def check_generated(path, want, cmd):
+    """A generated file exists and matches `want` byte for byte."""
     path = Path(path)
-    cmd = "python3 tools/render_md.py docs/data/<principle>"
     if not path.exists():
         return [f"{path.name}: missing (run {cmd})"]
-    want = build_authority_index() if expected is None else expected
-    if path.read_text() != format_json(want):
+    if path.read_text() != want:
         return [f"{path.name}: stale (run {cmd})"]
     return []
+
+
+def check_authority_index(path=AUTHORITY_INDEX, expected=None):
+    """authority_index.json exists and matches the live positions across every principle."""
+    want = build_authority_index() if expected is None else expected
+    return check_generated(path, format_json(want), "python3 tools/render_md.py docs/data/<principle>")
+
+
+BUILD_CODE_INDEX = "python3 tools/build_code_index.py"
+
+
+def check_code_index(json_path=CODE_INDEX, md_path=CODE_INDEX_MD, expected=None, expected_md=None):
+    """code_index.json and code_index.md exist and match the live code citations across every principle."""
+    want = build_code_index() if expected is None else expected
+    want_md = render_code_index_md(want, read_json(AUTHORITIES), read_json(PRINCIPLES)) if expected_md is None else expected_md
+    return (check_generated(json_path, format_json(want), BUILD_CODE_INDEX)
+            + check_generated(md_path, want_md, BUILD_CODE_INDEX))
 
 
 UPDATE_EXPECTED = "python3 tools/find_tensions.py --update-expected"
@@ -688,7 +710,7 @@ if __name__ == "__main__":
         print("\n".join(errors))
         sys.exit(1)
     m = load_principle(sys.argv[1])
-    errors = (check_registry() + check_authority_index() + check_expected_file(sys.argv[1])
+    errors = (check_registry() + check_authority_index() + check_code_index() + check_expected_file(sys.argv[1])
               + stale_outputs(sys.argv[1]) + check_map(m) + viewer_start_errors(m))
     print("\n".join(errors) or "OK")
     print({k: len(m.get(k, [])) for k in ("authorities", "cases", "positions", "links", "external_propositions")})

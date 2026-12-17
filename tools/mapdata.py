@@ -17,6 +17,8 @@ DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
 REPO = DATA.parent.parent
 AUTHORITIES = DATA / "authorities.json"
 AUTHORITY_INDEX = DATA / "authority_index.json"
+CODE_INDEX = DATA / "code_index.json"
+CODE_INDEX_MD = DATA / "code_index.md"
 PRINCIPLES = DATA / "principles.json"
 EXPECTED = "expected.json"
 PRINCIPLE_FIELDS = ("id", "he", "en", "stances")
@@ -64,6 +66,10 @@ def branch_clash(p, q):
 def display_path(d):
     d = Path(d).resolve()
     return str(d.relative_to(REPO)) if d.is_relative_to(REPO) else d.name
+
+
+def plural(n, one, many=None):
+    return f"{n} {one if n == 1 else (many or f'{one}s')}"
 
 
 def read_json(path):
