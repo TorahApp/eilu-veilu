@@ -12,7 +12,7 @@ These are machine-generated questions. `tools/stance_logic.py` asks, for each re
 - **Fits**: a set of features S fits a reading when one shared choice of the unknown values (a *fill*) makes every two clashing rows differ on some feature in S. Then some rule that reads only S gives every row its stance. **Fits as recorded**: no fill is needed. **Fits if filled**: the listed fill is the smallest that works (counted in unknown values assigned); another fill may work too. **No completion fits**: under every fill some rows clash with nothing in S between them; the rows listed are a core, a set no fill can part together.
 - A fit is a consistency check on the map, not the authority's reason. *Degenerate* marks a fit in which every value combination holds one case only: it relabels the cases rather than grouping them. Rows marked *model-inferred* are our own reading.
 
-Features: `act` (kinyan / kiddushin / hekdesh / neder / terumah), `object` (owned / not_owned / not_in_world), `recipient` (in_world / not_in_world / none), `likelihood` (bound_to_come / contingent).
+Features: `act`, act (kinyan: acquisition; kiddushin: betrothal; hekdesh: consecration; neder: vow; terumah: designating terumah or tithes), `object`, the thing (owned: exists and is his; not_owned: exists but is not yet his; not_in_world: not yet in the world), `recipient`, recipient (in_world: exists; not_in_world: not yet in the world; none: no one receives), `likelihood`, whether it will come (bound_to_come: bound to come (עבידי דאתו); contingent: may never come (מי יימר)).
 Rows the text only raises (certainty: possible), left out of every reading: `p_beroka_unborn`, `p_rami_vow_self`.
 
 ## 1. Readings no completion fits

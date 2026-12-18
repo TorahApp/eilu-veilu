@@ -20,22 +20,12 @@ import sys
 from pathlib import Path
 
 import stance_logic as sl
-from mapdata import REPO, display_path, load_principle, principle_dirs
+from mapdata import LEAN, LEAN_PACKAGE as PACKAGE, REPO, display_path, lean_module as module, lean_path, load_principle, principle_dirs
 
-LEAN = REPO / "lean"
-PACKAGE = "EiluVeilu"
 CMD = "python3 tools/export_lean.py"
 CHECK = "fits_of_check (by decide +kernel)"
 FIT, SMALLEST, NO_FIT = "reading fits", "smallest: one feature fewer, no completion fits", "reading: no completion fits"
 LINK, END, DROP = "link ends parted or not", "whole reading of a link end", "dropped row put back"
-
-
-def module(principle_id):
-    return "".join(w.capitalize() for w in principle_id.split("_"))
-
-
-def lean_path(principle_id):
-    return LEAN / PACKAGE / f"{module(principle_id)}.lean"
 
 
 def ident(*parts):

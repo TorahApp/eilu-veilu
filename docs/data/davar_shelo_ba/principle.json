@@ -31,6 +31,41 @@
    "contingent"
   ]
  },
+ "feature_labels": {
+  "act": {
+   "label": "act",
+   "values": {
+    "kinyan": "acquisition",
+    "kiddushin": "betrothal",
+    "hekdesh": "consecration",
+    "neder": "vow",
+    "terumah": "designating terumah or tithes"
+   }
+  },
+  "object": {
+   "label": "the thing",
+   "values": {
+    "owned": "exists and is his",
+    "not_owned": "exists but is not yet his",
+    "not_in_world": "not yet in the world"
+   }
+  },
+  "recipient": {
+   "label": "recipient",
+   "values": {
+    "in_world": "exists",
+    "not_in_world": "not yet in the world",
+    "none": "no one receives"
+   }
+  },
+  "likelihood": {
+   "label": "whether it will come",
+   "values": {
+    "bound_to_come": "bound to come (עבידי דאתו)",
+    "contingent": "may never come (מי יימר)"
+   }
+  }
+ },
  "search_terms": [
   "דבר שלא בא לעולם",
   "לא באו? לעולם",

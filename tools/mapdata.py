@@ -15,6 +15,17 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "docs" / "data"
 REPO = DATA.parent.parent
+LEAN = REPO / "lean"
+LEAN_PACKAGE = "EiluVeilu"
+
+
+def lean_module(principle_id):
+    """The Lean module name for a principle: ein_adam -> EinAdam."""
+    return "".join(w.capitalize() for w in principle_id.split("_"))
+
+
+def lean_path(principle_id):
+    return LEAN / LEAN_PACKAGE / f"{lean_module(principle_id)}.lean"
 AUTHORITIES = DATA / "authorities.json"
 AUTHORITY_INDEX = DATA / "authority_index.json"
 CODE_INDEX = DATA / "code_index.json"
@@ -22,7 +33,7 @@ CODE_INDEX_MD = DATA / "code_index.md"
 PRINCIPLES = DATA / "principles.json"
 EXPECTED = "expected.json"
 PRINCIPLE_FIELDS = ("id", "he", "en", "stances")
-OPTIONAL_PRINCIPLE_FIELDS = ("feature_schema", "search_terms")
+OPTIONAL_PRINCIPLE_FIELDS = ("feature_schema", "feature_labels", "search_terms")
 LISTS = ("open_questions", "excluded_hits", "external_propositions")
 CODES = {"rambam", "shulchan_arukh"}  # SCHEMA.md, "Codes": the only authorities a rules_like link starts from
 INFERRED = "llm_inferred"  # the evidence tier for our own reading

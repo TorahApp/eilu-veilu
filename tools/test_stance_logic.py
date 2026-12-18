@@ -3,6 +3,7 @@
 Run from repo root: python3 -m unittest discover -s tools -p 'test_stance_logic.py'
 """
 import io
+import json
 import shutil
 import tempfile
 import unittest
@@ -135,6 +136,16 @@ class Frames(unittest.TestCase):
         self.assertEqual(sl.frame_title(ctx, frame(result, "x/r [one]")), "x, as r reads it, with the rows of one, "
                                                                            "paired by the checker")
         self.assertEqual(sl.frame_title(ctx, frame(result, "x/plain [one]")), "x, plain reading, within: one")
+        frames = sl.to_json(result)["frames"]
+        self.assertEqual((frames["x/r [one]"]["paired"], frames["x/plain [one]"]["paired"]), (True, False))
+
+    def test_paired_follows_the_readers_own_live_rows(self):
+        own = logic_map([pos("a", "x", "c1", "yesh", according_to="r", branch="one"), pos("b", "x", "c2", "ein", branch="one")])
+        self.assertFalse(sl.to_json(sl.analyse(own))["frames"]["x/r [one]"]["paired"])
+        dropped = logic_map([pos("r0", "x", "c5", "yesh", according_to="r"),
+                             pos("rej", "x", "c1", "yesh", according_to="r", branch="one", status="rejected"),
+                             pos("b", "x", "c2", "ein", branch="one")])
+        self.assertTrue(sl.to_json(sl.analyse(dropped))["frames"]["x/r [one]"]["paired"])
 
     def test_unlinked_rivals_in_one_case_have_no_completion(self):
         m = logic_map([pos("a1", "x", "c1", "yesh"), pos("a2", "x", "c1", "ein")])
@@ -236,6 +247,16 @@ class JointFit(unittest.TestCase):
         self.assertIsNone(sl.search(f["pairs"], ["law_level"], f["space"], "t"))
         self.assertEqual(result["contradicts"]["l_a_contradicts_a2"]["separation"], "conditions_conflict")
         self.assertIn("the conditions of `a`, `a2` leave `c1` no value of law_level", sl.md(m, result))
+
+    def test_same_stance_rows_with_disjoint_conditions_are_not_calm(self):
+        m = logic_map([pos("a", "x", "c1", "yesh", **when(law_level=["torah"])),
+                       pos("a2", "x", "c1", "yesh", **when(law_level=["rabbinic"]))], features={"c1": {}})
+        result = sl.analyse(m)
+        f = frame(result, "x/plain")
+        self.assertEqual((f["pairs"], f["verdict"]), ([], "conditions_conflict"))
+        frames = sl.md(m, result).split("## 3.")[1].split("## 4.")[0]
+        self.assertIn("1 reading with rows whose stances clash", frames)
+        self.assertIn("The conditions of `a`, `a2` leave `c1` no value of law_level.", frames)
 
     def test_a_condition_bounds_an_unknown_only_where_its_other_features_hold(self):
         clause = when(law_level=["rabbinic"], stipulation=["none"])
@@ -366,9 +387,9 @@ class Links(unittest.TestCase):
                       features=self.FEATURES)
         page = sl.md(m, sl.analyse(m))
         self.assertIn("the recorded values do not part the ends. The smallest fill found that would: "
-                      "`c3.law_level` = rabbinic (this value is not recorded; other unrecorded values may also part "
-                      "them).", page)
-        self.assertIn("One end is not_this_principle: there is no stance there to compare.", page)
+                      "`c3.law_level` = rabbinic (not recorded; other unrecorded values may also part them).", page)
+        self.assertIn("One end rests on something other than this principle, so there is no stance there to compare.",
+                      page)
         self.assertNotIn("only if", page)
 
     def test_possible_end_is_flagged(self):
@@ -398,10 +419,45 @@ class Outputs(unittest.TestCase):
                 sl.write_outputs(d, load_principle(d))
             self.assertEqual(sl.stale_outputs(d), [])
 
+    def test_every_value_in_logic_json_has_a_phrase(self):
+        """The viewer words logic.json from its own `phrases`; a kind or verdict without one would show a hole."""
+        for d in sorted(p.parent for p in DATA.glob("*/principle.json")):
+            j = json.loads((d / sl.LOGIC_JSON).read_text())
+            ph = j["phrases"]
+            used = {("verdict", f["verdict"]) for f in j["frames"].values()}
+            used |= {("drop", x["kind"]) for x in j["drops"]} | {("on", x["on"]) for x in j["drops"]}
+            for a in j["contradicts"].values():
+                used |= {("link_kind", a["kind"])} | ({("separation", a["separation"])} if "separation" in a else set())
+                used |= {("by", a["by"])} if "by" in a else set()
+                used |= {("end_fit", s) for s in a.get("frames", {}).values()}
+                back = a.get("reinstated")
+                used |= {("drop", back["kind"]), ("on", back["on"])} if back else set()
+            with self.subTest(principle=d.name):
+                self.assertEqual(sorted(k for k in used if k[1] not in ph[k[0]]), [])
+                self.assertTrue((sl.REPO / j["lean"]).is_file(), j["lean"])
+
     def test_committed_outputs_are_fresh(self):
         for d in sorted(p.parent for p in DATA.glob("*/principle.json")):
             with self.subTest(principle=d.name):
                 self.assertEqual(sl.stale_outputs(d), [])
+
+
+class NoSchema(unittest.TestCase):
+    """kinyan_peirot has no feature_schema: clashing readings are untested, so nothing claims a feature fit, a core
+    or a separation. A reading that holds one stance throughout needs no schema and still says so."""
+
+    def test_kinyan_peirot_makes_no_feature_claims(self):
+        m = load_principle(DATA / "kinyan_peirot")
+        self.assertEqual(m["principle"].get("feature_schema", {}), {})
+        result = sl.analyse(m)
+        self.assertEqual({f["verdict"] for f in result["frames"] if f["pairs"]}, {"untested"})
+        self.assertEqual({f["verdict"] for f in result["frames"] if not f["pairs"]}, {"one_stance"})
+        self.assertEqual([f["key"] for f in result["frames"] if f["core"] or (f["pairs"] and f["minimal"])], [])
+        self.assertEqual(result["drops"], [])
+        self.assertEqual([k for k, a in result["contradicts"].items() if "separation" in a or "reinstated" in a], [])
+        page = sl.md(m, result)
+        for claim in ("No feature set fits", "no completion fits.", "no feature in the schema parts", "fits with the other"):
+            self.assertNotIn(claim, page)
 
 
 class Headlines(unittest.TestCase):

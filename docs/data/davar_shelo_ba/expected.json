@@ -223,102 +223,165 @@
    "terumah_attached_bed.likelihood"
   ],
   "frames": {
-   "r_meir/plain": [
-    "{recipient}: 0 fills",
-    "{object}: 2 fills",
-    "{likelihood}: 4 fills"
-   ],
-   "r_meir/abaye": [
-    "{recipient}: 0 fills",
-    "{object}: 3 fills",
-    "{likelihood}: 5 fills"
-   ],
-   "r_meir/rami_bar_chama": [
-    "{act, object}: 1 fills",
-    "{act, likelihood}: 3 fills",
-    "{object, likelihood}: 3 fills"
-   ],
-   "r_meir/rav": [
-    "{recipient}: 0 fills",
-    "{object}: 3 fills",
-    "{likelihood}: 5 fills"
-   ],
-   "r_meir/rav_ashi": [
-    "{recipient}: 0 fills",
-    "{object}: 2 fills",
-    "{likelihood}: 4 fills"
-   ],
-   "r_meir/rav_chisda": [
-    "{recipient}: 0 fills",
-    "{object}: 3 fills",
-    "{likelihood}: 5 fills"
-   ],
-   "r_meir/rav_nachman_b_yitzchak": [
-    "{recipient}: 0 fills",
-    "{object}: 2 fills",
-    "{likelihood}: 4 fills"
-   ],
-   "r_meir/rav_papa": [
-    "{recipient}: 0 fills",
-    "{object}: 2 fills",
-    "{likelihood}: 4 fills"
-   ],
-   "r_meir/reish_lakish": [
-    "{recipient}: 0 fills",
-    "{object}: 2 fills",
-    "{likelihood}: 3 fills"
-   ],
-   "rambam/plain": [
-    "{object, likelihood}: 4 fills"
-   ],
-   "rambam/beit_yosef": [
-    "{object, likelihood}: 4 fills"
-   ],
-   "rambam/gra": [
-    "{object, likelihood}: 3 fills"
-   ],
-   "rambam/kesef_mishneh": [
-    "{object, likelihood}: 6 fills"
-   ],
-   "rambam/maggid_mishneh": [
-    "{object, likelihood}: 4 fills"
-   ],
-   "rav_huna/rav_nachman_b_yitzchak": [
-    "{object}: 0 fills",
-    "{recipient}: 0 fills",
-    "{likelihood}: 1 fills"
-   ],
-   "rema/plain": [
-    "{act}: 0 fills",
-    "{object}: 1 fills",
-    "{likelihood}: 2 fills"
-   ],
-   "rema/turei_zahav": [
-    "{act}: 0 fills (degenerate)",
-    "{object}: 2 fills",
-    "{likelihood}: 3 fills"
-   ],
-   "shmuel/plain": [
-    "{act}: 0 fills",
-    "{object}: 0 fills",
-    "{recipient}: 0 fills",
-    "{likelihood}: 2 fills"
-   ],
-   "shulchan_arukh/plain": [
-    "{act}: 0 fills",
-    "{recipient, likelihood}: 2 fills",
-    "{object, likelihood}: 6 fills"
-   ],
-   "shulchan_arukh/beit_yosef": [
-    "{act}: 0 fills",
-    "{recipient, likelihood}: 2 fills",
-    "{object, likelihood}: 7 fills"
-   ],
-   "shulchan_arukh/rema": [
-    "{act}: 0 fills",
-    "{recipient, likelihood}: 2 fills",
-    "{object, likelihood}: 5 fills"
-   ]
+   "r_meir/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{recipient}: 0 fills",
+     "{object}: 2 fills",
+     "{likelihood}: 4 fills"
+    ]
+   },
+   "r_meir/abaye": {
+    "verdict": "fits",
+    "sets": [
+     "{recipient}: 0 fills",
+     "{object}: 3 fills",
+     "{likelihood}: 5 fills"
+    ]
+   },
+   "r_meir/rami_bar_chama": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{act, object}: 1 fills",
+     "{act, likelihood}: 3 fills",
+     "{object, likelihood}: 3 fills"
+    ]
+   },
+   "r_meir/rav": {
+    "verdict": "fits",
+    "sets": [
+     "{recipient}: 0 fills",
+     "{object}: 3 fills",
+     "{likelihood}: 5 fills"
+    ]
+   },
+   "r_meir/rav_ashi": {
+    "verdict": "fits",
+    "sets": [
+     "{recipient}: 0 fills",
+     "{object}: 2 fills",
+     "{likelihood}: 4 fills"
+    ]
+   },
+   "r_meir/rav_chisda": {
+    "verdict": "fits",
+    "sets": [
+     "{recipient}: 0 fills",
+     "{object}: 3 fills",
+     "{likelihood}: 5 fills"
+    ]
+   },
+   "r_meir/rav_nachman_b_yitzchak": {
+    "verdict": "fits",
+    "sets": [
+     "{recipient}: 0 fills",
+     "{object}: 2 fills",
+     "{likelihood}: 4 fills"
+    ]
+   },
+   "r_meir/rav_papa": {
+    "verdict": "fits",
+    "sets": [
+     "{recipient}: 0 fills",
+     "{object}: 2 fills",
+     "{likelihood}: 4 fills"
+    ]
+   },
+   "r_meir/reish_lakish": {
+    "verdict": "fits",
+    "sets": [
+     "{recipient}: 0 fills",
+     "{object}: 2 fills",
+     "{likelihood}: 3 fills"
+    ]
+   },
+   "rambam/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{object, likelihood}: 4 fills"
+    ]
+   },
+   "rambam/beit_yosef": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{object, likelihood}: 4 fills"
+    ]
+   },
+   "rambam/gra": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{object, likelihood}: 3 fills"
+    ]
+   },
+   "rambam/kesef_mishneh": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{object, likelihood}: 6 fills"
+    ]
+   },
+   "rambam/maggid_mishneh": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{object, likelihood}: 4 fills"
+    ]
+   },
+   "rav_huna/rav_nachman_b_yitzchak": {
+    "verdict": "fits",
+    "sets": [
+     "{object}: 0 fills",
+     "{recipient}: 0 fills",
+     "{likelihood}: 1 fills"
+    ]
+   },
+   "rema/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{act}: 0 fills",
+     "{object}: 1 fills",
+     "{likelihood}: 2 fills"
+    ]
+   },
+   "rema/turei_zahav": {
+    "verdict": "fits",
+    "sets": [
+     "{act}: 0 fills (degenerate)",
+     "{object}: 2 fills",
+     "{likelihood}: 3 fills"
+    ]
+   },
+   "shmuel/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{act}: 0 fills",
+     "{object}: 0 fills",
+     "{recipient}: 0 fills",
+     "{likelihood}: 2 fills"
+    ]
+   },
+   "shulchan_arukh/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{act}: 0 fills",
+     "{recipient, likelihood}: 2 fills",
+     "{object, likelihood}: 6 fills"
+    ]
+   },
+   "shulchan_arukh/beit_yosef": {
+    "verdict": "fits",
+    "sets": [
+     "{act}: 0 fills",
+     "{recipient, likelihood}: 2 fills",
+     "{object, likelihood}: 7 fills"
+    ]
+   },
+   "shulchan_arukh/rema": {
+    "verdict": "fits",
+    "sets": [
+     "{act}: 0 fills",
+     "{recipient, likelihood}: 2 fills",
+     "{object, likelihood}: 5 fills"
+    ]
+   }
   }
  }
 }

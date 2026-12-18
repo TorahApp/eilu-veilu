@@ -48,7 +48,9 @@ the quote, whose reading it is, the evidence tier and the links to other
 positions. The Tensions tab lists the open questions, self-contradictions and
 disputes. The Codes tab (`#codes`) lists every Shulchan Arukh and Mishneh Torah
 location cited across all principles, with links to the matching row or case and
-to Shulchan Aruch Lab for each Shulchan Arukh seif. To try it locally:
+to Shulchan Aruch Lab for each Shulchan Arukh seif. The Logic tab shows
+`logic.json` (see below): the case values to look up, each reading's fit, and
+how the case features part each `contradicts` link. To try it locally:
 `python3 -m http.server -d docs`.
 
 ## Finding contradictions

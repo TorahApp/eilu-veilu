@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from check_map import (basis_checks, check_authority_index, check_feature_schema, check_link, check_quotes,
+from check_map import (basis_checks, check_authority_index, check_feature_labels, check_feature_schema, check_link, check_quotes,
                        check_resolution, check_search_terms, check_starts, check_symmetric, condition_errors,
                        feature_errors, optional_text_errors, quote_errors, sage_names, title_errors,
                        viewer_start_errors, parse_start, table_selectors)
@@ -34,6 +34,18 @@ class FeatureSchema(unittest.TestCase):
 
     def test_unhashable_values_are_errors(self):
         self.assertEqual(len(check_feature_schema({"a": [["x"]], "b": [{"v": "x"}]})), 2)
+
+    def test_feature_labels(self):
+        schema = {"level": ["torah", "rabbinic"], "kind": ["a"]}
+        good = {"level": {"label": "level of law", "values": {"torah": "Torah law", "rabbinic": "rabbinic law"}},
+                "kind": {"label": "kind", "values": {"a": "a"}}}
+        self.assertEqual(check_feature_labels(good, schema), [])
+        missing_value = good | {"kind": {"label": "kind", "values": {}}}
+        extra = good | {"other": {"label": "x", "values": {}}}
+        self.assertEqual(len(check_feature_labels(missing_value, schema)), 1)
+        self.assertEqual(len(check_feature_labels(extra, schema)), 1)
+        self.assertEqual(len(check_feature_labels({"level": good["level"]}, schema)), 1)
+        self.assertEqual(len(check_feature_labels([], schema)), 1)
 
     def test_case_features(self):
         self.assertEqual(feature_errors("c", {"level": "torah"}, SCHEMA), [])

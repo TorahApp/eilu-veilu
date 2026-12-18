@@ -9,7 +9,7 @@ Every theorem restates a claim of `tools/stance_logic.py` (logic.json) and prove
 through the soundness theorems in `EiluVeilu.Core`. They certify the computation over the data as
 encoded here, not the readings, the stances or the case values.
 
-Claims: reading fits 22, reading: no completion fits 1, link ends parted or not 1, dropped row put back 4.
+Claims: reading fits 22.
 -/
 
 namespace EiluVeilu.KinyanPeirot
@@ -44,9 +44,6 @@ def a_p_rl_produce : Atom := ⟨1, 0, .ein, []⟩
 /-- `p_rambam_produce` (field_sold_for_produce, ein) -/
 def a_p_rambam_produce : Atom := ⟨2, 0, .ein, []⟩
 
-/-- `p_wife_baraita_yochanan_v1` (wife_bikkurim, yesh) -/
-def a_p_wife_baraita_yochanan_v1 : Atom := ⟨3, 1, .yesh, []⟩
-
 /-- `p_wife_baraita_yochanan_v2` (wife_bikkurim, yesh) -/
 def a_p_wife_baraita_yochanan_v2 : Atom := ⟨6, 1, .yesh, []⟩
 
@@ -67,12 +64,6 @@ def a_p_yochanan_brothers_yosef : Atom := ⟨12, 3, .yesh, []⟩
 
 /-- `p_meir_father_field` (field_bought_from_father, yesh) -/
 def a_p_meir_father_field : Atom := ⟨13, 4, .yesh, []⟩
-
-/-- `p_yehuda_father_field_stam` (field_bought_from_father, ein) -/
-def a_p_yehuda_father_field_stam : Atom := ⟨14, 4, .ein, []⟩
-
-/-- `p_shimon_father_field_stam` (field_bought_from_father, ein) -/
-def a_p_shimon_father_field_stam : Atom := ⟨15, 4, .ein, []⟩
 
 /-- `p_yehuda_father_field_rnby` (field_bought_from_father, yesh) -/
 def a_p_yehuda_father_field_rnby : Atom := ⟨16, 4, .yesh, []⟩
@@ -100,9 +91,6 @@ def a_p_yirmeya_melog_son : Atom := ⟨24, 6, .ein, []⟩
 
 /-- `p_rav_yehuda_melog_son` (melog_written_to_son, ein) -/
 def a_p_rav_yehuda_melog_son : Atom := ⟨25, 6, .ein, []⟩
-
-/-- `p_shmuel_melog_son_yosef` (melog_written_to_son, yesh) -/
-def a_p_shmuel_melog_son_yosef : Atom := ⟨27, 6, .yesh, []⟩
 
 /-- `p_rebbi_achrecha` (achrecha_gift, ein) -/
 def a_p_rebbi_achrecha : Atom := ⟨28, 7, .ein, []⟩
@@ -240,62 +228,6 @@ def F_reish_lakish_rav_chisda : List Atom :=
 def F_shulchan_arukh_plain : List Atom :=
   [a_p_sa_son_sells, a_p_sa_borrowed]
 
-/-- `l_tos_yehuda_father_vs_slave`: the atoms of `p_yehuda_father_field_rnby`. -/
-def L_l_tos_yehuda_father_vs_slave_from : List Atom :=
-  [a_p_yehuda_father_field_rnby]
-
-/-- `l_tos_yehuda_father_vs_slave`: the atoms of `p_yehuda_slave`. -/
-def L_l_tos_yehuda_father_vs_slave_to : List Atom :=
-  [a_p_yehuda_slave]
-
-/-- `r_shimon/plain` with `p_shimon_father_field_stam` put back. -/
-def D_p_shimon_father_field_stam : List Atom :=
-  [a_p_shimon_father_field_stam]
-
-/-- The atoms of `p_shimon_father_field_stam`. -/
-def D_p_shimon_father_field_stam_row : List Atom :=
-  [a_p_shimon_father_field_stam]
-
-/-- The other atoms of `r_shimon/plain`. -/
-def D_p_shimon_father_field_stam_rest : List Atom :=
-  []
-
-/-- `shmuel/rav_yosef` with `p_shmuel_melog_son_yosef` put back. -/
-def D_p_shmuel_melog_son_yosef : List Atom :=
-  [a_p_shmuel_melog_son_yosef]
-
-/-- The atoms of `p_shmuel_melog_son_yosef`. -/
-def D_p_shmuel_melog_son_yosef_row : List Atom :=
-  [a_p_shmuel_melog_son_yosef]
-
-/-- The other atoms of `shmuel/rav_yosef`. -/
-def D_p_shmuel_melog_son_yosef_rest : List Atom :=
-  []
-
-/-- `baraita_ulveitecha/r_yochanan [First version (Gittin 47b:9-10)]` with `p_wife_baraita_yochanan_v1` put back. -/
-def D_p_wife_baraita_yochanan_v1 : List Atom :=
-  [a_p_wife_baraita_yochanan_v1]
-
-/-- The atoms of `p_wife_baraita_yochanan_v1`. -/
-def D_p_wife_baraita_yochanan_v1_row : List Atom :=
-  [a_p_wife_baraita_yochanan_v1]
-
-/-- The other atoms of `baraita_ulveitecha/r_yochanan [First version (Gittin 47b:9-10)]`. -/
-def D_p_wife_baraita_yochanan_v1_rest : List Atom :=
-  []
-
-/-- `r_yehuda/plain` with `p_yehuda_father_field_stam` put back. -/
-def D_p_yehuda_father_field_stam : List Atom :=
-  [a_p_yehuda_father_field_stam, a_p_yehuda_slave]
-
-/-- The atoms of `p_yehuda_father_field_stam`. -/
-def D_p_yehuda_father_field_stam_row : List Atom :=
-  [a_p_yehuda_father_field_stam]
-
-/-- The other atoms of `r_yehuda/plain`. -/
-def D_p_yehuda_father_field_stam_rest : List Atom :=
-  [a_p_yehuda_slave]
-
 /-! ## Claims -/
 
 /-- `baraita_melog_neither/plain` fits on {} as recorded. -/
@@ -332,11 +264,6 @@ theorem F_r_shimon_rav_nachman_b_yitzchak_fits_none :
 theorem F_r_yehuda_plain_fits_none :
     FitsAsRecorded ctx F_r_yehuda_plain [] :=
   fitsAsRecorded_of_check (by decide +kernel)
-
-/-- `r_yehuda/rav_nachman_b_yitzchak`: no completion fits on {}. Core: `p_yehuda_father_field_rnby` (yesh) against `p_yehuda_slave` (ein). -/
-theorem F_r_yehuda_rav_nachman_b_yitzchak_no_fit :
-    NoCompletionFits ctx F_r_yehuda_rav_nachman_b_yitzchak [] :=
-  noFit_of_core (core := [(a_p_yehuda_father_field_rnby, a_p_yehuda_slave)]) (by decide +kernel)
 
 /-- `r_yirmeya_bar_abba/plain` fits on {} as recorded. -/
 theorem F_r_yirmeya_bar_abba_plain_fits_none :
@@ -412,30 +339,5 @@ theorem F_reish_lakish_rav_chisda_fits_none :
 theorem F_shulchan_arukh_plain_fits_none :
     FitsAsRecorded ctx F_shulchan_arukh_plain [] :=
   fitsAsRecorded_of_check (by decide +kernel)
-
-/-- `l_tos_yehuda_father_vs_slave`: no completion fits on {}. Core: `p_yehuda_father_field_rnby` (yesh) against `p_yehuda_slave` (ein). -/
-theorem L_l_tos_yehuda_father_vs_slave_no_fit :
-    NoCompletionFits ctx (L_l_tos_yehuda_father_vs_slave_from ++ L_l_tos_yehuda_father_vs_slave_to) [] :=
-  noFit_of_core (core := [(a_p_yehuda_father_field_rnby, a_p_yehuda_slave)]) (by decide +kernel)
-
-/-- `p_shimon_father_field_stam` put back into `r_shimon/plain`: {} part it from every row it clashes with. -/
-theorem D_p_shimon_father_field_stam_parted_as_recorded :
-    PartsAsRecorded ctx D_p_shimon_father_field_stam [] D_p_shimon_father_field_stam_row D_p_shimon_father_field_stam_rest :=
-  partsAsRecorded_of_check (by decide +kernel)
-
-/-- `p_shmuel_melog_son_yosef` put back into `shmuel/rav_yosef`: {} part it from every row it clashes with. -/
-theorem D_p_shmuel_melog_son_yosef_parted_as_recorded :
-    PartsAsRecorded ctx D_p_shmuel_melog_son_yosef [] D_p_shmuel_melog_son_yosef_row D_p_shmuel_melog_son_yosef_rest :=
-  partsAsRecorded_of_check (by decide +kernel)
-
-/-- `p_wife_baraita_yochanan_v1` put back into `baraita_ulveitecha/r_yochanan [First version (Gittin 47b:9-10)]`: {} part it from every row it clashes with. -/
-theorem D_p_wife_baraita_yochanan_v1_parted_as_recorded :
-    PartsAsRecorded ctx D_p_wife_baraita_yochanan_v1 [] D_p_wife_baraita_yochanan_v1_row D_p_wife_baraita_yochanan_v1_rest :=
-  partsAsRecorded_of_check (by decide +kernel)
-
-/-- `p_yehuda_father_field_stam` put back into `r_yehuda/plain`: {} part it from every row it clashes with. -/
-theorem D_p_yehuda_father_field_stam_parted_as_recorded :
-    PartsAsRecorded ctx D_p_yehuda_father_field_stam [] D_p_yehuda_father_field_stam_row D_p_yehuda_father_field_stam_rest :=
-  partsAsRecorded_of_check (by decide +kernel)
 
 end EiluVeilu.KinyanPeirot

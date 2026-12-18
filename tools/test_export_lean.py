@@ -3,13 +3,23 @@
 Run from repo root: python3 -m unittest discover -s tools -p 'test_export_lean.py'
 The tests never need Lean; `lake build` in lean/ checks the proofs.
 """
+import contextlib
 import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
 
 import export_lean as el
+import mapdata
 from mapdata import DATA, principle_dirs
+
+
+def lean_root(tmp):
+    """Point the Lean output root (shared by mapdata and export_lean) at tmp."""
+    stack = contextlib.ExitStack()
+    for owner in (mapdata, el):
+        stack.enter_context(mock.patch.object(owner, "LEAN", Path(tmp)))
+    return stack
 
 
 class Fresh(unittest.TestCase):
@@ -20,14 +30,14 @@ class Fresh(unittest.TestCase):
                 self.assertEqual(path.read_text(), text, f"{path} stale: run {el.CMD}")
 
     def test_stale_lean(self):
-        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(el, "LEAN", Path(tmp)):
+        with tempfile.TemporaryDirectory() as tmp, lean_root(tmp):
             (Path(tmp) / el.PACKAGE).mkdir()
             self.assertEqual(len(el.stale_lean(DATA / "gorem_lemamon")), 1)
             el.lean_path("gorem_lemamon").write_text(el.export(DATA / "gorem_lemamon")[1])
             self.assertEqual(el.stale_lean(DATA / "gorem_lemamon"), [])
 
     def test_orphans(self):
-        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(el, "LEAN", Path(tmp)):
+        with tempfile.TemporaryDirectory() as tmp, lean_root(tmp):
             (Path(tmp) / el.PACKAGE).mkdir()
             for name in ("Core.lean", "Bereira.lean", "Gone.lean"):
                 (Path(tmp) / el.PACKAGE / name).write_text("")

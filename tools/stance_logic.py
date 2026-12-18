@@ -44,7 +44,7 @@ import sys
 from itertools import combinations, product
 from pathlib import Path
 
-from mapdata import (BASE_READERS, DROPPED, branch_clash, clauses, condition_text, display_path, format_json,
+from mapdata import (BASE_READERS, DROPPED, REPO, lean_path, branch_clash, clauses, condition_text, display_path, format_json,
                      gemara_doubt, live, load_principle, principle_dirs, stances_clash)
 from render_md import plural, reader, row_label
 
@@ -252,6 +252,15 @@ def alternatives(m, rows):
     return [sorted(g) for g in groups]
 
 
+def commits(ctx, f):
+    """The frame's reader has a row of his own on its branch (not just the checker's pairing)."""
+    return f["reader"] == PLAIN or any(reader_of(r) == f["reader"] and r.get("branch") == f["branch"]
+                                       and usable(r, ctx["possible"]) for r in ctx["by_authority"][f["authority"]])
+
+
+READING_KEYS = ("authority", "reader", "branch", "kept", "paired")
+
+
 def frame_key(authority, reader, branch, kept=()):
     return f"{authority}/{reader}" + (f" [{branch}]" if branch else "") + "".join(f" #{k}" for k in kept)
 
@@ -267,7 +276,8 @@ def make_frame(ctx, authority, reader, branch, rows, kept=()):
     named = [g for g in schema if any(g in c for r in rows for c in clauses(r).values())]
     return {"key": frame_key(authority, reader, branch, kept), "authority": authority, "reader": reader,
             "branch": branch, "kept": list(kept), "rows": [r["id"] for r in rows], "atoms": atoms,
-            "unplaced": unplaced, "declared": named, "space": space(atoms, schema)}
+            "unplaced": unplaced, "declared": named, "space": space(atoms, schema),
+            "paired": not commits(ctx, {"authority": authority, "reader": reader, "branch": branch})}
 
 
 def variants(ctx, authority, reader, branch, rows):
@@ -337,14 +347,28 @@ def minimal_sets(ctx, frame, pairs):
     return sorted(found, key=lambda f: (not set(f["S"]) <= named or not named, len(f["fill"]), len(f["S"])))
 
 
+def verdict(f):
+    """One word for a fitted frame: the claim the viewer and logic.md lead with."""
+    if f["space"]["empty"]:
+        return "conditions_conflict"
+    if not f["pairs"]:
+        return "one_stance"
+    if f["core"]:
+        return "no_fit"
+    return "fits_if_filled" if f["minimal"][0]["fill"] else "fits"
+
+
 def fit_frame(ctx, frame):
     pairs, sp = clash_pairs(frame["atoms"]), frame["space"]
+    if not ctx["schema"] and pairs:
+        return frame | {"pairs": pairs, "minimal": [], "core": [], "declared_fill": None, "verdict": "untested"}
     if sp["empty"]:
-        return frame | {"pairs": pairs, "minimal": [], "core": [], "declared_fill": None}
+        return frame | {"pairs": pairs, "minimal": [], "core": [], "declared_fill": None, "verdict": verdict(frame | {"pairs": pairs})}
     sets = minimal_sets(ctx, frame, pairs) if pairs else [{"S": [], "fill": {}, "degenerate": False}]
     stuck = core(pairs, list(ctx["schema"]), sp, frame["key"]) if pairs and not sets else []
     declared = search(pairs, frame["declared"], sp, frame["key"]) if pairs else {}
-    return frame | {"pairs": pairs, "minimal": sets, "core": stuck, "declared_fill": declared}
+    fitted = frame | {"pairs": pairs, "minimal": sets, "core": stuck, "declared_fill": declared}
+    return fitted | {"verdict": verdict(fitted)}
 
 
 # --- dropped rows, reinstated ---------------------------------------------
@@ -360,7 +384,7 @@ def reinstated(ctx, d):
         S, sp = frame["declared"] or list(ctx["schema"]), frame["space"]
         fill = search(pairs, S, sp, frame["key"])
         kind = "conflicts" if fill is None else "conflicts_unless_filled" if fill else "no_conflict"
-        out.append({"row": d["id"], "frame": frame["key"], "kind": kind, "S": S,
+        out.append({"row": d["id"], "frame": frame["key"], "reading": {k: frame[k] for k in READING_KEYS}, "kind": kind, "S": S,
                     "on": "named" if frame["declared"] else "schema", "fill": fill or {},
                     "core": core(pairs, S, sp, frame["key"]) if fill is None else []})
     return min(out, key=lambda r: ["conflicts", "conflicts_unless_filled", "no_conflict"].index(r["kind"]))
@@ -424,6 +448,8 @@ def separation(ctx, link, ends, pairs, sp):
     """How the case features part the two ends: one feature that parts every clash (named in their readings or not),
     several together, a fill that would, or nothing in the schema."""
     schema = ctx["schema"]
+    if not schema:
+        return {}
     if sp["empty"]:
         return {"separation": "conditions_conflict"}
     parting = [g for g in schema if all(sep_g(*p, g, sp, {}) == YES for p in pairs)]
@@ -466,11 +492,11 @@ def audit_link(ctx, link):
     found = separation(ctx, link, ends, pairs, sp) if pairs else {"separation": "no_clash"}
     dropped = next((e for e in ends if not live(e)), None)
     if dropped:
-        back = reinstated(ctx, dropped)
+        back = reinstated(ctx, dropped) if ctx["schema"] else None
         swap = any(l["type"] == "reverses_attribution" and dropped["id"] in (l["from"], l["to"])
                    for l in ctx["m"]["links"])
         return {"kind": "dropped_end", "row": dropped["id"]} | ({"via": "swap"} if swap else {}) | found | flags | \
-            {"reinstated": drop_entry(back)}
+            ({"reinstated": drop_entry(back)} if back else {})
     if link["resolution"]["outcome"] in UNRESOLVED:
         return {"kind": "unresolved"} | found | flags
     shadow = next((s for s in (shadowing(ctx, link, e) for e in ends) if s), None)
@@ -512,7 +538,8 @@ def analyse(m, possible=False):
               "frames": [f for f in frames_ if f["atoms"]],
               "contradicts": {l["id"]: audit_link(ctx, l) for l in sorted(m["links"], key=lambda l: l["id"])
                               if l["type"] == "contradicts"},
-              "drops": sorted(drops(ctx), key=lambda d: d["row"]),
+              "drops": sorted(drops(ctx), key=lambda d: d["row"]) if ctx["schema"] else [],
+              "feature_labels": m["principle"].get("feature_labels", {}),
               "left_out": [p["id"] for p in m["positions"] if not counted(p, possible)]}
     return result | {"fill_queue": fill_queue(result)}
 
@@ -546,23 +573,29 @@ def snapshot(m):
         "contradicts": {k: link_entry(a) for k, a in r["contradicts"].items()},
         "drops": {d["row"]: drop_entry(d) for d in r["drops"] if d["kind"] != "no_conflict"},
         "fill_queue_top": slots[:FILL_QUEUE_TOP],
-        "frames": {f["key"]: [set_text(s) for s in f["minimal"]] for f in r["frames"] if f["pairs"]},
+        "frames": {f["key"]: {"verdict": f["verdict"], "sets": [set_text(s) for s in f["minimal"]]}
+                   for f in r["frames"] if f["pairs"] or f["verdict"] != "one_stance"},
     }
+
+
+def empty_slots(f):
+    return [{"case": c, "feature": g, "rows": rows} for (c, g), rows in sorted(f["space"]["empty"].items())]
 
 
 def to_json(result):
     """The result without atoms' internals, for logic.json and --json."""
     def frame(f):
         return {"authority": f["authority"], "reader": f["reader"], "branch": f["branch"], "kept": f["kept"],
-                "declared": f["declared"], "rows": sorted({a["row"] for a in f["atoms"]}), "unplaced": f["unplaced"],
+                "paired": f["paired"], "verdict": f["verdict"], "declared": f["declared"], "rows": sorted({a["row"] for a in f["atoms"]}), "unplaced": f["unplaced"],
                 "clashing_pairs": [[a["row"], b["row"]] for a, b in f["pairs"]],
                 "minimal": [{"S": s["S"], "fill": fill_keys(s["fill"]), "degenerate": s["degenerate"]}
                             for s in f["minimal"]],
-                "core": [[a["row"], b["row"]] for a, b in f["core"]]}
-    drops_ = [{k: d[k] for k in ("row", "frame", "kind", "S", "on")} | {"fill": fill_keys(d["fill"]),
+                "core": [[a["row"], b["row"]] for a, b in f["core"]]} | ({"empty": empty_slots(f)} if f["space"]["empty"] else {})
+    drops_ = [{k: d[k] for k in ("row", "frame", "reading", "kind", "S", "on")} | {"fill": fill_keys(d["fill"]),
               "core": [[a["row"], b["row"]] for a, b in d["core"]]} for d in result["drops"]]
-    return {"principle": result["principle"], "schema": result["schema"], "possible": result["possible"],
-            "left_out": result["left_out"], "frames": {f["key"]: frame(f) for f in result["frames"]},
+    return {"principle": result["principle"], "schema": result["schema"], "feature_labels": result["feature_labels"],
+            "possible": result["possible"], "lean": lean_path(result["principle"]).relative_to(REPO).as_posix(),
+            "phrases": PHRASES, "left_out": result["left_out"], "frames": {f["key"]: frame(f) for f in result["frames"]},
             "contradicts": result["contradicts"], "drops": drops_, "fill_queue": result["fill_queue"]}
 
 
@@ -608,17 +641,11 @@ def refs_text(ctx, ids, extra=()):
     return "Sources: " + "; ".join(refs) + "."
 
 
-def commits(ctx, f):
-    """The frame's reader has a row of his own on its branch (not just the checker's pairing)."""
-    return f["reader"] == PLAIN or any(reader_of(r) == f["reader"] and r.get("branch") == f["branch"]
-                                       and usable(r, ctx["possible"]) for r in ctx["by_authority"][f["authority"]])
-
-
 def frame_title(ctx, f):
     who = ctx["names"].get(f["authority"], f["authority"])
     read = "plain reading" if f["reader"] == PLAIN else f"as {reader(f['reader'], ctx['names'])} reads it"
     if f["branch"]:
-        read += f", within: {f['branch']}" if commits(ctx, f) else \
+        read += f", within: {f['branch']}" if not f["paired"] else \
             f", with the rows of {f['branch']}, paired by the checker"
     return f"{who}, {read}" + "".join(f", taking the alternative `{k}`" for k in f["kept"])
 
@@ -641,34 +668,30 @@ def atom_text(a):
 
 
 def core_text(pairs):
-    return "; ".join(f"{atom_text(a)} against {atom_text(b)}" for a, b in pairs)
+    return "; ".join(PHRASES["core_pairs"].format(a=atom_text(a), b=atom_text(b)) for a, b in pairs)
 
 
 def inferred_note(ctx, ids):
     rows = inferred(ctx, ids)
-    return f" This rests on model-inferred rows ({', '.join(f'`{i}`' for i in rows)})." if rows else ""
+    return " " + PHRASES["inferred"].format(rows=", ".join(f"`{i}`" for i in rows)) if rows else ""
 
 
 def md_beyond(ctx, result):
     out = ["", "## 1. Readings no completion fits", ""]
     if not result["schema"]:
-        return out + ["This principle has no `feature_schema` yet, so the checker cannot look for a rule in its "
-                      "features. The clashing pairs are in `tensions.md`."]
+        return out + [PHRASES["no_schema"] + " The clashing pairs are in `tensions.md`."]
     hits = beyond_schema(result)
-    out += ["Under every choice of the unknown values, some of these rows clash with no feature in the schema between "
-            "them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates "
-            "them, or a row or a recorded value is wrong.", ""]
-    own = [f for f in hits if commits(ctx, f)]
-    paired = [f for f in hits if not commits(ctx, f)]
+    out += [PHRASES["beyond"], ""]
+    own = [f for f in hits if not f["paired"]]
+    paired = [f for f in hits if f["paired"]]
     out += [beyond_line(ctx, f) for f in own]
     if paired:
-        out += ["", "The readings below pair a reader with a branch on which he has no row of his own: the pairing is "
-                    "the checker's, not the reader's.", ""] + [beyond_line(ctx, f) for f in paired]
+        out += ["", PHRASES["paired_note"], ""] + [beyond_line(ctx, f) for f in paired]
     return out + ([] if hits else ["None."])
 
 
 def empty_text(f):
-    return "; ".join(f"the conditions of {', '.join(f'`{r}`' for r in rows)} leave `{c}` no value of {g}"
+    return "; ".join(PHRASES["empty"].format(rows=", ".join(f"`{r}`" for r in rows), case=f"`{c}`", feature=g)
                      for (c, g), rows in f["space"]["empty"].items())
 
 
@@ -679,53 +702,110 @@ def beyond_line(ctx, f):
             + "; ".join(row_text(ctx, i) for i in ids) + ". " + refs_text(ctx, ids))
 
 
-LINK_KINDS = {
-    "answered": "The map records an answer",
-    "dropped_end": "One end is dropped in the map",
-    "reader_shadow": "A reader's own row replaces one end",
-    "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
-    "not_a_stance_clash": "One end is not_this_principle: there is no stance there to compare",
-    "unchecked": "One end is a plain-text split, which the checker cannot place",
+# The one table of the checker's wording. logic.md is written from it, and logic.json carries it as `phrases` so the
+# viewer says the same thing. A template's {placeholders} are filled by the writer (markdown here, HTML there).
+PHRASES = {
+    "intro": "For each reading of an authority, can one rule over the case details account for all his stances? "
+             "Machine-generated questions to take to the text, not findings.",
+    "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara "
+              "says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+    "glossary": {
+        "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a "
+                   "named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader "
+                   "has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+        "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only "
+                "raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+        "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for "
+                   "every row in that case.",
+        "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may "
+                "work too.",
+        "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in "
+                "the set. Fits as recorded: no fill is needed.",
+        "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows "
+                "listed are a core, a set no fill can part together.",
+        "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather "
+                      "than grouping them.",
+    },
+    "verdict": {"fits": "fits as recorded", "fits_if_filled": "fits if filled", "no_fit": "no completion fits",
+                "conditions_conflict": "no completion fits", "one_stance": "one stance throughout",
+                "untested": "not tested: no feature schema yet"},
+    "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between "
+              "them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates "
+              "them, or a row or a recorded value is wrong.",
+    "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the "
+                   "checker's, not the reader's.",
+    "core_pairs": "{a} against {b}",
+    "split_sides": "the two sides of the split {row}",
+    "empty": "the conditions of {rows} leave {case} no value of {feature}",
+    "inferred": "This rests on model-inferred rows ({rows}).",
+    "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+    "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A "
+                   "feature that parts them is not proof that the recorded answer uses it.",
+    "link_kind": {
+        "answered": "The map records an answer",
+        "dropped_end": "One end is dropped in the map",
+        "reader_shadow": "A reader's own row replaces one end",
+        "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+        "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to "
+                              "compare",
+        "unchecked": "One end is a plain-text split, which the checker cannot place",
+    },
+    "swap": ", by a swap",
+    "by": {"values": "recorded case values", "conditions": "the rows' structured conditions",
+           "values_and_conditions": "recorded case values and the rows' structured conditions"},
+    "separation": {
+        "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer "
+                 "rests on it is for a reader to check.",
+        "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed "
+                   "distinction: the checker's question, not the Gemara's answer.",
+        "recorded": "{by} part every clash between the two ends, using {features} together.",
+        "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+        "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not "
+                     "recorded; other unrecorded values may also part them).",
+        "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction "
+                          "the schema lacks, or is not a distinction between the cases.",
+        "no_clash": "the two ends do not clash as stances.",
+    },
+    "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+    "together": " (tested together)",
+    "end_fit": {"fits": "fits as recorded", "fits_if_filled": "fits if unknown values are filled",
+                "no_fit": "does not fit", "no_frame": "has no reading to test"},
+    "reinstated": "Put back into its reading, {row} {drop} ({on})",
+    "possible": "This result rests on a row the text only raises (possible).",
+    "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of "
+                   "the rows it covers in its case, and checked under the features the reading names (the whole schema "
+                   "when it names none). This is a counterfactual test of the map, not a reconstruction of what the "
+                   "Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a "
+                   "proof elsewhere, a swap).",
+    "drop": {"conflicts": "conflicts with that reading whatever the unknown values",
+             "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+             "no_conflict": "fits with the other rows of that reading"},
+    "on": {"named": "tested on the features that reading names",
+           "schema": "the reading names no feature, so tested on the whole schema"},
+    "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading "
+                        "list: look the case up, and record the value only with a source in `features_note`. A value "
+                        "with no source stays out.",
+    "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added "
+                         "to the map only with a source.",
+    "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}.",
 }
-FRAME_FIT = {"fits": "fits as recorded", "fits_if_filled": "fits if unknown values are filled",
-             "no_fit": "does not fit",
-             "no_frame": "has no reading to test"}
 
 
 def frames_text(a):
-    feats = "{" + ", ".join(a["features"]) + "}" + (" (tested together)" if len(a["features"]) > 1 else "")
-    found = [f"In the whole reading of `{e}`, {feats} {FRAME_FIT[s]}" for e, s in a["frames"].items()]
-    return " " + ". ".join(found) + "."
-
-
-BY_TEXT = {"values": "recorded case values", "conditions": "the rows' structured conditions",
-           "values_and_conditions": "recorded case values and the rows' structured conditions"}
+    feats = "{" + ", ".join(a["features"]) + "}"
+    together = PHRASES["together"] if len(a["features"]) > 1 else ""
+    return " " + " ".join(PHRASES["end_fits"].format(row=f"`{e}`", features=feats, together=together,
+                                                     fit=PHRASES["end_fit"][s]) for e, s in a["frames"].items())
 
 
 def separation_text(a):
     s = a.get("separation")
+    if s is None:
+        return ""
     feats = ", ".join(f"`{g}`" for g in a.get("features", []))
-    by = BY_TEXT.get(a.get("by"))
-    if s == "named":
-        return (f"{by} part the two ends on {feats}, a feature these readings name. Whether the recorded "
-                "answer rests on it is for a reader to check." + frames_text(a))
-    if s == "unnamed":
-        return (f"{by} part the two ends on {feats}, which no row in these readings names. A proposed "
-                "distinction: the checker's question, not the Gemara's answer." + frames_text(a))
-    if s == "recorded":
-        return f"{by} part every clash between the two ends, using {feats} together." + frames_text(a)
-    if s == "conditions_conflict":
-        return "the two ends' conditions leave one case no value at all, so no fill fits them."
-    if s == "if_filled":
-        n = len(a["fills"])
-        return ("the recorded values do not part the ends. The smallest fill found that would: "
-                f"{fill_text(a['fills'])} "
-                f"({'this value is' if n == 1 else 'these values are'} not recorded; other unrecorded values may "
-                "also part them).")
-    if s == "outside_schema":
-        return ("no feature in the schema parts the two ends under any values. The answer uses a distinction the "
-                "schema lacks, or is not a distinction between the cases.")
-    return "the two ends do not clash as stances." if s == "no_clash" else ""
+    text = PHRASES["separation"][s].format(by=PHRASES["by"][a["by"]] if "by" in a else "", features=feats,
+                                           fill=fill_text(a.get("fills", {})))
+    return text + (frames_text(a) if a.get("frames") else "")
 
 
 def reinstated_text(a):
@@ -733,8 +813,8 @@ def reinstated_text(a):
     if not back:
         return ""
     rows = ", ".join(f"`{i}`" for i in back["against"])
-    return (f" Put back into its reading, `{a['row']}` {DROP_TEXT[back['kind']]} ({ON_TEXT[back['on']]})"
-            + (f": {rows}." if rows else "."))
+    return " " + PHRASES["reinstated"].format(row=f"`{a['row']}`", drop=PHRASES["drop"][back["kind"]],
+                                              on=PHRASES["on"][back["on"]]) + (f": {rows}." if rows else ".")
 
 
 def md_link(ctx, l, a):
@@ -744,20 +824,18 @@ def md_link(ctx, l, a):
     res = l["resolution"]
     head = (f"- **`{l['id']}`** ({ctx['names'].get(ctx['pos'][l['from']]['authority'])}; raised by {who}; "
             f"outcome {res['outcome']}): {row_text(ctx, ends[0])} vs {row_text(ctx, ends[1])}.")
-    swap = ", by a swap" if a.get("via") else ""
-    kind = LINK_KINDS[a["kind"]] + (f" (`{a['row']}`{swap})" if "row" in a else "")
+    swap = PHRASES["swap"] if a.get("via") else ""
+    kind = PHRASES["link_kind"][a["kind"]] + (f" (`{a['row']}`{swap})" if "row" in a else "")
     sep_ = separation_text(a)
     note = f" Recorded answer: {res['note']}" if res.get("note") else ""
-    flag = " This result rests on a row the text only raises (possible)." if a.get("possible") else ""
+    flag = " " + PHRASES["possible"] if a.get("possible") else ""
     return (f"{head} {kind}.{reinstated_text(a)}{(' Features: ' + sep_) if sep_ else ''}{note}{flag} "
             + refs_text(ctx, ends, l["refs"]))
 
 
 def md_links(ctx, result):
     links = {l["id"]: l for l in ctx["m"]["links"]}
-    out = ["", "## 2. Known contradictions (`contradicts` links)", "",
-           "For each link: what kind of answer the map records, then how the case features part the two ends. A "
-           "feature that parts them is not proof that the recorded answer uses it.", ""]
+    out = ["", "## 2. Known contradictions (`contradicts` links)", "", PHRASES["links_intro"], ""]
     return out + ([md_link(ctx, links[k], a) for k, a in result["contradicts"].items()] or ["None."])
 
 
@@ -766,6 +844,12 @@ def md_frame(ctx, f):
     out = ["", f"### {frame_title(ctx, f)}", "", f"Frame `{f['key']}`. {plural(n, 'row')} {'counts' if n == 1 else 'count'}, "
            f"{plural(len(f['pairs']), 'clashing pair')}. Features named in its rows' conditions: "
            f"{', '.join(f'`{g}`' for g in f['declared']) or 'none'}."]
+    if f["verdict"] == "untested":
+        ids = sorted({a["row"] for a in f["atoms"]})
+        return out + ["", PHRASES["verdict"]["untested"].capitalize() + ".", "",
+                      "Rows: " + "; ".join(row_text(ctx, i) for i in ids) + ".", "", refs_text(ctx, ids)]
+    if f["space"]["empty"]:
+        out += ["", empty_text(f)[0].upper() + empty_text(f)[1:] + "."]
     if f["declared"]:
         d = f["declared_fill"]
         out.append("Under those features: " + ("no completion fits." if d is None else "fits as recorded." if not d
@@ -782,8 +866,8 @@ def md_frame(ctx, f):
 
 
 def md_frames(ctx, result):
-    clashing = [f for f in result["frames"] if f["pairs"]]
-    calm = [f["key"] for f in result["frames"] if not f["pairs"]]
+    clashing = [f for f in result["frames"] if f["verdict"] != "one_stance"]
+    calm = [f["key"] for f in result["frames"] if f["verdict"] == "one_stance"]
     out = ["", "## 3. Readings with clashing rows", "",
            f"{plural(len(clashing), 'reading')} with rows whose stances clash; {len(calm)} hold one stance throughout "
            "(or have one row)."]
@@ -793,35 +877,22 @@ def md_frames(ctx, result):
 
 
 def md_fill_queue(ctx, result):
-    out = ["", "## 4. Values to look up", "",
-           "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look "
-           "the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
-           ""]
+    out = ["", "## 4. Values to look up", "", PHRASES["fill_queue_intro"], ""]
     rows = [f"| `{q['slot']}` | {q['value']} | {len(q['needed_by'])} | {', '.join(f'`{n}`' for n in q['needed_by'])} |"
             for q in result["fill_queue"]]
     return out + (["| Case.feature | Value | Count | Needed by |", "|---|---|---|---|"] + rows if rows else ["None."])
 
 
-DROP_TEXT = {"conflicts": "conflicts with that reading whatever the unknown values",
-             "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
-             "no_conflict": "fits with the other rows of that reading"}
-ON_TEXT = {"named": "tested on the features that reading names",
-           "schema": "the reading names no feature, so tested on the whole schema"}
-
-
 def md_drops(ctx, result):
-    out = ["", "## 5. Dropped rows put back", "",
-           "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the "
-           "rows it covers in its case, and checked under the features the reading names (the whole schema when it "
-           "names none). This is a counterfactual "
-           "test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been "
-           "dropped for another reason (an emendation, a proof elsewhere, a swap).", ""]
+    out = ["", "## 5. Dropped rows put back", "", PHRASES["drops_intro"], ""]
+    if not result["schema"]:
+        return out + [PHRASES["verdict"]["untested"].capitalize() + "."]
     for d in result["drops"]:
-        S = ON_TEXT[d["on"]] + ": " + (", ".join(f"`{g}`" for g in d["S"]) or "none")
+        S = PHRASES["on"][d["on"]] + ": " + (", ".join(f"`{g}`" for g in d["S"]) or "none")
         extra = f": {core_text(d['core'])}" if d["core"] else \
             f": {fill_text(fill_keys(d['fill']))}" if d["fill"] else ""
         ids = pair_ids(d["core"]) or [d["row"]]
-        out.append(f"- {row_text(ctx, d['row'])} in `{d['frame']}` ({S}): {DROP_TEXT[d['kind']]}{extra}. "
+        out.append(f"- {row_text(ctx, d['row'])} in `{d['frame']}` ({S}): {PHRASES['drop'][d['kind']]}{extra}. "
                    + refs_text(ctx, ids))
     return out + ([] if result["drops"] else ["None."])
 
@@ -841,16 +912,23 @@ def md_outside(ctx, result):
         (items or ["None."])
 
 
+def feature_text(g, values, labels):
+    """`g` (a / b), with the principle's readable labels when it has them: `g`, label (a: label; b: label)."""
+    lab = labels.get(g)
+    if not lab:
+        return f"`{g}` ({' / '.join(values)})"
+    return f"`{g}`, {lab['label']} (" + "; ".join(f"{v}: {lab['values'][v]}" for v in values) + ")"
+
+
 def md(m, result):
     ctx = context(m, result["possible"])
-    schema = ", ".join(f"`{g}` ({' / '.join(v)})" for g, v in result["schema"].items()) or "none"
+    schema = ", ".join(feature_text(g, v, result["feature_labels"]) for g, v in result["schema"].items()) or "none"
     head = [f"# Logic check for {m['principle'].get('he', '')} (`{result['principle']}`)", ""]
     if result["possible"]:
         head += ["**Scenario: includes rows the text only raises (--possible). Not the map's reading.**", ""]
     out = head + [INTRO, "", f"Features: {schema}."]
     left = result["left_out"]
-    out += [f"Rows the text only raises (certainty: possible), left out of every reading: "
-            f"{', '.join(f'`{i}`' for i in left)}."] if left else []
+    out += [PHRASES["left_out"].format(rows=", ".join(f"`{i}`" for i in left))] if left else []
     out += md_beyond(ctx, result) + md_links(ctx, result) + md_frames(ctx, result) + md_fill_queue(ctx, result)
     return "\n".join(out + md_drops(ctx, result) + md_outside(ctx, result)) + "\n"
 

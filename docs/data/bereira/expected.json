@@ -891,82 +891,151 @@
    "sotah_scrolls_mixed.hangs_on"
   ],
   "frames": {
-   "mar_zutra/plain": [
-    "{law_level}: 0 fills"
-   ],
-   "r_hoshaya/plain #p_hoshaya_barrel": [
-    "{law_level}: 0 fills",
-    "{hangs_on}: 1 fills",
-    "{stipulation}: 2 fills"
-   ],
-   "r_hoshaya/plain #p_hoshaya_split": [
-    "{law_level}: 0 fills"
-   ],
-   "r_meir/rava": [
-    "{stipulation}: 0 fills",
-    "{hangs_on}: 1 fills"
-   ],
-   "r_shimon/rav_mesharshya": [
-    "{hangs_on}: 0 fills",
-    "{law_level}: 1 fills",
-    "{stipulation}: 1 fills"
-   ],
-   "r_yehuda/plain": [
-    "{hangs_on}: 2 fills"
-   ],
-   "r_yehuda/rav": [
-    "{hangs_on}: 2 fills"
-   ],
-   "r_yehuda/rav_mesharshya": [
-    "{hangs_on}: 2 fills"
-   ],
-   "r_yehuda/rava": [
-    "{hangs_on}: 2 fills",
-    "{law_level, stipulation}: 3 fills"
-   ],
-   "r_yehuda/tosafot": [
-    "{hangs_on}: 2 fills"
-   ],
-   "r_yehuda/ulla": [
-    "{stipulation}: 0 fills",
-    "{hangs_on, law_level}: 2 fills"
-   ],
-   "r_yose/tosafot": [
-    "{hangs_on}: 1 fills",
-    "{law_level}: 3 fills",
-    "{stipulation}: 3 fills"
-   ],
-   "rambam/plain": [
-    "{hangs_on, law_level}: 5 fills"
-   ],
-   "rambam/beit_yosef": [
-    "{hangs_on, law_level}: 5 fills"
-   ],
-   "rambam/kesef_mishneh #p_rambam_bundle": [
-    "{hangs_on, law_level, stipulation}: 9 fills"
-   ],
-   "rambam/kesef_mishneh #p_rambam_bundle_pihm": [
-    "{hangs_on, law_level, stipulation}: 9 fills"
-   ],
-   "rambam/lechem_mishneh": [
-    "{hangs_on, law_level}: 6 fills"
-   ],
-   "rambam/maggid_mishneh": [],
-   "rambam/r_yosef_corcos": [
-    "{hangs_on, law_level}: 5 fills"
-   ],
-   "rambam/ran": [],
-   "shmuel/tosafot": [
-    "{hangs_on}: 1 fills",
-    "{stipulation}: 2 fills"
-   ],
-   "shulchan_arukh/plain": [
-    "{hangs_on}: 2 fills",
-    "{stipulation}: 2 fills"
-   ],
-   "shulchan_arukh/beit_yosef": [
-    "{hangs_on, law_level, stipulation}: 5 fills"
-   ]
+   "mar_zutra/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{law_level}: 0 fills"
+    ]
+   },
+   "r_hoshaya/plain #p_hoshaya_barrel": {
+    "verdict": "fits",
+    "sets": [
+     "{law_level}: 0 fills",
+     "{hangs_on}: 1 fills",
+     "{stipulation}: 2 fills"
+    ]
+   },
+   "r_hoshaya/plain #p_hoshaya_split": {
+    "verdict": "fits",
+    "sets": [
+     "{law_level}: 0 fills"
+    ]
+   },
+   "r_meir/rava": {
+    "verdict": "fits",
+    "sets": [
+     "{stipulation}: 0 fills",
+     "{hangs_on}: 1 fills"
+    ]
+   },
+   "r_shimon/rav_mesharshya": {
+    "verdict": "fits",
+    "sets": [
+     "{hangs_on}: 0 fills",
+     "{law_level}: 1 fills",
+     "{stipulation}: 1 fills"
+    ]
+   },
+   "r_yehuda/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on}: 2 fills"
+    ]
+   },
+   "r_yehuda/rav": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on}: 2 fills"
+    ]
+   },
+   "r_yehuda/rav_mesharshya": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on}: 2 fills"
+    ]
+   },
+   "r_yehuda/rava": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on}: 2 fills",
+     "{law_level, stipulation}: 3 fills"
+    ]
+   },
+   "r_yehuda/tosafot": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on}: 2 fills"
+    ]
+   },
+   "r_yehuda/ulla": {
+    "verdict": "fits",
+    "sets": [
+     "{stipulation}: 0 fills",
+     "{hangs_on, law_level}: 2 fills"
+    ]
+   },
+   "r_yose/tosafot": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on}: 1 fills",
+     "{law_level}: 3 fills",
+     "{stipulation}: 3 fills"
+    ]
+   },
+   "rambam/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on, law_level}: 5 fills"
+    ]
+   },
+   "rambam/beit_yosef": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on, law_level}: 5 fills"
+    ]
+   },
+   "rambam/kesef_mishneh #p_rambam_bundle": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on, law_level, stipulation}: 9 fills"
+    ]
+   },
+   "rambam/kesef_mishneh #p_rambam_bundle_pihm": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on, law_level, stipulation}: 9 fills"
+    ]
+   },
+   "rambam/lechem_mishneh": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on, law_level}: 6 fills"
+    ]
+   },
+   "rambam/maggid_mishneh": {
+    "verdict": "no_fit",
+    "sets": []
+   },
+   "rambam/r_yosef_corcos": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on, law_level}: 5 fills"
+    ]
+   },
+   "rambam/ran": {
+    "verdict": "no_fit",
+    "sets": []
+   },
+   "shmuel/tosafot": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on}: 1 fills",
+     "{stipulation}: 2 fills"
+    ]
+   },
+   "shulchan_arukh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on}: 2 fills",
+     "{stipulation}: 2 fills"
+    ]
+   },
+   "shulchan_arukh/beit_yosef": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{hangs_on, law_level, stipulation}: 5 fills"
+    ]
+   }
   }
  }
 }

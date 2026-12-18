@@ -175,6 +175,20 @@ def check_feature_schema(schema):
             if not is_text(k) or not isinstance(v, list) or not v or not all(map(is_text, v)) or len(set(v)) != len(v)]
 
 
+def check_feature_labels(labels, schema):
+    """`feature_labels`, when present, gives each schema feature a readable label and each of its values one, and
+    names nothing the schema lacks."""
+    if not isinstance(labels, dict):
+        return ["principle: feature_labels must map feature names to {label, values}"]
+    errors = [f"principle: feature_labels names {g}, which feature_schema lacks" for g in labels if g not in schema]
+    for g, values in schema.items():
+        lab = labels.get(g)
+        ok = isinstance(lab, dict) and set(lab) == {"label", "values"} and is_text(lab["label"]) \
+            and isinstance(lab["values"], dict) and set(lab["values"]) == set(values) and all(map(is_text, lab["values"].values()))
+        errors += [] if ok else [f"principle: feature_labels.{g} needs a label and one label for each of {', '.join(values)}"]
+    return errors
+
+
 def regex_error(pattern):
     """The re.error message if `pattern` does not compile, or None."""
     try:  # a checker reports bad input instead of crashing on it
@@ -648,6 +662,8 @@ def check_map(m):
     eras = {a["id"]: a["era"] for a in m["authorities"]}
     schema = m["principle"].get("feature_schema", {})
     errors = check_feature_schema(schema)
+    if not errors and "feature_labels" in m["principle"]:
+        errors += check_feature_labels(m["principle"]["feature_labels"], schema)
     if errors:
         return errors
     cases = {c["id"]: c.get("features", {}) for c in m["cases"]}

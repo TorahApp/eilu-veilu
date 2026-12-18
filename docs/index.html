@@ -170,7 +170,7 @@ table.opmx { border-collapse: collapse; font-size: 13px; width: 100%; }
   .controls { gap: 8px 12px; }
   .controls > select, .controls input[type="search"] { flex: 1 1 100%; width: auto; }
   .tabs { flex: 1 1 100%; }
-  .tabs button { flex: 1; padding: 6px 4px; }
+  .tabs button { flex: 1 1 auto; padding: 6px 4px; white-space: nowrap; font-size: 13px; }
   #detail { padding: 12px; }
   #detail .quote { font-size: 18px; }
   #detail dl { grid-template-columns: minmax(0, 1fr); }
@@ -215,6 +215,18 @@ body.simulating[data-view="grid"] #view, .simframe { outline: 2px dashed var(--s
 svg.links path.sim { stroke-width: 3; opacity: 1; }
 ol.hops { margin: 4px 0; padding-left: 20px; font-size: 14px; }
 .simbox details summary, #detail details summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+body[data-view="logic"] .nologic { display: none; }
+.logic .fillq { border-left: 3px solid var(--split); background: color-mix(in srgb, var(--split) 8%, var(--panel)); border-radius: 0 8px 8px 0; padding: 4px 14px 8px; margin: 16px 0 12px; }
+.logic .fillq h2 { margin-top: 8px; }
+.logic .fillq ol { padding-left: 22px; margin: 6px 0; }
+.logic .fillq > ol > li { margin: 0 0 10px; overflow-wrap: anywhere; }
+.logic .fillq ul { padding-left: 16px; margin: 2px 0; font-size: 13px; }
+.logic h3 { font-size: 14px; margin: 18px 0 0; color: var(--muted); }
+.logic details summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+.logic details ul, .logic section ul { padding-left: 18px; margin: 4px 0; }
+.logic details li, .logic section li { margin: 3px 0; overflow-wrap: anywhere; }
+.logic .he-run { white-space: nowrap; }
+.logic .pill.verdict { border-color: var(--ink); font-weight: 600; }
 footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13px; color: var(--muted); }
 </style>
 </head>
@@ -228,7 +240,7 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
       <p><b>What it is.</b> For one principle at a time, the sugyot in the Bavli that use it, what each Tanna and Amora holds there, whose reading of him that is, and how the Gemara connects one case to another: where a view follows from another, where it is rejected, and where someone seems to contradict himself.</p>
       <p><b>How it was made.</b> An AI model read the Gemara and drafted the map. Other AI models reviewed it against the text. Scripts check that every reference exists and that every Hebrew/Aramaic quote really appears in the segment it cites. No person has yet reviewed the content.</p>
       <p><b>More reliable:</b> the references and the quotes (checked mechanically against the text), and positions marked as the authority's own words.</p>
-      <p><b>Less reliable:</b> which side a reading puts someone on, where the sugya ends up (the status), and the links between positions. Least reliable: rows marked <i>model-inferred</i>, where the Gemara does not say it outright and the reading is the model's own (drawn dotted or dashed; the "Hide model-inferred" checkbox hides them). The Tensions tab lists what the map records: its open questions, the self-contradictions the Gemara or a commentator raises (with how each is answered), and the disputes. They carry the same caveats as the rest of the map. A script also looks for contradictions the map doesn't record yet; those machine candidates are unchecked, and are linked from the Tensions tab as questions to take to the text, not findings.</p>
+      <p><b>Less reliable:</b> which side a reading puts someone on, where the sugya ends up (the status), and the links between positions. Least reliable: rows marked <i>model-inferred</i>, where the Gemara does not say it outright and the reading is the model's own (drawn dotted or dashed; the "Hide model-inferred" checkbox hides them). The Tensions tab lists what the map records: its open questions, the self-contradictions the Gemara or a commentator raises (with how each is answered), and the disputes. They carry the same caveats as the rest of the map. A script also looks for contradictions the map doesn't record yet; those machine candidates are unchecked, and are linked from the Tensions tab as questions to take to the text, not findings. The Logic tab asks, for each reading of each authority, whether one rule over the cases' recorded features gives every row its stance, and which unrecorded case values a fit would need. Those are questions too: a value goes into the map only with a source.</p>
       <p><b>What is missing.</b> Only the Bavli: its Tannaim and Amoraim, plus Tosafot (its own views and the questions it asks, marked "asked by Tosafot"), and the rulings of the Rambam and the Shulchan Arukh and whom each rules like. No Yerushalmi; other Rishonim and Acharonim appear only where a row cites them. Sugyot were found by searching for the term, so a sugya that uses the idea without the word may be missing.</p>
       <p><b>Good for:</b> finding the sugyot on a topic, seeing the shape of a machloket across Shas, and questions to bring to your learning. <b>Not for:</b> practical halacha (ask a rav), replacing learning the sugya inside, or citing as an authority on what someone holds.</p>
       <p><b>What if.</b> A position's details may offer "What if this holds?" or "What if this falls?". That is a simulation: it follows only the links the map already records. A row is pushed aside only by a link that blocks or swaps it. A row that commits to a fallen row falls with it; a row the Gemara proves from a fallen row only loses that proof, and stays standing; a row that merely agrees with it is untouched. It follows links downward only: assuming a row does not assume the premises it rests on, and it cannot follow claims about another principle. The Gemara does not draw these conclusions, and nothing is added to the map. While it is on, a banner says so and a dashed amber frame marks what it changes; the Tensions tab and the table across the principle stay as the map records them.</p>
@@ -243,14 +255,15 @@ footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 30px; font-size: 13p
     <button role="tab" aria-selected="true" data-tab="grid">Grid</button>
     <button role="tab" aria-selected="false" data-tab="opinion">By opinion</button>
     <button role="tab" aria-selected="false" data-tab="tensions">Tensions</button>
+    <button role="tab" aria-selected="false" data-tab="logic">Logic</button>
     <button role="tab" aria-selected="false" data-tab="codes">Codes</button>
   </div>
   <input type="search" id="filter" class="maponly" placeholder="Filter names: Meir, מאיר" aria-label="Filter authorities by name">
   <div class="layers maponly" id="layers" role="group" aria-label="Layers to show">Show</div>
-  <label class="maponly"><input type="checkbox" id="final-only"> Final positions only</label>
-  <label class="maponly"><input type="checkbox" id="hide-ai"> Hide model-inferred</label>
+  <label class="maponly nologic"><input type="checkbox" id="final-only"> Final positions only</label>
+  <label class="maponly nologic"><input type="checkbox" id="hide-ai"> Hide model-inferred</label>
   <label class="gridonly"><input type="checkbox" id="all-links"> Show all links</label>
-  <div class="legend maponly" id="legend"></div>
+  <div class="legend maponly nologic" id="legend"></div>
 </div>
 <div class="simbar" id="sim" hidden></div>
 <main>
@@ -470,7 +483,6 @@ function gridColumns() {
     return [{ fkey, tr: g.key, cases: M.cases.filter(c => tractate(c) === g.key), folded: true, first: true }];
   });
 }
-const nCases = n => `${n} ${n === 1 ? "case" : "cases"}`;
 const caret = folded => `<span class="caret" aria-hidden="true">${folded ? "▸" : "▾"}</span>`;
 const foldAttrs = key => `data-fold="${esc(key)}" role="button" tabindex="0" aria-expanded="${!fold.has(key)}"`;
 const stanceOrder = ps => [...new Set([...(M.principle.stances || []), ...ps.map(p => p.stance)])];
@@ -498,7 +510,7 @@ function gridHtml() {
   GRID = { sum: {}, posCell: {}, caseCol: {} };
   const cols = gridColumns();
   cols.filter(c => c.folded).forEach(col => col.cases.forEach(c => { GRID.caseCol[c.id] = col.fkey; }));
-  const colLabel = col => col.folded ? `${col.tr} (${nCases(col.cases.length)})` : caseLabel(col.cases[0]);
+  const colLabel = col => col.folded ? `${col.tr} (${plural(col.cases.length, "case")})` : caseLabel(col.cases[0]);
   const cellHtml = (rowKey, rowLabel, auths, col) => {
     const ps = auths.flatMap(a => col.cases.flatMap(c => cell[`${a.id}|${c.id}`] || []));
     if (!ps.length) return "";
@@ -511,7 +523,7 @@ function gridHtml() {
   const row = (cls, rowKey, th, rowLabel, auths) =>
     `<tr class="${cls}">${th}${cols.map(col => `<td class="${col.first ? "first" : ""}">${cellHtml(rowKey, rowLabel, auths, col)}</td>`).join("")}</tr>`;
   const foldedRow = (cls, key, label, auths) => row(`${cls} folded`, key,
-    `<th class="name" ${foldAttrs(key)} title="Unfold">${caret(true)}${esc(label)}<small>${auths.length} ${auths.length === 1 ? "authority" : "authorities"}</small></th>`, label, auths);
+    `<th class="name" ${foldAttrs(key)} title="Unfold">${caret(true)}${esc(label)}<small>${plural(auths.length, "authority", "authorities")}</small></th>`, label, auths);
   const header = (cls, key, label) => `<tr class="${cls}"><th colspan="${cols.length + 1}" ${foldAttrs(key)} title="Fold into one row">${caret(false)}${esc(label)}</th></tr>`;
 
   let html = `<div class="gridbar"><button data-foldall="fold" title="Fold every generation and tractate">Fold all</button><button data-foldall="unfold">Unfold all</button>
@@ -519,7 +531,7 @@ function gridHtml() {
   html += `<div class="scroller"><table class="grid"><thead><tr><th class="name" rowspan="2">Authority</th>`;
   html += runs(cols, c => c.fkey).map(g => `<th class="tractate" colspan="${g.items.length}" ${foldAttrs(g.key)} title="${g.items[0].folded ? "Unfold" : "Fold into one column"}">${caret(g.items[0].folded)}${esc(g.items[0].tr)}</th>`).join("") + `</tr><tr>`;
   html += cols.map(col => col.folded
-    ? `<th class="case trfold" ${foldAttrs(col.fkey)} title="${esc(`${col.tr}: ${nCases(col.cases.length)} folded. Click to unfold.`)}"><div>${nCases(col.cases.length)}</div></th>`
+    ? `<th class="case trfold" ${foldAttrs(col.fkey)} title="${esc(`${col.tr}: ${plural(col.cases.length, "case")} folded. Click to unfold.`)}"><div>${plural(col.cases.length, "case")}</div></th>`
     : `<th class="case" data-case="${esc(col.cases[0].id)}" title="${esc(col.cases[0].summary)}"><div>${caseHead(col.cases[0], col.tr)}</div></th>`).join("");
   html += `</tr></thead><tbody>`;
   rowGroups().forEach(e => {
@@ -646,13 +658,13 @@ function positionDetail(p) {
     ${simActions(p)}
     ${out.length + inn.length ? `<h3>Links</h3><ul>${out.map(l => linkLine(l, true)).join("")}${inn.map(l => linkLine(l, false)).join("")}</ul>` : ""}`;
 }
-function positionItem(p, show) {
-  return `<li><button class="linkbtn" data-go="position:${esc(p.id)}">${esc(show(p))}</button>: <span class="pill stance" style="--c:${stanceInfo(p.stance)[0]}">${esc(p.stance.replaceAll("_", " "))}</span> <span class="muted">${esc(STATUS[p.status])}, ${esc(authorityName(p.according_to))}</span></li>`;
+function positionItem(p, show, extra = "") {
+  return `<li><button class="linkbtn" data-go="position:${esc(p.id)}">${esc(show(p))}</button>: <span class="pill stance" style="--c:${stanceInfo(p.stance)[0]}">${esc(p.stance.replaceAll("_", " "))}</span> <span class="muted">${esc(STATUS[p.status])}, ${esc(authorityName(p.according_to))}</span>${extra}</li>`;
 }
 function caseDetail(c) {
   const ps = M.positions.filter(p => p.case === c.id);
   const ls = M.links.filter(l => l.from === c.id || l.to === c.id);
-  const feats = Object.entries(c.features || {}).map(([k, v]) => `${k}: ${v}`).join(", ");
+  const feats = Object.entries(c.features || {}).map(([k, v]) => `${featLabel(k)}: ${valueLabel(k, v)}`).join("; ");
   return `<h2>${esc(caseLabel(c))}</h2>${c.title ? `<div class="muted">${esc(dafLabel(c))}</div>` : ""}<p>${esc(c.summary)}</p><div>${refLinks(c.refs)}</div>
     ${feats ? `<p class="muted">Features: ${esc(feats)}${c.features_note ? `. ${esc(c.features_note)}` : ""}</p>` : ""}
     <h3>Positions</h3><ul>${ps.map(p => positionItem(p, q => byId[q.authority].name)).join("")}</ul>
@@ -778,7 +790,7 @@ function shownCounts(r) {
 }
 const simShownSize = r => { const n = shownCounts(r); return n.fall + n.unsupported + n.codes; };
 // The banner's counts, with the model-inferred steps among the links it follows.
-const simCounts = r => ({ ...shownCounts(r), ai: [...r.links].filter(i => aiLink(M.links.find(l => l.id === i))).length });
+const simCounts = r => ({ ...shownCounts(r), ai: [...r.links].filter(i => aiLink(M.linksById[i])).length });
 // Extra banner lines: what the simulation cannot see, and when the text only raises the assumed reading.
 function simCaveats(r) {
   const p = byId[state.sim.id], out = [];
@@ -817,7 +829,7 @@ function startSim(spec) {
 }
 // One step: the cited link, with its quote and refs, so the reader can check that it carries over.
 function hopLine(id) {
-  const l = M.links.find(x => x.id === id);
+  const l = M.linksById[id];
   const tag = aiLink(l) ? ' <span class="pill">model-inferred</span>' : "";
   return `<li>${simRow(l.from)} ${esc(linkInfo(l)[1])} ${simRow(l.to)}. <span class="he">${esc(l.quote_he)}</span> ${refLinks(l.refs)}${tag}</li>`;
 }
@@ -865,23 +877,27 @@ function simActions(p) {
 // A line for a section the simulation does not change.
 const simUnchanged = what => SIM ? `<p class="simnote"><span class="simtag">Simulation</span> ${esc(what)}</p>` : "";
 
+const REPO = "https://github.com/TorahApp/eilu-veilu";
+// A position as "Authority (case)", and as a button that selects it.
+const posSide = id => `${byId[byId[id].authority].name} (${caseLabel(byId[byId[id].case])})`;
+const rowBtn = (id, label) => `<button class="linkbtn" data-go="position:${esc(id)}">${esc(label)}</button>`;
+const posBtn = id => rowBtn(id, posSide(id));
+const caseBtn = id => `<button class="linkbtn" data-go="case:${esc(id)}" title="${esc(byId[id].summary)}">${esc(caseLabel(byId[id]))}</button>`;
+// A link is on view when an end's authority matches the name filter and the link's layer is shown.
+const linkVisible = l => [l.from, l.to].some(id => byId[byId[id]?.authority] && nameMatches(byId[byId[id].authority])) && linkShown(l);
 function renderTensions() {
-  const named = l => [l.from, l.to].some(id => byId[byId[id]?.authority] && nameMatches(byId[byId[id].authority]));
-  const shown = l => named(l) && linkShown(l);
-  const contra = M.links.filter(l => l.type === "contradicts" && shown(l));
+  const contra = M.links.filter(l => l.type === "contradicts" && linkVisible(l));
   const raisers = [...new Set(contra.map(raiserOf))].sort((x, y) => (x !== "stam") - (y !== "stam"));
   const contraTitle = r => r === "stam" ? "Self-contradictions the Gemara raises"
     : r === "self" ? "Contradictions the sage himself notes"
     : `Questions ${byId[r]?.name || r} asks on ${contra.some(l => raiserOf(l) === r && linkLayer(l) === "codes") ? "the codes" : "the Gemara's sages"}`;
-  const opp = M.links.filter(l => l.type === "opposes" && shown(l));
-  const pos = id => byId[id];
-  const side = id => `${byId[pos(id).authority].name} (${caseLabel(byId[pos(id).case])})`;
-  const item = l => `<section><div class="row"><button class="linkbtn" data-go="position:${esc(l.from)}">${esc(side(l.from))}</button>
+  const opp = M.links.filter(l => l.type === "opposes" && linkVisible(l));
+  const item = l => `<section><div class="row">${posBtn(l.from)}
       <span class="muted">${esc(linkInfo(l)[1])}</span>${askedBy(l)}
-      <button class="linkbtn" data-go="position:${esc(l.to)}">${esc(side(l.to))}</button></div>
+      ${posBtn(l.to)}</div>
       <div class="he">${esc(l.quote_he)}</div>${refLinks(l.refs)} ${scopeHtml(l)}
       ${l.resolution ? `<div>${resolutionHtml(l.resolution)}</div>` : ""}</section>`;
-  const candidates = `https://github.com/TorahApp/eilu-veilu/blob/main/docs/data/${encodeURIComponent(M.principle.id)}/tensions.md`;
+  const candidates = `${REPO}/blob/main/docs/data/${encodeURIComponent(M.principle.id)}/tensions.md`;
   $("#view").innerHTML = `<div class="list">
     ${simUnchanged("Tensions shown are the map's, not the simulation's.")}
     <p class="muted">The questions, contradictions and disputes recorded in the map. A script also looks for contradictions the map does not record:
@@ -891,6 +907,193 @@ function renderTensions() {
       return `<h2>${esc(contraTitle(r))} (${xs.length})</h2>${xs.map(item).join("")}`; }).join("")}
     <h2>Disputes (${opp.length})</h2>${opp.map(item).join("")}
     ${!contra.length && !opp.length ? `<p class="empty">No question or dispute is in the layers shown.</p>` : ""}</div>`;
+}
+
+// --- Logic: tools/stance_logic.py's logic.json. All of its wording comes from logic.json's `phrases`
+// (the table logic.md is written from); every result is a question to take to the text, never a finding.
+// A phrase from one of logic.json's tables; an unknown key is a bug in the tool or the viewer.
+function said(table, key) {
+  if (!Object.hasOwn(M.logic.phrases, table)) throw new Error(`logic.json phrases has no ${table}`);
+  const t = M.logic.phrases[table];
+  if (key === undefined) return t;
+  if (!Object.hasOwn(t, key)) throw new Error(`logic.json phrases.${table} has no ${key}`);
+  return t[key];
+}
+// A phrase template: its own text is escaped, and each {placeholder} takes the HTML the caller built.
+function phrase(tpl, vals = {}) {
+  return esc(tpl).replace(/\{(\w+)\}/g, (_, k) => {
+    if (!Object.hasOwn(vals, k)) throw new Error(`phrase “${tpl}” needs {${k}}`);
+    return vals[k];
+  });
+}
+// The principle's readable feature labels (principle.json feature_labels), else the raw name.
+const featLabel = g => M.principle.feature_labels?.[g]?.label || g.replaceAll("_", " ");
+const valueLabel = (g, v) => M.principle.feature_labels?.[g]?.values?.[v] || String(v).replaceAll("_", " ");
+const featList = S => esc(S.map(featLabel).join(", "));
+// A label as HTML, its Hebrew kept in one isolated, unbroken run.
+const labelHtml = t => esc(t).replace(/[\u0590-\u05ff][\u0590-\u05ff\s]*[\u0590-\u05ff]/g, h => `<bdi class="he-run">${h}</bdi>`);
+// "case.feature" -> [case id, feature]
+const splitSlot = slot => { const i = slot.lastIndexOf("."); return [slot.slice(0, i), slot.slice(i + 1)]; };
+const slotHtml = (slot, v) => { const [c, g] = splitSlot(slot); return `${caseBtn(c)}: ${esc(featLabel(g))} = ${labelHtml(valueLabel(g, v))}`; };
+const fillHtml = fill => Object.entries(fill).map(([slot, v]) => slotHtml(slot, v)).join("; ");
+const noneMsg = total => `<p class="empty">${total ? "None in the authorities and layers shown." : "None."}</p>`;
+// A row's structured condition, as logic.md writes it; a plain-text condition is not read by the checker.
+function conditionNote(p) {
+  const c = p.conditions;
+  if (!c) return "";
+  if (typeof c === "string") return `plain-text condition, not read: “${c}”`;
+  const where = cl => Object.entries(cl).map(([g, vs]) => `${featLabel(g)} is ${vs.map(v => valueLabel(g, v)).join(" or ")}`).join(", ");
+  return Object.entries(c).filter(([k]) => k !== "text").map(([k, cl]) => k === "when" ? `where ${where(cl)}` : `${k} where ${where(cl)}`).join("; ");
+}
+const isInferred = id => byId[id].evidence === "llm_inferred";
+function logicRowTags(p) {
+  const tags = [isInferred(p.id) && "model-inferred", p.certainty === "possible" && "only raised (possible)"].filter(Boolean);
+  const cond = conditionNote(p);
+  return `${tags.map(t => ` <span class="pill">${esc(t)}</span>`).join("")}${cond ? `<br><span class="muted">${esc(cond)}</span>` : ""}`;
+}
+const logicRow = id => positionItem(byId[id], q => caseLabel(byId[q.case]), logicRowTags(byId[id]));
+// A row inside its reading, whose authority the reading names: "case (stance)".
+const frameRowBtn = id => rowBtn(id, `${caseLabel(byId[byId[id].case])} (${byId[id].stance.replaceAll("_", " ")})`);
+// One clashing pair; one id twice is a split's two sides.
+const pairHtml = ([a, b]) => a === b ? phrase(said("split_sides"), { row: frameRowBtn(a) }) : phrase(said("core_pairs"), { a: frameRowBtn(a), b: frameRowBtn(b) });
+const inferredNote = ids => { const ai = [...new Set(ids)].filter(isInferred); return ai.length ? ` ${phrase(said("inferred"), { rows: ai.map(frameRowBtn).join(", ") })}` : ""; };
+
+// A reading (a frame, or the reading a dropped row is put back into): {authority, reader, branch, kept, paired}.
+// Its title as logic.md's frame_title gives it, after the authority's name. Alternatives kept in one
+// reading differ in stance, so the case and the stance name one.
+function readingText(f) {
+  let read = f.reader === "plain" ? "plain reading" : `as ${authorityName(f.reader)} reads it`;
+  if (f.branch) read += f.paired ? `, with the rows of ${f.branch}, paired by the checker` : `, within: ${f.branch}`;
+  return read + f.kept.map(k => `, taking the alternative ${caseLabel(byId[byId[k].case])}: ${byId[k].stance.replaceAll("_", " ")}`).join("");
+}
+const readingAuthority = f => byId[f.authority]?.name || f.authority;
+const readingTitle = f => `${readingAuthority(f)}, ${readingText(f)}`;
+// In the authority's layer, or a later commentator's when he is the reader (as posLayer).
+const readingShown = f => nameMatches(byId[f.authority]) && layers.has(posLayer({ authority: f.authority, according_to: f.reader }));
+const frameDomId = key => `logic-f${Object.keys(M.logic.frames).indexOf(key)}`;
+const logicFrame = key => Object.hasOwn(M.logic.frames, key) ? M.logic.frames[key] : null;
+const rowInView = id => nameMatches(byId[byId[id].authority]) && inLayers(byId[id]);
+
+const verdictPill = v => `<span class="pill verdict">${esc(upper(said("verdict", v)))}</span>`;
+function fitHtml(s) {
+  const degenerate = s.degenerate ? ` <span class="muted" title="${esc(said("glossary", "degenerate"))}">(degenerate)</span>` : "";
+  const fill = Object.keys(s.fill).length ? `, if filled: ${fillHtml(s.fill)}` : ", as recorded";
+  return `on ${featList(s.S)}${fill}${degenerate}`;
+}
+function frameVerdict(f) {
+  const v = f.verdict;
+  if (v === "untested") return `${verdictPill(v)}<div>Clashing: ${f.clashing_pairs.map(pairHtml).join("; ")}.</div>`;
+  if (v === "no_fit") return `${verdictPill(v)}<div>${f.core.map(pairHtml).join("; ")}.${inferredNote(f.core.flat())}</div>`;
+  if (v === "conditions_conflict") return `${verdictPill(v)}<div>${f.empty.map(e => phrase(said("empty"), {
+    rows: e.rows.map(frameRowBtn).join(", "), case: caseBtn(e.case), feature: esc(featLabel(e.feature)) })).join("; ")}.${inferredNote(f.empty.flatMap(e => e.rows))}</div>`;
+  const [best, ...rest] = f.minimal;
+  return `${verdictPill(v)} ${fitHtml(best)}`
+    + (rest.length ? `<div class="muted">Other smallest feature sets that fit, each a competing answer: ${rest.map(fitHtml).join("; ")}.</div>` : "");
+}
+function frameHtml(key) {
+  const f = M.logic.frames[key];
+  return `<section id="${esc(frameDomId(key))}"><div><b>${esc(readingTitle(f))}</b></div>
+    <div>${frameVerdict(f)}</div>
+    ${f.declared.length ? `<div class="muted">Features its rows' conditions name: ${featList(f.declared)}.</div>` : ""}
+    ${f.unplaced.length ? `<div class="muted">Plain-text splits it cannot place: ${f.unplaced.map(frameRowBtn).join(", ")}.</div>` : ""}
+    <details><summary>${plural(f.rows.length, "row")} counted, ${plural(f.clashing_pairs.length, "clashing pair")}</summary>
+    <ul>${f.rows.map(logicRow).join("")}</ul></details></section>`;
+}
+// Readings grouped by authority, those the checker paired last with the tool's note.
+function framesHtml(keys) {
+  const group = ks => runs(ks, k => logicFrame(k).authority).map(g => `<h3>${esc(readingAuthority(logicFrame(g.items[0])))}</h3>${g.items.map(frameHtml).join("")}`).join("");
+  const own = keys.filter(k => !logicFrame(k).paired), paired = keys.filter(k => logicFrame(k).paired);
+  return group(own) + (paired.length ? `<p class="muted">${esc(said("paired_note"))}</p>${group(paired)}` : "");
+}
+function calmHtml(keys) {
+  if (!keys.length) return "";
+  const item = k => { const f = logicFrame(k);
+    return `<li>${esc(readingTitle(f))}${f.unplaced.length ? ` <span class="muted">(plain-text splits it cannot place: ${f.unplaced.map(frameRowBtn).join(", ")})</span>` : ""}</li>`; };
+  return `<details><summary>${plural(keys.length, "reading holds", "readings hold")} one stance throughout (or ${keys.length === 1 ? "has" : "have"} one row)</summary><ul>${keys.map(item).join("")}</ul></details>`;
+}
+
+function endFits(a) {
+  const together = a.features.length > 1 ? esc(said("together")) : "";
+  return Object.entries(a.frames || {}).map(([id, s]) => phrase(said("end_fits"), { row: posBtn(id), features: featList(a.features), together, fit: esc(said("end_fit", s)) })).join(" ");
+}
+function separationHtml(a) {
+  if (!a.separation) return "";
+  const text = phrase(said("separation", a.separation), { by: esc(a.by ? said("by", a.by) : ""), features: featList(a.features || []), fill: fillHtml(a.fills || {}) });
+  return `<div><span class="muted">Features:</span> ${text}${a.frames ? ` ${endFits(a)}` : ""}</div>`;
+}
+function reinstatedHtml(a) {
+  const back = a.reinstated;
+  if (!back) return "";
+  return ` ${phrase(said("reinstated"), { row: "it", drop: esc(said("drop", back.kind)), on: esc(said("on", back.on)) })}${back.against.length ? `: ${back.against.map(posBtn).join(", ")}` : ""}.`;
+}
+function logicLinkHtml(id) {
+  const a = M.logic.contradicts[id], l = M.linksById[id];
+  // A dropped end opens that row, labelled by its case; a reader's row that replaces an end is a third row.
+  const row = a.kind === "dropped_end" ? `the ${rowBtn(a.row, caseLabel(byId[byId[a.row].case]))} end` : a.row && posBtn(a.row);
+  const kind = esc(said("link_kind", a.kind)) + (row ? ` (${row}${a.via ? esc(said("swap")) : ""})` : "");
+  return `<section><div class="row">${posBtn(l.from)} <span class="muted">${esc(linkInfo(l)[1])}</span>${askedBy(l)} ${posBtn(l.to)}</div>
+    <div>${kind}.${reinstatedHtml(a)}</div>
+    ${separationHtml(a)}
+    ${a.possible ? `<div class="muted">${esc(said("possible"))}</div>` : ""}
+    ${l.resolution ? `<div><span class="muted">Recorded answer:</span> ${resolutionHtml(l.resolution)}</div>` : ""}</section>`;
+}
+function dropHtml(d) {
+  const tested = `${esc(said("on", d.on))}: ${d.S.length ? featList(d.S) : "none"}`;
+  const extra = d.core.length ? `: ${d.core.map(pairHtml).join("; ")}` : Object.keys(d.fill).length ? `: ${fillHtml(d.fill)}` : "";
+  return `<section><div>${posBtn(d.row)}${logicRowTags(byId[d.row])}</div>
+    <div>Put back into ${esc(readingTitle(d.reading))} (${tested}): ${esc(said("drop", d.kind))}${extra}.</div></section>`;
+}
+
+// What needs a value: readings, grouped by authority (each jumps to its reading in this tab), and contradicts links.
+function needersHtml(keys) {
+  const frames = keys.filter(logicFrame);
+  const jump = k => `<button class="linkbtn" data-jump="${esc(frameDomId(k))}">${esc(readingText(logicFrame(k)))}</button>`;
+  const byAuth = runs(frames, k => readingAuthority(logicFrame(k))).map(g => `<li>${esc(g.key)}: ${g.items.map(jump).join(" · ")}</li>`);
+  const links = keys.filter(k => !logicFrame(k)).map(k => M.linksById[k]).map(l => `<li>the contradiction ${posBtn(l.from)} vs ${posBtn(l.to)}</li>`);
+  return `<ul class="muted">${byAuth.concat(links).join("")}</ul>`;
+}
+const neederShown = key => logicFrame(key) ? readingShown(logicFrame(key)) : linkVisible(M.linksById[key]);
+function fillQueueHtml() {
+  const queue = M.logic.fill_queue;
+  const items = queue.map(q => ({ ...q, shown: q.needed_by.filter(neederShown) })).filter(q => q.shown.length);
+  const item = q => `<li><div><b>${slotHtml(q.slot, q.value)}</b> <span class="muted">needed by ${q.needed_by.length}</span></div>
+    ${needersHtml(q.shown)}${q.shown.length < q.needed_by.length ? `<div class="muted">${q.needed_by.length - q.shown.length} more hidden by the filters</div>` : ""}</li>`;
+  return `<div class="fillq"><h2>Values to look up (${items.length})</h2><p>${esc(said("fill_queue_reader"))}</p>
+    ${items.length ? `<ol>${items.map(item).join("")}</ol>` : noneMsg(queue.length)}</div>`;
+}
+function logicHowTo() {
+  const LG = M.logic, schema = Object.entries(LG.schema);
+  const page = `${REPO}/blob/main/docs/data/${encodeURIComponent(M.principle.id)}/logic.md`;
+  const feature = ([g, vs]) => `<li>${esc(upper(featLabel(g)))}: ${labelHtml(vs.map(v => valueLabel(g, v)).join(" / "))}</li>`;
+  return `<details><summary>How to read this</summary>
+    <p>${esc(said("caveat"))}</p><ul>${Object.values(said("glossary")).map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+    <p>Case details the checker reads:</p>${schema.length ? `<ul>${schema.map(feature).join("")}</ul>` : `<p class="empty">None yet.</p>`}
+    ${LG.left_out.length ? `<p class="muted">${phrase(said("left_out"), { rows: LG.left_out.map(posBtn).join(", ") })}</p>` : ""}
+    <p>Full report: <a href="${esc(page)}" target="_blank" rel="noopener">logic.md</a>. The fits, cores, link separations and dropped rows put back are also
+      <a href="${esc(`${REPO}/blob/main/${LG.lean}`)}" target="_blank" rel="noopener">checked in Lean</a>: the proofs certify the computation over the data as encoded, not that a reading, a stance or a case value is right, nor that a fill is the smallest.</p></details>`;
+}
+function renderLogic() {
+  const LG = M.logic;
+  if (LG.error) { $("#view").innerHTML = `<div class="list logic"><p class="empty">Could not load the logic check (${esc(LG.error)}). The other tabs are unaffected.</p></div>`; return; }
+  const keys = Object.keys(LG.frames), shown = keys.filter(k => readingShown(LG.frames[k]));
+  // Each reading in one group: no completion fits, clashing rows (fitted or untested), or one stance throughout.
+  const group = f => ["no_fit", "conditions_conflict"].includes(f.verdict) ? "stuck" : f.clashing_pairs.length ? "clash" : "calm";
+  const by = (ks, g) => ks.filter(k => group(LG.frames[k]) === g);
+  const linkIds = Object.keys(LG.contradicts), links = linkIds.filter(id => linkVisible(M.linksById[id]));
+  const drops = LG.drops.filter(d => rowInView(d.row));
+  const tested = Object.keys(LG.schema).length > 0;
+  const section = (title, total, ks, body) => `<h2>${esc(title)} (${ks.length})</h2>${ks.length ? body : noneMsg(total)}`;
+  $("#view").innerHTML = `<div class="list logic">
+    ${simUnchanged("The logic check reads the map as recorded, not the simulation.")}
+    <p>${esc(said("intro"))}</p>${logicHowTo()}
+    ${tested ? section("No completion fits", by(keys, "stuck").length, by(shown, "stuck"), `<p class="muted">${esc(said("beyond"))}</p>${framesHtml(by(shown, "stuck"))}`)
+      : `<p class="empty">${esc(said("no_schema"))} The Tensions tab links the machine candidates.</p>`}
+    ${section("Readings with clashing rows", by(keys, "clash").length, by(shown, "clash"), framesHtml(by(shown, "clash")))}
+    ${calmHtml(by(shown, "calm"))}
+    ${section("Known contradictions", linkIds.length, links, `<p class="muted">${esc(said("links_intro"))}</p>${links.map(logicLinkHtml).join("")}`)}
+    ${tested ? section("Dropped rows put back", LG.drops.length, drops, `<p class="muted">${esc(said("drops_intro"))}</p>${drops.map(dropHtml).join("")}`) : ""}
+    ${tested ? fillQueueHtml() : ""}
+    <p class="muted">Shown: the authorities matching the name filter, in the layers turned on.</p></div>`;
 }
 
 function opinionItem(p) {
@@ -932,7 +1135,6 @@ const PROFILE_GROUPS = [
 ];
 function opinionMatrix(ps, stances) {
   const profiles = sortedAuthorities().filter(a => ps.some(p => p.authority === a.id)).map(a => profile(a, ps));
-  const caseBtn = id => `<button class="linkbtn" data-go="case:${esc(id)}" title="${esc(byId[id].summary)}">${esc(caseLabel(byId[id]))}</button>`;
   const caseOrder = id => M.cases.indexOf(byId[id]);
   const line = pr => `<tr class="${pr.kind === "switch" ? "switch" : ""}"><th class="who"><button class="linkbtn" data-go="authority:${esc(pr.a.id)}">${esc(pr.a.name)}</button></th>
     ${stances.map(st => pr.byStance[st] ? `<td style="--c:${stanceInfo(st)[0]}" data-label="${esc(st.replaceAll("_", " "))}">${[...pr.byStance[st]].sort((x, y) => caseOrder(x) - caseOrder(y)).map(caseBtn).join("")}</td>` : "<td></td>").join("")}</tr>`;
@@ -1070,7 +1272,7 @@ function renderCodes() {
   renderCodeResults();
 }
 
-const RENDER = { grid: renderGrid, opinion: renderOpinions, tensions: renderTensions, codes: renderCodes };
+const RENDER = { grid: renderGrid, opinion: renderOpinions, tensions: renderTensions, logic: renderLogic, codes: renderCodes };
 const TABS = Object.keys(RENDER);
 const parseSel = s => { const [kind, id] = String(s || "").split(/:(.*)/); return Object.hasOwn(DETAIL, kind) && id ? { kind, id } : null; };
 // The principle's starting point, unless the layers hide it or the Codes tab is open with no selection.
@@ -1146,9 +1348,9 @@ const showLoadError = e => { $("#lede").textContent = `Could not load the map ($
 
 // Reassemble the split files into one map, as tools/mapdata.py load_principle does.
 function assemble(principle, caseDocs, registry) {
-  const { id, he, en, stances } = principle;
+  const { id, he, en, stances, feature_schema, feature_labels } = principle;
   const m = {
-    principle: { id, he, en, stances },
+    principle: { id, he, en, stances, feature_schema, feature_labels },
     cases: caseDocs.map(d => d.case),
     positions: caseDocs.flatMap(d => d.positions),
     links: caseDocs.flatMap(d => d.links).concat(principle.links || []),
@@ -1182,9 +1384,12 @@ function renderStarts() {
 async function load(name, sel, scroll = false) {
   clearMap();
   const dir = `data/${encodeURIComponent(name)}`;
+  // The logic check is one tab's data: when it cannot load, that tab says why and the rest of the map still works.
+  const logic = getJson(`${dir}/logic.json`).catch(e => ({ error: e.message }));
   const [registry, sages, principle] = await getAll(["data/authorities.json", "data/sages.json", `${dir}/principle.json`]);
   const caseDocs = await getAll(principle.cases.map(c => `${dir}/cases/${encodeURIComponent(c)}.json`));
-  M = assemble(principle, caseDocs, registry); SAGES = sages.sages;
+  M = { ...assemble(principle, caseDocs, registry), logic: await logic }; SAGES = sages.sages;
+  M.linksById = Object.fromEntries(M.links.map(l => [l.id, l]));
   $("#detail").innerHTML = EMPTY_DETAIL;
   byId = Object.fromEntries([...M.authorities, ...M.cases, ...M.positions, ...(M.external_propositions || [])].map(x => [x.id, x]));
   const index = xs => Object.fromEntries(xs.map(x => [x.id, x]));
@@ -1197,8 +1402,9 @@ async function load(name, sel, scroll = false) {
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab],[data-layer],[data-sim],[data-code-work]");
+  const t = e.target.closest("[data-pos],[data-go],[data-fold],[data-foldall],[data-sum],th.case,th.name[data-auth],[data-tab],[data-layer],[data-sim],[data-code-work],[data-jump]");
   if (!t) return;
+  if (t.dataset.jump) return document.getElementById(t.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });
   if (t.dataset.sim) return startSim(t.dataset.sim);
   if (t.dataset.codeWork !== undefined) { state.codeWork = t.dataset.codeWork; return render(); }
   if (t.dataset.layer) {

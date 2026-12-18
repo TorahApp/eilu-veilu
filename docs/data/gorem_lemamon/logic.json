@@ -6,7 +6,92 @@
    "no"
   ]
  },
+ "feature_labels": {
+  "ikar_mamon": {
+   "label": "the thing itself",
+   "values": {
+    "yes": "money in itself",
+    "no": "not money in itself"
+   }
+  }
+ },
  "possible": false,
+ "lean": "lean/EiluVeilu/GoremLemamon.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
  "left_out": [
   "p_shimon_city_ketzot",
   "p_shimon_document_huna",
@@ -21,6 +106,8 @@
    "reader": "plain",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_chanina_found"
@@ -41,6 +128,8 @@
    "reader": "plain",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_rebrs_fine",
@@ -62,6 +151,8 @@
    "reader": "abaye",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_rebrs_fine",
@@ -84,6 +175,8 @@
    "reader": "rabba",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_meir_ox_rabba"
@@ -104,6 +197,8 @@
    "reader": "rava",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_meir_ox_rava"
@@ -124,6 +219,8 @@
    "reader": "plain",
    "branch": "slaughter by another (R. Yochanan)",
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_shimon_hekdesh_gorem"
@@ -144,6 +241,8 @@
    "reader": "rabba",
    "branch": "slaughter by another (R. Yochanan)",
    "kept": [],
+   "paired": true,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_shimon_chametz_burned",
@@ -165,6 +264,8 @@
    "reader": "rashi",
    "branch": "slaughter by another (R. Yochanan)",
    "kept": [],
+   "paired": true,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_shimon_hekdesh_gorem",
@@ -186,6 +287,8 @@
    "reader": "rabba",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_rabbanan_chametz_burned"
@@ -206,6 +309,8 @@
    "reader": "rav_dimi_b_chanina",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_rabbanan_document_dimi"
@@ -226,6 +331,8 @@
    "reader": "plain",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_rabbanan_witness"
@@ -246,6 +353,8 @@
    "reader": "abaye",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_rabbanan_seclusion",
@@ -267,6 +376,8 @@
    "reader": "plain",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_rambam_fine",
@@ -289,6 +400,8 @@
    "reader": "plain",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_shmuel_found"
@@ -309,6 +422,8 @@
    "reader": "rav_acha_bar_yaakov",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_tk_meilah_acha"
@@ -329,6 +444,8 @@
    "reader": "rav_ashi",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_tk_meilah_ashi"
@@ -351,6 +468,8 @@
    "kept": [
     "p_tk_meilah_yosef"
    ],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_tk_meilah_yosef"
@@ -371,6 +490,8 @@
    "reader": "rav_acha_bar_yaakov",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_ya_meilah_acha"
@@ -391,6 +512,8 @@
    "reader": "rav_ashi",
    "branch": null,
    "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_ya_meilah_ashi"
@@ -413,6 +536,8 @@
    "kept": [
     "p_ya_meilah_yosef"
    ],
+   "paired": false,
+   "verdict": "one_stance",
    "declared": [],
    "rows": [
     "p_ya_meilah_yosef"
@@ -434,6 +559,13 @@
   {
    "row": "p_rabba_document",
    "frame": "rabba/rav_dimi_b_chanina",
+   "reading": {
+    "authority": "rabba",
+    "reader": "rav_dimi_b_chanina",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
    "kind": "no_conflict",
    "S": [
     "ikar_mamon"
@@ -445,6 +577,13 @@
   {
    "row": "p_shimon_document_dimi",
    "frame": "r_shimon/rav_dimi_b_chanina [slaughter by another (R. Yochanan)]",
+   "reading": {
+    "authority": "r_shimon",
+    "reader": "rav_dimi_b_chanina",
+    "branch": "slaughter by another (R. Yochanan)",
+    "kept": [],
+    "paired": true
+   },
    "kind": "no_conflict",
    "S": [
     "ikar_mamon"
