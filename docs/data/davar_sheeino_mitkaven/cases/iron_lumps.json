@@ -1,0 +1,193 @@
+{
+  "case": {
+    "id": "iron_lumps",
+    "title": "Hot iron in cold water",
+    "summary": "On Yom Kippur hot lumps of iron were dropped into cold water to warm it for an aged High Priest, as R. Yehuda reports in a baraita; the water tempers the iron. Abaye: even if it tempers, an unintended result is permitted. The Gemara asks from Abaye's own reading of R. Yoshiya's verse on circumcision as R. Yehuda's, and answers that this holds in the rest of the Torah, while tempering here is rabbinic. Rashi and the Ri read the answer differently.",
+    "refs": [
+      "Yoma 34b:4",
+      "Yoma 34b:5",
+      "Yoma 34b:6"
+    ],
+    "features": {
+      "psik_reisha": "no",
+      "law_level": "rabbinic",
+      "question": "lechatchila"
+    },
+    "features_note": "The Gemara's answer: 'אבל הכא צירוף דרבנן הוא' (Yoma 34b:6); Rashi (Yoma 34b:6:1) contrasts a Torah prohibition such as cutting a baheret. Tosafot (Yoma 34b:6:1) conclude the tempering of the lumps is not certain ('וי\"ל דצירוף עששיות לא הוי פסיק רישיה'). The question is whether the Temple practice was allowed ('והלא מצרף', Yoma 34b:4)."
+  },
+  "positions": [
+    {
+      "id": "p_yehuda_iron_abaye",
+      "authority": "r_yehuda",
+      "case": "iron_lumps",
+      "stance": "yesh",
+      "according_to": "abaye",
+      "status": "maskana",
+      "evidence": "amora_attributes",
+      "refs": [
+        "Yoma 34b:4",
+        "Yoma 34b:5",
+        "Yoma 34b:6"
+      ],
+      "quote_he": "אביי אמר: אפילו תימא שהגיע לצירוף — דבר שאין מתכוין מותר",
+      "note": "The baraita is R. Yehuda's own report ('תניא, אמר רבי יהודה: עששיות של ברזל'), and Abaye's rule defends it; the Gemara's question from Abaye's reading of R. Yehuda (34b:5) treats it so, and its answer limits the permission to the rabbinic tempering ('אבל הכא צירוף דרבנן הוא', 34b:6). The Ri reads 'permitted' as by Torah law only, with a rabbinic ban that does not apply in the Temple (Tosafot on Shabbat 41b:2:1: 'פי' מותר לר' יהודה ולא אסר ליה ר' יהודה דבר שאין מתכוין אלא מדרבנן'; Tosafot on Yoma 34b:6:1: 'ואע\"ג דמדרבנן אסור אין שבות במקדש').",
+      "conditions": {
+        "when": {
+          "law_level": [
+            "rabbinic"
+          ]
+        },
+        "text": "permitted where the prohibition is rabbinic, as the Gemara says tempering is here (the Ri instead rests the permission on there being no rabbinic ban in the Temple)"
+      },
+      "conditions_evidence": "stam_attributes"
+    },
+    {
+      "id": "p_yehuda_iron_rashi",
+      "authority": "r_yehuda",
+      "case": "iron_lumps",
+      "stance": "split",
+      "conditions": {
+        "yesh": {
+          "law_level": [
+            "rabbinic"
+          ]
+        },
+        "ein": {
+          "law_level": [
+            "torah"
+          ]
+        },
+        "text": "forbids an unintended result where the act is a Torah prohibition, permits it where rabbinic"
+      },
+      "conditions_evidence": "commentator",
+      "according_to": "rashi",
+      "status": "contested",
+      "evidence": "commentator",
+      "refs": [
+        "Tosafot on Shabbat 41b:2:1",
+        "Tosafot on Yoma 34b:6:1",
+        "Rashi on Yoma 34b:6:1"
+      ],
+      "quote_he": "דדוקא בדבר שהוא מן התורה אית ליה לר' יהודה דבר שאין מתכוין אסור אבל בצירוף שהוא דרבנן לא",
+      "note": "Rashi reads the answer 'הני מילי באיסורא דאורייתא' and glosses it 'כגון קוצץ בהרת' (Yoma 34b:6:1), as Tosafot report his reading in both places. Tosafot and the Ri reject it (below)."
+    },
+    {
+      "id": "p_yehuda_iron_ri",
+      "authority": "r_yehuda",
+      "case": "iron_lumps",
+      "stance": "split",
+      "conditions": "forbids an unintended result by Torah law in every prohibition but Shabbat; on Shabbat, which needs a planned labour (מלאכת מחשבת), only rabbinically unless the result is certain, and there is no rabbinic ban in the Temple",
+      "conditions_evidence": "commentator",
+      "according_to": "ri",
+      "status": "maskana",
+      "evidence": "commentator",
+      "refs": [
+        "Tosafot on Yoma 34b:6:1",
+        "Tosafot on Shabbat 41b:2:1"
+      ],
+      "quote_he": "הני מילי בכל התורה כולה אסור שאין מתכוין כמתכוין אבל הכא פירוש בשבת דכתיב ביה מלאכת מחשבת",
+      "note": "The Ri: Abaye's 'permitted' means by Torah law, for R. Yehuda too; the rabbinic ban does not apply in the Temple ('אין שבות במקדש'). The schema has no Shabbat-or-not feature, so this condition stays prose."
+    }
+  ],
+  "links": [
+    {
+      "id": "l_yehuda_iron_ri_alt",
+      "type": "alternative_reading",
+      "from": "p_yehuda_iron_ri",
+      "to": "p_yehuda_iron_rashi",
+      "refs": [
+        "Tosafot on Yoma 34b:6:1"
+      ],
+      "quote_he": "על כן נראה לר\"י אביי אמר אפי' תימא שהגיע לצירוף דבר שאין מתכוין מותר פירוש מן התורה",
+      "evidence": "commentator"
+    },
+    {
+      "id": "l_yehuda_iron_vs_milah",
+      "type": "contradicts",
+      "from": "p_yehuda_iron_abaye",
+      "to": "p_yehuda_milah",
+      "refs": [
+        "Yoma 34b:5"
+      ],
+      "quote_he": "ומי אמר אביי הכי? והתניא",
+      "evidence": "stam_attributes",
+      "resolution": {
+        "outcome": "answered",
+        "refs": [
+          "Yoma 34b:6"
+        ],
+        "quote_he": "הני מילי, בכל התורה כולה, אבל הכא צירוף דרבנן הוא",
+        "evidence": "stam_attributes",
+        "according_to": "stam",
+        "note": "R. Yehuda's ban, for which the verse is needed, holds in the rest of the Torah; tempering here is rabbinic."
+      }
+    },
+    {
+      "id": "l_rashi_iron_vs_kettle",
+      "type": "contradicts",
+      "from": "p_yehuda_iron_rashi",
+      "to": "p_yehuda_kettle",
+      "raised_by": "tosafot",
+      "refs": [
+        "Tosafot on Yoma 34b:6:1"
+      ],
+      "quote_he": "ובפרק כירה (שבת דף מא:) משמע דאסר",
+      "evidence": "commentator",
+      "resolution": {
+        "outcome": "answered",
+        "refs": [
+          "Tosafot on Yoma 34b:6:1"
+        ],
+        "quote_he": "אבל מיחם שהוא כלי וצירוף שלו הוא גמר מלאכתו הוי דאורייתא",
+        "evidence": "commentator",
+        "according_to": "tosafot",
+        "note": "Tempering loose lumps is rabbinic, but tempering a kettle finishes a vessel, a Torah labour."
+      }
+    },
+    {
+      "id": "l_rashi_iron_vs_dragging",
+      "type": "contradicts",
+      "from": "p_yehuda_iron_rashi",
+      "to": "p_yehuda_light",
+      "raised_by": "tosafot",
+      "refs": [
+        "Tosafot on Shabbat 41b:2:1",
+        "Tosafot on Yoma 34b:6:1"
+      ],
+      "quote_he": "ומיהו בלאו הכי קשה לפי' דהא ר' יהודה אסר בגרירה במתניתין דביצה",
+      "evidence": "commentator",
+      "resolution": {
+        "outcome": "teyuvta",
+        "refs": [
+          "Tosafot on Shabbat 41b:2:1"
+        ],
+        "quote_he": "לכך נראה לפרש",
+        "evidence": "commentator",
+        "according_to": "tosafot",
+        "note": "Dragging digs only in an unusual way, a rabbinic matter, yet R. Yehuda forbids it; Tosafot drop Rashi's reading for the Ri's."
+      }
+    },
+    {
+      "id": "l_ri_iron_vs_coals",
+      "type": "contradicts",
+      "from": "p_yehuda_iron_ri",
+      "to": "p_yehuda_coals_rav_ashi",
+      "raised_by": "tosafot",
+      "refs": [
+        "Tosafot on Yoma 34b:6:1"
+      ],
+      "quote_he": "אלמא לר' יהודה דבר שאין מתכוין חייב מה\"ת",
+      "evidence": "commentator",
+      "resolution": {
+        "outcome": "answered",
+        "refs": [
+          "Tosafot on Yoma 34b:6:1"
+        ],
+        "quote_he": "ויש לומר דהתם פסיק רישיה הוא",
+        "evidence": "commentator",
+        "according_to": "tosafot",
+        "note": "On the Ri's reading R. Yehuda forbids an unintended result on Shabbat only rabbinically, yet by Rav Ashi he makes the raker of coals liable to a sin offering; the coals are a certain result, which counts as intended."
+      }
+    }
+  ]
+}

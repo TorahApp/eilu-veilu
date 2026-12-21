@@ -1,0 +1,80 @@
+{
+ "case": {
+  "id": "shard_wiping",
+  "title": "Wiping with a shard",
+  "summary": "R. Yochanan forbids wiping oneself with a potsherd on Shabbat. Rava explains the reason as removing hair, and then asks: R. Yochanan rules like an anonymous Mishna, and the Mishna lets a nazir rub his hair. The Gemara concludes with R. Natan bar Oshaya's reason, unrelated to hair.",
+  "refs": [
+   "Shabbat 81b:4",
+   "Shabbat 81b:5"
+  ],
+  "features": {
+   "question": "lechatchila"
+  },
+  "features_note": "R. Yochanan: 'אסור לקנח בחרס בשבת' (Shabbat 81b:4)."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_shard_rava",
+   "authority": "r_yochanan",
+   "case": "shard_wiping",
+   "stance": "ein",
+   "according_to": "rava",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 81b:5"
+   ],
+   "quote_he": "מי אמר רבי יוחנן אסור לקנח בחרס בשבת? אלמא דבר שאין מתכוין — אסור"
+  },
+  {
+   "id": "p_yochanan_shard",
+   "authority": "r_yochanan",
+   "case": "shard_wiping",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 81b:4",
+    "Shabbat 81b:5"
+   ],
+   "quote_he": "אלא מחוורתא כדרב נתן בר אושעיא",
+   "note": "R. Natan bar Oshaya: it is forbidden on weekdays too, and the novelty is that on Shabbat the shard's status as a vessel does not permit it (81b:4)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_shard_alt",
+   "type": "alternative_reading",
+   "from": "p_yochanan_shard",
+   "to": "p_yochanan_shard_rava",
+   "refs": [
+    "Shabbat 81b:5"
+   ],
+   "quote_he": "רבא מתני לה משום השרת נימין",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yochanan_shard_vs_nazir",
+   "type": "contradicts",
+   "from": "p_yochanan_shard_rava",
+   "to": "p_yochanan_nazir_wash",
+   "raised_by": "rava",
+   "refs": [
+    "Shabbat 81b:5"
+   ],
+   "quote_he": "וקשיא ליה דרבי יוחנן אדרבי יוחנן",
+   "evidence": "amora_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Shabbat 81b:5"
+    ],
+    "quote_he": "אלא מחוורתא כדרב נתן בר אושעיא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The ban on the shard is not about hair, so it says nothing about an unintended result."
+   }
+  }
+ ]
+}

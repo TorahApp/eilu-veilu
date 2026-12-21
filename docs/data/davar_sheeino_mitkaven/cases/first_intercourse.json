@@ -1,0 +1,216 @@
+{
+ "case": {
+  "id": "first_intercourse",
+  "title": "First intercourse on Shabbat",
+  "summary": "May a groom complete a first intercourse on Shabbat, given the bleeding? The Gemara frames it through R. Shimon and R. Yehuda. Rav and Shmuel disagree; the Gemara holds Rav follows R. Yehuda but permits because the act damages rather than builds. A baraita's Sages permit; Rabba says they are R. Shimon, and against Abaye's objection that the result is certain he answers that some know how to avoid the bleeding.",
+  "refs": [
+   "Ketubot 5b:3",
+   "Ketubot 5b:5",
+   "Ketubot 5b:8",
+   "Ketubot 6a:2",
+   "Ketubot 6a:3",
+   "Ketubot 6a:4",
+   "Ketubot 6a:5",
+   "Ketubot 6a:6",
+   "Ketubot 6b:8",
+   "Ketubot 6b:9",
+   "Ketubot 6b:10",
+   "Ketubot 6b:11"
+  ],
+  "features": {
+   "psik_reisha": "no",
+   "question": "lechatchila"
+  },
+  "features_note": "By Rabba most are expert in avoiding it, so the bleeding is not certain (Ketubot 6b:10-11; Rashi on Ketubot 6b:11:4: 'הילכך סתמא לאו פסיק רישיה ולא ימות הוא'). The question is whether he may ('מהו לבעול בתחלה בשבת', Ketubot 5b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_intercourse_rabba",
+   "authority": "r_shimon",
+   "case": "first_intercourse",
+   "stance": "yesh",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 6b:9"
+   ],
+   "quote_he": "רבי שמעון היא, דאמר: דבר שאין מתכוין מותר",
+   "note": "Rabba identifies the permitting Sages of the baraita (6b:8) with R. Shimon."
+  },
+  {
+   "id": "p_shimon_intercourse_abaye",
+   "authority": "r_shimon",
+   "case": "first_intercourse",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 6b:10"
+   ],
+   "quote_he": "והא מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+   "note": "Abaye's objection: the bleeding is certain. Rabba answers that some are expert in avoiding it."
+  },
+  {
+   "id": "p_rav_intercourse_permit",
+   "authority": "rav",
+   "case": "first_intercourse",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 6a:2",
+    "Ketubot 6a:3"
+   ],
+   "quote_he": "ורב שרי? והאמר רב שימי בר חזקיה משמיה דרב",
+   "note": "In the school of Rav's version, Rav permits (6a:2). Rashi (6a:3:1) spells out the Gemara's inference: then Rav permits an unintended result. The Gemara's final answer (6a:6) drops that inference."
+  },
+  {
+   "id": "p_rav_halacha_yehuda",
+   "authority": "rav",
+   "case": "first_intercourse",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 6a:5"
+   ],
+   "quote_he": "רב אמר: הלכה כרבי יהודה",
+   "note": "Rashi (6a:5:1): on an unintended result. Also in Shabbat 111b:2, where Rashi (111b:2:1) glosses it the same way."
+  },
+  {
+   "id": "p_rav_intercourse_mekalkel",
+   "authority": "rav",
+   "case": "first_intercourse",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 6a:6"
+   ],
+   "quote_he": "לעולם רב כרבי יהודה סבירא ליה",
+   "note": "Rav permits because the act damages (mekalkel), which R. Yehuda exempts (Rashi 6a:6:2-3), not because an unintended result is permitted."
+  },
+  {
+   "id": "p_shmuel_intercourse",
+   "authority": "shmuel",
+   "case": "first_intercourse",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 6a:5"
+   ],
+   "quote_he": "ושמואל אמר: הלכה כרבי שמעון",
+   "note": "Also in Shabbat 111b:2. Tosafot (Ketubot 6a:6:1) note Shmuel could still forbid here on other grounds."
+  },
+  {
+   "id": "p_chachamim_intercourse",
+   "authority": "chachamim_ketubot_6b",
+   "case": "first_intercourse",
+   "stance": "yesh",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 6b:8",
+    "Ketubot 6b:9"
+   ],
+   "quote_he": "מאן חכמים? אמר רבה: רבי שמעון היא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_chachamim_follow_shimon",
+   "type": "follows_from",
+   "from": "p_chachamim_intercourse",
+   "to": "p_shimon_intercourse_rabba",
+   "refs": [
+    "Ketubot 6b:9"
+   ],
+   "quote_he": "רבי שמעון היא, דאמר: דבר שאין מתכוין מותר",
+   "evidence": "amora_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_shimon_intercourse_defeats_abaye",
+   "type": "defeats_inference",
+   "from": "p_shimon_intercourse_rabba",
+   "to": "p_shimon_intercourse_abaye",
+   "refs": [
+    "Ketubot 6b:10"
+   ],
+   "quote_he": "לא כהללו בבליים שאין בקיאין בהטייה, אלא יש בקיאין בהטייה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rav_mekalkel_alt",
+   "type": "alternative_reading",
+   "from": "p_rav_intercourse_mekalkel",
+   "to": "p_rav_intercourse_permit",
+   "refs": [
+    "Ketubot 6a:6"
+   ],
+   "quote_he": "לעולם רב כרבי יהודה סבירא ליה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_permit_vs_stopper",
+   "type": "contradicts",
+   "from": "p_rav_intercourse_permit",
+   "to": "p_rav_stopper",
+   "refs": [
+    "Ketubot 6a:3"
+   ],
+   "quote_he": "האי מסוכריא דנזייתא — אסור להדוקה ביומא טבא",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 6a:4"
+    ],
+    "quote_he": "בההוא אפילו רבי שמעון מודה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The stopper is a certain result, which even R. Shimon forbids."
+   }
+  },
+  {
+   "id": "l_rav_permit_vs_halacha",
+   "type": "contradicts",
+   "from": "p_rav_intercourse_permit",
+   "to": "p_rav_halacha_yehuda",
+   "refs": [
+    "Ketubot 6a:5"
+   ],
+   "quote_he": "והא אמר רב חייא בר אשי אמר רב: הלכה כרבי יהודה",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 6a:6"
+    ],
+    "quote_he": "לעולם רב כרבי יהודה סבירא ליה, להך לישנא דאמר דם מיפקד פקיד — מקלקל הוא אצל הפתח",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Rav holds like R. Yehuda; he permits because the act damages."
+   }
+  },
+  {
+   "id": "l_rav_shmuel_halacha",
+   "type": "opposes",
+   "from": "p_rav_halacha_yehuda",
+   "to": "p_shmuel_intercourse",
+   "refs": [
+    "Ketubot 6a:5"
+   ],
+   "quote_he": "רב אמר: הלכה כרבי יהודה, ושמואל אמר: הלכה כרבי שמעון",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "hadas_berries",
+  "title": "Picking myrtle berries",
+  "summary": "Picking the berries off a myrtle on a festival makes it fit for the mitzvah. R. Elazar b. R. Shimon permits; Rav Ashi places it where he picks them to eat, R. Elazar following his father. Against the certain-result rule the Gemara answers that he has another myrtle. Rashi: then nothing is repaired. The Aruch: a certain result he gains nothing from is permitted. The Ri: a mitzvah permits it, or it is not certain.",
+  "refs": [
+   "Sukkah 33b:9",
+   "Sukkah 33b:10",
+   "Sukkah 33b:11",
+   "Sukkah 33b:12"
+  ],
+  "features": {
+   "law_level": "rabbinic",
+   "question": "lechatchila"
+  },
+  "features_note": "Removing the berries repairs the myrtle only rabbinically (Tosafot on Shabbat 103a:7:2: 'מיעוט ענבים דלא אסיר אלא מדרבנן'). Whether the repair is certain is disputed: the Aruch's proof assumes it is ('אע\"ג דפסיק רישיה הוא', Tosafot on Ketubot 6a:3:1); Rashi (Sukkah 33b:12:1) and one answer of the Ri say it is not. The baraita rules on what one may do ('אין ממעטין ביום טוב', Sukkah 33b:9)."
+ },
+ "positions": [
+  {
+   "id": "p_rebrs_hadas",
+   "authority": "r_elazar_b_r_shimon",
+   "case": "hadas_berries",
+   "stance": "yesh",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sukkah 33b:10",
+    "Sukkah 33b:12"
+   ],
+   "quote_he": "ורבי אליעזר ברבי שמעון סבר לה כאבוה, דאמר: דבר שאין מתכוין — מותר",
+   "note": "Rav Ashi's explanation of the baraita's 'ממעטין' (33b:9). The text has 'רבי אליעזר ברבי שמעון'; we take him to be R. Elazar b. R. Shimon, R. Shimon's son. The Gemara's answer places it where he has another myrtle (33b:12)."
+  },
+  {
+   "id": "p_aruch_hadas",
+   "authority": "aruch",
+   "case": "hadas_berries",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ],
+     "nicha_lei": [
+      "lo_ichpat",
+      "lo_nicha"
+     ]
+    },
+    "text": "a certain result he gains nothing from"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 6a:3:1",
+    "Tosafot on Yoma 34b:6:1"
+   ],
+   "quote_he": "אלמא כיון דלא ניחא ליה ולא חייש בהאי תיקון שרי אע\"ג דפסיק רישיה הוא",
+   "note": "One of the Aruch's proofs for his rule ('ועיקר ראייתו ... ועוד מייתי ראיה מלולב הגזול', Tosafot on Ketubot 6a:3:1; also Tosafot on Yoma 34b:6:1: 'עוד הביא ראיה')."
+  },
+  {
+   "id": "p_ri_hadas",
+   "authority": "ri",
+   "case": "hadas_berries",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 6a:3:1"
+   ],
+   "quote_he": "וכן ההיא דאית ליה הושענא אחריתי איכא למימר דשרי משום מצוה",
+   "note": "The Ri answers that a mitzvah permits it here, or that with another myrtle he may never use this one, so it is not a certain repair. Tosafot on Sukkah (33b:11:1) give the mitzvah answer too."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rebrs_follows_shimon",
+   "type": "follows_from",
+   "from": "p_rebrs_hadas",
+   "to": "p_shimon_heavy",
+   "refs": [
+    "Sukkah 33b:10"
+   ],
+   "quote_he": "סבר לה כאבוה, דאמר: דבר שאין מתכוין — מותר",
+   "evidence": "amora_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_aruch_ri_hadas",
+   "type": "opposes",
+   "from": "p_aruch_hadas",
+   "to": "p_ri_hadas",
+   "refs": [
+    "Tosafot on Ketubot 6a:3:1"
+   ],
+   "quote_he": "וראיות הערוך אינן ראיות",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "case": {
+  "id": "barrel_stopper",
+  "title": "Tightening a barrel stopper",
+  "summary": "Rav forbids tightening a cloth stopper in a barrel's tap on a festival. Rashi: because it wrings out liquid, unintended. The Gemara says even R. Shimon agrees, since the wringing is certain. Rabbeinu Tam objects that wringing wine is not laundering, and that wringing a liquid that goes to waste is a certain result he gains nothing from, which the Aruch permits; the Ri answers that such a result is still forbidden to start with.",
+  "refs": [
+   "Shabbat 111a:9",
+   "Shabbat 111b:1",
+   "Ketubot 6a:3",
+   "Ketubot 6a:4"
+  ],
+  "features": {
+   "psik_reisha": "yes",
+   "question": "lechatchila"
+  },
+  "features_note": "The Gemara answers with the certain-result rule (Shabbat 111b:1, Ketubot 6a:4); Rashi (Shabbat 111b:1:1) names the wringing as the result. Whether he gains from it is left out: Rabbeinu Tam and the Ri place the stopper in the side, where the wine goes to waste (Tosafot on Ketubot 6a:3:1: 'כיון שהנסחט הולך לאיבוד'), while the Aruch, as the Beit Yosef (Orach Chayim 320:17:1) cites him, places it at the top, where the wine runs into the vessel and he gains from it ('ומפני שהמשקה נסחט לתוך הכלי אסור שהוא נהנה בסחיטתו'). Rav: 'אסור להדוקה ביומא טבא' (Ketubot 6a:3)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_stopper",
+   "authority": "rav",
+   "case": "barrel_stopper",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ]
+    },
+    "text": "where the result is certain"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 6a:3",
+    "Ketubot 6a:4"
+   ],
+   "quote_he": "אסור להדוקה ביומא טבא",
+   "note": "Rav's ruling as Ketubot 6a:3 quotes it; Shabbat 111b:1 has it as 'אסיר להדוקיה ביומא טבא'. Rashi (Shabbat 111b:1:1): though he does not intend to wring, it is forbidden."
+  },
+  {
+   "id": "p_shimon_stopper",
+   "authority": "r_shimon",
+   "case": "barrel_stopper",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ]
+    },
+    "text": "where the result is certain"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 111b:1",
+    "Ketubot 6a:4"
+   ],
+   "quote_he": "בההוא אפילו רבי שמעון מודה"
+  },
+  {
+   "id": "p_rt_stopper",
+   "authority": "rabbeinu_tam",
+   "case": "barrel_stopper",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ],
+     "nicha_lei": [
+      "lo_ichpat",
+      "lo_nicha"
+     ]
+    },
+    "text": "a certain result he gains nothing from"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 6a:3:1"
+   ],
+   "quote_he": "כיון שהנסחט הולך לאיבוד אע\"ג דהוי פסיק רישיה",
+   "note": "Rabbeinu Tam: wringing wine is not laundering, and taking the wine out (mefarek) is not forbidden here because it goes to waste. Tosafot set the Aruch's rule beside his ('וכן פירש בערוך דכל פסיק רישיה דלא ניחא ליה שרי')."
+  },
+  {
+   "id": "p_ri_stopper",
+   "authority": "ri",
+   "case": "barrel_stopper",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ],
+     "nicha_lei": [
+      "lo_ichpat",
+      "lo_nicha"
+     ]
+    },
+    "text": "a certain result he gains nothing from"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 6a:3:1"
+   ],
+   "quote_he": "ואף ע\"ג דהוי פסיק רישיה דלא ניחא ליה אסור לכתחילה לר\"ש",
+   "note": "The Ri: a certain result one gains nothing from is still forbidden to start with for R. Shimon, like a labour not needed for itself."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_stopper_follows_bird",
+   "type": "follows_from",
+   "from": "p_shimon_stopper",
+   "to": "p_shimon_bird_rava",
+   "refs": [
+    "Shabbat 111b:1"
+   ],
+   "quote_he": "דאביי ורבא דאמרי תרווייהו: מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rt_ri_stopper",
+   "type": "opposes",
+   "from": "p_rt_stopper",
+   "to": "p_ri_stopper",
+   "refs": [
+    "Tosafot on Ketubot 6a:3:1"
+   ],
+   "quote_he": "ונראה לר\"י דלא קשה מידי",
+   "evidence": "commentator"
+  }
+ ]
+}

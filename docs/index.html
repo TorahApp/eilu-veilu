@@ -321,16 +321,18 @@ const START = {
     ["Narrowed", "position:p_shimon_document_huna"], ["Three readings", "position:p_tk_meilah_yosef"], ["Code", "position:p_rambam_seclusion"]] },
   ein_adam_motzi_devarav_levatala: { start: "position:p_meir_under_month", picks: [
     ["Tosafot's question", "position:p_rav_slave_rabba"], ["Code contradiction", "position:p_rambam_self"], ["Retraction", "position:p_bsh_lentils_chizkiyah"]] },
+  davar_sheeino_mitkaven: { start: "position:p_shimon_light", picks: [
+    ["Refuted reading", "position:p_shimon_light_yirmeya"], ["Tosafot's question", "position:p_shimon_snail_rashi"], ["Kashya", "position:p_rav_intercourse_permit"]] },
 };
 // Layers a reader can hide. Tannaim and Amoraim are the Bavli; a Rishon who comments on the Gemara
 // itself is with Tosafot; every other Rishon or Acharon is a code or a code's commentator.
 const LAYERS = {
   bavli: ["Bavli", "Tannaim, Amoraim and the anonymous Gemara"],
-  tosafot: ["Tosafot", "Tosafot, and Rashi, the Ran and Tosafot Rid on the Gemara. Their questions between two Bavli rows are listed in the Tensions tab, with the Bavli rows hidden from the grid."],
+  tosafot: ["Tosafot", "Tosafot, and Rashi, the Ran and Tosafot Rid on the Gemara, with the Rishonim Tosafot report (the Aruch, Rabbeinu Tam, the Ri). Their questions between two Bavli rows are listed in the Tensions tab, with the Bavli rows hidden from the grid."],
   codes: ["Codes", "Rambam, Shulchan Arukh, Rema and their commentators"],
 };
 const TALMUDIC = new Set(["Tanna", "Amora"]);
-const ON_THE_GEMARA = new Set(["tosafot", "rashi", "ran", "tosafot_rid"]);
+const ON_THE_GEMARA = new Set(["tosafot", "rashi", "ran", "tosafot_rid", "aruch", "rabbeinu_tam", "ri"]);
 const layers = new Set(Object.keys(LAYERS));
 const authLayer = a => TALMUDIC.has(a.era) ? "bavli" : ON_THE_GEMARA.has(a.id) ? "tosafot" : "codes";
 // A Bavli sage's position as a later commentator reads it (Tosafot's reading of R. Yose) is in that commentator's layer.

@@ -1,0 +1,102 @@
+{
+  "case": {
+    "id": "door_lamp",
+    "title": "Lamp behind a door",
+    "summary": "A baraita lets one open and close a door in the usual way though a lamp behind it may go out. Rav cursed it. The Gemara rejects that Rav cursed it only for following R. Shimon: here even R. Shimon agrees, since the result is certain.",
+    "refs": [
+      "Shabbat 120b:4",
+      "Shabbat 120b:5"
+    ],
+    "features": {
+      "psik_reisha": "yes",
+      "question": "lechatchila"
+    },
+    "features_note": "The wind certainly puts the lamp out (Rashi on Shabbat 120b:5:1: 'והכא נמי הרוח מכבהו'), which is why the Gemara invokes the certain-result rule (120b:5). The baraita rules on what one may do ('פותח ונועל כדרכו', Shabbat 120b:4)."
+  },
+  "positions": [
+    {
+      "id": "p_baraita_lamp",
+      "authority": "baraita_door_lamp",
+      "case": "door_lamp",
+      "stance": "yesh",
+      "according_to": "stam",
+      "status": "rejected",
+      "evidence": "stam_attributes",
+      "refs": [
+        "Shabbat 120b:4"
+      ],
+      "quote_he": "נר שאחורי הדלת — פותח ונועל כדרכו, ואם כבתה — כבתה",
+      "note": "Rav curses this teaching; the Gemara first supposes it was taught like R. Shimon ('ותנא קתני לה כרבי שמעון')."
+    },
+    {
+      "id": "p_rav_lamp",
+      "authority": "rav",
+      "case": "door_lamp",
+      "stance": "ein",
+      "conditions": {
+        "when": {
+          "psik_reisha": [
+            "yes"
+          ]
+        },
+        "text": "where the result is certain"
+      },
+      "conditions_evidence": "stam_attributes",
+      "according_to": "stam",
+      "status": "maskana",
+      "evidence": "stam_attributes",
+      "refs": [
+        "Shabbat 120b:4",
+        "Shabbat 120b:5"
+      ],
+      "quote_he": "לייט עלה רב",
+      "note": "The Gemara first asks whether Rav cursed it because he holds like R. Yehuda (Rashi 120b:4:2: who forbids an unintended result), and answers that even R. Shimon would forbid here."
+    },
+    {
+      "id": "p_shimon_lamp",
+      "authority": "r_shimon",
+      "case": "door_lamp",
+      "stance": "ein",
+      "conditions": {
+        "when": {
+          "psik_reisha": [
+            "yes"
+          ]
+        },
+        "text": "where the result is certain"
+      },
+      "conditions_evidence": "stam_attributes",
+      "according_to": "stam",
+      "status": "maskana",
+      "evidence": "stam_attributes",
+      "refs": [
+        "Shabbat 120b:5"
+      ],
+      "quote_he": "בהא אפילו רבי שמעון מודה"
+    }
+  ],
+  "links": [
+    {
+      "id": "l_rav_baraita_lamp",
+      "type": "opposes",
+      "from": "p_rav_lamp",
+      "to": "p_baraita_lamp",
+      "refs": [
+        "Shabbat 120b:4"
+      ],
+      "quote_he": "לייט עלה רב",
+      "evidence": "stam_attributes"
+    },
+    {
+      "id": "l_shimon_lamp_follows_bird",
+      "type": "follows_from",
+      "from": "p_shimon_lamp",
+      "to": "p_shimon_bird_rava",
+      "refs": [
+        "Shabbat 120b:5"
+      ],
+      "quote_he": "דהא אביי ורבא דאמרי תרוייהו: מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+      "evidence": "stam_attributes"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+ "case": {
+  "id": "weeding_field_lechatchila",
+  "title": "May he weed another's field",
+  "summary": "The Rishonim ask whether the friend's-field case is permitted from the start. The Aruch (as Tosafot report) learns from it that a certain result he gains nothing from is permitted, without even a rabbinic ban; Tosafot say the Gemara only frees him from a sin offering, and it remains forbidden.",
+  "refs": [
+   "Tosafot on Shabbat 103a:7:2",
+   "Beit Yosef, Orach Chayim 320:17:1"
+  ],
+  "features": {
+   "psik_reisha": "yes",
+   "nicha_lei": "lo_ichpat",
+   "law_level": "torah",
+   "question": "lechatchila"
+  },
+  "features_note": "The same case as the friend's field (Rashi on Shabbat 103a:7:3: 'לא איכפת ליה ליפות'). The question is whether it is permitted to start with (Tosafot on Shabbat 103a:7:2: 'מותר לכתחילה', 'היינו דלא מיחייב חטאת אבל איסורא איכא')."
+ },
+ "positions": [
+  {
+   "id": "p_aruch_field",
+   "authority": "aruch",
+   "case": "weeding_field_lechatchila",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ],
+     "nicha_lei": [
+      "lo_ichpat",
+      "lo_nicha"
+     ]
+    },
+    "text": "a certain result he gains nothing from"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 103a:7:2"
+   ],
+   "quote_he": "דבפסיק רישיה דלא ניחא ליה כגון דקעביד בארעא דחבריה",
+   "note": "The Aruch: permitted from the start, without even a rabbinic prohibition ('מותר לכתחילה ואפילו איסור דרבנן ליכא'). His 'לא ניחא ליה' here means he gains nothing."
+  },
+  {
+   "id": "p_tosafot_field",
+   "authority": "tosafot",
+   "case": "weeding_field_lechatchila",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ],
+     "nicha_lei": [
+      "lo_ichpat",
+      "lo_nicha"
+     ]
+    },
+    "text": "a certain result he gains nothing from"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Shabbat 103a:7:2"
+   ],
+   "quote_he": "היינו דלא מיחייב חטאת אבל איסורא איכא",
+   "note": "Exempt from a sin offering but forbidden; Tosafot agree on the exemption."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_aruch_tosafot_field",
+   "type": "opposes",
+   "from": "p_aruch_field",
+   "to": "p_tosafot_field",
+   "refs": [
+    "Tosafot on Shabbat 103a:7:2"
+   ],
+   "quote_he": "היינו דלא מיחייב חטאת אבל איסורא איכא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_aruch_learns_from_field",
+   "type": "follows_from",
+   "from": "p_aruch_field",
+   "to": "p_shimon_field",
+   "refs": [
+    "Beit Yosef, Orach Chayim 320:17:1"
+   ],
+   "quote_he": "דממקום זה וממקומות אחרים למד בעל הערוך דפסיק רישיה דלא ניחא ליה מותר לכתחלה",
+   "evidence": "commentator",
+   "basis": "derivation",
+   "note": "Tosafot (Shabbat 103a:7:2) answer that the Gemara there speaks of the sin offering only."
+  }
+ ]
+}

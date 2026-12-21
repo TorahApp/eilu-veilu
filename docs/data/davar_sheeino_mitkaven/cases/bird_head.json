@@ -1,0 +1,92 @@
+{
+  "case": {
+    "id": "bird_head",
+    "title": "Cutting off a head",
+    "summary": "Abaye and Rava say R. Shimon agrees where the forbidden result is certain: 'cut off its head and let it not die'. The Rambam's example is one who cuts off a bird's head on Shabbat as a toy for a child.",
+    "refs": [
+      "Shabbat 75a:6",
+      "Shabbat 103a:7",
+      "Shabbat 111b:1",
+      "Shabbat 133a:3",
+      "Sukkah 33b:11",
+      "Ketubot 6a:4",
+      "Mishneh Torah, Sabbath 1:6"
+    ],
+    "features": {
+      "psik_reisha": "yes",
+      "law_level": "torah",
+      "question": "chatat"
+    },
+    "features_note": "The death is certain ('שהדבר ידוע שאי אפשר שיחתך ראש החי ויחיה', Mishneh Torah, Sabbath 1:6; Rashi on Sukkah 33b:11:1: 'דכיון דא\"א שלא תמות כמתכוין חשיב ליה'). The Rambam makes him liable ('חיב', Mishneh Torah, Sabbath 1:6), a Torah penalty."
+  },
+  "positions": [
+    {
+      "id": "p_shimon_bird_rava",
+      "authority": "r_shimon",
+      "case": "bird_head",
+      "stance": "ein",
+      "conditions": {
+        "when": {
+          "psik_reisha": [
+            "yes"
+          ],
+          "question": [
+            "chatat",
+            "lechatchila"
+          ]
+        },
+        "text": "where the result is certain"
+      },
+      "conditions_evidence": "amora_attributes",
+      "according_to": "rava",
+      "status": "maskana",
+      "evidence": "amora_attributes",
+      "refs": [
+        "Shabbat 75a:6",
+        "Shabbat 103a:7",
+        "Shabbat 111b:1",
+        "Shabbat 133a:3",
+        "Sukkah 33b:11",
+        "Ketubot 6a:4"
+      ],
+      "quote_he": "מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+      "note": "Abaye and Rava both say it; per Shabbat 133a:3 Abaye took it from Rava ('בתר דשמעה מרבא סברה')."
+    },
+    {
+      "id": "p_rambam_bird",
+      "authority": "rambam",
+      "case": "bird_head",
+      "stance": "ein",
+      "conditions": {
+        "when": {
+          "psik_reisha": [
+            "yes"
+          ]
+        },
+        "text": "where the result is certain"
+      },
+      "conditions_evidence": "explicit",
+      "according_to": "self",
+      "status": "maskana",
+      "evidence": "explicit",
+      "refs": [
+        "Mishneh Torah, Sabbath 1:6"
+      ],
+      "quote_he": "אף על פי שלא נתכון לה חיב. שהדבר ידוע שאי אפשר שלא תעשה אותה מלאכה"
+    }
+  ],
+  "links": [
+    {
+      "id": "l_rambam_bird_rules_like_abaye_rava",
+      "type": "rules_like",
+      "from": "p_rambam_bird",
+      "to": "p_shimon_bird_rava",
+      "according_to": "maggid_mishneh",
+      "refs": [
+        "Maggid Mishneh on Mishneh Torah, Sabbath 1:6:1"
+      ],
+      "quote_he": "מודה רבי שמעון בפסיק רישיה ולא ימות",
+      "evidence": "commentator"
+    }
+  ]
+}

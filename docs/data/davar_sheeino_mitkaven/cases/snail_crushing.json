@@ -1,0 +1,211 @@
+{
+ "case": {
+  "id": "snail_crushing",
+  "title": "Crushing a snail",
+  "summary": "One who traps a chilazon (the dye snail) and crushes it is liable only once, say the Sages of the baraita. Rava explains why they do not count taking its life: even if he crushed it alive, he is unaware of the killing. Against the certain-result rule the Gemara answers that he wants it to stay alive, for a clearer dye. Rashi and Tosafot disagree on which certain results R. Shimon agrees to.",
+  "refs": [
+   "Shabbat 75a:5",
+   "Shabbat 75a:6"
+  ],
+  "features": {
+   "psik_reisha": "yes",
+   "nicha_lei": "lo_nicha",
+   "law_level": "torah",
+   "question": "chatat"
+  },
+  "features_note": "Tosafot (Shabbat 75a:6:2): 'אע\"ג דהוי פסיק רישיה'. He prefers it alive ('דכמה דאית ביה נשמה טפי ניחא ליה', Shabbat 75a:6; Rashi on Shabbat 75a:6:2: 'וטורח לשומרו שלא ימות'). The question is a sin offering for taking a life, a Torah liability (Shabbat 75a:5: 'אינו חייב אלא אחת')."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_snail_rava",
+   "authority": "rabbanan_shabbat_75a",
+   "case": "snail_crushing",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "chatat"
+     ]
+    },
+    "text": "exempt from a sin offering for the killing"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 75a:6"
+   ],
+   "quote_he": "אפילו תימא שפצעו חי, מתעסק הוא אצל נטילת נשמה",
+   "note": "Rava explains the Sages' 'אינו חייב אלא אחת' (75a:5). Rashi (75a:6:1): he does not intend it to die. Tosafot (75a:6:1): 'מתעסק' here means an unintended act."
+  },
+  {
+   "id": "p_shimon_snail_stam",
+   "authority": "r_shimon",
+   "case": "snail_crushing",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ],
+     "nicha_lei": [
+      "lo_nicha"
+     ],
+     "question": [
+      "chatat"
+     ]
+    },
+    "text": "exempt from a sin offering for a certain result he wants not to happen"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 75a:6"
+   ],
+   "quote_he": "שאני הכא, דכמה דאית ביה נשמה טפי ניחא ליה",
+   "note": "The Gemara answers the certain-result rule for the Sages, who hold like R. Shimon here: he wants the snail alive."
+  },
+  {
+   "id": "p_shimon_snail_rashi",
+   "authority": "r_shimon",
+   "case": "snail_crushing",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "nicha_lei": [
+      "lo_nicha"
+     ],
+     "question": [
+      "chatat"
+     ]
+    },
+    "ein": {
+     "psik_reisha": [
+      "yes"
+     ],
+     "nicha_lei": [
+      "nicha",
+      "lo_ichpat"
+     ]
+    },
+    "text": "a certain result binds him when he wants it or does not care; when he wants it not to happen he is exempt from a sin offering"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Shabbat 75a:6:2"
+   ],
+   "quote_he": "וכי מודה ר' שמעון במידי דלא איכפת ליה אי מיתרמי",
+   "note": "Rashi: R. Shimon agrees to a certain result he does not care about; where he actively wants it not to happen, as here, it is only an unintended act ('אין כאן אלא מתעסק'), so he is exempt."
+  },
+  {
+   "id": "p_shimon_snail_tosafot",
+   "authority": "r_shimon",
+   "case": "snail_crushing",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 75a:6:2"
+   ],
+   "quote_he": "אע\"ג דהוי פסיק רישיה דמודה ר\"ש הכא מיפטר משום דהוי מלאכה שאינה צריכה לגופה",
+   "note": "Tosafot: R. Shimon agrees to a certain result only where he wants it ('ה\"מ במידי דניחא ליה'); here the exemption rests on a labour not needed for itself."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rabbanan_snail_follows_shimon",
+   "type": "follows_from",
+   "from": "p_rabbanan_snail_rava",
+   "to": "p_shimon_snail_stam",
+   "refs": [
+    "Shabbat 75a:6"
+   ],
+   "quote_he": "והא אביי ורבא דאמרי תרווייהו: מודה רבי שמעון",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_shimon_snail_rashi_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_snail_rashi",
+   "to": "p_shimon_snail_stam",
+   "refs": [
+    "Rashi on Shabbat 75a:6:2"
+   ],
+   "quote_he": "וכי מודה ר' שמעון במידי דלא איכפת ליה אי מיתרמי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shimon_snail_tosafot_mshtzl",
+   "type": "depends_on",
+   "from": "p_shimon_snail_tosafot",
+   "to": "x_shimon_mshtzl",
+   "refs": [
+    "Tosafot on Shabbat 75a:6:2"
+   ],
+   "quote_he": "הכא מיפטר משום דהוי מלאכה שאינה צריכה לגופה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shimon_snail_tosafot_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_snail_tosafot",
+   "to": "p_shimon_snail_rashi",
+   "refs": [
+    "Tosafot on Shabbat 75a:6:2"
+   ],
+   "quote_he": "ורש\"י פי' דהא דמודה ר\"ש בפסיק רישיה היינו במאי דלא איכפת ליה אי מתרמי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rashi_snail_vs_field",
+   "type": "contradicts",
+   "from": "p_shimon_snail_rashi",
+   "to": "p_shimon_field",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Shabbat 75a:6:2"
+   ],
+   "quote_he": "וליתא דהא מזרד זרדין בארעא דחבריה פטר ר\"ש",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "teyuvta",
+    "refs": [
+     "Tosafot on Shabbat 75a:6:2"
+    ],
+    "quote_he": "וליתא דהא מזרד זרדין בארעא דחבריה פטר ר\"ש בפ' הבונה",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "Tosafot reject Rashi's line, since in another's field he does not care, yet R. Shimon exempts; they draw it at whether he wants the result instead."
+   }
+  },
+  {
+   "id": "l_shimon_snail_stam_vs_bird",
+   "type": "contradicts",
+   "from": "p_shimon_snail_stam",
+   "to": "p_shimon_bird_rava",
+   "refs": [
+    "Shabbat 75a:6"
+   ],
+   "quote_he": "והא אביי ורבא דאמרי תרווייהו: מודה רבי שמעון ב״פסיק רישיה ולא ימות״!",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Shabbat 75a:6"
+    ],
+    "quote_he": "שאני הכא, דכמה דאית ביה נשמה טפי ניחא ליה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "He wants the snail alive, for a clearer dye."
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "case": {
+  "id": "nazir_washing",
+  "title": "Nazir washing his hair",
+  "summary": "A nazir may rub and part his hair, though a hair may fall out. The Gemara assigns this to R. Shimon. R. Yochanan, who rules like an anonymous Mishna, is thereby committed to it (Shabbat 81b).",
+  "refs": [
+   "Nazir 42a:8",
+   "Nazir 42a:9",
+   "Shabbat 81b:5"
+  ],
+  "features": {
+   "psik_reisha": "no",
+   "question": "lechatchila"
+  },
+  "features_note": "Rubbing does not always remove hair (Rashi on Shabbat 81b:5:3: 'פעמים שאינו משיר'; Rambam, Nazariteship 5:14: 'ואפשר שלא ישיר'). The Mishna rules on what a nazir may do ('נזיר חופף ומפספס', Nazir 42a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_nazir_wash",
+   "authority": "r_shimon",
+   "case": "nazir_washing",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nazir 42a:9"
+   ],
+   "quote_he": "חופף ומפספס, מני? רבי שמעון היא, דאמר: דבר שאין מתכוין — מותר"
+  },
+  {
+   "id": "p_yochanan_nazir_wash",
+   "authority": "r_yochanan",
+   "case": "nazir_washing",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 81b:5"
+   ],
+   "quote_he": "והאמר רבי יוחנן: הלכה כסתם משנה. ותנן: נזיר חופף ומפספס, אבל לא סורק",
+   "note": "Rava derives R. Yochanan's view from his rule that the halacha follows an anonymous Mishna. Rashi (Shabbat 81b:4:4) also cites R. Yochanan permitting an unintended result later in that sugya."
+  },
+  {
+   "id": "p_rambam_nazir_wash",
+   "authority": "rambam",
+   "case": "nazir_washing",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Nazariteship 5:14"
+   ],
+   "quote_he": "ואם נפל שער אינו חושש שהרי אין כונתו להשיר ואפשר שלא ישיר"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_nazir_follows_shimon",
+   "type": "follows_from",
+   "from": "p_yochanan_nazir_wash",
+   "to": "p_shimon_nazir_wash",
+   "refs": [
+    "Shabbat 81b:5"
+   ],
+   "quote_he": "הלכה כסתם משנה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_nazir_rules_like_shimon",
+   "type": "rules_like",
+   "from": "p_rambam_nazir_wash",
+   "to": "p_shimon_nazir_wash",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Nazariteship 5:14"
+   ],
+   "quote_he": "שהרי אין כונתו להשיר ואפשר שלא ישיר",
+   "evidence": "explicit"
+  }
+ ]
+}

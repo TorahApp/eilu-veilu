@@ -1,0 +1,189 @@
+{
+ "case": {
+  "id": "raking_coals",
+  "title": "Raking coals",
+  "summary": "One who rakes coals on Shabbat: the first Tanna makes him liable to one sin offering, R. Elazar b. R. Tzadok to two, for extinguishing the upper coals and kindling the lower. Rav Ashi: he meant to extinguish and they flared up by themselves; the first Tanna exempts for the kindling like R. Shimon, R. Elazar b. R. Tzadok obligates like R. Yehuda. Tosafot ask how R. Shimon can exempt a result so certain that R. Yehuda obligates a sin offering.",
+  "refs": [
+   "Keritot 20a:9",
+   "Keritot 20b:4"
+  ],
+  "features": {
+   "psik_reisha": "yes",
+   "law_level": "torah",
+   "question": "chatat"
+  },
+  "features_note": "Tosafot (Sukkah 33b:11:1): it must be a certain result, since R. Yehuda obligates ('ועל כרחיך פסיק רישיה הוא מדמחייב לרבי יהודה'). The liability is a sin offering (Keritot 20a:9: 'חייב חטאת', 'חייב שתים'). Whether he cares about the kindling is left out, since Tosafot differ: 'דאין חושש בהבערתם' (Sukkah 33b:11:1) against 'לא ניחא ליה בהבערת התחתונות כלל שהרי בא לכבות' (Shabbat 41b:2:1) and 'היכא דקשה לו בהבערתה' (Yoma 34b:6:1)."
+ },
+ "positions": [
+  {
+   "id": "p_tk_coals",
+   "authority": "tk_keritot_20b",
+   "case": "raking_coals",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "chatat"
+     ]
+    },
+    "text": "exempt from a sin offering for the kindling"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Keritot 20b:4",
+    "Keritot 20a:9"
+   ],
+   "quote_he": "ותנא קמא סבר לה כרבי שמעון, דאמר: דבר שאין מתכוין – פטור",
+   "note": "The first Tanna makes him liable once ('חייב חטאת', 20a:9), for the extinguishing he meant; by Rav Ashi he is exempt for the kindling."
+  },
+  {
+   "id": "p_rebrt_coals",
+   "authority": "r_elazar_b_r_tzadok",
+   "case": "raking_coals",
+   "stance": "ein",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Keritot 20b:4",
+    "Keritot 20a:9"
+   ],
+   "quote_he": "ורבי אליעזר ברבי צדוק סבר לה כרבי יהודה, דאמר: דבר שאין מתכוין – חייב",
+   "note": "The text has 'רבי אליעזר ברבי צדוק'; the sage registry knows him as R. Elazar b. R. Tzadok. R. Shimon b. Elazar transmits his view ('חייב שתים', 20a:9)."
+  },
+  {
+   "id": "p_shimon_coals_rav_ashi",
+   "authority": "r_shimon",
+   "case": "raking_coals",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "chatat"
+     ]
+    },
+    "text": "exempt from a sin offering"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Keritot 20b:4"
+   ],
+   "quote_he": "רבי שמעון, דאמר: דבר שאין מתכוין – פטור"
+  },
+  {
+   "id": "p_shimon_coals_tosafot",
+   "authority": "r_shimon",
+   "case": "raking_coals",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Sukkah 33b:11:1"
+   ],
+   "quote_he": "לכך פטור לר\"ש משום דהוי מלאכה שאינה צריכה לגופה",
+   "note": "Tosafot: here 'unintended' means he does not care about the flaring, and R. Shimon exempts because it is a labour not needed for itself. A separate baraita (Keritot 20b:5), on raking coals to warm himself, gives its dispute in those terms."
+  },
+  {
+   "id": "p_yehuda_coals_rav_ashi",
+   "authority": "r_yehuda",
+   "case": "raking_coals",
+   "stance": "ein",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Keritot 20b:4"
+   ],
+   "quote_he": "רבי יהודה, דאמר: דבר שאין מתכוין – חייב",
+   "note": "Rav Ashi gives R. Yehuda's rule as liability ('חייב') in explaining R. Elazar b. R. Tzadok, who follows him."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tk_coals_follows_shimon",
+   "type": "follows_from",
+   "from": "p_tk_coals",
+   "to": "p_shimon_coals_rav_ashi",
+   "refs": [
+    "Keritot 20b:4"
+   ],
+   "quote_he": "ותנא קמא סבר לה כרבי שמעון",
+   "evidence": "amora_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_tk_rebrt_coals",
+   "type": "opposes",
+   "from": "p_tk_coals",
+   "to": "p_rebrt_coals",
+   "refs": [
+    "Keritot 20b:4"
+   ],
+   "quote_he": "כגון שנתכוין לכבות והובערו מאיליהן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_shimon_coals_tosafot_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_coals_tosafot",
+   "to": "p_shimon_coals_rav_ashi",
+   "refs": [
+    "Tosafot on Sukkah 33b:11:1"
+   ],
+   "quote_he": "וי\"ל דאין מתכוין דהתם היינו דאין חושש בהבערתם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shimon_coals_tosafot_mshtzl",
+   "type": "depends_on",
+   "from": "p_shimon_coals_tosafot",
+   "to": "x_shimon_mshtzl",
+   "refs": [
+    "Tosafot on Sukkah 33b:11:1"
+   ],
+   "quote_he": "משום דהוי מלאכה שאינה צריכה לגופה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shimon_coals_vs_bird",
+   "type": "contradicts",
+   "from": "p_shimon_coals_rav_ashi",
+   "to": "p_shimon_bird_rava",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Sukkah 33b:11:1"
+   ],
+   "quote_he": "ועל כרחיך פסיק רישיה הוא מדמחייב לרבי יהודה",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Sukkah 33b:11:1"
+    ],
+    "quote_he": "וי\"ל דאין מתכוין דהתם היינו דאין חושש בהבערתם לכך פטור לר\"ש משום דהוי מלאכה שאינה צריכה לגופה",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "R. Shimon's exemption here rests on a labour not needed for itself, not on the unintended-result rule."
+   }
+  },
+  {
+   "id": "l_rebrt_coals_follows_yehuda",
+   "type": "follows_from",
+   "from": "p_rebrt_coals",
+   "to": "p_yehuda_coals_rav_ashi",
+   "refs": [
+    "Keritot 20b:4"
+   ],
+   "quote_he": "ורבי אליעזר ברבי צדוק סבר לה כרבי יהודה",
+   "evidence": "amora_attributes",
+   "basis": "agreement"
+  }
+ ]
+}

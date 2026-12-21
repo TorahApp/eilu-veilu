@@ -1,0 +1,119 @@
+{
+ "case": {
+  "id": "nazir_combing",
+  "title": "Nazir combing his hair",
+  "summary": "The same Mishna forbids the nazir to comb his hair. The Gemara first assigns this clause to the Sages (R. Yehuda); Rabba keeps the whole Mishna as R. Shimon's, since one who combs means to remove loose hairs. Rashi explains that combing certainly removes hair.",
+  "refs": [
+   "Nazir 42a:8",
+   "Nazir 42a:9",
+   "Nazir 42a:10",
+   "Shabbat 81b:5"
+  ],
+  "features": {
+   "psik_reisha": "yes",
+   "question": "lechatchila"
+  },
+  "features_note": "Combing certainly removes hair (Rashi on Shabbat 81b:5:3: 'דודאי משיר שיער'; Rambam, Nazariteship 5:14: 'מפני שמשרת את השער ודאי'). The Mishna rules on what a nazir may do ('אבל לא סורק', Nazir 42a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_nazir_comb_rashi",
+   "authority": "r_yehuda",
+   "case": "nazir_combing",
+   "stance": "ein",
+   "according_to": "rashi",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Nazir 42a:9:1",
+    "Nazir 42a:9"
+   ],
+   "quote_he": "אתאן - לר\"י דאמר דבר שאין מתכוין אסור",
+   "note": "The Gemara assigns the comb clause to 'the Sages' ('אבל לא סורק — אתאן לרבנן', Nazir 42a:9); Rashi identifies them as R. Yehuda. Rabba's answer makes the split attribution unnecessary."
+  },
+  {
+   "id": "p_shimon_nazir_comb_rabba",
+   "authority": "r_shimon",
+   "case": "nazir_combing",
+   "stance": "not_this_principle",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nazir 42a:10"
+   ],
+   "quote_he": "כולה רבי שמעון היא, כל הסורק — להסיר נימין מדולדלות מתכוין",
+   "note": "Rabba: combing is intended removal of hair, so it is not an unintended result at all."
+  },
+  {
+   "id": "p_shimon_nazir_comb_rashi",
+   "authority": "r_shimon",
+   "case": "nazir_combing",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ]
+    },
+    "text": "where the result is certain"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Shabbat 81b:5:3"
+   ],
+   "quote_he": "אבל לא סורק - במסרק דודאי משיר שיער ומודה ר' שמעון בפסיק רישיה ולא ימות",
+   "note": "Rashi on Shabbat explains the comb clause by the certain result, rather than by Rabba's intention."
+  },
+  {
+   "id": "p_rambam_nazir_comb",
+   "authority": "rambam",
+   "case": "nazir_combing",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ]
+    },
+    "text": "where the result is certain"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Nazariteship 5:14"
+   ],
+   "quote_he": "אבל לא יסרק במסרק ולא יחף באדמה מפני שמשרת את השער ודאי",
+   "note": "His reason, the certain result, is the one Rashi gives (Shabbat 81b:5:3); no source we read says whom he follows, so there is no rules_like link."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_nazir_comb_rabba_deflects",
+   "type": "defeats_inference",
+   "from": "p_shimon_nazir_comb_rabba",
+   "to": "p_yehuda_nazir_comb_rashi",
+   "refs": [
+    "Nazir 42a:10"
+   ],
+   "quote_he": "רישא רבי שמעון וסיפא רבנן? אמר רבה: כולה רבי שמעון היא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_nazir_comb_rashi_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_nazir_comb_rashi",
+   "to": "p_shimon_nazir_comb_rabba",
+   "refs": [
+    "Rashi on Shabbat 81b:5:3"
+   ],
+   "quote_he": "דודאי משיר שיער ומודה ר' שמעון בפסיק רישיה",
+   "evidence": "commentator"
+  }
+ ]
+}

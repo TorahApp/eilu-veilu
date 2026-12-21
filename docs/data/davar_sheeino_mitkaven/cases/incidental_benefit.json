@@ -1,0 +1,187 @@
+{
+ "case": {
+  "id": "incidental_benefit",
+  "title": "Involuntary benefit",
+  "summary": "Benefit from a forbidden thing that comes to a person against his will, such as a smell or shade. Abaye permits and Rava forbids. In the first version they disagree only where he could avoid it and does not intend it: Abaye follows R. Shimon, while Rava says R. Shimon permits only where he could not avoid it. In a second version that case is simply the R. Yehuda and R. Shimon dispute.",
+  "refs": [
+   "Pesachim 25b:7",
+   "Pesachim 25b:8",
+   "Pesachim 25b:9",
+   "Pesachim 25b:10",
+   "Pesachim 26a:1",
+   "Pesachim 26a:2",
+   "Pesachim 26a:3"
+  ],
+  "features": {
+   "psik_reisha": "no",
+   "avoidable": "yes",
+   "law_level": "torah",
+   "question": "lechatchila"
+  },
+  "features_note": "The disputed case is where he could avoid it and does not intend it ('כי פליגי דאפשר ולא מיכוין', Pesachim 25b:8). Tosafot (Pesachim 25b:8:1) place it where the benefit is not certain ('ומיירי כגון דלא הוי פסיק רישיה') and note the sugya's examples are Torah matters ('מידי דאורייתא כגון מעילה וכלאים'). Abaye 'מותרת', Rava 'אסורה' (Pesachim 25b:7)."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_benefit",
+   "authority": "abaye",
+   "case": "incidental_benefit",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "branch": "First version (Pesachim 25b:8-9)",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 25b:7"
+   ],
+   "quote_he": "אביי אמר: מותרת"
+  },
+  {
+   "id": "p_rava_benefit",
+   "authority": "rava",
+   "case": "incidental_benefit",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "branch": "First version (Pesachim 25b:8-9)",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 25b:7"
+   ],
+   "quote_he": "ורבא אמר: אסורה"
+  },
+  {
+   "id": "p_shimon_benefit_first",
+   "authority": "r_shimon",
+   "case": "incidental_benefit",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "branch": "First version (Pesachim 25b:8-9)",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 25b:8",
+    "Pesachim 25b:9"
+   ],
+   "quote_he": "כי פליגי אליבא דרבי שמעון, דאמר: דבר שאין מתכוין מותר. אביי כרבי שמעון",
+   "note": "The Gemara frames the dispute: where he could avoid it and does not intend it, Abaye holds like R. Shimon, so R. Shimon permits even there."
+  },
+  {
+   "id": "p_shimon_benefit_rava",
+   "authority": "r_shimon",
+   "case": "incidental_benefit",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "avoidable": [
+      "no"
+     ]
+    },
+    "ein": {
+     "avoidable": [
+      "yes"
+     ]
+    },
+    "text": "permits only where he cannot avoid it"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "branch": "First version (Pesachim 25b:8-9)",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 25b:9"
+   ],
+   "quote_he": "עד כאן לא קא אמר רבי שמעון — אלא היכא דלא אפשר, אבל היכא דאפשר — לא",
+   "note": "Rashi (Pesachim 25b:9:2) ties this to the view in Shabbat 29b that R. Shimon permits only heavy furniture."
+  },
+  {
+   "id": "p_shimon_benefit_second",
+   "authority": "r_shimon",
+   "case": "incidental_benefit",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "branch": "Second version (Pesachim 25b:10)",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 25b:10"
+   ],
+   "quote_he": "אפשר ולא מיכוין — היינו פלוגתייהו דרבי יהודה ורבי שמעון",
+   "note": "Rashi (Pesachim 25b:10:1): in this version Rava agrees that R. Shimon permits where he could avoid it."
+  },
+  {
+   "id": "p_yehuda_benefit",
+   "authority": "r_yehuda",
+   "case": "incidental_benefit",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 25b:9"
+   ],
+   "quote_he": "ואליבא דרבי יהודה, דאמר: דבר שאין מתכוין אסור — כולי עלמא לא פליגי דאסור"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_abaye_benefit_follows_shimon",
+   "type": "follows_from",
+   "from": "p_abaye_benefit",
+   "to": "p_shimon_benefit_first",
+   "refs": [
+    "Pesachim 25b:9"
+   ],
+   "quote_he": "אביי כרבי שמעון",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "branch": "First version (Pesachim 25b:8-9)"
+  },
+  {
+   "id": "l_rava_benefit_follows_split",
+   "type": "follows_from",
+   "from": "p_rava_benefit",
+   "to": "p_shimon_benefit_rava",
+   "refs": [
+    "Pesachim 25b:9"
+   ],
+   "quote_he": "אבל היכא דאפשר — לא",
+   "evidence": "amora_attributes",
+   "branch": "First version (Pesachim 25b:8-9)"
+  },
+  {
+   "id": "l_abaye_rava_benefit",
+   "type": "opposes",
+   "from": "p_abaye_benefit",
+   "to": "p_rava_benefit",
+   "refs": [
+    "Pesachim 25b:7"
+   ],
+   "quote_he": "הנאה הבאה לו לאדם בעל כרחו",
+   "evidence": "stam_attributes",
+   "branch": "First version (Pesachim 25b:8-9)"
+  },
+  {
+   "id": "l_shimon_benefit_rava_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_benefit_rava",
+   "to": "p_shimon_benefit_first",
+   "refs": [
+    "Pesachim 25b:9"
+   ],
+   "quote_he": "אביי כרבי שמעון, ורבא אמר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shimon_benefit_second_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_benefit_second",
+   "to": "p_shimon_benefit_rava",
+   "refs": [
+    "Pesachim 25b:10"
+   ],
+   "quote_he": "איכא דאמרי: אפשר ולא מיכוין",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "case": {
+  "id": "flax_stopper",
+  "title": "Removing a flax stopper",
+  "summary": "Removing a flax plug from a barrel's side hole on Shabbat wrings wine out of it with certainty. The Aruch (as Tosafot report) permits it, since the wine falls to the ground and he gains nothing; Tosafot reject this. The Shulchan Arukh brings both views and a defence of the common practice.",
+  "refs": [
+   "Tosafot on Shabbat 103a:7:2",
+   "Shulchan Arukh, Orach Chayim 320:18"
+  ],
+  "features": {
+   "psik_reisha": "yes",
+   "nicha_lei": "lo_ichpat",
+   "question": "lechatchila"
+  },
+  "features_note": "The wringing is certain and he gains nothing from it ('ואף ע\"פ שאי אפשר שלא יסחוט', 'כיון שאינו נהנה בסחיטה זו', Shulchan Arukh, Orach Chayim 320:18; Tosafot on Shabbat 103a:7:2: 'שהיין נופל לארץ'). The sources call this 'פסיק רישא דלא ניחא ליה', but what they describe is that he gains nothing, not that he wants it not to happen, so it is recorded as לא איכפת ליה. The question is whether he may remove it ('יש מי שמתיר להסירו', Shulchan Arukh, Orach Chayim 320:18)."
+ },
+ "positions": [
+  {
+   "id": "p_aruch_flax",
+   "authority": "aruch",
+   "case": "flax_stopper",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 320:17:1",
+    "Tosafot on Shabbat 103a:7:2",
+    "Tosafot on Yoma 34b:6:1"
+   ],
+   "quote_he": "ועל זה התיר להסיר פקק החבית אע\"פ שא\"א שלא יסחוט",
+   "note": "Tosafot (Shabbat 103a:7:2) report the ruling right after the Aruch's rule with the abbreviation 'והתיר ר''; the Beit Yosef (320:17:1) reads it as the Aruch's own, learned from the friend's field, and Tosafot on Yoma (34b:6:1) say so ('ומתוך כך התיר ברזא הכרוכה בפשתן')."
+  },
+  {
+   "id": "p_tosafot_flax",
+   "authority": "tosafot",
+   "case": "flax_stopper",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Shabbat 103a:7:2"
+   ],
+   "quote_he": "ואינו נראה דהא מפיס מורסא להוציא ממנו ליחה היה אסור",
+   "note": "Tosafot: lancing an abscess would be forbidden but for the pain, though he gains nothing from the opening."
+  },
+  {
+   "id": "p_sa_flax",
+   "authority": "shulchan_arukh",
+   "case": "flax_stopper",
+   "stance": "safek",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ],
+     "nicha_lei": [
+      "lo_ichpat",
+      "lo_nicha"
+     ]
+    },
+    "text": "a certain result he gains nothing from"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 320:18"
+   ],
+   "quote_he": "ולפי שאין טענה זו חזקה ויש לגמגם בה טוב להנהיגם שלא יהא כלי תחת החבית",
+   "note": "Our reading: the Shulchan Arukh states the permitting view ('יש מי שמתיר ... והוא שלא יהא תחתיו כלי') and then the dissent ('וחלקו עליו'), without deciding. He defends the common practice where the plug is long, and his advice to leave no vessel under the barrel meets the permitting view's own condition. His general rule (Orach Chayim 337:1: 'והוא שלא יהא פסיק רישיה') does not take up a certain result he gains nothing from."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_aruch_tosafot_flax",
+   "type": "opposes",
+   "from": "p_aruch_flax",
+   "to": "p_tosafot_flax",
+   "refs": [
+    "Tosafot on Shabbat 103a:7:2"
+   ],
+   "quote_he": "ואינו נראה",
+   "evidence": "commentator"
+  }
+ ]
+}

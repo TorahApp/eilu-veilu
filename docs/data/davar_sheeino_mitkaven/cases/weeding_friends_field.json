@@ -1,0 +1,107 @@
+{
+ "case": {
+  "id": "weeding_friends_field",
+  "title": "Weeding a friend's field",
+  "summary": "Pulling up weeds improves the ground, a certain result, and the baraita sets a sin offering for improving the ground. Abaye places the baraita's other rulings where he does not intend to improve it; against the certain-result rule the Gemara answers that he weeds in another's field, whose improvement he does not care about. The question here is liability for a sin offering.",
+  "refs": [
+   "Shabbat 103a:6",
+   "Shabbat 103a:7"
+  ],
+  "features": {
+   "psik_reisha": "yes",
+   "nicha_lei": "lo_ichpat",
+   "law_level": "torah",
+   "question": "chatat"
+  },
+  "features_note": "The Gemara invokes the certain-result rule and answers with another's field (Shabbat 103a:7); he does not care to improve it (Rashi on Shabbat 103a:7:3: 'לא איכפת ליה ליפות'; Tosafot on Shabbat 75a:6:2: 'והתם לא איכפת ליה אי מתרמי'). Improving the ground is a Torah labour, the baraita's measure for a sin offering ('אם לייפות את הקרקע — כל שהן', Shabbat 103a:6). By Tosafot the Gemara's answer frees him from a sin offering only (Tosafot on Shabbat 103a:7:2: 'היינו דלא מיחייב חטאת'); the Aruch reads it as a permission (see the next case)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_field",
+   "authority": "r_shimon",
+   "case": "weeding_friends_field",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "nicha_lei": [
+      "lo_ichpat"
+     ],
+     "question": [
+      "chatat"
+     ]
+    },
+    "text": "exempt from a sin offering where he does not care about the result"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 103a:7",
+    "Rashi on Shabbat 103a:7:3",
+    "Tosafot on Shabbat 103a:7:2"
+   ],
+   "quote_he": "לא צריכא, דקעביד בארעא דחבריה",
+   "note": "Abaye's answer ('וכגון דלא קמיכוין') places the baraita by R. Shimon; the Gemara's reply to the certain-result rule is unattributed. Rashi (103a:7:3) gives the condition: he does not care. Tosafot (75a:6:2) read it as R. Shimon exempting ('פטר ר\"ש'); whether it is also permitted is the next case."
+  },
+  {
+   "id": "p_shimon_field_tosafot",
+   "authority": "r_shimon",
+   "case": "weeding_friends_field",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 103a:7:3"
+   ],
+   "quote_he": "פי' דהויא מלאכה שא\"צ לגופה",
+   "note": "Tosafot here: the exemption rests on a labour not needed for itself, as they say of the snail and the coals."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_field_tosafot_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_field_tosafot",
+   "to": "p_shimon_field",
+   "refs": [
+    "Tosafot on Shabbat 103a:7:3"
+   ],
+   "quote_he": "בארעא דחבריה - פי' דהויא מלאכה שא\"צ לגופה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shimon_field_tosafot_mshtzl",
+   "type": "depends_on",
+   "from": "p_shimon_field_tosafot",
+   "to": "x_shimon_mshtzl",
+   "refs": [
+    "Tosafot on Shabbat 103a:7:3"
+   ],
+   "quote_he": "דהויא מלאכה שא\"צ לגופה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shimon_field_vs_bird",
+   "type": "contradicts",
+   "from": "p_shimon_field",
+   "to": "p_shimon_bird_rava",
+   "refs": [
+    "Shabbat 103a:7"
+   ],
+   "quote_he": "והא אביי ורבא דאמרי תרוייהו: מודה רבי שמעון, ב״פסיק רישיה ולא ימות״!",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Shabbat 103a:7"
+    ],
+    "quote_he": "לא צריכא, דקעביד בארעא דחבריה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "He weeds in another's field, whose improvement he does not care about."
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "case": {
+  "id": "grooming_animal",
+  "title": "Combing an animal",
+  "summary": "Combing an animal on a festival with a fine comb (kirud) may draw blood; a coarse comb (kirtzuf) does not. R. Yehuda forbids the fine comb only; the Sages forbid both, decreeing the coarse for the fine; R. Elazar b. Azarya permits both, following R. Shimon.",
+  "refs": [
+   "Beitzah 23a:9",
+   "Beitzah 23a:10",
+   "Beitzah 23a:12",
+   "Beitzah 23a:13",
+   "Beitzah 23a:14"
+  ],
+  "features": {
+   "psik_reisha": "no",
+   "question": "lechatchila"
+  },
+  "features_note": "The wound happens only sometimes (Rashi on Beitzah 23a:14:2: 'אף על גב דזמנין דמתרמי'). The Mishna rules on what one may do ('ומקרדין את הבהמה ביום טוב', Beitzah 23a:9)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_grooming",
+   "authority": "r_yehuda",
+   "case": "grooming_animal",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 23a:13"
+   ],
+   "quote_he": "רבי יהודה סבר: דבר שאינו מתכוין — אסור"
+  },
+  {
+   "id": "p_rabbanan_grooming",
+   "authority": "rabbanan_beitzah_23a",
+   "case": "grooming_animal",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 23a:14"
+   ],
+   "quote_he": "ורבנן סברי נמי כרבי יהודה, דבר שאינו מתכוין — אסור, וגזרינן קרצוף אטו קרוד"
+  },
+  {
+   "id": "p_reba_grooming",
+   "authority": "r_elazar_b_azarya",
+   "case": "grooming_animal",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 23a:14"
+   ],
+   "quote_he": "ורבי אלעזר בן עזריה סבר לה כרבי שמעון דאמר: דבר שאינו מתכוין — מותר"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_reba_follows_shimon",
+   "type": "follows_from",
+   "from": "p_reba_grooming",
+   "to": "p_shimon_heavy",
+   "refs": [
+    "Beitzah 23a:14"
+   ],
+   "quote_he": "סבר לה כרבי שמעון דאמר: דבר שאינו מתכוין — מותר",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_rabbanan_follow_yehuda",
+   "type": "follows_from",
+   "from": "p_rabbanan_grooming",
+   "to": "p_yehuda_grooming",
+   "refs": [
+    "Beitzah 23a:14"
+   ],
+   "quote_he": "ורבנן סברי נמי כרבי יהודה",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_reba_rabbanan_grooming",
+   "type": "opposes",
+   "from": "p_reba_grooming",
+   "to": "p_rabbanan_grooming",
+   "refs": [
+    "Beitzah 23a:14"
+   ],
+   "quote_he": "ובין קרוד ובין קרצוף שרי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

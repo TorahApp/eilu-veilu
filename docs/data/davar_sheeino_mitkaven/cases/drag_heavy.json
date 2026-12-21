@@ -1,0 +1,202 @@
+{
+ "case": {
+  "id": "drag_heavy",
+  "title": "Dragging a bed",
+  "summary": "Dragging a heavy bed or bench across an earth floor on Shabbat may cut a groove. R. Shimon permits as long as he does not intend the groove. R. Yirmeya Rabba limits R. Shimon to heavy furniture that cannot be carried; Ulla says that for heavy furniture even R. Yehuda permits. Abaye reports that Rabba followed Shmuel in ruling like R. Shimon on dragging.",
+  "refs": [
+   "Beitzah 23b:7",
+   "Shabbat 22a:6",
+   "Shabbat 29b:8",
+   "Shabbat 29b:9",
+   "Shabbat 29b:10"
+  ],
+  "features": {
+   "psik_reisha": "no",
+   "avoidable": "no",
+   "law_level": "rabbinic",
+   "question": "lechatchila"
+  },
+  "features_note": "Heavy furniture cannot be lifted instead ('בגדולים דלא אפשר', Shabbat 29b:8; Rashi on Pesachim 25b:9:2: 'אין יכול להגביהן על כתיפו'). The groove need not form: Rashi on Sukkah 33b:11:1 ('ואפשר לגרירה בלא חריץ'). Digging by dragging is only rabbinic, done in an unusual way (Tosafot on Pesachim 25b:8:1: 'ליכא אלא איסורא דרבנן שהוא חופר כלאחר יד'). The ruling is a permission ('גורר אדם', Beitzah 23b:7)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_heavy",
+   "authority": "r_shimon",
+   "case": "drag_heavy",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 23b:7",
+    "Shabbat 29b:9"
+   ],
+   "quote_he": "גורר אדם מטה כסא וספסל, ובלבד שלא יתכוין לעשות חריץ",
+   "note": "The baraita (also Shabbat 22a:6) that the Gemara cites as R. Shimon's own words."
+  },
+  {
+   "id": "p_yehuda_heavy_ulla",
+   "authority": "r_yehuda",
+   "case": "drag_heavy",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "avoidable": [
+      "no"
+     ]
+    },
+    "text": "for heavy furniture, which cannot be carried"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "ulla",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 29b:8"
+   ],
+   "quote_he": "מחלוקת בקטנים, אבל בגדולים דברי הכל מותר",
+   "note": "Ulla: R. Yehuda forbids only light furniture, which can be carried instead (Rashi on Shabbat 29b:10:1)."
+  },
+  {
+   "id": "p_yehuda_heavy_yirmeya",
+   "authority": "r_yehuda",
+   "case": "drag_heavy",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 25b:8:1"
+   ],
+   "quote_he": "במאי דאסר אפילו בגדולים לר' יהודה לא איתותב",
+   "note": "Tosafot read R. Yirmeya Rabba as holding that R. Yehuda forbids even heavy furniture, and note that this part of his view was not refuted; Ulla disagrees."
+  },
+  {
+   "id": "p_shmuel_heavy",
+   "authority": "shmuel",
+   "case": "drag_heavy",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 22a:6"
+   ],
+   "quote_he": "והלכה כרבי שמעון בגרירה",
+   "note": "Abaye lists ruling like R. Shimon on dragging among the three points where Rabba followed Shmuel rather than Rav."
+  },
+  {
+   "id": "p_rabba_heavy",
+   "authority": "rabba",
+   "case": "drag_heavy",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 22a:6"
+   ],
+   "quote_he": "כל מילי דמר עביד כרב לבר מהני תלת דעביד כשמואל",
+   "note": "Abaye on his teacher Rabba ('Mar'): one of the three is the halacha like R. Shimon on dragging."
+  },
+  {
+   "id": "p_rambam_heavy",
+   "authority": "rambam",
+   "case": "drag_heavy",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbath 1:5"
+   ],
+   "quote_he": "גורר אדם מטה וכסא וספסל וכיוצא בהן בשבת ובלבד שלא יתכון לחפר חריץ בקרקע",
+   "note": "Maggid Mishneh (1:5:1) says the halacha was settled like R. Shimon."
+  },
+  {
+   "id": "p_sa_heavy",
+   "authority": "shulchan_arukh",
+   "case": "drag_heavy",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 337:1"
+   ],
+   "quote_he": "דבר שאין מתכוין מותר והוא שלא יהא פסיק רישיה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehuda_heavy_alt",
+   "type": "alternative_reading",
+   "from": "p_yehuda_heavy_yirmeya",
+   "to": "p_yehuda_heavy_ulla",
+   "refs": [
+    "Shabbat 29b:8"
+   ],
+   "quote_he": "ופליגא דעולא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shmuel_heavy_follows_shimon",
+   "type": "follows_from",
+   "from": "p_shmuel_heavy",
+   "to": "p_shimon_heavy",
+   "refs": [
+    "Shabbat 22a:6"
+   ],
+   "quote_he": "והלכה כרבי שמעון בגרירה",
+   "evidence": "amora_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_rabba_heavy_follows_shmuel",
+   "type": "follows_from",
+   "from": "p_rabba_heavy",
+   "to": "p_shmuel_heavy",
+   "refs": [
+    "Shabbat 22a:6"
+   ],
+   "quote_he": "לבר מהני תלת דעביד כשמואל",
+   "evidence": "amora_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_shimon_yehuda_heavy",
+   "type": "opposes",
+   "from": "p_shimon_heavy",
+   "to": "p_yehuda_heavy_yirmeya",
+   "refs": [
+    "Tosafot on Pesachim 25b:8:1"
+   ],
+   "quote_he": "במאי דאסר אפילו בגדולים לר' יהודה לא איתותב",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_heavy_rules_like_shimon",
+   "type": "rules_like",
+   "from": "p_rambam_heavy",
+   "to": "p_shimon_heavy",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:5:1"
+   ],
+   "quote_he": "ונפסקה הלכה בגמ' פ' המצניע (שבת צ\"ד) ובמקומות אחרים כר״ש",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_heavy_rules_like_shimon",
+   "type": "rules_like",
+   "from": "p_sa_heavy",
+   "to": "p_shimon_heavy",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 337:1"
+   ],
+   "quote_he": "גורר אדם מטה כסא וספסל בין גדולים בין קטנים ובלבד שלא יתכוין לעשות חריץ",
+   "evidence": "explicit"
+  }
+ ]
+}

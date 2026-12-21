@@ -1,0 +1,166 @@
+{
+ "case": {
+  "id": "drag_light",
+  "title": "Dragging a chair",
+  "summary": "Dragging a light chair, which could be carried instead. R. Yirmeya Rabba says R. Shimon permits only heavy furniture; Ulla says this is exactly where R. Yehuda and R. Shimon disagree. Rabba refutes R. Yirmeya Rabba from the clothes sellers, whom R. Shimon permits though they could avoid it. The Rambam and the Shulchan Arukh permit large and small alike.",
+  "refs": [
+   "Beitzah 23b:4",
+   "Beitzah 23b:7",
+   "Shabbat 29b:8",
+   "Shabbat 29b:9",
+   "Shabbat 29b:10",
+   "Shabbat 29b:11"
+  ],
+  "features": {
+   "psik_reisha": "no",
+   "avoidable": "yes",
+   "law_level": "rabbinic",
+   "question": "lechatchila"
+  },
+  "features_note": "A light chair could be lifted ('בקטנים', Shabbat 29b:8; Rashi on Pesachim 25b:9:2: 'אע\"פ שאפשר להגביהן על כתיפו'). The groove need not form (Rashi on Sukkah 33b:11:1). The digging is rabbinic (Tosafot on Pesachim 25b:8:1). The ruling is a permission ('גורר אדם', Beitzah 23b:7; 'אין נגררין', Beitzah 23b:4)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_light",
+   "authority": "r_shimon",
+   "case": "drag_light",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 23b:7",
+    "Shabbat 29b:9"
+   ],
+   "quote_he": "גורר אדם מטה כסא וספסל, ובלבד שלא יתכוין לעשות חריץ",
+   "note": "Rav Yosef (Shabbat 29b:9) notes the baraita names both heavy (bed) and light (chair) furniture."
+  },
+  {
+   "id": "p_shimon_light_yirmeya",
+   "authority": "r_shimon",
+   "case": "drag_light",
+   "stance": "ein",
+   "according_to": "r_yirmeya_rabba",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 29b:8"
+   ],
+   "quote_he": "אימר דאמר רבי שמעון בגדולים דלא אפשר, בקטנים מי אמר",
+   "note": "Refuted by Rabba (Shabbat 29b:11)."
+  },
+  {
+   "id": "p_yehuda_light",
+   "authority": "r_yehuda",
+   "case": "drag_light",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 23b:6",
+    "Beitzah 23b:4"
+   ],
+   "quote_he": "מאי טעמא, דקא עביד חריץ. מני? רבי יהודה היא, דאמר: דבר שאין מתכוין — אסור",
+   "note": "The Gemara ties the Mishna's ban on dragging over earth to R. Yehuda, whose own words there are 'כל הכלים אין נגררין, חוץ מן העגלה' (Beitzah 23b:4). His 'all vessels' includes heavy ones, which Ulla (Shabbat 29b:8) says everyone permits; Tosafot on Pesachim 25b:8:1 take it up ('במאי דאסר אפילו בגדולים לר' יהודה לא איתותב'), as in p_yehuda_heavy_yirmeya."
+  },
+  {
+   "id": "p_rambam_light",
+   "authority": "rambam",
+   "case": "drag_light",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbath 1:5"
+   ],
+   "quote_he": "גורר אדם מטה וכסא וספסל וכיוצא בהן בשבת ובלבד שלא יתכון לחפר חריץ בקרקע",
+   "note": "Maggid Mishneh (1:5:2): large and small alike are permitted, which is why the Rambam does not distinguish."
+  },
+  {
+   "id": "p_sa_light",
+   "authority": "shulchan_arukh",
+   "case": "drag_light",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 337:1"
+   ],
+   "quote_he": "גורר אדם מטה כסא וספסל בין גדולים בין קטנים ובלבד שלא יתכוין לעשות חריץ"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_light_yirmeya_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_light_yirmeya",
+   "to": "p_shimon_light",
+   "refs": [
+    "Shabbat 29b:8"
+   ],
+   "quote_he": "אימר דאמר רבי שמעון בגדולים דלא אפשר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_shimon_yehuda_light",
+   "type": "opposes",
+   "from": "p_shimon_light",
+   "to": "p_yehuda_light",
+   "refs": [
+    "Beitzah 23b:6",
+    "Beitzah 23b:7"
+   ],
+   "quote_he": "דאי רבי שמעון, האמר: דבר שאין מתכוין — מותר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yirmeya_light_vs_sellers",
+   "type": "contradicts",
+   "from": "p_shimon_light_yirmeya",
+   "to": "p_shimon_sellers",
+   "raised_by": "rabba",
+   "refs": [
+    "Shabbat 29b:11"
+   ],
+   "quote_he": "והא הכא דאפשר למיעבד כצנועין — דכי קטנים דמי, וכי לא מתכוין — שרי רבי שמעון לכתחלה",
+   "evidence": "amora_attributes",
+   "resolution": {
+    "outcome": "teyuvta",
+    "refs": [
+     "Shabbat 29b:11"
+    ],
+    "quote_he": "תיובתא דרבי ירמיה רבה. תיובתא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "R. Yirmeya Rabba's limit on R. Shimon falls."
+   }
+  },
+  {
+   "id": "l_rambam_light_rules_like_shimon",
+   "type": "rules_like",
+   "from": "p_rambam_light",
+   "to": "p_shimon_light",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:5:2"
+   ],
+   "quote_he": "דבין גדולים בין קטנים מותר. וזהו שסתם רבינו ז\"ל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_light_rules_like_shimon",
+   "type": "rules_like",
+   "from": "p_sa_light",
+   "to": "p_shimon_light",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 337:1"
+   ],
+   "quote_he": "גורר אדם מטה כסא וספסל בין גדולים בין קטנים ובלבד שלא יתכוין לעשות חריץ",
+   "evidence": "explicit"
+  }
+ ]
+}

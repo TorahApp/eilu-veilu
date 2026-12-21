@@ -1,0 +1,99 @@
+{
+ "case": {
+  "id": "milah_baheret",
+  "title": "Circumcision over a baheret",
+  "summary": "A baby's foreskin bears a leprous spot (baheret), which may not be cut away. R. Yoshiya learns from 'flesh' that one circumcises anyway. The Gemara asks why a verse is needed if the removal is unintended. Abaye: for R. Yehuda. Rava: even R. Shimon, since the removal is certain; Abaye later accepted this.",
+  "refs": [
+   "Shabbat 133a:1",
+   "Shabbat 133a:2",
+   "Shabbat 133a:3",
+   "Shabbat 133a:5",
+   "Shabbat 133a:6",
+   "Shabbat 133a:7"
+  ],
+  "features": {
+   "psik_reisha": "yes",
+   "law_level": "torah",
+   "question": "lechatchila"
+  },
+  "features_note": "Rava treats the removal as certain ('מודה רבי שמעון ב״פסיק רישיה ולא ימות״', Shabbat 133a:3). Cutting a baheret is a Torah prohibition learned from a verse ('השמר בנגע הצרעת', Shabbat 133a:4). The question is whether one circumcises over it ('יקוץ', Yoma 34b:5; 'ימול', Shabbat 133a:1)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_milah_hava",
+   "authority": "r_shimon",
+   "case": "milah_baheret",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 133a:2"
+   ],
+   "quote_he": "הא למה לי קרא, דבר שאין מתכוין הוא, ודבר שאין מתכוין — מותר",
+   "note": "Abaye first kept this assumption, reading R. Yoshiya as R. Yehuda; Rashi (133a:6:1) notes Abaye's view of R. Shimon was before he accepted Rava's rule."
+  },
+  {
+   "id": "p_yehuda_milah",
+   "authority": "r_yehuda",
+   "case": "milah_baheret",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 133a:3",
+    "Yoma 34b:5"
+   ],
+   "quote_he": "לא נצרכא אלא לרבי יהודה, דאמר דבר שאין מתכוין — אסור",
+   "note": "Rashi (133a:3:1): R. Yoshiya, who needs the verse, holds like R. Yehuda. Abaye says the same in Yoma 34b:5 ('ואמר אביי: לרבי יהודה'). This is his account of R. Yehuda, not a ruling of his own: Tosafot (Shabbat 41b:2:1) say Abaye holds like R. Shimon."
+  },
+  {
+   "id": "p_shimon_milah_rava",
+   "authority": "r_shimon",
+   "case": "milah_baheret",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "psik_reisha": [
+      "yes"
+     ]
+    },
+    "text": "where the result is certain"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 133a:3"
+   ],
+   "quote_he": "אפילו תימא רבי שמעון, מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+   "note": "Rashi (133a:3:2): so without the verse one would not circumcise."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_milah_rava_defeats",
+   "type": "defeats_inference",
+   "from": "p_shimon_milah_rava",
+   "to": "p_shimon_milah_hava",
+   "refs": [
+    "Shabbat 133a:3"
+   ],
+   "quote_he": "רבא אמר: אפילו תימא רבי שמעון",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_shimon_milah_follows_bird",
+   "type": "follows_from",
+   "from": "p_shimon_milah_rava",
+   "to": "p_shimon_bird_rava",
+   "refs": [
+    "Shabbat 133a:3"
+   ],
+   "quote_he": "מודה רבי שמעון ב״פסיק רישיה ולא ימות״",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

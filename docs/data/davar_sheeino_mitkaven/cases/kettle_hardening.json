@@ -1,0 +1,93 @@
+{
+ "case": {
+  "id": "kettle_hardening",
+  "title": "Cooling a hot kettle",
+  "summary": "Pouring cold water into an emptied hot metal kettle tempers (hardens) the metal. Abaye reads the Mishna's ban as R. Yehuda's; Shmuel permits even enough water to temper, and the Gemara says he holds like R. Shimon on an unintended result, though like R. Yehuda on a labour not needed for itself.",
+  "refs": [
+   "Shabbat 41a:9",
+   "Shabbat 41b:1",
+   "Shabbat 41b:2",
+   "Shabbat 41b:3",
+   "Shabbat 42a:1",
+   "Shabbat 42a:2",
+   "Shabbat 42a:3"
+  ],
+  "features": {
+   "psik_reisha": "no",
+   "law_level": "torah",
+   "question": "lechatchila"
+  },
+  "features_note": "Tosafot (Shabbat 41b:2:1) say the tempering is not certain ('וצ\"ל דלא הוי פסיק רישיה שיכול להיות שלא יצרף'), though a kettle in general is hot enough to temper (Tosafot on Shabbat 41b:1:1: 'סתם מיחם הגיע לצירוף'). Tempering a kettle finishes a vessel, a Torah labour (Tosafot on Yoma 34b:6:1: 'מיחם שהוא כלי וצירוף שלו הוא גמר מלאכתו הוי דאורייתא'; Rashi on Shabbat 41b:1:1: 'וזו היא גמר מלאכת הצורפין'). The Mishna rules on what one may do ('לא יתן לתוכו צונן', Shabbat 41a:9)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_kettle",
+   "authority": "r_yehuda",
+   "case": "kettle_hardening",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 41b:2"
+   ],
+   "quote_he": "ורבי יהודה היא, דאמר דבר שאין מתכוין אסור"
+  },
+  {
+   "id": "p_shimon_kettle",
+   "authority": "r_shimon",
+   "case": "kettle_hardening",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 41b:2:1"
+   ],
+   "quote_he": "אבל לר\"ש שרי אע\"פ שמצרף",
+   "note": "Tosafot: R. Shimon permits where the water is too much to be cooked, even though it tempers the kettle."
+  },
+  {
+   "id": "p_shmuel_kettle",
+   "authority": "shmuel",
+   "case": "kettle_hardening",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 41b:3",
+    "Shabbat 42a:1",
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "בדבר שאין מתכוין סבר לה כרבי שמעון",
+   "note": "Shmuel permits even the quantity that tempers (41b:3-42a:1). The Gemara reconciles this with his ruling on extinguishing a burning coal (42a:2): on a labour not needed for itself he holds like R. Yehuda."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shmuel_kettle_follows_shimon",
+   "type": "follows_from",
+   "from": "p_shmuel_kettle",
+   "to": "p_shimon_kettle",
+   "refs": [
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "בדבר שאין מתכוין סבר לה כרבי שמעון",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_shmuel_kettle_external",
+   "type": "depends_on",
+   "from": "p_shmuel_kettle",
+   "to": "x_shmuel_mshtzl",
+   "refs": [
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "במלאכה שאינה צריכה לגופה סבר לה כרבי יהודה",
+   "evidence": "stam_attributes",
+   "note": "The Gemara keeps Shmuel's two rulings apart: like R. Shimon here, like R. Yehuda on a labour not needed for itself."
+  }
+ ]
+}
