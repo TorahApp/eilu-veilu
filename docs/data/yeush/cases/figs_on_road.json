@@ -1,0 +1,124 @@
+{
+ "case": {
+  "id": "figs_on_road",
+  "title": "Figs under a roadside tree",
+  "summary": "A baraita permits dried figs found on the road and figs under a tree leaning over the road. For Abaye the owner knows figs fall; Rav Papa adds that a fig is spoiled as it falls.",
+  "refs": [
+   "Bava Metzia 21b:13",
+   "Bava Metzia 21b:14",
+   "Bava Metzia 21b:16"
+  ],
+  "features": {
+   "owner_knew": "yada",
+   "question": "finder"
+  },
+  "features_note": "'תאנה נמי מידע ידיע דנתרא' (Bava Metzia 21b:14); the finder may keep them ('מותרות משום גזל', 21b:13)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_figs",
+   "authority": "baraita_bm_21b_figs",
+   "case": "figs_on_road",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 21b:13"
+   ],
+   "quote_he": "וכן תאנה הנוטה לדרך, ומצא תאנים תחתיה – מותרות משום גזל",
+   "note": "Rashi (21b:13:3) first reads this clause like Rava; the Gemara (21b:14) shows Abaye can explain it too."
+  },
+  {
+   "id": "p_abaye_figs",
+   "authority": "abaye",
+   "case": "figs_on_road",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "the owner knows figs fall"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 21b:14"
+   ],
+   "quote_he": "בשלמא רישא לאביי לא קשיא: אגב דחשיבי – ממשמש בהו. תאנה נמי מידע ידיע דנתרא"
+  },
+  {
+   "id": "p_baraita_figs_papa",
+   "authority": "baraita_bm_21b_figs",
+   "case": "figs_on_road",
+   "stance": "yesh",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 21b:16"
+   ],
+   "quote_he": "תאנה עם נפילתה נמאסת",
+   "note": "Rav Papa explains why R. Abahu's olive reasoning does not forbid figs (Rashi 21b:16:1: the owner gives them up as soon as they fall)."
+  },
+  {
+   "id": "p_rambam_figs",
+   "authority": "rambam",
+   "case": "figs_on_road",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 15:15"
+   ],
+   "quote_he": "שהתאנה וכיוצא בה עם נפילתה נמאסת"
+  },
+  {
+   "id": "p_sa_figs",
+   "authority": "shulchan_arukh",
+   "case": "figs_on_road",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 260:6"
+   ],
+   "quote_he": "מותרים שהבעלים מתייאשים מהם מפני שהתאנה וכיוצא בה עם נפילתה נמאסת"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_figs_rules_like_papa",
+   "type": "rules_like",
+   "from": "p_rambam_figs",
+   "to": "p_baraita_figs_papa",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 15:15"
+   ],
+   "quote_he": "שהתאנה וכיוצא בה עם נפילתה נמאסת",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_figs_rules_like_papa",
+   "type": "rules_like",
+   "from": "p_sa_figs",
+   "to": "p_baraita_figs_papa",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 260:6"
+   ],
+   "quote_he": "מפני שהתאנה וכיוצא בה עם נפילתה נמאסת",
+   "evidence": "explicit"
+  }
+ ]
+}

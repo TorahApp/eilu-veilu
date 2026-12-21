@@ -1,0 +1,114 @@
+{
+ "case": {
+  "id": "coin_seen_falling",
+  "title": "Coin seen falling",
+  "summary": "Rava: one who saw a sela fall from his fellow and took it before the owner despaired, intending to keep it, transgresses 'do not rob', 'return it' and 'do not ignore', and returning it after the despair is a mere gift; if he waited until the owner despaired and then took it, he transgresses only 'do not ignore'.",
+  "refs": [
+   "Bava Metzia 26b:5",
+   "Bava Metzia 26b:6",
+   "Bava Metzia 26b:7"
+  ],
+  "features": {
+   "siman": "ein_siman",
+   "question": "finder",
+   "subject": "aveida"
+  },
+  "features_note": "A coin has no mark ('לפי שאין סימן למטבע', Bava Metzia 25b:3); it is a lost object (Mishneh Torah, Robbery and Lost Property 14:6); the question is the one who sees it fall and takes it ('ראה סלע שנפלה, נטלה', Bava Metzia 26b:5)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_coin_seen",
+   "authority": "rava",
+   "case": "coin_seen_falling",
+   "stance": "split",
+   "conditions": "yesh if he waited until the owners despaired and then took it; ein if he took it before the despair, which is robbery",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 26b:5",
+    "Bava Metzia 26b:7"
+   ],
+   "quote_he": "המתין לה עד שנתיאשו הבעלים ונטלה, אינו עובר אלא משום ״לא תוכל להתעלם״ בלבד",
+   "note": "'נטלה לפני יאוש על מנת לגוזלה – עובר בכולן' (26b:5). Rashi (26b:5:2): 'before despair' is before the owner has had time to feel his purse."
+  },
+  {
+   "id": "p_rambam_coin_seen",
+   "authority": "rambam",
+   "case": "coin_seen_falling",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "owner_knew": [
+      "yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "ein": {
+     "owner_knew": [
+      "lo_yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "taken after the owners knew it fell and so despaired, he may keep it; taken before, it is robbery"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 14:6",
+    "Mishneh Torah, Robbery and Lost Property 14:7"
+   ],
+   "quote_he": "ואפלו החזיר לו הדינר לאחר שנתיאש מתנה היא זו וכבר עבר על האסורים",
+   "note": "'המתין לה ... עד שידעו הבעלים שנפל ... אינו עובר אלא משום לא תוכל להתעלם' (14:7)."
+  },
+  {
+   "id": "p_sa_coin_seen",
+   "authority": "shulchan_arukh",
+   "case": "coin_seen_falling",
+   "stance": "split",
+   "conditions": "yesh if he waited until the owners despaired and then took it; ein if he took it before the despair, which is robbery",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 259:1"
+   ],
+   "quote_he": "המתין עד אחר יאוש ונטלה אינו עובר אלא משום לא תוכל להתעלם",
+   "note": "'נטלה לפני יאוש על דעת להחזירה ולאחר ייאוש נתכוון לגזלה אינו עובר אלא משום השב תשיבם' (259:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_coin_seen_rules_like_rava",
+   "type": "rules_like",
+   "from": "p_rambam_coin_seen",
+   "to": "p_rava_coin_seen",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 14:6:1"
+   ],
+   "quote_he": "זהו מימרא באלו מציאות",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_coin_seen_rules_like_rava",
+   "type": "rules_like",
+   "from": "p_sa_coin_seen",
+   "to": "p_rava_coin_seen",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 259:1"
+   ],
+   "quote_he": "המתין עד אחר יאוש ונטלה אינו עובר אלא משום לא תוכל להתעלם",
+   "evidence": "explicit"
+  }
+ ]
+}

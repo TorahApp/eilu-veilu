@@ -1,0 +1,206 @@
+{
+ "id": "yeush",
+ "he": "יאוש",
+ "en": "An owner's despair (ye'ush): whether giving up hope of a lost or stolen item releases it to whoever holds it. Above all, despair the owner has not yet felt because he does not know of the loss (ye'ush shelo mida'at, Abaye against Rava); also whether despair alone gives a robber or thief the item, or only with a change of domain.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "owner_knew": [
+   "yada",
+   "lo_yada"
+  ],
+  "siman": [
+   "yesh_siman",
+   "ein_siman"
+  ],
+  "lost_from_all": [
+   "mikol_adam",
+   "metzuya"
+  ],
+  "question": [
+   "finder",
+   "kone"
+  ],
+  "reshut": [
+   "shinui_reshut",
+   "none"
+  ],
+  "order": [
+   "yeush_first",
+   "reshut_first"
+  ],
+  "subject": [
+   "aveida",
+   "teruma"
+  ]
+ },
+ "feature_labels": {
+  "owner_knew": {
+   "label": "owner knew of the loss",
+   "values": {
+    "yada": "he knew (ידע)",
+    "lo_yada": "he did not yet know (לא ידע דנפל מיניה)"
+   }
+  },
+  "siman": {
+   "label": "identifying mark",
+   "values": {
+    "yesh_siman": "has a mark (יש בו סימן)",
+    "ein_siman": "no mark (אין בו סימן)"
+   }
+  },
+  "lost_from_all": {
+   "label": "lost to everyone",
+   "values": {
+    "mikol_adam": "lost to him and to everyone (אבודה ממנו ומכל אדם)",
+    "metzuya": "within everyone's reach (מצויה אצל כל אדם)"
+   }
+  },
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "finder": "may the one who found or rescued it keep it? (הרי אלו שלו / אסור)",
+    "kone": "does despair give it to a robber, thief or buyer? (יאוש קני / לא קני)"
+   }
+  },
+  "reshut": {
+   "label": "change of domain",
+   "values": {
+    "shinui_reshut": "it passed to another (שינוי רשות)",
+    "none": "despair alone (יאוש כדי)"
+   }
+  },
+  "order": {
+   "label": "order",
+   "values": {
+    "yeush_first": "despair, then a change of domain (יאוש ואחר כך שינוי רשות)",
+    "reshut_first": "a change of domain, then despair (שינוי רשות ואחר כך יאוש)"
+   }
+  },
+  "subject": {
+   "label": "matter",
+   "values": {
+    "aveida": "a lost object (אבידה)",
+    "teruma": "teruma (לענין תרומה)"
+   }
+  }
+ },
+ "search_terms": [
+  "יאוש שלא מדעת",
+  "יאוש כדי",
+  "יאוש לחוד",
+  "יאוש (?:עם |ו)שינוי (?:רשות|השם)",
+  "שינוי רשות ואח(?:ר כך|\"כ) יאוש"
+ ],
+ "cases": [
+  "siman_item",
+  "no_siman_unaware",
+  "zuto_shel_yam",
+  "scattered_fruit",
+  "scattered_coins",
+  "nemushot",
+  "figs_on_road",
+  "olives_under_tree",
+  "thief_robber_jordan",
+  "river_beams",
+  "teruma_without_knowledge",
+  "wind_dates",
+  "orphans_dates",
+  "coin_seen_falling",
+  "safek_hinuach",
+  "stolen_yeush_kone",
+  "thief_hides",
+  "thief_after_thief",
+  "stolen_from_buyer",
+  "slaughter_after_yeush",
+  "customs_exchange",
+  "rescue_from_robbers",
+  "sold_after_theft"
+ ],
+ "open_questions": [
+  {
+   "q": "Rava holds that despair without knowledge is despair (Bava Metzia 21b:1, 21b:4), yet he rules that one who took a coin he saw fall, before the owner despaired, is a robber, and that returning it after the despair is only a gift (26b:5-7). Rashi (26b:5:2) takes 'before despair' as before the owner could feel his purse. Tosafot (26b:1:1) reject Rashi's reading of R. Nachman in terms of despair without knowledge, since Rava, who holds it is despair, explains R. Nachman there, and they will not say Rava retracted after his refutation. How does Rava's own ruling on the coin fit his view?",
+   "refs": [
+    "Bava Metzia 21b:4",
+    "Bava Metzia 26b:5",
+    "Bava Metzia 26b:7",
+    "Rashi on Bava Metzia 26b:5:2",
+    "Tosafot on Bava Metzia 26b:1:1"
+   ]
+  },
+  {
+   "q": "The Rambam gives the finder what the sea's tide swept away even with a mark, 'שזה ודאי נתיאש ממנה' (Robbery and Lost Property 11:10), but says one who rescues from a river or the sea's tide keeps it only if he knows the owners despaired, and otherwise returns it (6:2). The Maggid Mishneh (6:1:1) says the Rambam did not distinguish the river baraita from the derivation about a river-swept loss, holds that the essential law gives the finder what cannot be rescued even without despair, and suggests the Rambam counts any such case as despair, as he wrote in chapter 11. Do 6:1-2 and 11:10 rule on the same case?",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 6:1",
+    "Mishneh Torah, Robbery and Lost Property 6:2",
+    "Mishneh Torah, Robbery and Lost Property 11:10",
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 6:1:1"
+   ]
+  },
+  {
+   "q": "The Rambam lets a buyer acquire by despair and a change of domain in either order (Theft 5:3, Robbery and Lost Property 2:3), and the Shulchan Arukh copies him (Choshen Mishpat 356:3, 362:3). The Maggid Mishneh (Theft 5:3:1) finds this surprising, since in Rav Zevid's reading (Bava Kamma 115a:10-11) R. Yochanan holds a change of domain before despair does not acquire, and suggests the Rambam relied on Rav Papa's later explanation. The Rema rules that despair must come first.",
+   "refs": [
+    "Mishneh Torah, Theft 5:3",
+    "Mishneh Torah, Robbery and Lost Property 2:3",
+    "Maggid Mishneh on Mishneh Torah, Theft 5:3:1",
+    "Bava Kamma 115a:10",
+    "Bava Kamma 115a:11",
+    "Bava Kamma 115a:12",
+    "Shulchan Arukh, Choshen Mishpat 356:3"
+   ]
+  },
+  {
+   "q": "The Rambam rules that despair alone does not acquire (Maggid Mishneh on Theft 1:17:1), yet lets the owner keep the donkey customs men gave him for his own, with the scrupulous returning it (Robbery and Lost Property 5:10), which the Maggid Mishneh (5:10:2) traces to the baraita's second version, the one that says 'יאוש כדי קני' (Bava Kamma 114a:8). Rashi gives the victim the exchanged donkey by despair with a change of domain ('ביאוש ושינוי רשות', 114a:5:1) and reads the baraita's despair alone as the customs man's (114a:7:3); the Rambam's own reason is 'שזו כמכירה היא'. Is the Rambam's sale Rashi's change of domain, and how does the second version's 'יאוש כדי קני' fit his rule that despair alone does not acquire?",
+   "refs": [
+    "Bava Kamma 114a:7",
+    "Bava Kamma 114a:8",
+    "Rashi on Bava Kamma 114a:5:1",
+    "Rashi on Bava Kamma 114a:7:3",
+    "Mishneh Torah, Robbery and Lost Property 5:10",
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 5:10:2",
+    "Maggid Mishneh on Mishneh Torah, Theft 1:17:1"
+   ]
+  },
+  {
+   "q": "The Rambam gives a robber the natural growth of a stolen animal after despair, as a rabbinic enactment for penitents (Robbery and Lost Property 2:2), though despair alone does not give him the animal itself (2:1). The Maggid Mishneh (2:2:2) knows no proof for tying the growth to despair: Rabba's rabbinic 'despair acquires' (Bava Kamma 66a:7-10) meant the whole item, and the halacha is that despair alone does not acquire even rabbinically.",
+   "refs": [
+    "Bava Kamma 66a:7",
+    "Bava Kamma 66a:10",
+    "Mishneh Torah, Robbery and Lost Property 2:1",
+    "Mishneh Torah, Robbery and Lost Property 2:2",
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 2:2:2",
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 2:6:1"
+   ]
+  },
+  {
+   "q": "Ulla derives that despair does not acquire (Bava Kamma 67a:13-67b:1), yet says the Tannaim of the hides Mishna agree that known despair acquires (114a:17). Does Ulla's own rule concern only unspecified despair, or Torah law, or is he only reporting the Tannaim?",
+   "refs": [
+    "Bava Kamma 67a:13",
+    "Bava Kamma 67b:1",
+    "Bava Kamma 114a:17"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 37:17",
+   "reason": "Laws of testimony: the robbed owner may testify about a cloak the buyer already acquired by despair and a change of domain, since it will never return to him; it applies the rule of 356:3 without ruling on it."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 356:7",
+   "reason": "The Rema's gloss that the custom under the law of the kingdom is to return every stolen item even after despair and a change of domain; a later enactment, not a ruling on despair itself."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 361:2",
+   "reason": "Despair with a change of name that can revert ('שינוי השם גרוע'), cited with 'some say' it acquires: a question about the force of a change, which the map does not model (see the hides case for the change of name in the Gemara)."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 369:2",
+   "reason": "The Rema's gloss (from the Maggid Mishneh, Robbery and Lost Property 5:2:1) that a stolen item handed over to public use may be used, being despair with a change of domain; about the ban on benefiting from a stolen item, not about who owns it."
+  }
+ ]
+}

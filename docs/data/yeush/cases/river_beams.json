@@ -1,0 +1,100 @@
+{
+ "case": {
+  "id": "river_beams",
+  "title": "Beams swept by a river",
+  "summary": "A baraita: if a river swept away one person's beams, wood and stones into another's field, they belong to the finder because the owners despaired; if the owners were pursuing them, he must return them. The Gemara infers that without despair they must be returned, against Rava, and answers that the case is one where the owners could rescue them with effort.",
+  "refs": [
+   "Bava Metzia 22a:3",
+   "Bava Metzia 22a:4"
+  ],
+  "features": {
+   "owner_knew": "yada",
+   "question": "finder"
+  },
+  "features_note": "Rashi (22a:3:2): a river's sweeping is noisy, 'הבעלים ידעו בה מיד'; the one whose field they reached keeps them ('הרי אלו שלו, מפני שנתיאשו הבעלים', Bava Metzia 22a:3)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_beams",
+   "authority": "baraita_bm_22a_river",
+   "case": "river_beams",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 22a:3"
+   ],
+   "quote_he": "הרי אלו שלו, מפני שנתיאשו הבעלים"
+  },
+  {
+   "id": "p_baraita_beams_stam",
+   "authority": "baraita_bm_22a_river",
+   "case": "river_beams",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 22a:3"
+   ],
+   "quote_he": "טעמא דנתיאשו הבעלים, הא סתמא – לא!",
+   "note": "The inference the Gemara raises against Rava: without known despair the finder must return them (Rashi 22a:3:3)."
+  },
+  {
+   "id": "p_baraita_beams_rescue",
+   "authority": "baraita_bm_22a_river",
+   "case": "river_beams",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 22a:4"
+   ],
+   "quote_he": "ביכולין להציל על ידי הדחק. מרדפין – לא אייאוש, אין מרדפין – אייאושי מיאש",
+   "note": "The unstated case is one where the owners can still rescue the beams, so they have not despaired at all; the return duty does not rest on despair without knowledge."
+  },
+  {
+   "id": "p_rambam_beams",
+   "authority": "rambam",
+   "case": "river_beams",
+   "stance": "yesh",
+   "conditions": "only when it is known that the owners despaired; if the finder does not know, he must return them",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 6:1"
+   ],
+   "quote_he": "אם נתיאשו הבעלים מהן הרי אלו מתרין והן של מצילן",
+   "note": "'ואם אינו יודע אם נתיאשו אם לא נתיאשו חיב להחזיר' (6:1). The Maggid Mishneh (6:1:1) notes that the Rambam does not distinguish this from the derivation about a river-swept loss."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_beams_rescue_defeats",
+   "type": "defeats_inference",
+   "from": "p_baraita_beams_rescue",
+   "to": "p_baraita_beams_stam",
+   "refs": [
+    "Bava Metzia 22a:4"
+   ],
+   "quote_he": "הכא במאי עסקינן? ביכולין להציל על ידי הדחק",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_beams_rules_like_baraita",
+   "type": "rules_like",
+   "from": "p_rambam_beams",
+   "to": "p_baraita_beams",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 6:1:1"
+   ],
+   "quote_he": "ברייתא פ' אלו מציאות",
+   "evidence": "commentator"
+  }
+ ]
+}

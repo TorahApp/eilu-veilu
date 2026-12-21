@@ -1,0 +1,234 @@
+{
+ "case": {
+  "id": "stolen_yeush_kone",
+  "title": "Despair alone acquires?",
+  "summary": "Does an owner's despair alone (without a change in the item or its domain) give a robber or thief the stolen item? Rabba: the Rabbanan said it acquires, perhaps only rabbinically, for the sake of penitents; Rav Yosef: it does not, even rabbinically. Ulla and Rava derive from verses that it does not.",
+  "refs": [
+   "Bava Kamma 66a:7",
+   "Bava Kamma 66a:9",
+   "Bava Kamma 66a:10",
+   "Bava Kamma 66a:11",
+   "Bava Kamma 67a:13",
+   "Bava Kamma 67b:1",
+   "Bava Kamma 67b:2",
+   "Bava Kamma 67b:3",
+   "Bava Kamma 67b:4"
+  ],
+  "features": {
+   "question": "kone",
+   "reshut": "none"
+  },
+  "features_note": "Whether despair acquires for a robber ('יאוש – אמרי רבנן דניקני', Bava Kamma 66a:7; 'יאוש אינו קונה', 66a:11); despair alone, 'יאוש כדי' (114a:7)."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_kone",
+   "authority": "rabba",
+   "case": "stolen_yeush_kone",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 66a:7",
+    "Bava Kamma 66a:10"
+   ],
+   "quote_he": "יאוש – אמרי רבנן דניקני",
+   "note": "Rabba is unsure whether it is Torah law (like a finder) or rabbinic 'מפני תקנת השבים' (66a:8-10)."
+  },
+  {
+   "id": "p_yosef_kone",
+   "authority": "rav_yosef",
+   "case": "stolen_yeush_kone",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "reshut": [
+      "none"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "despair alone, for a robber"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 66a:11"
+   ],
+   "quote_he": "יאוש אינו קונה, ואפילו מדרבנן"
+  },
+  {
+   "id": "p_ulla_kone",
+   "authority": "ulla",
+   "case": "stolen_yeush_kone",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "a stolen item"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 67a:13",
+    "Bava Kamma 67b:1"
+   ],
+   "quote_he": "מניין ליאוש שאינו קונה",
+   "note": "From 'והבאתם גזול ... ואת החולה': like the sick animal, a stolen one has no remedy, before or after despair."
+  },
+  {
+   "id": "p_rava_kone",
+   "authority": "rava",
+   "case": "stolen_yeush_kone",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "a stolen item"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 67b:2",
+    "Bava Kamma 67b:3"
+   ],
+   "quote_he": "רבא אמר מהכא: ״קרבנו״ – ולא הגזול",
+   "note": "'אלא לאו לאחר יאוש – ושמע מינה יאוש לא קני? שמע מינה' (67b:3)."
+  },
+  {
+   "id": "p_rava_kone_defense",
+   "authority": "rava",
+   "case": "stolen_yeush_kone",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 66b:5",
+    "Bava Kamma 66b:6"
+   ],
+   "quote_he": "הכי נמי – דגזל קרבן דחבריה",
+   "note": "Rava answers Abaye's proof ('וליטעמיך', 66b:5) by reading 'קרבנו' as another's offering that was stolen; he does not say whether despair acquires. The Gemara (67b:4) sets this reading of the verse against his own derivation from it."
+  },
+  {
+   "id": "p_rambam_kone",
+   "authority": "rambam",
+   "case": "stolen_yeush_kone",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "a robber's unchanged item"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:1"
+   ],
+   "quote_he": "אף על פי שנתיאשו הבעלים ממנה ואף על פי שמת הגזלן והרי היא ביד בניו הרי זו חוזרת לבעליה בעצמה",
+   "note": "The Rambam does give the robber improvements after despair, rabbinically (2:2); the Maggid Mishneh (2:2:2) questions this."
+  },
+  {
+   "id": "p_sa_kone",
+   "authority": "shulchan_arukh",
+   "case": "stolen_yeush_kone",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "reshut": [
+      "none"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "despair alone, for a robber"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 361:1"
+   ],
+   "quote_he": "יאוש לחוד לא קנה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rabba_yosef_kone",
+   "type": "opposes",
+   "from": "p_rabba_kone",
+   "to": "p_yosef_kone",
+   "refs": [
+    "Bava Kamma 66a:11"
+   ],
+   "quote_he": "ורב יוסף אמר: יאוש אינו קונה, ואפילו מדרבנן",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rava_kone_contradicts",
+   "type": "contradicts",
+   "from": "p_rava_kone",
+   "to": "p_rava_kone_defense",
+   "refs": [
+    "Bava Kamma 67b:4"
+   ],
+   "quote_he": "והא רבא הוא דאמר דגזל קרבן דחבריה",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Kamma 67b:4"
+    ],
+    "quote_he": "איבעית אימא: הדר ביה, ואיבעית אימא: חד מינייהו רב פפא אמרה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Either Rava retracted, or one of the two statements is Rav Papa's."
+   }
+  },
+  {
+   "id": "l_rambam_kone_rules_like_yosef",
+   "type": "rules_like",
+   "from": "p_rambam_kone",
+   "to": "p_yosef_kone",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 2:2:2"
+   ],
+   "quote_he": "ולא קי״ל אלא כמ״ד יאוש כדי אינו קונה אפילו מדרבנן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_kone_rules_like_yosef",
+   "type": "rules_like",
+   "from": "p_sa_kone",
+   "to": "p_yosef_kone",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 361:1"
+   ],
+   "quote_he": "יאוש לחוד לא קנה",
+   "evidence": "explicit"
+  }
+ ]
+}

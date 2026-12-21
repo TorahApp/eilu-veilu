@@ -1,0 +1,122 @@
+{
+ "case": {
+  "id": "thief_after_thief",
+  "title": "Thief who robs a thief",
+  "summary": "A thief who steals from a thief does not pay double. Rav: only before despair; after despair the first thief acquired it, and the second pays him double. Rav Sheshet says Rav said this while dozing. Rav Zevid, after reading the baraita on a thief who stole from a buyer, adds that despair alone acquires for the thief too.",
+  "refs": [
+   "Bava Kamma 67b:17",
+   "Bava Kamma 67b:18",
+   "Bava Kamma 68a:1",
+   "Bava Kamma 68a:19"
+  ],
+  "features": {
+   "question": "kone",
+   "reshut": "none"
+  },
+  "features_note": "Whether the first thief acquired it ('לאחר יאוש – קנאו גנב ראשון', Bava Kamma 67b:17), by despair alone, as Rav Zevid describes Rav's case ('אפילו ביאוש לחודיה נמי קני גבי גנב', 68a:19)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_thief_thief",
+   "authority": "rav",
+   "case": "thief_after_thief",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 67b:17"
+   ],
+   "quote_he": "לאחר יאוש – קנאו גנב ראשון"
+  },
+  {
+   "id": "p_sheshet_thief_thief",
+   "authority": "rav_sheshet",
+   "case": "thief_after_thief",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 67b:18",
+    "Bava Kamma 68a:1"
+   ],
+   "quote_he": "אמינא כי ניים ושכיב רב אמר להא שמעתא",
+   "note": "His proof from R. Akiva ('שלו הוא טובח, שלו הוא מוכר', 68a:1) is answered by Rava's 'מפני ששנה בחטא' (68a:2)."
+  },
+  {
+   "id": "p_rav_thief_thief_zevid",
+   "authority": "rav",
+   "case": "thief_after_thief",
+   "stance": "yesh",
+   "according_to": "rav_zevid",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 68a:19"
+   ],
+   "quote_he": "אלא אפילו ביאוש לחודיה נמי קני גבי גנב",
+   "note": "Rav Zevid: the baraita needed a buyer only so that both thieves pay; despair alone acquires."
+  },
+  {
+   "id": "p_rambam_thief_thief",
+   "authority": "rambam",
+   "case": "thief_after_thief",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "a thief"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 1:17"
+   ],
+   "quote_he": "שהרי דין הבהמה הזאת לחזר בעיניה לבעלים ולא קנאה הגנב",
+   "note": "'הגונב מגנב אחר אף על פי שנתיאשו הבעלים אינו משלם תשלומי כפל' (1:17). The Maggid Mishneh (1:17:1): 'פסק רבינו ז\"ל דיאוש כדי לא קני ויאוש ושינוי רשות קני'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_sheshet_thief",
+   "type": "opposes",
+   "from": "p_rav_thief_thief",
+   "to": "p_sheshet_thief_thief",
+   "refs": [
+    "Bava Kamma 67b:18"
+   ],
+   "quote_he": "אמינא כי ניים ושכיב רב אמר להא שמעתא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rav_thief_zevid_alt",
+   "type": "alternative_reading",
+   "from": "p_rav_thief_thief_zevid",
+   "to": "p_rav_thief_thief",
+   "refs": [
+    "Bava Kamma 68a:19"
+   ],
+   "quote_he": "ולא תימא משום דבעינן יאוש ושינוי רשות",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_thief_rules_like_sheshet",
+   "type": "rules_like",
+   "from": "p_rambam_thief_thief",
+   "to": "p_sheshet_thief_thief",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Theft 1:17"
+   ],
+   "quote_he": "שהרי דין הבהמה הזאת לחזר בעיניה לבעלים ולא קנאה הגנב",
+   "evidence": "explicit",
+   "note": "The Rambam gives the outcome Rav Sheshet argues for against Rav: after despair the first thief has not acquired it."
+  }
+ ]
+}

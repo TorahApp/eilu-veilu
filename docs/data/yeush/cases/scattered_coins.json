@@ -1,0 +1,99 @@
+{
+ "case": {
+  "id": "scattered_coins",
+  "title": "Scattered coins",
+  "summary": "R. Meir's Mishna lets a finder keep scattered coins. The Gemara answers for Abaye with R. Yitzchak's statement that a person feels his purse all the time, so the owner already knows of the loss and has despaired.",
+  "refs": [
+   "Bava Metzia 21a:8",
+   "Bava Metzia 21b:7"
+  ],
+  "features": {
+   "owner_knew": "yada",
+   "siman": "ein_siman",
+   "question": "finder"
+  },
+  "features_note": "'אדם עשוי למשמש בכיסו בכל שעה ושעה' (Bava Metzia 21b:7); Rashi (21b:7:1): 'וקודם שמצאו זה נודע לבעלים שנפלו ונואשו'. The Shulchan Arukh (Choshen Mishpat 262:6) lists scattered coins among things 'שאין בהם סימן'. A find that is the finder's ('אלו מציאות שלו', 21a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_coins",
+   "authority": "r_meir",
+   "case": "scattered_coins",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 21a:8"
+   ],
+   "quote_he": "מעות מפוזרות",
+   "note": "'הרי אלו שלו, דברי רבי מאיר' (21a:8)."
+  },
+  {
+   "id": "p_abaye_coins",
+   "authority": "abaye",
+   "case": "scattered_coins",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "the owner already felt his purse"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 21b:7"
+   ],
+   "quote_he": "הכא נמי אדם עשוי למשמש בכיסו בכל שעה ושעה",
+   "note": "The Gemara answers for Abaye with R. Yitzchak's dictum ('כדרבי יצחק'): the despair here is with knowledge."
+  },
+  {
+   "id": "p_sa_coins",
+   "authority": "shulchan_arukh",
+   "case": "scattered_coins",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "the owners surely noticed the fall"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 262:6"
+   ],
+   "quote_he": "שבכל אלו מסתמא הרגישו הבעלים בנפילתם וכיון שאין בהם סימן מתייאש"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_coins_rules_like_abaye",
+   "type": "rules_like",
+   "from": "p_sa_coins",
+   "to": "p_abaye_coins",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 262:6"
+   ],
+   "quote_he": "מסתמא הרגישו הבעלים בנפילתם",
+   "evidence": "explicit",
+   "note": "The Shulchan Arukh gives the Gemara's answer for Abaye: the owners noticed the fall."
+  }
+ ]
+}

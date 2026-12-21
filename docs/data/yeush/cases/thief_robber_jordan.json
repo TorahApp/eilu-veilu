@@ -1,0 +1,70 @@
+{
+ "case": {
+  "id": "thief_robber_jordan",
+  "title": "Thief, robber and river",
+  "summary": "A baraita: when a thief or robber took from one person and gave to another, or the Jordan carried from one field to another, what was taken is taken and what was given is given. For Abaye, the owner sees the robber and the river and despairs; the thief, Rav Papa says, is an armed bandit, who is also seen.",
+  "refs": [
+   "Bava Metzia 21b:17",
+   "Bava Metzia 22a:1",
+   "Bava Metzia 22a:2"
+  ],
+  "features": {
+   "owner_knew": "yada",
+   "reshut": "shinui_reshut"
+  },
+  "features_note": "'דקא חזי להו ומיאש' (Bava Metzia 22a:2); the item passed to someone else ('שנטל מזה ונתן לזה', 21b:17)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_thief",
+   "authority": "baraita_bm_21b_thief",
+   "case": "thief_robber_jordan",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 22a:1"
+   ],
+   "quote_he": "מה שנטל – נטל, ומה שנתן – נתן"
+  },
+  {
+   "id": "p_abaye_thief",
+   "authority": "abaye",
+   "case": "thief_robber_jordan",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "yada"
+     ]
+    },
+    "text": "the owner sees the robber or the river"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 22a:2"
+   ],
+   "quote_he": "בשלמא גזלן וירדן, דקא חזי להו ומיאש",
+   "note": "For the thief clause, Rav Papa: 'בלסטים מזוין' (22a:2)."
+  },
+  {
+   "id": "p_baraita_thief_tosafot",
+   "authority": "baraita_bm_21b_thief",
+   "case": "thief_robber_jordan",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 22a:1:1"
+   ],
+   "quote_he": "אתיא כר' דאמר בפרק הגוזל [בתרא] (ב\"ק דף קיד.) סתם גנב וגזלן הוי יאוש בעלים",
+   "note": "Tosafot tie the baraita to Rebbi (Bava Kamma 114a:29), for whom an ordinary thief, like a robber, brings the owner's despair."
+  }
+ ],
+ "links": []
+}

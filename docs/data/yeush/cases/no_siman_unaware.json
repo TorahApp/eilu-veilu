@@ -1,0 +1,207 @@
+{
+ "case": {
+  "id": "no_siman_unaware",
+  "title": "Unmarked loss, owner unaware",
+  "summary": "An item with no mark falls without the owner's knowledge; once he learns of it he will surely despair, but when the finder takes it he does not yet know. Abaye: this despair without knowledge (ye'ush shelo mida'at) is not ye'ush; Rava: it is. Rava is refuted from R. Yochanan's derivation that only an item lost to everyone, as one swept away by a river, is permitted, and the halacha follows Abaye.",
+  "refs": [
+   "Bava Metzia 21b:1",
+   "Bava Metzia 21b:4",
+   "Bava Metzia 22b:5",
+   "Bava Metzia 22b:6",
+   "Bava Metzia 22b:7"
+  ],
+  "features": {
+   "siman": "ein_siman",
+   "owner_knew": "lo_yada",
+   "lost_from_all": "metzuya",
+   "question": "finder",
+   "subject": "aveida"
+  },
+  "features_note": "'כי פליגי בדבר שאין בו סימן ... דהא לא ידע דנפל מיניה' (Bava Metzia 21b:4); the forbidden side of the derivation is an item 'מצויה אצל כל אדם' (22b:5-6); it is a lost object ('אבידה', 22b:5), and the question is whether its finder may keep it ('מותרת', 22b:5)."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_unaware",
+   "authority": "abaye",
+   "case": "no_siman_unaware",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "lo_yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "the owner does not yet know it fell"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 21b:1",
+    "Bava Metzia 21b:4",
+    "Bava Metzia 22b:7"
+   ],
+   "quote_he": "אביי אמר: לא הוי יאוש",
+   "note": "The Gemara (21b:4) places the dispute in an item without a mark and gives Abaye's reason, 'he does not know it fell'. The halacha follows Abaye (22b:7, 'והלכתא כוותיה דאביי ביעל קגם')."
+  },
+  {
+   "id": "p_rava_unaware",
+   "authority": "rava",
+   "case": "no_siman_unaware",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "siman": [
+      "ein_siman"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "an item without a mark"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 21b:1",
+    "Bava Metzia 21b:4",
+    "Bava Metzia 22b:6"
+   ],
+   "quote_he": "ורבא אמר: הוי יאוש",
+   "note": "Rava's reason (21b:4): once he learns it fell he will despair, since he has no mark to give, so the despair counts from now. Refuted (22b:6, 'תיובתא דרבא, תיובתא')."
+  },
+  {
+   "id": "p_yochanan_unaware",
+   "authority": "r_yochanan",
+   "case": "no_siman_unaware",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "lost_from_all": [
+      "metzuya"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "an item within everyone's reach"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 22b:5",
+    "Bava Metzia 22b:6"
+   ],
+   "quote_he": "אף איסורא בין דאית בה סימן ובין דלית בה סימן – אסירא",
+   "note": "R. Yochanan, citing R. Yishmael b. Yehotzadak, derives from 'אשר תאבד ממנו ומצאתה' that an item lost to everyone is permitted (22b:5). The Gemara reads the forbidden side alike (איסורא דומיא דהיתירא): an item within everyone's reach is forbidden even without a mark, and so refutes Rava."
+  },
+  {
+   "id": "p_rambam_unaware",
+   "authority": "rambam",
+   "case": "no_siman_unaware",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "lo_yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "the owner does not yet know it fell"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 14:5"
+   ],
+   "quote_he": "יאוש שלא מדעת אפלו בדבר שאין בו סימן אינו יאוש",
+   "note": "A dinar that fell without his knowledge is not ye'ush until the owner knows, even though he would despair once he knew."
+  },
+  {
+   "id": "p_sa_unaware",
+   "authority": "shulchan_arukh",
+   "case": "no_siman_unaware",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "lo_yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "the owner did not notice the fall"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 262:3"
+   ],
+   "quote_he": "ואם לא צריך להחזיר אע\"פ שנתייאש אח\"כ כיון שבא לידו קודם יאוש",
+   "note": "An item without a mark belongs to the finder only where the owner can be assumed to have noticed the loss at once; otherwise he must return it, though the owner despaired later."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_abaye_rava_unaware",
+   "type": "opposes",
+   "from": "p_abaye_unaware",
+   "to": "p_rava_unaware",
+   "refs": [
+    "Bava Metzia 21b:1"
+   ],
+   "quote_he": "יאוש שלא מדעת, אביי אמר: לא הוי יאוש. ורבא אמר: הוי יאוש",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_yochanan_defeats_rava",
+   "type": "defeats_inference",
+   "from": "p_yochanan_unaware",
+   "to": "p_rava_unaware",
+   "refs": [
+    "Bava Metzia 22b:6"
+   ],
+   "quote_he": "תיובתא דרבא, תיובתא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_unaware_rules_like_abaye",
+   "type": "rules_like",
+   "from": "p_rambam_unaware",
+   "to": "p_abaye_unaware",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 14:5:1"
+   ],
+   "quote_he": "יאוש שלא מדעת. פסק כאביי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_unaware_rules_like_abaye",
+   "type": "rules_like",
+   "from": "p_sa_unaware",
+   "to": "p_abaye_unaware",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 262:3"
+   ],
+   "quote_he": "ואם לא צריך להחזיר אע\"פ שנתייאש אח\"כ כיון שבא לידו קודם יאוש",
+   "evidence": "explicit"
+  }
+ ]
+}

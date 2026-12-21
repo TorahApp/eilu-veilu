@@ -1,0 +1,58 @@
+{
+ "case": {
+  "id": "scattered_fruit",
+  "title": "Scattered produce",
+  "summary": "R. Meir's Mishna lets a finder keep scattered produce, though the owner may not know it fell. Rav Ukva bar Chama answers for Abaye: the Mishna speaks of what is left on the threshing floor, a loss with the owner's knowledge (avedah mida'at), so it is not despair without knowledge at all.",
+  "refs": [
+   "Bava Metzia 21a:8",
+   "Bava Metzia 21b:6"
+  ],
+  "features": {
+   "question": "finder"
+  },
+  "features_note": "A find that is the finder's ('אלו מציאות שלו: מצא פירות מפוזרין', Bava Metzia 21a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_fruit_stam",
+   "authority": "r_meir",
+   "case": "scattered_fruit",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 21b:6"
+   ],
+   "quote_he": "תא שמע: פירות מפוזרין, הא לא ידע דנפל מיניה",
+   "note": "The Gemara's first reading, a challenge to Abaye: the finder keeps them though the owner does not know."
+  },
+  {
+   "id": "p_meir_fruit_ukva",
+   "authority": "r_meir",
+   "case": "scattered_fruit",
+   "stance": "not_this_principle",
+   "according_to": "rav_ukva_bar_chama",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 21b:6"
+   ],
+   "quote_he": "דאבידה מדעת היא",
+   "note": "The produce left behind at the threshing floor was given up knowingly (Rashi 21b:6:1: 'ומדעת הניחם הפקר'), so the ruling does not rest on despair."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ukva_defeats_fruit",
+   "type": "defeats_inference",
+   "from": "p_meir_fruit_ukva",
+   "to": "p_meir_fruit_stam",
+   "refs": [
+    "Bava Metzia 21b:6"
+   ],
+   "quote_he": "הכא במכנשתא (דביזרי) [דבי דרי] עסקינן, דאבידה מדעת היא",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

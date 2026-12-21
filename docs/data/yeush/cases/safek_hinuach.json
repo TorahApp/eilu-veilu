@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "safek_hinuach",
+  "title": "Maybe placed, unmarked",
+  "summary": "An item found where it may have been put down on purpose (safek hinuach): Rav says one should not take it, and if he took it he should not put it back. The Rambam adds that if it has no mark the finder acquires it; the Maggid Mishneh objects that it came to his hand before despair.",
+  "refs": [
+   "Bava Metzia 25b:8"
+  ],
+  "features": {
+   "siman": "ein_siman",
+   "owner_knew": "lo_yada",
+   "question": "finder",
+   "subject": "aveida"
+  },
+  "features_note": "The Rambam's case is 'דבר שאין בו סימן' found by 'המוצא אבדה' (Mishneh Torah, Robbery and Lost Property 15:1); the Maggid Mishneh (15:1:4): 'והלא קודם יאוש בא לידו'."
+ },
+ "positions": [
+  {
+   "id": "p_rav_hinuach",
+   "authority": "rav",
+   "case": "safek_hinuach",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 25b:8"
+   ],
+   "quote_he": "כל ספק הינוח – לכתחילה לא יטול, ואם נטל לא יחזיר",
+   "note": "Said by R. Abba bar Zavda citing Rav. Rav rules on taking and putting back, not on who owns the item."
+  },
+  {
+   "id": "p_rambam_hinuach",
+   "authority": "rambam",
+   "case": "safek_hinuach",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 15:1"
+   ],
+   "quote_he": "ואם היה דבר שאין בו סימן זכה בו ואינו חיב להחזירו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_hinuach_vs_unaware",
+   "type": "contradicts",
+   "from": "p_rambam_hinuach",
+   "to": "p_rambam_unaware",
+   "raised_by": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 15:1:4"
+   ],
+   "quote_he": "וספיקא בכה\"ג לחומרא וכמ\"ש פי\"ד ביאוש שלא מדעת",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kessef Mishneh on Mishneh Torah, Robbery and Lost Property 15:1:1"
+    ],
+    "quote_he": "היינו לומר שאסור לו ליטלם אבל אם עבר ונטלם זכה בהם",
+    "evidence": "commentator",
+    "according_to": "kesef_mishneh",
+    "note": "The Kesef Mishneh reads the halacha like Abaye as forbidding the taking only: once an unmarked item is in hand and cannot be put back, the finder acquires it."
+   },
+   "note": "The Maggid Mishneh, with the Ra'avad, the Ramban and the Rashba, holds the item came to the finder before despair, so by 14:5 he should not acquire it."
+  }
+ ]
+}

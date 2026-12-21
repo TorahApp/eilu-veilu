@@ -1,0 +1,99 @@
+{
+ "case": {
+  "id": "siman_item",
+  "title": "Marked item, later despair",
+  "summary": "An item with an identifying mark (siman) falls without the owner's knowledge and reaches the finder before the owner learns of it. Everyone agrees this is not ye'ush, even if the owner is later heard to despair: when it reached the finder he was not despairing, since he expects to give the mark and take it back.",
+  "refs": [
+   "Bava Metzia 21b:2"
+  ],
+  "features": {
+   "siman": "yesh_siman",
+   "owner_knew": "lo_yada",
+   "lost_from_all": "metzuya",
+   "question": "finder",
+   "subject": "aveida"
+  },
+  "features_note": "'בדבר שיש בו סימן' and 'דלכי ידע דנפל מיניה לא מיאש' (Bava Metzia 21b:2): it has a mark and fell without his knowledge, and the finder may not keep it ('באיסורא הוא דאתא לידיה'); the next line sets apart what the sea or a river swept away (21b:3), the item lost to everyone of 22b:5; it is a lost object ('אבידה', 22b:5)."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_siman",
+   "authority": "abaye",
+   "case": "siman_item",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "siman": [
+      "yesh_siman"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "an item with a mark"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 21b:2"
+   ],
+   "quote_he": "בדבר שיש בו סימן – כולי עלמא לא פליגי דלא הוי יאוש",
+   "note": "The Gemara's framing of the dispute: with a mark, both Abaye and Rava agree it is not ye'ush, because the item came to the finder's hand unlawfully (באיסורא)."
+  },
+  {
+   "id": "p_rava_siman",
+   "authority": "rava",
+   "case": "siman_item",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "siman": [
+      "yesh_siman"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "an item with a mark"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 21b:2"
+   ],
+   "quote_he": "בדבר שיש בו סימן – כולי עלמא לא פליגי דלא הוי יאוש",
+   "note": "Same framing: Rava too agrees there is no ye'ush when the item has a mark."
+  },
+  {
+   "id": "p_rambam_siman",
+   "authority": "rambam",
+   "case": "siman_item",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "siman": [
+      "yesh_siman"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "an item with a mark"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 14:3"
+   ],
+   "quote_he": "וכל דבר שיש בו סימן כגון שמלה ובהמה הרי זה בחזקת שלא נתיאשו ממנו בעליו",
+   "note": "Unless the finder knows the owners despaired, e.g. he heard them say 'woe for the loss of money'."
+  }
+ ],
+ "links": []
+}

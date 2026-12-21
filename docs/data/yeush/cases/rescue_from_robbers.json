@@ -1,0 +1,107 @@
+{
+ "case": {
+  "id": "rescue_from_robbers",
+  "title": "Rescued from robbers",
+  "summary": "The Mishna: one who rescues from a river, an army or bandits keeps what he saved if the owners despaired. The Gemara reads 'if they despaired' as excluding the unstated case, and limits that to a gentile robber, whom the owner hopes to sue; of a Jewish robber the owner despairs.",
+  "refs": [
+   "Bava Kamma 114a:5",
+   "Bava Kamma 114a:11",
+   "Bava Kamma 114a:12"
+  ],
+  "features": {
+   "question": "finder"
+  },
+  "features_note": "Whether one who rescued it keeps it ('המציל ... מן הלסטין, אם נתייאשו הבעלים – הרי אלו שלו', Bava Kamma 114a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_rescue",
+   "authority": "mishna_bk_114a",
+   "case": "rescue_from_robbers",
+   "stance": "yesh",
+   "conditions": "if the owners despaired",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 114a:5"
+   ],
+   "quote_he": "המציל מן הנהר או מן הגייס או מן הלסטין, אם נתייאשו הבעלים – הרי אלו שלו"
+  },
+  {
+   "id": "p_ashi_rescue",
+   "authority": "rav_ashi",
+   "case": "rescue_from_robbers",
+   "stance": "split",
+   "conditions": "yesh from a Jewish robber, whose victim is presumed to despair; ein from a gentile robber, whose is not",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 114a:11",
+    "Bava Kamma 114a:12"
+   ],
+   "quote_he": "לא שנו אלא גוי, משום דדייני בגיתי; אבל לסטים ישראל, כיון דאמרי מימר – מייאש",
+   "note": "The Gemara moves Rav Ashi's limit to this clause with Rav Yosef's reasoning: 'אם נתייאשו הבעלים – אין, סתמא – לא' holds for a gentile robber."
+  },
+  {
+   "id": "p_rambam_rescue",
+   "authority": "rambam",
+   "case": "rescue_from_robbers",
+   "stance": "split",
+   "conditions": "yesh from a Jewish robber, whose victim is presumed to despair; ein from a gentile robber, whose is not",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 6:3"
+   ],
+   "quote_he": "המציל מיד לסטים ישראל הרי אלו שלו מפני שסתם הדבר שנתיאשו הבעלים",
+   "note": "'אבל המציל מיד לסטים עובד כוכבים או מוכס עכו\"ם חיב להחזיר שסתם הדבר שלא נתיאשו הבעלים' (6:3)."
+  },
+  {
+   "id": "p_sa_rescue",
+   "authority": "shulchan_arukh",
+   "case": "rescue_from_robbers",
+   "stance": "split",
+   "conditions": "yesh from a Jewish robber, whose victim is presumed to despair; ein from a gentile robber, whose is not",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 368:1"
+   ],
+   "quote_he": "המציל מיד לסטים ישראל הרי אלו שלו מפני שסתם הדבר שנתיאשו הבעלי'"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_rescue_rules_like_ashi",
+   "type": "rules_like",
+   "from": "p_rambam_rescue",
+   "to": "p_ashi_rescue",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 6:3:1"
+   ],
+   "quote_he": "ובגמ' מבואר החילוק בין ליסטים ישראל לליסטים עכו״ם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_rescue_rules_like_ashi",
+   "type": "rules_like",
+   "from": "p_sa_rescue",
+   "to": "p_ashi_rescue",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 368:1"
+   ],
+   "quote_he": "המציל מיד לסטים ישראל הרי אלו שלו מפני שסתם הדבר שנתיאשו הבעלי'",
+   "evidence": "explicit"
+  }
+ ]
+}

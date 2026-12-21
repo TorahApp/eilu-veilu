@@ -1,0 +1,83 @@
+{
+ "case": {
+  "id": "wind_dates",
+  "title": "Dates blown by the wind",
+  "summary": "After Rava was refuted, Rav Acha son of Rava asked Rav Ashi how they could eat dates the wind blew down. Rav Ashi: since vermin eat them, the owner gave them up from the outset.",
+  "refs": [
+   "Bava Metzia 22b:8"
+  ],
+  "features": {
+   "owner_knew": "yada",
+   "question": "finder"
+  },
+  "features_note": "'מעיקרא יאושי מיאש מנייהו' (Bava Metzia 22b:8): the owner despaired from the start, knowing vermin eat them; the question is how one may eat them ('הני תמרי דזיקא היכי אכלינן להו')."
+ },
+ "positions": [
+  {
+   "id": "p_ashi_wind_dates",
+   "authority": "rav_ashi",
+   "case": "wind_dates",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "the owner gave them up from the start"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 22b:8"
+   ],
+   "quote_he": "כיון דאיכא שקצים ורמשים דקא אכלי להו, מעיקרא יאושי מיאש מנייהו"
+  },
+  {
+   "id": "p_rambam_wind_dates",
+   "authority": "rambam",
+   "case": "wind_dates",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 15:16"
+   ],
+   "quote_he": "תמרים שמשירן הרוח מתרות שהבעלים מחלום לכל אדם",
+   "note": "The Maggid Mishneh (15:16:1) gives the reason: animals eat them for their sweetness."
+  },
+  {
+   "id": "p_sa_wind_dates",
+   "authority": "shulchan_arukh",
+   "case": "wind_dates",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 260:6"
+   ],
+   "quote_he": "ותמרי' שמשירם הרוח מותרים שחזקתן שהבעלים מחלום לכל אדם מפני שהבהמות והחיות אוכלים אותם"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_wind_dates_rules_like_ashi",
+   "type": "rules_like",
+   "from": "p_sa_wind_dates",
+   "to": "p_ashi_wind_dates",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 260:6"
+   ],
+   "quote_he": "מפני שהבהמות והחיות אוכלים אותם",
+   "evidence": "explicit"
+  }
+ ]
+}

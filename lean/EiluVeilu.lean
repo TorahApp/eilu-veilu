@@ -6,3 +6,4 @@ import EiluVeilu.GoremLemamon
 import EiluVeilu.EinAdamMotziDevaravLevatala
 import EiluVeilu.DavarSheeinoMitkaven
 import EiluVeilu.RovVekavua
+import EiluVeilu.Yeush

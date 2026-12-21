@@ -1,0 +1,173 @@
+{
+ "case": {
+  "id": "sold_after_theft",
+  "title": "Thief sold, then despair",
+  "summary": "A thief sold an item, and then the thief was identified. Rav (citing R. Chiya) and R. Yochanan (citing R. Yannai) dispute whether the owner's claim is against the buyer. Rav Zevid sets the case where the owners despaired once it was with the buyer: one holds that despair then a change of domain acquires, but a change of domain then despair does not; the other holds there is no difference.",
+  "refs": [
+   "Bava Kamma 115a:3",
+   "Bava Kamma 115a:10",
+   "Bava Kamma 115a:11"
+  ],
+  "features": {
+   "question": "kone",
+   "reshut": "shinui_reshut",
+   "order": "reshut_first"
+  },
+  "features_note": "'כגון שנתייאשו הבעלים ביד לוקח, ולא נתייאשו ביד גנב' (Bava Kamma 115a:10): sold first, despair after; the question is whether the buyer acquires ('קני ... לא קני', 115a:11)."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_sold",
+   "authority": "r_yochanan",
+   "case": "sold_after_theft",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "order": [
+      "yeush_first"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "ein": {
+     "order": [
+      "reshut_first"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "despair then a change of domain acquires; a change of domain then despair does not"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 5:3:1"
+   ],
+   "quote_he": "באוקימתא דרב זביד ר\"י ס\"ל דשינוי רשות קודם יאוש לא קני",
+   "note": "The Gemara leaves the two sides unnamed ('מר סבר ... ומר סבר', 115a:11); the Maggid Mishneh names R. Yochanan."
+  },
+  {
+   "id": "p_rav_sold",
+   "authority": "rav",
+   "case": "sold_after_theft",
+   "stance": "yesh",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 115a:11",
+    "Maggid Mishneh on Mishneh Torah, Theft 5:3:1",
+    "Rashi on Bava Kamma 115a:3:1",
+    "Rashi on Bava Kamma 115a:11:1"
+   ],
+   "quote_he": "ומר סבר: לא שנא",
+   "note": "Our reading: once the Maggid Mishneh names R. Yochanan as the one who needs despair first, Rav, the other party, holds that either order acquires. Rashi: Rav's 'הדין עם הראשון' means the owner's claim is against the thief, and if he takes it from the buyer he pays its price (115a:3:1), and 'לא שנא – דקני לגמרי' (115a:11:1)."
+  },
+  {
+   "id": "p_rambam_sold",
+   "authority": "rambam",
+   "case": "sold_after_theft",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "reshut": [
+      "shinui_reshut"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "despair with a change of domain"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 5:3"
+   ],
+   "quote_he": "בין שנתיאשו ואחר כך מכר הגנב בין שנתיאשו אחר שמכר. קנה הלוקח ביאוש ושנוי רשות",
+   "note": "Also Robbery and Lost Property 2:3. The Maggid Mishneh (Theft 5:3:1) finds this surprising ('תימה') against R. Yochanan in Rav Zevid's reading."
+  },
+  {
+   "id": "p_sa_sold",
+   "authority": "shulchan_arukh",
+   "case": "sold_after_theft",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "reshut": [
+      "shinui_reshut"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "despair with a change of domain"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 356:3",
+    "Shulchan Arukh, Choshen Mishpat 362:3",
+    "Shulchan Arukh, Choshen Mishpat 361:4"
+   ],
+   "quote_he": "נתיאשו הבעלים מהגניבה בין שנתיאשו ואח\"כ מכר בין שנתיאשו אחר שמכר קנה לוקח ביאוש ושינוי [רשות]",
+   "note": "The same ruling for robbery (362:3), where the gloss again notes the dissenters; and in general, 'יאוש עם שינוי רשות קנה' (361:4)."
+  },
+  {
+   "id": "p_rema_sold",
+   "authority": "rema",
+   "case": "sold_after_theft",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "order": [
+      "yeush_first"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "ein": {
+     "order": [
+      "reshut_first"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "despair then a change of domain acquires; a change of domain then despair does not"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 356:3"
+   ],
+   "quote_he": "וי\"א דאם נתייאש לאחר שמכר לא קנה לוקח דאין יאוש ושינוי רשות קונה אלא אם נתייאש קודם שמכר",
+   "note": "The Rema's gloss, citing the Rosh, ends 'וכן נ\"ל להורות'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_rav_sold",
+   "type": "opposes",
+   "from": "p_yochanan_sold",
+   "to": "p_rav_sold",
+   "refs": [
+    "Bava Kamma 115a:11"
+   ],
+   "quote_he": "מר סבר: יאוש ואחר כך שינוי רשות – קני, שינוי רשות ואחר כך יאוש – לא קני; ומר סבר: לא שנא",
+   "evidence": "amora_attributes",
+   "note": "Rav Zevid's framing; the Maggid Mishneh assigns the first side to R. Yochanan."
+  }
+ ]
+}

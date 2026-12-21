@@ -205,22 +205,23 @@ One side is dropped in the map, or blocked by a defeats_inference that binds the
 
 Rows are compared across principles only where an external proposition here records a stance on a mapped principle (directly, or inherited through `depends_on` and one hop of `rules_like` without `stance_note` or a derivation `follows_from`); the rest are pointers for a reader.
 
-- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh), `gorem_lemamon` (yesh), `ein_adam_motzi_devarav_levatala` (not_this_principle, yesh), `rov_vekavua` (ein, yesh).
-- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh), `rov_vekavua` (split).
-- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (ein, not_this_principle), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (ein, yesh), `rov_vekavua` (ein, not_this_principle, split, yesh).
-- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle), `ein_adam_motzi_devarav_levatala` (not_this_principle), `davar_sheeino_mitkaven` (safek, yesh), `rov_vekavua` (ein, split, yesh).
-- Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, split, yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh), `rov_vekavua` (ein, not_this_principle, yesh).
+- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh), `gorem_lemamon` (yesh), `ein_adam_motzi_devarav_levatala` (not_this_principle, yesh), `rov_vekavua` (ein, yesh), `yeush` (not_this_principle, yesh).
+- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh), `rov_vekavua` (split), `yeush` (ein, split, yesh).
+- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (ein, not_this_principle), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (ein, yesh), `rov_vekavua` (ein, not_this_principle, split, yesh), `yeush` (ein, split, yesh).
+- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle), `ein_adam_motzi_devarav_levatala` (not_this_principle), `davar_sheeino_mitkaven` (safek, yesh), `rov_vekavua` (ein, split, yesh), `yeush` (ein, split, yesh).
+- Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, split, yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh), `rov_vekavua` (ein, not_this_principle, yesh), `yeush` (not_this_principle, yesh).
 - Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh), `gorem_lemamon` (yesh), `davar_sheeino_mitkaven` (yesh), `rov_vekavua` (ein, yesh).
 - Rav Nachman has positions in `bereira` (ein, not_this_principle, yesh), `davar_shelo_ba` (ein, not_this_principle, split).
-- Rav Sheshet has positions in `bereira` (not_this_principle), `davar_shelo_ba` (yesh).
+- Rav Sheshet has positions in `bereira` (not_this_principle), `davar_shelo_ba` (yesh), `yeush` (ein).
 - Rebbi has positions in `bereira` (ein, not_this_principle), `davar_shelo_ba` (yesh), `kinyan_peirot` (ein).
 - R. Eliezer ben Yaakov has positions in `bereira` (yesh), `davar_shelo_ba` (yesh).
 - Rav Huna has positions in `bereira` (not_this_principle, yesh), `davar_shelo_ba` (ein, yesh).
 - R. Yochanan ben Nuri has positions in `davar_shelo_ba` (not_this_principle, yesh), `rov_vekavua` (yesh).
-- Rema (R. Moshe Isserles) has positions in `davar_shelo_ba` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (yesh), `rov_vekavua` (split).
+- Rema (R. Moshe Isserles) has positions in `davar_shelo_ba` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (yesh), `rov_vekavua` (split), `yeush` (split).
 - R. Elazar b. R. Shimon has positions in `davar_shelo_ba` (not_this_principle, yesh), `gorem_lemamon` (not_this_principle, yesh), `davar_sheeino_mitkaven` (yesh).
+- Rav Yosef has positions in `davar_shelo_ba` (yesh), `yeush` (ein, split).
 - Rami bar Chama has positions in `davar_shelo_ba` (yesh), `kinyan_peirot` (safek).
-- Reish Lakish has positions in `davar_shelo_ba` (not_this_principle), `kinyan_peirot` (ein), `rov_vekavua` (yesh).
+- Reish Lakish has positions in `davar_shelo_ba` (not_this_principle), `kinyan_peirot` (ein), `rov_vekavua` (yesh), `yeush` (yesh).
 - depends_on `x_meir_devarav` (R. Meir on `ein_adam_motzi_devarav_levatala`): mapped; rows there: `p_meir_under_month`, `p_meir_vessel`, `p_meir_limb`, `p_meir_half_vessel`, `p_meir_fellows_animal`, `p_meir_surplus_devarav`, `p_meir_surplus_davar`, `p_meir_self`, `p_meir_impure_rav`, `p_meir_half_nazir_rashi`, `p_meir_half_nazir_rava`; against its stance (yesh): no live row clashes.
 - depends_on `x_yochanan_bidi` (R. Yochanan on `kol_shebeyado`): not mapped yet, so not checked.
 - depends_on `x_yosef_konam_chaveiro` (Rav Yosef on `konamot`): not mapped yet, so not checked.

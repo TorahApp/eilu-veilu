@@ -1,0 +1,105 @@
+{
+ "case": {
+  "id": "slaughter_after_yeush",
+  "title": "Slaughtered after despair",
+  "summary": "A thief who slaughtered or sold after the owner despaired: R. Yochanan says he pays four or five times; Reish Lakish says he is exempt, since after despair he acquired it and slaughters his own.",
+  "refs": [
+   "Bava Kamma 68b:7",
+   "Bava Kamma 68b:8",
+   "Bava Kamma 68b:9",
+   "Bava Kamma 68b:11"
+  ],
+  "features": {
+   "question": "kone"
+  },
+  "features_note": "Whether despair gave the thief the animal he then slaughtered ('לאחר יאוש – קנה, ושלו הוא טובח', Bava Kamma 68b:8)."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_slaughter",
+   "authority": "r_yochanan",
+   "case": "slaughter_after_yeush",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "a thief"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 68b:8",
+    "Bava Kamma 68b:11"
+   ],
+   "quote_he": "רבי יוחנן אמר חייב – חיוביה בין לפני יאוש, בין לאחר יאוש",
+   "note": "R. Yochanan's challenge (68b:11): 'ואי סלקא דעתך יאוש קונה, אמאי משלם? שלו הוא טובח'."
+  },
+  {
+   "id": "p_rl_slaughter",
+   "authority": "reish_lakish",
+   "case": "slaughter_after_yeush",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 68b:8"
+   ],
+   "quote_he": "אבל לאחר יאוש – קנה, ושלו הוא טובח ושלו הוא מוכר"
+  },
+  {
+   "id": "p_rambam_slaughter",
+   "authority": "rambam",
+   "case": "slaughter_after_yeush",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "a thief"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Theft 1:16",
+    "Maggid Mishneh on Mishneh Torah, Theft 1:16:1"
+   ],
+   "quote_he": "ופסק רבינו ז\"ל כדברי ר\"י ור\"נ",
+   "note": "The Rambam (1:16) obligates four or five times even after despair 'שהרי הועיל במעשיו וקנה הלוקח'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_rl_slaughter",
+   "type": "opposes",
+   "from": "p_yochanan_slaughter",
+   "to": "p_rl_slaughter",
+   "refs": [
+    "Bava Kamma 68b:7"
+   ],
+   "quote_he": "רבי יוחנן אמר: חייב, וריש לקיש אמר: פטור",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_slaughter_rules_like_yochanan",
+   "type": "rules_like",
+   "from": "p_rambam_slaughter",
+   "to": "p_yochanan_slaughter",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 1:16:1"
+   ],
+   "quote_he": "ופסק רבינו ז\"ל כדברי ר\"י ור\"נ",
+   "evidence": "commentator"
+  }
+ ]
+}

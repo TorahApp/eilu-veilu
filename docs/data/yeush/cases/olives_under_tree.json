@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "olives_under_tree",
+  "title": "Olives under the tree",
+  "summary": "The same baraita forbids olives and carobs found under the tree. For Abaye the owner does not know they fell; against Rava, R. Abahu answers that an olive's look shows whose it is, so even an owner who knows it fell does not give it up.",
+  "refs": [
+   "Bava Metzia 21b:13",
+   "Bava Metzia 21b:15"
+  ],
+  "features": {
+   "owner_knew": "lo_yada",
+   "question": "finder"
+  },
+  "features_note": "Rashi (21b:15:1): olives do not usually fall, 'וליכא למימר ידע דאיאש'; Tosafot (21b:14:1): 'השתא דלא ידע סבור שלא נפלו'. The finder may not take them ('בזיתים ובחרובים – אסור', 21b:13)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_olives",
+   "authority": "baraita_bm_21b_figs",
+   "case": "olives_under_tree",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 21b:13"
+   ],
+   "quote_he": "בזיתים ובחרובים – אסור",
+   "note": "Rashi (21b:13:5): this clause is like Abaye."
+  },
+  {
+   "id": "p_abaye_olives",
+   "authority": "abaye",
+   "case": "olives_under_tree",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "owner_knew": [
+      "lo_yada"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "the owner does not know they fell"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 21b:14:1"
+   ],
+   "quote_he": "השתא דלא ידע סבור שלא נפלו אסורה דהוה ליה יאוש שלא מדעת",
+   "note": "The Gemara only says the clause is hard for Rava (21b:15); Tosafot spell out that for Abaye it is despair without knowledge."
+  },
+  {
+   "id": "p_baraita_olives_abahu",
+   "authority": "baraita_bm_21b_figs",
+   "case": "olives_under_tree",
+   "stance": "ein",
+   "according_to": "r_abahu",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 21b:15"
+   ],
+   "quote_he": "שאני זית, הואיל וחזותו מוכיח עליו, ואף על גב דנתרין זיתי מידע ידיע, דוכתא דאיניש איניש הוא",
+   "note": "R. Abahu explains the olive clause: even where the owner knows olives fall, its appearance ('חזותו מוכיח עליו'; Rashi 21b:15:2: 'מראיתו ניכר של מי הוא') and each owner's known place ('דוכתא דאיניש איניש הוא') show whose they are, so he does not give them up."
+  },
+  {
+   "id": "p_rava_olives",
+   "authority": "rava",
+   "case": "olives_under_tree",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 21b:15"
+   ],
+   "quote_he": "אלא סיפא לרבא קשיא",
+   "note": "The Gemara answers the challenge to Rava with R. Abahu's statement ('אמר רבי אבהו: שאני זית', 21b:15), an earlier Amora's dictum, as it answers for Abaye with R. Yitzchak's (21b:7)."
+  },
+  {
+   "id": "p_rambam_olives",
+   "authority": "rambam",
+   "case": "olives_under_tree",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 15:15"
+   ],
+   "quote_he": "אבל זיתים וחרובין וכיוצא בהן אסורין"
+  },
+  {
+   "id": "p_sa_olives",
+   "authority": "shulchan_arukh",
+   "case": "olives_under_tree",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 260:6"
+   ],
+   "quote_he": "אבל זיתים וחרובים וכיוצא בהם אסורים"
+  }
+ ],
+ "links": []
+}

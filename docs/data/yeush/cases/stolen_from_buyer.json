@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "stolen_from_buyer",
+  "title": "Stolen from the buyer",
+  "summary": "A baraita: a thief sold the animal and another thief stole it from the buyer; the first pays four or five times, the second pays double. Rava reverses the clauses so the whole baraita is before despair. Rav Zevid keeps it as is and reads it as a case where the owners despaired only once the animal was with the buyer, so there was despair and a change of domain.",
+  "refs": [
+   "Bava Kamma 68a:6",
+   "Bava Kamma 68a:7",
+   "Bava Kamma 68a:13",
+   "Bava Kamma 68a:14",
+   "Bava Kamma 68a:18"
+  ],
+  "features": {
+   "question": "kone",
+   "reshut": "shinui_reshut"
+  },
+  "features_note": "Whether a buyer acquired what a thief sold him ('גנב ומכר, ובא אחר וגנבו', Bava Kamma 68a:7), with despair and a change of domain ('דהוה ליה יאוש ושינוי רשות', 68a:18)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_68a_rava",
+   "authority": "baraita_bk_68a",
+   "case": "stolen_from_buyer",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 68a:13",
+    "Bava Kamma 68a:14"
+   ],
+   "quote_he": "אלא לעולם כולה לפני יאוש",
+   "note": "Rava swaps the middle and last clauses so the whole baraita is before despair: a change of domain without despair does not acquire, a change of the item does."
+  },
+  {
+   "id": "p_baraita_68a_zevid",
+   "authority": "baraita_bk_68a",
+   "case": "stolen_from_buyer",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "reshut": [
+      "shinui_reshut"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "the owners despaired once it was with the buyer"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_zevid",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 68a:18"
+   ],
+   "quote_he": "שנתייאשו הבעלים בלוקח ולא נתייאשו בגנב, דהוה ליה יאוש ושינוי רשות"
+  },
+  {
+   "id": "p_rambam_thief_buyer",
+   "authority": "rambam",
+   "case": "stolen_from_buyer",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "reshut": [
+      "shinui_reshut"
+     ],
+     "question": [
+      "kone"
+     ]
+    },
+    "text": "stolen from the buyer after the owners despaired"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 1:18"
+   ],
+   "quote_he": "גנב ומכר ובא אחר וגנב מן הלוקח. אם נתיאשו הבעלים הרי הראשון משלם תשלומי ארבעה וחמשה והגנב השני משלם תשלומי כפל"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_buyer_rules_like_zevid",
+   "type": "rules_like",
+   "from": "p_rambam_thief_buyer",
+   "to": "p_baraita_68a_zevid",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Theft 1:18"
+   ],
+   "quote_he": "אם נתיאשו הבעלים הרי הראשון משלם תשלומי ארבעה וחמשה והגנב השני משלם תשלומי כפל",
+   "evidence": "explicit",
+   "note": "Only Rav Zevid's reading has the second thief pay double where the owners despaired at the buyer. The rest of 1:18 follows Rava's swapped baraita (68a:14-15): double after the first thief slaughtered it, 'שהרי קנה בשנוי מעשה', and only the principal where the owners did not despair."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "case": {
+  "id": "orphans_dates",
+  "title": "Orphans' wind-blown dates",
+  "summary": "Rav Ashi: wind-blown dates of minor orphans, who cannot forgo, are not presumed given up. Tosafot note that for Rava the question would not arise, since the orphans will despair when they grow up.",
+  "refs": [
+   "Bava Metzia 22b:9"
+  ],
+  "features": {
+   "question": "finder"
+  },
+  "features_note": "Whether one may take wind-blown dates from orphans' land ('באגא בארעא דיתמי לא מחזקינן', Bava Metzia 22b:9)."
+ },
+ "positions": [
+  {
+   "id": "p_ashi_orphans",
+   "authority": "rav_ashi",
+   "case": "orphans_dates",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 22b:9"
+   ],
+   "quote_he": "באגא בארעא דיתמי לא מחזקינן",
+   "note": "Rashi (22b:9:1): minors, whose renunciation is not valid."
+  },
+  {
+   "id": "p_rava_orphans",
+   "authority": "rava",
+   "case": "orphans_dates",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 22b:9:1"
+   ],
+   "quote_he": "בשלמא לרבא כיון דלכי גדלי מיאשי השתא נמי מיקרי יאוש",
+   "note": "Tosafot's reading of Rava's refuted view: future despair counts now."
+  },
+  {
+   "id": "p_rambam_orphans",
+   "authority": "rambam",
+   "case": "orphans_dates",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 15:16"
+   ],
+   "quote_he": "ואם היו של יתומים שאינן בני מחילה אסורין"
+  },
+  {
+   "id": "p_sa_orphans",
+   "authority": "shulchan_arukh",
+   "case": "orphans_dates",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 260:6"
+   ],
+   "quote_he": "ואם היו של יתומים שאינם בני מחילה אסורים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_orphans_rules_like_ashi",
+   "type": "rules_like",
+   "from": "p_rambam_orphans",
+   "to": "p_ashi_orphans",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 15:16"
+   ],
+   "quote_he": "ואם היו של יתומים שאינן בני מחילה אסורין",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_orphans_rules_like_ashi",
+   "type": "rules_like",
+   "from": "p_sa_orphans",
+   "to": "p_ashi_orphans",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 260:6"
+   ],
+   "quote_he": "ואם היו של יתומים שאינם בני מחילה אסורים",
+   "evidence": "explicit"
+  }
+ ]
+}

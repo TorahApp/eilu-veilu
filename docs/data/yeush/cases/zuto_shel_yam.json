@@ -1,0 +1,165 @@
+{
+ "case": {
+  "id": "zuto_shel_yam",
+  "title": "Swept away by the sea",
+  "summary": "An item swept away by the sea's tide (zuto shel yam) or a river in flood is permitted to the finder even if it has a mark and even if it reaches him before the owner despairs. R. Yochanan, citing R. Yishmael b. Yehotzadak, derives this from 'אשר תאבד ממנו ומצאתה': what is lost to him and to everyone.",
+  "refs": [
+   "Bava Metzia 21b:3",
+   "Bava Metzia 22b:5",
+   "Bava Metzia 22b:6"
+  ],
+  "features": {
+   "lost_from_all": "mikol_adam",
+   "siman": "yesh_siman",
+   "owner_knew": "lo_yada",
+   "question": "finder",
+   "subject": "aveida"
+  },
+  "features_note": "'אף על גב דאית ביה סימן, רחמנא שרייה' (Bava Metzia 21b:3); 'אבודה ממנו ואינה מצויה אצל כל אדם' (22b:5); Tosafot (22b:6:1): the verse is needed only where the owner does not know ('לא אצטריך אלא כי לא ידע'); Rashi (21b:3:3): 'ואפי' באת ליד המוצא לפני יאוש'."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_zuto",
+   "authority": "abaye",
+   "case": "zuto_shel_yam",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "lost_from_all": [
+      "mikol_adam"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "swept away by the sea or a river"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 21b:3"
+   ],
+   "quote_he": "בזוטו של ים ובשלוליתו של נהר, אף על גב דאית ביה סימן, רחמנא שרייה",
+   "note": "Part of the Gemara's statement of what both agree on (21b:2-3)."
+  },
+  {
+   "id": "p_rava_zuto",
+   "authority": "rava",
+   "case": "zuto_shel_yam",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "lost_from_all": [
+      "mikol_adam"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "swept away by the sea or a river"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 21b:3"
+   ],
+   "quote_he": "בזוטו של ים ובשלוליתו של נהר, אף על גב דאית ביה סימן, רחמנא שרייה"
+  },
+  {
+   "id": "p_yochanan_zuto",
+   "authority": "r_yochanan",
+   "case": "zuto_shel_yam",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "lost_from_all": [
+      "mikol_adam"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "lost to him and to everyone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 22b:5"
+   ],
+   "quote_he": "מנין לאבידה ששטפה נהר שהיא מותרת",
+   "note": "Said by R. Yochanan in the name of R. Yishmael b. Yehotzadak."
+  },
+  {
+   "id": "p_rambam_zuto",
+   "authority": "rambam",
+   "case": "zuto_shel_yam",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "lost_from_all": [
+      "mikol_adam"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "lost to him and to everyone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 11:10"
+   ],
+   "quote_he": "המוצא אבדה בזוטו של ים ובשלוליתו של נהר שאינו פוסק אף על פי שיש בה סימן הרי זו של מוצאה",
+   "note": "The Rambam adds 'שזה ודאי נתיאש ממנה': the owner surely despaired. Compare 6:2 (open questions)."
+  },
+  {
+   "id": "p_sa_zuto",
+   "authority": "shulchan_arukh",
+   "case": "zuto_shel_yam",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "lost_from_all": [
+      "mikol_adam"
+     ],
+     "question": [
+      "finder"
+     ]
+    },
+    "text": "swept away by the sea or a river"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 259:7"
+   ],
+   "quote_he": "המציל מהארי והדוב וזוטו של ים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_zuto_rules_like_yochanan",
+   "type": "rules_like",
+   "from": "p_rambam_zuto",
+   "to": "p_yochanan_zuto",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 11:10"
+   ],
+   "quote_he": "מי שאבודה ממנו ומצויה היא אצל כל אדם",
+   "evidence": "explicit",
+   "note": "The Rambam gives R. Yochanan's derivation from the verse."
+  }
+ ]
+}

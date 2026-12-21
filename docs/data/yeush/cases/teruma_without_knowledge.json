@@ -1,0 +1,126 @@
+{
+ "case": {
+  "id": "teruma_without_knowledge",
+  "title": "Teruma without the owner",
+  "summary": "A baraita: one who went down to his fellow's field and separated teruma without permission; if the owner came and said 'you should have gone to the better ones', it is teruma if better produce was there. The Gemara asks how, when at the time he did not know, and Rava explains it for Abaye as a case where the owner had made him his agent.",
+  "refs": [
+   "Bava Metzia 22a:5",
+   "Bava Metzia 22a:6",
+   "Bava Metzia 22a:7",
+   "Bava Metzia 22a:8",
+   "Bava Metzia 22a:9",
+   "Bava Metzia 22a:11"
+  ],
+  "features": {
+   "owner_knew": "lo_yada",
+   "subject": "teruma"
+  },
+  "features_note": "'בעידנא דתרם הא לא הוה ידע' (Bava Metzia 22a:7); teruma ('התורם שלא מדעת', 22a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_teruma_stam",
+   "authority": "baraita_bm_22a_teruma",
+   "case": "teruma_without_knowledge",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 22a:7"
+   ],
+   "quote_he": "בעידנא דתרם הא לא הוה ידע",
+   "note": "The Gemara's first reading, a challenge to Abaye: consent revealed later counts from the start (Rashi 22a:7:1 compares it to despair)."
+  },
+  {
+   "id": "p_baraita_teruma_rava",
+   "authority": "baraita_bm_22a_teruma",
+   "case": "teruma_without_knowledge",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 22a:7"
+   ],
+   "quote_he": "תרגמה רבא אליבא דאביי: דשויה שליח",
+   "note": "Read for Abaye: the owner appointed him to separate teruma, and he took from the better produce; the owner's comment shows he does not mind. The Gemara supports this from 'אתם גם אתם' (22a:8)."
+  },
+  {
+   "id": "p_rava_teruma",
+   "authority": "rava",
+   "case": "teruma_without_knowledge",
+   "stance": "not_this_principle",
+   "according_to": "mar_zutra",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 22a:11",
+    "Rashi on Bava Metzia 22a:11:1",
+    "Rashi on Bava Metzia 22a:11:2"
+   ],
+   "quote_he": "לא אמרו כלך אצל יפות אלא לענין תרומה בלבד, משום דמצוה הוא וניחא ליה",
+   "note": "Mar Zutra, citing Rava, refuses fruit the tenant gave without the owner's knowledge. The question is whether the owner's remark shows real consent ('גלי דעתיה דניחא ליה', Rashi 22a:11:1), which it does only for teruma; it is not about despair."
+  },
+  {
+   "id": "p_rambam_teruma",
+   "authority": "rambam",
+   "case": "teruma_without_knowledge",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "subject": [
+      "teruma"
+     ]
+    },
+    "text": "for teruma, a mitzvah"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 4:3",
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 4:3:1"
+   ],
+   "quote_he": "קושטא דאפי' לא עשאו שליח נמי כיון דלמתרם קאי ועוד דהוי מצוה בגילוי דעת למפרע סגי",
+   "note": "The Rambam (Heave Offerings 4:3) rules it is teruma 'שהרי אינו מקפיד', without mentioning an agent; the Kesef Mishneh explains that he holds no agency is needed."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_teruma_rava_defeats",
+   "type": "defeats_inference",
+   "from": "p_baraita_teruma_rava",
+   "to": "p_baraita_teruma_stam",
+   "refs": [
+    "Bava Metzia 22a:7"
+   ],
+   "quote_he": "תרגמה רבא אליבא דאביי: דשויה שליח",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_teruma_vs_unaware",
+   "type": "contradicts",
+   "from": "p_rambam_teruma",
+   "to": "p_rambam_unaware",
+   "raised_by": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 4:3:1"
+   ],
+   "quote_he": "אוקמיה בדשווייה שליח אליבא דמ״ד יאוש שלא מדעת לא הוי יאוש לא חש ליה רבינו",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kessef Mishneh on Mishneh Torah, Heave Offerings 4:3:1"
+    ],
+    "quote_he": "בתר דמפלגינן בינייהו אידחי ליה ההוא תירוצא",
+    "evidence": "commentator",
+    "according_to": "kesef_mishneh",
+    "note": "The agency answer was given only for Abaye before the Gemara distinguished teruma from a lost object (22a:11); once teruma is set apart as a mitzvah, consent revealed later suffices, and the Rambam, who rules like Abaye on lost objects, needs no agent here."
+   },
+   "note": "The Kesef Mishneh notes that the Gemara needed an agent only for the view that despair without knowledge is not despair, which is the view the Rambam follows (14:5)."
+  }
+ ]
+}

@@ -1,0 +1,3332 @@
+{
+ "principle": "yeush",
+ "schema": {
+  "owner_knew": [
+   "yada",
+   "lo_yada"
+  ],
+  "siman": [
+   "yesh_siman",
+   "ein_siman"
+  ],
+  "lost_from_all": [
+   "mikol_adam",
+   "metzuya"
+  ],
+  "question": [
+   "finder",
+   "kone"
+  ],
+  "reshut": [
+   "shinui_reshut",
+   "none"
+  ],
+  "order": [
+   "yeush_first",
+   "reshut_first"
+  ],
+  "subject": [
+   "aveida",
+   "teruma"
+  ]
+ },
+ "feature_labels": {
+  "owner_knew": {
+   "label": "owner knew of the loss",
+   "values": {
+    "yada": "he knew (ידע)",
+    "lo_yada": "he did not yet know (לא ידע דנפל מיניה)"
+   }
+  },
+  "siman": {
+   "label": "identifying mark",
+   "values": {
+    "yesh_siman": "has a mark (יש בו סימן)",
+    "ein_siman": "no mark (אין בו סימן)"
+   }
+  },
+  "lost_from_all": {
+   "label": "lost to everyone",
+   "values": {
+    "mikol_adam": "lost to him and to everyone (אבודה ממנו ומכל אדם)",
+    "metzuya": "within everyone's reach (מצויה אצל כל אדם)"
+   }
+  },
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "finder": "may the one who found or rescued it keep it? (הרי אלו שלו / אסור)",
+    "kone": "does despair give it to a robber, thief or buyer? (יאוש קני / לא קני)"
+   }
+  },
+  "reshut": {
+   "label": "change of domain",
+   "values": {
+    "shinui_reshut": "it passed to another (שינוי רשות)",
+    "none": "despair alone (יאוש כדי)"
+   }
+  },
+  "order": {
+   "label": "order",
+   "values": {
+    "yeush_first": "despair, then a change of domain (יאוש ואחר כך שינוי רשות)",
+    "reshut_first": "a change of domain, then despair (שינוי רשות ואחר כך יאוש)"
+   }
+  },
+  "subject": {
+   "label": "matter",
+   "values": {
+    "aveida": "a lost object (אבידה)",
+    "teruma": "teruma (לענין תרומה)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/Yeush.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [],
+ "frames": {
+  "abaye/plain": {
+   "authority": "abaye",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question"
+   ],
+   "rows": [
+    "p_abaye_coins",
+    "p_abaye_figs",
+    "p_abaye_nemushot",
+    "p_abaye_siman",
+    "p_abaye_thief",
+    "p_abaye_unaware",
+    "p_abaye_zuto"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_abaye_siman",
+     "p_abaye_zuto"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_coins"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_nemushot"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_figs"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_thief"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_zuto"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_coins"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_nemushot"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_figs"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_thief"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "figs_on_road.lost_from_all": "mikol_adam",
+      "nemushot.lost_from_all": "mikol_adam",
+      "scattered_coins.lost_from_all": "mikol_adam",
+      "thief_robber_jordan.lost_from_all": "mikol_adam"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "figs_on_road.reshut": "shinui_reshut",
+      "nemushot.reshut": "shinui_reshut",
+      "no_siman_unaware.reshut": "none",
+      "scattered_coins.reshut": "shinui_reshut",
+      "siman_item.reshut": "none",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "figs_on_road.order": "yeush_first",
+      "nemushot.order": "yeush_first",
+      "no_siman_unaware.order": "reshut_first",
+      "scattered_coins.order": "yeush_first",
+      "siman_item.order": "reshut_first",
+      "thief_robber_jordan.order": "yeush_first",
+      "zuto_shel_yam.order": "yeush_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "abaye/tosafot": {
+   "authority": "abaye",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question"
+   ],
+   "rows": [
+    "p_abaye_coins",
+    "p_abaye_figs",
+    "p_abaye_nemushot",
+    "p_abaye_olives",
+    "p_abaye_siman",
+    "p_abaye_thief",
+    "p_abaye_unaware",
+    "p_abaye_zuto"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_abaye_olives",
+     "p_abaye_zuto"
+    ],
+    [
+     "p_abaye_olives",
+     "p_abaye_coins"
+    ],
+    [
+     "p_abaye_olives",
+     "p_abaye_nemushot"
+    ],
+    [
+     "p_abaye_olives",
+     "p_abaye_figs"
+    ],
+    [
+     "p_abaye_olives",
+     "p_abaye_thief"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_zuto"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_coins"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_nemushot"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_figs"
+    ],
+    [
+     "p_abaye_siman",
+     "p_abaye_thief"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_zuto"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_coins"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_nemushot"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_figs"
+    ],
+    [
+     "p_abaye_unaware",
+     "p_abaye_thief"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "figs_on_road.lost_from_all": "mikol_adam",
+      "nemushot.lost_from_all": "mikol_adam",
+      "olives_under_tree.lost_from_all": "metzuya",
+      "scattered_coins.lost_from_all": "mikol_adam",
+      "thief_robber_jordan.lost_from_all": "mikol_adam"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "figs_on_road.reshut": "shinui_reshut",
+      "nemushot.reshut": "shinui_reshut",
+      "no_siman_unaware.reshut": "none",
+      "olives_under_tree.reshut": "none",
+      "scattered_coins.reshut": "shinui_reshut",
+      "siman_item.reshut": "none",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "figs_on_road.order": "yeush_first",
+      "nemushot.order": "yeush_first",
+      "no_siman_unaware.order": "reshut_first",
+      "olives_under_tree.order": "reshut_first",
+      "scattered_coins.order": "yeush_first",
+      "siman_item.order": "reshut_first",
+      "thief_robber_jordan.order": "yeush_first",
+      "zuto_shel_yam.order": "yeush_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bk_114a/plain #p_baraita_customs_v1": {
+   "authority": "baraita_bk_114a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_baraita_customs_v1"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_customs_v1"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bk_114a/plain #p_baraita_customs_v2": {
+   "authority": "baraita_bk_114a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_baraita_customs_v2"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_customs_v2"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bk_68a/rav_zevid": {
+   "authority": "baraita_bk_68a",
+   "reader": "rav_zevid",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "reshut"
+   ],
+   "rows": [
+    "p_baraita_68a_zevid"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_21b_figs/plain": {
+   "authority": "baraita_bm_21b_figs",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_baraita_figs",
+    "p_baraita_olives"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_figs",
+     "p_baraita_olives"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "owner_knew"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "siman"
+     ],
+     "fill": {
+      "figs_on_road.siman": "ein_siman",
+      "olives_under_tree.siman": "yesh_siman"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "figs_on_road.lost_from_all": "metzuya",
+      "olives_under_tree.lost_from_all": "mikol_adam"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "figs_on_road.reshut": "none",
+      "olives_under_tree.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "figs_on_road.order": "reshut_first",
+      "olives_under_tree.order": "yeush_first"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "subject"
+     ],
+     "fill": {
+      "figs_on_road.subject": "aveida",
+      "olives_under_tree.subject": "teruma"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_21b_figs/r_abahu": {
+   "authority": "baraita_bm_21b_figs",
+   "reader": "r_abahu",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_baraita_figs",
+    "p_baraita_olives_abahu"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_olives_abahu",
+     "p_baraita_figs"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "owner_knew"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "siman"
+     ],
+     "fill": {
+      "figs_on_road.siman": "yesh_siman",
+      "olives_under_tree.siman": "ein_siman"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "figs_on_road.lost_from_all": "mikol_adam",
+      "olives_under_tree.lost_from_all": "metzuya"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "figs_on_road.reshut": "shinui_reshut",
+      "olives_under_tree.reshut": "none"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "figs_on_road.order": "yeush_first",
+      "olives_under_tree.order": "reshut_first"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "subject"
+     ],
+     "fill": {
+      "figs_on_road.subject": "teruma",
+      "olives_under_tree.subject": "aveida"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_21b_figs/rav_papa": {
+   "authority": "baraita_bm_21b_figs",
+   "reader": "rav_papa",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_baraita_figs_papa",
+    "p_baraita_olives"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_figs_papa",
+     "p_baraita_olives"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "owner_knew"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "siman"
+     ],
+     "fill": {
+      "figs_on_road.siman": "ein_siman",
+      "olives_under_tree.siman": "yesh_siman"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "figs_on_road.lost_from_all": "metzuya",
+      "olives_under_tree.lost_from_all": "mikol_adam"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "figs_on_road.reshut": "none",
+      "olives_under_tree.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "figs_on_road.order": "reshut_first",
+      "olives_under_tree.order": "yeush_first"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "subject"
+     ],
+     "fill": {
+      "figs_on_road.subject": "aveida",
+      "olives_under_tree.subject": "teruma"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_21b_thief/plain": {
+   "authority": "baraita_bm_21b_thief",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_thief"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_21b_thief/tosafot": {
+   "authority": "baraita_bm_21b_thief",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_thief_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_22a_river/plain": {
+   "authority": "baraita_bm_22a_river",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_beams"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_114a/plain": {
+   "authority": "mishna_bk_114a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_customs",
+    "p_mishna_rescue"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_peah_nemushot/plain": {
+   "authority": "mishna_peah_nemushot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_nemushot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_coins"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav_ukva_bar_chama": {
+   "authority": "r_meir",
+   "reader": "rav_ukva_bar_chama",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_coins"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rabba": {
+   "authority": "r_shimon",
+   "reader": "rabba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shimon_hides_rabba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_yosef": {
+   "authority": "r_shimon",
+   "reader": "rav_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shimon_hides_shem"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/ulla": {
+   "authority": "r_shimon",
+   "reader": "ulla",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shimon_hides_ulla"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "lost_from_all",
+    "question"
+   ],
+   "rows": [
+    "p_yochanan_slaughter",
+    "p_yochanan_unaware",
+    "p_yochanan_zuto"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_unaware",
+     "p_yochanan_zuto"
+    ],
+    [
+     "p_yochanan_zuto",
+     "p_yochanan_slaughter"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "slaughter_after_yeush.lost_from_all": "metzuya"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "siman"
+     ],
+     "fill": {
+      "slaughter_after_yeush.siman": "ein_siman"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "no_siman_unaware.reshut": "none",
+      "slaughter_after_yeush.reshut": "none",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "no_siman_unaware.order": "reshut_first",
+      "slaughter_after_yeush.order": "reshut_first",
+      "zuto_shel_yam.order": "yeush_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/maggid_mishneh": {
+   "authority": "r_yochanan",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "lost_from_all",
+    "question",
+    "order"
+   ],
+   "rows": [
+    "p_yochanan_slaughter",
+    "p_yochanan_sold",
+    "p_yochanan_unaware",
+    "p_yochanan_zuto"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_sold",
+     "p_yochanan_sold"
+    ],
+    [
+     "p_yochanan_sold",
+     "p_yochanan_unaware"
+    ],
+    [
+     "p_yochanan_sold",
+     "p_yochanan_slaughter"
+    ],
+    [
+     "p_yochanan_sold",
+     "p_yochanan_zuto"
+    ],
+    [
+     "p_yochanan_unaware",
+     "p_yochanan_zuto"
+    ],
+    [
+     "p_yochanan_zuto",
+     "p_yochanan_slaughter"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "no_siman_unaware.order": "reshut_first",
+      "slaughter_after_yeush.order": "reshut_first",
+      "zuto_shel_yam.order": "yeush_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/plain": {
+   "authority": "rabba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rabba_kone"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question",
+    "reshut"
+   ],
+   "rows": [
+    "p_rambam_beams",
+    "p_rambam_coin_seen",
+    "p_rambam_customs",
+    "p_rambam_figs",
+    "p_rambam_hinuach",
+    "p_rambam_kone",
+    "p_rambam_olives",
+    "p_rambam_orphans",
+    "p_rambam_siman",
+    "p_rambam_sold",
+    "p_rambam_thief_buyer",
+    "p_rambam_thief_thief",
+    "p_rambam_unaware",
+    "p_rambam_wind_dates",
+    "p_rambam_zuto"
+   ],
+   "unplaced": [
+    "p_rambam_rescue"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_siman",
+     "p_rambam_zuto"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_zuto"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_olives"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_olives"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_hinuach",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_hinuach",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_sold"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "owner_knew",
+      "reshut"
+     ],
+     "fill": {
+      "coin_seen_falling.reshut": "none",
+      "customs_exchange.owner_knew": "yada",
+      "no_siman_unaware.reshut": "none",
+      "olives_under_tree.reshut": "none",
+      "orphans_dates.owner_knew": "lo_yada",
+      "orphans_dates.reshut": "none",
+      "safek_hinuach.reshut": "shinui_reshut",
+      "siman_item.reshut": "none",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "thief_after_thief.owner_knew": "lo_yada",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "owner_knew",
+      "lost_from_all"
+     ],
+     "fill": {
+      "coin_seen_falling.lost_from_all": "metzuya",
+      "customs_exchange.owner_knew": "yada",
+      "olives_under_tree.lost_from_all": "metzuya",
+      "orphans_dates.lost_from_all": "metzuya",
+      "orphans_dates.owner_knew": "lo_yada",
+      "safek_hinuach.lost_from_all": "mikol_adam",
+      "sold_after_theft.owner_knew": "yada",
+      "stolen_from_buyer.owner_knew": "yada",
+      "stolen_yeush_kone.lost_from_all": "metzuya",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "thief_after_thief.lost_from_all": "metzuya",
+      "thief_after_thief.owner_knew": "lo_yada"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "owner_knew",
+      "order"
+     ],
+     "fill": {
+      "coin_seen_falling.order": "yeush_first",
+      "customs_exchange.owner_knew": "yada",
+      "no_siman_unaware.order": "yeush_first",
+      "olives_under_tree.order": "yeush_first",
+      "orphans_dates.order": "yeush_first",
+      "orphans_dates.owner_knew": "lo_yada",
+      "safek_hinuach.order": "reshut_first",
+      "siman_item.order": "yeush_first",
+      "stolen_from_buyer.owner_knew": "yada",
+      "stolen_yeush_kone.order": "yeush_first",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "thief_after_thief.order": "yeush_first",
+      "thief_after_thief.owner_knew": "lo_yada",
+      "zuto_shel_yam.order": "reshut_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/kesef_mishneh": {
+   "authority": "rambam",
+   "reader": "kesef_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question",
+    "reshut",
+    "subject"
+   ],
+   "rows": [
+    "p_rambam_beams",
+    "p_rambam_coin_seen",
+    "p_rambam_customs",
+    "p_rambam_figs",
+    "p_rambam_hinuach",
+    "p_rambam_kone",
+    "p_rambam_olives",
+    "p_rambam_orphans",
+    "p_rambam_siman",
+    "p_rambam_sold",
+    "p_rambam_teruma",
+    "p_rambam_thief_buyer",
+    "p_rambam_thief_thief",
+    "p_rambam_unaware",
+    "p_rambam_wind_dates",
+    "p_rambam_zuto"
+   ],
+   "unplaced": [
+    "p_rambam_rescue"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_teruma",
+     "p_rambam_siman"
+    ],
+    [
+     "p_rambam_teruma",
+     "p_rambam_unaware"
+    ],
+    [
+     "p_rambam_teruma",
+     "p_rambam_olives"
+    ],
+    [
+     "p_rambam_teruma",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_teruma",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_teruma",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_teruma",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_zuto"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_zuto"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_olives"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_olives"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_hinuach",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_hinuach",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_sold"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "owner_knew",
+      "reshut"
+     ],
+     "fill": {
+      "coin_seen_falling.reshut": "none",
+      "customs_exchange.owner_knew": "yada",
+      "no_siman_unaware.reshut": "none",
+      "olives_under_tree.reshut": "none",
+      "orphans_dates.owner_knew": "lo_yada",
+      "orphans_dates.reshut": "none",
+      "safek_hinuach.reshut": "shinui_reshut",
+      "siman_item.reshut": "none",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "teruma_without_knowledge.reshut": "shinui_reshut",
+      "thief_after_thief.owner_knew": "lo_yada",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "owner_knew",
+      "lost_from_all"
+     ],
+     "fill": {
+      "coin_seen_falling.lost_from_all": "metzuya",
+      "customs_exchange.owner_knew": "yada",
+      "olives_under_tree.lost_from_all": "metzuya",
+      "orphans_dates.lost_from_all": "metzuya",
+      "orphans_dates.owner_knew": "lo_yada",
+      "safek_hinuach.lost_from_all": "mikol_adam",
+      "sold_after_theft.owner_knew": "yada",
+      "stolen_from_buyer.owner_knew": "yada",
+      "stolen_yeush_kone.lost_from_all": "metzuya",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "teruma_without_knowledge.lost_from_all": "mikol_adam",
+      "thief_after_thief.lost_from_all": "metzuya",
+      "thief_after_thief.owner_knew": "lo_yada"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "owner_knew",
+      "order"
+     ],
+     "fill": {
+      "coin_seen_falling.order": "yeush_first",
+      "customs_exchange.owner_knew": "yada",
+      "no_siman_unaware.order": "yeush_first",
+      "olives_under_tree.order": "yeush_first",
+      "orphans_dates.order": "yeush_first",
+      "orphans_dates.owner_knew": "lo_yada",
+      "safek_hinuach.order": "reshut_first",
+      "siman_item.order": "yeush_first",
+      "stolen_from_buyer.owner_knew": "yada",
+      "stolen_yeush_kone.order": "yeush_first",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "teruma_without_knowledge.order": "reshut_first",
+      "thief_after_thief.order": "yeush_first",
+      "thief_after_thief.owner_knew": "lo_yada",
+      "zuto_shel_yam.order": "reshut_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question",
+    "reshut"
+   ],
+   "rows": [
+    "p_rambam_beams",
+    "p_rambam_coin_seen",
+    "p_rambam_customs",
+    "p_rambam_figs",
+    "p_rambam_hinuach",
+    "p_rambam_kone",
+    "p_rambam_olives",
+    "p_rambam_orphans",
+    "p_rambam_siman",
+    "p_rambam_slaughter",
+    "p_rambam_sold",
+    "p_rambam_thief_buyer",
+    "p_rambam_thief_thief",
+    "p_rambam_unaware",
+    "p_rambam_wind_dates",
+    "p_rambam_zuto"
+   ],
+   "unplaced": [
+    "p_rambam_rescue"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_slaughter",
+     "p_rambam_zuto"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_zuto"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_siman",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_zuto"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_unaware",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_olives"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_zuto",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_olives"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_wind_dates"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_olives",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_wind_dates",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_coin_seen"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_hinuach"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_coin_seen",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_hinuach",
+     "p_rambam_kone"
+    ],
+    [
+     "p_rambam_hinuach",
+     "p_rambam_thief_thief"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_kone",
+     "p_rambam_sold"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_thief_buyer"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_customs"
+    ],
+    [
+     "p_rambam_thief_thief",
+     "p_rambam_sold"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "owner_knew",
+      "reshut"
+     ],
+     "fill": {
+      "coin_seen_falling.reshut": "none",
+      "customs_exchange.owner_knew": "yada",
+      "no_siman_unaware.reshut": "none",
+      "olives_under_tree.reshut": "none",
+      "orphans_dates.owner_knew": "lo_yada",
+      "orphans_dates.reshut": "none",
+      "safek_hinuach.reshut": "shinui_reshut",
+      "siman_item.reshut": "none",
+      "slaughter_after_yeush.owner_knew": "lo_yada",
+      "slaughter_after_yeush.reshut": "none",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "thief_after_thief.owner_knew": "lo_yada",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "owner_knew",
+      "lost_from_all"
+     ],
+     "fill": {
+      "coin_seen_falling.lost_from_all": "metzuya",
+      "customs_exchange.owner_knew": "yada",
+      "olives_under_tree.lost_from_all": "metzuya",
+      "orphans_dates.lost_from_all": "metzuya",
+      "orphans_dates.owner_knew": "lo_yada",
+      "safek_hinuach.lost_from_all": "mikol_adam",
+      "slaughter_after_yeush.lost_from_all": "metzuya",
+      "slaughter_after_yeush.owner_knew": "lo_yada",
+      "sold_after_theft.owner_knew": "yada",
+      "stolen_from_buyer.owner_knew": "yada",
+      "stolen_yeush_kone.lost_from_all": "metzuya",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "thief_after_thief.lost_from_all": "metzuya",
+      "thief_after_thief.owner_knew": "lo_yada"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "owner_knew",
+      "order"
+     ],
+     "fill": {
+      "coin_seen_falling.order": "yeush_first",
+      "customs_exchange.owner_knew": "yada",
+      "no_siman_unaware.order": "yeush_first",
+      "olives_under_tree.order": "yeush_first",
+      "orphans_dates.order": "yeush_first",
+      "orphans_dates.owner_knew": "lo_yada",
+      "safek_hinuach.order": "reshut_first",
+      "siman_item.order": "yeush_first",
+      "slaughter_after_yeush.order": "yeush_first",
+      "slaughter_after_yeush.owner_knew": "lo_yada",
+      "stolen_from_buyer.owner_knew": "yada",
+      "stolen_yeush_kone.order": "yeush_first",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "thief_after_thief.order": "yeush_first",
+      "thief_after_thief.owner_knew": "lo_yada",
+      "zuto_shel_yam.order": "reshut_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/plain": {
+   "authority": "rav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_thief_thief"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/maggid_mishneh": {
+   "authority": "rav",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_sold",
+    "p_rav_thief_thief"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/rav_zevid": {
+   "authority": "rav",
+   "reader": "rav_zevid",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_thief_thief_zevid"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/plain": {
+   "authority": "rav_ashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "owner_knew",
+    "question"
+   ],
+   "rows": [
+    "p_ashi_orphans",
+    "p_ashi_wind_dates"
+   ],
+   "unplaced": [
+    "p_ashi_rescue"
+   ],
+   "clashing_pairs": [
+    [
+     "p_ashi_wind_dates",
+     "p_ashi_orphans"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "owner_knew"
+     ],
+     "fill": {
+      "orphans_dates.owner_knew": "lo_yada"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "siman"
+     ],
+     "fill": {
+      "orphans_dates.siman": "yesh_siman",
+      "wind_dates.siman": "ein_siman"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "orphans_dates.lost_from_all": "mikol_adam",
+      "wind_dates.lost_from_all": "metzuya"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "orphans_dates.reshut": "shinui_reshut",
+      "wind_dates.reshut": "none"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "orphans_dates.order": "yeush_first",
+      "wind_dates.order": "reshut_first"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "subject"
+     ],
+     "fill": {
+      "orphans_dates.subject": "teruma",
+      "wind_dates.subject": "aveida"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_sheshet/plain": {
+   "authority": "rav_sheshet",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sheshet_thief_thief"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/plain": {
+   "authority": "rav_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "reshut"
+   ],
+   "rows": [
+    "p_yosef_kone"
+   ],
+   "unplaced": [
+    "p_yosef_customs"
+   ],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "siman",
+    "lost_from_all",
+    "question"
+   ],
+   "rows": [
+    "p_rava_kone",
+    "p_rava_olives",
+    "p_rava_siman",
+    "p_rava_zuto"
+   ],
+   "unplaced": [
+    "p_rava_coin_seen"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_siman",
+     "p_rava_zuto"
+    ],
+    [
+     "p_rava_zuto",
+     "p_rava_olives"
+    ],
+    [
+     "p_rava_zuto",
+     "p_rava_kone"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "olives_under_tree.lost_from_all": "metzuya",
+      "stolen_yeush_kone.lost_from_all": "metzuya"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "olives_under_tree.reshut": "none",
+      "siman_item.reshut": "none",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "olives_under_tree.order": "reshut_first",
+      "siman_item.order": "reshut_first",
+      "stolen_yeush_kone.order": "reshut_first",
+      "zuto_shel_yam.order": "yeush_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/mar_zutra": {
+   "authority": "rava",
+   "reader": "mar_zutra",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "siman",
+    "lost_from_all",
+    "question"
+   ],
+   "rows": [
+    "p_rava_kone",
+    "p_rava_olives",
+    "p_rava_siman",
+    "p_rava_zuto"
+   ],
+   "unplaced": [
+    "p_rava_coin_seen"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_siman",
+     "p_rava_zuto"
+    ],
+    [
+     "p_rava_zuto",
+     "p_rava_olives"
+    ],
+    [
+     "p_rava_zuto",
+     "p_rava_kone"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "olives_under_tree.lost_from_all": "metzuya",
+      "stolen_yeush_kone.lost_from_all": "metzuya"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "olives_under_tree.reshut": "none",
+      "siman_item.reshut": "none",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "olives_under_tree.order": "reshut_first",
+      "siman_item.order": "reshut_first",
+      "stolen_yeush_kone.order": "reshut_first",
+      "zuto_shel_yam.order": "yeush_first"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/plain": {
+   "authority": "reish_lakish",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rl_slaughter"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question",
+    "order"
+   ],
+   "rows": [
+    "p_rema_sold"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_sold",
+     "p_rema_sold"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "owner_knew",
+    "lost_from_all",
+    "question",
+    "reshut"
+   ],
+   "rows": [
+    "p_sa_coins",
+    "p_sa_customs",
+    "p_sa_figs",
+    "p_sa_kone",
+    "p_sa_olives",
+    "p_sa_orphans",
+    "p_sa_sold",
+    "p_sa_unaware",
+    "p_sa_wind_dates",
+    "p_sa_zuto"
+   ],
+   "unplaced": [
+    "p_sa_coin_seen",
+    "p_sa_rescue"
+   ],
+   "clashing_pairs": [
+    [
+     "p_sa_unaware",
+     "p_sa_zuto"
+    ],
+    [
+     "p_sa_unaware",
+     "p_sa_coins"
+    ],
+    [
+     "p_sa_unaware",
+     "p_sa_figs"
+    ],
+    [
+     "p_sa_unaware",
+     "p_sa_wind_dates"
+    ],
+    [
+     "p_sa_unaware",
+     "p_sa_customs"
+    ],
+    [
+     "p_sa_unaware",
+     "p_sa_sold"
+    ],
+    [
+     "p_sa_zuto",
+     "p_sa_olives"
+    ],
+    [
+     "p_sa_zuto",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_zuto",
+     "p_sa_kone"
+    ],
+    [
+     "p_sa_coins",
+     "p_sa_olives"
+    ],
+    [
+     "p_sa_coins",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_coins",
+     "p_sa_kone"
+    ],
+    [
+     "p_sa_figs",
+     "p_sa_olives"
+    ],
+    [
+     "p_sa_figs",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_figs",
+     "p_sa_kone"
+    ],
+    [
+     "p_sa_olives",
+     "p_sa_wind_dates"
+    ],
+    [
+     "p_sa_olives",
+     "p_sa_customs"
+    ],
+    [
+     "p_sa_olives",
+     "p_sa_sold"
+    ],
+    [
+     "p_sa_wind_dates",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_wind_dates",
+     "p_sa_kone"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_customs"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_sold"
+    ],
+    [
+     "p_sa_kone",
+     "p_sa_customs"
+    ],
+    [
+     "p_sa_kone",
+     "p_sa_sold"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "lost_from_all"
+     ],
+     "fill": {
+      "customs_exchange.lost_from_all": "mikol_adam",
+      "figs_on_road.lost_from_all": "mikol_adam",
+      "olives_under_tree.lost_from_all": "metzuya",
+      "orphans_dates.lost_from_all": "metzuya",
+      "scattered_coins.lost_from_all": "mikol_adam",
+      "sold_after_theft.lost_from_all": "mikol_adam",
+      "stolen_yeush_kone.lost_from_all": "metzuya",
+      "wind_dates.lost_from_all": "mikol_adam"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "reshut"
+     ],
+     "fill": {
+      "customs_exchange.reshut": "shinui_reshut",
+      "figs_on_road.reshut": "shinui_reshut",
+      "no_siman_unaware.reshut": "none",
+      "olives_under_tree.reshut": "none",
+      "orphans_dates.reshut": "none",
+      "scattered_coins.reshut": "shinui_reshut",
+      "wind_dates.reshut": "shinui_reshut",
+      "zuto_shel_yam.reshut": "shinui_reshut"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "owner_knew",
+      "siman"
+     ],
+     "fill": {
+      "customs_exchange.owner_knew": "yada",
+      "olives_under_tree.siman": "ein_siman",
+      "orphans_dates.owner_knew": "lo_yada",
+      "orphans_dates.siman": "ein_siman",
+      "sold_after_theft.owner_knew": "yada",
+      "stolen_yeush_kone.owner_knew": "lo_yada",
+      "stolen_yeush_kone.siman": "ein_siman"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "order"
+     ],
+     "fill": {
+      "customs_exchange.order": "reshut_first",
+      "figs_on_road.order": "reshut_first",
+      "no_siman_unaware.order": "yeush_first",
+      "olives_under_tree.order": "yeush_first",
+      "orphans_dates.order": "yeush_first",
+      "scattered_coins.order": "reshut_first",
+      "stolen_yeush_kone.order": "yeush_first",
+      "wind_dates.order": "reshut_first",
+      "zuto_shel_yam.order": "reshut_first"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "siman",
+      "subject"
+     ],
+     "fill": {
+      "customs_exchange.siman": "yesh_siman",
+      "figs_on_road.siman": "yesh_siman",
+      "olives_under_tree.siman": "ein_siman",
+      "olives_under_tree.subject": "aveida",
+      "orphans_dates.siman": "ein_siman",
+      "orphans_dates.subject": "aveida",
+      "scattered_coins.subject": "teruma",
+      "sold_after_theft.siman": "yesh_siman",
+      "stolen_yeush_kone.siman": "ein_siman",
+      "stolen_yeush_kone.subject": "aveida",
+      "wind_dates.siman": "yesh_siman"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tanna_kamma_kelim_hides/rashi": {
+   "authority": "tanna_kamma_kelim_hides",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tanna_kamma_hides"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ulla/plain": {
+   "authority": "ulla",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_ulla_kone"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_rambam_hinuach_vs_unaware": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "safek_hinuach.lost_from_all": "mikol_adam"
+   }
+  },
+  "l_rambam_teruma_vs_unaware": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "subject"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_teruma": "no_fit",
+    "p_rambam_unaware": "no_fit"
+   }
+  },
+  "l_rava_kone_contradicts": {
+   "kind": "not_a_stance_clash"
+  }
+ },
+ "drops": [
+  {
+   "row": "p_baraita_beams_stam",
+   "frame": "baraita_bm_22a_river/plain",
+   "reading": {
+    "authority": "baraita_bm_22a_river",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question",
+    "reshut",
+    "order",
+    "subject"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_baraita_teruma_stam",
+   "frame": "baraita_bm_22a_teruma/plain",
+   "reading": {
+    "authority": "baraita_bm_22a_teruma",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question",
+    "reshut",
+    "order",
+    "subject"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_meir_fruit_stam",
+   "frame": "r_meir/plain",
+   "reading": {
+    "authority": "r_meir",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question",
+    "reshut",
+    "order",
+    "subject"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rava_orphans",
+   "frame": "rava/tosafot",
+   "reading": {
+    "authority": "rava",
+    "reader": "tosafot",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "siman",
+    "lost_from_all",
+    "question"
+   ],
+   "on": "named",
+   "fill": {
+    "olives_under_tree.siman": "yesh_siman",
+    "orphans_dates.siman": "ein_siman"
+   },
+   "core": []
+  },
+  {
+   "row": "p_rava_unaware",
+   "frame": "rava/plain",
+   "reading": {
+    "authority": "rava",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "siman",
+    "lost_from_all",
+    "question"
+   ],
+   "on": "named",
+   "fill": {
+    "olives_under_tree.siman": "yesh_siman"
+   },
+   "core": []
+  },
+  {
+   "row": "p_shimon_hides_abaye",
+   "frame": "r_shimon/abaye",
+   "reading": {
+    "authority": "r_shimon",
+    "reader": "abaye",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question",
+    "reshut",
+    "order",
+    "subject"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_shimon_hides_kitzuan",
+   "frame": "r_shimon/rav_yosef",
+   "reading": {
+    "authority": "r_shimon",
+    "reader": "rav_yosef",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "owner_knew",
+    "siman",
+    "lost_from_all",
+    "question",
+    "reshut",
+    "order",
+    "subject"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "olives_under_tree.lost_from_all",
+   "value": "metzuya",
+   "needed_by": [
+    "abaye/tosafot",
+    "rava/plain",
+    "rava/mar_zutra",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "orphans_dates.owner_knew",
+   "value": "lo_yada",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rav_ashi/plain"
+   ]
+  },
+  {
+   "slot": "coin_seen_falling.reshut",
+   "value": "none",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "customs_exchange.owner_knew",
+   "value": "yada",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "figs_on_road.lost_from_all",
+   "value": "mikol_adam",
+   "needed_by": [
+    "abaye/plain",
+    "abaye/tosafot",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "no_siman_unaware.reshut",
+   "value": "none",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "olives_under_tree.reshut",
+   "value": "none",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "orphans_dates.reshut",
+   "value": "none",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "safek_hinuach.reshut",
+   "value": "shinui_reshut",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "scattered_coins.lost_from_all",
+   "value": "mikol_adam",
+   "needed_by": [
+    "abaye/plain",
+    "abaye/tosafot",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "siman_item.reshut",
+   "value": "none",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "stolen_yeush_kone.lost_from_all",
+   "value": "metzuya",
+   "needed_by": [
+    "rava/plain",
+    "rava/mar_zutra",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "stolen_yeush_kone.owner_knew",
+   "value": "lo_yada",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "thief_after_thief.owner_knew",
+   "value": "lo_yada",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "zuto_shel_yam.reshut",
+   "value": "shinui_reshut",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "nemushot.lost_from_all",
+   "value": "mikol_adam",
+   "needed_by": [
+    "abaye/plain",
+    "abaye/tosafot"
+   ]
+  },
+  {
+   "slot": "thief_robber_jordan.lost_from_all",
+   "value": "mikol_adam",
+   "needed_by": [
+    "abaye/plain",
+    "abaye/tosafot"
+   ]
+  },
+  {
+   "slot": "customs_exchange.lost_from_all",
+   "value": "mikol_adam",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "no_siman_unaware.order",
+   "value": "reshut_first",
+   "needed_by": [
+    "r_yochanan/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "orphans_dates.lost_from_all",
+   "value": "metzuya",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "safek_hinuach.lost_from_all",
+   "value": "mikol_adam",
+   "needed_by": [
+    "l_rambam_hinuach_vs_unaware"
+   ]
+  },
+  {
+   "slot": "slaughter_after_yeush.lost_from_all",
+   "value": "metzuya",
+   "needed_by": [
+    "r_yochanan/plain"
+   ]
+  },
+  {
+   "slot": "slaughter_after_yeush.order",
+   "value": "reshut_first",
+   "needed_by": [
+    "r_yochanan/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "slaughter_after_yeush.owner_knew",
+   "value": "lo_yada",
+   "needed_by": [
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "slaughter_after_yeush.reshut",
+   "value": "none",
+   "needed_by": [
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "sold_after_theft.lost_from_all",
+   "value": "mikol_adam",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "teruma_without_knowledge.reshut",
+   "value": "shinui_reshut",
+   "needed_by": [
+    "rambam/kesef_mishneh"
+   ]
+  },
+  {
+   "slot": "wind_dates.lost_from_all",
+   "value": "mikol_adam",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "zuto_shel_yam.order",
+   "value": "yeush_first",
+   "needed_by": [
+    "r_yochanan/maggid_mishneh"
+   ]
+  }
+ ]
+}
