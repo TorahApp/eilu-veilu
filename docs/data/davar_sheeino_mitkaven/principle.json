@@ -1,240 +1,240 @@
 {
-  "id": "davar_sheeino_mitkaven",
-  "he": "דבר שאין מתכוין מותר",
-  "en": "An unintended result: whether a permitted act that may bring about a forbidden result he does not intend is allowed, as R. Shimon holds and R. Yehuda denies; and whether R. Shimon's rule holds when the result is certain (psik reisha) or brings him nothing. The sources ask two questions: whether he is liable to a sin offering (פטור / חייב) and whether he may do it to start with (מותר / אסור). Each case records which one it answers in the `question` feature; yesh is the lenient answer to that question. The logic check treats the two questions as separate: it does not know that 'permitted' implies 'exempt' or that 'liable' implies 'forbidden', so a fit across them shows the recorded answers are consistent, not that one rule explains them.",
-  "stances": [
-    "yesh",
-    "ein",
-    "split",
-    "safek"
+ "id": "davar_sheeino_mitkaven",
+ "he": "דבר שאין מתכוין מותר",
+ "en": "An unintended result: whether a permitted act that may bring about a forbidden result he does not intend is allowed, as R. Shimon holds and R. Yehuda denies; and whether R. Shimon's rule holds when the result is certain (psik reisha) or brings him nothing. The sources ask two questions: whether he is liable to a sin offering (פטור / חייב) and whether he may do it to start with (מותר / אסור). Each case records which one it answers in the `question` feature; yesh is the lenient answer to that question. The logic check treats the two questions as separate: it does not know that 'permitted' implies 'exempt' or that 'liable' implies 'forbidden', so a fit across them shows the recorded answers are consistent, not that one rule explains them.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "psik_reisha": [
+   "yes",
+   "no"
   ],
-  "feature_schema": {
-    "psik_reisha": [
-      "yes",
-      "no"
-    ],
-    "nicha_lei": [
-      "nicha",
-      "lo_ichpat",
-      "lo_nicha"
-    ],
-    "avoidable": [
-      "yes",
-      "no"
-    ],
-    "law_level": [
-      "torah",
-      "rabbinic"
-    ],
-    "question": [
-      "chatat",
-      "lechatchila"
-    ]
-  },
-  "feature_labels": {
-    "psik_reisha": {
-      "label": "result certain (פסיק רישיה)",
-      "values": {
-        "yes": "certain",
-        "no": "not certain"
-      }
-    },
-    "nicha_lei": {
-      "label": "does he want the result",
-      "values": {
-        "nicha": "he wants it (ניחא ליה)",
-        "lo_ichpat": "it brings him nothing; he does not care (לא איכפת ליה)",
-        "lo_nicha": "he wants it not to happen (קשה לו)"
-      }
-    },
-    "avoidable": {
-      "label": "could he avoid it (אפשר)",
-      "values": {
-        "yes": "avoidable (אפשר)",
-        "no": "unavoidable (לא אפשר)"
-      }
-    },
-    "law_level": {
-      "label": "level of the prohibition",
-      "values": {
-        "torah": "Torah law",
-        "rabbinic": "rabbinic law"
-      }
-    },
-    "question": {
-      "label": "what the ruling answers",
-      "values": {
-        "chatat": "liable to a sin offering? (חייב / פטור)",
-        "lechatchila": "may he do it? (מותר / אסור)"
-      }
-    }
-  },
-  "search_terms": [
-    "דבר שאי(?:ן|נו) מתכוו?ין",
-    "פסיק רישי?(?:ה|יה|א)",
-    "ובלבד שלא יתכוו?ן"
+  "nicha_lei": [
+   "nicha",
+   "lo_ichpat",
+   "lo_nicha"
   ],
-  "cases": [
-    "drag_heavy",
-    "drag_light",
-    "grooming_animal",
-    "kilayim_sellers",
-    "kettle_hardening",
-    "iron_lumps",
-    "incidental_benefit",
-    "nazir_washing",
-    "nazir_combing",
-    "shard_wiping",
-    "bird_head",
-    "door_lamp",
-    "barrel_stopper",
-    "milah_baheret",
-    "weeding_friends_field",
-    "weeding_field_lechatchila",
-    "snail_crushing",
-    "flax_stopper",
-    "first_intercourse",
-    "hadas_berries",
-    "raking_coals"
+  "avoidable": [
+   "yes",
+   "no"
   ],
-  "external_propositions": [
-    {
-      "id": "x_shimon_mshtzl",
-      "principle": "melacha_sheeina_tzricha_legufa",
-      "authority": "r_shimon",
-      "claim": "A labour not needed for its own purpose (melacha she'eina tzricha legufa) carries no sin offering.",
-      "refs": [
-        "Keritot 20b:5",
-        "Tosafot on Sukkah 33b:11:1"
-      ],
-      "quote_he": "קסבר: מלאכה שאינה צריכה לגופה פטור עליה"
-    },
-    {
-      "id": "x_shmuel_mshtzl",
-      "principle": "melacha_sheeina_tzricha_legufa",
-      "authority": "shmuel",
-      "claim": "Shmuel holds like R. Yehuda that a labour not needed for its own purpose is liable.",
-      "refs": [
-        "Shabbat 42a:3"
-      ],
-      "quote_he": "במלאכה שאינה צריכה לגופה סבר לה כרבי יהודה"
-    }
+  "law_level": [
+   "torah",
+   "rabbinic"
   ],
-  "open_questions": [
-    {
-      "q": "Which certain results does R. Shimon agree to? Rashi (Shabbat 75a:6:2): any he does not care about, so only one he actively wants not to happen is exempt. Tosafot (75a:6:2) reject this from the friend's field (Shabbat 103a:7), where he does not care yet R. Shimon exempts, and draw the line at whether he wants the result. For a certain result he gains nothing from, the Aruch and Rabbeinu Tam permit it from the start, while Tosafot and the Ri hold it exempt from a sin offering but forbidden; the map keeps the two questions apart with the `question` feature (the friend's field appears once for each). The Maggid Mishneh (Sabbath 1:6:1) cites both views without saying which the Rambam holds, and the Shulchan Arukh (Orach Chayim 320:18) brings both and a defence of the common practice.",
-      "refs": [
-        "Rashi on Shabbat 75a:6:2",
-        "Tosafot on Shabbat 75a:6:2",
-        "Shabbat 103a:7",
-        "Tosafot on Shabbat 103a:7:2",
-        "Tosafot on Ketubot 6a:3:1",
-        "Maggid Mishneh on Mishneh Torah, Sabbath 1:6:1",
-        "Shulchan Arukh, Orach Chayim 320:18"
-      ]
-    },
-    {
-      "q": "In the first version of Pesachim 25b:9, Rava limits R. Shimon to where the result cannot be avoided. Rashi (Pesachim 25b:9:2) ties this to R. Yirmeya Rabba's limit on dragging, which Rabba refutes from the clothes sellers, whom R. Shimon permits though they could carry the garments instead (Shabbat 29b:11). Does Rava's first version fall with it? The second version (Pesachim 25b:10) has no such limit, and Tosafot (Pesachim 25b:8:1) discuss what counts as unavoidable.",
-      "refs": [
-        "Pesachim 25b:9",
-        "Pesachim 25b:10",
-        "Rashi on Pesachim 25b:9:2",
-        "Tosafot on Pesachim 25b:8:1",
-        "Shabbat 29b:8",
-        "Shabbat 29b:11"
-      ]
-    },
-    {
-      "q": "What does R. Yehuda forbid? Abaye defends R. Yehuda's own baraita on the iron lumps with 'an unintended result is permitted' (Yoma 34b:4), yet reads R. Yoshiya's verse as needed for R. Yehuda (Yoma 34b:5, Shabbat 133a:3). The Gemara answers that the ban holds 'in the rest of the Torah' and tempering here is rabbinic (Yoma 34b:6). Rashi reads this as Torah prohibitions against rabbinic ones; Tosafot answer the kettle (Shabbat 41b) for him but drop his reading over dragging (Beitzah 23b), which is rabbinic yet forbidden. The Ri reads it as every prohibition but Shabbat, where without a planned labour (מלאכת מחשבת) the ban is only rabbinic; the schema has no Shabbat feature, so the Ri's split stays prose. Abaye himself holds like R. Shimon (Tosafot on Shabbat 41b:2:1), and Shabbat 133a:3 says his reading for R. Yehuda came before he accepted Rava's certain-result rule.",
-      "refs": [
-        "Yoma 34b:4",
-        "Yoma 34b:5",
-        "Yoma 34b:6",
-        "Rashi on Yoma 34b:6:1",
-        "Tosafot on Yoma 34b:6:1",
-        "Tosafot on Shabbat 41b:2:1",
-        "Shabbat 133a:3",
-        "Beitzah 23b:6"
-      ]
-    },
-    {
-      "q": "Tosafot answer the raking of coals (Keritot 20b:4) and the snail (Shabbat 75a:6) by R. Shimon's exemption for a labour not needed for itself, not by this principle (Tosafot on Sukkah 33b:11:1, Shabbat 75a:6:2). Shmuel is said to follow R. Shimon on an unintended result but R. Yehuda on a labour not needed for itself (Shabbat 42a:3, Zevachim 92a:2), and the Rambam rules liable for a labour not needed for itself (Sabbath 1:7) while ruling like R. Shimon here (Sabbath 1:5). Mapping that principle would let the tool check these pairs.",
-      "refs": [
-        "Keritot 20b:4",
-        "Keritot 20b:5",
-        "Tosafot on Sukkah 33b:11:1",
-        "Tosafot on Shabbat 75a:6:2",
-        "Shabbat 42a:3",
-        "Mishneh Torah, Sabbath 1:5",
-        "Mishneh Torah, Sabbath 1:7"
-      ]
-    },
-    {
-      "q": "Sugyot the map does not yet cover, found by searching for the terms: a lamp moved after it goes out (Shabbat 46b:7), scouring vessels with natron and sand (Shabbat 50a:15-18), covering a beehive (Shabbat 43b:3, Beitzah 36a:20-21), a sponge with or without a handle (Shabbat 143a:9-10), kilayim worn to evade customs (Bava Kamma 113a:17) and wine on the altar fire (Zevachim 91b:12-92a:2).",
-      "refs": [
-        "Shabbat 46b:7",
-        "Shabbat 50a:17",
-        "Shabbat 50a:18",
-        "Shabbat 43b:3",
-        "Beitzah 36a:20",
-        "Beitzah 36a:21",
-        "Shabbat 143a:9",
-        "Shabbat 143a:10",
-        "Bava Kamma 113a:17",
-        "Zevachim 91b:12",
-        "Zevachim 92a:2"
-      ]
-    },
-    {
-      "q": "Rulings in the codes that apply the principle to cases the map does not yet cover, found by searching the codes for its terms: removing a pot without stirring the coals (Shulchan Arukh, Orach Chayim 253:1, a gloss), wiping with a clod that has grass on it (312:3), breaking a barrel without intending a neat opening and pulling a knife out of a barrel, which a gloss limits where it is a certain result (314:1), closing a box with flies inside (316:3, a gloss), spreading a mat over a beehive without intending to trap (316:4), washing hands over grass (336:3), tilting a heavy barrel on an earth floor, a certain result (337:4), seeing an idol's beauty without intent (Yoreh De'ah 142:15, a gloss) and speaking loudly to a non-Jew driving mixed-species animals (297:51, a gloss); in the Mishneh Torah, breaking a barrel without intending to make a vessel (Sabbath 23:2), covering a beehive without intending to trap (Sabbath 25:25) and letting a firstling's blood without intending a blemish (Firstlings 2:13).",
-      "refs": [
-        "Shulchan Arukh, Orach Chayim 253:1",
-        "Shulchan Arukh, Orach Chayim 312:3",
-        "Shulchan Arukh, Orach Chayim 314:1",
-        "Shulchan Arukh, Orach Chayim 316:3",
-        "Shulchan Arukh, Orach Chayim 316:4",
-        "Shulchan Arukh, Orach Chayim 336:3",
-        "Shulchan Arukh, Orach Chayim 337:4",
-        "Shulchan Arukh, Yoreh De'ah 142:15",
-        "Shulchan Arukh, Yoreh De'ah 297:51",
-        "Mishneh Torah, Sabbath 23:2",
-        "Mishneh Torah, Sabbath 25:25",
-        "Mishneh Torah, Firstlings 2:13"
-      ]
-    }
-  ],
-  "excluded_hits": [
-    {
-      "ref": "Yoma 23a:9",
-      "reason": "'דפסיק רישיה' describes a horse whip whose tip is split into thin straps (Rashi on Yoma 23a:9:2); not the principle."
-    },
-    {
-      "ref": "Avodah Zarah 61a:7",
-      "reason": "'פסיק רישיה' is a palm tree whose top was cut off (Rashi on Avodah Zarah 61a:7:1: 'של דקל ומעתה אין בו פירות'); not the principle."
-    },
-    {
-      "ref": "Yevamot 121b:9",
-      "reason": "Whether a witness to a death spoke with intent ('בין שהוא מתכוין ובין שאינו מתכוין'); about testimony, not an unintended forbidden result."
-    },
-    {
-      "ref": "Ketubot 35a:3",
-      "reason": "Striking an animal or a person, intending or not, for monetary liability; about intent in damages, not this principle."
-    },
-    {
-      "ref": "Ketubot 38a:3",
-      "reason": "The same exposition as Ketubot 35a:3."
-    },
-    {
-      "ref": "Sanhedrin 79b:4",
-      "reason": "'Not intending' there means intending one person and striking another; about intent in killing."
-    },
-    {
-      "ref": "Mishneh Torah, Sales 18:7",
-      "reason": "A trader may pour produce from several presses into one vat as long as he does not mean to mix grades, a rule against deceiving buyers; not an unintended forbidden result."
-    },
-    {
-      "ref": "Pesachim 33a:6",
-      "reason": "Intending one act and doing another (cutting what is detached and cutting what is attached), the rule of מתעסק, set against misuse of consecrated property."
-    }
+  "question": [
+   "chatat",
+   "lechatchila"
   ]
+ },
+ "feature_labels": {
+  "psik_reisha": {
+   "label": "result certain (פסיק רישיה)",
+   "values": {
+    "yes": "certain",
+    "no": "not certain"
+   }
+  },
+  "nicha_lei": {
+   "label": "does he want the result",
+   "values": {
+    "nicha": "he wants it (ניחא ליה)",
+    "lo_ichpat": "it brings him nothing; he does not care (לא איכפת ליה)",
+    "lo_nicha": "he wants it not to happen (קשה לו)"
+   }
+  },
+  "avoidable": {
+   "label": "could he avoid it (אפשר)",
+   "values": {
+    "yes": "avoidable (אפשר)",
+    "no": "unavoidable (לא אפשר)"
+   }
+  },
+  "law_level": {
+   "label": "level of the prohibition",
+   "values": {
+    "torah": "Torah law",
+    "rabbinic": "rabbinic law"
+   }
+  },
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "chatat": "liable to a sin offering? (חייב / פטור)",
+    "lechatchila": "may he do it? (מותר / אסור)"
+   }
+  }
+ },
+ "search_terms": [
+  "דבר שאי(?:ן|נו) מתכוו?ין",
+  "פסיק רישי?(?:ה|יה|א)",
+  "ובלבד שלא יתכוו?ן"
+ ],
+ "cases": [
+  "drag_heavy",
+  "drag_light",
+  "grooming_animal",
+  "kilayim_sellers",
+  "kettle_hardening",
+  "iron_lumps",
+  "incidental_benefit",
+  "nazir_washing",
+  "nazir_combing",
+  "shard_wiping",
+  "bird_head",
+  "door_lamp",
+  "barrel_stopper",
+  "milah_baheret",
+  "weeding_friends_field",
+  "weeding_field_lechatchila",
+  "snail_crushing",
+  "flax_stopper",
+  "first_intercourse",
+  "hadas_berries",
+  "raking_coals"
+ ],
+ "external_propositions": [
+  {
+   "id": "x_shimon_mshtzl",
+   "principle": "melacha_sheeina_tzricha_legufa",
+   "authority": "r_shimon",
+   "claim": "A labour not needed for its own purpose (melacha she'eina tzricha legufa) carries no sin offering.",
+   "refs": [
+    "Keritot 20b:5",
+    "Tosafot on Sukkah 33b:11:1"
+   ],
+   "quote_he": "קסבר: מלאכה שאינה צריכה לגופה פטור עליה"
+  },
+  {
+   "id": "x_shmuel_mshtzl",
+   "principle": "melacha_sheeina_tzricha_legufa",
+   "authority": "shmuel",
+   "claim": "Shmuel holds like R. Yehuda that a labour not needed for its own purpose is liable.",
+   "refs": [
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "במלאכה שאינה צריכה לגופה סבר לה כרבי יהודה"
+  }
+ ],
+ "open_questions": [
+  {
+   "q": "Which certain results does R. Shimon agree to? Rashi (Shabbat 75a:6:2): any he does not care about, so only one he actively wants not to happen is exempt. Tosafot (75a:6:2) reject this from the friend's field (Shabbat 103a:7), where he does not care yet R. Shimon exempts, and draw the line at whether he wants the result. For a certain result he gains nothing from, the Aruch and Rabbeinu Tam permit it from the start, while Tosafot and the Ri hold it exempt from a sin offering but forbidden; the map keeps the two questions apart with the `question` feature (the friend's field appears once for each). The Maggid Mishneh (Sabbath 1:6:1) cites both views without saying which the Rambam holds, and the Shulchan Arukh (Orach Chayim 320:18) brings both and a defence of the common practice.",
+   "refs": [
+    "Rashi on Shabbat 75a:6:2",
+    "Tosafot on Shabbat 75a:6:2",
+    "Shabbat 103a:7",
+    "Tosafot on Shabbat 103a:7:2",
+    "Tosafot on Ketubot 6a:3:1",
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:6:1",
+    "Shulchan Arukh, Orach Chayim 320:18"
+   ]
+  },
+  {
+   "q": "In the first version of Pesachim 25b:9, Rava limits R. Shimon to where the result cannot be avoided. Rashi (Pesachim 25b:9:2) ties this to R. Yirmeya Rabba's limit on dragging, which Rabba refutes from the clothes sellers, whom R. Shimon permits though they could carry the garments instead (Shabbat 29b:11). Does Rava's first version fall with it? The second version (Pesachim 25b:10) has no such limit, and Tosafot (Pesachim 25b:8:1) discuss what counts as unavoidable.",
+   "refs": [
+    "Pesachim 25b:9",
+    "Pesachim 25b:10",
+    "Rashi on Pesachim 25b:9:2",
+    "Tosafot on Pesachim 25b:8:1",
+    "Shabbat 29b:8",
+    "Shabbat 29b:11"
+   ]
+  },
+  {
+   "q": "What does R. Yehuda forbid? Abaye defends R. Yehuda's own baraita on the iron lumps with 'an unintended result is permitted' (Yoma 34b:4), yet reads R. Yoshiya's verse as needed for R. Yehuda (Yoma 34b:5, Shabbat 133a:3). The Gemara answers that the ban holds 'in the rest of the Torah' and tempering here is rabbinic (Yoma 34b:6). Rashi reads this as Torah prohibitions against rabbinic ones; Tosafot answer the kettle (Shabbat 41b) for him but drop his reading over dragging (Beitzah 23b), which is rabbinic yet forbidden. The Ri reads it as every prohibition but Shabbat, where without a planned labour (מלאכת מחשבת) the ban is only rabbinic; the schema has no Shabbat feature, so the Ri's split stays prose. Abaye himself holds like R. Shimon (Tosafot on Shabbat 41b:2:1), and Shabbat 133a:3 says his reading for R. Yehuda came before he accepted Rava's certain-result rule.",
+   "refs": [
+    "Yoma 34b:4",
+    "Yoma 34b:5",
+    "Yoma 34b:6",
+    "Rashi on Yoma 34b:6:1",
+    "Tosafot on Yoma 34b:6:1",
+    "Tosafot on Shabbat 41b:2:1",
+    "Shabbat 133a:3",
+    "Beitzah 23b:6"
+   ]
+  },
+  {
+   "q": "Tosafot answer the raking of coals (Keritot 20b:4) and the snail (Shabbat 75a:6) by R. Shimon's exemption for a labour not needed for itself, not by this principle (Tosafot on Sukkah 33b:11:1, Shabbat 75a:6:2). Shmuel is said to follow R. Shimon on an unintended result but R. Yehuda on a labour not needed for itself (Shabbat 42a:3, Zevachim 92a:2), and the Rambam rules liable for a labour not needed for itself (Sabbath 1:7) while ruling like R. Shimon here (Sabbath 1:5). Mapping that principle would let the tool check these pairs.",
+   "refs": [
+    "Keritot 20b:4",
+    "Keritot 20b:5",
+    "Tosafot on Sukkah 33b:11:1",
+    "Tosafot on Shabbat 75a:6:2",
+    "Shabbat 42a:3",
+    "Mishneh Torah, Sabbath 1:5",
+    "Mishneh Torah, Sabbath 1:7"
+   ]
+  },
+  {
+   "q": "Sugyot the map does not yet cover, found by searching for the terms: a lamp moved after it goes out (Shabbat 46b:7), scouring vessels with natron and sand (Shabbat 50a:15-18), covering a beehive (Shabbat 43b:3, Beitzah 36a:20-21), a sponge with or without a handle (Shabbat 143a:9-10), kilayim worn to evade customs (Bava Kamma 113a:17) and wine on the altar fire (Zevachim 91b:12-92a:2).",
+   "refs": [
+    "Shabbat 46b:7",
+    "Shabbat 50a:17",
+    "Shabbat 50a:18",
+    "Shabbat 43b:3",
+    "Beitzah 36a:20",
+    "Beitzah 36a:21",
+    "Shabbat 143a:9",
+    "Shabbat 143a:10",
+    "Bava Kamma 113a:17",
+    "Zevachim 91b:12",
+    "Zevachim 92a:2"
+   ]
+  },
+  {
+   "q": "Rulings in the codes that apply the principle to cases the map does not yet cover, found by searching the codes for its terms: removing a pot without stirring the coals (Shulchan Arukh, Orach Chayim 253:1, a gloss), wiping with a clod that has grass on it (312:3), breaking a barrel without intending a neat opening and pulling a knife out of a barrel, which a gloss limits where it is a certain result (314:1), closing a box with flies inside (316:3, a gloss), spreading a mat over a beehive without intending to trap (316:4), washing hands over grass (336:3), tilting a heavy barrel on an earth floor, a certain result (337:4), seeing an idol's beauty without intent (Yoreh De'ah 142:15, a gloss) and speaking loudly to a non-Jew driving mixed-species animals (297:51, a gloss); in the Mishneh Torah, breaking a barrel without intending to make a vessel (Sabbath 23:2), covering a beehive without intending to trap (Sabbath 25:25) and letting a firstling's blood without intending a blemish (Firstlings 2:13).",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 253:1",
+    "Shulchan Arukh, Orach Chayim 312:3",
+    "Shulchan Arukh, Orach Chayim 314:1",
+    "Shulchan Arukh, Orach Chayim 316:3",
+    "Shulchan Arukh, Orach Chayim 316:4",
+    "Shulchan Arukh, Orach Chayim 336:3",
+    "Shulchan Arukh, Orach Chayim 337:4",
+    "Shulchan Arukh, Yoreh De'ah 142:15",
+    "Shulchan Arukh, Yoreh De'ah 297:51",
+    "Mishneh Torah, Sabbath 23:2",
+    "Mishneh Torah, Sabbath 25:25",
+    "Mishneh Torah, Firstlings 2:13"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Yoma 23a:9",
+   "reason": "'דפסיק רישיה' describes a horse whip whose tip is split into thin straps (Rashi on Yoma 23a:9:2); not the principle."
+  },
+  {
+   "ref": "Avodah Zarah 61a:7",
+   "reason": "'פסיק רישיה' is a palm tree whose top was cut off (Rashi on Avodah Zarah 61a:7:1: 'של דקל ומעתה אין בו פירות'); not the principle."
+  },
+  {
+   "ref": "Yevamot 121b:9",
+   "reason": "Whether a witness to a death spoke with intent ('בין שהוא מתכוין, ובין שאינו מתכוין'); about testimony, not an unintended forbidden result."
+  },
+  {
+   "ref": "Ketubot 35a:3",
+   "reason": "Striking an animal or a person, intending or not, for monetary liability; about intent in damages, not this principle."
+  },
+  {
+   "ref": "Ketubot 38a:3",
+   "reason": "The same exposition as Ketubot 35a:3."
+  },
+  {
+   "ref": "Sanhedrin 79b:4",
+   "reason": "'Not intending' there means intending one person and striking another; about intent in killing."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 18:7",
+   "reason": "A trader may pour produce from several presses into one vat as long as he does not mean to mix grades, a rule against deceiving buyers; not an unintended forbidden result."
+  },
+  {
+   "ref": "Pesachim 33a:6",
+   "reason": "Intending one act and doing another (cutting what is detached and cutting what is attached), the rule of מתעסק, set against misuse of consecrated property."
+  }
+ ]
 }

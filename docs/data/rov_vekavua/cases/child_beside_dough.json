@@ -1,0 +1,124 @@
+{
+ "case": {
+  "id": "child_beside_dough",
+  "title": "Child beside the dough",
+  "summary": "A Mishna: a child found beside dough with dough in his hand: R. Meir rules the dough pure, Chachamim impure, since a child tends to touch. The Gemara (Kiddushin 80a, Niddah 18b): for R. Meir the minority of children who do not touch joins the dough's presumption of purity and weakens the majority; for Chachamim a majority beats a presumption. Reish Lakish, in R. Oshaya's name, says terumah is burned on this; R. Yochanan says it is not.",
+  "refs": [
+   "Kiddushin 80a:6",
+   "Kiddushin 80a:7",
+   "Kiddushin 80a:8",
+   "Niddah 18b:9",
+   "Niddah 18b:10",
+   "Niddah 18b:11",
+   "Niddah 18b:12"
+  ],
+  "features": {
+   "domain": "tumah"
+  },
+  "features_note": "Impurity: 'רבי מאיר מטהר, וחכמים מטמאין' (Kiddushin 80a:6)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_dough",
+   "authority": "r_meir",
+   "case": "child_beside_dough",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 80a:7",
+    "Niddah 18b:10"
+   ],
+   "quote_he": "סמוך מיעוטא לחזקה איתרע ליה רובא",
+   "note": "His own ruling is 'מטהר' (Kiddushin 80a:6); the reason is the Gemara's."
+  },
+  {
+   "id": "p_chachamim_dough",
+   "authority": "chachamim_kiddushin_80a",
+   "case": "child_beside_dough",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 80a:7",
+    "Niddah 18b:11"
+   ],
+   "quote_he": "מיעוטא כמאן דליתיה דמי, רובא וחזקה – רובא עדיף",
+   "note": "Their own reason in the Mishna is 'שדרכו של תינוק לטפח' (Kiddushin 80a:6)."
+  },
+  {
+   "id": "p_rl_dough",
+   "authority": "reish_lakish",
+   "case": "child_beside_dough",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 80a:6",
+    "Kiddushin 80a:8"
+   ],
+   "quote_he": "זו היא ששורפין עליה את התרומה",
+   "note": "In R. Oshaya's name. In his own name he holds 'שורפין על החזקות' (Kiddushin 80a:6): the majority settles the dough as impure enough to burn terumah."
+  },
+  {
+   "id": "p_yochanan_dough",
+   "authority": "r_yochanan",
+   "case": "child_beside_dough",
+   "stance": "split",
+   "conditions": "the dough is treated as impure on the majority, but not so surely as to burn terumah",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Kiddushin 80a:8"
+   ],
+   "quote_he": "אין זו חזקה ששורפין עליה תרומה",
+   "note": "Our reading: he calls the majority of children a presumption, only not one strong enough to burn terumah, so the terumah stays in doubt. The Gemara ties this to his general rule, 'ורבי יוחנן אומר: אין שורפין' on presumptions ('ואזדו לטעמייהו', 80a:6). The Gemara answers for him that he does burn terumah on a majority of creeping things in the house (80a:9, 'אלא איזו חזקה לרבי יוחנן...'). The Rambam (Other Sources of Defilement 16:3) states both halves."
+  },
+  {
+   "id": "p_rambam_dough",
+   "authority": "rambam",
+   "case": "child_beside_dough",
+   "stance": "split",
+   "conditions": "the dough is treated as impure on the child's tendency to touch, but not so surely as to burn terumah",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Other Sources of Defilement 16:3"
+   ],
+   "quote_he": "תינוק טמא שנמצא בצד העסה והבצק בידו הרי העסה טמאה שדרך התינוק לטפח ובכך היא חזקתו. ואין שורפין על חזקה זו",
+   "note": "The Rambam frames the rule as a presumption ('שדרך התינוק לטפח ובכך היא חזקתו. ואין שורפין על חזקה זו') and does not mention a majority; reading it as R. Yochanan's majority of children is ours."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_chachamim_dough",
+   "type": "opposes",
+   "from": "p_meir_dough",
+   "to": "p_chachamim_dough",
+   "refs": [
+    "Kiddushin 80a:6"
+   ],
+   "quote_he": "רבי מאיר מטהר, וחכמים מטמאין",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_dough_rules_like_yochanan",
+   "type": "rules_like",
+   "from": "p_rambam_dough",
+   "to": "p_yochanan_dough",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Other Sources of Defilement 16:3"
+   ],
+   "quote_he": "ואין שורפין על חזקה זו",
+   "evidence": "explicit"
+  }
+ ]
+}

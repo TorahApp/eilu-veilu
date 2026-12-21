@@ -1,0 +1,104 @@
+{
+ "case": {
+  "id": "shechita_hole",
+  "title": "Slaughter through a hole",
+  "summary": "Searching for the source of following a majority not before us, Rav Ashi derives it from slaughter itself: the Torah permits slaughtered meat though the knife may have cut where a hole was. Rav Kahana (or, by a variant, Rav Shimi) answers that perhaps one checks where possible and relies on the majority only where not, as even R. Meir, who worries about the minority, must eat meat, for otherwise what of the paschal lamb and offerings?",
+  "refs": [
+   "Chullin 11a:4",
+   "Chullin 11b:9",
+   "Chullin 11b:10",
+   "Chullin 11b:11",
+   "Chullin 12a:1"
+  ],
+  "features": {
+   "domain": "issura",
+   "check": "impossible",
+   "before_us": "leitei_kaman"
+  },
+  "features_note": "Rav Ashi answers the question 'רובא דליתיה קמן ... מנלן' (Chullin 11a:4) from slaughter. Eating meat that may be treifah ('שחוט ואכול', Chullin 11b:9); the hole at the cut cannot be checked, the Gemara's 'היכא דלא אפשר' (Chullin 12a:1)."
+ },
+ "positions": [
+  {
+   "id": "p_ashi_shechita",
+   "authority": "rav_ashi",
+   "case": "shechita_hole",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 11b:9"
+   ],
+   "quote_he": "אתיא משחיטה עצמה, דאמר רחמנא: שחוט ואכול, וליחוש שמא במקום נקב קא שחיט? אלא לאו משום דאמרינן: זיל בתר רובא",
+   "note": "The proof is narrowed by Rav Kahana's reply (11b:10): it shows only that one relies on the majority where checking is impossible."
+  },
+  {
+   "id": "p_kahana_shechita",
+   "authority": "rav_kahana",
+   "case": "shechita_hole",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "check": [
+      "impossible"
+     ]
+    },
+    "ein": {
+     "check": [
+      "possible"
+     ]
+    },
+    "text": "one checks where checking is possible and relies on the majority only where it is not"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 11b:10"
+   ],
+   "quote_he": "ודלמא היכא דאפשר – אפשר, היכא דלא אפשר – לא אפשר",
+   "note": "Rav Ashi reports that he told his proof to Rav Kahana, who answered so; a variant has Rav Kahana telling it to Rav Shimi, who answered ('ואמרי לה רב כהנא קמיה דרב שימי'). The row follows the first version. It is an objection ('ודלמא'): perhaps the distinction defeats Rav Ashi's proof; the text does not say Rav Kahana himself requires checking wherever possible.",
+   "certainty": "possible"
+  },
+  {
+   "id": "p_meir_shechita",
+   "authority": "r_meir",
+   "case": "shechita_hole",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "check": [
+      "impossible"
+     ]
+    },
+    "text": "where checking is impossible"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_kahana",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 11b:10",
+    "Chullin 11b:11",
+    "Chullin 12a:1"
+   ],
+   "quote_he": "פסח וקדשים מאי איכא למימר? אלא היכא דאפשר – אפשר, היכא דלא אפשר – לא אפשר",
+   "note": "Part of the same reply to Rav Ashi (Rav Kahana's, or Rav Shimi's by the variant): even R. Meir, who worries about the minority, must eat meat, for the paschal lamb and offerings. Tosafot (Chullin 11b:6:2) say the same: 'אפילו רבי מאיר דחייש למיעוטא מודה היכא דלא אפשר'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_kahana_defeats_ashi",
+   "type": "defeats_inference",
+   "from": "p_kahana_shechita",
+   "to": "p_ashi_shechita",
+   "refs": [
+    "Chullin 11b:10"
+   ],
+   "quote_he": "ודלמא היכא דאפשר – אפשר, היכא דלא אפשר – לא אפשר",
+   "evidence": "explicit",
+   "note": "The reply narrows Rav Ashi's proof: slaughter shows only that one relies on the majority where checking is impossible, not for a majority not before us in general."
+  }
+ ]
+}

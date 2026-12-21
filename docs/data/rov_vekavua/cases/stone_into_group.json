@@ -1,0 +1,87 @@
+{
+ "case": {
+  "id": "stone_into_group",
+  "title": "Stone thrown into a group",
+  "summary": "R. Shimon reads 'and he lies in wait for him' (Deut. 19:11) as requiring intent to kill this very person. The Rabbanan, as the school of R. Yannai explains, read it to exempt one who throws a stone into a group. The Gemara sets the case as nine Jews and one gentile: the gentile is fixed among them, so it counts as half and half, and doubt in capital cases is resolved leniently. Ketubot 15a finds here the Torah source of R. Zeira's rule that kavua applies even leniently.",
+  "refs": [
+   "Sanhedrin 79a:7",
+   "Sanhedrin 79a:8",
+   "Sanhedrin 79a:9",
+   "Bava Kamma 44b:12",
+   "Bava Kamma 44b:13",
+   "Bava Kamma 44b:14",
+   "Ketubot 15a:13",
+   "Ketubot 15a:14",
+   "Ketubot 15a:15"
+  ],
+  "features": {
+   "kavua": "kavua",
+   "domain": "nefashot"
+  },
+  "features_note": "'דהוה ליה גוי קבוע' (Sanhedrin 79a:9); a capital case, 'ספק נפשות להקל' (Sanhedrin 79a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_stone",
+   "authority": "rabbanan_sanhedrin_79a",
+   "case": "stone_into_group",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "where the item is fixed in place (קבוע)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sanhedrin 79a:7",
+    "Sanhedrin 79a:9"
+   ],
+   "quote_he": "לא צריכא, דאיכא תשעה ישראל וגוי אחד ביניהן, דהוה ליה גוי קבוע, וכל קבוע כמחצה על מחצה דמי",
+   "note": "The school of R. Yannai give only the exemption ('פרט לזורק אבן לגו'); the Gemara sets the case. Bava Kamma 44b:14 adds 'וספק נפשות להקל'."
+  },
+  {
+   "id": "p_zeira_stone",
+   "authority": "r_zeira",
+   "case": "stone_into_group",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "where the item is fixed in place (קבוע)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 15a:13",
+    "Ketubot 15a:15"
+   ],
+   "quote_he": "ומדאורייתא מנא לן? אמר קרא: ״וארב לו וקם עליו״",
+   "note": "The Gemara looks for the Torah source of R. Zeira's 'בין לקולא' and finds it in this exposition."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_zeira_stone_from_rabbanan",
+   "type": "follows_from",
+   "from": "p_zeira_stone",
+   "to": "p_rabbanan_stone",
+   "basis": "derivation",
+   "refs": [
+    "Ketubot 15a:15"
+   ],
+   "quote_he": "דהוה ליה גוי קבוע, וכל קבוע — כמחצה על מחצה דמי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

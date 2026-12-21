@@ -1,0 +1,112 @@
+{
+ "case": {
+  "id": "matza_mouse",
+  "title": "Mouse among matza piles",
+  "summary": "Nine piles of matza and one of chametz, and a mouse took one into a house already checked. The Gemara matches this to the nine shops: taken from the piles where they lie, it is the bought-meat clause; if a loaf separated first and then the mouse took it, it is the found-meat clause.",
+  "refs": [
+   "Pesachim 9b:10",
+   "Pesachim 9b:11",
+   "Pesachim 9b:12"
+  ],
+  "features": {
+   "domain": "issura",
+   "before_us": "itei_kaman"
+  },
+  "features_note": "The Gemara equates the piles with the nine shops ('היינו תשע חנויות', Pesachim 9b:10), the example of a majority before us (Yevamot 119a:6). Chametz is a prohibition, which the Gemara contrasts with rabbinic terumah ('בחמץ דאורייתא מי אמרינן', Pesachim 10a:1), though the search itself is rabbinic (same line)."
+ },
+ "positions": [
+  {
+   "id": "p_stores_matza_stam",
+   "authority": "baraita_nine_stores",
+   "case": "matza_mouse",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "kavua": [
+      "parish"
+     ]
+    },
+    "ein": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "follows the majority for what separated from it; treats what is fixed as half and half"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 9b:10"
+   ],
+   "quote_he": "תשע ציבורין של מצה ואחד של חמץ, ואתא עכבר ושקל. ולא ידעינן אי מצה שקל אי חמץ שקל — היינו תשע חנויות. פירש, ואתא עכבר ושקל — היינו סיפא",
+   "note": "The Gemara applies the baraita's two clauses to the mouse."
+  },
+  {
+   "id": "p_rambam_matza",
+   "authority": "rambam",
+   "case": "matza_mouse",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "where the item is fixed in place (קבוע)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Leavened and Unleavened Bread 2:10"
+   ],
+   "quote_he": "ונכנס לבית בדוק צריך לבדק שכל הקבוע כמחצה על מחצה",
+   "note": "The Rambam states only the case of a loaf taken from the piles."
+  },
+  {
+   "id": "p_sa_matza",
+   "authority": "shulchan_arukh",
+   "case": "matza_mouse",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "kavua": [
+      "parish"
+     ]
+    },
+    "ein": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "follows the majority for what separated from it; treats what is fixed as half and half"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 439:1"
+   ],
+   "quote_he": "ואם פירש הככר ממקום קביעתו ונטלו העכבר משם א\"צ לחזור ולבדוק דכל דפריש מרובא פריש",
+   "note": "Before this clause he rules that a loaf taken from the piles requires checking again, 'שכל הקבוע כמחצה על מחצה'. The parenthesised 'מיהו אם הככר קטן' clause (citing the Tur) is a gloss and is not used here."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_matza_rules_like",
+   "type": "rules_like",
+   "from": "p_sa_matza",
+   "to": "p_stores_matza_stam",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 439:1"
+   ],
+   "quote_he": "ואם פירש הככר ממקום קביעתו ונטלו העכבר משם א\"צ לחזור ולבדוק",
+   "evidence": "explicit"
+  }
+ ]
+}

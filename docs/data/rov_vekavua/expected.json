@@ -1,0 +1,238 @@
+{
+ "candidates": {
+  "answered": [
+   "p_shmuel_courtyard_stam vs p_shmuel_infant_first (same_authority)",
+   "p_shmuel_infant_first vs p_shmuel_ox (same_authority)",
+   "p_shmuel_infant_first vs p_shmuel_ox<=p_chachamim_cow (inherited)"
+  ],
+  "explained": [
+   "p_baraita_meat_found vs p_baraita_stores_bought (same_authority)",
+   "p_rambam_courtyard vs p_rambam_matza (same_authority)",
+   "p_rambam_cow vs p_rambam_meat_found (same_authority)",
+   "p_rambam_flax vs p_rambam_meat_found (same_authority)",
+   "p_rambam_matza vs p_rambam_meat_found (same_authority)",
+   "p_rambam_meat_found vs p_rambam_ox (same_authority)",
+   "p_rambam_meat_found vs p_rambam_stores_bought (same_authority)",
+   "p_sa_cow vs p_sa_meat_found (same_authority)",
+   "p_sa_flax vs p_sa_meat_found (same_authority)",
+   "p_sa_meat_found vs p_sa_ox (same_authority)",
+   "p_sa_meat_found vs p_sa_stores_bought (same_authority)",
+   "p_zeira_meat_found vs p_zeira_stone (same_authority)",
+   "p_zeira_meat_found vs p_zeira_stone<=p_rabbanan_stone (inherited)",
+   "p_zeira_meat_found vs p_zeira_tzippori (same_authority)"
+  ],
+  "false_positive": [],
+  "unanswered": [
+   "p_meir_cowife vs p_meir_shechita (same_authority)",
+   "p_meir_dough vs p_meir_shechita (same_authority)",
+   "p_meir_minors vs p_meir_shechita (same_authority)",
+   "p_rambam_courtyard vs p_rambam_cow (same_authority)",
+   "p_rambam_courtyard vs p_rambam_flax (same_authority)",
+   "p_rambam_courtyard vs p_rambam_ox (same_authority)",
+   "p_rambam_cow vs p_rambam_infant (same_authority)",
+   "p_rambam_flax vs p_rambam_infant (same_authority)",
+   "p_rambam_infant vs p_rambam_matza (same_authority)",
+   "p_rambam_infant vs p_rambam_ox (same_authority)",
+   "p_rambam_infant vs p_rambam_stores_bought (same_authority)",
+   "p_sa_courtyard vs p_sa_cow (same_authority)",
+   "p_sa_courtyard vs p_sa_flax (same_authority)",
+   "p_sa_courtyard vs p_sa_ox (same_authority)",
+   "p_sa_cow vs p_sa_matza (same_authority)",
+   "p_sa_flax vs p_sa_matza (same_authority)",
+   "p_sa_matza vs p_sa_ox (same_authority)"
+  ],
+  "unchecked": [
+   "p_rambam_cow vs p_rambam_dough (same_authority)",
+   "p_rambam_cow vs p_rambam_tzippori (same_authority)",
+   "p_rambam_dough vs p_rambam_flax (same_authority)",
+   "p_rambam_dough vs p_rambam_matza (same_authority)",
+   "p_rambam_dough vs p_rambam_meat_found (same_authority)",
+   "p_rambam_dough vs p_rambam_ox (same_authority)",
+   "p_rambam_dough vs p_rambam_stores_bought (same_authority)",
+   "p_rambam_flax vs p_rambam_tzippori (same_authority)",
+   "p_rambam_matza vs p_rambam_tzippori (same_authority)",
+   "p_rambam_meat_found vs p_rambam_tzippori (same_authority)",
+   "p_rambam_ox vs p_rambam_tzippori (same_authority)",
+   "p_rambam_stores_bought vs p_rambam_tzippori (same_authority)",
+   "p_sa_cow vs p_sa_tzippori (same_authority)",
+   "p_sa_flax vs p_sa_tzippori (same_authority)",
+   "p_sa_meat_found vs p_sa_tzippori (same_authority)",
+   "p_sa_ox vs p_sa_tzippori (same_authority)",
+   "p_sa_stores_bought vs p_sa_tzippori (same_authority)"
+  ]
+ },
+ "contradicts": {
+  "l_rabbanan_cowife_vs_minors": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_rav_cow_vs_ox": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "stam",
+   "rule": null
+  },
+  "l_rav_virgin_vs_ox": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_shmuel_infant_vs_courtyard": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "r_chanina",
+   "r_meir",
+   "r_yochanan",
+   "r_yochanan_b_nuri",
+   "r_yose",
+   "rambam",
+   "rav",
+   "reish_lakish",
+   "rema",
+   "shmuel",
+   "shulchan_arukh",
+   "tosafot"
+  ]
+ },
+ "logic": {
+  "beyond_schema": [],
+  "contradicts": {
+   "l_rabbanan_cowife_vs_minors": {
+    "kind": "dropped_end",
+    "row": "p_rabbanan_cowife_ha",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts",
+     "on": "named",
+     "against": [
+      "p_rabbanan_minors"
+     ]
+    },
+    "fills": [
+     "cowife_pregnant.kavua",
+     "minor_yibbum.kavua"
+    ]
+   },
+   "l_rav_cow_vs_ox": {
+    "kind": "not_a_stance_clash"
+   },
+   "l_rav_virgin_vs_ox": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "ox_sold_gorer.kavua",
+     "virgin_claim.kavua"
+    ]
+   },
+   "l_shmuel_infant_vs_courtyard": {
+    "kind": "dropped_end",
+    "row": "p_shmuel_infant_first",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "named",
+     "against": [],
+     "fills": [
+      "abandoned_infant.kavua"
+     ]
+    },
+    "fills": [
+     "abandoned_infant.kavua",
+     "pikuach_courtyard.kavua"
+    ]
+   }
+  },
+  "drops": {
+   "p_rabbanan_cowife_ha": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_rabbanan_minors"
+    ]
+   },
+   "p_shmuel_infant_first": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "abandoned_infant.kavua"
+    ]
+   }
+  },
+  "fill_queue_top": [
+   "cow_fetus.kavua",
+   "flax_seed.kavua",
+   "ox_sold_gorer.kavua",
+   "virgin_claim.kavua",
+   "abandoned_infant.kavua",
+   "child_beside_dough.check",
+   "cowife_pregnant.check",
+   "minor_yibbum.check"
+  ],
+  "frames": {
+   "baraita_nine_stores/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{kavua}: 0 fills"
+    ]
+   },
+   "r_meir/rav_kahana": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{check}: 3 fills",
+     "{kavua}: 4 fills"
+    ]
+   },
+   "r_yochanan/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{kavua}: 0 fills"
+    ]
+   },
+   "r_zeira/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{kavua}: 0 fills",
+     "{domain}: 0 fills (degenerate)",
+     "{before_us}: 2 fills",
+     "{check}: 3 fills"
+    ]
+   },
+   "rambam/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{kavua, domain}: 4 fills"
+    ]
+   },
+   "rav/ravina": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{kavua}: 2 fills",
+     "{check}: 2 fills",
+     "{before_us}: 2 fills"
+    ]
+   },
+   "shulchan_arukh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{kavua}: 3 fills"
+    ]
+   }
+  }
+ }
+}

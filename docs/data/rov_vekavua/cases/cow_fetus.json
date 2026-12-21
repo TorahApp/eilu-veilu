@@ -1,0 +1,151 @@
+{
+ "case": {
+  "id": "cow_fetus",
+  "title": "Cow gored, calf found",
+  "summary": "An ox gored a cow and her calf was found dead beside her, not known whether she gave birth before or after the goring. Sumchus: he pays half damage for the cow and a quarter for the calf; Chachamim: one who claims from another must bring proof. Bava Kamma 46b cites this baraita in support of Shmuel. Bava Batra 93a asks against Rav why one does not follow the majority of cows, who conceive and give birth, and answers that the doubt here is how the goring happened: money in doubt, which is divided.",
+  "refs": [
+   "Bava Kamma 46b:3",
+   "Bava Kamma 46b:4",
+   "Bava Batra 93a:3",
+   "Bava Batra 93a:4",
+   "Bava Batra 93a:5"
+  ],
+  "features": {
+   "domain": "mamona"
+  },
+  "features_note": "Damages money, cited for Shmuel's rule in money (Bava Kamma 46b:3-4) and against Rav (Bava Batra 93a:4)."
+ },
+ "positions": [
+  {
+   "id": "p_chachamim_cow",
+   "authority": "chachamim_bk_46b",
+   "case": "cow_fetus",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 46b:4"
+   ],
+   "quote_he": "וחכמים אומרים: המוציא מחבירו – עליו הראיה",
+   "note": "The Gemara brings the baraita as support for Shmuel ('תניא נמי הכי')."
+  },
+  {
+   "id": "p_rav_cow",
+   "authority": "rav",
+   "case": "cow_fetus",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 93a:5"
+   ],
+   "quote_he": "התם, משום דמספקא לן, דאיכא למימר: מקמה אתא, ומביעתותא הפילה; ואיכא למימר: מאחורה אתא, ומינגח נגחה והפילה",
+   "note": "The Gemara's answer for Rav takes the case out of the majority question: granted the cow was pregnant, the doubt is whether she miscarried from fright or from the goring, which no majority of cows decides. Its 'וכל ממון המוטל בספק – חולקין' is the rule of Sumchus, whose ruling the baraita gives (Bava Kamma 46b:4, 'דברי סומכוס'). The Shulchan Arukh (Choshen Mishpat 399:3) frames the same doubt, 'אם מחמת נגיחה הפיל' או אם הפילה קודם'."
+  },
+  {
+   "id": "p_rambam_cow",
+   "authority": "rambam",
+   "case": "cow_fetus",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Damages to Property 9:3"
+   ],
+   "quote_he": "שור שנגח פרה מעברת ונמצא עברה נופל בצדה ואין ידוע אם עד שלא נגחה הפילה או מחמת נגיחה הפילה. משלם נזק הפרה ואינו משלם נזק הולד",
+   "note": "Our reading: he rules like Chachamim, by the burden of proof, without mentioning the majority."
+  },
+  {
+   "id": "p_sa_cow",
+   "authority": "shulchan_arukh",
+   "case": "cow_fetus",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 399:3"
+   ],
+   "quote_he": "וכן שור שנגח את הפרה ונמצא עוברה מת בצדה ואין ידוע אם מחמת נגיחה הפיל' או אם הפילה קודם המוציא מחבירו עליו הראי'",
+   "note": "Our reading, as for the Rambam."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_cow_vs_ox",
+   "type": "contradicts",
+   "from": "p_rav_cow",
+   "to": "p_rav_ox",
+   "raised_by": "stam",
+   "refs": [
+    "Bava Batra 93a:4"
+   ],
+   "quote_he": "ואמאי? לימא: הלך אחר רוב פרות, ורוב פרות מתעברות ויולדות; והא ודאי מחמת נגיחה הפילה",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Batra 93a:5"
+    ],
+    "quote_he": "הוי ממון המוטל בספק, וכל ממון המוטל בספק – חולקין",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The majority of cows does not decide how the calf died, so the case does not test Rav's majority."
+   }
+  },
+  {
+   "id": "l_rambam_cow_rules_like",
+   "type": "rules_like",
+   "from": "p_rambam_cow",
+   "to": "p_chachamim_cow",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Damages to Property 9:3"
+   ],
+   "quote_he": "משלם נזק הפרה ואינו משלם נזק הולד. שהמוציא מחברו עליו הראיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_cow_rules_like",
+   "type": "rules_like",
+   "from": "p_sa_cow",
+   "to": "p_chachamim_cow",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 399:3"
+   ],
+   "quote_he": "המוציא מחבירו עליו הראי' ואפי' שהניזק טוען ברי והמזיק טוען שמא",
+   "evidence": "explicit"
+  }
+ ]
+}

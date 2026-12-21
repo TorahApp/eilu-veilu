@@ -1,0 +1,59 @@
+{
+ "case": {
+  "id": "striking_father",
+  "title": "Striking one's father",
+  "summary": "Rav Mari derives following a majority not before us from the death penalty for striking one's father: the Torah executes him though the man may not be his father, relying on the majority, since most intercourse is with the husband. The Gemara asks whether the case is parents kept together in prison, and answers that there is no guardian against forbidden relations. Tosafot add that the Gemara could also have asked whether this rests on the mother's presumption of virtue rather than a majority.",
+  "refs": [
+   "Chullin 11b:3",
+   "Chullin 11b:4"
+  ],
+  "features": {
+   "domain": "nefashot",
+   "before_us": "leitei_kaman"
+  },
+  "features_note": "A capital case: 'דאמר רחמנא קטליה' (Chullin 11b:3). Rav Mari answers the question 'רובא דליתיה קמן ... מנלן' (Chullin 11a:4)."
+ },
+ "positions": [
+  {
+   "id": "p_mari_father",
+   "authority": "rav_mari",
+   "case": "striking_father",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 11b:3"
+   ],
+   "quote_he": "אלא לאו משום דאמרינן: זיל בתר רובא, ורוב בעילות אחר הבעל"
+  },
+  {
+   "id": "p_tosafot_father",
+   "authority": "tosafot",
+   "case": "striking_father",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Chullin 11b:4:1"
+   ],
+   "quote_he": "ועוד הוה מצי למידק ודילמא משום דאזלינן בתר חזקה דהעמד האם בחזקת צדקת",
+   "note": "Tosafot only say that the Gemara could also have asked this ('ועוד הוה מצי למידק'): the execution may rest on the mother's presumption of virtue, not a majority. They take no position on the question."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tosafot_father_defeats",
+   "type": "defeats_inference",
+   "from": "p_tosafot_father",
+   "to": "p_mari_father",
+   "refs": [
+    "Tosafot on Chullin 11b:4:1"
+   ],
+   "quote_he": "ודילמא משום דאזלינן בתר חזקה",
+   "evidence": "commentator"
+  }
+ ]
+}

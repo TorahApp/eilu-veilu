@@ -1,0 +1,157 @@
+{
+ "case": {
+  "id": "pikuach_courtyard",
+  "title": "Rubble in a courtyard",
+  "summary": "Shmuel: in saving life the majority is not followed. The Gemara sets the case: nine gentiles and one Jew in a courtyard, one of whom went off to another courtyard where rubble fell on him; though whatever separates is from the majority, one clears the rubble. R. Yochanan, as R. Assi reports, rules that in the same courtyard one clears it and in another courtyard one does not. The Gemara answers that Shmuel speaks when only some moved off and R. Yochanan when all did.",
+  "refs": [
+   "Yoma 84b:12",
+   "Yoma 84b:13",
+   "Yoma 84b:14",
+   "Yoma 84b:15"
+  ],
+  "features": {
+   "domain": "pikuach_nefesh"
+  },
+  "features_note": "Saving life: 'לא הלכו בפקוח נפש אחר הרוב' (Yoma 84b:12). The case has three situations: all in the courtyard, one moved off while the rest stayed, and all moved off. The map follows the Shulchan Arukh's terms (Orach Chayim 329:2): one who moved off while the rest stayed is still kavua, 'כיון שנשאר קביעות הראשון במקומו', and only where all moved off is he parish, 'שכיון שנעקר קביעות הראשון ממקומו אמרינן כל דפריש מרובה פריש'. The case itself has no single kavua value; the conditions carry it. Pairing the Gemara's 'מקצתייהו' with Shmuel and 'כולהו' with R. Yochanan (84b:15) follows Tosafot, the Rambam (Sabbath 2:20-21) and the Shulchan Arukh; Rashi pairs them the other way (Rashi on Yoma 84b:15:1-2: where all moved off one clears the rubble, where only some did one follows the majority)."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_courtyard",
+   "authority": "shmuel",
+   "case": "pikuach_courtyard",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yoma 84b:12"
+   ],
+   "quote_he": "לא הלכו בפקוח נפש אחר הרוב",
+   "note": "Reported by Rav Yosef from Rav Yehuda; Ketubot 15b:6 quotes it as 'אין הולכין בפיקוח נפש אחר הרוב'."
+  },
+  {
+   "id": "p_shmuel_courtyard_stam",
+   "authority": "shmuel",
+   "case": "pikuach_courtyard",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "even for one who moved off to another courtyard, while the rest stayed where they were fixed"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 84b:13",
+    "Yoma 84b:14",
+    "Yoma 84b:15"
+   ],
+   "quote_he": "לא צריכא, דפרוש לחצר אחרת, מהו דתימא: כל דפריש — מרובא פריש, קא משמע לן דלא הלכו בפקוח נפש אחר הרוב",
+   "note": "The case where all are in one courtyard is obvious by kavua (84b:13), so Shmuel's point is one who moved off, which one might have taken as separated (84b:14, 'מהו דתימא: כל דפריש — מרובא פריש'). After R. Yochanan's ruling the Gemara limits it to where only some moved off (84b:15) and the rest still stand where they were fixed. Shmuel's row does not speak of the case where all moved off."
+  },
+  {
+   "id": "p_yochanan_courtyard",
+   "authority": "r_yochanan",
+   "case": "pikuach_courtyard",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "kavua": [
+      "parish"
+     ]
+    },
+    "ein": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "one follows the majority where all of them moved off; while the group stays where it was fixed, one clears the rubble"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 84b:15"
+   ],
+   "quote_he": "תשעה גוים וישראל אחד באותה חצר — מפקחין, בחצר אחרת — אין מפקחין",
+   "note": "R. Yochanan's words, reported by R. Assi, say only 'the same courtyard' and 'another courtyard'. The Gemara's answer reads 'another courtyard' as where all of them moved off: 'לא קשיא: הא דפרוש כולהו, הא דפרוש מקצתייהו'. Which clause is R. Yochanan's follows Tosafot, the Rambam and the Shulchan Arukh; Rashi reads it the other way."
+  },
+  {
+   "id": "p_rambam_courtyard",
+   "authority": "rambam",
+   "case": "pikuach_courtyard",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "kavua": [
+      "parish"
+     ]
+    },
+    "ein": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "rescues while the group stays or only one moves off; follows the majority when all had set out"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbath 2:20",
+    "Mishneh Torah, Sabbath 2:21"
+   ],
+   "quote_he": "שכיון שנעקרו כלם אין כאן ישראל וכל הפורש מהן כשהן מהלכין הרי הוא בחזקת שפרש מן הרב",
+   "note": "Even one Jew among a thousand gentiles in a courtyard, or one who moved off while the rest stayed, is rescued (2:20); when all had set out, the one who separated is from the majority (2:21). Writing this as fixed and separated is our reading; the Shulchan Arukh (Orach Chayim 329:2) puts it in those terms."
+  },
+  {
+   "id": "p_sa_courtyard",
+   "authority": "shulchan_arukh",
+   "case": "pikuach_courtyard",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "kavua": [
+      "parish"
+     ]
+    },
+    "ein": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "the first fixed place remains: half and half; all uprooted: follows the majority"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 329:2"
+   ],
+   "quote_he": "כיון שנשאר קביעות הראשון במקומו חשבינן ליה כמחצה על מחצה",
+   "note": "When all were uprooted: 'שכיון שנעקר קביעות הראשון ממקומו אמרינן כל דפריש מרובה פריש'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shmuel_courtyard_stam_alt",
+   "type": "alternative_reading",
+   "from": "p_shmuel_courtyard_stam",
+   "to": "p_shmuel_courtyard",
+   "refs": [
+    "Yoma 84b:15"
+   ],
+   "quote_he": "לא קשיא: הא דפרוש כולהו, הא דפרוש מקצתייהו",
+   "evidence": "stam_attributes",
+   "note": "The Gemara's answer to R. Yochanan's ruling, which confines Shmuel to where only some moved off."
+  }
+ ]
+}

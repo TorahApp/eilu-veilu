@@ -1,0 +1,191 @@
+{
+ "case": {
+  "id": "flax_seed",
+  "title": "Flax seed not sprouting",
+  "summary": "A Mishna: one who sold produce that the buyer sowed and it did not sprout is not liable, even for flax seed. The Gemara reads 'even flax seed', which most buy for sowing, as not following the majority, against Rav, and answers that Tannaim dispute it: in a baraita the first Tanna exempts for flax seed, while R. Yose has the seller pay the value of the seed, and the Sages who answered him also follow a majority.",
+  "refs": [
+   "Bava Batra 92a:1",
+   "Bava Batra 93a:10",
+   "Bava Batra 93a:11",
+   "Bava Batra 93a:12",
+   "Bava Batra 93b:1",
+   "Bava Batra 93b:2",
+   "Bava Batra 93b:3"
+  ],
+  "features": {
+   "domain": "mamona"
+  },
+  "features_note": "A sale and its warranty, tested against Rav's majority in money (Bava Batra 93a:10-11)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_flax",
+   "authority": "mishna_bb_92a",
+   "case": "flax_seed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 93a:11"
+   ],
+   "quote_he": "לאו אפילו זרע פשתן, דרובא לזריעה זבני, ואפילו הכי לא אזלינן בתר רובא"
+  },
+  {
+   "id": "p_tk_flax",
+   "authority": "tanna_kamma_bb_93a_flax",
+   "case": "flax_seed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 93a:12",
+    "Bava Batra 93b:3"
+   ],
+   "quote_he": "זרע פשתן – אינו חייב באחריותן",
+   "note": "The Gemara pairs the first Tanna against R. Yose or against the Sages who answered him (93b:3)."
+  },
+  {
+   "id": "p_yose_flax",
+   "authority": "r_yose",
+   "case": "flax_seed",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 93b:1",
+    "Bava Batra 93b:2"
+   ],
+   "quote_he": "תרוייהו בתר רובא אזלי",
+   "note": "R. Yose has the seller pay the value of the seed (93b:1)."
+  },
+  {
+   "id": "p_chachamim_flax",
+   "authority": "chachamim_bb_93b",
+   "case": "flax_seed",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 93b:1",
+    "Bava Batra 93b:2"
+   ],
+   "quote_he": "מר אזיל בתר רובא דאינשי, ומר אזיל בתר רובא דזריעה",
+   "note": "The Sages answered R. Yose that many buy it for other uses (93b:1); the Gemara says they too follow a majority."
+  },
+  {
+   "id": "p_rambam_flax",
+   "authority": "rambam",
+   "case": "flax_seed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 16:2"
+   ],
+   "quote_he": "אפלו היה זרע פשתן שרב בני אדם קונין אותה לזריעה. הואיל ואוכלין אותה אינו חיב באחריות זריעתו"
+  },
+  {
+   "id": "p_sa_flax",
+   "authority": "shulchan_arukh",
+   "case": "flax_seed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 232:21"
+   ],
+   "quote_he": "אפי' היה זרע פשתן שרוב בני אדם קונים אותו לזריעה הואיל ואוכלים אותו אינו חייב באחריות זריעתו",
+   "note": "The Rema's gloss after it adds that if the buyer has not yet paid, some say he can claim he bought for sowing."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tk_yose_flax",
+   "type": "opposes",
+   "from": "p_tk_flax",
+   "to": "p_yose_flax",
+   "refs": [
+    "Bava Batra 93b:3"
+   ],
+   "quote_he": "אלא אי תנא קמא ורבי יוסי, אי תנא קמא ו״אמרו לו״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_tk_chachamim_flax",
+   "type": "opposes",
+   "from": "p_tk_flax",
+   "to": "p_chachamim_flax",
+   "refs": [
+    "Bava Batra 93b:3"
+   ],
+   "quote_he": "אלא אי תנא קמא ורבי יוסי, אי תנא קמא ו״אמרו לו״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_flax_rules_like",
+   "type": "rules_like",
+   "from": "p_rambam_flax",
+   "to": "p_mishna_flax",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Sales 16:2"
+   ],
+   "quote_he": "אפלו היה זרע פשתן שרב בני אדם קונין אותה לזריעה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_flax_rules_like",
+   "type": "rules_like",
+   "from": "p_sa_flax",
+   "to": "p_mishna_flax",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 232:21"
+   ],
+   "quote_he": "אפי' היה זרע פשתן שרוב בני אדם קונים אותו לזריעה",
+   "evidence": "explicit"
+  }
+ ]
+}

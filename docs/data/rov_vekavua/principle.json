@@ -1,0 +1,175 @@
+{
+ "id": "rov_vekavua",
+ "he": "רוב וקבוע",
+ "en": "Following the majority: whether a doubt is settled by the majority (אחרי רבים להטות; whatever separates, separates from the majority), or counts as half and half because it arose where the items are fixed (כל קבוע כמחצה על מחצה); and where a majority gives way to a presumption, to the rules of money, to lineage or to saving life.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "kavua": [
+   "kavua",
+   "parish"
+  ],
+  "domain": [
+   "issura",
+   "tumah",
+   "mamona",
+   "yuchasin",
+   "nefashot",
+   "pikuach_nefesh"
+  ],
+  "check": [
+   "possible",
+   "impossible"
+  ],
+  "before_us": [
+   "itei_kaman",
+   "leitei_kaman"
+  ]
+ },
+ "feature_labels": {
+  "kavua": {
+   "label": "where the doubt arose",
+   "values": {
+    "kavua": "where the items are fixed (קבוע)",
+    "parish": "after it separated (פריש)"
+   }
+  },
+  "domain": {
+   "label": "area of law",
+   "values": {
+    "issura": "prohibition (איסורא)",
+    "tumah": "impurity (טומאה)",
+    "mamona": "money (ממונא)",
+    "yuchasin": "lineage (יוחסין)",
+    "nefashot": "capital cases (נפשות)",
+    "pikuach_nefesh": "saving life (פיקוח נפש)"
+   }
+  },
+  "check": {
+   "label": "can it be checked",
+   "values": {
+    "possible": "checking is possible (היכא דאפשר)",
+    "impossible": "checking is impossible (היכא דלא אפשר)"
+   }
+  },
+  "before_us": {
+   "label": "is the majority before us",
+   "values": {
+    "itei_kaman": "a majority before us (רובא דאיתיה קמן)",
+    "leitei_kaman": "a majority not before us (רובא דליתיה קמן)"
+   }
+  }
+ },
+ "search_terms": [
+  "קבוע כמחצה על מחצה",
+  "דפריש מרובא",
+  "פ(?:ו|י)?רש מן הרו?ב",
+  "(?:הולכין|הלכו) (?:בממון|בפיקוח נפש|בפקוח נפש) אחר הרו?ב",
+  "לא אזלינן בתר רובא",
+  "תשע חנויות",
+  "רובא וחזקה",
+  "רוב וחזקה"
+ ],
+ "cases": [
+  "nine_stores_bought",
+  "meat_found",
+  "matza_mouse",
+  "offering_mixed",
+  "stone_into_group",
+  "tzippori_wagons",
+  "abandoned_infant",
+  "pikuach_courtyard",
+  "child_beside_dough",
+  "minor_yibbum",
+  "cowife_pregnant",
+  "shechita_hole",
+  "striking_father",
+  "ox_sold_gorer",
+  "virgin_claim",
+  "cow_fetus",
+  "camel_found_dead",
+  "flax_seed"
+ ],
+ "open_questions": [
+  {
+   "q": "R. Meir worries about the minority, so minors may not enter levirate marriage lest the boy prove a saris or the girl an aylonit (Yevamot 119a:8), yet the Gemara has him rely on the majority where checking is impossible, or he could not eat the paschal lamb and offerings (Chullin 11b:11-12a:1); Tosafot say the same (Chullin 11b:6:2). The map records 'can it be checked' only for slaughter. Is a minor's fertility a case where checking is possible, by waiting until the minor grows up? Tosafot (Chullin 11b:11:1) infer that the halacha does not follow R. Meir here, and ask why R. Yochanan seems to worry about a minority in Bekhorot 24a.",
+   "refs": [
+    "Yevamot 119a:8",
+    "Chullin 11b:11",
+    "Chullin 12a:1",
+    "Tosafot on Chullin 11b:6:2",
+    "Tosafot on Chullin 11b:11:1"
+   ]
+  },
+  {
+   "q": "Shmuel says the majority is not followed in money (Bava Batra 92b:3, Bava Kamma 46b:3), and the codes rule so for the ox that gores (Shulchan Arukh, Choshen Mishpat 232:23). Yet Rav Papa reads the abandoned-infant Mishna's Jewish majority as returning the child's lost property (Ketubot 15b:8), which the Rambam codifies (Forbidden Intercourse 15:26), though he follows no majority in sales (Sales 16:2, 16:5); R. Chanina holds that a majority beats proximity for a fledgling found between dovecotes (Bava Batra 23b:2, Shulchan Arukh, Choshen Mishpat 260:8); and the Rema follows the majority, and treats a fixed item as half and half, in deposits and inheritance (Choshen Mishpat 292:10, 280:12). Which majorities count in money? The commentaries on these passages were not checked.",
+   "refs": [
+    "Bava Batra 92b:3",
+    "Bava Kamma 46b:3",
+    "Ketubot 15b:8",
+    "Mishneh Torah, Forbidden Intercourse 15:26",
+    "Bava Batra 23b:2",
+    "Shulchan Arukh, Choshen Mishpat 260:8",
+    "Shulchan Arukh, Choshen Mishpat 292:10",
+    "Shulchan Arukh, Choshen Mishpat 280:12",
+    "Mishneh Torah, Sales 16:2",
+    "Mishneh Torah, Sales 16:5"
+   ]
+  },
+  {
+   "q": "Shmuel's corrected comment on the abandoned infant clears rubble even in a gentile-majority town (Ketubot 15b:6), but the Rambam mentions clearing rubble only under half and half (Forbidden Intercourse 15:26), and in Sabbath 2:21 follows the majority for one who separated when all had set out. Does the Rambam treat a found infant as separated, like R. Yochanan's other courtyard (Yoma 84b:15)? Not checked in the Maggid Mishneh or Kesef Mishneh.",
+   "refs": [
+    "Ketubot 15b:6",
+    "Mishneh Torah, Forbidden Intercourse 15:26",
+    "Mishneh Torah, Sabbath 2:21",
+    "Yoma 84b:15"
+   ]
+  },
+  {
+   "q": "R. Yochanan does not burn terumah on the presumption that a child touched the dough (Kiddushin 80a:8), but does burn it for dough among more creeping things than frogs (Kiddushin 80a:9). What separates the two? The second case is not mapped.",
+   "refs": [
+    "Kiddushin 80a:8",
+    "Kiddushin 80a:9"
+   ]
+  },
+  {
+   "q": "Left for a later principle or a second pass: R. Yochanan's three places where the Sages made a majority certain in impurity (Niddah 18a:6-15); majority against proximity and Rava's retraction (Bava Batra 23b:2-24a:8); most who slaughter are experts (Chullin 12a:2-15); the shetuki by Torah law (Kiddushin 73a:8-10); meat hidden from sight (Chullin 95a:3-10); R. Meir's minority in firstborn animals (Bekhorot 19b-20a); the co-wife Mishna's second clause, where Rav Nachman and Rava explain why R. Meir does not worry (Yevamot 119a:9-12); and naming in sales and vows, where the majority's usage is not followed (Bava Kamma 27a:19-27b:1).",
+   "refs": [
+    "Niddah 18a:6",
+    "Bava Batra 23b:2",
+    "Bava Batra 24a:8",
+    "Chullin 12a:4",
+    "Kiddushin 73a:8",
+    "Chullin 95a:6",
+    "Yevamot 119a:11",
+    "Bava Kamma 27b:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 16:12",
+   "reason": "A mother or daughter slaughtered today mixed among other animals: make them move from their fixed place and take one, since what separates is from the majority (the remedy of Zevachim 73b:1). Applies the rule to oto ve'et beno; that case is not mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 114:10",
+   "reason": "Gentiles' foods that may contain their wine: what is found follows the majority, but buying in their homes is fixed. Applies the nine-shops rule to another prohibition; not mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 374:3",
+   "reason": "A met mitzvah: whether one follows the majority of those present, in a Rema gloss citing the Beit Yosef in the Rashba's name. Not mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 4:10",
+   "reason": "Ammonite, Moabite and Edomite converts today: the nations are mixed, so a convert separated from the majority of permitted nations. Applies the rule to lineage of converts (Berakhot 28a); not mapped."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 12:25",
+   "reason": "The same ruling on converts in the Rambam ('שכל הפורש מהן להתגיר חזקתו שפרש מן הרב'); not mapped."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "case": {
+  "id": "nine_stores_bought",
+  "title": "Meat bought at a shop",
+  "summary": "A baraita: nine shops sell slaughtered meat and one sells nevelah. One who bought from one of them and does not know which, his doubt is forbidden. The Gemara cites it in Ketubot, Pesachim, Niddah and Chullin.",
+  "refs": [
+   "Ketubot 15a:7",
+   "Pesachim 9b:11",
+   "Niddah 18a:10",
+   "Chullin 95a:7"
+  ],
+  "features": {
+   "kavua": "kavua",
+   "domain": "issura",
+   "before_us": "itei_kaman"
+  },
+  "features_note": "A majority before us: 'רובא דאיתיה קמן, כגון תשע חנויות' (Yevamot 119a:6; Chullin 11a:3, 'רובא דאיתא קמן, כגון תשע חנויות'). He bought at the shop, where the shops are fixed (Rashi on Ketubot 15a:7:1, 'במקום קביעות'; Mishneh Torah, Forbidden Foods 8:11, 'שכל קבוע כמחצה על מחצה דמי'). Niddah 18a:12 files this baraita under prohibition, not impurity ('טומאה קאמרינן, איסור לא קאמרינן')."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_stores_bought",
+   "authority": "baraita_nine_stores",
+   "case": "nine_stores_bought",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "where the item is fixed in place (קבוע)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 15a:7",
+    "Pesachim 9b:11"
+   ],
+   "quote_he": "ולקח מאחת מהן ואינו יודע מאי זה מהן לקח — ספיקו אסור",
+   "note": "Nine of ten shops are kosher, yet the doubt is forbidden. Rashi (Ketubot 15a:7:1-2) explains that he bought at the shop itself, where the shops are fixed, and whatever is fixed counts as half and half. Ketubot 15a:7 and Niddah 18a:10 introduce it as a baraita ('תניא'); Pesachim 9b:11 introduces the same words with 'דתנן'."
+  },
+  {
+   "id": "p_rambam_stores_bought",
+   "authority": "rambam",
+   "case": "nine_stores_bought",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "where the item is fixed in place (קבוע)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 8:11"
+   ],
+   "quote_he": "ולקח בשר מאחת מהן ואינו יודע מאיזה מהן לקח הרי זה אסור שכל קבוע כמחצה על מחצה דמי"
+  },
+  {
+   "id": "p_sa_stores_bought",
+   "authority": "shulchan_arukh",
+   "case": "nine_stores_bought",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "where the item is fixed in place (קבוע)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:3"
+   ],
+   "quote_he": "ולקח מאחת מהן ואין ידוע מאיזה מהן לקח הרי זה אסור שכל קבוע כמחצה על מחצה דמי"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_stores_bought_rules_like",
+   "type": "rules_like",
+   "from": "p_rambam_stores_bought",
+   "to": "p_baraita_stores_bought",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 8:11"
+   ],
+   "quote_he": "ולקח בשר מאחת מהן ואינו יודע מאיזה מהן לקח הרי זה אסור",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_stores_bought_rules_like",
+   "type": "rules_like",
+   "from": "p_sa_stores_bought",
+   "to": "p_baraita_stores_bought",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:3"
+   ],
+   "quote_he": "ולקח מאחת מהן ואין ידוע מאיזה מהן לקח הרי זה אסור",
+   "evidence": "explicit"
+  }
+ ]
+}

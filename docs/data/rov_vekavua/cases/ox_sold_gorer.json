@@ -1,0 +1,166 @@
+{
+ "case": {
+  "id": "ox_sold_gorer",
+  "title": "Ox sold that gores",
+  "summary": "One sold an ox that turned out to gore, and the buyer may have bought it for ploughing or for slaughter. Rav: the sale is void, since most buy for ploughing. Shmuel: the seller can say he sold it for slaughter. The Gemara explains that the majority is followed in prohibitions, not in money, where one who claims from another must bring proof.",
+  "refs": [
+   "Bava Kamma 46a:11",
+   "Bava Kamma 46a:12",
+   "Bava Kamma 46b:3",
+   "Bava Batra 92a:2",
+   "Bava Batra 92a:3",
+   "Bava Batra 92b:3"
+  ],
+  "features": {
+   "domain": "mamona"
+  },
+  "features_note": "Money: 'בממונא – לא' (Bava Batra 92b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_ox",
+   "authority": "rav",
+   "case": "ox_sold_gorer",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 92b:3",
+    "Bava Kamma 46b:3"
+   ],
+   "quote_he": "רב אמר: הרי זה מקח טעות – בתר רובא אזלינן, ורובא לרדיא זבני",
+   "note": "Rav's own words are 'הרי זה מקח טעות' (Bava Batra 92a:2); the reason is the Gemara's."
+  },
+  {
+   "id": "p_shmuel_ox",
+   "authority": "shmuel",
+   "case": "ox_sold_gorer",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money; in prohibitions the majority is followed"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 92b:3",
+    "Bava Kamma 46b:3"
+   ],
+   "quote_he": "ושמואל אמר לך: כי אזלינן בתר רובא – באיסורא, בממונא – לא",
+   "note": "Shmuel's own words are 'יכול לומר לו: לשחיטה מכרתיו לך' (Bava Batra 92a:2). Bava Kamma 46b:3 adds 'אלא המוציא מחבירו עליו הראיה'."
+  },
+  {
+   "id": "p_rambam_ox",
+   "authority": "rambam",
+   "case": "ox_sold_gorer",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Sales 16:5"
+   ],
+   "quote_he": "המוכר שור לחברו ונמצא נגחן יכול לומר לו לשחיטה מכרתיו לך",
+   "note": "Our reading: he rules like Shmuel without mentioning the majority; where the buyer is known to buy only for ploughing the sale is void."
+  },
+  {
+   "id": "p_sa_ox",
+   "authority": "shulchan_arukh",
+   "case": "ox_sold_gorer",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "mamona"
+     ]
+    },
+    "text": "in money"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 232:23"
+   ],
+   "quote_he": "אע\"פ שהרוב קונים לחרישה ולא אזלינן בתר רובא להוציא מיד המוכר"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_shmuel_ox",
+   "type": "opposes",
+   "from": "p_rav_ox",
+   "to": "p_shmuel_ox",
+   "refs": [
+    "Bava Batra 92a:2"
+   ],
+   "quote_he": "רב אמר: הרי זה מקח טעות; ושמואל אמר, יכול לומר לו: לשחיטה מכרתיו לך",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_ox_rules_like",
+   "type": "rules_like",
+   "from": "p_rambam_ox",
+   "to": "p_shmuel_ox",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Sales 16:5"
+   ],
+   "quote_he": "יכול לומר לו לשחיטה מכרתיו לך",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_ox_rules_like",
+   "type": "rules_like",
+   "from": "p_sa_ox",
+   "to": "p_shmuel_ox",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 232:23"
+   ],
+   "quote_he": "ולא אזלינן בתר רובא להוציא מיד המוכר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_shmuel_ox_from_cow",
+   "type": "follows_from",
+   "from": "p_shmuel_ox",
+   "to": "p_chachamim_cow",
+   "basis": "agreement",
+   "refs": [
+    "Bava Kamma 46b:4"
+   ],
+   "quote_he": "תניא נמי הכי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_ox_flax_same_dispute",
+   "type": "same_dispute_as",
+   "from": "ox_sold_gorer",
+   "to": "flax_seed",
+   "refs": [
+    "Bava Batra 93a:12"
+   ],
+   "quote_he": "תנאי היא",
+   "evidence": "stam_attributes",
+   "note": "The Mishna's 'even flax seed' does not follow the majority, against Rav; the Gemara answers that Tannaim dispute it."
+  }
+ ]
+}

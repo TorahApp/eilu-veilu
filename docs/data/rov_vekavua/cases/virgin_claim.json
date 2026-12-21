@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "virgin_claim",
+  "title": "Married as a virgin?",
+  "summary": "A Mishna: a widowed or divorced woman says she married as a virgin and the husband says as a widow; with witnesses that she went out with a veil and loose hair, her ketubah is two hundred. Against Rav the Gemara asks why witnesses are needed when most women marry as virgins. Ravina answers, as the Gemara refines him, that most who marry as virgins have publicity, and this one has none, so the majority is weakened.",
+  "refs": [
+   "Bava Batra 92b:5",
+   "Bava Batra 92b:6",
+   "Bava Batra 92b:7",
+   "Bava Batra 92b:8",
+   "Bava Batra 92b:9"
+  ],
+  "features": {
+   "domain": "mamona"
+  },
+  "features_note": "A claim to ketubah money ('כתובתה מאתים', Bava Batra 92b:5), raised against Rav's majority in money (92b:6)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_virgin",
+   "authority": "rav",
+   "case": "virgin_claim",
+   "stance": "ein",
+   "conditions": "the majority is weakened when the marriage had no publicity (קול)",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "ravina",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 92b:7",
+    "Bava Batra 92b:9"
+   ],
+   "quote_he": "וזו, הואיל ואין לה קול – איתרע לה רובא",
+   "note": "Ravina's answer for Rav, refined by the Gemara (92b:8-9) from 'all' to 'most' who marry as virgins."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_virgin_vs_ox",
+   "type": "contradicts",
+   "from": "p_rav_virgin",
+   "to": "p_rav_ox",
+   "raised_by": "stam",
+   "refs": [
+    "Bava Batra 92b:6"
+   ],
+   "quote_he": "ואמאי? לימא: הלך אחר רוב הנשים, ורוב נשים – בתולות נישאות",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Batra 92b:9"
+    ],
+    "quote_he": "אלא רוב הנישאות בתולות יש להן קול, וזו, הואיל ואין לה קול – איתרע לה רובא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Ravina's answer (92b:7) as the Gemara restates it: the majority is weakened here."
+   }
+  }
+ ]
+}

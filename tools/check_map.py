@@ -628,12 +628,16 @@ def misfiled_links(label, links, home, owner):
             for l in links if l["from"] not in owner or owner[l["from"]] != home]
 
 
+CASE_DOC_KEYS = {"case", "positions", "links"}
+
+
 def check_case_doc(path, doc, owner):
     label = f"cases/{path.name}"
     if doc["case"]["id"] != path.stem:
         return [f"{label}: holds case {doc['case']['id']}, not {path.stem}"]
+    extra = [f"{label}: unknown top-level key {k!r} (only case, positions, links)" for k in sorted(set(doc) - CASE_DOC_KEYS)]
     stray = [f"{label}: position {p['id']} is about case {p['case']}" for p in doc["positions"] if p["case"] != path.stem]
-    return stray + misfiled_links(label, doc["links"], path.stem, owner)
+    return extra + stray + misfiled_links(label, doc["links"], path.stem, owner)
 
 
 def endpoint_owners(principle, docs):
@@ -644,12 +648,19 @@ def endpoint_owners(principle, docs):
     return owner
 
 
+def unformatted(paths):
+    """Hand-written JSON must be saved as format_json writes it, so diffs stay small."""
+    return [f"{p.parent.name}/{p.name}: not formatted like format_json (indent=1, raw UTF-8)"
+            for p in paths if p.read_text() != format_json(read_json(p))]
+
+
 def check_layout(principle_dir):
     """Problems with how the map is split into files. load_principle assumes there are none."""
     principle = read_json(Path(principle_dir) / "principle.json")
     errors = check_principles_list(principle_dir, principle)
     errors += check_case_files(principle_dir, principle.get("cases", []))
     docs = {p: read_json(p) for p in case_files(principle_dir)}
+    errors += unformatted([Path(principle_dir) / "principle.json", *docs])
     owner = endpoint_owners(principle, docs.values())
     errors += [e for p, d in docs.items() for e in check_case_doc(p, d, owner)]
     return errors + misfiled_links("principle.json", principle.get("links", []), None, owner)

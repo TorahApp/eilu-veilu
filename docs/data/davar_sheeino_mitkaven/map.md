@@ -347,7 +347,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 29 
 
 - Yoma 23a:9: 'דפסיק רישיה' describes a horse whip whose tip is split into thin straps (Rashi on Yoma 23a:9:2); not the principle.
 - Avodah Zarah 61a:7: 'פסיק רישיה' is a palm tree whose top was cut off (Rashi on Avodah Zarah 61a:7:1: 'של דקל ומעתה אין בו פירות'); not the principle.
-- Yevamot 121b:9: Whether a witness to a death spoke with intent ('בין שהוא מתכוין ובין שאינו מתכוין'); about testimony, not an unintended forbidden result.
+- Yevamot 121b:9: Whether a witness to a death spoke with intent ('בין שהוא מתכוין, ובין שאינו מתכוין'); about testimony, not an unintended forbidden result.
 - Ketubot 35a:3: Striking an animal or a person, intending or not, for monetary liability; about intent in damages, not this principle.
 - Ketubot 38a:3: The same exposition as Ketubot 35a:3.
 - Sanhedrin 79b:4: 'Not intending' there means intending one person and striking another; about intent in killing.

@@ -1,0 +1,150 @@
+{
+ "case": {
+  "id": "meat_found",
+  "title": "Meat found in the street",
+  "summary": "The same baraita's second clause: meat found, not bought at a known shop, follows the majority of shops. The Gemara asks whether this needs a second majority coming from outside the town, and answers from R. Zeira that it holds even when the city gates are locked; lineage alone needs two majorities.",
+  "refs": [
+   "Ketubot 15a:7",
+   "Ketubot 15a:8",
+   "Pesachim 9b:12",
+   "Niddah 18a:11"
+  ],
+  "features": {
+   "kavua": "parish",
+   "domain": "issura",
+   "before_us": "itei_kaman"
+  },
+  "features_note": "A majority before us: 'רובא דאיתיה קמן, כגון תשע חנויות' (Yevamot 119a:6; Chullin 11a:3, 'רובא דאיתא קמן, כגון תשע חנויות'), the shops of the same baraita. The found piece separated from the shops before it reached us (Rashi on Ketubot 15a:7:4, 'וכל דפריש מרובא פריש'; Mishneh Torah, Forbidden Foods 8:11, 'דכל דפריש מרבא פריש'). Prohibition, as for the first clause (Niddah 18a:12)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_meat_found",
+   "authority": "baraita_nine_stores",
+   "case": "meat_found",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "parish"
+     ]
+    },
+    "text": "for what separated from the fixed place (פריש)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 15a:7",
+    "Pesachim 9b:12"
+   ],
+   "quote_he": "ובנמצא — הלך אחר הרוב",
+   "note": "Rashi (Ketubot 15a:7:4): the found piece did not come from the fixed place but already separated, and whatever separates, separates from the majority."
+  },
+  {
+   "id": "p_zeira_meat_found",
+   "authority": "r_zeira",
+   "case": "meat_found",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 15a:8",
+    "Bava Batra 24a:6"
+   ],
+   "quote_he": "אף על פי שדלתות מדינה נעולות",
+   "note": "His own words: the majority is followed even when the city gates are locked, so no majority can come in from outside. They are elliptical; that they speak of the found-meat clause is the Gemara's use of them here. Bava Batra 24a:5-7 cites the same ruling ('דאמר רבי זירא')."
+  },
+  {
+   "id": "p_rambam_meat_found",
+   "authority": "rambam",
+   "case": "meat_found",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "parish"
+     ]
+    },
+    "text": "for what separated from the fixed place (פריש)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 8:11",
+    "Mishneh Torah, Forbidden Foods 8:12"
+   ],
+   "quote_he": "אבל בשר הנמצא משלך בשוק הלך אחר הרב דכל דפריש מרבא פריש",
+   "note": "The Rambam calls this Torah law and adds that the Sages forbade all found meat, even where every slaughterer and seller is Jewish ('זה הוא דין תורה. וכבר אסרו חכמים', 8:12). The stance here is the Torah law."
+  },
+  {
+   "id": "p_sa_meat_found",
+   "authority": "shulchan_arukh",
+   "case": "meat_found",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "parish"
+     ]
+    },
+    "text": "for what separated from the fixed place (פריש)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:3",
+    "Shulchan Arukh, Yoreh De'ah 63:1"
+   ],
+   "quote_he": "אבל בשר הנמצא בשוק או ביד עובד כוכבים מותר כיון שרוב החנויות מוכרו' בשר שחוטה דכל דפריש מרובא פריש זהו דין תורה",
+   "note": "By Torah law; the Sages forbade it ('זהו דין תורה אבל חכמים אסרוהו'). The stance here is the Torah law. Yoreh De'ah 63:1 repeats the found-meat ruling in the Rambam's words."
+  },
+  {
+   "id": "p_rema_meat_found",
+   "authority": "rema",
+   "case": "meat_found",
+   "stance": "split",
+   "conditions": "follows the majority only for a piece that did not separate in front of us; one seen separating, or seen taken by the gentile, is as if taken from the shop",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:3"
+   ],
+   "quote_he": "והא דאמרינן כל דפריש מרובא פריש היינו שלא פירש לפנינו אבל אם פירש לפנינו או שרואה כשהעובד כוכבים לקחו הוי כאילו לקחו משם בידו",
+   "note": "The Rema's gloss (הגה), citing the Tur in the name of the Rashba and Tosafot among others."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_meat_found_rules_like",
+   "type": "rules_like",
+   "from": "p_rambam_meat_found",
+   "to": "p_baraita_meat_found",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 8:11"
+   ],
+   "quote_he": "אבל בשר הנמצא משלך בשוק הלך אחר הרב",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_meat_found_rules_like",
+   "type": "rules_like",
+   "from": "p_sa_meat_found",
+   "to": "p_baraita_meat_found",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:3"
+   ],
+   "quote_he": "אבל בשר הנמצא בשוק או ביד עובד כוכבים מותר",
+   "evidence": "explicit"
+  }
+ ]
+}

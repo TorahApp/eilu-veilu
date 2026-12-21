@@ -1,0 +1,219 @@
+{
+ "case": {
+  "id": "abandoned_infant",
+  "title": "Abandoned infant",
+  "summary": "A Mishna: an infant found abandoned in a town is a gentile if most residents are gentiles, a Jew if most are Jews, and a Jew if half and half. Rav limits it to keeping the child alive, not lineage. Shmuel's comment, as the Gemara relocates it, says the majority is not followed for clearing rubble off him on Shabbat. Rav Papa explains the two majority clauses: feeding him nevelah, and returning his lost property.",
+  "refs": [
+   "Ketubot 15a:17",
+   "Ketubot 15b:1",
+   "Ketubot 15b:2",
+   "Ketubot 15b:3",
+   "Ketubot 15b:5",
+   "Ketubot 15b:6",
+   "Ketubot 15b:7",
+   "Ketubot 15b:8"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_mishna_infant",
+   "authority": "mishna_abandoned_infant",
+   "case": "abandoned_infant",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 15b:1"
+   ],
+   "quote_he": "אם רוב גוים — גוי. אם רוב ישראל — ישראל"
+  },
+  {
+   "id": "p_mishna_infant_rav",
+   "authority": "mishna_abandoned_infant",
+   "case": "abandoned_infant",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "yuchasin"
+     ]
+    },
+    "text": "for lineage"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 15a:16",
+    "Ketubot 15a:17",
+    "Ketubot 15b:2",
+    "Ketubot 15b:3"
+   ],
+   "quote_he": "לא שנו אלא להחיותו, אבל ליוחסין — לא",
+   "note": "Rav rules like R. Yose on the Tzippori Mishna (15a:16). R. Yirmeya, assuming that ruling rested on one majority (Rashi on Ketubot 15a:17:1, 'קס\"ד דמשום רוב העיר גרידתא אכשרוה'), cites this statement of Rav as an objection: for lineage two majorities are needed (15a:17-15b:2). The Gemara answers that he overlooked Rav's 'בקרונות של צפורי הוה מעשה' (15b:3). Rashi (15b:2:3): for lineage two majorities are needed."
+  },
+  {
+   "id": "p_mishna_infant_papa",
+   "authority": "mishna_abandoned_infant",
+   "case": "abandoned_infant",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "domain": [
+      "issura",
+      "mamona"
+     ]
+    },
+    "text": "for feeding him nevelah and returning his lost property"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 15b:7",
+    "Ketubot 15b:8"
+   ],
+   "quote_he": "אמר רב פפא: להאכילו נבילות",
+   "note": "Rav Papa: a gentile majority lets him be fed nevelah (15b:7); a Jewish majority means his lost property is returned to him (15b:8, 'להחזיר לו אבידה')."
+  },
+  {
+   "id": "p_shmuel_infant_first",
+   "authority": "shmuel",
+   "case": "abandoned_infant",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "domain": [
+      "pikuach_nefesh"
+     ]
+    },
+    "text": "for saving his life"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 15b:2",
+    "Ketubot 15b:6"
+   ],
+   "quote_he": "ושמואל אמר: לפקח עליו את הגל",
+   "note": "Placed on the half-and-half clause, Shmuel would leave a gentile majority to decide that one does not clear rubble for the child; the Gemara asks this against Shmuel's own rule and moves the comment."
+  },
+  {
+   "id": "p_shmuel_infant",
+   "authority": "shmuel",
+   "case": "abandoned_infant",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "domain": [
+      "pikuach_nefesh"
+     ]
+    },
+    "text": "for saving his life"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 15b:6"
+   ],
+   "quote_he": "אם רוב גוים — גוי, אמר שמואל: ולפקח עליו את הגל אינו כן",
+   "note": "Shmuel's words as the Gemara relocates them to the first clause. The Gemara treats the comment as Shmuel's own rule, since it asks it against his statement in Yoma 84b."
+  },
+  {
+   "id": "p_rambam_infant",
+   "authority": "rambam",
+   "case": "abandoned_infant",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "domain": [
+      "issura",
+      "mamona"
+     ]
+    },
+    "ein": {
+     "domain": [
+      "yuchasin"
+     ]
+    },
+    "text": "follows the majority only to feed him nevelah and to return his lost property; not for lineage"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 15:25",
+    "Mishneh Torah, Forbidden Intercourse 15:26"
+   ],
+   "quote_he": "בין שהיה רב עכו\"ם או רב ישראל הרי זה ספק עכו\"ם לענין יוחסין",
+   "note": "For lineage he is a doubtful gentile whatever the majority (15:25); a gentile majority permits feeding him nevelah and a Jewish majority returns his lost property (15:26). His damages clause, 'והרי הוא לענין נזקין ככל ספק ממון המוציא מחברו עליו הראיה', follows the half-and-half clause, as Reish Lakish explains that clause (Ketubot 15b:9, 'מחצה על מחצה ... לנזקין'), so it is not a ruling against a majority. That he returns lost property by a majority while ruling against the majority for the ox and the flax seed is open question 2."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shmuel_infant_alt",
+   "type": "alternative_reading",
+   "from": "p_shmuel_infant",
+   "to": "p_shmuel_infant_first",
+   "refs": [
+    "Ketubot 15b:6"
+   ],
+   "quote_he": "אלא כי איתמר דשמואל — ארישא אתמר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shmuel_infant_vs_courtyard",
+   "type": "contradicts",
+   "from": "p_shmuel_infant_first",
+   "to": "p_shmuel_courtyard",
+   "raised_by": "stam",
+   "refs": [
+    "Ketubot 15b:6"
+   ],
+   "quote_he": "ומי אמר שמואל הכי? והאמר רב יוסף אמר רב יהודה אמר שמואל: אין הולכין בפיקוח נפש אחר הרוב",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 15b:6"
+    ],
+    "quote_he": "אלא כי איתמר דשמואל — ארישא אתמר",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Shmuel's comment belongs to the gentile-majority clause, where it says one still clears the rubble."
+   }
+  },
+  {
+   "id": "l_rambam_infant_rules_like_rav",
+   "type": "rules_like",
+   "from": "p_rambam_infant",
+   "to": "p_mishna_infant_rav",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 15:25"
+   ],
+   "quote_he": "הרי זה ספק עכו\"ם לענין יוחסין",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_infant_rules_like_papa",
+   "type": "rules_like",
+   "from": "p_rambam_infant",
+   "to": "p_mishna_infant_papa",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 15:26"
+   ],
+   "quote_he": "היה רב העיר עכו\"ם מתר להאכילו נבלות. היה רבן ישראל מחזירין לו אבדתו כישראל",
+   "evidence": "explicit"
+  }
+ ]
+}

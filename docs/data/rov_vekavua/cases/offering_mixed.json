@@ -1,0 +1,77 @@
+{
+ "case": {
+  "id": "offering_mixed",
+  "title": "Offerings mixed with forbidden animals",
+  "summary": "A Mishna: offerings mixed with sin-offerings left to die or with an ox condemned to stoning must all die, even one in ten thousand. The Gemara asks why one may not draw them out one by one and say each came from the majority, and answers that drawn from where they stand the forbidden one is fixed. It then asks why not make them move first; Rava's final answer is 'because of kavua'.",
+  "refs": [
+   "Zevachim 70b:15",
+   "Zevachim 73a:9",
+   "Zevachim 73b:1",
+   "Zevachim 73b:2",
+   "Zevachim 73b:3",
+   "Zevachim 73b:4"
+  ],
+  "features": {
+   "kavua": "kavua",
+   "domain": "issura"
+  },
+  "features_note": "Drawn from where they stand, the forbidden one is fixed: 'נמשוך?! הוה ליה קבוע' (Zevachim 73a:9). A prohibition on offering them: 'כל הזבחים שנתערבו בחטאות המתות או בשור הנסקל ... ימותו כולן' (Zevachim 70b:15)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_offering_stam",
+   "authority": "mishna_zevachim_70b",
+   "case": "offering_mixed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kavua": [
+      "kavua"
+     ]
+    },
+    "text": "where the item is fixed in place (קבוע)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Zevachim 73a:9",
+    "Zevachim 73b:1"
+   ],
+   "quote_he": "וכל קבוע כמחצה על מחצה דמי",
+   "note": "The Gemara: drawn out from where they stand, 'הוה ליה קבוע'."
+  },
+  {
+   "id": "p_mishna_offering_rava",
+   "authority": "mishna_zevachim_70b",
+   "case": "offering_mixed",
+   "stance": "ein",
+   "conditions": "even when the animals are made to move first",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Zevachim 73b:4"
+   ],
+   "quote_he": "אלא אמר רבא: משום קבוע",
+   "note": "Rava answers why one may not make the animals move and then draw them out. By Rashi (73b:4:3) this is a decree, lest one draw them out while they stand still, when they are fixed. Rava's first answer, a decree lest ten priests offer at once (73b:2), was refuted (73b:3-4)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_offering_rava_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_offering_rava",
+   "to": "p_mishna_offering_stam",
+   "refs": [
+    "Zevachim 73b:1",
+    "Zevachim 73b:4"
+   ],
+   "quote_he": "אלא ניכבשינהו (דניידי) [דניניידן], ונימא: כל דפריש – מרובא פריש",
+   "evidence": "stam_attributes",
+   "note": "The Gemara's question that Rava answers: why not make them move and rely on the majority."
+  }
+ ]
+}

@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from check_map import (basis_checks, check_authority_index, check_feature_labels, check_feature_schema, check_link, check_quotes,
+from check_map import (CASE_DOC_KEYS, basis_checks, check_case_doc, unformatted, check_authority_index, check_feature_labels, check_feature_schema, check_link, check_quotes,
                        check_resolution, check_search_terms, check_starts, check_symmetric, condition_errors,
                        feature_errors, optional_text_errors, quote_errors, sage_names, title_errors,
                        viewer_start_errors, parse_start, table_selectors)
@@ -473,6 +473,25 @@ class AuthorityIndex(unittest.TestCase):
             self.assertEqual(check_authority_index(p, expected), [f"authority_index.json: stale (run {cmd})"])
             p.write_text(format_json({"r_meir": {"p1": ["yesh"]}, "rambam": {"p1": ["yesh"]}}))
             self.assertEqual(check_authority_index(p, expected), [f"authority_index.json: stale (run {cmd})"])
+
+
+
+class CaseFileLayout(unittest.TestCase):
+    def test_unknown_top_level_key(self):
+        doc = {"case": {"id": "c"}, "positions": [], "links": [], "features_note": "x"}
+        errs = check_case_doc(Path("cases/c.json"), doc, {})
+        self.assertEqual(len(errs), 1)
+        self.assertIn("'features_note'", errs[0])
+        self.assertEqual(CASE_DOC_KEYS, {"case", "positions", "links"})
+
+    def test_formatting(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            good, bad = Path(tmp) / "good.json", Path(tmp) / "bad.json"
+            good.write_text(format_json({"a": ["א"]}))
+            bad.write_text(json.dumps({"a": ["א"]}, ensure_ascii=False, indent=2) + "\n")
+            errs = unformatted([good, bad])
+            self.assertEqual(len(errs), 1)
+            self.assertIn("bad.json", errs[0])
 
 
 if __name__ == "__main__":

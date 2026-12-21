@@ -1,0 +1,59 @@
+{
+ "case": {
+  "id": "minor_yibbum",
+  "title": "Minors and levirate marriage",
+  "summary": "A baraita: a boy or girl who is a minor neither performs chalitza nor levirate marriage, says R. Meir, since the boy may prove a saris or the girl an aylonit, and they would have touched a forbidden relative. The Rabbanan follow the majority of minors, who are not such. Chullin 11a gives minors as the example of a majority not before us.",
+  "refs": [
+   "Yevamot 119a:7",
+   "Yevamot 119a:8",
+   "Chullin 11a:4"
+  ],
+  "features": {
+   "domain": "issura",
+   "before_us": "leitei_kaman"
+  },
+  "features_note": "A forbidden relative: 'ונמצאו פוגעים בערוה' (Yevamot 119a:8). A majority not before us: 'רובא דליתיה קמן, כגון קטן וקטנה' (Chullin 11a:4); 'והרי קטן וקטנה, דרובא דליתא קמן היא' (Yevamot 119a:7)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_minors",
+   "authority": "r_meir",
+   "case": "minor_yibbum",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 119a:8"
+   ],
+   "quote_he": "קטן שמא ימצא סריס, קטנה שמא תמצא אילונית, ונמצאו פוגעים בערוה"
+  },
+  {
+   "id": "p_rabbanan_minors",
+   "authority": "rabbanan_yevamot_119a",
+   "case": "minor_yibbum",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 119a:8"
+   ],
+   "quote_he": "ורבנן סברי: זיל בתר רובא דקטנים, ורוב קטנים לאו סריסי נינהו",
+   "note": "Their own words reject only R. Meir's ban on levirate marriage ('אלא מה טעם אין מייבמין', 119a:7); the reason is the Gemara's."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_rabbanan_minors",
+   "type": "opposes",
+   "from": "p_meir_minors",
+   "to": "p_rabbanan_minors",
+   "refs": [
+    "Yevamot 119a:7"
+   ],
+   "quote_he": "קטן וקטנה לא חולצין ולא מייבמין, דברי רבי מאיר",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

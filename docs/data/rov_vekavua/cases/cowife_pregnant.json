@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "cowife_pregnant",
+  "title": "Co-wife who may be pregnant",
+  "summary": "A Mishna: a woman told that her husband died overseas, where her co-wife went with him, may neither remarry nor enter levirate marriage until she knows whether the co-wife is pregnant. The Gemara asks why not follow the majority of women, who conceive and give birth. It first suggests that the Rabbanan follow only a majority before us, refutes this from minors, and concludes that the Mishna is R. Meir, who worries about the minority.",
+  "refs": [
+   "Yevamot 119a:1",
+   "Yevamot 119a:4",
+   "Yevamot 119a:5",
+   "Yevamot 119a:6",
+   "Yevamot 119a:7",
+   "Yevamot 119a:8"
+  ],
+  "features": {
+   "domain": "issura",
+   "before_us": "leitei_kaman"
+  },
+  "features_note": "The levirate clause ('בשלמא יבומי') is a Torah prohibition: 'וקפגעה באשת אח דאורייתא' (Yevamot 119a:4). The majority question is raised about the other clause, marrying someone else ('אלא לא תנשא, אמאי?'). The majority of women who conceive is not before us: the Gemara weighs 'אבל רובא דליתיה קמן' against this Mishna (Yevamot 119a:6)."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_cowife_ha",
+   "authority": "rabbanan_yevamot_119a",
+   "case": "cowife_pregnant",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "before_us": [
+      "itei_kaman"
+     ]
+    },
+    "ein": {
+     "before_us": [
+      "leitei_kaman"
+     ]
+    },
+    "text": "follows a majority before us, not a majority not before us"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 119a:6"
+   ],
+   "quote_he": "כי אזלי רבנן בתר רובא — רובא דאיתיה קמן, כגון תשע חנויות וסנהדרי. אבל רובא דליתיה קמן — לא אזלי רבנן בתר רובא",
+   "note": "The Gemara's first attempt, to explain the Mishna by the Rabbanan: the majority of women who conceive is not before us."
+  },
+  {
+   "id": "p_meir_cowife",
+   "authority": "r_meir",
+   "case": "cowife_pregnant",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 119a:5",
+    "Yevamot 119a:8"
+   ],
+   "quote_he": "אלא, מחוורתא מתניתין רבי מאיר היא",
+   "note": "First proposed as 'לימא רבי מאיר היא דחייש למיעוטא' (119a:5). The Gemara goes on (119a:9-12) to ask how R. Meir can then let a woman with a mother-in-law remarry; that question is not mapped here."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rabbanan_cowife_vs_minors",
+   "type": "contradicts",
+   "from": "p_rabbanan_cowife_ha",
+   "to": "p_rabbanan_minors",
+   "raised_by": "stam",
+   "refs": [
+    "Yevamot 119a:7"
+   ],
+   "quote_he": "והרי קטן וקטנה, דרובא דליתא קמן היא, ואזלי רבנן בתר רובא",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "teyuvta",
+    "refs": [
+     "Yevamot 119a:8"
+    ],
+    "quote_he": "אלא, מחוורתא מתניתין רבי מאיר היא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The suggestion falls; the Mishna is assigned to R. Meir instead."
+   }
+  },
+  {
+   "id": "l_meir_cowife_from_minors",
+   "type": "follows_from",
+   "from": "p_meir_cowife",
+   "to": "p_meir_minors",
+   "basis": "derivation",
+   "refs": [
+    "Yevamot 119a:5"
+   ],
+   "quote_he": "לימא רבי מאיר היא דחייש למיעוטא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

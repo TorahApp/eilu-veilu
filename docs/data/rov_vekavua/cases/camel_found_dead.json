@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "camel_found_dead",
+  "title": "Camel found killed",
+  "summary": "A baraita: an ox found killed beside an ox known to gore: one does not say this one gored it. R. Acha: a camel in heat among camels, and a camel found killed beside it, it is known this one killed it. The Gemara first takes majority and presumption as alike and pairs Rav with R. Acha and Shmuel with the first Tanna, then undoes both pairings: Rav says even the first Tanna rejects only a presumption, not a majority; Shmuel says even R. Acha follows only a presumption about the animal itself, not a majority.",
+  "refs": [
+   "Bava Batra 93a:6",
+   "Bava Batra 93a:7",
+   "Bava Batra 93a:8",
+   "Bava Batra 93a:9"
+  ],
+  "features": {
+   "domain": "mamona"
+  },
+  "features_note": "Damages money, in the series of tests of Rav and Shmuel's dispute over money (Bava Batra 92b:3-93a:9)."
+ },
+ "positions": [
+  {
+   "id": "p_tk_camel_ha",
+   "authority": "tanna_kamma_bb_93a",
+   "case": "camel_found_dead",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 93a:7"
+   ],
+   "quote_he": "סברוה דרובא וחזקה כי הדדי נינהו"
+  },
+  {
+   "id": "p_acha_camel_ha",
+   "authority": "r_acha_bb_93a",
+   "case": "camel_found_dead",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 93a:7"
+   ],
+   "quote_he": "לימא רב דאמר כרבי אחא, ושמואל דאמר כתנא קמא"
+  },
+  {
+   "id": "p_tk_camel_rav",
+   "authority": "tanna_kamma_bb_93a",
+   "case": "camel_found_dead",
+   "stance": "yesh",
+   "according_to": "rav",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 93a:8"
+   ],
+   "quote_he": "עד כאן לא קאמר תנא קמא התם – אלא דלא אזלינן בתר חזקה, אבל בתר רובא – אזלינן",
+   "note": "The Gemara speaks for Rav ('אמר לך רב')."
+  },
+  {
+   "id": "p_acha_camel_shmuel",
+   "authority": "r_acha_bb_93a",
+   "case": "camel_found_dead",
+   "stance": "ein",
+   "according_to": "shmuel",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 93a:9"
+   ],
+   "quote_he": "עד כאן לא קאמר רבי אחא התם – אלא דאזלינן בתר חזקה, דהוא גופיה מוחזק; אבל בתר רובא – לא אזלינן",
+   "note": "The Gemara speaks for Shmuel ('ושמואל אמר לך')."
+  },
+  {
+   "id": "p_rambam_camel",
+   "authority": "rambam",
+   "case": "camel_found_dead",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Damages to Property 8:14"
+   ],
+   "quote_he": "ואפלו גמל האוחר בין הגמלים ונמצא [גמל] הרוג בצדו אין אומרים בידוע שזה הרגו",
+   "note": "Our reading: he rules like the first Tanna against R. Acha's presumption; the ruling says nothing about a majority."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tk_acha_camel",
+   "type": "opposes",
+   "from": "p_tk_camel_ha",
+   "to": "p_acha_camel_ha",
+   "status": "hava_amina",
+   "refs": [
+    "Bava Batra 93a:6"
+   ],
+   "quote_he": "רבי אחא אומר: גמל האוחר בין הגמלים, ונמצא גמל הרוג בצדו – בידוע שזה הרגו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_tk_camel_rav_alt",
+   "type": "alternative_reading",
+   "from": "p_tk_camel_rav",
+   "to": "p_tk_camel_ha",
+   "refs": [
+    "Bava Batra 93a:8"
+   ],
+   "quote_he": "אמר לך רב: אנא דאמרי אפילו לתנא קמא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_acha_camel_shmuel_alt",
+   "type": "alternative_reading",
+   "from": "p_acha_camel_shmuel",
+   "to": "p_acha_camel_ha",
+   "refs": [
+    "Bava Batra 93a:9"
+   ],
+   "quote_he": "ושמואל אמר לך: אנא דאמרי אפילו לרבי אחא",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

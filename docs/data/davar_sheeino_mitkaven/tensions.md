@@ -195,14 +195,15 @@ Rows are compared across principles only where an external proposition here reco
 
 - R. Yehuda (bar Ilai) has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (ein, yesh), `davar_sheeino_mitkaven` (ein, split, yesh).
 - R. Shimon has positions in `bereira` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, yesh), `gorem_lemamon` (not_this_principle, split, yesh), `ein_adam_motzi_devarav_levatala` (not_this_principle), `davar_sheeino_mitkaven` (ein, not_this_principle, split, yesh).
-- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh).
-- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (ein, not_this_principle), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (ein, yesh).
-- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle), `ein_adam_motzi_devarav_levatala` (not_this_principle), `davar_sheeino_mitkaven` (safek, yesh).
-- Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, split, yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh).
-- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh), `gorem_lemamon` (yesh), `davar_sheeino_mitkaven` (yesh).
+- R. Yochanan has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, not_this_principle), `kinyan_peirot` (yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh), `rov_vekavua` (split).
+- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (ein, not_this_principle), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (ein, yesh), `rov_vekavua` (ein, not_this_principle, split, yesh).
+- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle), `ein_adam_motzi_devarav_levatala` (not_this_principle), `davar_sheeino_mitkaven` (safek, yesh), `rov_vekavua` (ein, split, yesh).
+- Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, split, yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh), `rov_vekavua` (ein, not_this_principle, yesh).
+- Shmuel has positions in `bereira` (ein, yesh), `davar_shelo_ba` (ein, split, yesh), `kinyan_peirot` (not_this_principle, yesh), `gorem_lemamon` (yesh), `davar_sheeino_mitkaven` (yesh), `rov_vekavua` (ein, yesh).
 - Rava has positions in `bereira` (safek), `kinyan_peirot` (ein), `gorem_lemamon` (not_this_principle, yesh), `davar_sheeino_mitkaven` (ein).
-- Rema (R. Moshe Isserles) has positions in `davar_shelo_ba` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (yesh).
+- Rema (R. Moshe Isserles) has positions in `davar_shelo_ba` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (yesh), `rov_vekavua` (split).
 - R. Elazar b. R. Shimon has positions in `davar_shelo_ba` (not_this_principle, yesh), `gorem_lemamon` (not_this_principle, yesh), `davar_sheeino_mitkaven` (yesh).
 - Rabba has positions in `gorem_lemamon` (ein), `davar_sheeino_mitkaven` (yesh).
+- Tosafot has positions in `davar_sheeino_mitkaven` (ein), `rov_vekavua` (not_this_principle).
 - depends_on `x_shimon_mshtzl` (R. Shimon on `melacha_sheeina_tzricha_legufa`): not mapped yet, so not checked.
 - depends_on `x_shmuel_mshtzl` (Shmuel on `melacha_sheeina_tzricha_legufa`): not mapped yet, so not checked.
