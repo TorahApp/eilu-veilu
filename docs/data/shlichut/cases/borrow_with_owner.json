@@ -1,0 +1,167 @@
+{
+ "case": {
+  "id": "borrow_with_owner",
+  "title": "Lending with an agent",
+  "summary": "A borrower is exempt if the owner was working with him. If the owner sent his agent to work with the borrowed cow, is that 'its owner with it'? Rav Acha son of Rav Avya tells Rav Ashi that it depends on R. Yonatan and R. Yoshiya's dispute about vows.",
+  "refs": [
+   "Bava Metzia 96a:16",
+   "Bava Metzia 96a:17",
+   "Bava Metzia 96a:20",
+   "Bava Metzia 96a:21"
+  ],
+  "features": {
+   "question": "chalot",
+   "matter": "maaseh"
+  },
+  "features_note": "Whether the agent's work counts as the owner's presence ('״בעליו״ ממש בעינן וליכא, או דלמא שלוחו של אדם כמותו, ואיכא', Bava Metzia 96a:16). No transgression is involved. 'verse' is left blank, since whether 'בעליו' means the owner himself is the question. He is sent to do work, 'צא והשאל לי עם פרתי' (96a:16)."
+ },
+ "positions": [
+  {
+   "id": "p_yonatan_borrow",
+   "authority": "r_yonatan",
+   "case": "borrow_with_owner",
+   "stance": "yesh",
+   "according_to": "rav_acha_b_rav_avya",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 96a:17",
+    "Bava Metzia 96a:20"
+   ],
+   "quote_he": "שליח – פלוגתא דרבי יונתן ורבי יאשיה"
+  },
+  {
+   "id": "p_yoshiya_borrow",
+   "authority": "r_yoshiya",
+   "case": "borrow_with_owner",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "limits"
+     ]
+    },
+    "text": "where the wording of the verse points to the man himself"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rav_acha_b_rav_avya",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 96a:17",
+    "Bava Metzia 96a:20",
+    "Tosafot on Bava Metzia 96a:20:1"
+   ],
+   "quote_he": "שליח – פלוגתא דרבי יונתן ורבי יאשיה",
+   "note": "Tosafot ask how the case is compared, since R. Yoshiya agrees elsewhere; they answer that 'בעליו' too is written twice, or that the words 'owner' and 'husband' mean the man himself. The Gemara goes on to call his side here 'שלוחו של אדם אינו כמותו' (96a:21), and asks whether he would agree about the owner's slave."
+  },
+  {
+   "id": "p_rambam_borrow",
+   "authority": "rambam",
+   "case": "borrow_with_owner",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "limits"
+     ]
+    },
+    "text": "by the verse 'בעליו', the owner himself"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Borrowing and Deposit 2:5"
+   ],
+   "quote_he": "אינה שאלה בבעלים שנאמר (שמות כב יד) \"אם בעליו עמו לא ישלם\" הבעלים עצמן לא שליח",
+   "note": "If he sent his Canaanite slave, it does count, 'שיד העבד כיד רבו'."
+  },
+  {
+   "id": "p_sa_borrow",
+   "authority": "shulchan_arukh",
+   "case": "borrow_with_owner",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "limits"
+     ]
+    },
+    "text": "by the verse 'בעליו', the owner himself"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 346:6"
+   ],
+   "quote_he": "אם בעליו עמו הבעלי' עצמם ולא שליח"
+  },
+  {
+   "id": "p_rema_borrow",
+   "authority": "rema",
+   "case": "borrow_with_owner",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 346:6",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 346:9"
+   ],
+   "quote_he": "ויש חולקין ואומרים דשלוחו של אדם כמותו",
+   "note": "A gloss that reports 'some disagree' and does not rule; its source is the Tur in the Ramah's name. The Sma (346:9) asks why the Rema brought it and did not rule like the Rif and the Rambam.",
+   "certainty": "possible"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_borrow_dispute",
+   "type": "opposes",
+   "from": "p_yonatan_borrow",
+   "to": "p_yoshiya_borrow",
+   "refs": [
+    "Bava Metzia 96a:17"
+   ],
+   "quote_he": "שליח – פלוגתא דרבי יונתן ורבי יאשיה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_borrow_same_as_vows",
+   "type": "same_dispute_as",
+   "from": "borrow_with_owner",
+   "to": "vows_guardian",
+   "refs": [
+    "Bava Metzia 96a:20"
+   ],
+   "quote_he": "שליח – פלוגתא דרבי יונתן ורבי יאשיה. דתניא: האומר לאפוטרופוס",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rema_borrow",
+   "type": "opposes",
+   "from": "p_rema_borrow",
+   "to": "p_sa_borrow",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 346:6"
+   ],
+   "quote_he": "ויש חולקין ואומרים דשלוחו של אדם כמותו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_borrow",
+   "type": "rules_like",
+   "from": "p_sa_borrow",
+   "to": "p_yoshiya_borrow",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 346:12"
+   ],
+   "quote_he": "שפסקו כרבי יאשיה",
+   "evidence": "commentator"
+  }
+ ]
+}

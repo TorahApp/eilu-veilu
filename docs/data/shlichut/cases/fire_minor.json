@@ -1,0 +1,117 @@
+{
+ "case": {
+  "id": "fire_minor",
+  "title": "Fire sent by a minor",
+  "summary": "One who sends a fire by the hand of a deaf-mute, a shoteh or a minor is exempt by human law and liable by the law of Heaven. Tosafot ask why, if a sender is liable wherever his agent is not himself liable, and answer that these are not capable of agency.",
+  "refs": [
+   "Kiddushin 42b:6",
+   "Bava Kamma 59b:11",
+   "Bava Kamma 59b:14"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "agent": "no_daat",
+   "matter": "maaseh"
+  },
+  "features_note": "The sender's liability by human law (Bava Kamma 59b:11). A deaf-mute, a shoteh or a minor: 'לאו בני שליחות נינהו' (Tosafot on Bava Metzia 10b:13:1). The deed is setting the fire ('השולח את הבערה', 59b:11)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_fire_minor",
+   "authority": "mishna_bk_59b",
+   "case": "fire_minor",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "no_daat"
+     ]
+    },
+    "text": "an agent without understanding"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Kamma 59b:11",
+    "Tosafot on Bava Metzia 10b:13:1"
+   ],
+   "quote_he": "דהתם משום דלאו בני שליחות נינהו",
+   "note": "Reish Lakish in Chizkiyah's name limits the exemption to a coal they fanned; for a flame the sender is liable because his own act caused it ('מעשיו קא גרמו לו', 59b:14). R. Yochanan exempts even then (59b:15)."
+  },
+  {
+   "id": "p_rambam_fire_minor",
+   "authority": "rambam",
+   "case": "fire_minor",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "no_daat"
+     ]
+    },
+    "text": "an agent without understanding ('אינן נעשין שלוחין', Agents and Partners 2:2)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Damages to Property 14:5",
+    "Mishneh Torah, Agents and Partners 2:2"
+   ],
+   "quote_he": "השולח את הבערה ביד חרש שוטה וקטן פטור מדיני אדם וחיב בדיני שמים",
+   "note": "By human law, for a coal; for a flame the sender is liable, 'שהרי מעשיו גרמו'."
+  },
+  {
+   "id": "p_sa_fire_minor",
+   "authority": "shulchan_arukh",
+   "case": "fire_minor",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "no_daat"
+     ]
+    },
+    "text": "an agent without understanding ('אינם נעשים שלוחים', 188:2)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 418:7",
+    "Shulchan Arukh, Choshen Mishpat 188:2"
+   ],
+   "quote_he": "השולח את הבעירה ביד חרש שוטה וקטן פטור מדיני אדם וחייב בדיני שמים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_fire_minor",
+   "type": "rules_like",
+   "from": "p_rambam_fire_minor",
+   "to": "p_mishna_fire_minor",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 14:5:1"
+   ],
+   "quote_he": "השולח את הבעירה ביד חרש וכו'. משנה פ' הכונס",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_fire_minor",
+   "type": "rules_like",
+   "from": "p_sa_fire_minor",
+   "to": "p_mishna_fire_minor",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 418:20"
+   ],
+   "quote_he": "משנה שם בפרק ו'",
+   "evidence": "commentator"
+  }
+ ]
+}

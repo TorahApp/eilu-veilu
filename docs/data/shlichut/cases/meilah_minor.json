@@ -1,0 +1,116 @@
+{
+ "case": {
+  "id": "meilah_minor",
+  "title": "Me'ilah by a minor",
+  "summary": "The owner sent consecrated money with a deaf-mute, a shoteh or a minor, who did as told: the owner is liable for me'ilah. The Gemara asks: they are not capable of agency! R. Elazar compares them to the vat in which olives sweat; R. Yochanan to an eruv sent on a monkey or an elephant: the mission was done, though by no agent.",
+  "refs": [
+   "Meilah 21a:3",
+   "Meilah 21a:7",
+   "Meilah 21a:8",
+   "Meilah 21a:9",
+   "Meilah 21a:10"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "includes",
+   "agent": "no_daat",
+   "mission": "done"
+  },
+  "features_note": "The owner's liability for me'ilah (Meilah 21a:3), under the same verse as an ordinary agent's. 'והא לאו בני שליחותא נינהו' (21a:7). 'אם עשו שליחותו' (21a:3)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_minor_first",
+   "authority": "mishna_meilah",
+   "case": "meilah_minor",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Meilah 21a:3",
+    "Meilah 21a:7"
+   ],
+   "quote_he": "שלח ביד חרש שוטה וקטן, אם עשו שליחותו – בעל הבית מעל",
+   "note": "Taken as agency, the ruling is impossible, and the Gemara challenges it: 'והא לאו בני שליחותא נינהו'."
+  },
+  {
+   "id": "p_mishna_minor_elazar",
+   "authority": "mishna_meilah",
+   "case": "meilah_minor",
+   "stance": "not_this_principle",
+   "according_to": "r_elazar",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Meilah 21a:8",
+    "Meilah 21a:9"
+   ],
+   "quote_he": "עשאום כמעטן של זיתים",
+   "note": "Rashi (21a:9:1): the sweat of the vat counts because the owner is pleased with it; so too here, though they have no understanding, the owner is pleased that his errand was done through them."
+  },
+  {
+   "id": "p_mishna_minor_yochanan",
+   "authority": "mishna_meilah",
+   "case": "meilah_minor",
+   "stance": "not_this_principle",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Meilah 21a:10"
+   ],
+   "quote_he": "אלמא קא עבדא שליחותיה",
+   "note": "As an eruv carried by a monkey is an eruv, so here the mission was carried out (Rashi 21a:10:1: even without a being of understanding)."
+  },
+  {
+   "id": "p_rambam_minor",
+   "authority": "rambam",
+   "case": "meilah_minor",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Trespass 7:1"
+   ],
+   "quote_he": "ואפלו היה השליח חרש או שוטה או קטן שאין להן שליחות אם עשה כמאמרו בעל הבית מעל",
+   "note": "The owner is liable, though the Rambam says in the same line that they have no agency."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_minor_elazar_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_minor_elazar",
+   "to": "p_mishna_minor_first",
+   "refs": [
+    "Meilah 21a:8"
+   ],
+   "quote_he": "אמר רבי אלעזר: עשאום כמעטן של זיתים",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_minor_yochanan_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_minor_yochanan",
+   "to": "p_mishna_minor_first",
+   "refs": [
+    "Meilah 21a:10"
+   ],
+   "quote_he": "הכי נמי, איתעביד שליחותיה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_minor_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_minor_yochanan",
+   "to": "p_mishna_minor_elazar",
+   "refs": [
+    "Meilah 21a:10"
+   ],
+   "quote_he": "רבי יוחנן אמר: כאותה ששנינו",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

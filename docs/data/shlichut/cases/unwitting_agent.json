@@ -1,0 +1,104 @@
+{
+ "case": {
+  "id": "unwitting_agent",
+  "title": "Agent unaware of the theft",
+  "summary": "A thief gave a stolen animal to a kohen, a creditor or a keeper, who pulled it out of the owner's domain. On one explanation it is the thief who then becomes liable, through the other's act. Tosafot ask: is there an agent for a transgression? They answer that one who does not know the animal is stolen is like a courtyard that receives against its will. Others read the liability as the keeper's own, and the Shach rules that the sender is exempt even if the agent did not know.",
+  "refs": [
+   "Bava Kamma 79a:7",
+   "Bava Kamma 79a:9",
+   "Bava Kamma 79a:13"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "general"
+  },
+  "features_note": "Liability for the theft (Bava Kamma 79a:7). 'הוה ליה כחצר דבעל כרחו מותיב ביה' (Tosafot on Bava Metzia 10b:14:1). The Mishna does not say whether they knew. 'choice' is left blank: for Tosafot one who does not know has no choice, and the Shach denies it ('וה\"נ ביד השליח לעשות או לא', Choshen Mishpat 348:6:2). 'verse' is 'general' wherever, as here, the text argues from the rule 'אין שליח לדבר עבירה' and no verse of the case speaks of an agent."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_unwitting_tosafot",
+   "authority": "mishna_bk_79a",
+   "case": "unwitting_agent",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "choice": [
+      "no_choice"
+     ]
+    },
+    "text": "the agent does not know, so he is like one with no choice"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Kamma 79a:7",
+    "Tosafot on Bava Metzia 10b:14:1",
+    "Tosafot on Bava Kamma 79a:7:2"
+   ],
+   "quote_he": "כיון שאין השומר יודע שהוא גנוב הוה ליה כחצר דבעל כרחו מותיב ביה",
+   "note": "Following the second of Rashi's explanations, which both Rashi ('ולשון אחרינא עיקר האי', 79a:7:3) and Tosafot (79a:7:2) prefer: 'חייב' means the thief. There Tosafot add that 'whose words does one obey' does not apply to one who does not know."
+  },
+  {
+   "id": "p_rambam_unwitting",
+   "authority": "rambam",
+   "case": "unwitting_agent",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 2:16"
+   ],
+   "quote_he": "חיב השומר או בעל החוב שנתן לו מפני שעדין לא הוציאו הגנב מרשות בעליו",
+   "note": "The Rambam makes the keeper or creditor himself liable. The Maggid Mishneh (2:16:3): surely where they knew it was stolen; he adds that others read the Mishna of the thief."
+  },
+  {
+   "id": "p_shach_unwitting",
+   "authority": "siftei_kohen",
+   "case": "unwitting_agent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "verse": [
+      "general"
+     ],
+     "choice": [
+      "can_refuse"
+     ]
+    },
+    "text": "liability under the general rule, where the agent can refuse, even if he does not know"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 292:4:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 348:6:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 348:6:2",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 348:20"
+   ],
+   "quote_he": "דאפי' לא ידע השליח אין שלד\"ע",
+   "note": "In 348:6:2 he rules like the Nimukei Yosef ('הלכך עיקר כהנ\"י'): one who does not know could still have refused, and the Mishna in Bava Kamma does not make the sender liable for the agent's pulling. He found the Ritva writing the same. The Sma (348:20) reports the other side from the Mordechai in the Maharam's name: if a man said 'take me my ox' and it was not his, he is liable, since the agent did not know. The Shach (348:6:2) says the Maharshal rules so."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shach_unwitting",
+   "type": "opposes",
+   "from": "p_shach_unwitting",
+   "to": "p_mishna_unwitting_tosafot",
+   "note": "He quotes Tosafot's comparison to a courtyard and rejects it ('אינו נראה').",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 348:6:2"
+   ],
+   "quote_he": "דכיון דלא ידע הוי כמו חצר",
+   "evidence": "explicit"
+  }
+ ]
+}

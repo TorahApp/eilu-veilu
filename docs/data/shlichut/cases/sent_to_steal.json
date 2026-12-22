@@ -1,0 +1,120 @@
+{
+ "case": {
+  "id": "sent_to_steal",
+  "title": "Sending someone to steal",
+  "summary": "One who tells his agent to go and steal for him is exempt (Rava). The Gemara asks Ravina: then one who sends a woman or a slave to steal should be liable, since they do not pay! It answers that they are liable, and only have nothing to pay with now.",
+  "refs": [
+   "Bava Metzia 8a:7",
+   "Bava Metzia 10b:12",
+   "Bava Metzia 10b:13"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "general",
+   "agent": "bound",
+   "matter": "maaseh"
+  },
+  "features_note": "The sender's liability for the theft (Bava Metzia 8a:7). The general rule 'קיימא לן אין שליח לדבר עבירה' (10b:10; Rashi 8a:7:2). 'verse' is 'general' wherever, as here, the text argues from the rule 'אין שליח לדבר עבירה' and no verse of the case speaks of an agent. 'אשה ועבד – בני חיובא נינהו' (10b:13). He is sent to do a deed, 'צא וגנוב לי' (8a:7)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_steal",
+   "authority": "rava",
+   "case": "sent_to_steal",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 8a:7",
+    "Rashi on Bava Metzia 8a:7:2"
+   ],
+   "quote_he": "״צא וגנוב לי״, וגנב – פטור",
+   "note": "Rava's proof that one who lifts for himself and his friend acquires for both: partners who stole are liable though a sender is not. Rashi (8a:7:2): exempt from the double payment ('פטור מלשלם כפל'), because there is no agent for a transgression."
+  },
+  {
+   "id": "p_ravina_steal",
+   "authority": "ravina",
+   "case": "sent_to_steal",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "agent": [
+      "bound"
+     ],
+     "choice": [
+      "can_refuse",
+      "no_choice"
+     ]
+    },
+    "text": "liability, where the agent is himself liable"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 10b:12",
+    "Bava Metzia 10b:13"
+   ],
+   "quote_he": "אמרת אשה ועבד – בני חיובא נינהו, והשתא מיהא לית להו לשלומי"
+  },
+  {
+   "id": "p_rema_steal",
+   "authority": "rema",
+   "case": "sent_to_steal",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "verse": [
+      "general"
+     ],
+     "agent": [
+      "bound"
+     ]
+    },
+    "text": "liability under the general rule, where the agent is himself liable ('ודוקא שהשליח בר חיובא', 182:1)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 348:8",
+    "Shulchan Arukh, Choshen Mishpat 182:1"
+   ],
+   "quote_he": "שלחו לגנוב אין המשלח חייב",
+   "note": "A gloss on 348:8: 'דאין שליח לדבר עבירה'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ravina_steal_kashya",
+   "type": "contradicts",
+   "from": "p_ravina_steal",
+   "to": "p_ravina_divorcee",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Metzia 10b:13"
+    ],
+    "quote_he": "אמרת אשה ועבד – בני חיובא נינהו",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "A woman and a slave are liable and only cannot pay now; a divorced woman or freed slave must pay. So they are not like an agent outside the prohibition."
+   },
+   "note": "The Gemara asks this of Ravina's rule that a sender is liable where the agent is not. The rule is stated about the courtyard (10b:11) and applied to the kohen (10b:16), whose row stands for it here.",
+   "refs": [
+    "Bava Metzia 10b:12"
+   ],
+   "quote_he": "דלאו בני חיובא נינהו, הכי נמי דמיחייב שולחן",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

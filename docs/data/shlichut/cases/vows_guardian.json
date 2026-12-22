@@ -1,0 +1,129 @@
+{
+ "case": {
+  "id": "vows_guardian",
+  "title": "Annulling vows by agent",
+  "summary": "A man leaving on a journey tells his steward to annul any vows his wife makes until he returns. R. Yoshiya: they are not annulled, for it says 'her husband shall uphold it and her husband shall annul it'. R. Yonatan: everywhere we find that a person's agent is like himself.",
+  "refs": [
+   "Nedarim 72b:8",
+   "Nedarim 72b:9",
+   "Nedarim 72b:10",
+   "Nazir 12b:3",
+   "Bava Metzia 96a:20"
+  ],
+  "features": {
+   "question": "chalot"
+  },
+  "features_note": "Whether the annulment takes effect (Bava Metzia 96a:20). 'verse' is left blank: whether 'אישה' limits it to the husband is what the two dispute."
+ },
+ "positions": [
+  {
+   "id": "p_yoshiya_vows",
+   "authority": "r_yoshiya",
+   "case": "vows_guardian",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "limits"
+     ]
+    },
+    "text": "only because of the verse ('משום דגזירת הכתוב הוא')"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 72b:8",
+    "Nedarim 72b:10",
+    "Bava Metzia 96a:20"
+   ],
+   "quote_he": "תלמוד לומר: ״אישה יקימנו ואישה יפרנו״",
+   "note": "The Gemara: he too holds everywhere that an agent is like the sender, and says otherwise here only because of the verse (Nedarim 72b:10)."
+  },
+  {
+   "id": "p_yonatan_vows",
+   "authority": "r_yonatan",
+   "case": "vows_guardian",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 96a:20",
+    "Nedarim 72b:9",
+    "Nazir 12b:3"
+   ],
+   "quote_he": "מצינו בכל מקום ששלוחו של אדם כמותו"
+  },
+  {
+   "id": "p_rambam_vows",
+   "authority": "rambam",
+   "case": "vows_guardian",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "limits"
+     ]
+    },
+    "text": "by the verse 'אישה יקימנו ואישה יפרנו'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Vows 13:9"
+   ],
+   "quote_he": "עשה שליח להפר לה או לקים לה אינו כלום"
+  },
+  {
+   "id": "p_sa_vows",
+   "authority": "shulchan_arukh",
+   "case": "vows_guardian",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "limits"
+     ]
+    },
+    "text": "because of the verse on vows, as the Rambam says"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 234:30"
+   ],
+   "quote_he": "אין יכולים לעשות שליח לא להקמה ולא להפרה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_vows_dispute",
+   "type": "opposes",
+   "from": "p_yonatan_vows",
+   "to": "p_yoshiya_vows",
+   "refs": [
+    "Nazir 12b:3"
+   ],
+   "quote_he": "דברי רבי יאשיה. ורבי יונתן אומר: מצינו בכל מקום ששלוחו של אדם כמותו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_vows",
+   "type": "rules_like",
+   "from": "p_rambam_vows",
+   "to": "p_yoshiya_vows",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Vows 13:9:3"
+   ],
+   "quote_he": "פלוגתא דר' יאשיה ורבי יונתן",
+   "evidence": "commentator"
+  }
+ ]
+}

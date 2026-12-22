@@ -1,0 +1,81 @@
+{
+ "case": {
+  "id": "meilah_deviated",
+  "title": "Agent departs from orders",
+  "summary": "The same agent did not do as he was told: told to give the guests meat, he gave them liver. The agent is liable for me'ilah and the owner is not.",
+  "refs": [
+   "Meilah 20a:12",
+   "Meilah 20a:13",
+   "Kiddushin 42b:8"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "includes",
+   "agent": "bound",
+   "mission": "deviated",
+   "matter": "maaseh"
+  },
+  "features_note": "Who is liable for me'ilah; the verse and the agent's own liability as in the case where he did as told. 'לא עשה שליחותו – השליח מעל' (Meilah 20a:12). He is told to hand out the food: 'תן להם בשר' (Meilah 20a:12)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_meilah_dev",
+   "authority": "mishna_meilah",
+   "case": "meilah_deviated",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "mission": [
+      "deviated"
+     ]
+    },
+    "text": "the agent did not do his mission"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meilah 20a:12",
+    "Meilah 20a:13"
+   ],
+   "quote_he": "לא עשה שליחותו – השליח מעל"
+  },
+  {
+   "id": "p_rambam_meilah_dev",
+   "authority": "rambam",
+   "case": "meilah_deviated",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "mission": [
+      "deviated"
+     ]
+    },
+    "text": "the agent did not do his mission"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Trespass 7:1"
+   ],
+   "quote_he": "ואם לא עשה שליחותו אלא עשה השליח מדעת עצמו השליח הוא שמעל"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_meilah_dev",
+   "type": "rules_like",
+   "from": "p_rambam_meilah_dev",
+   "to": "p_mishna_meilah_dev",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Trespass 7:1:1"
+   ],
+   "quote_he": "ואם לא עשו שליחותו בעה\"ב פטור. משנה בפ\"ב דמעילה",
+   "evidence": "commentator"
+  }
+ ]
+}

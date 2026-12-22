@@ -1,0 +1,90 @@
+{
+ "case": {
+  "id": "courtyard_theft",
+  "title": "Theft by a courtyard",
+  "summary": "A stolen item found in a man's courtyard makes him liable for theft (from 'המצא תמצא'). The Gemara asks: if a courtyard acquires as an agent, this is an agent for a transgression! Ravina: that rule holds only where the agent is himself liable, and a courtyard is not. Rav Sama: only where the agent can choose, and a courtyard receives against its will. (Rav Ashi, 12a:1, takes a courtyard as a hand that is no worse than an agent.)",
+  "refs": [
+   "Bava Metzia 10b:8",
+   "Bava Metzia 10b:9",
+   "Bava Metzia 10b:10",
+   "Bava Metzia 10b:11",
+   "Bava Metzia 10b:14",
+   "Bava Metzia 12a:1"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "agent": "not_bound",
+   "choice": "no_choice"
+  },
+  "features_note": "The owner's liability for theft (Bava Metzia 10b:9-10). 'בחצר דלאו בר חיובא הוא' (10b:11). 'חצר דבעל כרחיה מותיב בה' (10b:14). 'verse' is left blank: 'המצא תמצא' adds a courtyard, and whether it adds it as an agent is the question here."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_courtyard_ravina",
+   "authority": "baraita_bm_10b_courtyard",
+   "case": "courtyard_theft",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "agent": [
+      "not_bound"
+     ],
+     "choice": [
+      "can_refuse",
+      "no_choice"
+     ]
+    },
+    "text": "the agent is not himself liable, whether or not he can refuse"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "ravina",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 10b:9",
+    "Bava Metzia 10b:11"
+   ],
+   "quote_he": "בחצר דלאו בר חיובא הוא – מיחייב שולחו"
+  },
+  {
+   "id": "p_baraita_courtyard_sama",
+   "authority": "baraita_bm_10b_courtyard",
+   "case": "courtyard_theft",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "agent": [
+      "bound",
+      "not_bound"
+     ],
+     "choice": [
+      "no_choice"
+     ]
+    },
+    "text": "the agent has no choice, whether or not he is himself liable"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_sama",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 10b:9",
+    "Bava Metzia 10b:14"
+   ],
+   "quote_he": "אבל חצר דבעל כרחיה מותיב בה, מיחייב שולחו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_courtyard_alt",
+   "type": "alternative_reading",
+   "from": "p_baraita_courtyard_sama",
+   "to": "p_baraita_courtyard_ravina",
+   "refs": [
+    "Bava Metzia 10b:14"
+   ],
+   "quote_he": "רב סמא אמר: היכא אמרינן אין שליח לדבר עבירה",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "case": {
+  "id": "sent_to_kill",
+  "title": "Sending someone to kill",
+  "summary": "One who tells his agent to go and kill: the first Tanna makes the agent liable and exempts the sender. Shammai the Elder, in the name of the prophet Haggai, makes the sender liable, from Nathan's words to David, 'אתו הרגת בחרב בני עמון'. The Gemara gives three accounts of Shammai: two verses that teach the same do extend to all cases; he means only the law of Heaven; or here Scripture revealed it.",
+  "refs": [
+   "Kiddushin 43a:8",
+   "Kiddushin 43a:9",
+   "Kiddushin 43a:10",
+   "Kiddushin 43a:11",
+   "Kiddushin 43a:12"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "agent": "bound",
+   "matter": "maaseh"
+  },
+  "features_note": "The sender's liability for the killing; the agent is liable ('הוא – חייב', Kiddushin 43a:8). Whether a verse makes the sender liable here is what Shammai and the first Tanna dispute (43a:11-12), so 'verse' is left blank. He is sent to do a deed, 'צא הרוג את הנפש' (43a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_tk_kill",
+   "authority": "tk_kiddushin_43a",
+   "case": "sent_to_kill",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 43a:8"
+   ],
+   "quote_he": "הוא – חייב, ושולחיו – פטור",
+   "note": "He reads Nathan's words the other way: as David is not punished for the sword of Ammon, so not for Uriah (43a:12)."
+  },
+  {
+   "id": "p_shammai_kill",
+   "authority": "shammai",
+   "case": "sent_to_kill",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 43a:8"
+   ],
+   "quote_he": "שולחיו חייב, שנאמר: ״אתו הרגת בחרב בני עמון״"
+  },
+  {
+   "id": "p_shammai_kill_two_verses",
+   "authority": "shammai",
+   "case": "sent_to_kill",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 43a:9"
+   ],
+   "quote_he": "קסבר: שני כתובים הבאים כאחד מלמדין",
+   "note": "Me'ilah and slaughter by a thief would then teach that there is an agent for a transgression everywhere (Rashi 43a:9:1)."
+  },
+  {
+   "id": "p_shammai_kill_heaven",
+   "authority": "shammai",
+   "case": "sent_to_kill",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 43a:9",
+    "Kiddushin 43a:10"
+   ],
+   "quote_he": "ומאי חייב – חייב בדיני שמים",
+   "note": "On this account he agrees there is no agent for a transgression. The first Tanna too holds the sender answerable to Heaven, but for a lesser judgment ('דינא רבה ודינא זוטא איכא בינייהו', 43a:10)."
+  },
+  {
+   "id": "p_shammai_kill_uriah",
+   "authority": "shammai",
+   "case": "sent_to_kill",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "includes"
+     ]
+    },
+    "text": "only here, where Scripture revealed it"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 43a:11"
+   ],
+   "quote_he": "שאני התם דגלי רחמנא: ״אתו הרגת בחרב בני עמון״"
+  },
+  {
+   "id": "p_rambam_kill",
+   "authority": "rambam",
+   "case": "sent_to_kill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "limits"
+     ]
+    },
+    "text": "by the verse 'שפך דם האדם באדם', one who kills by himself"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Murderer and the Preservation of Life 2:2",
+    "Mishneh Torah, Murderer and the Preservation of Life 2:3"
+   ],
+   "quote_he": "ואין בהן מיתת בית דין",
+   "note": "One who hires a killer or sends his slaves 'is a shedder of blood' and liable to death at the hand of Heaven, but not executed by a court; 2:3 derives it from verses ('ההורג בעצמו שלא על ידי שליח')."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_kill_dispute",
+   "type": "opposes",
+   "from": "p_shammai_kill",
+   "to": "p_tk_kill",
+   "refs": [
+    "Kiddushin 43a:8"
+   ],
+   "quote_he": "שמאי הזקן אומר משום חגי הנביא: שולחיו חייב",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_kill_alt_heaven",
+   "type": "alternative_reading",
+   "from": "p_shammai_kill_heaven",
+   "to": "p_shammai_kill_two_verses",
+   "refs": [
+    "Kiddushin 43a:9"
+   ],
+   "quote_he": "ואיבעית אימא: לעולם דריש",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_kill_alt_uriah",
+   "type": "alternative_reading",
+   "from": "p_shammai_kill_uriah",
+   "to": "p_shammai_kill_two_verses",
+   "refs": [
+    "Kiddushin 43a:11"
+   ],
+   "quote_he": "ואיבעית אימא: שאני התם",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_kill_alt_heaven_uriah",
+   "type": "alternative_reading",
+   "from": "p_shammai_kill_uriah",
+   "to": "p_shammai_kill_heaven",
+   "refs": [
+    "Kiddushin 43a:11"
+   ],
+   "quote_he": "ואיבעית אימא: שאני התם",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_kill",
+   "type": "rules_like",
+   "from": "p_rambam_kill",
+   "to": "p_tk_kill",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Murderer and the Preservation of Life 2:2:1"
+   ],
+   "quote_he": "שמאי הזקן אומר שולחו חייב פסק כת״ק",
+   "evidence": "commentator"
+  }
+ ]
+}

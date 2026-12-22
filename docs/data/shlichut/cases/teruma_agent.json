@@ -1,0 +1,82 @@
+{
+ "case": {
+  "id": "teruma_agent",
+  "title": "Agent separates teruma",
+  "summary": "One who tells his agent to separate teruma: the agent separates according to the owner's disposition. The Gemara learns agency from 'אתם גם אתם', then concludes that teruma could have been learned from divorce and offerings together, and uses the words for R. Yannai's rule about who may be an agent. (Teruma separated without appointment, Bava Metzia 22a, is mapped under ye'ush.)",
+  "refs": [
+   "Kiddushin 41a:12",
+   "Kiddushin 41b:1",
+   "Kiddushin 41b:2",
+   "Kiddushin 41b:9",
+   "Kiddushin 41b:10",
+   "Kiddushin 41b:14"
+  ],
+  "features": {
+   "question": "chalot",
+   "verse": "includes",
+   "agent": "bound",
+   "mission": "done",
+   "matter": "maaseh"
+  },
+  "features_note": "Whether what the agent separates is teruma ('תרומתו תרומה', Kiddushin 41b:1). '״אתם״, ״גם אתם״ – לרבות את השליח' (41b:1). The agent must be like the sender, a member of the covenant (41b:10). He separates 'כדעת בעל הבית' (41a:12). He is sent to do a deed, 'צא תרום' (41a:12)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_teruma",
+   "authority": "mishna_terumot_4_4",
+   "case": "teruma_agent",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 41a:12",
+    "Kiddushin 41b:1"
+   ],
+   "quote_he": "האומר לשלוחו: ״צא תרום״ – תורם כדעת בעל הבית",
+   "note": "If he does not know the owner's mind he separates one part in fifty; ten more or fewer is still teruma, but if he meant to add even one it is not ('אם נתכון להוסיף אפלו אחת, אין תרומתו תרומה', Mishnah Terumot 4:4). Tosafot (41b:1:1) ask how this fits Bava Metzia 22a, where an agent who took the best produce fails unless the owner shows he consents, and answer that few owners pick out the best, but many give generously."
+  },
+  {
+   "id": "p_rambam_teruma_agent",
+   "authority": "rambam",
+   "case": "teruma_agent",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 4:1",
+    "Mishneh Torah, Heave Offerings 4:7"
+   ],
+   "quote_he": "עושה אדם שליח להפריש לו תרומות ומעשרות",
+   "note": "4:7: if he aimed at the average and came out at one in forty or one in sixty it is teruma; if he meant to add to the average it is not."
+  },
+  {
+   "id": "p_sa_teruma_agent",
+   "authority": "shulchan_arukh",
+   "case": "teruma_agent",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:29"
+   ],
+   "quote_he": "עושה אדם שליח להפריש תרומות ומעשרות"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_teruma_agent",
+   "type": "rules_like",
+   "from": "p_rambam_teruma_agent",
+   "to": "p_mishna_teruma",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 4:7:1"
+   ],
+   "quote_he": "האומר לשלוחו צא ותרום וכו'. משנה פ\"ד דתרומות",
+   "evidence": "commentator"
+  }
+ ]
+}

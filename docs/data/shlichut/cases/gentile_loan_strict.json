@@ -1,0 +1,115 @@
+{
+ "case": {
+  "id": "gentile_loan_strict",
+  "title": "Gentile repays through another",
+  "summary": "The reverse: a gentile who owes an Israelite with interest passes the money to a second Israelite. If he set him before the first Israelite, it is forbidden, as if the gentile were the Israelite's agent. The Gemara: this clause is a stringency.",
+  "refs": [
+   "Bava Metzia 71b:5",
+   "Bava Metzia 71b:6"
+  ],
+  "features": {
+   "question": "chalot",
+   "agent": "gentile"
+  },
+  "features_note": "Whether the gentile hands the money on as the Israelite's agent (Rashi on Bava Metzia 71b:5:1, 'משום דנכרי שליח ישראל')."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_strict",
+   "authority": "baraita_bm_71b",
+   "case": "gentile_loan_strict",
+   "stance": "yesh",
+   "conditions": "as a rabbinic stringency",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Metzia 71b:5",
+    "Bava Metzia 71b:6",
+    "Rashi on Bava Metzia 71b:6:1"
+   ],
+   "quote_he": "דמשמע שנכרי זה חשוב שלוחו של ישראל חומרא דרבנן הוא",
+   "note": "The Gemara says only 'בשלמא סיפא, לחומרא'; Rashi explains it as a rabbinic stringency that treats the gentile as an agent. Tosafot (71b:8:1) take Rashi and Rabbeinu Chananel to keep this explanation even after Rav Papa's answer."
+  },
+  {
+   "id": "p_baraita_strict_tam",
+   "authority": "baraita_bm_71b",
+   "case": "gentile_loan_strict",
+   "stance": "not_this_principle",
+   "according_to": "rabbeinu_tam",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 71b:8:1"
+   ],
+   "quote_he": "אלא מיירי נמי כגון שנטל ונתן ביד",
+   "note": "After Rav Papa's answer this clause too speaks of money that the Israelite took and gave by hand, so nothing is learned about a gentile as an agent."
+  },
+  {
+   "id": "p_rambam_strict",
+   "authority": "rambam",
+   "case": "gentile_loan_strict",
+   "stance": "yesh",
+   "conditions": "as a stringency",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 5:4",
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 5:4:2"
+   ],
+   "quote_he": "שיש שליחות לעכו\"ם לחומרא וכל זמן שנתן מדעת ישראל ה\"ז אסור וזהו דעת רבינו",
+   "note": "The Maggid Mishneh explains the Rambam by agency for a gentile as a stringency. He adds that the Ramban and Rashba dispute the Rambam's calling it fixed interest ('רבית קצוצה'), since by Torah law a gentile has no agency; he leaves their objection standing. Compare the Rambam's rule in Agents and Partners 2:1."
+  },
+  {
+   "id": "p_sa_strict",
+   "authority": "shulchan_arukh",
+   "case": "gentile_loan_strict",
+   "stance": "yesh",
+   "conditions": "as a stringency",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 168:6"
+   ],
+   "quote_he": "הואיל ומדעת ישראל נתן אסור",
+   "note": "He forbids it because the gentile gave with the Israelite's knowledge; that this treats the gentile as an agent is our reading, from the Rema's gloss on 168:5."
+  },
+  {
+   "id": "p_rema_strict",
+   "authority": "rema",
+   "case": "gentile_loan_strict",
+   "stance": "yesh",
+   "conditions": "as a stringency",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 168:5",
+    "Shulchan Arukh, Yoreh De'ah 168:6",
+    "Shulchan Arukh, Yoreh De'ah 168:7",
+    "Shulchan Arukh, Yoreh De'ah 168:9"
+   ],
+   "quote_he": "ויש מקילין משום דאין שליחות לעובד כוכבים וכבר נתבאר דאין להקל רק במקום שנהגו להקל",
+   "note": "On 168:7 (an Israelite who has a gentile borrow for him) he answers the lenient view, whose reason is that a gentile has no agency. On this case itself (168:6) he sides with the prohibition over Rabbeinu Tam's leniency ('אבל העיקר כסברא הראשונה'), and would not stop places that are lenient. He names the strict view 'יש שליחות לעובד כוכבים לחומרא' (168:5; so too 168:9)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_strict_tam",
+   "type": "alternative_reading",
+   "from": "p_baraita_strict_tam",
+   "to": "p_baraita_strict",
+   "refs": [
+    "Tosafot on Bava Metzia 71b:8:1"
+   ],
+   "quote_he": "דהשתא תו לא אמרינן סיפא לחומרא כדהוה אמרינן מעיקרא",
+   "evidence": "commentator"
+  }
+ ]
+}

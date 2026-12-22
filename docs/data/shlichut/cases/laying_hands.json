@@ -1,0 +1,83 @@
+{
+ "case": {
+  "id": "laying_hands",
+  "title": "Laying hands on offerings",
+  "summary": "All may lay hands on an offering except, among others, a slave, an agent and a woman. A baraita reads 'ידו': not his slave's hand, not his agent's, not his wife's. The Gemara explains why the agent needs his own exclusion: he is bound by the commandments, and a person's agent is like himself, so one might have let him.",
+  "refs": [
+   "Menachot 93a:11",
+   "Menachot 93b:4",
+   "Menachot 93b:5"
+  ],
+  "features": {
+   "question": "chalot",
+   "verse": "limits",
+   "agent": "bound",
+   "matter": "maaseh"
+  },
+  "features_note": "Whether the agent's laying of hands counts for the owner (Menachot 93b:5, 'אימא לסמוך'). '״ידו״ – ולא יד שלוחו' (93b:4). 'שליח דבר מצוה הוא' (93b:5). The deed is laying hands ('סומכין', 93a:11)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_hands",
+   "authority": "mishna_menachot_93a",
+   "case": "laying_hands",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Menachot 93a:11"
+   ],
+   "quote_he": "וגוי, והעבד, והשליח, והאשה"
+  },
+  {
+   "id": "p_baraita_hands",
+   "authority": "baraita_menachot_93b",
+   "case": "laying_hands",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Menachot 93b:4"
+   ],
+   "quote_he": "״ידו״ – ולא יד שלוחו"
+  },
+  {
+   "id": "p_rambam_hands",
+   "authority": "rambam",
+   "case": "laying_hands",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "limits"
+     ]
+    },
+    "text": "by the verse 'וסמך ידו'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrificial Procedure 3:8"
+   ],
+   "quote_he": "ואין השליח סומך שאין סמיכה אלא בבעלים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_hands",
+   "type": "rules_like",
+   "from": "p_rambam_hands",
+   "to": "p_mishna_hands",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 3:8:1"
+   ],
+   "quote_he": "בסוף פרק שתי מדות",
+   "evidence": "commentator"
+  }
+ ]
+}

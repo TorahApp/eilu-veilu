@@ -1,0 +1,111 @@
+{
+ "case": {
+  "id": "wrong_place",
+  "title": "Betrothal in another place",
+  "summary": "A man told his agent to betroth a certain woman in a certain place, and he betrothed her elsewhere: she is not betrothed. If he said 'she is in such a place', she is betrothed, since he was only telling him where to look.",
+  "refs": [
+   "Kiddushin 50a:12",
+   "Kiddushin 50a:13"
+  ],
+  "features": {
+   "question": "chalot",
+   "mission": "deviated"
+  },
+  "features_note": "Whether the betrothal takes effect ('אינה מקודשת', Kiddushin 50a:12). The agent changed the place he was told ('והלך וקדשה במקום אחר', 50a:12)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_place",
+   "authority": "mishna_kiddushin_50a",
+   "case": "wrong_place",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "mission": [
+      "deviated"
+     ]
+    },
+    "text": "the agent changed what he was told"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 50a:12"
+   ],
+   "quote_he": "והלך וקדשה במקום אחר – אינה מקודשת"
+  },
+  {
+   "id": "p_rambam_place",
+   "authority": "rambam",
+   "case": "wrong_place",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "mission": [
+      "deviated"
+     ]
+    },
+    "text": "the agent changed what he was told"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Marriage 7:21"
+   ],
+   "quote_he": "אמר לו קדשה לי במקום פלוני והלך וקדשה במקום אחר אינה מקדשת"
+  },
+  {
+   "id": "p_sa_place",
+   "authority": "shulchan_arukh",
+   "case": "wrong_place",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "mission": [
+      "deviated"
+     ]
+    },
+    "text": "the agent changed what he was told"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 35:7",
+    "Shulchan Arukh, Even HaEzer 141:45"
+   ],
+   "quote_he": "וקידשה במקום אחר אינה מקודשת וכן בכל מה ששינה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_place",
+   "type": "rules_like",
+   "from": "p_rambam_place",
+   "to": "p_mishna_place",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Marriage 7:21:1"
+   ],
+   "quote_he": "אמר לו קדשה וכו'. משנה פרק האיש מקדש",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_place",
+   "type": "rules_like",
+   "from": "p_sa_place",
+   "to": "p_mishna_place",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Even HaEzer 35:17"
+   ],
+   "quote_he": "משנה קידושין דף נ' ע",
+   "evidence": "commentator"
+  }
+ ]
+}

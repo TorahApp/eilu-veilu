@@ -1,0 +1,3280 @@
+{
+ "principle": "shlichut",
+ "schema": {
+  "question": [
+   "chalot",
+   "chiyuv"
+  ],
+  "verse": [
+   "includes",
+   "limits",
+   "general"
+  ],
+  "agent": [
+   "bound",
+   "not_bound",
+   "gentile",
+   "no_daat"
+  ],
+  "choice": [
+   "can_refuse",
+   "no_choice"
+  ],
+  "matter": [
+   "maaseh",
+   "mili",
+   "hanaah"
+  ],
+  "mission": [
+   "done",
+   "deviated"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "chalot": "does the agent's act take effect for the sender? (שלוחו של אדם כמותו)",
+    "chiyuv": "is the sender liable for the agent's transgression? (שליח לדבר עבירה)"
+   }
+  },
+  "verse": {
+   "label": "what Scripture says",
+   "values": {
+    "includes": "a verse adds the agent (לרבות את השליח)",
+    "limits": "a verse limits it to the man himself (״ידו״ – ולא יד שלוחו)",
+    "general": "no verse of its own; the general rule (בכל התורה כולה)"
+   }
+  },
+  "agent": {
+   "label": "who the agent is (for a gentile, agent or sender)",
+   "values": {
+    "bound": "within that law himself (ישנו בתורת), or himself liable for that sin (בר חיובא)",
+    "not_bound": "one of two things: outside that law, as a slave is for a get (אינו בתורת), or not himself liable for that sin (לאו בר חיובא)",
+    "gentile": "a gentile is the agent or the sender (אין שליחות לגוי)",
+    "no_daat": "a deaf-mute, shoteh or minor (לאו בני שליחות)"
+   }
+  },
+  "choice": {
+   "label": "can the agent refuse",
+   "values": {
+    "can_refuse": "he can (אי בעי עביד, אי בעי לא עביד)",
+    "no_choice": "he has no choice (בעל כרחיה)"
+   }
+  },
+  "matter": {
+   "label": "what is entrusted",
+   "values": {
+    "maaseh": "an act or a thing handed over (מעשה)",
+    "mili": "words alone (מילי)",
+    "hanaah": "an act the agent enjoys (זה נהנה)"
+   }
+  },
+  "mission": {
+   "label": "what the agent did with it",
+   "values": {
+    "done": "did as he was told (עשה שליחותו)",
+    "deviated": "changed it or spoiled it (לא עשה שליחותו)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/Shlichut.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [
+  "p_rema_borrow"
+ ],
+ "frames": {
+  "baraita_bk_79a/plain": {
+   "authority": "baraita_bk_79a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_slaughter"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_10b_courtyard/rav_sama": {
+   "authority": "baraita_bm_10b_courtyard",
+   "reader": "rav_sama",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "agent",
+    "choice"
+   ],
+   "rows": [
+    "p_baraita_courtyard_sama"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_10b_courtyard/ravina": {
+   "authority": "baraita_bm_10b_courtyard",
+   "reader": "ravina",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "agent",
+    "choice"
+   ],
+   "rows": [
+    "p_baraita_courtyard_ravina"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bm_71b/rashi": {
+   "authority": "baraita_bm_71b",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_strict"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_gittin_72a/plain": {
+   "authority": "baraita_gittin_72a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_tell"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_kiddushin_41a/plain": {
+   "authority": "baraita_kiddushin_41a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_divorce"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_menachot_93b/plain": {
+   "authority": "baraita_menachot_93b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_hands"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_hillel/plain": {
+   "authority": "beit_hillel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_hillel_deposit"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "dvei_chizkiyah/plain": {
+   "authority": "dvei_chizkiyah",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chizkiyah_slaughter"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "dvei_r_yishmael/plain": {
+   "authority": "dvei_r_yishmael",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yishmael_slaughter"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "md_two_verses_teach/plain": {
+   "authority": "md_two_verses_teach",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_teach_outside"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_59b/plain": {
+   "authority": "mishna_bk_59b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_fire"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_59b/tosafot": {
+   "authority": "mishna_bk_59b",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "agent"
+   ],
+   "rows": [
+    "p_mishna_fire",
+    "p_mishna_fire_minor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_79a/tosafot": {
+   "authority": "mishna_bk_79a",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "choice"
+   ],
+   "rows": [
+    "p_mishna_unwitting_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_gittin_66a/rava": {
+   "authority": "mishna_gittin_66a",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "matter"
+   ],
+   "rows": [
+    "p_mishna_words_rava"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_kiddushin_41a/plain": {
+   "authority": "mishna_kiddushin_41a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_betrothal"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_kiddushin_50a/plain": {
+   "authority": "mishna_kiddushin_50a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "mission"
+   ],
+   "rows": [
+    "p_mishna_place"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_meilah/plain": {
+   "authority": "mishna_meilah",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "mission"
+   ],
+   "rows": [
+    "p_mishna_meilah",
+    "p_mishna_meilah_dev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_mishna_meilah",
+     "p_mishna_meilah_dev"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "meilah_deviated.choice": "no_choice",
+      "meilah_done.choice": "can_refuse"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_meilah/r_elazar": {
+   "authority": "mishna_meilah",
+   "reader": "r_elazar",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "mission"
+   ],
+   "rows": [
+    "p_mishna_meilah",
+    "p_mishna_meilah_dev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_mishna_meilah",
+     "p_mishna_meilah_dev"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "meilah_deviated.choice": "no_choice",
+      "meilah_done.choice": "can_refuse"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_meilah/r_yochanan": {
+   "authority": "mishna_meilah",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "mission"
+   ],
+   "rows": [
+    "p_mishna_meilah",
+    "p_mishna_meilah_dev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_mishna_meilah",
+     "p_mishna_meilah_dev"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "meilah_deviated.choice": "no_choice",
+      "meilah_done.choice": "can_refuse"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_menachot_93a/plain": {
+   "authority": "mishna_menachot_93a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_hands"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_pesachim_98b/plain": {
+   "authority": "mishna_pesachim_98b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_lost_pesach"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_terumot_1_1/plain": {
+   "authority": "mishna_terumot_1_1",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "agent"
+   ],
+   "rows": [
+    "p_mishna_gentile_teruma"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_terumot_4_4/plain": {
+   "authority": "mishna_terumot_4_4",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_teruma"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chanina_ish_ono/plain": {
+   "authority": "r_chanina_ish_ono",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ono_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/r_yochanan": {
+   "authority": "r_meir",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_slaughter",
+    "p_meir_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yannai/plain": {
+   "authority": "r_yannai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "agent"
+   ],
+   "rows": [
+    "p_yannai_gentile"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua_b_korcha/plain": {
+   "authority": "r_yehoshua_b_korcha",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_korcha_pesach"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "agent"
+   ],
+   "rows": [
+    "p_yochanan_slave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yonatan/plain": {
+   "authority": "r_yonatan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yonatan_pesach",
+    "p_yonatan_vows"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yonatan/rav_acha_b_rav_avya": {
+   "authority": "r_yonatan",
+   "reader": "rav_acha_b_rav_avya",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yonatan_borrow",
+    "p_yonatan_pesach",
+    "p_yonatan_vows"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/plain": {
+   "authority": "r_yose",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "matter"
+   ],
+   "rows": [
+    "p_yose_tell",
+    "p_yose_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/rav_ashi": {
+   "authority": "r_yose",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "matter"
+   ],
+   "rows": [
+    "p_yose_tell_ashi",
+    "p_yose_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yoshiya/plain": {
+   "authority": "r_yoshiya",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_yoshiya_vows"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yoshiya/rav_acha_b_rav_avya": {
+   "authority": "r_yoshiya",
+   "reader": "rav_acha_b_rav_avya",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_yoshiya_borrow",
+    "p_yoshiya_vows"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "verse",
+    "agent",
+    "matter",
+    "mission"
+   ],
+   "rows": [
+    "p_rambam_betrothal",
+    "p_rambam_borrow",
+    "p_rambam_deposit",
+    "p_rambam_fire",
+    "p_rambam_fire_minor",
+    "p_rambam_gentile",
+    "p_rambam_gentile_teruma",
+    "p_rambam_hands",
+    "p_rambam_kill",
+    "p_rambam_meilah",
+    "p_rambam_meilah_dev",
+    "p_rambam_pesach_agent",
+    "p_rambam_place",
+    "p_rambam_price",
+    "p_rambam_slaughter",
+    "p_rambam_slave",
+    "p_rambam_teruma_agent",
+    "p_rambam_vows",
+    "p_rambam_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_betrothal",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_meilah_dev",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_meilah_dev",
+     "p_rambam_slaughter"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_price"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "borrow_with_owner.mission": "deviated",
+      "fire_competent.mission": "deviated",
+      "fire_minor.mission": "deviated",
+      "gentile_loan.mission": "deviated",
+      "gentile_teruma.mission": "deviated",
+      "laying_hands.mission": "deviated",
+      "sent_to_kill.mission": "deviated",
+      "slave_get.mission": "deviated",
+      "vows_guardian.mission": "deviated",
+      "words_to_agent.mission": "deviated"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "agent_price_error.choice": "no_choice",
+      "borrow_with_owner.choice": "no_choice",
+      "deposit_misuse.choice": "can_refuse",
+      "divorce_betrothal.choice": "can_refuse",
+      "fire_competent.choice": "no_choice",
+      "fire_minor.choice": "no_choice",
+      "gentile_loan.choice": "no_choice",
+      "gentile_teruma.choice": "no_choice",
+      "laying_hands.choice": "no_choice",
+      "meilah_deviated.choice": "no_choice",
+      "meilah_done.choice": "can_refuse",
+      "pesach_agent.choice": "can_refuse",
+      "sent_to_kill.choice": "no_choice",
+      "slave_get.choice": "no_choice",
+      "teruma_agent.choice": "can_refuse",
+      "thief_slaughter.choice": "can_refuse",
+      "vows_guardian.choice": "no_choice",
+      "words_to_agent.choice": "no_choice",
+      "wrong_place.choice": "no_choice"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "verse",
+    "agent",
+    "matter",
+    "mission"
+   ],
+   "rows": [
+    "p_rambam_betrothal",
+    "p_rambam_borrow",
+    "p_rambam_deposit",
+    "p_rambam_fire",
+    "p_rambam_fire_minor",
+    "p_rambam_gentile",
+    "p_rambam_gentile_teruma",
+    "p_rambam_hands",
+    "p_rambam_kill",
+    "p_rambam_meilah",
+    "p_rambam_meilah_dev",
+    "p_rambam_pesach_agent",
+    "p_rambam_place",
+    "p_rambam_price",
+    "p_rambam_slaughter",
+    "p_rambam_slave",
+    "p_rambam_strict",
+    "p_rambam_tell",
+    "p_rambam_teruma_agent",
+    "p_rambam_vows",
+    "p_rambam_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_strict",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_strict",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_tell",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_betrothal",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_teruma_agent",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_pesach_agent",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_meilah_dev"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_meilah",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_meilah_dev",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_meilah_dev",
+     "p_rambam_slaughter"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_price"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_fire"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_fire_minor"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_kill"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_gentile_teruma"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_gentile"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_slave"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_vows"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_borrow"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_hands"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_words"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_place"
+    ],
+    [
+     "p_rambam_slaughter",
+     "p_rambam_price"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "borrow_with_owner.mission": "deviated",
+      "fire_competent.mission": "deviated",
+      "fire_minor.mission": "deviated",
+      "gentile_loan.mission": "deviated",
+      "gentile_loan_strict.mission": "done",
+      "gentile_teruma.mission": "deviated",
+      "laying_hands.mission": "deviated",
+      "sent_to_kill.mission": "deviated",
+      "slave_get.mission": "deviated",
+      "tell_the_scribe.mission": "done",
+      "vows_guardian.mission": "deviated",
+      "words_to_agent.mission": "deviated"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "agent_price_error.choice": "no_choice",
+      "borrow_with_owner.choice": "no_choice",
+      "deposit_misuse.choice": "can_refuse",
+      "divorce_betrothal.choice": "can_refuse",
+      "fire_competent.choice": "no_choice",
+      "fire_minor.choice": "no_choice",
+      "gentile_loan.choice": "no_choice",
+      "gentile_loan_strict.choice": "can_refuse",
+      "gentile_teruma.choice": "no_choice",
+      "laying_hands.choice": "no_choice",
+      "meilah_deviated.choice": "no_choice",
+      "meilah_done.choice": "can_refuse",
+      "pesach_agent.choice": "can_refuse",
+      "sent_to_kill.choice": "no_choice",
+      "slave_get.choice": "no_choice",
+      "tell_the_scribe.choice": "can_refuse",
+      "teruma_agent.choice": "can_refuse",
+      "thief_slaughter.choice": "can_refuse",
+      "vows_guardian.choice": "no_choice",
+      "words_to_agent.choice": "no_choice",
+      "wrong_place.choice": "no_choice"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/plain": {
+   "authority": "rav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_tell"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_sama/plain": {
+   "authority": "rav_sama",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "verse",
+    "agent",
+    "choice"
+   ],
+   "rows": [
+    "p_sama_divorcee"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "verse",
+    "mission"
+   ],
+   "rows": [
+    "p_rava_price",
+    "p_rava_slaughter",
+    "p_rava_steal"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_slaughter",
+     "p_rava_steal"
+    ],
+    [
+     "p_rava_slaughter",
+     "p_rava_price"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "agent_price_error.verse": "general"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "sent_to_steal.mission": "deviated"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "agent_price_error.choice": "no_choice",
+      "sent_to_steal.choice": "no_choice",
+      "thief_slaughter.choice": "can_refuse"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ravina/plain": {
+   "authority": "ravina",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question",
+    "agent",
+    "choice"
+   ],
+   "rows": [
+    "p_ravina_divorcee",
+    "p_ravina_gentile",
+    "p_ravina_steal"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ravina_steal",
+     "p_ravina_divorcee"
+    ],
+    [
+     "p_ravina_divorcee",
+     "p_ravina_gentile"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "agent"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "gentile_loan.mission": "deviated",
+      "kohen_divorcee.mission": "done",
+      "sent_to_steal.mission": "deviated"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rebbi/shmuel": {
+   "authority": "rebbi",
+   "reader": "shmuel",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "matter"
+   ],
+   "rows": [
+    "p_rebbi_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "verse",
+    "agent",
+    "matter"
+   ],
+   "rows": [
+    "p_rema_divorcee",
+    "p_rema_informer",
+    "p_rema_steal",
+    "p_rema_strict",
+    "p_rema_tell"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_steal",
+     "p_rema_informer"
+    ],
+    [
+     "p_rema_steal",
+     "p_rema_divorcee"
+    ],
+    [
+     "p_rema_steal",
+     "p_rema_strict"
+    ],
+    [
+     "p_rema_steal",
+     "p_rema_tell"
+    ],
+    [
+     "p_rema_informer",
+     "p_rema_tell"
+    ],
+    [
+     "p_rema_divorcee",
+     "p_rema_tell"
+    ],
+    [
+     "p_rema_strict",
+     "p_rema_tell"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "agent"
+     ],
+     "fill": {
+      "sent_informer.agent": "gentile",
+      "tell_the_scribe.agent": "no_daat"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice",
+      "matter"
+     ],
+     "fill": {
+      "gentile_loan_strict.matter": "hanaah",
+      "sent_to_steal.choice": "no_choice"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "choice"
+     ],
+     "fill": {
+      "gentile_loan_strict.choice": "can_refuse",
+      "sent_to_steal.choice": "no_choice",
+      "tell_the_scribe.choice": "no_choice"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "verse",
+      "choice"
+     ],
+     "fill": {
+      "gentile_loan_strict.verse": "includes",
+      "sent_to_steal.choice": "no_choice",
+      "tell_the_scribe.verse": "limits"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matter",
+      "mission"
+     ],
+     "fill": {
+      "gentile_loan_strict.matter": "hanaah",
+      "kohen_divorcee.mission": "done",
+      "sent_informer.mission": "done",
+      "sent_to_steal.mission": "deviated"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "mission"
+     ],
+     "fill": {
+      "gentile_loan_strict.mission": "deviated",
+      "kohen_divorcee.mission": "done",
+      "sent_informer.mission": "done",
+      "sent_to_steal.mission": "deviated",
+      "tell_the_scribe.mission": "done"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "verse",
+      "mission"
+     ],
+     "fill": {
+      "gentile_loan_strict.verse": "includes",
+      "kohen_divorcee.mission": "done",
+      "sent_informer.mission": "done",
+      "sent_to_steal.mission": "deviated",
+      "tell_the_scribe.verse": "limits"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice",
+      "mission"
+     ],
+     "fill": {
+      "gentile_loan_strict.choice": "can_refuse",
+      "sent_to_steal.choice": "no_choice",
+      "sent_to_steal.mission": "deviated",
+      "tell_the_scribe.choice": "no_choice",
+      "tell_the_scribe.mission": "done"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/plain #p_shammai_kill_heaven": {
+   "authority": "shammai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_shammai_kill_heaven"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shammai_kill"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/plain #p_shammai_kill_two_verses": {
+   "authority": "shammai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_shammai_kill_two_verses"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shammai_kill",
+    "p_shammai_kill_two_verses"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/plain #p_shammai_kill_uriah": {
+   "authority": "shammai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_shammai_kill_uriah"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_shammai_kill",
+    "p_shammai_kill_uriah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/rava #p_shammai_kill_heaven": {
+   "authority": "shammai",
+   "reader": "rava",
+   "branch": null,
+   "kept": [
+    "p_shammai_kill_heaven"
+   ],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "matter"
+   ],
+   "rows": [
+    "p_shammai_benefit",
+    "p_shammai_kill"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shammai_benefit",
+     "p_shammai_kill"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matter"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "forbidden_benefit.verse": "general",
+      "sent_to_kill.verse": "includes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "forbidden_benefit.choice": "can_refuse",
+      "sent_to_kill.choice": "no_choice"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "forbidden_benefit.mission": "deviated",
+      "sent_to_kill.mission": "done"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/rava #p_shammai_kill_two_verses": {
+   "authority": "shammai",
+   "reader": "rava",
+   "branch": null,
+   "kept": [
+    "p_shammai_kill_two_verses"
+   ],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "matter"
+   ],
+   "rows": [
+    "p_shammai_benefit",
+    "p_shammai_kill",
+    "p_shammai_kill_two_verses"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shammai_benefit",
+     "p_shammai_kill"
+    ],
+    [
+     "p_shammai_benefit",
+     "p_shammai_kill_two_verses"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matter"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "forbidden_benefit.verse": "general",
+      "sent_to_kill.verse": "includes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "forbidden_benefit.choice": "can_refuse",
+      "sent_to_kill.choice": "no_choice"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "forbidden_benefit.mission": "deviated",
+      "sent_to_kill.mission": "done"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/rava #p_shammai_kill_uriah": {
+   "authority": "shammai",
+   "reader": "rava",
+   "branch": null,
+   "kept": [
+    "p_shammai_kill_uriah"
+   ],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "verse",
+    "matter"
+   ],
+   "rows": [
+    "p_shammai_benefit",
+    "p_shammai_kill",
+    "p_shammai_kill_uriah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shammai_benefit",
+     "p_shammai_kill"
+    ],
+    [
+     "p_shammai_benefit",
+     "p_shammai_kill_uriah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matter"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "forbidden_benefit.verse": "general"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "forbidden_benefit.choice": "can_refuse",
+      "sent_to_kill.choice": "no_choice"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "forbidden_benefit.mission": "deviated",
+      "sent_to_kill.mission": "done"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_shmuel_tell",
+    "p_shmuel_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_words",
+     "p_shmuel_tell"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "tell_the_scribe.verse": "includes",
+      "words_to_agent.verse": "general"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "agent"
+     ],
+     "fill": {
+      "tell_the_scribe.agent": "gentile",
+      "words_to_agent.agent": "bound"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "tell_the_scribe.choice": "no_choice",
+      "words_to_agent.choice": "can_refuse"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "tell_the_scribe.mission": "done",
+      "words_to_agent.mission": "deviated"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "verse",
+    "agent",
+    "matter",
+    "mission"
+   ],
+   "rows": [
+    "p_sa_betrothal",
+    "p_sa_borrow",
+    "p_sa_deposit",
+    "p_sa_fire",
+    "p_sa_fire_minor",
+    "p_sa_gentile",
+    "p_sa_gentile_teruma",
+    "p_sa_place",
+    "p_sa_price",
+    "p_sa_slave",
+    "p_sa_strict",
+    "p_sa_tell",
+    "p_sa_teruma_agent",
+    "p_sa_vows",
+    "p_sa_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_betrothal",
+     "p_sa_fire"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_fire_minor"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_gentile_teruma"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_gentile"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_slave"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_vows"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_borrow"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_words"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_tell"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_place"
+    ],
+    [
+     "p_sa_betrothal",
+     "p_sa_price"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_fire"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_fire_minor"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_gentile_teruma"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_gentile"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_slave"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_vows"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_borrow"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_words"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_tell"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_place"
+    ],
+    [
+     "p_sa_teruma_agent",
+     "p_sa_price"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_fire"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_fire_minor"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_gentile_teruma"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_gentile"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_slave"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_vows"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_borrow"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_words"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_tell"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_place"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_price"
+    ],
+    [
+     "p_sa_fire",
+     "p_sa_strict"
+    ],
+    [
+     "p_sa_fire_minor",
+     "p_sa_strict"
+    ],
+    [
+     "p_sa_gentile_teruma",
+     "p_sa_strict"
+    ],
+    [
+     "p_sa_gentile",
+     "p_sa_strict"
+    ],
+    [
+     "p_sa_strict",
+     "p_sa_slave"
+    ],
+    [
+     "p_sa_strict",
+     "p_sa_vows"
+    ],
+    [
+     "p_sa_strict",
+     "p_sa_borrow"
+    ],
+    [
+     "p_sa_strict",
+     "p_sa_words"
+    ],
+    [
+     "p_sa_strict",
+     "p_sa_tell"
+    ],
+    [
+     "p_sa_strict",
+     "p_sa_place"
+    ],
+    [
+     "p_sa_strict",
+     "p_sa_price"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "agent_price_error.verse": "general",
+      "fire_minor.verse": "general",
+      "gentile_loan.verse": "general",
+      "gentile_loan_strict.verse": "includes",
+      "gentile_teruma.verse": "general",
+      "slave_get.verse": "general",
+      "tell_the_scribe.verse": "general",
+      "words_to_agent.verse": "general",
+      "wrong_place.verse": "general"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "mission"
+     ],
+     "fill": {
+      "borrow_with_owner.mission": "deviated",
+      "fire_competent.mission": "deviated",
+      "fire_minor.mission": "deviated",
+      "gentile_loan.mission": "deviated",
+      "gentile_loan_strict.mission": "done",
+      "gentile_teruma.mission": "deviated",
+      "slave_get.mission": "deviated",
+      "tell_the_scribe.mission": "deviated",
+      "vows_guardian.mission": "deviated",
+      "words_to_agent.mission": "deviated"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "choice"
+     ],
+     "fill": {
+      "agent_price_error.choice": "no_choice",
+      "borrow_with_owner.choice": "no_choice",
+      "deposit_misuse.choice": "can_refuse",
+      "divorce_betrothal.choice": "can_refuse",
+      "fire_competent.choice": "no_choice",
+      "fire_minor.choice": "no_choice",
+      "gentile_loan.choice": "no_choice",
+      "gentile_loan_strict.choice": "can_refuse",
+      "gentile_teruma.choice": "no_choice",
+      "slave_get.choice": "no_choice",
+      "tell_the_scribe.choice": "no_choice",
+      "teruma_agent.choice": "can_refuse",
+      "vows_guardian.choice": "no_choice",
+      "words_to_agent.choice": "no_choice",
+      "wrong_place.choice": "no_choice"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "siftei_kohen/plain": {
+   "authority": "siftei_kohen",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "verse",
+    "agent",
+    "choice"
+   ],
+   "rows": [
+    "p_shach_divorcee",
+    "p_shach_informer",
+    "p_shach_unwitting"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tk_kiddushin_43a/plain": {
+   "authority": "tk_kiddushin_43a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tk_kill"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_ravina_steal_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "agent"
+   ],
+   "by": "values",
+   "frames": {
+    "p_ravina_steal": "fits",
+    "p_ravina_divorcee": "fits"
+   }
+  },
+  "l_shmuel_words_tell": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "tell_the_scribe.verse": "includes",
+    "words_to_agent.verse": "general"
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_ashi_gentile_sender",
+   "frame": "rav_ashi/plain",
+   "reading": {
+    "authority": "rav_ashi",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "verse",
+    "agent",
+    "choice",
+    "matter",
+    "mission"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_ashi_gentile_teruma_only",
+   "frame": "rav_ashi/plain",
+   "reading": {
+    "authority": "rav_ashi",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "verse",
+    "agent",
+    "choice",
+    "matter",
+    "mission"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_minor_first",
+   "frame": "mishna_meilah/plain",
+   "reading": {
+    "authority": "mishna_meilah",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "mission"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_yonatan_pesach_first",
+   "frame": "r_yonatan/plain",
+   "reading": {
+    "authority": "r_yonatan",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "verse",
+    "agent",
+    "choice",
+    "matter",
+    "mission"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_yose_tell_first",
+   "frame": "r_yose/plain",
+   "reading": {
+    "authority": "r_yose",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts",
+   "S": [
+    "matter"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": [
+    [
+     "p_yose_tell_first",
+     "p_yose_words"
+    ]
+   ]
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "words_to_agent.verse",
+   "value": "general",
+   "needed_by": [
+    "shmuel/plain",
+    "shulchan_arukh/plain",
+    "l_shmuel_words_tell"
+   ]
+  },
+  {
+   "slot": "agent_price_error.verse",
+   "value": "general",
+   "needed_by": [
+    "rava/plain",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "borrow_with_owner.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "fire_competent.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "fire_minor.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "gentile_loan.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "gentile_teruma.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "laying_hands.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "sent_to_kill.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "slave_get.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "tell_the_scribe.verse",
+   "value": "includes",
+   "needed_by": [
+    "shmuel/plain",
+    "l_shmuel_words_tell"
+   ]
+  },
+  {
+   "slot": "vows_guardian.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "words_to_agent.mission",
+   "value": "deviated",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "fire_minor.verse",
+   "value": "general",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "gentile_loan.verse",
+   "value": "general",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "gentile_loan_strict.mission",
+   "value": "done",
+   "needed_by": [
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "gentile_loan_strict.verse",
+   "value": "includes",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "gentile_teruma.verse",
+   "value": "general",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "sent_informer.agent",
+   "value": "gentile",
+   "needed_by": [
+    "rema/plain"
+   ]
+  },
+  {
+   "slot": "slave_get.verse",
+   "value": "general",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "tell_the_scribe.agent",
+   "value": "no_daat",
+   "needed_by": [
+    "rema/plain"
+   ]
+  },
+  {
+   "slot": "tell_the_scribe.mission",
+   "value": "done",
+   "needed_by": [
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "tell_the_scribe.verse",
+   "value": "general",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "wrong_place.verse",
+   "value": "general",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  }
+ ]
+}

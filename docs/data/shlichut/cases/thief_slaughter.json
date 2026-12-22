@@ -1,0 +1,139 @@
+{
+ "case": {
+  "id": "thief_slaughter",
+  "title": "Thief slaughters by agent",
+  "summary": "A thief had another slaughter the stolen animal. Does the thief pay the fourfold or fivefold fine? 'Does one sin and another become liable?' Scripture includes it: slaughter is compared to sale, which always takes another person, or 'או' or 'תחת' adds the agent.",
+  "refs": [
+   "Bava Kamma 71a:6",
+   "Bava Kamma 71a:7",
+   "Bava Kamma 71a:8",
+   "Bava Kamma 71a:9",
+   "Bava Kamma 71a:10",
+   "Bava Kamma 71a:11",
+   "Bava Kamma 79a:2",
+   "Bava Kamma 79a:3",
+   "Kiddushin 43a:1",
+   "Kiddushin 43a:2"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "includes",
+   "agent": "bound",
+   "mission": "done",
+   "matter": "maaseh"
+  },
+  "features_note": "The thief's fine for his agent's slaughter (Bava Kamma 71a:7). 'לרבות את השליח' (71a:9). The slaughterer himself sins ('וכי זה חוטא וזה מתחייב', 71a:7). He slaughtered as he was told (79a:2). The deed is the slaughter ('טביחה על ידי אחר', 71a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_slaughter",
+   "authority": "rava",
+   "case": "thief_slaughter",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "includes"
+     ]
+    },
+    "text": "here, because of the verse ('שאני הכא')"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 71a:8"
+   ],
+   "quote_he": "מה מכירה על ידי אחר, אף טביחה על ידי אחר",
+   "note": "Rava answers the question 'וכי זה חוטא וזה מתחייב' (71a:7)."
+  },
+  {
+   "id": "p_yishmael_slaughter",
+   "authority": "dvei_r_yishmael",
+   "case": "thief_slaughter",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 71a:9",
+    "Kiddushin 43a:2"
+   ],
+   "quote_he": "״או״ – לרבות את השליח"
+  },
+  {
+   "id": "p_chizkiyah_slaughter",
+   "authority": "dvei_chizkiyah",
+   "case": "thief_slaughter",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 71a:9",
+    "Kiddushin 43a:2"
+   ],
+   "quote_he": "״תחת״ – לרבות את השליח"
+  },
+  {
+   "id": "p_meir_slaughter",
+   "authority": "r_meir",
+   "case": "thief_slaughter",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 71a:5",
+    "Bava Kamma 71a:6"
+   ],
+   "quote_he": "בטובח על ידי אחר",
+   "note": "R. Meir makes a thief who slaughtered on Shabbat pay fourfold or fivefold; R. Yochanan (in one version Reish Lakish; others cite R. Yochanan's whole circle) reads it as slaughter by another, so the thief himself is not liable to death. Mar Zutra objects that the agent cannot create a liability the sender's own act would not; Rav Ashi: the sender's own act does make him liable, and only the graver penalty exempts him (71a:10-11)."
+  },
+  {
+   "id": "p_baraita_slaughter",
+   "authority": "baraita_bk_79a",
+   "case": "thief_slaughter",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 78b:26",
+    "Bava Kamma 79a:2",
+    "Bava Kamma 79a:3"
+   ],
+   "quote_he": "הכא יש שליח לדבר עבירה"
+  },
+  {
+   "id": "p_rambam_slaughter",
+   "authority": "rambam",
+   "case": "thief_slaughter",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 2:10",
+    "Mishneh Torah, Theft 3:6"
+   ],
+   "quote_he": "וכבר בארנו שהשוחט על ידי שליח חיב בתשלומין",
+   "note": "3:6 is an agent told to slaughter who did so on Shabbat. The Mishneh LaMelech (Theft 3:6:1) infers that if the thief told him to slaughter on Shabbat he would be exempt, since another prohibition is mixed in."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_slaughter",
+   "type": "rules_like",
+   "from": "p_rambam_slaughter",
+   "to": "p_baraita_slaughter",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 2:10:1"
+   ],
+   "quote_he": "כל זו הבבא מפורשת בברייתא",
+   "evidence": "commentator"
+  }
+ ]
+}

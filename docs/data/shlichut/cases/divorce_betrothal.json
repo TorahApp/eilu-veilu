@@ -1,0 +1,106 @@
+{
+ "case": {
+  "id": "divorce_betrothal",
+  "title": "Divorce and betrothal agents",
+  "summary": "A man may betroth through his agent, and a woman may be betrothed through hers. A baraita learns agency in divorce from 'ושלח' and 'ושלחה', and the Gemara extends it to betrothal by the comparison of 'ויצאה' and 'והיתה'.",
+  "refs": [
+   "Kiddushin 41a:3",
+   "Kiddushin 41a:9",
+   "Kiddushin 41a:10",
+   "Kiddushin 41a:11"
+  ],
+  "features": {
+   "question": "chalot",
+   "verse": "includes",
+   "agent": "bound",
+   "matter": "maaseh",
+   "mission": "done"
+  },
+  "features_note": "Whether the betrothal or divorce takes effect through the agent (Kiddushin 41a:3, 41a:9). 'מלמד שהוא עושה שליח' (41a:9). An agent must be within the law of divorce and betrothal ('לפי שאינו בתורת גיטין וקידושין', 41b:11). A get has substance and can be handed on, unlike words (Rashi on Gittin 29a:15:1, 'גט דאית ביה מששא'). The agent does what he was sent for; an agent who changes is a separate Mishna (50a:12)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_betrothal",
+   "authority": "mishna_kiddushin_41a",
+   "case": "divorce_betrothal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 41a:3"
+   ],
+   "quote_he": "האיש מקדש בו ובשלוחו"
+  },
+  {
+   "id": "p_baraita_divorce",
+   "authority": "baraita_kiddushin_41a",
+   "case": "divorce_betrothal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 41a:9",
+    "Kiddushin 41a:10"
+   ],
+   "quote_he": "מלמד שהוא עושה שליח",
+   "note": "From 'ושלח' the husband's agent, from 'ושלחה' the wife's; both together, that an agent appoints an agent."
+  },
+  {
+   "id": "p_rambam_betrothal",
+   "authority": "rambam",
+   "case": "divorce_betrothal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Marriage 3:14",
+    "Mishneh Torah, Marriage 3:15",
+    "Mishneh Torah, Divorce 6:3"
+   ],
+   "quote_he": "יש לאיש לעשות שליח לקדש לו אשה",
+   "note": "Divorce 6:3 gives the husband an agent to deliver the get, but not to receive it for his wife."
+  },
+  {
+   "id": "p_sa_betrothal",
+   "authority": "shulchan_arukh",
+   "case": "divorce_betrothal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 35:1",
+    "Shulchan Arukh, Even HaEzer 140:1"
+   ],
+   "quote_he": "האיש יכול לעשות שליח לקדש לו אשה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_betrothal_from_divorce",
+   "type": "follows_from",
+   "from": "p_mishna_betrothal",
+   "to": "p_baraita_divorce",
+   "refs": [
+    "Kiddushin 41a:11"
+   ],
+   "quote_he": "מקיש הויה ליציאה, מה יציאה משוי שליח – אף הויה נמי משוי שליח",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_betrothal",
+   "type": "rules_like",
+   "from": "p_rambam_betrothal",
+   "to": "p_mishna_betrothal",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Marriage 3:14:2"
+   ],
+   "quote_he": "פרק האיש מקדש בו ובשלוחו",
+   "evidence": "commentator"
+  }
+ ]
+}

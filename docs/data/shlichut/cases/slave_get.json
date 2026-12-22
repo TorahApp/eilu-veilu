@@ -1,0 +1,119 @@
+{
+ "case": {
+  "id": "slave_get",
+  "title": "Slave receives a get",
+  "summary": "Can a slave be an agent to receive a woman's get from her husband? R. Yochanan: no, because he is not within the law of divorce and betrothal.",
+  "refs": [
+   "Kiddushin 41b:11",
+   "Gittin 23b:1",
+   "Gittin 23b:2",
+   "Gittin 23b:6"
+  ],
+  "features": {
+   "question": "chalot",
+   "agent": "not_bound",
+   "matter": "maaseh"
+  },
+  "features_note": "Whether the get takes effect through him (Gittin 23b:1). 'לפי שאינו בתורת גיטין וקדושין' (23b:1). He is to take a get, a thing handed over ('לקבל גט', 23b:1)."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_slave",
+   "authority": "r_yochanan",
+   "case": "slave_get",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chalot"
+     ],
+     "agent": [
+      "not_bound"
+     ]
+    },
+    "text": "whether the act takes effect through one who is outside that law"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 23b:1",
+    "Gittin 23b:6",
+    "Kiddushin 41b:11"
+   ],
+   "quote_he": "אין העבד נעשה שליח לקבל גט לאשה מיד בעלה, לפי שאינו בתורת גיטין וקדושין",
+   "note": "He does let a slave receive another's bill of freedom from the other's master (Gittin 23b:7), since freedom is a law slaves are within (Rashi 23b:7:3)."
+  },
+  {
+   "id": "p_rambam_slave",
+   "authority": "rambam",
+   "case": "slave_get",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chalot"
+     ],
+     "agent": [
+      "not_bound"
+     ]
+    },
+    "text": "whether the act takes effect through one who is outside that law"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Marriage 3:17",
+    "Mishneh Torah, Divorce 6:6",
+    "Mishneh Torah, Agents and Partners 2:2"
+   ],
+   "quote_he": "הרי הוא פסול לשליחות הקדושין והגטין לפי שאינו בתורת גטין וקדושין",
+   "note": "In money matters a slave can be an agent (Agents and Partners 2:2). The Rambam disqualifies him for delivering a get as well as receiving it (Divorce 6:6; Maggid Mishneh there, 6:6:1)."
+  },
+  {
+   "id": "p_sa_slave",
+   "authority": "shulchan_arukh",
+   "case": "slave_get",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chalot"
+     ],
+     "agent": [
+      "not_bound"
+     ]
+    },
+    "text": "whether the act takes effect through one who is outside that law"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 35:6",
+    "Shulchan Arukh, Even HaEzer 141:31",
+    "Shulchan Arukh, Choshen Mishpat 188:2"
+   ],
+   "quote_he": "והעבד לפי שאינו בתורת קדושין",
+   "note": "For a get, 141:31 also cites a view that a slave sent to deliver it leaves a doubt."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_slave",
+   "type": "rules_like",
+   "from": "p_rambam_slave",
+   "to": "p_yochanan_slave",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Divorce 6:6:1"
+   ],
+   "quote_he": "ודין העבד אמרו בגמרא א״ר אסי אמר ר' יוחנן",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "id": "shlichut",
+ "he": "שליחות",
+ "en": "Agency (shlichut): whether an act done by an agent counts as the sender's own, because 'a person's agent is like himself' (שלוחו של אדם כמותו). Two questions: whether the agent's act takes effect for the sender (a betrothal, a divorce, teruma), and whether the sender is liable for a transgression his agent commits, since 'there is no agent for a transgression' (אין שליח לדבר עבירה), with its exceptions; also who can be an agent, and an agent who departs from his orders. Yes: in that case the agent's act counts as the sender's (it takes effect for him, or he is liable for it). No: it does not.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "chalot",
+   "chiyuv"
+  ],
+  "verse": [
+   "includes",
+   "limits",
+   "general"
+  ],
+  "agent": [
+   "bound",
+   "not_bound",
+   "gentile",
+   "no_daat"
+  ],
+  "choice": [
+   "can_refuse",
+   "no_choice"
+  ],
+  "matter": [
+   "maaseh",
+   "mili",
+   "hanaah"
+  ],
+  "mission": [
+   "done",
+   "deviated"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "chalot": "does the agent's act take effect for the sender? (שלוחו של אדם כמותו)",
+    "chiyuv": "is the sender liable for the agent's transgression? (שליח לדבר עבירה)"
+   }
+  },
+  "verse": {
+   "label": "what Scripture says",
+   "values": {
+    "includes": "a verse adds the agent (לרבות את השליח)",
+    "limits": "a verse limits it to the man himself (״ידו״ – ולא יד שלוחו)",
+    "general": "no verse of its own; the general rule (בכל התורה כולה)"
+   }
+  },
+  "agent": {
+   "label": "who the agent is (for a gentile, agent or sender)",
+   "values": {
+    "bound": "within that law himself (ישנו בתורת), or himself liable for that sin (בר חיובא)",
+    "not_bound": "one of two things: outside that law, as a slave is for a get (אינו בתורת), or not himself liable for that sin (לאו בר חיובא)",
+    "gentile": "a gentile is the agent or the sender (אין שליחות לגוי)",
+    "no_daat": "a deaf-mute, shoteh or minor (לאו בני שליחות)"
+   }
+  },
+  "choice": {
+   "label": "can the agent refuse",
+   "values": {
+    "can_refuse": "he can (אי בעי עביד, אי בעי לא עביד)",
+    "no_choice": "he has no choice (בעל כרחיה)"
+   }
+  },
+  "matter": {
+   "label": "what is entrusted",
+   "values": {
+    "maaseh": "an act or a thing handed over (מעשה)",
+    "mili": "words alone (מילי)",
+    "hanaah": "an act the agent enjoys (זה נהנה)"
+   }
+  },
+  "mission": {
+   "label": "what the agent did with it",
+   "values": {
+    "done": "did as he was told (עשה שליחותו)",
+    "deviated": "changed it or spoiled it (לא עשה שליחותו)"
+   }
+  }
+ },
+ "search_terms": [
+  "שלוחו של אדם כמותו",
+  "שליח לדבר עבירה",
+  "מימסרן לשליח",
+  "לתקוני שדרתיך",
+  "לתקן שליחותי שדרתיך",
+  "(?:אין|יש) שליחות ל(?:עכו\"ם|עובד כוכבים|גוי|כותי|נכרי)",
+  "שלוחכם",
+  "נעש(?:ה|ים|ין) (?:שליח|שלוחים|שלוחין)",
+  "ולא (?:יד )?שלוחו",
+  "עצמן לא שליח"
+ ],
+ "cases": [
+  "divorce_betrothal",
+  "teruma_agent",
+  "pesach_agent",
+  "meilah_done",
+  "meilah_deviated",
+  "meilah_minor",
+  "deposit_misuse",
+  "thief_slaughter",
+  "fire_competent",
+  "fire_minor",
+  "slaughter_outside",
+  "sent_to_kill",
+  "forbidden_benefit",
+  "courtyard_theft",
+  "sent_to_steal",
+  "sent_informer",
+  "kohen_divorcee",
+  "unwitting_agent",
+  "gentile_teruma",
+  "gentile_loan",
+  "gentile_loan_strict",
+  "slave_get",
+  "vows_guardian",
+  "borrow_with_owner",
+  "laying_hands",
+  "words_to_agent",
+  "tell_the_scribe",
+  "wrong_place",
+  "agent_price_error"
+ ],
+ "open_questions": [
+  {
+   "q": "The Rambam says that in the whole Torah there is no agent for a transgression 'אלא במעילה לבדה שלא יתערב עמה אסור אחר' (Trespass 7:2), yet he makes a thief pay for his agent's slaughter (Theft 3:6) and calls one who laid hands on a deposit through his agent a robber (Robbery and Lost Property 3:11). The Mishneh LaMelech (Theft 3:6:1) treats the slaughter as a novelty of Scripture, limited like me'ilah to where no other prohibition is mixed in, but in the passage read for this map he does not explain the word 'alone'. Do the Rambam's words 'with no other prohibition mixed in' limit me'ilah itself, or say what sets it apart from the others? Does 'alone' mean only what the Gemara calls verses that teach the same thing, or something narrower?",
+   "refs": [
+    "Mishneh Torah, Trespass 7:2",
+    "Mishneh Torah, Theft 3:6",
+    "Mishneh Torah, Robbery and Lost Property 3:11",
+    "Mishneh LaMelech on Mishneh Torah, Theft 3:6:1"
+   ]
+  },
+  {
+   "q": "Ravina or Rav Sama: the Gemara gives cases that divide them (Bava Metzia 10b:15-16) and does not decide. The Rema writes Ravina's rule without dispute in Choshen Mishpat 182:1 and as 'some say' in 348:8. The Shach (182:1:1) rules like Rav Sama. He reports that the Rosh does so in the Ramah's name, because Ravina himself accepted it, on the text 'רב סמא אמר קמיה דרבינא', which our editions lack and the Shach found in an old manuscript of the Talmud; and that the Ran and the Nimukei Yosef rule so too. Those works were not read for this map. The Shulchan Arukh's own words on this have not been found.",
+   "refs": [
+    "Bava Metzia 10b:15",
+    "Bava Metzia 10b:16",
+    "Shulchan Arukh, Choshen Mishpat 182:1",
+    "Shulchan Arukh, Choshen Mishpat 348:8",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 182:1:1"
+   ]
+  },
+  {
+   "q": "Is Ravina and Rav Sama's dispute only about liability? Tosafot (Bava Metzia 10b:15:1) in their second answer say that it also decides whether a kohen's betrothal of a divorcee through an Israelite takes effect. If so, a failed agency for a transgression undoes the act itself, and the two questions this map keeps apart ('chalot' and 'chiyuv') meet there. The case is recorded as 'chiyuv', the Gemara's own words.",
+   "refs": [
+    "Bava Metzia 10b:15",
+    "Bava Metzia 10b:16",
+    "Tosafot on Bava Metzia 10b:15:1"
+   ]
+  },
+  {
+   "q": "Shammai makes the sender of a killer liable, and the Gemara leaves three accounts of him standing (Kiddushin 43a:9-11): there is an agent for a transgression everywhere, he means only the law of Heaven, or Scripture revealed it here. Rava's remark (43a:13) is said only on the first.",
+   "refs": [
+    "Kiddushin 43a:9",
+    "Kiddushin 43a:10",
+    "Kiddushin 43a:11",
+    "Kiddushin 43a:13"
+   ]
+  },
+  {
+   "q": "Whom does 'liable' mean in the Mishna of a thief who gave the animal to a keeper (Bava Kamma 79a:7)? Rashi (79a:7:3) and Tosafot (79a:7:2) prefer the thief, and so Tosafot must explain how he is liable through an agent; the Rambam (Theft 2:16) says the keeper or creditor. Tosafot note that the Gemara's proof about a keeper's acquisition is hard on the first of Rashi's explanations, which speaks of the owner.",
+   "refs": [
+    "Bava Kamma 79a:7",
+    "Bava Kamma 79a:13",
+    "Tosafot on Bava Kamma 79a:7:2",
+    "Mishneh Torah, Theft 2:16",
+    "Rashi on Bava Kamma 79a:7:3"
+   ]
+  },
+  {
+   "q": "Does the Rema hold in the laws of interest what he writes in Choshen Mishpat 182:1? There an agent who is not himself bound is an agent even for a transgression. In Yoreh De'ah 160:16 he lets an Israelite send another to borrow for him with interest: the agent 'אינו עושה שום איסור', and yet 'אין שליח לדבר עבירה', 'וכן עיקר'. The main reason there is that the Torah forbids only interest that passes from borrower to lender. The Shach on that gloss (160:22:1) writes that where the agent is not bound there is an agent for a transgression, and cites the Rema in 182:1 for it, while in Choshen Mishpat 182:1:1 he himself argues against that ruling. Neither place was seen to answer the other.",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 160:16",
+    "Shulchan Arukh, Choshen Mishpat 182:1",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 160:22:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 182:1:1"
+   ]
+  },
+  {
+   "q": "How can the Rambam call it fixed interest ('רבית קצוצה') when the gentile hands the money to the second Israelite (Creditor and Debtor 5:4), if a gentile is treated as an agent only as a stringency? The Maggid Mishneh (5:4:2) reports that the Ramban and the Rashba dispute this, 'שהרי מן התורה אין שליחות לעכו\"ם כלל', and gives no answer. The Rambam himself rules out a gentile as an agent in Agents and Partners 2:1.",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 5:4",
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 5:4:2",
+    "Mishneh Torah, Agents and Partners 2:1"
+   ]
+  },
+  {
+   "q": "Is one who laid hands on a deposit through an agent always liable? The Shulchan Arukh (Choshen Mishpat 292:5) states no limit. The Sma (292:10) limits it to an agent who did not know that it was another's, or who is not himself bound, or who has nothing to pay with. The Shach (292:4:1) brings objections to the Sma, defends him in his father's name, and agrees with him in law: where none of the three holds, 'פשיטא דפטור המשלח'. Do the Rambam and the Shulchan Arukh accept this limit?",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 292:5",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 292:10",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 292:4:1",
+    "Mishneh Torah, Robbery and Lost Property 3:11"
+   ]
+  },
+  {
+   "q": "Why must the master himself pierce the slave's ear? The Rambam (Slaves 3:9) learns from 'ורצע אדניו' that neither his son nor his agent may do it, and the Kesef Mishneh (3:9:9) quotes the Mekhilta: everywhere a person's agent is like himself, 'אבל כאן הוא ולא שלוחו'. This is a verse that limits an act to the man himself, like the laying of hands. The Gemara on it was not looked for, so it is not a case here.",
+   "refs": [
+    "Mishneh Torah, Slaves 3:9",
+    "Kessef Mishneh on Mishneh Torah, Slaves 3:9:9"
+   ]
+  },
+  {
+   "q": "Two rulings whose link to agency was not settled. The Shulchan Arukh (Choshen Mishpat 410:8) makes one who dug a pit in the public domain at another's word liable and the sender exempt, and gives no reason there: is it that there is no agent for a transgression? And Rava says that a buyer can tell his agent 'לתקוני שדרתיך ולא לעוותי' over any error in price (Kiddushin 42b:3), but in Rav Nachman's name that an agent is like judges (Ketubot 100a:1), so that a small error stands. Tosafot (Kiddushin 42b:3:1) give three answers: in Ketubot Rava speaks for Rav Nachman and not for himself; or that is the judges' own agent; or the sale stands here too and only the overcharge is returned.",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 410:8",
+    "Kiddushin 42b:3",
+    "Ketubot 100a:1",
+    "Tosafot on Kiddushin 42b:3:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:56",
+   "reason": "A husband may ask a sage to release his wife's vow only if three are already gathered: the laws of releasing vows."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 140:6",
+   "reason": "Laws of the agent for delivering or receiving a get: the wording by which the husband turns the wife's agent into his own."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:8",
+   "reason": "Laws of the agent for delivering or receiving a get: witnesses that he was appointed."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:11",
+   "reason": "Laws of the agent for delivering or receiving a get: a written authorization and its witnesses."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:25",
+   "reason": "Laws of the agent for delivering or receiving a get: proof of age when the agent was appointed; a minor's lack of agency is mapped from Choshen Mishpat 188:2."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:30",
+   "reason": "Laws of the agent for delivering or receiving a get: an authorization that names him as the wrong kind of agent."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:36",
+   "reason": "Laws of the agent for delivering or receiving a get: one told to hand the get to another is not himself an agent for divorce. Appointing a second agent is not mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:55",
+   "reason": "Laws of the agent for delivering or receiving a get: whether the agent is believed when the husband says the get was forged or given only for safekeeping; the glosses add that if the agent holds an authorization naming him an agent for divorce, it makes no difference whether the husband is in town."
+  },
+  {
+   "ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:12",
+   "reason": "A prayer leader (שליח צבור), not agency."
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 1:12",
+   "reason": "A get the wife took by herself, which neither the husband nor his agent gave."
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 6:10",
+   "reason": "Laws of the agent for delivering or receiving a get: the wording by which the husband turns the wife's agent into his own."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 6:4",
+   "reason": "One cannot ask for release from an oath through an agent; a husband may bring his wife's regret. The laws of releasing oaths."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 7:6",
+   "reason": "An oath sworn to an owner's authorized agent is like one sworn to the owner: the principle is applied to the laws of a deposit oath, with no dispute."
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 7:3",
+   "reason": "One coin for two errands: the count needed for me'ilah when the agent changed part of it. The rule for an agent who changed is mapped from 7:1."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 1:7",
+   "reason": "Whether an agent must swear that he did his errand."
+  },
+  {
+   "ref": "Mishneh Torah, Rebels 5:14",
+   "reason": "A son is not made the court's agent to strike or curse his father."
+  }
+ ]
+}

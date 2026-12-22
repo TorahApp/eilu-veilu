@@ -1,0 +1,193 @@
+{
+ "case": {
+  "id": "kohen_divorcee",
+  "title": "Agent outside the prohibition",
+  "summary": "A kohen told an Israelite to betroth a divorcee to him, or a man told a woman to round a minor boy's head. The agent is not himself bound by the prohibition, but he can refuse. The Gemara gives these as the difference between Ravina and Rav Sama.",
+  "refs": [
+   "Bava Metzia 10b:15",
+   "Bava Metzia 10b:16"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "general",
+   "agent": "not_bound",
+   "choice": "can_refuse",
+   "matter": "maaseh"
+  },
+  "features_note": "Whether the sender is liable ('מיחייב שולחן', Bava Metzia 10b:16). 'דלאו בני חיובא נינהו' (10b:16); Tosafot (10b:15:1): though the Israelite may not place a stumbling block, he does not count as bound. 'אי בעי עביד, אי בעי לא עביד' (10b:16). For Tosafot's first answer (10b:15:1) the case is about lashes for the betrothal; for their second, even one who gives no lashes for betrothal alone finds a difference here: 'דאי יש שליחות חלין הקדושין ואי אין שליחות אין חלין הקדושין'. On that answer the same dispute also decides whether the act takes effect. He is sent to do a deed, 'צא וקדש לי אשה גרושה' (10b:15). 'verse' is 'general' wherever, as here, the text argues from the rule 'אין שליח לדבר עבירה' and no verse of the case speaks of an agent."
+ },
+ "positions": [
+  {
+   "id": "p_ravina_divorcee",
+   "authority": "ravina",
+   "case": "kohen_divorcee",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "agent": [
+      "not_bound"
+     ],
+     "choice": [
+      "can_refuse",
+      "no_choice"
+     ]
+    },
+    "text": "liability, where the agent is not himself bound by the prohibition"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 10b:15",
+    "Bava Metzia 10b:16"
+   ],
+   "quote_he": "כיון דלאו בני חיובא נינהו – מיחייב שולחן"
+  },
+  {
+   "id": "p_sama_divorcee",
+   "authority": "rav_sama",
+   "case": "kohen_divorcee",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "verse": [
+      "general"
+     ],
+     "agent": [
+      "bound",
+      "not_bound"
+     ],
+     "choice": [
+      "can_refuse"
+     ]
+    },
+    "text": "liability under the general rule, where the agent can refuse"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 10b:14",
+    "Bava Metzia 10b:15",
+    "Bava Metzia 10b:16"
+   ],
+   "quote_he": "הני נמי אי בעי עביד, אי בעי לא עביד – לא מיחייב שולחן"
+  },
+  {
+   "id": "p_rema_divorcee",
+   "authority": "rema",
+   "case": "kohen_divorcee",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "agent": [
+      "not_bound"
+     ]
+    },
+    "text": "liability ('י\"א דהמשלח חייב', 348:8), where the agent is not himself liable"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 182:1",
+    "Shulchan Arukh, Choshen Mishpat 348:8"
+   ],
+   "quote_he": "אבל אם אינו בר חיובא הוי שליח אפי' לדבר עבירה",
+   "note": "The Rema states the rule in general, not this case; in 348:8 he gives it as 'some say'."
+  },
+  {
+   "id": "p_shach_divorcee",
+   "authority": "siftei_kohen",
+   "case": "kohen_divorcee",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "verse": [
+      "general"
+     ],
+     "agent": [
+      "bound",
+      "not_bound"
+     ],
+     "choice": [
+      "can_refuse"
+     ]
+    },
+    "text": "liability under the general rule, where the agent can refuse; only a courtyard cannot"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 182:1:1"
+   ],
+   "quote_he": "וכן נראה דעת הטור וכן עיקר",
+   "note": "He argues that the Rema misread his sources, the Mordechai and Hagahot Maimoniyot, and concludes for Rav Sama ('כן עיקר'). He reports the same ruling from the Rosh in the Ramah's name, the Ran, the Nimukei Yosef and Mahariv, and reads the Rif so. In Yoreh De'ah 160:22:1 he writes the opposite, that an agent who is not himself bound is an agent for a transgression; see the open questions."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ravina_sama",
+   "type": "opposes",
+   "from": "p_ravina_divorcee",
+   "to": "p_sama_divorcee",
+   "refs": [
+    "Bava Metzia 10b:15"
+   ],
+   "quote_he": "איכא בינייהו כהן דאמר ליה לישראל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rema_ravina",
+   "type": "follows_from",
+   "from": "p_rema_divorcee",
+   "to": "p_ravina_divorcee",
+   "basis": "agreement",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 182:3"
+   ],
+   "quote_he": "אוקימתא דרבינא שם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shach_sama",
+   "type": "follows_from",
+   "from": "p_shach_divorcee",
+   "to": "p_sama_divorcee",
+   "basis": "agreement",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 182:1:1"
+   ],
+   "quote_he": "נראה לי לענין דינא כמו שכתבתי ואע\"ג שטעם הרמ\"ה והרא\"ש וסייעתם שפסקו כרב סמא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_shach_rema",
+   "type": "opposes",
+   "from": "p_shach_divorcee",
+   "to": "p_rema_divorcee",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 182:1:1"
+   ],
+   "quote_he": "לפע\"ד דברי הר\"ב צ\"ע",
+   "evidence": "explicit"
+  }
+ ]
+}

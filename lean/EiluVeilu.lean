@@ -8,3 +8,4 @@ import EiluVeilu.DavarSheeinoMitkaven
 import EiluVeilu.RovVekavua
 import EiluVeilu.Yeush
 import EiluVeilu.Bittul
+import EiluVeilu.Shlichut

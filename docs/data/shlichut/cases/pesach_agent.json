@@ -1,0 +1,115 @@
+{
+ "case": {
+  "id": "pesach_agent",
+  "title": "Slaughtering the Pesach offering",
+  "summary": "A group that lost its Pesach offering told one man to find and slaughter it for them. Whence agency in offerings? R. Yehoshua ben Korcha learns it from 'ושחטו אתו כל קהל'. R. Yonatan uses that verse to teach that all Israel can fulfil their duty with one offering, so the Gemara looks for his source: the same verse is put off, since there the slaughterer is a partner, and a second verse, 'ויקחו להם איש', is brought.",
+  "refs": [
+   "Kiddushin 41b:3",
+   "Kiddushin 41b:4",
+   "Kiddushin 41b:5",
+   "Kiddushin 41b:15",
+   "Kiddushin 42a:1",
+   "Kiddushin 42a:2",
+   "Kiddushin 42a:3",
+   "Kiddushin 42a:4",
+   "Kiddushin 42a:5"
+  ],
+  "features": {
+   "question": "chalot",
+   "verse": "includes",
+   "mission": "done",
+   "agent": "bound",
+   "matter": "maaseh"
+  },
+  "features_note": "Whether the offering he slaughters counts for the group (Kiddushin 41b:3). 'אלא מכאן ששלוחו של אדם כמותו' (41b:5). He went, found it and slaughtered it ('והלך ומצא ושחט', 41b:3). He eats of an offering himself ('הוא אוכל משלו', Pesachim 98b:5). He is sent to do a deed, 'ובקש ושחוט עלינו' (Pesachim 98b:5)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_lost_pesach",
+   "authority": "mishna_pesachim_98b",
+   "case": "pesach_agent",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 41b:3",
+    "Kiddushin 41b:4",
+    "Pesachim 98b:5"
+   ],
+   "quote_he": "אם שלו נשחט ראשון – הוא אוכל משלו, והם אוכלים ושותים עמו",
+   "note": "The Gemara asks 'מנלן' of this Mishna; Rashi (Kiddushin 41b:3:3): they eat with him because they made him their agent."
+  },
+  {
+   "id": "p_korcha_pesach",
+   "authority": "r_yehoshua_b_korcha",
+   "case": "pesach_agent",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 41b:5"
+   ],
+   "quote_he": "אלא מכאן ששלוחו של אדם כמותו"
+  },
+  {
+   "id": "p_yonatan_pesach_first",
+   "authority": "r_yonatan",
+   "case": "pesach_agent",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 42a:1",
+    "Kiddushin 42a:2"
+   ],
+   "quote_he": "שליח בקדשים מנא ליה",
+   "note": "The first answer, 'מיניה': from the same verse. Put off: 'ודילמא שאני התם, דאית ליה שותפות בגוייהו'."
+  },
+  {
+   "id": "p_yonatan_pesach",
+   "authority": "r_yonatan",
+   "case": "pesach_agent",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 42a:3",
+    "Kiddushin 42a:5"
+   ],
+   "quote_he": "אם אינו ענין להיכא דשייך תניהו ענין להיכא דלא שייך",
+   "note": "From 'ויקחו להם איש': one of the two verses is not needed where the agent is a partner, so it is applied where he is not. The Gemara defends this by saying he holds the Pesach is not slaughtered for one person (42a:5)."
+  },
+  {
+   "id": "p_rambam_pesach_agent",
+   "authority": "rambam",
+   "case": "pesach_agent",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Paschal Offering 3:2",
+    "Mishneh Torah, Paschal Offering 3:3"
+   ],
+   "quote_he": "האומר לשלוחו צא ושחט עלי את הפסח",
+   "note": "The Rambam takes the agent's slaughter as valid for the sender; he does not state the principle here."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yonatan_pesach_alt",
+   "type": "alternative_reading",
+   "from": "p_yonatan_pesach",
+   "to": "p_yonatan_pesach_first",
+   "refs": [
+    "Kiddushin 42a:3"
+   ],
+   "quote_he": "אלא מהכא: ״ויקחו להם איש שה לבית אבת שה לבית״",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

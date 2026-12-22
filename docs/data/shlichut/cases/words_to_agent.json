@@ -1,0 +1,316 @@
+{
+ "case": {
+  "id": "words_to_agent",
+  "title": "Passing on spoken instructions",
+  "summary": "A husband told three men 'give my wife a get'. R. Meir: they may tell others to write it, for he made them a court. R. Yose: even the high court in Jerusalem must learn to write and do it themselves, for words cannot be passed on to an agent.",
+  "refs": [
+   "Gittin 66b:1",
+   "Gittin 66b:2",
+   "Gittin 66b:3",
+   "Gittin 66b:7",
+   "Gittin 67a:6",
+   "Gittin 71b:9",
+   "Gittin 71b:10",
+   "Gittin 71b:11",
+   "Gittin 71b:12",
+   "Gittin 72a:1",
+   "Gittin 72a:4",
+   "Gittin 29a:13",
+   "Gittin 29a:16"
+  ],
+  "features": {
+   "question": "chalot",
+   "matter": "mili"
+  },
+  "features_note": "Whether a get written by the others is the husband's get ('הרי הגט בטל', Gittin 71b:9). 'מילי לא מימסרן לשליח' (66b:7)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_words",
+   "authority": "r_meir",
+   "case": "words_to_agent",
+   "stance": "yesh",
+   "conditions": "three, told to give and not to write",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 66b:1",
+    "Gittin 71b:10"
+   ],
+   "quote_he": "הרי אלו יאמרו לאחרים ויכתבו, מפני שעשאן בית דין; דברי רבי מאיר",
+   "note": "The Gemara (71b:10): 'רבי מאיר היא, דאמר: מילי מימסרן לשליח'. Only when he told three 'give'; if he told two, or told three 'write', R. Meir agrees they must do it themselves (Rashi 71b:10:2)."
+  },
+  {
+   "id": "p_ono_words",
+   "authority": "r_chanina_ish_ono",
+   "case": "words_to_agent",
+   "stance": "yesh",
+   "conditions": "three, told to give",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 66b:2"
+   ],
+   "quote_he": "שיאמרו לאחרים ויכתבו, מפני שעשאן בית דין",
+   "note": "A tradition he brought from prison; Rashi (66b:2:1): in the name of R. Akiva, who was held there."
+  },
+  {
+   "id": "p_yose_words",
+   "authority": "r_yose",
+   "case": "words_to_agent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matter": [
+      "mili"
+     ]
+    },
+    "text": "words, with nothing handed over"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 66b:3",
+    "Gittin 66b:7"
+   ],
+   "quote_he": "שאפילו אמר לבית דין הגדול שבירושלים: ״תנו גט לאשתי״ – שילמדו ויכתבו ויתנו",
+   "note": "Shmuel in Rebbi's name gives his reason: 'דאמר מילי לא מימסרן לשליח' (66b:7)."
+  },
+  {
+   "id": "p_rebbi_words",
+   "authority": "rebbi",
+   "case": "words_to_agent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matter": [
+      "mili"
+     ]
+    },
+    "text": "words, with nothing handed over"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "shmuel",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 66b:7"
+   ],
+   "quote_he": "הלכה כרבי יוסי, דאמר מילי לא מימסרן לשליח"
+  },
+  {
+   "id": "p_shmuel_words",
+   "authority": "shmuel",
+   "case": "words_to_agent",
+   "stance": "ein",
+   "conditions": "the husband did not say 'tell'",
+   "conditions_evidence": "commentator",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 66b:7",
+    "Gittin 66b:12",
+    "Gittin 67a:5",
+    "Rashi on Gittin 67a:5:3"
+   ],
+   "quote_he": "והאמר שמואל, אמר רבי: הלכה כרבי יוסי, דאמר מילי לא מימסרן לשליח",
+   "note": "Shmuel reports Rebbi's ruling, and the Gemara takes him to hold it: 'סבר לה כוותיה בחדא' (67a:5), which Rashi (67a:5:3) explains as where the husband did not say 'tell'."
+  },
+  {
+   "id": "p_mishna_words_rava",
+   "authority": "mishna_gittin_66a",
+   "case": "words_to_agent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matter": [
+      "mili"
+     ]
+    },
+    "text": "words, with nothing handed over"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 29a:13",
+    "Gittin 29a:15"
+   ],
+   "quote_he": "משום דמילי נינהו, ומילי לא מימסרן לשליח",
+   "note": "The first clauses: told two 'give', or three 'write and give', they must write it themselves. Rashi (29a:15:1): words have no power to be passed on again, but a get, which has substance, can be."
+  },
+  {
+   "id": "p_mishna_words_abaye",
+   "authority": "mishna_gittin_66a",
+   "case": "words_to_agent",
+   "stance": "not_this_principle",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 29a:13",
+    "Gittin 29a:14"
+   ],
+   "quote_he": "משום בזיון דבעל",
+   "note": "The same clauses for another reason: the husband would be ashamed that others know he cannot write it."
+  },
+  {
+   "id": "p_rambam_words",
+   "authority": "rambam",
+   "case": "words_to_agent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matter": [
+      "mili"
+     ]
+    },
+    "text": "words ('מילי לא מימסרן לשליח', Maggid Mishneh)"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Divorce 2:5",
+    "Maggid Mishneh on Mishneh Torah, Divorce 2:6:1"
+   ],
+   "quote_he": "שהרי כתבו מי שלא אמר לו הבעל לכתבו",
+   "note": "Where the husband said 'tell the scribe', see the next case."
+  },
+  {
+   "id": "p_sa_words",
+   "authority": "shulchan_arukh",
+   "case": "words_to_agent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matter": [
+      "mili"
+     ]
+    },
+    "text": "words, as in R. Yose's reason"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 120:4"
+   ],
+   "quote_he": "אפילו אמר לבית דין תנו גט לאשתי לא יאמרו לסופר לכתוב ולעדים לחתום"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_words_dispute",
+   "type": "opposes",
+   "from": "p_yose_words",
+   "to": "p_meir_words",
+   "refs": [
+    "Gittin 67a:6"
+   ],
+   "quote_he": "רבי מאיר וחנינא איש אונו חולקין על רבי יוסי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_words_ono",
+   "type": "opposes",
+   "from": "p_yose_words",
+   "to": "p_ono_words",
+   "refs": [
+    "Gittin 67a:6"
+   ],
+   "quote_he": "רבי מאיר וחנינא איש אונו חולקין על רבי יוסי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rebbi_yose",
+   "type": "follows_from",
+   "from": "p_rebbi_words",
+   "to": "p_yose_words",
+   "basis": "agreement",
+   "refs": [
+    "Gittin 66b:7"
+   ],
+   "quote_he": "אמר רבי: הלכה כרבי יוסי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_shmuel_yose",
+   "type": "follows_from",
+   "from": "p_shmuel_words",
+   "to": "p_yose_words",
+   "basis": "agreement",
+   "refs": [
+    "Gittin 67a:5"
+   ],
+   "quote_he": "ושמואל סבר לה כוותיה בחדא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shmuel_words_tell",
+   "type": "contradicts",
+   "from": "p_shmuel_words",
+   "to": "p_shmuel_tell",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Gittin 67a:5"
+    ],
+    "quote_he": "ושמואל סבר לה כוותיה בחדא, ופליג עליה בחדא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Shmuel follows R. Yose where the husband did not say 'tell', and disagrees with him where he did (Rashi 67a:5:3-4)."
+   },
+   "refs": [
+    "Gittin 66b:12"
+   ],
+   "quote_he": "הא כתב הגט – כשר?! והאמר שמואל, אמר רבי: הלכה כרבי יוסי, דאמר מילי לא מימסרן לשליח",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_words_abaye_rava",
+   "type": "alternative_reading",
+   "from": "p_mishna_words_rava",
+   "to": "p_mishna_words_abaye",
+   "refs": [
+    "Gittin 29a:16"
+   ],
+   "quote_he": "מאי בינייהו? איכא בינייהו שליח מתנה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_words",
+   "type": "rules_like",
+   "from": "p_rambam_words",
+   "to": "p_yose_words",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Divorce 2:6:1"
+   ],
+   "quote_he": "והלכתא כר' יוסי דאמר מילי לא מימסרן לשליח",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_words",
+   "type": "rules_like",
+   "from": "p_sa_words",
+   "to": "p_yose_words",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Even HaEzer 120:15"
+   ],
+   "quote_he": "וכר' יוסי",
+   "evidence": "commentator"
+  }
+ ]
+}

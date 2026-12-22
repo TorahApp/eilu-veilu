@@ -1,0 +1,76 @@
+{
+ "case": {
+  "id": "sent_informer",
+  "title": "Sending a known informer",
+  "summary": "One who sent an agent to inform on another to the authorities. The Rema: if the agent is known to do this, the sender is liable, and one does not say that there is no agent for a transgression. The Shach disputes it: he can refuse, and he is himself bound by the prohibition.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 388:15",
+   "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 388:67:1"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "general",
+   "choice": "can_refuse",
+   "matter": "maaseh"
+  },
+  "features_note": "The sender's liability ('חייב המשלחו', Choshen Mishpat 388:15). The Shach: 'אי בעי המוסר עביד אי בעי לא עביד' (388:67:1). The deed is informing ('למסור', 388:15). 'agent' is left blank: whether a known informer still counts as bound is what the Shach and his sources dispute. 'verse' is 'general' wherever, as here, the text argues from the rule 'אין שליח לדבר עבירה' and no verse of the case speaks of an agent."
+ },
+ "positions": [
+  {
+   "id": "p_rema_informer",
+   "authority": "rema",
+   "case": "sent_informer",
+   "stance": "yesh",
+   "conditions": "the agent is known to do this",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 388:15"
+   ],
+   "quote_he": "ואין לומר אין שליח לדבר עבירה הואיל והוחזק בכך",
+   "note": "The Shach (388:67:1) quotes the reason of his source, the Rashbatz: with an agent known to be an informer the sender cannot plead that he should have obeyed the Master, since it is well known that he does not."
+  },
+  {
+   "id": "p_shach_informer",
+   "authority": "siftei_kohen",
+   "case": "sent_informer",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 388:67:1"
+   ],
+   "quote_he": "דין זה שכתבו הר\"ב והר\"ש בן צמח לא נהירא לי",
+   "note": "For Rav Sama the sender is exempt because the informer can refuse; even for Ravina he is exempt, 'דס\"ס זה ישראל הוא ובר חיובא הוא'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rema_informer",
+   "type": "follows_from",
+   "from": "p_rema_informer",
+   "to": "p_rema_divorcee",
+   "basis": "agreement",
+   "note": "The Shach's second explanation of the Rema ('ועוד נראה').",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 388:67:1"
+   ],
+   "quote_he": "דהרב לטעמיה אזיל דס\"ל לעיל ר\"ס קפ\"ב דהכל תלוי כשהשליח בר חיובא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shach_informer",
+   "type": "opposes",
+   "from": "p_shach_informer",
+   "to": "p_rema_informer",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 388:67:1"
+   ],
+   "quote_he": "דין זה שכתבו הר\"ב והר\"ש בן צמח לא נהירא לי",
+   "evidence": "explicit"
+  }
+ ]
+}

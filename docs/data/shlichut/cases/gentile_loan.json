@@ -1,0 +1,179 @@
+{
+ "case": {
+  "id": "gentile_loan",
+  "title": "Loan through a gentile",
+  "summary": "An Israelite who owes a gentile with interest passes the money to a second Israelite, who will pay the interest; if he set him before the gentile, it is permitted. How, if there is no agency for a gentile? Rav Ashi's two suggestions, that gentiles lack agency only in teruma, or only as our agents and not we as theirs, are both called a fabrication. Rav Papa: the gentile took the money and gave it by hand.",
+  "refs": [
+   "Bava Metzia 71b:4",
+   "Bava Metzia 71b:6",
+   "Bava Metzia 71b:7",
+   "Bava Metzia 71b:8",
+   "Bava Metzia 71b:9",
+   "Bava Metzia 71b:10",
+   "Bava Metzia 71b:11",
+   "Bava Metzia 71b:12",
+   "Bava Metzia 71b:13",
+   "Bava Metzia 71b:14",
+   "Bava Metzia 72a:1",
+   "Bava Metzia 72a:2"
+  ],
+  "features": {
+   "question": "chalot",
+   "agent": "gentile"
+  },
+  "features_note": "Whether the first Israelite passes the money on as the gentile's agent, so that the loan is the gentile's (Rashi on Bava Metzia 71b:4:3, 'דשלוחו הוא'). 'כיון דאין שליחות לגוי' (71b:6): here the gentile is the sender."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_loan_manoach",
+   "authority": "baraita_bm_71b",
+   "case": "gentile_loan",
+   "stance": "not_this_principle",
+   "according_to": "rav_huna_b_manoach",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 71b:7"
+   ],
+   "quote_he": "הניחם על גבי קרקע והיפטר",
+   "note": "Said in the name of Rav Acha son of Rav Ika. The Gemara asks what is new in it, and moves to Rav Papa's answer. Only the reading of the baraita is given up: the Shulchan Arukh permits this too (Yoreh De'ah 168:3)."
+  },
+  {
+   "id": "p_baraita_loan_papa",
+   "authority": "baraita_bm_71b",
+   "case": "gentile_loan",
+   "stance": "not_this_principle",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 71b:8"
+   ],
+   "quote_he": "כגון שנטל ונתן ביד",
+   "note": "The gentile himself received the money and gave it to the second Israelite, so no agent is needed. New in it: we do not say he gave it with the Israelite's intent."
+  },
+  {
+   "id": "p_ashi_gentile_teruma_only",
+   "authority": "rav_ashi",
+   "case": "gentile_loan",
+   "stance": "yesh",
+   "conditions": "outside teruma",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 71b:9",
+    "Bava Metzia 71b:10",
+    "Bava Metzia 71b:11"
+   ],
+   "quote_he": "אבל בכל התורה כולה – יש שליחות לגוי",
+   "note": "Rejected: agency in the whole Torah is itself learned from teruma."
+  },
+  {
+   "id": "p_ashi_gentile_sender",
+   "authority": "rav_ashi",
+   "case": "gentile_loan",
+   "stance": "yesh",
+   "conditions": "an Israelite as a gentile's agent, not a gentile as ours",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 71b:12",
+    "Bava Metzia 71b:13"
+   ],
+   "quote_he": "אבל אנן לדידהו הוינא להו שליח",
+   "note": "The second version, also rejected: 'מה אתם בני ברית' speaks of the sender too."
+  },
+  {
+   "id": "p_ravina_gentile",
+   "authority": "ravina",
+   "case": "gentile_loan",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "gentile"
+     ]
+    },
+    "text": "a gentile"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 71b:14",
+    "Bava Metzia 72a:2"
+   ],
+   "quote_he": "נהי דשליחות לגוי לית ליה, זכיה מדרבנן אית ליה",
+   "note": "Ravina grants there is no agency, but suggests a rabbinic power to acquire, as for a minor. That suggestion is rejected: an Israelite minor will come to have agency, a gentile will not (72a:2)."
+  },
+  {
+   "id": "p_rambam_gentile",
+   "authority": "rambam",
+   "case": "gentile_loan",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "gentile"
+     ]
+    },
+    "text": "a gentile, as agent or as sender"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Agents and Partners 2:1",
+    "Mishneh Torah, Creditor and Debtor 5:3",
+    "Mishneh Torah, Ownerless Property and Gifts 4:6"
+   ],
+   "quote_he": "אין העכו\"ם נעשה שליח לדבר מן הדברים שבעולם",
+   "note": "In the loan (Creditor and Debtor 5:3) he forbids it even if the second borrower was set before the gentile, until the gentile takes his money and gives it by hand."
+  },
+  {
+   "id": "p_sa_gentile",
+   "authority": "shulchan_arukh",
+   "case": "gentile_loan",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "gentile"
+     ]
+    },
+    "text": "a gentile, as agent or as sender"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 188:1",
+    "Shulchan Arukh, Choshen Mishpat 243:14",
+    "Shulchan Arukh, Yoreh De'ah 168:1",
+    "Shulchan Arukh, Yoreh De'ah 168:2"
+   ],
+   "quote_he": "וכן אין ישראל נעשה שליח לעכו\"ם לדבר מהדברים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ashi_versions",
+   "type": "alternative_reading",
+   "from": "p_ashi_gentile_sender",
+   "to": "p_ashi_gentile_teruma_only",
+   "status": "rejected",
+   "refs": [
+    "Bava Metzia 71b:12"
+   ],
+   "quote_he": "איכא דאמרי, אמר רב אשי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

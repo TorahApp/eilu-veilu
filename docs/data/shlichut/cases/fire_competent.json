@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "fire_competent",
+  "title": "Fire sent by an agent",
+  "summary": "One who sends a fire by the hand of a competent person: the competent person is liable. The Gemara asks why the sender is not, since a person's agent is like himself, and answers that there is no agent for a transgression: 'the master's words and the pupil's words, whose does one obey?'",
+  "refs": [
+   "Kiddushin 42b:6",
+   "Kiddushin 42b:7",
+   "Bava Kamma 59b:11"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "general",
+   "agent": "bound",
+   "matter": "maaseh"
+  },
+  "features_note": "Who is liable for the damage (Bava Kamma 59b:11). No verse singles the case out; it falls under the general rule 'דאין שליח לדבר עבירה' (Kiddushin 42b:7). The agent is himself liable ('פיקח חייב', 42b:6). The deed is setting the fire ('השולח את הבערה', Bava Kamma 59b:11)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_fire",
+   "authority": "mishna_bk_59b",
+   "case": "fire_competent",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 42b:6",
+    "Kiddushin 42b:7"
+   ],
+   "quote_he": "שאני התם דאין שליח לדבר עבירה",
+   "note": "Tosafot (Bava Kamma 56a:4:2) infer that the sender is exempt even by the law of Heaven, unlike one who sent a deaf-mute, a shoteh or a minor."
+  },
+  {
+   "id": "p_rambam_fire",
+   "authority": "rambam",
+   "case": "fire_competent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "verse": [
+      "general"
+     ]
+    },
+    "text": "a transgression, by the general rule ('ובכל התורה כלה אין שליח לדבר עברה', Trespass 7:2)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Damages to Property 14:6",
+    "Mishneh Torah, Trespass 7:2"
+   ],
+   "quote_he": "זה הפקח שהבעיר חיב לשלם והשולח פטור"
+  },
+  {
+   "id": "p_sa_fire",
+   "authority": "shulchan_arukh",
+   "case": "fire_competent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "chiyuv"
+     ],
+     "verse": [
+      "general"
+     ]
+    },
+    "text": "a transgression, by the general rule"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 418:8"
+   ],
+   "quote_he": "זה הפקח שהבעיר חייב לשלם והשולח פטור"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_fire",
+   "type": "rules_like",
+   "from": "p_rambam_fire",
+   "to": "p_mishna_fire",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 14:6:1"
+   ],
+   "quote_he": "שלח את הבעירה ביד פקח וכו'. משנה שם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_fire",
+   "type": "rules_like",
+   "from": "p_sa_fire",
+   "to": "p_mishna_fire",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 418:22"
+   ],
+   "quote_he": "שם דין ו' ושם במשנה",
+   "evidence": "commentator"
+  }
+ ]
+}

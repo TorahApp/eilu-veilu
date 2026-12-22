@@ -210,6 +210,21 @@ class JointFit(unittest.TestCase):
         fill = sl.search(sl.clash_pairs(atoms), ["law_level"], SP, "t")
         self.assertEqual(fill, {("c2", "law_level"): "torah", ("c3", "law_level"): "torah"})
 
+    def test_search_does_not_ask_again_about_a_settled_pair(self):
+        atoms = [atom("c1", "yesh"), atom("c2", "ein"), atom("c3", "yesh"), atom("c4", "ein")]
+        settled, real = [], sl.sep
+
+        def sep(pair, S, sp, fill):
+            ids = tuple(a["row"] for a in pair)
+            self.assertFalse(any(ids == p and f.items() < fill.items() for p, f in settled), (ids, fill))
+            found = real(pair, S, sp, fill)
+            settled.extend([(ids, dict(fill))] if found == sl.YES else [])
+            return found
+
+        with mock.patch.object(sl, "sep", sep):
+            fill = sl.search(sl.clash_pairs(atoms), ["law_level", "stipulation"], SP, "t")
+        self.assertEqual(len(fill), 4)
+
     def test_fill_respects_the_case_rows_own_condition(self):
         """c2's unknown law_level must lie inside its own row's `when`: no fill may set it to torah."""
         m = logic_map([pos("a", "x", "c1", "yesh"), pos("b", "x", "c2", "ein", **when(law_level=["rabbinic"]))],

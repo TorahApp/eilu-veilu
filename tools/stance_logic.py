@@ -164,12 +164,13 @@ def disjoint(pairs):
 
 def search(pairs, S, sp, label, budget=NODE_BUDGET):
     """The fill with the fewest assigned values under which S separates every pair, or None if no fill does (always
-    None when some unknown has no allowed value)."""
+    None when some unknown has no allowed value). A pair that is settled stays settled as the fill grows, so only the
+    undecided pairs are passed down."""
     if sp["empty"]:
         return None
     best, nodes, seen = [None], [0], set()
 
-    def visit(fill):
+    def visit(fill, pairs):
         key = frozenset(fill.items())
         if key in seen:  # reached by another order of the same choices; its subtree is already searched
             return
@@ -187,9 +188,9 @@ def search(pairs, S, sp, label, budget=NODE_BUDGET):
             best[0] = dict(fill)
             return
         for opt in min(([o for g in S for o in options(p, g, sp, fill)] for p in undecided), key=len):
-            visit(fill | opt)
+            visit(fill | opt, undecided)
 
-    visit({})
+    visit({}, pairs)
     return best[0]
 
 

@@ -1,0 +1,128 @@
+{
+ "case": {
+  "id": "gentile_teruma",
+  "title": "Gentile separates teruma",
+  "summary": "A gentile who separated an Israelite's teruma, even with permission: it is not teruma. R. Yannai learns from 'גם אתם' that, as you are members of the covenant, so must your agent be.",
+  "refs": [
+   "Kiddushin 41b:10",
+   "Kiddushin 41b:12",
+   "Kiddushin 41b:13",
+   "Gittin 23b:3",
+   "Gittin 23b:4",
+   "Gittin 23b:5"
+  ],
+  "features": {
+   "question": "chalot",
+   "agent": "gentile",
+   "matter": "maaseh"
+  },
+  "features_note": "Whether the teruma takes effect ('אין תרומתו תרומה', Gittin 23b:3). A gentile: 'מה אתם בני ברית, אף שלוחכם בני ברית' (Kiddushin 41b:10). The deed is separating teruma ('גוי שתרם', Gittin 23b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_gentile_teruma",
+   "authority": "mishna_terumot_1_1",
+   "case": "gentile_teruma",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "gentile"
+     ]
+    },
+    "text": "a gentile agent"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 23b:3"
+   ],
+   "quote_he": "גוי שתרם של ישראל, אפילו ברשות – אין תרומתו תרומה"
+  },
+  {
+   "id": "p_yannai_gentile",
+   "authority": "r_yannai",
+   "case": "gentile_teruma",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "gentile"
+     ]
+    },
+    "text": "one who is not a member of the covenant"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 41b:10",
+    "Gittin 23b:5"
+   ],
+   "quote_he": "מה אתם בני ברית, אף שלוחכם בני ברית",
+   "note": "In Gittin the school of R. Yannai answers R. Elazar, who read the verse as requiring an Israelite: a slave is a member of the covenant (Rashi 23b:5:2)."
+  },
+  {
+   "id": "p_rambam_gentile_teruma",
+   "authority": "rambam",
+   "case": "gentile_teruma",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "gentile"
+     ]
+    },
+    "text": "a gentile agent"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 4:1",
+    "Mishneh Torah, Heave Offerings 4:2"
+   ],
+   "quote_he": "ואין עושין שליח עכו\"ם שנאמר גם אתם מה אתם בני ברית אף שלוחכם בני ברית"
+  },
+  {
+   "id": "p_sa_gentile_teruma",
+   "authority": "shulchan_arukh",
+   "case": "gentile_teruma",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "agent": [
+      "gentile"
+     ]
+    },
+    "text": "a gentile agent"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:30"
+   ],
+   "quote_he": "ועובד כוכבים שתרם של ישראל אפי' ברשותו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mishna_gentile_verse",
+   "type": "follows_from",
+   "from": "p_mishna_gentile_teruma",
+   "to": "p_yannai_gentile",
+   "refs": [
+    "Gittin 23b:4",
+    "Gittin 23b:5"
+   ],
+   "quote_he": "לא; מה אתם בני ברית, אף שלוחכם בני ברית",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

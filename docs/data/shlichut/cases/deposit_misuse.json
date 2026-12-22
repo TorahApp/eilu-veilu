@@ -1,0 +1,109 @@
+{
+ "case": {
+  "id": "deposit_misuse",
+  "title": "Misusing a deposit by agent",
+  "summary": "Is a keeper who told his slave or agent to lay hands on a deposit liable as if he had done it himself? Beit Hillel learn that he is from 'על כל דבר פשע'. Beit Shammai use those words to make him liable for the intent alone.",
+  "refs": [
+   "Kiddushin 42b:10",
+   "Kiddushin 42b:11",
+   "Kiddushin 42b:12",
+   "Kiddushin 42b:13",
+   "Bava Metzia 44a:1",
+   "Bava Metzia 44a:2"
+  ],
+  "features": {
+   "question": "chiyuv",
+   "verse": "includes",
+   "agent": "bound",
+   "matter": "maaseh",
+   "mission": "done"
+  },
+  "features_note": "The keeper's liability (Kiddushin 42b:11). 'אמר לעבדו ולשלוחו מנין – תלמוד לומר: ״על כל דבר פשע״' (42b:12), by Beit Hillel's reading. The agent laid hands on it as he was told ('שישלח יד וכן עשה', Rashi on Bava Metzia 44a:2:1). A slave, and so any ordinary agent, is himself liable: 'אשה ועבד – בני חיובא נינהו' (Bava Metzia 10b:13); being bound means that he too is warned against it (Rashi on Bava Metzia 10b:11:1, 'שאף הוא מוזהר על הדבר'). The deed is 'שלח ידו במלאכת רעהו' (42b:12)."
+ },
+ "positions": [
+  {
+   "id": "p_hillel_deposit",
+   "authority": "beit_hillel",
+   "case": "deposit_misuse",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 42b:12",
+    "Kiddushin 42b:13",
+    "Bava Metzia 44a:2"
+   ],
+   "quote_he": "אמר לעבדו ולשלוחו מנין – תלמוד לומר: ״על כל דבר פשע״",
+   "note": "The line answers Beit Shammai's question; the Gemara gives it to Beit Hillel ('הניחא לבית הלל', 42b:13)."
+  },
+  {
+   "id": "p_shammai_deposit",
+   "authority": "beit_shammai",
+   "case": "deposit_misuse",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 42b:13"
+   ],
+   "quote_he": "לבית שמאי, דמוקמי ליה להאי קרא במחשבה כמעשה",
+   "note": "They use the verse for intent, so it does not teach about an agent. For them the Gemara needs a different second verse to pair with me'ilah: slaughter and sale by a thief (43a:1)."
+  },
+  {
+   "id": "p_rambam_deposit",
+   "authority": "rambam",
+   "case": "deposit_misuse",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 3:11"
+   ],
+   "quote_he": "או על יד בנו ועבדו ושלוחו הרי זה גזלן",
+   "note": "The Rambam adds 'his son' to the baraita's slave and agent and does not say that the son is of age; a minor cannot be an agent (Agents and Partners 2:2)."
+  },
+  {
+   "id": "p_sa_deposit",
+   "authority": "shulchan_arukh",
+   "case": "deposit_misuse",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 292:5"
+   ],
+   "quote_he": "השולח יד בפקדון על ידו או ע\"י שלוחו ה\"ז גזלן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_deposit",
+   "type": "rules_like",
+   "from": "p_rambam_deposit",
+   "to": "p_hillel_deposit",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 3:11:1",
+    "Bava Metzia 44a:2"
+   ],
+   "quote_he": "מפורש בהמפקיד (דף מ\"ד) בברייתא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_deposit",
+   "type": "rules_like",
+   "from": "p_sa_deposit",
+   "to": "p_hillel_deposit",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 292:12"
+   ],
+   "quote_he": "ברייתא שם אליבא דב\"ה",
+   "evidence": "commentator"
+  }
+ ]
+}

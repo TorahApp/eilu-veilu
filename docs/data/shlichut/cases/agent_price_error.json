@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "agent_price_error",
+  "title": "Agent errs in price",
+  "summary": "When brothers divide an estate, an error of less than a sixth stands. Rava: only if no agent was appointed; if one was, the sender can say 'I sent you to improve matters, not to spoil them'.",
+  "refs": [
+   "Kiddushin 42b:2",
+   "Kiddushin 42b:3"
+  ],
+  "features": {
+   "question": "chalot",
+   "mission": "deviated"
+  },
+  "features_note": "Whether the transaction binds the sender (Kiddushin 42b:3). An agent who errs has not done what he was sent for: 'לתקוני שדרתיך ולא לעוותי' (42b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_price",
+   "authority": "rava",
+   "case": "agent_price_error",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "mission": [
+      "deviated"
+     ]
+    },
+    "text": "the agent spoiled what he was sent to improve"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 42b:3"
+   ],
+   "quote_he": "לתקוני שדרתיך ולא לעוותי"
+  },
+  {
+   "id": "p_rambam_price",
+   "authority": "rambam",
+   "case": "agent_price_error",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "mission": [
+      "deviated"
+     ]
+    },
+    "text": "the agent disobeyed or erred"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Agents and Partners 1:2"
+   ],
+   "quote_he": "שליח שעבר על דברי משלחו לא עשה כלום. וכן אם טעה בכל שהוא"
+  },
+  {
+   "id": "p_sa_price",
+   "authority": "shulchan_arukh",
+   "case": "agent_price_error",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "mission": [
+      "deviated"
+     ]
+    },
+    "text": "the agent disobeyed or erred"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 182:2",
+    "Shulchan Arukh, Choshen Mishpat 182:3",
+    "Shulchan Arukh, Choshen Mishpat 123:5"
+   ],
+   "quote_he": "טעה וקנה ביוקר אפי' בכל שהוא המקח בטל",
+   "note": "182:2: an agent who disobeyed did nothing, but only if he told the seller he was an agent; otherwise the purchase stands, and the matter is between him and the one who sent him ('נקנה המקח ויהיה הדין בינו ובין זה ששלחו')."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_price",
+   "type": "rules_like",
+   "from": "p_rambam_price",
+   "to": "p_rava_price",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Agents and Partners 1:2:2"
+   ],
+   "quote_he": "לא אמרן אלא היכא דלא שוי שליח",
+   "evidence": "commentator"
+  }
+ ]
+}
