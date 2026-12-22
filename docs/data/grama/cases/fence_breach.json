@@ -1,0 +1,130 @@
+{
+ "case": {
+  "id": "fence_breach",
+  "title": "Fence breached before an animal",
+  "summary": "Someone broke down a fence in front of another's animal, and it went out. R. Yehoshua exempts him by human law; the Gemara says that the wall was a weak one, since for a sound wall he would be liable by human law too. Liable for what: the wall, the animal, or the harm it does?",
+  "refs": [
+   "Bava Kamma 55b:19",
+   "Bava Kamma 55b:20",
+   "Bava Kamma 56a:1",
+   "Bava Kamma 56a:13"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "through"
+  },
+  "features_note": "'פטור מדיני אדם' (Bava Kamma 55b:19). The animal goes out by itself: 'ופורץ גדר בפני בהמת חבירו ממילא נפקא' (the Rosh in Me'irat Einayim on Choshen Mishpat 386:1)."
+ },
+ "positions": [
+  {
+   "id": "p_yehoshua_fence",
+   "authority": "r_yehoshua",
+   "case": "fence_breach",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ]
+    },
+    "text": "by human law; a weak wall, which is due to come down"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 55b:19",
+    "Bava Kamma 55b:20",
+    "Bava Kamma 56a:1"
+   ],
+   "quote_he": "בכותל רעוע"
+  },
+  {
+   "id": "p_tosafot_fence",
+   "authority": "tosafot",
+   "case": "fence_breach",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Kamma 55b:20:1"
+   ],
+   "quote_he": "אכותל דאבהמה ודאי לא מיחייב בפריצת גדר בעלמא דאין זה אלא גרמא בעלמא",
+   "note": "For the animal he is exempt even if the wall was sound; the liability for a sound wall is for the wall. Rashi (55b:20:1) says the same: that he did with his own hands."
+  },
+  {
+   "id": "p_rambam_fence",
+   "authority": "rambam",
+   "case": "fence_breach",
+   "stance": "split",
+   "conditions": "liable if the fence was strong and sound; exempt if the wall was weak",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Damages to Property 4:2"
+   ],
+   "quote_he": "אם היה גדר חזק ובריא חיב. ואם היה כתל רעוע פטור בדיני אדם וחיב בדיני שמים",
+   "note": "He speaks of harm that the animal did once it was out. The Maggid Mishneh (4:2:1): others, the Raavad among them, explain it of the animal itself being lost."
+  },
+  {
+   "id": "p_sa_fence",
+   "authority": "shulchan_arukh",
+   "case": "fence_breach",
+   "stance": "split",
+   "conditions": "liable if the fence was sound and strong; exempt if the wall was weak",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 396:4"
+   ],
+   "quote_he": "אם היה גדר בריא וחזק חייב"
+  },
+  {
+   "id": "p_rema_fence",
+   "authority": "rema",
+   "case": "fence_breach",
+   "stance": "ein",
+   "conditions": "for harm the animal does, unless he struck it and set it on the harm",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 396:4"
+   ],
+   "quote_he": "וי\"א דאינו חייב בנזקי הבהמה אלא אם הכישה והזמינה לנזק וכן עיקר",
+   "note": "He also cites some who exempt him even for the animal itself, if it is lost."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_fence",
+   "type": "rules_like",
+   "from": "p_rambam_fence",
+   "to": "p_yehoshua_fence",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 4:2:1"
+   ],
+   "quote_he": "ברייתא (דף נ\"ה:) וסוגיא בגמרא שם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rema_sa_fence",
+   "type": "opposes",
+   "from": "p_rema_fence",
+   "to": "p_sa_fence",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 396:4"
+   ],
+   "quote_he": "וי\"א דאינו חייב בנזקי הבהמה",
+   "evidence": "commentator"
+  }
+ ]
+}

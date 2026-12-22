@@ -1,0 +1,262 @@
+{
+ "id": "grama",
+ "he": "גרמא וגרמי",
+ "en": "Indirect damage (grama and garmi): whether someone who causes another a loss of money or property, without doing the damage directly with his own hands, answers for it. Some such losses are called grama, and 'grama in damages is exempt' (גרמא בנזקין פטור); others are called garmi, and R. Meir judges them (דאין דינא דגרמי). Each case says which of four questions it answers: must he pay by human law; is he liable by the law of Heaven; is it forbidden to cause the harm, so that he must stop or keep away; and is the liability for garmi law, rather than a fine or a rabbinic rule. Yes: the answer to that question is yes. No: it is no. A yes to one question is not a yes to another. A ruling that turns out to be about damage done by hand is neither. Left out: causing work indirectly on Shabbat, indirect killing and bodily injury, damage that cannot be seen (unless a source ties it to garmi), and what causes money (דבר הגורם לממון), which has its own map.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "pay",
+   "heaven",
+   "forbidden",
+   "din"
+  ],
+  "deed": [
+   "by_hand",
+   "himself",
+   "through"
+  ],
+  "loss": [
+   "thing",
+   "claim",
+   "worth"
+  ],
+  "intent": [
+   "meant",
+   "unmeant",
+   "forced"
+  ],
+  "sure": [
+   "sure",
+   "unsure"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "pay": "must he pay by human law? (בדיני אדם)",
+    "heaven": "is he liable by the law of Heaven? (בדיני שמים)",
+    "forbidden": "is it forbidden, so that he must stop or keep away? (גרמא בניזקין אסור)",
+    "din": "is garmi law, and not a fine or a rabbinic rule? (דינא או קנסא)"
+   }
+  },
+  "deed": {
+   "label": "how the harm is done",
+   "values": {
+    "by_hand": "with his own hands (בידים)",
+    "himself": "he himself does it, but indirectly: by a word, by showing, by leaving things be, or without touching what is lost (עושה הוא עצמו היזק)",
+    "through": "something else finishes it: a person, an animal, the wind, the sun, a fall (ממילא)"
+   }
+  },
+  "loss": {
+   "label": "what is lost",
+   "values": {
+    "thing": "the property itself, ruined, forbidden or taken",
+    "claim": "a debt or a lien, not property in itself (אין גופו ממון)",
+    "worth": "its value or use, while the thing is still there (כדקיימא קיימא)"
+   }
+  },
+  "intent": {
+   "label": "his intent",
+   "values": {
+    "meant": "he meant it, or did it of his own accord (מתכוון, מעצמו)",
+    "unmeant": "he erred, or did not mean harm (לא נתכוון להזיק)",
+    "forced": "he was forced (אנסוהו)"
+   }
+  },
+  "sure": {
+   "label": "was the harm sure to follow",
+   "values": {
+    "sure": "sure to come (ברי היזקא)",
+    "unsure": "only sometimes or unlikely (רוח שאינה מצויה, לא עבידא דאכלה)"
+   }
+  }
+ },
+ "search_terms": [
+  "ד(?:ינא|יני|ין) דגרמי",
+  "גרמא ב(?:נזקין|ניזקין|נזיקין)",
+  "גור(?:ם|מת) להזיק",
+  "גרמ?(?:ם|ו)? (?:לו )?ל(?:אבד|הזיק|פחות)",
+  "משום גורם",
+  "מדיני אדם וח(?:י)?יב בד(?:י)?ני שמים"
+ ],
+ "cases": [
+  "vineyard_partition",
+  "moneychanger",
+  "dyer_and_vine",
+  "judge_error",
+  "judge_no_mandate",
+  "judge_unfit",
+  "firstborn_ruling",
+  "burned_document",
+  "burned_forced",
+  "forgave_sold_debt",
+  "lien_damage",
+  "coin_into_sea",
+  "worth_spoiled",
+  "cushions_removed",
+  "informer",
+  "informer_forced",
+  "law_or_fine",
+  "sun_shut_in",
+  "stood_before_animal",
+  "fence_breach",
+  "crops_bent",
+  "false_witnesses",
+  "scribe_trustee",
+  "ban_until_removed",
+  "law_of_heaven",
+  "poison",
+  "fanned_with_wind",
+  "chaff_pays",
+  "chaff_distance",
+  "ladder_dovecote",
+  "bloodletters_ravens",
+  "stench_water"
+ ],
+ "open_questions": [
+  {
+   "q": "Rabba exempts one who burns a document, knocks a coin into the sea, spoils a coin's stamp or an animal's ear, or pulls cushions away, and the Rif and the Maggid Mishneh say that he does not judge garmi. Yet our Gemara has Rabba say that one who shows another's property of his own accord is liable, 'as if he took and gave by hand' (Bava Kamma 117a:12). Is showing worse for him, close to an act by hand? Or is the name wrong? The Shach (386:1:6) quotes this line in the name of Rava, and says that Rava is one who judges garmi (25:5:2), while Be'er HaGolah (388:10) has Rabba. No source that raises the contradiction was found for this map.",
+   "refs": [
+    "Bava Kamma 117a:12",
+    "Bava Kamma 98a:11",
+    "Bava Kamma 26b:10",
+    "Maggid Mishneh on Mishneh Torah, One Who Injures a Person or Property 7:11:2",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:1:6",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:2",
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 388:10"
+   ]
+  },
+  {
+   "q": "What sets garmi apart from grama? The Ri gives two answers: he himself does the harm, and the harm comes at the moment of the act. Tosafot find both hard: a judge who declared the impure pure is liable by R. Meir even where the owner himself mixed it with his produce. The Ritzba answers that it is a fine for harm that is common. For the Rambam, as the Sma and the Shach read him, and for Rashi, as the Shach reads him, there is no difference, and the passages that exempt grama follow those who do not judge garmi. On the Shulchan Arukh they part: the Sma reads him like the Rambam, and the Shach says that he separates garmi from grama, with the Rif, the Ramban and the Rashba.",
+   "refs": [
+    "Tosafot on Bava Batra 22b:12:2",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 386:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:4:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:4:3"
+   ]
+  },
+  {
+   "q": "If the Rambam makes no such difference, and 'whoever causes damage to another's property must pay' (Injury 7:7), why does he exempt poison set before an animal, a weak wall, and grain bent toward a fire that needs an uncommon wind? The Maggid Mishneh asks only how his ruling on fanning a fire fits with chaff on the wind. On hired witnesses the Sma does ask how the exemption fits with garmi, and answers that the witnesses are the main cause; but he is explaining the Shulchan Arukh. No answer was found for the poison, which the Rambam exempts, against the cushions and the sun, where he makes a man pay.",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 7:7",
+    "Mishneh Torah, Damages to Property 4:2",
+    "Mishneh Torah, Damages to Property 14:14",
+    "Mishneh Torah, One Who Injures a Person or Property 7:8",
+    "Mishneh Torah, One Who Injures a Person or Property 6:12",
+    "Mishneh Torah, Testimony 17:7",
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 14:7:5",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 32:3"
+   ]
+  },
+  {
+   "q": "Do the Ri and the Rosh hold one who knocks a coin into the sea, or spoils its stamp, liable? The Rema, the Sma and the Shach say that they exempt him, like Rabba. Be'er HaGolah could not find this in Tosafot or the Rosh, and argues that by their two distinctions he is liable.",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 386:3",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 386:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:7:1",
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 386:7"
+   ]
+  },
+  {
+   "q": "In which case did Rafram press Rav Ashi? On the burned document Rashi says that Rav Ashi had burned it himself as a child (98b:5:3); on the forgiven debt he says that the case came before Rav Ashi as judge (Ketubot 86a:5:1). The Gemara has the same words in both places.",
+   "refs": [
+    "Bava Kamma 98b:5",
+    "Ketubot 86a:5",
+    "Rashi on Bava Kamma 98b:5:3",
+    "Rashi on Ketubot 86a:5:1"
+   ]
+  },
+  {
+   "q": "Can the fine be extended? The Rema writes that some hold one liable for any grama that is common and usual, and cites from it the case of a man who tells a gentile buyer that the goods are not worth the price. The Shach answers that no one said this of every grama: the Sages fined only the cases that the Gemara names, and nothing is to be added. The Sma, on the trustee, holds that by this view he too pays if it is common; the Shach disagrees.",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 386:3",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 386:8",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:24:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:25:1"
+   ]
+  },
+  {
+   "q": "Does garmi need intent? The Rambam and the Shulchan Arukh exempt a judge who erred in a plain matter, since 'though he caused harm, he did not mean to harm', yet make a moneychanger who erred pay. The Kesef Mishneh reports from the Rif a general rule, that R. Meir makes only one who means it pay; that leaves the moneychanger hard. The Sma answers for the judge alone: in the rest of garmi a man pays even if he did not mean it, but a judge who had to pay would never judge. The Rif's own words, as the Shach quotes them, also set the judge apart from damages. The Shach gives another answer, to Tosafot's question on R. Meir and not to one on the Rambam: a moneychanger pays only if he was told 'I rely on you' or it was evident, and so is like one who accepted to pay, but a judge's own conscience compels him to rule ('דלביה אנסיה'). No commentator was found who asks this on the Rambam.",
+   "refs": [
+    "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:1",
+    "Mishneh Torah, Hiring 10:5",
+    "Shulchan Arukh, Choshen Mishpat 25:1",
+    "Shulchan Arukh, Choshen Mishpat 306:6",
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 25:6",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:1:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:2"
+   ]
+  },
+  {
+   "q": "Whose view is Ravina's on chaff? Tosafot (Bava Batra 26a:4:1) call the one who answers him Amemar, and so does the Shach; our Gemara has Mareimar. Tosafot say there that he could go further than Mar bar Rav Ashi and require payment too.",
+   "refs": [
+    "Bava Batra 26a:3",
+    "Tosafot on Bava Batra 26a:4:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 418:4:1"
+   ]
+  },
+  {
+   "q": "The codes state the rule of the broken vineyard partition without saying that the owner is responsible for the neighbour's grain. The Rambam holds that no one can make forbidden what is not his (Diverse Species 5:8), which is the view that Tosafot set against this baraita. Does he then hold that there is nothing to pay? No commentator was read on this.",
+   "refs": [
+    "Bava Kamma 100b:1",
+    "Tosafot on Bava Kamma 100a:9:1",
+    "Mishneh Torah, Diverse Species 7:17",
+    "Mishneh Torah, Diverse Species 5:8",
+    "Shulchan Arukh, Yoreh De'ah 296:47"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 336:1",
+   "reason": "A physician who erred and injured or killed: bodily injury, not loss of property."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 395:1",
+   "reason": "Setting another's dog on a person: bodily injury."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 418:7",
+   "reason": "Sending a fire by the hand of a deaf-mute, a shoteh or a minor: a case in the map of agency (shlichut)."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 420:11",
+   "reason": "Shutting a man in a room so that he cannot work: injury to a person."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 420:25",
+   "reason": "Shouting in a man's ear and deafening him: bodily injury."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 420:32",
+   "reason": "Frightening a man until he falls ill: bodily injury."
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 2:19",
+   "reason": "Setting another's dog on a person: bodily injury."
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 14:5",
+   "reason": "Sending a fire by the hand of a deaf-mute, a shoteh or a minor: a case in the map of agency (shlichut)."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 2:7",
+   "reason": "Frightening a man until he falls ill: bodily injury."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 7:5",
+   "reason": "Purification water and a purification cow made unfit: damage that cannot be seen, which has laws of its own."
+  },
+  {
+   "ref": "Mishneh Torah, Kings and Wars 11:6",
+   "reason": "The words 'caused' and 'to destroy' in a passage on the Messiah; not about damages."
+  }
+ ]
+}

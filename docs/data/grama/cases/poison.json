@@ -1,0 +1,106 @@
+{
+ "case": {
+  "id": "poison",
+  "title": "Poison set before an animal",
+  "summary": "Someone put poison in front of another's animal, and it ate. A baraita exempts him by human law, though he is liable by the law of Heaven. The animal should not have eaten it.",
+  "refs": [
+   "Bava Kamma 47b:8",
+   "Bava Kamma 47b:9",
+   "Bava Kamma 47b:10",
+   "Bava Kamma 47b:11",
+   "Bava Kamma 56a:8"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "through",
+   "loss": "thing",
+   "sure": "unsure"
+  },
+  "features_note": "'פטור מדיני אדם' (Bava Kamma 47b:9). The animal eats it by itself ('הויא לה שלא תאכל'). 'סם המות הוא דלא עבידא דאכלה' (47b:9)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_poison",
+   "authority": "baraita_bk_47b",
+   "case": "poison",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ]
+    },
+    "text": "by human law; by the Gemara's explanation, since the animal should not have eaten it ('הויא לה שלא תאכל')"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 47b:9",
+    "Bava Kamma 47b:10"
+   ],
+   "quote_he": "הנותן סם המות לפני בהמת חבירו – פטור מדיני אדם, וחייב בדיני שמים",
+   "note": "The Gemara explains that the same holds for fruit, which an animal does eat; another answer is that the poison meant is itself a kind of fruit (47b:11). So the exemption does not rest on the animal being unlikely to eat."
+  },
+  {
+   "id": "p_rambam_poison",
+   "authority": "rambam",
+   "case": "poison",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ]
+    },
+    "text": "by human law"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Damages to Property 4:2"
+   ],
+   "quote_he": "וכן הנותן סם המות לפני בהמת חברו פטור מדיני אדם וחיב בדיני שמים"
+  },
+  {
+   "id": "p_shach_poison",
+   "authority": "siftei_kohen",
+   "case": "poison",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ]
+    },
+    "text": "by human law"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:23:2"
+   ],
+   "quote_he": "הנותן סם המות לפני בהמת חבירו פטור מדיני אדם דלא הוי אלא גרמא",
+   "note": "He is surprised that the Shulchan Arukh nowhere brings this. He would exempt one who mixed poison into fodder too."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_poison",
+   "type": "rules_like",
+   "from": "p_rambam_poison",
+   "to": "p_baraita_poison",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 4:2:2"
+   ],
+   "quote_he": "וכן הנותן סם המות וכו'. מבואר שם",
+   "evidence": "commentator"
+  }
+ ]
+}

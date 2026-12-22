@@ -1,0 +1,145 @@
+{
+ "case": {
+  "id": "stood_before_animal",
+  "title": "Animal turned into another's crops",
+  "summary": "Rav holds liable one who stands another's animal over someone's grain. The Gemara takes it to mean even if he only stood in front of it, so that it could not turn away. Abaye reminds Rav Yosef that he taught it as striking the animal.",
+  "refs": [
+   "Bava Kamma 56b:2",
+   "Bava Kamma 56b:3"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "through",
+   "loss": "thing"
+  },
+  "features_note": "'חייב' (Bava Kamma 56b:2). The animal eats another's grain."
+ },
+ "positions": [
+  {
+   "id": "p_rav_stood",
+   "authority": "rav",
+   "case": "stood_before_animal",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 56b:2"
+   ],
+   "quote_he": "מעמיד – פשיטא! לא צריכא, דקם לה באפה"
+  },
+  {
+   "id": "p_rav_struck",
+   "authority": "rav",
+   "case": "stood_before_animal",
+   "stance": "not_this_principle",
+   "according_to": "rav_yosef",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 56b:3"
+   ],
+   "quote_he": "אמר ליה אביי לרב יוסף: הכישה אמרת לן",
+   "note": "He struck the animal. Abaye quotes it as Rav Yosef's own teaching."
+  },
+  {
+   "id": "p_raavad_stood",
+   "authority": "raavad",
+   "case": "stood_before_animal",
+   "stance": "yesh",
+   "according_to": "maggid_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 4:3:2"
+   ],
+   "quote_he": "ובהשגות א\"א וכ\"ש קם לה באפה",
+   "note": "In his gloss on the Rambam."
+  },
+  {
+   "id": "p_raavad_stood_comm",
+   "authority": "raavad",
+   "case": "stood_before_animal",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 4:3:2"
+   ],
+   "quote_he": "קם לה באפה גרמא בלחוד הוא ופטור וכ\"כ הוא עצמו בפירושיו"
+  },
+  {
+   "id": "p_maggid_stood",
+   "authority": "maggid_mishneh",
+   "case": "stood_before_animal",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 4:3:2"
+   ],
+   "quote_he": "דאדרבה קם לה באפה גרמא בלחוד הוא ופטור"
+  },
+  {
+   "id": "p_rema_stood",
+   "authority": "rema",
+   "case": "stood_before_animal",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 394:3"
+   ],
+   "quote_he": "אבל קם לה באפה עד שהלכה שם פטור דהוי גרמא בניזקין",
+   "note": "The Shulchan Arukh, like the Rambam (Damages to Property 4:3), names only one who stood the animal on the grain or struck it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_stood_reading",
+   "type": "alternative_reading",
+   "from": "p_rav_struck",
+   "to": "p_rav_stood",
+   "refs": [
+    "Bava Kamma 56b:3"
+   ],
+   "quote_he": "הכישה אמרת לן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_maggid_raavad",
+   "type": "opposes",
+   "from": "p_maggid_stood",
+   "to": "p_raavad_stood",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 4:3:2"
+   ],
+   "quote_he": "ולא ידעתי מהו דאדרבה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_raavad_kashya",
+   "type": "contradicts",
+   "from": "p_raavad_stood",
+   "to": "p_raavad_stood_comm",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 4:3:2"
+   ],
+   "quote_he": "ולא ידעתי מהו דאדרבה קם לה באפה גרמא בלחוד הוא ופטור וכ\"כ הוא עצמו בפירושיו",
+   "evidence": "commentator",
+   "raised_by": "maggid_mishneh",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Maggid Mishneh on Mishneh Torah, Damages to Property 4:3:2"
+    ],
+    "evidence": "commentator",
+    "according_to": "maggid_mishneh",
+    "note": "He does not explain the gloss: 'ולא ידעתי מהו'."
+   }
+  }
+ ]
+}

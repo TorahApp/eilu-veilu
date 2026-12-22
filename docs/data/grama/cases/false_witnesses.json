@@ -1,0 +1,131 @@
+{
+ "case": {
+  "id": "false_witnesses",
+  "title": "Hired false witnesses for another",
+  "summary": "Someone hired false witnesses so that another man would win money. R. Yehoshua exempts him by human law. If he had hired them for himself, the Gemara says, he would have to pay by human law too.",
+  "refs": [
+   "Bava Kamma 55b:19",
+   "Bava Kamma 56a:4"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "through",
+   "intent": "meant"
+  },
+  "features_note": "'פטור מדיני אדם' (Bava Kamma 55b:19). The witnesses and the court do the rest. He hires them to testify falsely ('השוכר עדי שקר להעיד')."
+ },
+ "positions": [
+  {
+   "id": "p_yehoshua_witnesses",
+   "authority": "r_yehoshua",
+   "case": "false_witnesses",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ]
+    },
+    "text": "by human law; he hired them for another, not for himself"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 56a:4",
+    "Bava Kamma 55b:19"
+   ],
+   "quote_he": "אילימא לנפשיה – ממונא בעי שלומי, ובדיני אדם נמי ניחייב! אלא לחבריה"
+  },
+  {
+   "id": "p_rambam_witnesses",
+   "authority": "rambam",
+   "case": "false_witnesses",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ]
+    },
+    "text": "by human law; he hired them for another, not for himself"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Testimony 17:7"
+   ],
+   "quote_he": "השוכר עדי שקר להעיד לחברו פטור מדיני אדם",
+   "note": "He says the same of a single witness who withholds testimony, which the Gemara also gives of a single witness (Bava Kamma 56a:5-6). The Sma explains the same ruling in the Shulchan Arukh; see his row."
+  },
+  {
+   "id": "p_sa_witnesses",
+   "authority": "shulchan_arukh",
+   "case": "false_witnesses",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ],
+     "deed": [
+      "through"
+     ]
+    },
+    "text": "by human law; he hired them for another, not for himself; by the Sma (32:3), because the witnesses are the main cause and not he"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 32:2"
+   ],
+   "quote_he": "השוכר עידי שקר להוציא מנה מראובן לשמעון פטור מדיני אדם",
+   "note": "The same for one who withholds his testimony (28:1)."
+  },
+  {
+   "id": "p_sma_witnesses",
+   "authority": "sma",
+   "case": "false_witnesses",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ],
+     "deed": [
+      "through"
+     ]
+    },
+    "text": "by human law; he did not testify but hired others: they are the main cause, and he can say that they should have heeded the master and not the pupil"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 32:3"
+   ],
+   "quote_he": "ועוד העדי הן עיקר הגרמא ולא השוכר",
+   "note": "He asks how this fits with garmi, which we do judge ('אף דקי\"ל כמאן דדאין דינא דגרמי'), and gives these two reasons. He comments on the Shulchan Arukh."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_witnesses",
+   "type": "rules_like",
+   "from": "p_rambam_witnesses",
+   "to": "p_yehoshua_witnesses",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Testimony 17:7:1"
+   ],
+   "quote_he": "ברייתא בבא קמא ריש פרק הכונס",
+   "evidence": "commentator"
+  }
+ ]
+}

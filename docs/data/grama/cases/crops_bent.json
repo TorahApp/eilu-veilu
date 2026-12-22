@@ -1,0 +1,154 @@
+{
+ "case": {
+  "id": "crops_bent",
+  "title": "Crops bent toward a fire",
+  "summary": "Someone bent another's standing grain toward a fire. R. Yehoshua exempts him by human law. The Gemara explains: only an uncommon wind could carry the fire there, since with a common wind he would be liable. Rav Ashi explains instead that he made it hidden, and one who lights a fire does not pay for what is hidden; by Rashi, he covered it with sheets as the fire came near.",
+  "refs": [
+   "Bava Kamma 55b:19",
+   "Bava Kamma 56a:2",
+   "Bava Kamma 56a:3"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "through",
+   "loss": "thing",
+   "sure": "unsure"
+  },
+  "features_note": "'פטור מדיני אדם' (Bava Kamma 55b:19). The fire burns it. 'אלא דמטיא ברוח שאינה מצויה' (56a:2)."
+ },
+ "positions": [
+  {
+   "id": "p_yehoshua_crops",
+   "authority": "r_yehoshua",
+   "case": "crops_bent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ],
+     "sure": [
+      "unsure"
+     ]
+    },
+    "text": "by human law; only an uncommon wind could bring the fire to it"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 56a:2",
+    "Bava Kamma 55b:19"
+   ],
+   "quote_he": "אילימא דמטיא ליה ברוח מצויה, בדיני אדם נמי נחייב! אלא דמטיא ברוח שאינה מצויה"
+  },
+  {
+   "id": "p_yehoshua_crops_ashi",
+   "authority": "r_yehoshua",
+   "case": "crops_bent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ]
+    },
+    "text": "by human law; he made it hidden from the fire"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 56a:3"
+   ],
+   "quote_he": "טמון אתמר, משום דשויה טמון באש",
+   "note": "Rashi (56a:3:1): by covering it he caused the owner a loss, since the one who lit the fire is now exempt."
+  },
+  {
+   "id": "p_rambam_crops",
+   "authority": "rambam",
+   "case": "crops_bent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ],
+     "sure": [
+      "unsure"
+     ]
+    },
+    "text": "by human law; only an uncommon wind could bring the fire to it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Damages to Property 14:14"
+   ],
+   "quote_he": "אם אין האש מגעת לה אלא ברוח שאינה מצויה פטור מדיני אדם וחיב בדיני שמים",
+   "note": "He gives Rav Ashi's case too: one who hides another's grain is exempt."
+  },
+  {
+   "id": "p_sa_crops",
+   "authority": "shulchan_arukh",
+   "case": "crops_bent",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "question": [
+      "pay"
+     ],
+     "sure": [
+      "sure"
+     ]
+    },
+    "ein": {
+     "question": [
+      "pay"
+     ],
+     "sure": [
+      "unsure"
+     ]
+    },
+    "text": "by human law: liable where a common wind can bring the fire; exempt where only an uncommon one can"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 418:11"
+   ],
+   "quote_he": "אם כפפה במקום שתוכל הדליק' להגיע ברוח מצויה חייב לשלם ואם אינה יכולה להגיע ברוח מצויה פטור מדיני אדם וחייב בדיני שמים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_crops_reading",
+   "type": "alternative_reading",
+   "from": "p_yehoshua_crops_ashi",
+   "to": "p_yehoshua_crops",
+   "refs": [
+    "Bava Kamma 56a:3"
+   ],
+   "quote_he": "ורב אשי אמר: טמון אתמר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_crops",
+   "type": "rules_like",
+   "from": "p_rambam_crops",
+   "to": "p_yehoshua_crops",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 14:14:1"
+   ],
+   "quote_he": "ברייתא ר״פ הכונס",
+   "evidence": "commentator"
+  }
+ ]
+}

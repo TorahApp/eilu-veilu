@@ -1,0 +1,212 @@
+{
+ "case": {
+  "id": "forgave_sold_debt",
+  "title": "Forgave a sold debt",
+  "summary": "Someone sold a loan document and then forgave the borrower. The debt is forgiven (Shmuel). Does he owe the buyer? Amemar makes it depend on garmi, in the same words as for a burned document, and Rafram collected in full.",
+  "refs": [
+   "Ketubot 85b:10",
+   "Ketubot 86a:1",
+   "Ketubot 86a:3",
+   "Ketubot 86a:4",
+   "Ketubot 86a:5"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "himself",
+   "loss": "claim",
+   "sure": "sure"
+  },
+  "features_note": "Must he pay the buyer ('מגבי ביה דמי שטרא מעליא', Ketubot 86a:4). 'היכא דהוא בעצמו עושה היזק לממון חבירו וברי היזקא' (the Rosh, quoted in Me'irat Einayim on Choshen Mishpat 386:1, 'כגון שורף שטר או מוחל'). A debt in a document."
+ },
+ "positions": [
+  {
+   "id": "p_garmi_forgave",
+   "authority": "md_garmi",
+   "case": "forgave_sold_debt",
+   "stance": "yesh",
+   "according_to": "amemar",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 86a:4"
+   ],
+   "quote_he": "מאן דדאין דינא דגרמי — מגבי ביה דמי שטרא מעליא"
+  },
+  {
+   "id": "p_no_garmi_forgave",
+   "authority": "md_lo_garmi",
+   "case": "forgave_sold_debt",
+   "stance": "ein",
+   "according_to": "amemar",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 86a:4"
+   ],
+   "quote_he": "מאן דלא דאין דינא דגרמי, מגבי ביה דמי ניירא בעלמא"
+  },
+  {
+   "id": "p_rafram_forgave",
+   "authority": "rafram",
+   "case": "forgave_sold_debt",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 86a:5"
+   ],
+   "quote_he": "הוה עובדא וכפייה רפרם לרב אשי, ואגבי ביה כי כשורא לצלמי",
+   "note": "Here Rashi (86a:5:1) has the case come before Rav Ashi as judge, and Rafram press him with proofs."
+  },
+  {
+   "id": "p_nachman_forgave",
+   "authority": "rav_nachman",
+   "case": "forgave_sold_debt",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "hava_amina",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 86a:1:1",
+    "Ketubot 86a:1"
+   ],
+   "quote_he": "קשה לרבינו יצחק דמה הרויחה",
+   "note": "He advised a relative to forgive her father a sold ketuba. The Ri asks what she gains if she must then pay the buyer."
+  },
+  {
+   "id": "p_nachman_forgave_ri",
+   "authority": "rav_nachman",
+   "case": "forgave_sold_debt",
+   "stance": "yesh",
+   "conditions": "only the price the buyer paid, not the whole debt",
+   "conditions_evidence": "commentator",
+   "according_to": "ri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 86a:1:1"
+   ],
+   "quote_he": "דלא מיחייבא מדינא דגרמי אלא דמים שנתנו לה על כתובתה ולא כל הכתובה",
+   "note": "Others answer that she was a minor. The רשב\"א quoted there (R. Shimshon b. Avraham of Sens, not R. Shlomo b. Aderet) objects that 'the value of a good document' means the whole sum."
+  },
+  {
+   "id": "p_rambam_forgave",
+   "authority": "rambam",
+   "case": "forgave_sold_debt",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 7:10"
+   ],
+   "quote_he": "ונתחיב ראובן לשלם ללוי כל מה שבשטר. שהרי גרם לו לאבד השטר והרי הוא כמי ששרפו"
+  },
+  {
+   "id": "p_sa_forgave",
+   "authority": "shulchan_arukh",
+   "case": "forgave_sold_debt",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 66:32",
+    "Shulchan Arukh, Choshen Mishpat 66:23"
+   ],
+   "quote_he": "צריכים לשלם כל מה שכתוב בשטר החוב מהיפה שבנכסים שהרי גרם לו לאבד השטר",
+   "note": "The same in 386:1. The document is appraised by what the borrower was good for. An heir who is himself the borrower cannot forgive himself and say that he did not mean to harm the buyer (66:23), though the Shulchan Arukh cites one who disagrees."
+  },
+  {
+   "id": "p_rema_forgave",
+   "authority": "rema",
+   "case": "forgave_sold_debt",
+   "stance": "yesh",
+   "conditions": "only the price the buyer paid and his expenses, not the whole debt",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 66:32"
+   ],
+   "quote_he": "אבל רבים חולקים וס\"ל דבכל מוכר שטר חוב ומחלו אין צריך לשלם לו אלא הדמים שנתן לו",
+   "note": "He sets the many who hold this against 'some authorities' who make him pay in full."
+  },
+  {
+   "id": "p_rosh_forgave",
+   "authority": "rosh",
+   "case": "forgave_sold_debt",
+   "stance": "yesh",
+   "conditions": "only the price the buyer paid, not the whole debt",
+   "conditions_evidence": "commentator",
+   "according_to": "rema",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 66:32"
+   ],
+   "quote_he": "אין צריך לשלם לו אלא הדמים שנתן לו (טור בשם הרא\"ש",
+   "note": "The Rema's gloss names him, from the Tur, with Rav Sherira Gaon. Be'er HaGolah (66:84) lists a responsum of the Rosh with those who write like Rashi, whose view is that he pays in full."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_garmi_forgave",
+   "type": "opposes",
+   "from": "p_garmi_forgave",
+   "to": "p_no_garmi_forgave",
+   "refs": [
+    "Ketubot 86a:4"
+   ],
+   "quote_he": "מאן דלא דאין דינא דגרמי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_same_document_forgave",
+   "type": "same_dispute_as",
+   "from": "forgave_sold_debt",
+   "to": "burned_document",
+   "refs": [
+    "Ketubot 86a:4",
+    "Bava Kamma 98b:5"
+   ],
+   "quote_he": "מאן דדאין דינא דגרמי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_nachman_kashya",
+   "type": "contradicts",
+   "from": "p_nachman_forgave",
+   "to": "p_nachman_informer",
+   "refs": [
+    "Tosafot on Ketubot 86a:1:1"
+   ],
+   "quote_he": "ורב נחמן גופיה דאין דינא דגרמי בהגוזל בתרא",
+   "evidence": "commentator",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Ketubot 86a:1:1"
+    ],
+    "quote_he": "דלא מיחייבא מדינא דגרמי אלא דמים שנתנו לה על כתובתה ולא כל הכתובה",
+    "evidence": "commentator",
+    "according_to": "ri",
+    "note": "She is liable, but only for the price she was paid, so she still gains. Others answer that she was a minor."
+   }
+  },
+  {
+   "id": "l_nachman_reading",
+   "type": "alternative_reading",
+   "from": "p_nachman_forgave_ri",
+   "to": "p_nachman_forgave",
+   "refs": [
+    "Tosafot on Ketubot 86a:1:1"
+   ],
+   "quote_he": "ונמצא שמרווחת הרבה",
+   "evidence": "commentator"
+  }
+ ]
+}

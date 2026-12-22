@@ -1,0 +1,107 @@
+{
+ "case": {
+  "id": "burned_forced",
+  "title": "Burned under duress, or unwitting",
+  "summary": "Someone burned another's loan document under duress, or without knowing. By the Shach, the Maharshal exempts for all garmi under duress. The Ramban exempts under duress only where the harm was done by words, and makes one who burned pay, and one who did not know as well. The Shach exempts both, since garmi is a fine.",
+  "refs": [
+   "Bava Kamma 98b:5",
+   "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:6:1",
+   "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:1:3"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "himself",
+   "loss": "claim",
+   "sure": "sure"
+  },
+  "features_note": "Must he pay ('השורף שטרות באונס חייב', Siftei Kohen on Choshen Mishpat 386:6:1). 'היכא דהוא בעצמו עושה היזק לממון חבירו וברי היזקא' (the Rosh, quoted in Me'irat Einayim on Choshen Mishpat 386:1, who names one who burns a document first). The document itself is not money ('בדבר שאין עיקרו ממון', Bava Kamma 98b:4). His intent is left blank, since the rulings cover both duress and not knowing."
+ },
+ "positions": [
+  {
+   "id": "p_maharshal_burned_forced",
+   "authority": "maharshal",
+   "case": "burned_forced",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "intent": [
+      "forced"
+     ]
+    },
+    "text": "he was forced"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:6:1"
+   ],
+   "quote_he": "דכל דיני דגרמי פטרינן באונס ומשמע התם דה\"ה שורף שטרות באונס פטור"
+  },
+  {
+   "id": "p_ramban_burned_forced",
+   "authority": "ramban",
+   "case": "burned_forced",
+   "stance": "yesh",
+   "conditions": "burning, even under duress or without knowing; harm done by words alone, such as forgiving a debt, he exempts under duress",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:6:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:1:3"
+   ],
+   "quote_he": "השורף שטרות באונס חייב דהא לאו מחיל' היא",
+   "note": "On one who did not know: 'שמחייב בדיני דגרמי שלו אף שוגג', since he holds that garmi is Torah law."
+  },
+  {
+   "id": "p_shach_burned_forced",
+   "authority": "siftei_kohen",
+   "case": "burned_forced",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "intent": [
+      "forced",
+      "unmeant"
+     ]
+    },
+    "text": "he was forced, or did not know: garmi is only a fine"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:6:1"
+   ],
+   "quote_he": "פטור באונס וכן אם היה שוגג נמי פטור"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ramban_maharshal_forced",
+   "type": "opposes",
+   "from": "p_ramban_burned_forced",
+   "to": "p_maharshal_burned_forced",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:6:1"
+   ],
+   "quote_he": "אבל הרמב\"ן בדיני דגרמי שלו לא כ' כן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shach_ramban_forced",
+   "type": "opposes",
+   "from": "p_shach_burned_forced",
+   "to": "p_ramban_burned_forced",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 386:6:1"
+   ],
+   "quote_he": "והרמב\"ן שמחייב בדיני דגרמי שלו אף שוגג",
+   "evidence": "explicit"
+  }
+ ]
+}

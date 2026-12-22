@@ -1,0 +1,129 @@
+{
+ "case": {
+  "id": "sun_shut_in",
+  "title": "Animal shut in the sun",
+  "summary": "Someone confined another's animal in the sun and it died. Ravina holds him liable, from an argument from murder. Rav Acha bar Rav exempts; Rav Mesharshya gives him a verse. Rashi's reason is that this is mere grama, since the sun killed it.",
+  "refs": [
+   "Sanhedrin 76b:16",
+   "Sanhedrin 76b:17",
+   "Sanhedrin 77a:1",
+   "Sanhedrin 77a:2"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "through",
+   "loss": "thing"
+  },
+  "features_note": "'רבינא מחייב, רב אחא בר רב פטר' (Sanhedrin 76b:16). 'דשמשא קטליה' (Rashi on Sanhedrin 77a:2:1). The animal died."
+ },
+ "positions": [
+  {
+   "id": "p_ravina_sun",
+   "authority": "ravina",
+   "case": "sun_shut_in",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 76b:16",
+    "Sanhedrin 77a:1"
+   ],
+   "quote_he": "ההוא גברא דצמצמה לחיותא דחבריה בשימשא, ומתה. רבינא מחייב"
+  },
+  {
+   "id": "p_acha_sun",
+   "authority": "rav_acha_b_rav",
+   "case": "sun_shut_in",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 76b:16",
+    "Sanhedrin 77a:2"
+   ],
+   "quote_he": "רבינא מחייב, רב אחא בר רב פטר",
+   "note": "Rav Mesharshya explains him by the verse 'רצח הוא', said of a murderer and not of damages (77a:2). Rashi (77a:2:1): 'דגרמא בעלמא הוא דשמשא קטליה'."
+  },
+  {
+   "id": "p_rambam_sun",
+   "authority": "rambam",
+   "case": "sun_shut_in",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 6:12"
+   ],
+   "quote_he": "או שהניחה בחמה וצמצם עליה המקום כדי שלא תמצא צל עד שהרגתה החמה. חיב לשלם"
+  },
+  {
+   "id": "p_sa_sun",
+   "authority": "shulchan_arukh",
+   "case": "sun_shut_in",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 383:5"
+   ],
+   "quote_he": "או שהניחה בחמה וצמצם עליה המקום כדי שלא תמצא צל עד שהרגתה החמה חייב"
+  },
+  {
+   "id": "p_rema_sun",
+   "authority": "rema",
+   "case": "sun_shut_in",
+   "stance": "ein",
+   "conditions": "he only closed the door on it; if he held it with his hand he is liable",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 383:5"
+   ],
+   "quote_he": "אבל סגר עליה הדלת שלא תצא י\"א דפטור מדיני אדם",
+   "note": "Cited as 'some say'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ravina_acha",
+   "type": "opposes",
+   "from": "p_ravina_sun",
+   "to": "p_acha_sun",
+   "refs": [
+    "Sanhedrin 76b:16"
+   ],
+   "quote_he": "רבינא מחייב, רב אחא בר רב פטר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_sun",
+   "type": "rules_like",
+   "from": "p_rambam_sun",
+   "to": "p_ravina_sun",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, One Who Injures a Person or Property 6:12:1"
+   ],
+   "quote_he": "פסק כרבינא דמחייב משום דדיינינן דינא דגרמי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_sun",
+   "type": "rules_like",
+   "from": "p_sa_sun",
+   "to": "p_ravina_sun",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 383:7"
+   ],
+   "quote_he": "פסק כרבינא דמחייב",
+   "evidence": "commentator"
+  }
+ ]
+}

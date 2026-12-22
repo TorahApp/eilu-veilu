@@ -1,0 +1,112 @@
+{
+ "case": {
+  "id": "bloodletters_ravens",
+  "title": "Bloodletters who draw ravens",
+  "summary": "Bloodletters sat under Rav Yosef's date palms; ravens came for the blood, sat on the trees and spoiled the dates. He told them to leave. Abaye objected that this is only grama, and he answered with Rav Tovi bar Matana's rule.",
+  "refs": [
+   "Bava Batra 22b:13",
+   "Bava Batra 23a:1",
+   "Bava Batra 23a:2"
+  ],
+  "features": {
+   "question": "forbidden",
+   "deed": "through",
+   "loss": "thing",
+   "intent": "unmeant"
+  },
+  "features_note": "'גרמא בניזקין אסור' (Bava Batra 23a:1). The ravens spoil the dates. They came to let blood ('אתו אומני ויתבי תותייהו')."
+ },
+ "positions": [
+  {
+   "id": "p_yosef_ravens",
+   "authority": "rav_yosef",
+   "case": "bloodletters_ravens",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 23a:1"
+   ],
+   "quote_he": "אמר להו רב יוסף: אפיקו לי קורקור מהכא"
+  },
+  {
+   "id": "p_rambam_ravens",
+   "authority": "rambam",
+   "case": "bloodletters_ravens",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays; if the neighbour is sensitive or ill, or his fruit is being spoiled"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Neighbors 11:5"
+   ],
+   "quote_he": "חיב לבטל אותה המלאכה או ירחיק עד שלא יבוא לו הזק מחמתו"
+  },
+  {
+   "id": "p_sa_ravens",
+   "authority": "shulchan_arukh",
+   "case": "bloodletters_ravens",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays; if the neighbour is sensitive or ill, or his fruit is being spoiled"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 155:39"
+   ],
+   "quote_he": "חייב לבטל אותה המלאכה או ירחיק עד שלא יבא לו נזק מחמתן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yosef_mishna",
+   "type": "follows_from",
+   "from": "p_yosef_ravens",
+   "to": "p_mishna_ladder",
+   "refs": [
+    "Bava Batra 23a:1"
+   ],
+   "quote_he": "הכי אמר רב טובי בר מתנה, זאת אומרת: גרמא בניזקין אסור",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_yosef",
+   "type": "rules_like",
+   "from": "p_rambam_ravens",
+   "to": "p_yosef_ravens",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Neighbors 11:5:1"
+   ],
+   "quote_he": "זה למד ממעשה דרב יוסף",
+   "evidence": "commentator"
+  }
+ ]
+}

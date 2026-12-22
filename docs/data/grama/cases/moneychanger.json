@@ -1,0 +1,178 @@
+{
+ "case": {
+  "id": "moneychanger",
+  "title": "Moneychanger approved bad coin",
+  "summary": "Someone shows a coin to a moneychanger, who says that it is good, and it turns out bad. One baraita exempts an expert and holds a layman liable; another holds both liable. Reish Lakish ties the liability to R. Meir, who judges garmi.",
+  "refs": [
+   "Bava Kamma 99b:22",
+   "Bava Kamma 99b:23",
+   "Bava Kamma 99b:24",
+   "Bava Kamma 99b:25",
+   "Bava Kamma 100a:2",
+   "Bava Kamma 100a:3"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "himself",
+   "intent": "unmeant",
+   "sure": "sure"
+  },
+  "features_note": "He must pay ('חייב', Bava Kamma 99b:22). 'היכא דהוא בעצמו עושה היזק לממון חבירו וברי היזקא' (the Rosh, quoted in Me'irat Einayim on Choshen Mishpat 386:1, who names this case: 'במה שאומר לו שהוא טוב מזיקו'). He erred ('במאי טעו', Bava Kamma 99b:23)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_coin",
+   "authority": "baraita_bk_99b",
+   "case": "moneychanger",
+   "stance": "yesh",
+   "conditions": "anyone who still has something to learn; one who has nothing left to learn, such as Dankcho and Issur, is exempt",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 99b:22",
+    "Bava Kamma 99b:23"
+   ],
+   "quote_he": "אמר רב פפא: כי תניא אומן פטור – כגון דנכו ואיסור, דלא צריכי למיגמר כלל",
+   "note": "Rav Papa explains the baraita that exempts an expert, so that it does not contradict the one that holds an expert liable too."
+  },
+  {
+   "id": "p_chiya_coin",
+   "authority": "r_chiya",
+   "case": "moneychanger",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 99b:24",
+    "Bava Kamma 99b:25"
+   ],
+   "quote_he": "רבי חייא, לפנים משורת הדין הוא דעבד",
+   "note": "He had the coin replaced though he needed no learning: more than the law asks, so it proves nothing about liability."
+  },
+  {
+   "id": "p_meir_coin",
+   "authority": "r_meir",
+   "case": "moneychanger",
+   "stance": "yesh",
+   "according_to": "reish_lakish",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 100a:2",
+    "Bava Kamma 100a:3"
+   ],
+   "quote_he": "רבי מאיר הוא, דדאין דינא דגרמי",
+   "note": "R. Elazar quotes it to Reish Lakish as his own teaching ('והא את הוא דאמרת')."
+  },
+  {
+   "id": "p_reish_coin",
+   "authority": "reish_lakish",
+   "case": "moneychanger",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 100a:3"
+   ],
+   "quote_he": "לא, רבי מאיר – וסבירא לן כוותיה"
+  },
+  {
+   "id": "p_reish_coin_supposed",
+   "authority": "reish_lakish",
+   "case": "moneychanger",
+   "stance": "ein",
+   "according_to": "r_elazar",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 100a:2"
+   ],
+   "quote_he": "מאי, לאו רבי מאיר – ולא סבירא לן כוותיה",
+   "note": "R. Elazar takes his words to mean that the law is not like R. Meir. Reish Lakish answers no."
+  },
+  {
+   "id": "p_rambam_coin_expert",
+   "authority": "rambam",
+   "case": "moneychanger",
+   "stance": "yesh",
+   "conditions": "if he was paid, even an expert; if he was not paid, only one who is not an expert, and only if the owner said that he relies on him or it was evident that he does",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 10:5"
+   ],
+   "quote_he": "ואם אינו בקי חיב לשלם אף על פי שהוא בחנם"
+  },
+  {
+   "id": "p_sa_coin_expert",
+   "authority": "shulchan_arukh",
+   "case": "moneychanger",
+   "stance": "yesh",
+   "conditions": "if he was paid, even an expert; if he was not paid, only one who is not an expert, and only if the owner said that he relies on him or it was evident that he does",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 306:6"
+   ],
+   "quote_he": "ואם אינו בקי חייב לשלם אע\"פ שהוא בחנם",
+   "note": "The Rema cites a view that he is liable even if nothing was said, and writes that the first view seems the main one."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_reish_coin_meir",
+   "type": "follows_from",
+   "from": "p_reish_coin",
+   "to": "p_meir_coin",
+   "refs": [
+    "Bava Kamma 100a:3"
+   ],
+   "quote_he": "רבי מאיר – וסבירא לן כוותיה",
+   "evidence": "explicit",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_reish_coin_reading",
+   "type": "alternative_reading",
+   "from": "p_reish_coin",
+   "to": "p_reish_coin_supposed",
+   "refs": [
+    "Bava Kamma 100a:3"
+   ],
+   "quote_he": "לא, רבי מאיר – וסבירא לן כוותיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_coin_expert",
+   "type": "rules_like",
+   "from": "p_rambam_coin_expert",
+   "to": "p_baraita_coin",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Hiring 10:5:5"
+   ],
+   "quote_he": "ואם אינו בקי חייב וכו'. זה מפורש שם ומוסכם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_coin_expert",
+   "type": "rules_like",
+   "from": "p_sa_coin_expert",
+   "to": "p_baraita_coin",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 306:21"
+   ],
+   "quote_he": "וכאוקימתא דרב פפא",
+   "evidence": "commentator"
+  }
+ ]
+}

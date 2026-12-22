@@ -1,0 +1,150 @@
+{
+ "case": {
+  "id": "ladder_dovecote",
+  "title": "Ladder near a dovecote",
+  "summary": "A ladder must be kept four cubits from a neighbour's dovecote, so that a marten does not leap across. The Gemara objects that this is only grama, and Rav Tovi bar Matana draws the rule from it: causing damage is forbidden, even where one would not pay.",
+  "refs": [
+   "Bava Batra 22b:10",
+   "Bava Batra 22b:11",
+   "Bava Batra 22b:12"
+  ],
+  "features": {
+   "question": "forbidden",
+   "deed": "through",
+   "loss": "thing",
+   "sure": "unsure"
+  },
+  "features_note": "'גרמא בניזקין אסור' (Bava Batra 22b:12). The marten does the harm, to the pigeons. 'זמנין דבהדי דמנח ליה – יתבא בחור וקפצה' (22b:12): only at times."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_ladder",
+   "authority": "mishna_bb_22b",
+   "case": "ladder_dovecote",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_tovi_bar_matana",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 22b:10",
+    "Bava Batra 22b:12"
+   ],
+   "quote_he": "והא גרמא הוא! אמר רב טובי בר מתנה, זאת אומרת: גרמא בניזקין אסור"
+  },
+  {
+   "id": "p_yose_ladder",
+   "authority": "r_yose",
+   "case": "ladder_dovecote",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays; where it is like his own arrow: the marten may leap as he sets the ladder down"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 22b:12"
+   ],
+   "quote_he": "מודי רבי יוסי בגירי דידיה; הכא נמי, זמנין דבהדי דמנח ליה – יתבא בחור וקפצה",
+   "note": "Rav Ashi heard the rule from Rav Kahana. Otherwise R. Yose lets each man do as he likes on his own land (22b:11)."
+  },
+  {
+   "id": "p_rashi_ladder",
+   "authority": "rashi",
+   "case": "ladder_dovecote",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Bava Batra 22b:12:3"
+   ],
+   "quote_he": "דלא דאין דינא דגרמי ופטור מלשלם אסור לגרום",
+   "note": "So the ban does not depend on judging garmi; the neighbour can stop him."
+  },
+  {
+   "id": "p_rambam_ladder",
+   "authority": "rambam",
+   "case": "ladder_dovecote",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Neighbors 9:7"
+   ],
+   "quote_he": "מרחיקין את הסלם מהשובך ארבע אמות כדי שלא תקפץ הנמיה בעת שמניח הסלם",
+   "note": "'As he sets the ladder down' is Rav Ashi's explanation for R. Yose (22b:12)."
+  },
+  {
+   "id": "p_sa_ladder",
+   "authority": "shulchan_arukh",
+   "case": "ladder_dovecote",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 155:16"
+   ],
+   "quote_he": "מרחיקין את הסולם מהשובך של חבירו ארבע אמות",
+   "note": "He too writes 'בעת שמניח הסולם'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_ladder",
+   "type": "rules_like",
+   "from": "p_rambam_ladder",
+   "to": "p_mishna_ladder",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Neighbors 9:7:1"
+   ],
+   "quote_he": "משנה שם",
+   "evidence": "commentator"
+  }
+ ]
+}

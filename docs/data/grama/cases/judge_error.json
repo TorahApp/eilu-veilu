@@ -1,0 +1,253 @@
+{
+ "case": {
+  "id": "judge_error",
+  "title": "Judge who erred",
+  "summary": "A judge acquitted the liable, held the innocent liable, or ruled wrongly on what is pure: what he did is done, and he pays from his own pocket. The Gemara asks whether this Mishna is R. Meir's, who judges garmi, and answers with Rav: the judge himself took and gave. The codes exempt one who erred in a plain matter where the loss can no longer be undone, since he did not mean to harm; the commentators explain this in two ways.",
+  "refs": [
+   "Bekhorot 28b:8",
+   "Bekhorot 28b:9",
+   "Bava Kamma 100a:5",
+   "Bava Kamma 100a:6",
+   "Bava Kamma 117b:5",
+   "Bava Kamma 117b:6",
+   "Sanhedrin 33a:13",
+   "Sanhedrin 33a:14"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "himself",
+   "intent": "unmeant",
+   "sure": "sure"
+  },
+  "features_note": "He pays from his own pocket ('וישלם מביתו', Bekhorot 28b:8). The Rosh lists him with those who do the harm themselves where it is sure to come, since his ruling is like an act ('וברי היזקא', 'הוה כעוש' מעשה', quoted in Me'irat Einayim on Choshen Mishpat 386:1). He erred, and 'לא נתכון להזיק' (Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:1)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_judge_meir",
+   "authority": "mishna_bekhorot_28b",
+   "case": "judge_error",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bekhorot 28b:8",
+    "Bekhorot 28b:9"
+   ],
+   "quote_he": "לימא תנן סתמא כרבי מאיר, דדאין דינא דגרמי"
+  },
+  {
+   "id": "p_mishna_judge_rav",
+   "authority": "mishna_bekhorot_28b",
+   "case": "judge_error",
+   "stance": "not_this_principle",
+   "according_to": "rav",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bekhorot 28b:9",
+    "Bava Kamma 100a:6"
+   ],
+   "quote_he": "אמר רבי אילעא אמר רב: כגון שנשא ונתן ביד",
+   "note": "R. Ilai reports it in Rav's name. Rav Chisda limits the payment in the same way (Sanhedrin 33a:14)."
+  },
+  {
+   "id": "p_mishna_judge_shach",
+   "authority": "mishna_bekhorot_28b",
+   "case": "judge_error",
+   "stance": "yesh",
+   "conditions": "one who is not an expert, though accepted, and who erred in weighing opinions; not one who erred in a plain matter, whose ruling is void",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:14:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:14:2"
+   ],
+   "quote_he": "דלמאי דקי\"ל כר' מאיר דדאין דינא דגרמי מיירי מתני' בלא נטל ונתן ביד",
+   "note": "Since the law follows R. Meir, the Shach reads the Mishna of a judge who did nothing by hand. He takes Rav Chisda's 'took and gave by hand' as an answer for the Rabbis only."
+  },
+  {
+   "id": "p_meir_judge",
+   "authority": "r_meir",
+   "case": "judge_error",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Sanhedrin 33a:13:1",
+    "Sanhedrin 33a:13"
+   ],
+   "quote_he": "אבל לר\"מ דדן דינא דגרמי חייב אע\"ג דאילו לא עירבן הוה הדר",
+   "note": "Tosafot limit the argument of Sanhedrin 33a:13, that a judge who erred in a plain matter 'did nothing', to the Rabbis. By R. Meir he is liable, as the moneychanger is."
+  },
+  {
+   "id": "p_rambam_judge",
+   "authority": "rambam",
+   "case": "judge_error",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:1"
+   ],
+   "quote_he": "הרי זה פטור מלשלם. אף על פי שגרם להזיק לא נתכון להזיק",
+   "note": "He erred in a plain matter, and what was done cannot be undone. His words do not say whether this is a rule for all of garmi. The Kesef Mishneh (6:3:3) reports from the Rif that R. Meir makes only one who means it pay. The Sma, on the same words in the Shulchan Arukh (25:6), limits it to judges. See the open questions."
+  },
+  {
+   "id": "p_sa_judge",
+   "authority": "shulchan_arukh",
+   "case": "judge_error",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 25:1"
+   ],
+   "quote_he": "פטור מלשלם אע\"פ שגרם להזיק לא נתכוין להזיק",
+   "note": "The Sma (25:6): in the rest of garmi a man pays even if he did not mean it; a judge is different, since if he had to pay he would never judge, and as he had leave to judge he is not called one who means harm. The Kesef Mishneh (on Sanhedrin 6:3:3) reports from the Rif a general rule instead."
+  },
+  {
+   "id": "p_rosh_judge",
+   "authority": "rosh",
+   "case": "judge_error",
+   "stance": "yesh",
+   "conditions": "an expert whom the parties did not accept, or a non-expert whom they accepted; not an expert whom they accepted",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:1:2",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:1",
+    "Shulchan Arukh, Choshen Mishpat 25:1"
+   ],
+   "quote_he": "בכל ענין חייב אפי' מומחה דלא קבלו או הדיוט וקבלו והן היש חולקין",
+   "note": "The Rema's gloss: 'ויש חולקין', from the Tur in the Rosh's name. The Shach (25:5:1) says that surely no one makes an accepted expert pay, since for the Rosh and the Tur he is exempt even for an error in weighing opinions."
+  },
+  {
+   "id": "p_rosh_judge_bach",
+   "authority": "rosh",
+   "case": "judge_error",
+   "stance": "yesh",
+   "conditions": "even experts whom the parties accepted",
+   "conditions_evidence": "commentator",
+   "according_to": "bach",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:1"
+   ],
+   "quote_he": "וכ\"כ הב\"ח שכן דעת הרא\"ש והטור",
+   "note": "The Bach, as the Shach quotes him. The Sma (25:8) explains the Rema's 'ויש חולקין' the same way, without naming the Rosh there: 'דאפי' ג' מומחין וקבלוהו עלייהו אפ\"ה חייבים לשלם'."
+  },
+  {
+   "id": "p_rif_judge_error",
+   "authority": "rif",
+   "case": "judge_error",
+   "stance": "ein",
+   "conditions": "an error in a plain matter",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:2"
+   ],
+   "quote_he": "נראה עיקר בזה כדעת הרמב\"ם וברטנורה בפ' זה בורר והרי\"ף פ' אד\"מ"
+  },
+  {
+   "id": "p_ramban_judge_error",
+   "authority": "ramban",
+   "case": "judge_error",
+   "stance": "ein",
+   "conditions": "an error in a plain matter: his ruling is void, so he did nothing",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:2"
+   ],
+   "quote_he": "וכן דעת הרמב\"ן בספר המלחמות שם דאפי' למאן דדאין דיני דגרמי טעה בדבר משנה לאו כלום עבד"
+  },
+  {
+   "id": "p_shach_judge",
+   "authority": "siftei_kohen",
+   "case": "judge_error",
+   "stance": "ein",
+   "conditions": "an error in a plain matter, where he did nothing by hand",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:2",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:1:3"
+   ],
+   "quote_he": "נראה עיקר בזה כדעת הרמב\"ם",
+   "note": "Even by the view that judges garmi. He names the Baal HaMaor and others with the Rambam, the Rif and the Ramban. One who took and gave by hand pays even here (25:1:3)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mishna_judge_shach",
+   "type": "alternative_reading",
+   "from": "p_mishna_judge_shach",
+   "to": "p_mishna_judge_rav",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:14:1"
+   ],
+   "quote_he": "אבל לפי מה דקי\"ל כר\"מ מודה להו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_judge_by_hand",
+   "type": "defeats_inference",
+   "from": "p_mishna_judge_rav",
+   "to": "p_mishna_judge_meir",
+   "refs": [
+    "Bekhorot 28b:9"
+   ],
+   "quote_he": "כגון שנשא ונתן ביד",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rosh_judge_reading",
+   "type": "alternative_reading",
+   "from": "p_rosh_judge",
+   "to": "p_rosh_judge_bach",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:1"
+   ],
+   "quote_he": "דודאי ליכא למ\"ד הכי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shach_rosh_judge",
+   "type": "opposes",
+   "from": "p_shach_judge",
+   "to": "p_rosh_judge",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:5:2"
+   ],
+   "quote_he": "לא נהיר' לי דכתבו כן לפי שטתם",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rosh_sa_judge",
+   "type": "opposes",
+   "from": "p_rosh_judge",
+   "to": "p_sa_judge",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 25:1"
+   ],
+   "quote_he": "ויש חולקין",
+   "evidence": "commentator"
+  }
+ ]
+}

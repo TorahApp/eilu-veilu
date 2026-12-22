@@ -1,0 +1,238 @@
+{
+ "case": {
+  "id": "burned_document",
+  "title": "Burned a loan document",
+  "summary": "Someone burned another's loan document. Rabba exempts him: 'I burned your paper'. Amemar makes it depend on garmi: whoever judges it collects the value of a good document, and whoever does not, only the value of the paper. Rafram compelled Rav Ashi and collected in full. Rav Dimi bar Chanina's reading, by what causes money, is in the map of gorem lemamon.",
+  "refs": [
+   "Bava Kamma 98a:11",
+   "Bava Kamma 98b:1",
+   "Bava Kamma 98b:2",
+   "Bava Kamma 98b:5"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "himself",
+   "loss": "claim",
+   "sure": "sure"
+  },
+  "features_note": "Must he pay the debt ('מגבי ביה דמי שטרא מעליא', Bava Kamma 98b:5). 'היכא דהוא בעצמו עושה היזק לממון חבירו וברי היזקא' (the Rosh, quoted in Me'irat Einayim on Choshen Mishpat 386:1, who names this case first). The document itself is not money ('בדבר שאין עיקרו ממון', Bava Kamma 98b:4)."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_document",
+   "authority": "rabba",
+   "case": "burned_document",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 98a:11"
+   ],
+   "quote_he": "השורף שטרו של חבירו – פטור. דאמר ליה: ניירא קלאי מינך"
+  },
+  {
+   "id": "p_garmi_document",
+   "authority": "md_garmi",
+   "case": "burned_document",
+   "stance": "yesh",
+   "according_to": "amemar",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 98b:5"
+   ],
+   "quote_he": "מאן דדאין דינא דגרמי – מגבי ביה דמי שטרא מעליא"
+  },
+  {
+   "id": "p_no_garmi_document",
+   "authority": "md_lo_garmi",
+   "case": "burned_document",
+   "stance": "ein",
+   "according_to": "amemar",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 98b:5"
+   ],
+   "quote_he": "ומאן דלא דאין דינא דגרמי – מגבי ביה דמי ניירא בעלמא"
+  },
+  {
+   "id": "p_meir_document",
+   "authority": "r_meir",
+   "case": "burned_document",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Bava Kamma 98b:5:1"
+   ],
+   "quote_he": "מאן דדאין דינא דגרמי - ר\"מ היא"
+  },
+  {
+   "id": "p_rafram_document",
+   "authority": "rafram",
+   "case": "burned_document",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 98b:5"
+   ],
+   "quote_he": "הוה עובדא וכפייה רפרם לרב אשי, ואגבי ביה כי כשורא לצלמא",
+   "note": "Rashi (98b:5:3): Rav Ashi himself had burned someone's document as a child. The Shach (Choshen Mishpat 418:4:1) quotes the Raavan: Rav Ashi was the judge and was about to exempt."
+  },
+  {
+   "id": "p_ri_document",
+   "authority": "ri",
+   "case": "burned_document",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ],
+     "deed": [
+      "himself"
+     ]
+    },
+    "text": "by human law; he himself does the harm to the other's property"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Batra 22b:12:2"
+   ],
+   "quote_he": "דדינא דגרמי חייב היינו שעושה הוא עצמו היזק לממון חבירו",
+   "note": "His rule for all the cases called garmi, with this one on the list. He also gives a second: the harm comes at the moment of the act. Tosafot find both hard because of a judge who declared the impure pure, where the owner himself mixed it with his produce."
+  },
+  {
+   "id": "p_rosh_document",
+   "authority": "rosh",
+   "case": "burned_document",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "deed": [
+      "himself"
+     ],
+     "sure": [
+      "sure"
+     ]
+    },
+    "text": "he himself does the harm, and it is sure to come"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 386:1"
+   ],
+   "quote_he": "היכא דהוא בעצמו עושה היזק לממון חבירו וברי היזקא הוא הנקרא דינא דגרמי כגון שורף שטר"
+  },
+  {
+   "id": "p_ritzba_document",
+   "authority": "ritzba",
+   "case": "burned_document",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "pay"
+     ]
+    },
+    "text": "by human law; harm that is common and usual, as a fine"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Batra 22b:12:2"
+   ],
+   "quote_he": "כל היזק המצוי ורגיל לבא קנסו חכמים",
+   "note": "His rule for all the cases called garmi, with this one on the list."
+  },
+  {
+   "id": "p_rambam_document",
+   "authority": "rambam",
+   "case": "burned_document",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 7:9"
+   ],
+   "quote_he": "השורף שטרותיו של חברו חיב לשלם כל החוב שהיה בשטר. שאף על פי שאין גוף השטר ממון הרי גרם לאבד הממון",
+   "note": "If the one who burned it admits what was written in it; otherwise he pays only for the paper."
+  },
+  {
+   "id": "p_sa_document",
+   "authority": "shulchan_arukh",
+   "case": "burned_document",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 386:2"
+   ],
+   "quote_he": "וכן השורף שטר חוב של חבירו חייב לשלם כל החוב שהיה בשטר",
+   "note": "If the one who burned it admits what was written in it; otherwise he pays only for the paper."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_garmi_document",
+   "type": "opposes",
+   "from": "p_garmi_document",
+   "to": "p_no_garmi_document",
+   "refs": [
+    "Bava Kamma 98b:5"
+   ],
+   "quote_he": "ומאן דלא דאין דינא דגרמי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rafram_rabba",
+   "type": "opposes",
+   "from": "p_rafram_document",
+   "to": "p_rabba_document",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, One Who Injures a Person or Property 7:9:1"
+   ],
+   "quote_he": "כרפרם ודלא כרבה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_document",
+   "type": "rules_like",
+   "from": "p_rambam_document",
+   "to": "p_rafram_document",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, One Who Injures a Person or Property 7:9:1"
+   ],
+   "quote_he": "כרפרם ודלא כרבה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_document",
+   "type": "rules_like",
+   "from": "p_sa_document",
+   "to": "p_rafram_document",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 386:4"
+   ],
+   "quote_he": "כדרפר' דכפייה לרב אשי",
+   "evidence": "commentator"
+  }
+ ]
+}

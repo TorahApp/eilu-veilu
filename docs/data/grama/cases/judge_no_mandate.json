@@ -1,0 +1,186 @@
+{
+ "case": {
+  "id": "judge_no_mandate",
+  "title": "Judge without a mandate",
+  "summary": "An expert judge who was neither authorized nor accepted by the parties, or a non-expert whom they accepted, erred in weighing opinions and did not take and give himself. The case is reopened; if the loss cannot be undone, the Rambam makes him pay. The Kesef Mishneh reports a Gaon who ruled so because we judge garmi like R. Meir, and the Rif, who rejected this.",
+  "refs": [
+   "Sanhedrin 33a:14",
+   "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3",
+   "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3",
+   "Shulchan Arukh, Choshen Mishpat 25:3"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "himself",
+   "intent": "unmeant",
+   "sure": "sure"
+  },
+  "features_note": "Must he pay from his own pocket ('ישלם מביתו', Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3). A judge's wrong ruling is like an act of his own, and its harm is sure to come, by the Rosh ('וברי היזקא', 'הוה כעוש' מעשה', Me'irat Einayim on Choshen Mishpat 386:1). 'שאע\"פ שגרם להזיק לא נתכוון להזיק' (Kessef Mishneh on 6:3:3)."
+ },
+ "positions": [
+  {
+   "id": "p_gaon_judge",
+   "authority": "gaon_rif_judge",
+   "case": "judge_no_mandate",
+   "stance": "yesh",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3"
+   ],
+   "quote_he": "אבל אנן דקיי\"ל כוותיה מי שאינו מומחה שטעה בשקול הדעת אם א\"א להחזיר ישלם מביתו",
+   "note": "The Kesef Mishneh does not name him. The Shach (Choshen Mishpat 25:14:1) says that Rav Hai Gaon ruled this way on the Mishna in Bekhorot. No text read for this map says that he is the Gaon whom the Rif quotes."
+  },
+  {
+   "id": "p_rif_judge",
+   "authority": "rif",
+   "case": "judge_no_mandate",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "intent": [
+      "unmeant"
+     ]
+    },
+    "text": "he did not mean to harm: as the Kesef Mishneh reports it, a general rule in garmi"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "kesef_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3"
+   ],
+   "quote_he": "דאפילו לר\"מ פטור שאע\"פ שגרם להזיק לא נתכוון להזיק ועד כאן לא חייב ר\"מ אלא בגורם המתכוין",
+   "note": "The Kesef Mishneh's report. The Rif's own words, as the Shach quotes them, speak only of a judge; see the other row."
+  },
+  {
+   "id": "p_rif_judge_words",
+   "authority": "rif",
+   "case": "judge_no_mandate",
+   "stance": "ein",
+   "conditions": "only a judge: in damages R. Meir does judge garmi",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:1:1"
+   ],
+   "quote_he": "דכי אית ליה לרבי מאיר דינא דגרמי בדיני דנזקין אבל גבי דיינא לית ליה האי סברא",
+   "note": "The Rif's own words, quoted by the Shach. His reasons: otherwise no one who is not an expert would ever become a judge, and one who erred in a plain matter would have to pay too."
+  },
+  {
+   "id": "p_rambam_no_mandate",
+   "authority": "rambam",
+   "case": "judge_no_mandate",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3"
+   ],
+   "quote_he": "אם לא נשא ונתן ביד יחזר הדין. ואם אי אפשר להחזיר ישלם מביתו",
+   "note": "Why he pays is another question; see the Kesef Mishneh's reading in the other row."
+  },
+  {
+   "id": "p_rambam_no_mandate_km",
+   "authority": "rambam",
+   "case": "judge_no_mandate",
+   "stance": "not_this_principle",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3"
+   ],
+   "quote_he": "הלכה כדעת הגאון ולא מטעמיה",
+   "note": "He pays as the Gaon rules, but not because of garmi: a litigant should lose only by the court's power or by his own acceptance ('בעל דין אין לו להפסיד')."
+  },
+  {
+   "id": "p_sa_no_mandate",
+   "authority": "shulchan_arukh",
+   "case": "judge_no_mandate",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 25:3"
+   ],
+   "quote_he": "ואם לא נשא ונתן ביד יחזור הדין ואם אי אפשר להחזיר ישלם מביתו",
+   "note": "The Rema adds that some hold that his ruling stands even so, and he pays."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rif_judge_reading",
+   "type": "alternative_reading",
+   "from": "p_rif_judge_words",
+   "to": "p_rif_judge",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 25:1:1"
+   ],
+   "quote_he": "אבל גבי דיינא לית ליה האי סברא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_no_mandate_reading",
+   "type": "alternative_reading",
+   "from": "p_rambam_no_mandate_km",
+   "to": "p_rambam_no_mandate",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3"
+   ],
+   "quote_he": "הלכה כדעת הגאון ולא מטעמיה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rif_gaon",
+   "type": "opposes",
+   "from": "p_rif_judge",
+   "to": "p_gaon_judge",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3"
+   ],
+   "quote_he": "וההלכות דחו דבריו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_gaon",
+   "type": "rules_like",
+   "from": "p_rambam_no_mandate",
+   "to": "p_gaon_judge",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3"
+   ],
+   "quote_he": "בדין זה סובר כדעת הגאון",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_judge_kashya",
+   "type": "contradicts",
+   "from": "p_rambam_no_mandate",
+   "to": "p_rambam_judge",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3"
+   ],
+   "quote_he": "ורבינו בראש הפרק כתב שאע\"פ שגרם להזיק לא נתכוון",
+   "evidence": "commentator",
+   "raised_by": "kesef_mishneh",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3:3"
+    ],
+    "quote_he": "דוקא גבי טועה בדבר משנה דגלי לן גמרא גלי",
+    "evidence": "commentator",
+    "according_to": "kesef_mishneh",
+    "note": "The exemption for a plain error is learned from R. Tarfon's cow and goes no further; for an error of judgment the litigant should not lose, and the reason is not garmi."
+   }
+  }
+ ]
+}

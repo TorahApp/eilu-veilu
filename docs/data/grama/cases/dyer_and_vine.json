@@ -1,0 +1,87 @@
+{
+ "case": {
+  "id": "dyer_and_vine",
+  "title": "Dyer; vine over crops",
+  "summary": "Two other rulings of R. Meir are offered as the source that he judges garmi: a dyer told to dye wool red who dyed it black pays the value of the wool, and one who spreads his vine over another's grain is liable for it. The Gemara rejects both: there he does the harm with his own hands.",
+  "refs": [
+   "Bava Kamma 99b:13",
+   "Bava Kamma 100a:7",
+   "Bava Kamma 100a:8",
+   "Bava Kamma 100b:3"
+  ],
+  "features": {
+   "question": "pay",
+   "deed": "by_hand",
+   "loss": "thing"
+  },
+  "features_note": "He must pay ('נותן לו דמי צמרו', Bava Kamma 100a:7). 'התם קא עביד בידים' (Bava Kamma 100a:7, and again of the vine, 100a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_dyer",
+   "authority": "r_meir",
+   "case": "dyer_and_vine",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 100a:7"
+   ],
+   "quote_he": "לצבוע לו אדום וצבעו שחור, שחור וצבעו אדום – רבי מאיר אומר: נותן לו דמי צמרו",
+   "note": "Tosafot (Bava Kamma 100a:7:1) explain why this could be taken for an indirect loss: the wool takes the dye only after two or three days."
+  },
+  {
+   "id": "p_meir_vine_over",
+   "authority": "r_meir",
+   "case": "dyer_and_vine",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 100a:8"
+   ],
+   "quote_he": "המסכך גפנו על גבי תבואתו של חבירו – הרי זה קידש, וחייב"
+  },
+  {
+   "id": "p_meir_by_hand",
+   "authority": "r_meir",
+   "case": "dyer_and_vine",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 100a:7",
+    "Bava Kamma 100a:8"
+   ],
+   "quote_he": "התם נמי קא עביד בידים",
+   "note": "The same answer is given for the dyer and for the vine. An earlier round, on the same dyer, answers the same way (Bava Kamma 99b:13)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_dyer_by_hand",
+   "type": "defeats_inference",
+   "from": "p_meir_by_hand",
+   "to": "p_meir_dyer",
+   "refs": [
+    "Bava Kamma 100a:7"
+   ],
+   "quote_he": "התם קא עביד בידים",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_vine_by_hand",
+   "type": "defeats_inference",
+   "from": "p_meir_by_hand",
+   "to": "p_meir_vine_over",
+   "refs": [
+    "Bava Kamma 100a:8"
+   ],
+   "quote_he": "התם נמי קא עביד בידים",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

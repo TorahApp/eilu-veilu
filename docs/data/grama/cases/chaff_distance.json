@@ -1,0 +1,191 @@
+{
+ "case": {
+  "id": "chaff_distance",
+  "title": "Chaff on the wind: distance",
+  "summary": "Flax workers' chaff flew on the wind and harmed people. Must they stop or move away, even by R. Yose, who asks a man to keep away only from what is like his own arrows? Ravina says no: the wind carries it. Mar bar Rav Ashi compares it to winnowing with the wind's help, and Mareimar agrees.",
+  "refs": [
+   "Bava Batra 26a:2",
+   "Bava Batra 26a:3",
+   "Bava Batra 26a:4"
+  ],
+  "features": {
+   "question": "forbidden",
+   "deed": "through",
+   "intent": "unmeant"
+  },
+  "features_note": "Must he keep away: 'לענין הרחקה' (Tosafot on Bava Batra 26a:3:1). 'זיקא הוא דקא ממטי לה' (Bava Batra 26a:2). 'הכא לא ניחא ליה דליזל' (26a:4)."
+ },
+ "positions": [
+  {
+   "id": "p_ravina_chaff",
+   "authority": "ravina",
+   "case": "chaff_distance",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 26a:2"
+   ],
+   "quote_he": "הני מילי דקא אזלא מכחו, הכא – זיקא הוא דקא ממטי לה",
+   "note": "His ruling is within R. Yose's view."
+  },
+  {
+   "id": "p_mar_chaff",
+   "authority": "mar_bar_rav_ashi",
+   "case": "chaff_distance",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 26a:3"
+   ],
+   "quote_he": "מתקיף לה מר בר רב אשי: מאי שנא מזורה ורוח מסייעתו"
+  },
+  {
+   "id": "p_mareimar_chaff",
+   "authority": "mareimar",
+   "case": "chaff_distance",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 26a:3"
+   ],
+   "quote_he": "אמר להו: היינו זורה ורוח מסייעתו",
+   "note": "Our Gemara has Mareimar; Tosafot (Bava Batra 26a:2:1, 26a:4:1) and the Shach (Choshen Mishpat 418:4:1) call him Amemar."
+  },
+  {
+   "id": "p_tam_chaff",
+   "authority": "rabbeinu_tam",
+   "case": "chaff_distance",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Batra 26a:2:1"
+   ],
+   "quote_he": "דר\"ת פוסק כמר בר רב אשי"
+  },
+  {
+   "id": "p_rambam_chaff",
+   "authority": "rambam",
+   "case": "chaff_distance",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Neighbors 11:1"
+   ],
+   "quote_he": "ואפלו על ידי הרוח מצויה שכל אלו כמי שהזיקו בחציו הן"
+  },
+  {
+   "id": "p_sa_chaff",
+   "authority": "shulchan_arukh",
+   "case": "chaff_distance",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "forbidden"
+     ]
+    },
+    "text": "whether it is forbidden, not whether he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 155:34"
+   ],
+   "quote_he": "ה\"ז חייב להרחיק כדי שלא יגיעו ולא יזיקו ואפי' ע\"י רוח מצויה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mar_ravina",
+   "type": "opposes",
+   "from": "p_mar_chaff",
+   "to": "p_ravina_chaff",
+   "refs": [
+    "Bava Batra 26a:3"
+   ],
+   "quote_he": "מתקיף לה מר בר רב אשי",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_mareimar_mar",
+   "type": "follows_from",
+   "from": "p_mareimar_chaff",
+   "to": "p_mar_chaff",
+   "refs": [
+    "Bava Batra 26a:3"
+   ],
+   "quote_he": "היינו זורה ורוח מסייעתו",
+   "evidence": "explicit",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_rambam_mar",
+   "type": "rules_like",
+   "from": "p_rambam_chaff",
+   "to": "p_mar_chaff",
+   "according_to": "siftei_kohen",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 418:4:1"
+   ],
+   "quote_he": "אע\"ג דפסק כמר בר רב אשי ואמימר דפליגי אדרבינא",
+   "evidence": "commentator"
+  }
+ ]
+}
