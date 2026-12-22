@@ -1,0 +1,98 @@
+{
+ "case": {
+  "id": "bucket_purification_water",
+  "title": "Bucket of purification water",
+  "summary": "A baraita on a bucket immersed with liquid in it: if it holds purification water (מי חטאת), the immersion works once the mikveh water exceeds it. The Gemara takes the baraita as R. Yehuda's, since it uses his term 'we view it as', and asks how he is satisfied with a majority. Abaye: one view is his own and the other his teacher's. Rava: the bucket is pure inside and impure only outside, so by law any contact would do, and the Rabbis required a majority lest one not bother to pour the water out.",
+  "refs": [
+   "Zevachim 78b:6",
+   "Zevachim 78b:7",
+   "Zevachim 78b:8",
+   "Zevachim 78b:9",
+   "Zevachim 78b:10",
+   "Zevachim 78b:11",
+   "Zevachim 79a:1",
+   "Zevachim 79a:2",
+   "Zevachim 79a:3",
+   "Rashi on Zevachim 79a:1:1",
+   "Rashi on Zevachim 79a:2:1"
+  ],
+  "features": {
+   "kind": "same"
+  },
+  "features_note": "Tosafot take it as one kind: 'אלמא דמין במינו בטל לרבי יהודה' (Tosafot on Zevachim 79a:1:2)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_bucket_abaye",
+   "authority": "r_yehuda",
+   "case": "bucket_purification_water",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Zevachim 78b:9",
+    "Zevachim 78b:10",
+    "Zevachim 78b:11",
+    "Zevachim 79a:1"
+   ],
+   "quote_he": "הא דידיה הא דרביה",
+   "note": "The Gemara asks from the majority rule ('וקתני דסגי ליה ברובא'); Abaye keeps it as a real ruling of nullification. By Rashi (79a:1:1) it is set against R. Yehuda's strict baraita on white wine and milk; the reading here follows Tosafot, who set it against the Mishna of blood."
+  },
+  {
+   "id": "p_yehuda_bucket_rava",
+   "authority": "r_yehuda",
+   "case": "bucket_purification_water",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Zevachim 79a:2",
+    "Zevachim 79a:3"
+   ],
+   "quote_he": "בדלי שתוכו טהור וגבו טמא עסקינן",
+   "note": "The majority is a rabbinic precaution, not nullification. Tosafot (79a:1:3): the Gemara elsewhere takes R. Yehuda as denying nullification in one kind because it relies on Rava's answer. Rashi (79a:2:1): for Rava there is one Tanna here, and he holds like his teacher."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bucket_alt",
+   "type": "alternative_reading",
+   "from": "p_yehuda_bucket_rava",
+   "to": "p_yehuda_bucket_abaye",
+   "refs": [
+    "Zevachim 78b:11",
+    "Zevachim 79a:1",
+    "Zevachim 79a:2"
+   ],
+   "quote_he": "רבא אמר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_bucket_vs_blood",
+   "type": "contradicts",
+   "from": "p_yehuda_bucket_abaye",
+   "to": "p_yehuda_blood",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Zevachim 79a:1:2"
+   ],
+   "quote_he": "והאי ורמינהו דהכא אמתניתין קאי דקאמר רבי יהודה אין דם מבטל דם",
+   "evidence": "commentator",
+   "note": "Tosafot's reading of what the Gemara's question is directed at.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Zevachim 78b:11",
+     "Zevachim 79a:1",
+     "Tosafot on Zevachim 79a:1:2"
+    ],
+    "quote_he": "הא דידיה הא דרביה",
+    "evidence": "amora_attributes",
+    "according_to": "abaye",
+    "note": "By Tosafot, the Mishna is his teacher's view, that one kind is not nullified, and the baraita his own."
+   }
+  }
+ ]
+}

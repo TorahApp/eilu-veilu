@@ -1,0 +1,272 @@
+{
+ "case": {
+  "id": "wine_in_wine",
+  "title": "Libation wine in permitted wine",
+  "summary": "A Mishna: libation wine forbids in any amount, wine in wine. Rav Dimi in R. Yochanan's name: pouring libation wine from a barrel into a pit all day, each drop is nullified as it falls; he reads the Mishna as permitted wine falling into forbidden. Rav Yitzchak bar Yosef in R. Yochanan's name allows this only from a small jug, whose stream is thin, not from a barrel. R. Yochanan and Reish Lakish themselves list libation wine as an exception that forbids its own kind in any amount, which the Gemara explains by the severity of idolatry. Rashi rules against Rav Dimi, and Tosafot limit his report to where the permitted wine is still sixty times as much. The Rambam and the Shulchan Arukh follow the small-jug version.",
+  "refs": [
+   "Avodah Zarah 73a:2",
+   "Avodah Zarah 73a:3",
+   "Avodah Zarah 73a:4",
+   "Avodah Zarah 73a:5",
+   "Avodah Zarah 73a:8",
+   "Avodah Zarah 73b:13",
+   "Avodah Zarah 73b:17",
+   "Rashi on Avodah Zarah 73a:7:2",
+   "Tosafot on Avodah Zarah 73a:4:1",
+   "Mishneh Torah, Forbidden Foods 16:28",
+   "Shulchan Arukh, Yoreh De'ah 134:1",
+   "Shulchan Arukh, Yoreh De'ah 134:2"
+  ],
+  "features": {
+   "kind": "same",
+   "item": "libation_wine"
+  },
+  "features_note": "'יין ביין' under the rule 'מין במינו — במשהו' (Avodah Zarah 73a:2-3), and the wine is 'יין נסך' (73a:2)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_wine",
+   "authority": "mishna_az_73a",
+   "case": "wine_in_wine",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "a kind in its own kind (מין במינו)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 73a:2",
+    "Avodah Zarah 73a:3"
+   ],
+   "quote_he": "יין נסך אסור ואוסר בכל שהוא, יין ביין ומים במים בכל שהוא"
+  },
+  {
+   "id": "p_mishna_wine_dimi",
+   "authority": "mishna_az_73a",
+   "case": "wine_in_wine",
+   "stance": "ein",
+   "conditions": "permitted wine falling into forbidden wine",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_dimi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Avodah Zarah 73a:5",
+    "Avodah Zarah 73a:7"
+   ],
+   "quote_he": "לא, דקא נפיל התירא לגו איסורא"
+  },
+  {
+   "id": "p_yochanan_wine",
+   "authority": "r_yochanan",
+   "case": "wine_in_wine",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ],
+     "item": [
+      "libation_wine"
+     ]
+    },
+    "text": "libation wine in its own kind"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 73b:13",
+    "Avodah Zarah 73b:17"
+   ],
+   "quote_he": "חוץ מטבל ויין נסך — במינן במשהו",
+   "note": "The Gemara gives the reason: 'משום חומרא דעבודה זרה'."
+  },
+  {
+   "id": "p_yochanan_wine_dimi",
+   "authority": "r_yochanan",
+   "case": "wine_in_wine",
+   "stance": "yesh",
+   "conditions": "forbidden wine poured gradually into permitted wine, even from a barrel",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_dimi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Avodah Zarah 73a:4"
+   ],
+   "quote_he": "המערה יין נסך מחבית לבור, אפילו כל היום כולו — ראשון ראשון בטל"
+  },
+  {
+   "id": "p_yochanan_wine_dimi_tosafot",
+   "authority": "r_yochanan",
+   "case": "wine_in_wine",
+   "stance": "yesh",
+   "conditions": "forbidden wine poured gradually into permitted wine, while the permitted wine is still sixty times as much",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Avodah Zarah 73a:4",
+    "Tosafot on Avodah Zarah 73a:4:1"
+   ],
+   "quote_he": "אבל אם נפל כל כך מן הנסך לסירוגין בין הכל שאין בהיתר ס' כדי לבטלו אסור",
+   "note": "Tosafot limit Rav Dimi's report, to square it with R. Yochanan on growths of teruma (Nedarim 57b): 'ועוד קשיא דרבי יוחנן אדרבי יוחנן'. By Rashi, they say, it is nullified even without sixty."
+  },
+  {
+   "id": "p_reish_lakish_wine",
+   "authority": "reish_lakish",
+   "case": "wine_in_wine",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ],
+     "item": [
+      "libation_wine"
+     ]
+    },
+    "text": "libation wine in its own kind"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 73b:13",
+    "Avodah Zarah 73b:17"
+   ],
+   "quote_he": "חוץ מטבל ויין נסך — במינן במשהו"
+  },
+  {
+   "id": "p_rashi_wine",
+   "authority": "rashi",
+   "case": "wine_in_wine",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ],
+     "item": [
+      "libation_wine"
+     ]
+    },
+    "text": "libation wine in its own kind"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Avodah Zarah 73a:7:2"
+   ],
+   "quote_he": "ולקמן פסקינן יין נסך במינו במשהו",
+   "note": "He rules against Rav Dimi: 'ואין הלכה כרב דימי שהרי בא רב יצחק והחמיר בא רבין והחמיר'."
+  },
+  {
+   "id": "p_yochanan_wine_yitzchak",
+   "authority": "r_yochanan",
+   "case": "wine_in_wine",
+   "stance": "split",
+   "conditions": "yesh when poured from a small jug; ein when poured from a barrel, whose stream is thick",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_yitzchak_b_yosef",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Avodah Zarah 73a:8"
+   ],
+   "quote_he": "ודוקא צרצור קטן, דלא נפיש עמודיה, אבל חבית דנפיש עמודיה — לא"
+  },
+  {
+   "id": "p_rambam_wine",
+   "authority": "rambam",
+   "case": "wine_in_wine",
+   "stance": "split",
+   "conditions": "yesh when forbidden wine is poured from a small jug; ein when permitted wine falls on forbidden, or when poured from a barrel",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:28"
+   ],
+   "quote_he": "מצלצול קטן לתוך הבור של יין. אפלו ערה כל היום כלו ראשון ראשון בטל"
+  },
+  {
+   "id": "p_sa_wine",
+   "authority": "shulchan_arukh",
+   "case": "wine_in_wine",
+   "stance": "split",
+   "conditions": "yesh when forbidden wine is poured from a small jug; ein when permitted wine falls on forbidden, or when poured from a barrel",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 134:1"
+   ],
+   "quote_he": "מצרצור קטן (פי' פך קטן) לתוך הבור של יין אפי' עירה כל היום כולו ראשון ראשון בטל",
+   "note": "Of wine actually poured to an idol. Other wines are ruled separately in 134:2: wine that is forbidden only for drinking forbids only in sixty ('יין שאינו אסור אלא בשתייה אינו אוסר אלא בששים'), and stam yeinam forbids for drinking in any amount; the Rema there cites those who say that today it is nullified in sixty, and that this is the custom."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mishna_wine_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_wine_dimi",
+   "to": "p_mishna_wine",
+   "refs": [
+    "Avodah Zarah 73a:5"
+   ],
+   "quote_he": "מאי לאו דקא נפיל איסורא לגו התירא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yochanan_wine_alt",
+   "type": "alternative_reading",
+   "from": "p_yochanan_wine_yitzchak",
+   "to": "p_yochanan_wine_dimi",
+   "refs": [
+    "Avodah Zarah 73a:4",
+    "Avodah Zarah 73a:8"
+   ],
+   "quote_he": "כי אתא רב יצחק בר יוסף אמר רבי יוחנן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yochanan_wine_tosafot_alt",
+   "type": "alternative_reading",
+   "from": "p_yochanan_wine_dimi_tosafot",
+   "to": "p_yochanan_wine_dimi",
+   "refs": [
+    "Tosafot on Avodah Zarah 73a:4:1"
+   ],
+   "quote_he": "וי\"ל דבשמעתין נמי דקאמר ראשון ראשון בטיל היינו עד",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_wine_like_yochanan_wine_yitzchak",
+   "type": "rules_like",
+   "from": "p_rambam_wine",
+   "to": "p_yochanan_wine_yitzchak",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:28:1"
+   ],
+   "quote_he": "ופסק רבינו כרב יצחק בר יוסף",
+   "evidence": "commentator"
+  }
+ ]
+}

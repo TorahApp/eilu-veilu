@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "ram_foreleg",
+  "title": "Nazir's foreleg with the ram",
+  "summary": "The priest's foreleg is cooked together with the nazir's ram and does not forbid it. A baraita marks this as an exception: 'this is a permission out of a prohibition'. Abaye: it is needed only for R. Yehuda, who holds that a kind is not nullified in its own kind, and teaches that here it is. The Gemara asks why not learn from it elsewhere, and answers that the verse of the bull and the goat stands against it, and the foreleg is a novelty from which one does not learn. Rava: it is needed only for taste being like the substance, which is forbidden in offerings and permitted here. Ravina: it is needed only for the place of the cut, which is forbidden elsewhere and permitted here.",
+  "refs": [
+   "Chullin 98b:6",
+   "Chullin 98b:7",
+   "Chullin 98b:8",
+   "Chullin 98b:9",
+   "Chullin 98b:10",
+   "Chullin 98b:11",
+   "Chullin 98b:12",
+   "Chullin 99a:1",
+   "Chullin 99a:2",
+   "Chullin 99a:4"
+  ],
+  "features": {
+   "kind": "same"
+  },
+  "features_note": "Abaye counts the foreleg and the ram as one kind: 'דאמר מין במינו לא בטיל, קא משמע לן דהכא בטיל' (Chullin 98b:7)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_foreleg",
+   "authority": "r_yehuda",
+   "case": "ram_foreleg",
+   "stance": "yesh",
+   "conditions": "the nazir's foreleg only, a novelty",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 98b:6",
+    "Chullin 98b:7"
+   ],
+   "quote_he": "קא משמע לן דהכא בטיל",
+   "note": "The Gemara then asks why R. Yehuda does not learn from here that one kind is nullified elsewhere ('וליגמר מיניה?'). It answers that the verse of the bull and the goat shows it is not, and that the foreleg is a novelty (98b:8-9)."
+  },
+  {
+   "id": "p_yehuda_foreleg_rava",
+   "authority": "r_yehuda",
+   "case": "ram_foreleg",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 98b:6",
+    "Chullin 98b:12"
+   ],
+   "quote_he": "לא נצרכה אלא לטעם כעיקר, דבקדשים אסור, קא משמע לן דהכא שרי",
+   "note": "By Rava the baraita's exception is not about one kind in its own kind and is not said for R. Yehuda. Ravina too gives another subject, the place of the cut: 'לא נצרכה אלא למקום חתך' (99a:4)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_foreleg_alt",
+   "type": "alternative_reading",
+   "from": "p_yehuda_foreleg_rava",
+   "to": "p_yehuda_foreleg",
+   "refs": [
+    "Chullin 98b:7",
+    "Chullin 98b:12"
+   ],
+   "quote_he": "רבא אמר: לא נצרכה אלא לטעם כעיקר",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

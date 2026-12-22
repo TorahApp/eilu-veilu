@@ -1,0 +1,134 @@
+{
+ "case": {
+  "id": "blood_in_blood",
+  "title": "Offering's blood in blood",
+  "summary": "A Mishna: an offering's blood mixed with wine, or with the blood of a domestic or wild animal, is judged as if the addition were water, by whether it would still look like blood. R. Yehuda says blood does not nullify blood. The Rambam rules like the first view, writing 'non-sacred blood' for the addition.",
+  "refs": [
+   "Zevachim 77b:10",
+   "Zevachim 78a:1",
+   "Menachot 22a:8",
+   "Zevachim 79a:1",
+   "Menachot 23a:18",
+   "Rashi on Menachot 23b:4:1",
+   "Tosafot on Zevachim 73a:5:1",
+   "Mishneh Torah, Sacrifices Rendered Unfit 2:22"
+  ],
+  "features": {
+   "kind": "same",
+   "alike": "minority"
+  },
+  "features_note": "The Gemara groups R. Yehuda's ruling on blood with his rule for one kind: 'ורבי יהודה סבר: מכאן למין במינו שאינו בטל' (Menachot 22b:1, on the Mishna quoted at 22a:8). The nullified blood can become like the blood it fell into, by Rashi: 'אפשר לקדשים להיות כמבטלין כחולין', since offering blood left overnight loses its sanctity, while non-sacred blood cannot become sacred (Rashi on Menachot 23b:4:1). Tosafot (Zevachim 73a:5:1) say of spittle, urine and other blood that neither can become like the other; the feature has no value for that."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_blood",
+   "authority": "rabbanan_menachot_22a",
+   "case": "blood_in_blood",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ],
+     "item": [
+      "ordinary"
+     ]
+    },
+    "text": "one kind in its own kind, where the two are not both offered on the altar"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 77b:10",
+    "Menachot 22a:8",
+    "Menachot 23a:18"
+   ],
+   "quote_he": "רואין אותו כאילו הוא מים",
+   "note": "The condition is the Gemara's: 'עולין הוא דלא מבטלי אהדדי, אבל מין במינו – בטל' (Menachot 23a:18). Rashi (77b:10:3): the added blood is non-sacred. The measure is appearance: if water in that amount would hide the look of blood, the offering's blood is lost."
+  },
+  {
+   "id": "p_yehuda_blood",
+   "authority": "r_yehuda",
+   "case": "blood_in_blood",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 78a:1",
+    "Menachot 22a:8"
+   ],
+   "quote_he": "אין דם מבטל דם"
+  },
+  {
+   "id": "p_gamliel_blood",
+   "authority": "rabban_gamliel",
+   "case": "blood_in_blood",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 79a:1"
+   ],
+   "quote_he": "אין דם מבטל דם, אין רוק מבטל רוק, ואין מי רגלים מבטלין מי רגלים",
+   "note": "A baraita in which R. Yehuda reports this in Rabban Gamliel's name."
+  },
+  {
+   "id": "p_rambam_blood",
+   "authority": "rambam",
+   "case": "blood_in_blood",
+   "stance": "yesh",
+   "conditions": "wine or non-sacred blood that fell into the offering's blood",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrifices Rendered Unfit 2:22"
+   ],
+   "quote_he": "נפל לתוכו יין או דם חלין. אומדין אותו אלו היו מים",
+   "note": "For blood that fell into the offering's blood. If the offering's blood fell into water or non-sacred blood, he disqualifies it in any case."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_blood_opposes",
+   "type": "opposes",
+   "from": "p_yehuda_blood",
+   "to": "p_rabbanan_blood",
+   "refs": [
+    "Zevachim 77b:10",
+    "Zevachim 78a:1"
+   ],
+   "quote_he": "רבי יהודה אומר: אין דם מבטל דם",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_blood_gamliel",
+   "type": "follows_from",
+   "from": "p_yehuda_blood",
+   "to": "p_gamliel_blood",
+   "basis": "agreement",
+   "refs": [
+    "Zevachim 79a:1"
+   ],
+   "quote_he": "רבי יהודה אומר משום רבן גמליאל: אין דם מבטל דם",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_blood_like_rabbanan_blood",
+   "type": "rules_like",
+   "from": "p_rambam_blood",
+   "to": "p_rabbanan_blood",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sacrifices Rendered Unfit 2:22:2"
+   ],
+   "quote_he": "רואים אותו כאילו הוא מים",
+   "evidence": "commentator"
+  }
+ ]
+}

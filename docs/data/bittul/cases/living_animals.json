@@ -1,0 +1,134 @@
+{
+ "case": {
+  "id": "living_animals",
+  "title": "Forbidden animal among offerings",
+  "summary": "A Mishna: offerings mixed with sin-offerings left to die, or with an ox condemned to stoning, must all die, even one in ten thousand. The Gemara asks why the forbidden animal is not nullified in the majority. Rav Papa: the Mishna follows the Tanna of the pressed figs, for whom nothing sold by number is nullified. Rav Ashi: even by the Rabbanan, living animals are important and are not nullified. The Rambam and the Shulchan Arukh give Rav Ashi's reason. Why one may not draw the animals out one by one is a question of kavua, mapped under the majority principle (the case of offerings mixed with forbidden animals).",
+  "refs": [
+   "Zevachim 70b:15",
+   "Zevachim 72a:3",
+   "Zevachim 72a:4",
+   "Zevachim 72b:5",
+   "Zevachim 73a:1",
+   "Zevachim 73a:8",
+   "Mishneh Torah, Sacrifices Rendered Unfit 6:1",
+   "Mishneh Torah, Forbidden Foods 16:7",
+   "Shulchan Arukh, Yoreh De'ah 110:1"
+  ],
+  "features": {
+   "item": "living"
+  },
+  "features_note": "'בעלי חיים חשיבי ולא בטלי' (Zevachim 73a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_animals_ashi",
+   "authority": "mishna_zevachim_70b",
+   "case": "living_animals",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "living"
+     ]
+    },
+    "text": "living animals (בעלי חיים)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Zevachim 70b:15",
+    "Zevachim 73a:8"
+   ],
+   "quote_he": "אפילו תימא רבנן, בעלי חיים חשיבי ולא בטלי"
+  },
+  {
+   "id": "p_mishna_animals_papa",
+   "authority": "mishna_zevachim_70b",
+   "case": "living_animals",
+   "stance": "ein",
+   "conditions": "as a thing sold by number, by the Tanna of the pressed figs",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Zevachim 72b:5",
+    "Zevachim 73a:1"
+   ],
+   "quote_he": "האי תנא – תנא דליטרא קציעות הוא"
+  },
+  {
+   "id": "p_rambam_animals",
+   "authority": "rambam",
+   "case": "living_animals",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "living"
+     ]
+    },
+    "text": "living animals (בעלי חיים)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrifices Rendered Unfit 6:1",
+    "Mishneh Torah, Forbidden Foods 16:7"
+   ],
+   "quote_he": "לפי שבעלי חיים חשובין הן ואינם בטלין"
+  },
+  {
+   "id": "p_sa_animals",
+   "authority": "shulchan_arukh",
+   "case": "living_animals",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "living"
+     ]
+    },
+    "text": "living animals (בעלי חיים)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:1"
+   ],
+   "quote_he": "וכן בעלי חיים חשובים הם ואינם בטלים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_animals_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_animals_ashi",
+   "to": "p_mishna_animals_papa",
+   "refs": [
+    "Zevachim 72b:5",
+    "Zevachim 73a:8"
+   ],
+   "quote_he": "רב אשי אמר: אפילו תימא רבנן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_animals_like_mishna_animals_ashi",
+   "type": "rules_like",
+   "from": "p_rambam_animals",
+   "to": "p_mishna_animals_ashi",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:7:1"
+   ],
+   "quote_he": "ואסיק רב אשי (דף ע״ג) בעלי חיים חשיבי ולא בטלי",
+   "evidence": "commentator"
+  }
+ ]
+}

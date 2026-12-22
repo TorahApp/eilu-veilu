@@ -1,0 +1,154 @@
+{
+ "case": {
+  "id": "milk_drop",
+  "title": "Milk drop on one piece",
+  "summary": "A drop of milk falls on one piece. R. Yehuda: once it gives taste to that piece, the piece itself becomes like carcass meat and forbids all the other pieces, because they are its own kind. The Chachamim: only when there is taste in the gravy, the sediment and the pieces. Rav Acha of Difti suggests the two dispute whether a kind is nullified in its own kind; the Gemara rejects this from Rebbi's words, and concludes that here the Rabbanan agree with R. Yehuda about one kind and dispute whether what a piece absorbed can be squeezed out of it. That second question is outside this map.",
+  "refs": [
+   "Chullin 108a:6",
+   "Chullin 108a:7",
+   "Chullin 108b:9",
+   "Chullin 108b:10",
+   "Chullin 108b:11",
+   "Chullin 109a:6",
+   "Chullin 109a:7",
+   "Chullin 109a:8"
+  ],
+  "features": {
+   "kind": "same"
+  },
+  "features_note": "The other pieces are its own kind: 'ואוסרת כל החתיכות כולן מפני שהן מינה' (Chullin 108b:9)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_milk",
+   "authority": "r_yehuda",
+   "case": "milk_drop",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "a kind in its own kind (מין במינו)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 108b:9"
+   ],
+   "quote_he": "ואוסרת כל החתיכות כולן מפני שהן מינה"
+  },
+  {
+   "id": "p_chachamim_milk_acha",
+   "authority": "chachamim_chullin_108b",
+   "case": "milk_drop",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "a kind in its own kind (מין במינו)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_acha_difti",
+   "status": "rejected",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 109a:6"
+   ],
+   "quote_he": "ורבנן לטעמייהו דאמרי: מין במינו בטיל",
+   "note": "Offered as a possibility ('דלמא') and rejected (109a:7-8)."
+  },
+  {
+   "id": "p_chachamim_milk_stam",
+   "authority": "chachamim_chullin_108b",
+   "case": "milk_drop",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "a kind in its own kind (מין במינו)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 109a:7"
+   ],
+   "quote_he": "דרבנן במין במינו הכא כרבי יהודה סבירא להו",
+   "note": "They permit the other pieces because what the piece absorbed can be squeezed out ('ובאפשר לסוחטו פליגי')."
+  },
+  {
+   "id": "p_rav_milk",
+   "authority": "rav",
+   "case": "milk_drop",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "a kind in its own kind (מין במינו)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 108a:6",
+    "Chullin 108a:7"
+   ],
+   "quote_he": "ואוסרת כל החתיכות כולן, מפני שהן מינה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_milk_opposes",
+   "type": "opposes",
+   "from": "p_yehuda_milk",
+   "to": "p_chachamim_milk_acha",
+   "status": "rejected",
+   "refs": [
+    "Chullin 109a:6"
+   ],
+   "quote_he": "והכא במין במינו קא מיפלגי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_milk_alt",
+   "type": "alternative_reading",
+   "from": "p_chachamim_milk_stam",
+   "to": "p_chachamim_milk_acha",
+   "refs": [
+    "Chullin 109a:7",
+    "Chullin 109a:8"
+   ],
+   "quote_he": "והכא במין במינו קמיפלגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_milk_like_yehuda",
+   "type": "follows_from",
+   "from": "p_rav_milk",
+   "to": "p_yehuda_milk",
+   "basis": "agreement",
+   "refs": [
+    "Chullin 108a:7"
+   ],
+   "quote_he": "כרבי יהודה, דאמר מין במינו לא בטיל",
+   "evidence": "amora_attributes",
+   "note": "Mar Zutra b. Rav Mari to Ravina: whom does Rav's teaching follow? R. Yehuda."
+  }
+ ]
+}

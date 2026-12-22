@@ -1,0 +1,129 @@
+{
+ "case": {
+  "id": "new_wine_grapes",
+  "title": "New forbidden wine on grapes",
+  "summary": "Old wine on grapes forbids by taste, by all opinions. New wine on grapes: Abaye says any amount, because kinds go by taste and the two taste alike; Rava says by taste, because kinds go by name and the names differ. The Rambam and the Shulchan Arukh judge wine on cracked grapes by taste whether the wine is old or new.",
+  "refs": [
+   "Avodah Zarah 66a:1",
+   "Avodah Zarah 66a:2",
+   "Avodah Zarah 66a:3",
+   "Avodah Zarah 66a:4",
+   "Avodah Zarah 66a:5",
+   "Avodah Zarah 66a:6",
+   "Mishneh Torah, Forbidden Foods 16:32",
+   "Shulchan Arukh, Yoreh De'ah 134:8"
+  ],
+  "features": {
+   "item": "libation_wine"
+  },
+  "features_note": "The Mishna under discussion speaks of 'יין נסך שנפל על גבי ענבים' (Avodah Zarah 66a:4). Whether it is one kind is the dispute, so that feature is blank."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_grapes",
+   "authority": "abaye",
+   "case": "new_wine_grapes",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "counted as one kind, because the taste is one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 66a:1",
+    "Avodah Zarah 66a:2"
+   ],
+   "quote_he": "בתר טעמא אזלינן, אידי ואידי חד טעמא הוא, דהוה ליה מין במינו, ומין במינו במשהו"
+  },
+  {
+   "id": "p_rava_grapes",
+   "authority": "rava",
+   "case": "new_wine_grapes",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "other"
+     ]
+    },
+    "text": "counted as another kind, because the names differ"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 66a:1",
+    "Avodah Zarah 66a:3"
+   ],
+   "quote_he": "בתר שמא אזלינן, והאי שמא לחוד והאי שמא לחוד, והוה ליה מין בשאינו מינו",
+   "note": "The measure is taste."
+  },
+  {
+   "id": "p_rambam_grapes",
+   "authority": "rambam",
+   "case": "new_wine_grapes",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "other"
+     ]
+    },
+    "text": "wine on grapes, counted as another kind because the names differ"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:32"
+   ],
+   "quote_he": "בין שהיה היין ישן בין שהיה חדש אם נותן טעם בענבים הרי אלו אסורות בהניה",
+   "note": "He gives no reason. That it is another kind is our inference: he judges new wine by taste, as Rava alone does, and he goes by name for vinegar (16:35)."
+  },
+  {
+   "id": "p_sa_grapes",
+   "authority": "shulchan_arukh",
+   "case": "new_wine_grapes",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "other"
+     ]
+    },
+    "text": "wine on grapes, counted as another kind because the names differ"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 134:8"
+   ],
+   "quote_he": "ואם אין בו כדי ליתן טעם מותרות באכילה",
+   "note": "He gives no reason. That it is another kind is our inference: he judges new wine by taste, as Rava alone does, and he goes by name for vinegar (134:7)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_grapes_opposes",
+   "type": "opposes",
+   "from": "p_rava_grapes",
+   "to": "p_abaye_grapes",
+   "refs": [
+    "Avodah Zarah 66a:1"
+   ],
+   "quote_he": "אביי אמר: במשהו, ורבא אמר: בנותן טעם",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "case": {
+  "id": "nevelah_piece_pot",
+  "title": "Carcass taste in a pot",
+  "summary": "Rabba bar bar Chana taught that a piece of carcass meat or of non-kosher fish does not forbid the pot until it gives taste to the gravy, the sediment and the pieces. Rav had a speaker teach against him: once it gives taste to one piece, that piece becomes carcass and forbids all the others, because they are its own kind. Rav Safra asks Abaye why Rav, who follows R. Yehuda, needs taste at all. Abaye: the piece was removed first. Rava: even if it was not, the gravy makes it one kind with another kind, and the other kind nullifies.",
+  "refs": [
+   "Chullin 100a:6",
+   "Chullin 100a:7",
+   "Chullin 100a:8",
+   "Chullin 100a:9",
+   "Chullin 100b:1",
+   "Chullin 100b:2"
+  ],
+  "features": {
+   "kind": "same"
+  },
+  "features_note": "The pieces are its own kind: 'ואוסרת כל החתיכות כולן מפני שהן מינה' (Chullin 100a:7). Rava adds that while the carcass piece is still there the gravy makes it one kind with another (100b:1)."
+ },
+ "positions": [
+  {
+   "id": "p_rbbc_pot",
+   "authority": "rabba_bar_bar_chana",
+   "case": "nevelah_piece_pot",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Chullin 100a:6"
+   ],
+   "quote_he": "אינה אוסרת, עד שתתן טעם ברוטב ובקיפה ובחתיכות",
+   "note": "The measure is taste. He does not mention one kind in its own kind; that he lets it be nullified is our inference, since Rav is set against him and the reason Rav gives is that the pieces are its own kind. The Chachamim of Chullin 108b:10 use the same words, and the Gemara (109a:7) says they agree with R. Yehuda on one kind."
+  },
+  {
+   "id": "p_rav_pot",
+   "authority": "rav",
+   "case": "nevelah_piece_pot",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "a kind in its own kind (מין במינו)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 100a:7"
+   ],
+   "quote_he": "ואוסרת כל החתיכות כולן מפני שהן מינה",
+   "note": "Once the piece has taken the taste. Abaye and Rava explain why taste is needed first (100a:8-100b:2)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_pot_opposes",
+   "type": "opposes",
+   "from": "p_rav_pot",
+   "to": "p_rbbc_pot",
+   "refs": [
+    "Chullin 100a:7"
+   ],
+   "quote_he": "אוקי רב אמורא עליה, ודרש",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_pot_like_yehuda",
+   "type": "follows_from",
+   "from": "p_rav_pot",
+   "to": "p_yehuda_milk",
+   "basis": "agreement",
+   "refs": [
+    "Chullin 100a:8"
+   ],
+   "quote_he": "רב כמאן אמרה לשמעתיה? כרבי יהודה, דאמר מין במינו לא בטיל",
+   "evidence": "amora_attributes",
+   "note": "Rav Safra to Abaye. He names R. Yehuda's rule; the link points to the row where R. Yehuda states the same ruling on pieces."
+  }
+ ]
+}

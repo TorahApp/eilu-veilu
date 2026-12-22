@@ -155,7 +155,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 56 
 | `tree_on_border` | yesh | the Gemara | hava_amina | llm_inferred | Bava Batra 27b:4; Bava Batra 27b:5 |
 | `tree_on_border` | not_this_principle | the Gemara | maskana | llm_inferred | Bava Batra 27b:8 |
 
-### R. Eliezer (Nedarim 74a) (רבי אליעזר)
+### R. Eliezer (b. Hyrcanus) (רבי אליעזר)
 
 | Case | Stance | According to | Status | Evidence | Refs |
 |---|---|---|---|---|---|

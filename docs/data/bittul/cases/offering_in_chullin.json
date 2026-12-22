@@ -1,0 +1,167 @@
+{
+ "case": {
+  "id": "offering_in_chullin",
+  "title": "Sin-offering piece among non-sacred",
+  "summary": "The end of the same baraita: a pure sin-offering piece among a hundred pure non-sacred pieces is not nullified, by all opinions. The Gemara asks Reish Lakish how this differs from the beginning. Rav Shisha b. Rav Idi: there the impurity is rabbinic, here the prohibition is Torah law. Rabba: there a plain prohibition, here one punished by karet; left as a difficulty, because Rabba himself says of Torah law in general that the two do not differ. Rav Ashi: here the piece can become permitted. The Gemara dismisses this, because to a priest the piece is permitted already and to an Israelite it never will be. The Rambam rules that it is not nullified, and priests eat the whole mixture.",
+  "refs": [
+   "Yevamot 81b:5",
+   "Yevamot 82a:4",
+   "Yevamot 82a:7",
+   "Yevamot 82a:8",
+   "Yevamot 82a:9",
+   "Yevamot 82a:10",
+   "Rashi on Yevamot 82a:4:3",
+   "Rashi on Yevamot 82a:8:1",
+   "Mishneh Torah, Sacrifices Rendered Unfit 6:24"
+  ],
+  "features": {
+   "kind": "same",
+   "item": "counted_sometimes"
+  },
+  "features_note": "One kind, as Rashi explains the reason: 'ומידי דאורייתא מין במינו להאי תנא סבירא ליה דלא בטיל' (Rashi on Yevamot 82a:4:3). Pieces are often counted but are also sold by estimate (Rashi on Yevamot 81a:10:1). Rav Ashi counts it as a thing that can become permitted and the Gemara rejects this (Yevamot 82a:9-10), so that feature is blank."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_chullin",
+   "authority": "baraita_yevamot_81b",
+   "case": "offering_in_chullin",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 81b:5"
+   ],
+   "quote_he": "שנתערבה במאה פרוסות של חולין טהורות — דברי הכל לא תעלה"
+  },
+  {
+   "id": "p_baraita_chullin_ashi",
+   "authority": "baraita_yevamot_81b",
+   "case": "offering_in_chullin",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matirin": [
+      "yes"
+     ]
+    },
+    "text": "a thing that can become permitted (דבר שיש לו מתירין)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 82a:9",
+    "Yevamot 82a:10"
+   ],
+   "quote_he": "סיפא — משום דהוי ליה דבר שיש לו מתירין",
+   "note": "Dismissed: 'אלא הא דרב אשי בדותא היא'."
+  },
+  {
+   "id": "p_baraita_chullin_shisha",
+   "authority": "baraita_yevamot_81b",
+   "case": "offering_in_chullin",
+   "stance": "ein",
+   "conditions": "where the prohibition is Torah law",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_shisha_b_rav_idi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 82a:4"
+   ],
+   "quote_he": "סיפא, דאורייתא",
+   "note": "Said to explain the baraita for Reish Lakish. Rashi (82a:4:3): for this Tanna, one kind is not nullified in its own kind in Torah law, even a thing not sold by number."
+  },
+  {
+   "id": "p_baraita_chullin_rabba",
+   "authority": "baraita_yevamot_81b",
+   "case": "offering_in_chullin",
+   "stance": "ein",
+   "conditions": "where the prohibition carries karet",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rabba",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 82a:7",
+    "Yevamot 82a:8"
+   ],
+   "quote_he": "רישא — איסור לאו, סיפא — איסור כרת",
+   "note": "Left at a difficulty: elsewhere he makes no difference between the two in Torah law. Rashi (82a:8:1) places that statement at Yevamot 119a, on whether to fear that a co-wife is pregnant, so it is no position on nullification and has no row here; our text there (119a:12) has Rava."
+  },
+  {
+   "id": "p_rambam_chullin",
+   "authority": "rambam",
+   "case": "offering_in_chullin",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrifices Rendered Unfit 6:24"
+   ],
+   "quote_he": "הרי אלו לא יעלו אלא יאכל הכל לכהנים ככל המדמעות"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_chullin_alt",
+   "type": "alternative_reading",
+   "from": "p_baraita_chullin_ashi",
+   "to": "p_baraita_chullin_shisha",
+   "refs": [
+    "Yevamot 82a:4",
+    "Yevamot 82a:9"
+   ],
+   "quote_he": "רב אשי אמר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_chullin_rabba_alt",
+   "type": "alternative_reading",
+   "from": "p_baraita_chullin_rabba",
+   "to": "p_baraita_chullin_shisha",
+   "refs": [
+    "Yevamot 82a:7"
+   ],
+   "quote_he": "רבה אמר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_chullin_vs_pieces",
+   "type": "contradicts",
+   "from": "p_baraita_chullin",
+   "to": "p_baraita_pieces_rl",
+   "refs": [
+    "Yevamot 82a:4"
+   ],
+   "quote_he": "ולריש לקיש, מאי שנא רישא ומאי שנא סיפא",
+   "evidence": "stam_attributes",
+   "note": "The Gemara asks why the end of the baraita differs from its beginning, once both are read of a piece that dissolved.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Yevamot 82a:4"
+    ],
+    "quote_he": "רישא, בטומאת משקין דרבנן. סיפא, דאורייתא",
+    "evidence": "amora_attributes",
+    "according_to": "rav_shisha_b_rav_idi",
+    "note": "The impurity in the beginning is rabbinic; the prohibition at the end is Torah law."
+   }
+  },
+  {
+   "id": "l_rambam_chullin_like_baraita_chullin",
+   "type": "rules_like",
+   "from": "p_rambam_chullin",
+   "to": "p_baraita_chullin",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sacrifices Rendered Unfit 6:23:1"
+   ],
+   "quote_he": "ברייתא בפרק הערל",
+   "evidence": "commentator"
+  }
+ ]
+}

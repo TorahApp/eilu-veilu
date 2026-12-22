@@ -1,0 +1,92 @@
+{
+ "case": {
+  "id": "unscooped_offerings",
+  "title": "Two unscooped flour offerings",
+  "summary": "A Mishna: two flour offerings from which no handful was yet taken were mixed; if a handful can be taken from each by itself both are valid, and if not both are invalid. Once a handful is taken from one, the rest of it is a remainder mixed with the other offering, and it does not nullify the other. The Gemara says this can only be R. Yehuda, and asks Rav Chisda, who judges by the nullifier: a remainder cannot become an unscooped offering, so it should nullify. Must he say the Mishna disagrees with R. Chiya? It answers with R. Zeira: burning is said of the remainder as of the handful, and as one handful does not nullify another, the remainder does not nullify. The Rambam writes the Mishna's rule without a reason (Sacrifices Rendered Unfit 11:29).",
+  "refs": [
+   "Menachot 23a:12",
+   "Menachot 23b:7",
+   "Menachot 23b:8",
+   "Menachot 23b:9",
+   "Menachot 23b:10",
+   "Menachot 23b:11",
+   "Menachot 23b:12",
+   "Mishneh Torah, Sacrifices Rendered Unfit 11:29"
+  ],
+  "features": {
+   "kind": "same",
+   "alike": "minority"
+  },
+  "features_note": "The Gemara counts it as one kind: 'הא מין במינו בטל' (Menachot 23b:8). What would be nullified, the unscooped offering, can become a remainder like the other: 'בטל הוי כמבטל, דלכי קמיץ מאידך – הוו להו שירים כי הני' (23b:9)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_unscooped",
+   "authority": "r_yehuda",
+   "case": "unscooped_offerings",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "alike": [
+      "minority"
+     ]
+    },
+    "text": "for the view that judges by what is nullified: the smaller part can become like the larger"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Menachot 23b:7",
+    "Menachot 23b:8",
+    "Menachot 23b:9"
+   ],
+   "quote_he": "בטל הוי כמבטל, דלכי קמיץ מאידך – הוו להו שירים כי הני",
+   "note": "The Gemara assigns the anonymous Mishna to him: 'אלא פשיטא – רבי יהודה'. This reading fits the view that judges by what is nullified. For Rav Chisda, who judges by the nullifier, the Gemara asks from here and answers with R. Zeira."
+  },
+  {
+   "id": "p_mishna_unscooped_zeira",
+   "authority": "mishna_menachot_23a",
+   "case": "unscooped_offerings",
+   "stance": "ein",
+   "conditions": "a remainder of a flour offering, which is spoken of with burning like the handful",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_zeira",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Menachot 23a:12",
+    "Menachot 23b:11",
+    "Menachot 23b:12"
+   ],
+   "quote_he": "מה הקטרה האמורה בקומץ – אין הקומץ מבטל את חבירו",
+   "note": "So the Mishna no longer bears on which part must be able to become like the other. Tosafot (23b:11:1) say R. Zeira's words were first said of the next cases."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_unscooped_vs_chisda",
+   "type": "contradicts",
+   "from": "p_yehuda_unscooped",
+   "to": "p_yehuda_nevelah_chisda",
+   "refs": [
+    "Menachot 23b:10"
+   ],
+   "quote_he": "אלא למאן דאמר בתר מבטל אזלינן, שירים מי קא הוו טיבלא",
+   "evidence": "stam_attributes",
+   "note": "Asked of Rav Chisda's reading of R. Yehuda: 'לימא אליבא דרב חסדא, דלא כרבי חייא'.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Menachot 23b:11",
+     "Menachot 23b:12"
+    ],
+    "quote_he": "התם, כדרבי זירא",
+    "evidence": "amora_attributes",
+    "according_to": "r_zeira",
+    "note": "The remainder does not nullify for another reason: burning is said of it as of the handful."
+   }
+  }
+ ]
+}

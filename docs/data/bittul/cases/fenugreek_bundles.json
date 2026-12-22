@@ -1,0 +1,244 @@
+{
+ "case": {
+  "id": "fenugreek_bundles",
+  "title": "Fenugreek bundles of kilayim",
+  "summary": "A Mishna: bundles of fenugreek from a vineyard with mixed seeds must be burned, and if they were mixed with others, all are burned; so R. Meir, who holds that whatever is sold by number forbids its mixture. The Chachamim: they are nullified in two hundred and one, since only six things forbid their mixture (R. Akiva adds a seventh, a householder's loaves). R. Yochanan reads R. Meir as speaking of what is always sold by number, Reish Lakish of what is sometimes sold so. The Rambam and the Shulchan Arukh list seven things and let other things sold by number be nullified; the Rema records a view that what is always sold by number is not nullified, and says this is the custom.",
+  "refs": [
+   "Beitzah 3b:13",
+   "Beitzah 3b:14",
+   "Beitzah 3b:15",
+   "Zevachim 72a:4",
+   "Zevachim 72b:1",
+   "Zevachim 72b:2",
+   "Zevachim 72b:4",
+   "Yevamot 81a:11",
+   "Yevamot 81b:1",
+   "Yevamot 81b:3",
+   "Nedarim 58a:1",
+   "Mishneh Torah, Forbidden Foods 16:3",
+   "Mishneh Torah, Forbidden Foods 16:7",
+   "Mishneh Torah, Forbidden Foods 16:8",
+   "Shulchan Arukh, Yoreh De'ah 110:1"
+  ],
+  "features": {
+   "item": "counted_always",
+   "matirin": "no"
+  },
+  "features_note": "R. Meir's ruling on these bundles is explained by 'את שדרכו למנות', and R. Yochanan takes that to mean only what is always sold by number: 'רבי יוחנן אמר: את שדרכו למנות שנינו' (Beitzah 3b:14-15). So the bundles are such a thing even for him. It cannot become permitted: 'וכל דבר שאין לו מתירין, כגון תרומה ותרומת מעשר וחלה וערלה וכלאי הכרם' (Nedarim 58a:1)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_bundles",
+   "authority": "r_meir",
+   "case": "fenugreek_bundles",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 3b:13",
+    "Zevachim 72b:1"
+   ],
+   "quote_he": "כולן ידלקו, דברי רבי מאיר"
+  },
+  {
+   "id": "p_meir_bundles_yochanan",
+   "authority": "r_meir",
+   "case": "fenugreek_bundles",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "counted_always"
+     ]
+    },
+    "text": "only what is always sold by number (את שדרכו לימנות)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Beitzah 3b:15",
+    "Zevachim 72b:4",
+    "Yevamot 81b:3"
+   ],
+   "quote_he": "רבי יוחנן אמר: את שדרכו למנות שנינו"
+  },
+  {
+   "id": "p_meir_bundles_rl",
+   "authority": "r_meir",
+   "case": "fenugreek_bundles",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "counted_always",
+      "counted_sometimes"
+     ]
+    },
+    "text": "whatever is sold by number, even only sometimes (כל שדרכו לימנות)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "reish_lakish",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Beitzah 3b:15",
+    "Zevachim 72b:4",
+    "Yevamot 81b:3"
+   ],
+   "quote_he": "כל שדרכו למנות שנינו"
+  },
+  {
+   "id": "p_chachamim_bundles",
+   "authority": "chachamim_beitzah_3b",
+   "case": "fenugreek_bundles",
+   "stance": "yesh",
+   "conditions": "things sold by number that are not one of the six",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 3b:13",
+    "Beitzah 3b:14"
+   ],
+   "quote_he": "וחכמים אומרים: יעלו באחת ומאתים",
+   "note": "In two hundred and one. Six things they do not nullify: 'אינו מקדש אלא ששה דברים בלבד'."
+  },
+  {
+   "id": "p_akiva_bundles",
+   "authority": "r_akiva",
+   "case": "fenugreek_bundles",
+   "stance": "yesh",
+   "conditions": "things sold by number that are not one of the seven",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Beitzah 3b:14",
+    "Zevachim 72b:2"
+   ],
+   "quote_he": "רבי עקיבא אומר: שבעה",
+   "note": "Our inference: fenugreek is not on his list of seven, so he agrees with the Chachamim that it is nullified. The seven themselves are explicit."
+  },
+  {
+   "id": "p_rambam_bundles",
+   "authority": "rambam",
+   "case": "fenugreek_bundles",
+   "stance": "yesh",
+   "conditions": "things sold by number that are not on the list of seven",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:3",
+    "Mishneh Torah, Forbidden Foods 16:7",
+    "Mishneh Torah, Forbidden Foods 16:8"
+   ],
+   "quote_he": "אבל שאר הדברים אף על פי שדרכן למנות הרי אלו עולין בשעורן",
+   "note": "Seven things are not nullified, as living animals, a piece fit to honour a guest and a whole creature are not (16:3-7). He adds whatever is important in its own place (16:9)."
+  },
+  {
+   "id": "p_sa_bundles",
+   "authority": "shulchan_arukh",
+   "case": "fenugreek_bundles",
+   "stance": "yesh",
+   "conditions": "things sold by number that are not on the list of seven",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:1"
+   ],
+   "quote_he": "אבל שאר דברים אף על פי שדרכן לימנות הרי אלו עולים כשיעורן"
+  },
+  {
+   "id": "p_rema_bundles",
+   "authority": "rema",
+   "case": "fenugreek_bundles",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "counted_always"
+     ]
+    },
+    "text": "what is always sold by number"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:1"
+   ],
+   "quote_he": "ויש אומרים דכל דבר שבמנין דהיינו שדרכו למנותו תמיד אינו בטל",
+   "note": "He cites it as 'some say' and adds 'וכן נוהגין'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bundles_opposes",
+   "type": "opposes",
+   "from": "p_chachamim_bundles",
+   "to": "p_meir_bundles",
+   "refs": [
+    "Beitzah 3b:13",
+    "Beitzah 3b:14"
+   ],
+   "quote_he": "וחכמים אומרים: יעלו באחת ומאתים",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_bundles_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_bundles_rl",
+   "to": "p_meir_bundles_yochanan",
+   "refs": [
+    "Beitzah 3b:15"
+   ],
+   "quote_he": "ורבי שמעון בן לקיש אמר: כל שדרכו למנות שנינו",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rema_opposes",
+   "type": "opposes",
+   "from": "p_rema_bundles",
+   "to": "p_sa_bundles",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:1"
+   ],
+   "quote_he": "וכן נוהגין",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_bundles_like_akiva_bundles",
+   "type": "rules_like",
+   "from": "p_rambam_bundles",
+   "to": "p_akiva_bundles",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:3:1"
+   ],
+   "quote_he": "ובפלוגתא דחכמים ור״ע פסק כר״ע",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_bundles_like_akiva_bundles",
+   "type": "rules_like",
+   "from": "p_sa_bundles",
+   "to": "p_akiva_bundles",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Yoreh De'ah 110:1"
+   ],
+   "quote_he": "וכר\"ע שם",
+   "evidence": "commentator"
+  }
+ ]
+}

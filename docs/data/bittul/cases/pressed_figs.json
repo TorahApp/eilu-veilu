@@ -1,0 +1,156 @@
+{
+ "case": {
+  "id": "pressed_figs",
+  "title": "Teruma figs on one barrel",
+  "summary": "Someone pressed a litra of dried teruma figs on the mouth of a round, a barrel or a hive and does not know which. R. Meir reports: R. Eliezer views the upper layers as if separated, so the lower layers raise them; R. Yehoshua requires a hundred mouths. R. Yehuda reports: R. Eliezer requires a hundred mouths; R. Yehoshua says that even three hundred mouths do not nullify it. Rav Papa names this last view as the Tanna for whom nothing sold by number is nullified. The Rambam rules a hundred, like R. Yehoshua in R. Meir's report.",
+  "refs": [
+   "Beitzah 3b:17",
+   "Beitzah 4a:1",
+   "Beitzah 4a:2",
+   "Beitzah 4a:3",
+   "Zevachim 73a:1",
+   "Zevachim 73a:2",
+   "Zevachim 73a:3",
+   "Zevachim 73a:4",
+   "Zevachim 73a:5",
+   "Zevachim 73a:6",
+   "Nedarim 58a:1",
+   "Rashi on Zevachim 73a:1:1",
+   "Mishneh Torah, Heave Offerings 14:6"
+  ],
+  "features": {
+   "item": "counted_sometimes",
+   "matirin": "no"
+  },
+  "features_note": "A litra of figs is sometimes sold by number: 'הואיל ופעמים שמונין הליטראות לבד למוכרם במנין' (Rashi on Zevachim 73a:1:1). Teruma cannot become permitted: 'וכל דבר שאין לו מתירין, כגון תרומה ותרומת מעשר וחלה וערלה וכלאי הכרם' (Nedarim 58a:1)."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_figs_meir",
+   "authority": "r_eliezer",
+   "case": "pressed_figs",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "branch": "as R. Meir reports",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 73a:3",
+    "Beitzah 4a:1"
+   ],
+   "quote_he": "רואין את העליונות כאילו הן פרודות, והתחתונות מעלות את העליונות",
+   "note": "The lower layers count toward the hundred."
+  },
+  {
+   "id": "p_yehoshua_figs_meir",
+   "authority": "r_yehoshua",
+   "case": "pressed_figs",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "branch": "as R. Meir reports",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 73a:4",
+    "Beitzah 4a:2"
+   ],
+   "quote_he": "אם יש מאה פומין – יעלו",
+   "note": "In a hundred mouths."
+  },
+  {
+   "id": "p_eliezer_figs_yehuda",
+   "authority": "r_eliezer",
+   "case": "pressed_figs",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "branch": "as R. Yehuda reports",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 73a:5",
+    "Beitzah 4a:3"
+   ],
+   "quote_he": "אם יש שם מאה פומין – יעלו",
+   "note": "In a hundred mouths."
+  },
+  {
+   "id": "p_yehoshua_figs_yehuda",
+   "authority": "r_yehoshua",
+   "case": "pressed_figs",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "branch": "as R. Yehuda reports",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 73a:6",
+    "Beitzah 4a:3"
+   ],
+   "quote_he": "אפילו יש שם שלשה מאות פומין – לא יעלו",
+   "note": "Rav Papa takes this as the Tanna for whom a thing sold by number is never nullified, even in rabbinic law (Zevachim 72b:5-73a:1)."
+  },
+  {
+   "id": "p_rambam_figs",
+   "authority": "rambam",
+   "case": "pressed_figs",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 14:6"
+   ],
+   "quote_he": "אם היו שם מאה כד וכד הרי זו תעלה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_figs_eliezer_alt",
+   "type": "alternative_reading",
+   "from": "p_eliezer_figs_yehuda",
+   "to": "p_eliezer_figs_meir",
+   "refs": [
+    "Zevachim 73a:3",
+    "Zevachim 73a:5"
+   ],
+   "quote_he": "רבי יהודה אומר, רבי אליעזר אומר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_figs_yehoshua_alt",
+   "type": "alternative_reading",
+   "from": "p_yehoshua_figs_yehuda",
+   "to": "p_yehoshua_figs_meir",
+   "refs": [
+    "Zevachim 73a:4",
+    "Zevachim 73a:6"
+   ],
+   "quote_he": "רבי יהושע אומר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_figs_opposes",
+   "type": "opposes",
+   "from": "p_yehoshua_figs_yehuda",
+   "to": "p_eliezer_figs_yehuda",
+   "refs": [
+    "Zevachim 73a:5",
+    "Zevachim 73a:6"
+   ],
+   "quote_he": "רבי יהושע אומר: אפילו יש שם שלשה מאות פומין – לא יעלו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_figs_like_yehoshua_figs_meir",
+   "type": "rules_like",
+   "from": "p_rambam_figs",
+   "to": "p_yehoshua_figs_meir",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 14:6:2"
+   ],
+   "quote_he": "ופסק כר' יהושע",
+   "evidence": "commentator"
+  }
+ ]
+}

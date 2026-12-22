@@ -1,0 +1,166 @@
+{
+ "case": {
+  "id": "nevelah_among_pieces",
+  "title": "Unrecognised carcass piece",
+  "summary": "A Mishna: a piece of carcass meat or non-kosher fish cooked with other pieces and no longer recognised forbids them all. The Gemara asks why it is not nullified in the majority. By the view that whatever is sometimes counted is not nullified, that is the reason; by the view that only what is always counted is not, the answer is that a piece is fit to honour guests with. Another Mishna lists things that forbid in any amount and omits carcass pieces. The Rambam and the Shulchan Arukh rule that a piece fit to honour a guest is not nullified.",
+  "refs": [
+   "Chullin 96b:8",
+   "Chullin 100a:2",
+   "Chullin 100a:3",
+   "Chullin 100a:4",
+   "Avodah Zarah 74a:3",
+   "Avodah Zarah 74a:4",
+   "Avodah Zarah 74a:8",
+   "Rashi on Avodah Zarah 74a:4:2",
+   "Tosafot on Avodah Zarah 74a:8:1",
+   "Mishneh Torah, Forbidden Foods 16:5",
+   "Shulchan Arukh, Yoreh De'ah 101:1",
+   "Shulchan Arukh, Yoreh De'ah 101:2",
+   "Shulchan Arukh, Yoreh De'ah 101:3",
+   "Shulchan Arukh, Yoreh De'ah 101:6"
+  ],
+  "features": {
+   "item": "guest_piece"
+  },
+  "features_note": "'שאני חתיכה, הואיל וראויה להתכבד בה לפני האורחים' (Chullin 100a:3)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_piece",
+   "authority": "mishna_chullin_96b",
+   "case": "nevelah_among_pieces",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "guest_piece"
+     ]
+    },
+    "text": "a piece fit to honour a guest (חתיכה הראויה להתכבד)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 96b:8",
+    "Chullin 100a:3"
+   ],
+   "quote_he": "שאני חתיכה, הואיל וראויה להתכבד בה לפני האורחים"
+  },
+  {
+   "id": "p_mishna_list_rashi",
+   "authority": "mishna_az_74a",
+   "case": "nevelah_among_pieces",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Avodah Zarah 74a:4",
+    "Rashi on Avodah Zarah 74a:4:2"
+   ],
+   "quote_he": "כיון דלאו איסור הנאה הוא בטלה ברובא",
+   "note": "Rashi: for this Tanna a thing must be both counted and forbidden for benefit; a carcass piece is nullified in the majority."
+  },
+  {
+   "id": "p_mishna_list_tosafot",
+   "authority": "mishna_az_74a",
+   "case": "nevelah_among_pieces",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Avodah Zarah 74a:8",
+    "Tosafot on Avodah Zarah 74a:8:1",
+    "Tosafot on Avodah Zarah 74a:8:2"
+   ],
+   "quote_he": "אמת הוא דהוי במשהו",
+   "note": "Tosafot: the Mishna only does not list carcass pieces, and agrees that they forbid in any amount; otherwise the Gemara would have set the Mishna of Chullin against it."
+  },
+  {
+   "id": "p_rambam_piece",
+   "authority": "rambam",
+   "case": "nevelah_among_pieces",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "guest_piece"
+     ]
+    },
+    "text": "a piece fit to honour a guest (חתיכה הראויה להתכבד)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:5"
+   ],
+   "quote_he": "והחתיכה חשובה אצלו שהרי מתכבד בה לפני האורחין"
+  },
+  {
+   "id": "p_sa_piece",
+   "authority": "shulchan_arukh",
+   "case": "nevelah_among_pieces",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "guest_piece"
+     ]
+    },
+    "text": "a piece fit to honour a guest (חתיכה הראויה להתכבד)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 101:1"
+   ],
+   "quote_he": "חתיכה הראויה להתכבד דינה כבריה דאפילו באלף לא בטלה",
+   "note": "The Rema adds: even when it is forbidden only by the Sages; and if it is doubtful whether a piece is fit to honour a guest, one is lenient. The Shulchan Arukh's limits: the piece must be forbidden in itself, not by taste it absorbed (101:2); ready to serve, though some dispute this (101:3); and still whole (101:6)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_list_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_list_tosafot",
+   "to": "p_mishna_list_rashi",
+   "refs": [
+    "Avodah Zarah 74a:8",
+    "Tosafot on Avodah Zarah 74a:8:1"
+   ],
+   "quote_he": "לכך נראה לי למעוטי דקאמר הכא היינו דלא חשיב הכא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_piece_like_mishna_piece",
+   "type": "rules_like",
+   "from": "p_rambam_piece",
+   "to": "p_mishna_piece",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:6:1"
+   ],
+   "quote_he": "ואחתיכה משני בחתיכה הראויה להתכבד",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_piece_like_mishna_piece",
+   "type": "rules_like",
+   "from": "p_sa_piece",
+   "to": "p_mishna_piece",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Yoreh De'ah 101:1"
+   ],
+   "quote_he": "מסקנת הגמ' אמתני' חתיכה של נבילה",
+   "evidence": "commentator"
+  }
+ ]
+}

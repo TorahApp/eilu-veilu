@@ -1,0 +1,5471 @@
+{
+ "principle": "bittul",
+ "schema": {
+  "kind": [
+   "same",
+   "other",
+   "with_other"
+  ],
+  "item": [
+   "ordinary",
+   "altar",
+   "counted_sometimes",
+   "counted_always",
+   "guest_piece",
+   "creature",
+   "living",
+   "libation_wine",
+   "tevel"
+  ],
+  "matirin": [
+   "yes",
+   "no"
+  ],
+  "alike": [
+   "minority",
+   "majority"
+  ]
+ },
+ "feature_labels": {
+  "kind": {
+   "label": "what it is mixed with",
+   "values": {
+    "same": "its own kind (מין במינו)",
+    "other": "another kind (מין בשאינו מינו)",
+    "with_other": "its own kind and another kind together (מין ומינו ודבר אחר)"
+   }
+  },
+  "item": {
+   "label": "what the item is",
+   "values": {
+    "ordinary": "none of the things below (שאר איסורין)",
+    "altar": "one of two things both offered on the altar (עולין)",
+    "counted_sometimes": "sometimes sold by number (כל שדרכו לימנות)",
+    "counted_always": "always sold by number (את שדרכו לימנות)",
+    "guest_piece": "a piece fit to honour a guest (חתיכה הראויה להתכבד)",
+    "creature": "a creature (בריה)",
+    "living": "a living animal (בעלי חיים)",
+    "libation_wine": "libation wine (יין נסך)",
+    "tevel": "untithed produce (טבל)"
+   }
+  },
+  "matirin": {
+   "label": "can it become permitted",
+   "values": {
+    "yes": "it can become permitted (דבר שיש לו מתירין)",
+    "no": "it cannot become permitted (דבר שאין לו מתירין)"
+   }
+  },
+  "alike": {
+   "label": "which part can become like the other",
+   "values": {
+    "minority": "the smaller part can become like the larger (בטל כמבטל)",
+    "majority": "the larger part can become like the smaller (מבטל כבטל)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/Bittul.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [
+  "p_chachamim_milk_acha"
+ ],
+ "frames": {
+  "abaye/plain": {
+   "authority": "abaye",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_abaye_grapes",
+    "p_abaye_vinegar"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_abaye_grapes",
+     "p_abaye_vinegar"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "two_vinegars.item": "altar"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "new_wine_grapes.matirin": "no",
+      "two_vinegars.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {
+      "new_wine_grapes.alike": "majority",
+      "two_vinegars.alike": "minority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_az_73b_rav/plain": {
+   "authority": "baraita_az_73b_rav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_baraita_like_rav"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_like_rav",
+     "p_baraita_like_rav"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_az_73b_yochanan/plain": {
+   "authority": "baraita_az_73b_yochanan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_baraita_like_yochanan"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_like_yochanan",
+     "p_baraita_like_yochanan"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "all_prohibitions.kind": "other"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_beitzah_3b/rav_ashi": {
+   "authority": "baraita_beitzah_3b",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "matirin"
+   ],
+   "rows": [
+    "p_baraita_egg_ashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_beitzah_3b/rav_papa": {
+   "authority": "baraita_beitzah_3b",
+   "reader": "rav_papa",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_egg_papa"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_yevamot_81b/plain": {
+   "authority": "baraita_yevamot_81b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_baraita_chullin",
+    "p_baraita_pieces"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_pieces",
+     "p_baraita_chullin"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "offering_in_chullin.matirin": "yes",
+      "offering_pieces.matirin": "no"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {
+      "offering_in_chullin.alike": "minority",
+      "offering_pieces.alike": "majority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_yevamot_81b/r_chiya_b_rav_huna": {
+   "authority": "baraita_yevamot_81b",
+   "reader": "r_chiya_b_rav_huna",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_baraita_chullin",
+    "p_baraita_pieces_rl"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_pieces_rl",
+     "p_baraita_chullin"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "offering_in_chullin.matirin": "yes",
+      "offering_pieces.matirin": "no"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {
+      "offering_in_chullin.alike": "minority",
+      "offering_pieces.alike": "majority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_yevamot_81b/rabba": {
+   "authority": "baraita_yevamot_81b",
+   "reader": "rabba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_baraita_chullin_rabba",
+    "p_baraita_pieces"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_chullin_rabba",
+     "p_baraita_pieces"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "offering_in_chullin.matirin": "no",
+      "offering_pieces.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {
+      "offering_in_chullin.alike": "majority",
+      "offering_pieces.alike": "minority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_yevamot_81b/rav_shisha_b_rav_idi": {
+   "authority": "baraita_yevamot_81b",
+   "reader": "rav_shisha_b_rav_idi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_baraita_chullin_shisha",
+    "p_baraita_pieces"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_chullin_shisha",
+     "p_baraita_pieces"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "offering_in_chullin.matirin": "no",
+      "offering_pieces.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {
+      "offering_in_chullin.alike": "majority",
+      "offering_pieces.alike": "minority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_beitzah_3b/plain": {
+   "authority": "chachamim_beitzah_3b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chachamim_bundles"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_chullin_108b/plain": {
+   "authority": "chachamim_chullin_108b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_chachamim_milk_stam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_az_73a/plain": {
+   "authority": "mishna_az_73a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_mishna_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_az_73a/rav_dimi": {
+   "authority": "mishna_az_73a",
+   "reader": "rav_dimi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_mishna_wine",
+    "p_mishna_wine_dimi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_az_74a/rashi": {
+   "authority": "mishna_az_74a",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_list_rashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_az_74a/tosafot": {
+   "authority": "mishna_az_74a",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_list_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_chullin_96b/plain": {
+   "authority": "mishna_chullin_96b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "item"
+   ],
+   "rows": [
+    "p_mishna_gid",
+    "p_mishna_piece"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_menachot_23a/r_zeira": {
+   "authority": "mishna_menachot_23a",
+   "reader": "r_zeira",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_handful_zeira",
+    "p_mishna_unscooped_zeira"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_nedarim_52a/ran": {
+   "authority": "mishna_nedarim_52a",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_mishna_konam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_zevachim_70b/rav_ashi": {
+   "authority": "mishna_zevachim_70b",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "item"
+   ],
+   "rows": [
+    "p_mishna_animals_ashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_zevachim_70b/rav_papa": {
+   "authority": "mishna_zevachim_70b",
+   "reader": "rav_papa",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_animals_papa"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_abba/plain": {
+   "authority": "r_abba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "matirin"
+   ],
+   "rows": [
+    "p_abba_konam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_akiva/plain": {
+   "authority": "r_akiva",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_akiva_bundles"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chanina/plain": {
+   "authority": "r_chanina",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "alike"
+   ],
+   "rows": [
+    "p_chanina_nevelah",
+    "p_chanina_shechutah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_chanina_nevelah",
+     "p_chanina_shechutah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chiya/plain": {
+   "authority": "r_chiya",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chiya_nevelah",
+    "p_chiya_shechutah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer/plain [as R. Meir reports]": {
+   "authority": "r_eliezer",
+   "reader": "plain",
+   "branch": "as R. Meir reports",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_eliezer_figs_meir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer/plain [as R. Yehuda reports]": {
+   "authority": "r_eliezer",
+   "reader": "plain",
+   "branch": "as R. Yehuda reports",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_eliezer_figs_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_bundles"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/r_yochanan": {
+   "authority": "r_meir",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "item"
+   ],
+   "rows": [
+    "p_meir_bundles_yochanan"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/reish_lakish": {
+   "authority": "r_meir",
+   "reader": "reish_lakish",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "item"
+   ],
+   "rows": [
+    "p_meir_bundles_rl"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/plain": {
+   "authority": "r_shimon",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "matirin"
+   ],
+   "rows": [
+    "p_shimon_matirin"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_matirin",
+     "p_shimon_matirin"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua/plain [as R. Meir reports]": {
+   "authority": "r_yehoshua",
+   "reader": "plain",
+   "branch": "as R. Meir reports",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehoshua_figs_meir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua/plain [as R. Yehuda reports]": {
+   "authority": "r_yehoshua",
+   "reader": "plain",
+   "branch": "as R. Yehuda reports",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehoshua_figs_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/plain [judged by the nullifier (Rav Chisda)]": {
+   "authority": "r_yehuda",
+   "reader": "plain",
+   "branch": "judged by the nullifier (Rav Chisda)",
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chisda",
+    "p_yehuda_shechutah_chisda",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_shechutah_chisda",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "milk_drop.matirin": "yes",
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/plain [judged by what is nullified (R. Chanina)]": {
+   "authority": "r_yehuda",
+   "reader": "plain",
+   "branch": "judged by what is nullified (R. Chanina)",
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chanina",
+    "p_yehuda_shechutah_chanina",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_shechutah_chanina"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "altar",
+      "brine_fish.item": "counted_always",
+      "handful_in_unscooped.item": "altar",
+      "milk_drop.item": "altar",
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "altar"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/plain [the piece dissolved]": {
+   "authority": "r_yehuda",
+   "reader": "plain",
+   "branch": "the piece dissolved",
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_pieces_stam",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_pieces_stam",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "offering_pieces.matirin": "no",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]": {
+   "authority": "r_yehuda",
+   "reader": "abaye",
+   "branch": "judged by the nullifier (Rav Chisda)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_bucket_abaye",
+    "p_yehuda_foreleg",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chisda",
+    "p_yehuda_shechutah_chisda",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_shechutah_chisda",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "bucket_purification_water.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "nevelah_in_shechutah.item": "altar",
+      "ram_foreleg.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "bucket_purification_water.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "milk_drop.matirin": "yes",
+      "nevelah_in_shechutah.matirin": "no",
+      "ram_foreleg.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/abaye [judged by what is nullified (R. Chanina)]": {
+   "authority": "r_yehuda",
+   "reader": "abaye",
+   "branch": "judged by what is nullified (R. Chanina)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_bucket_abaye",
+    "p_yehuda_foreleg",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chanina",
+    "p_yehuda_shechutah_chanina",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_nevelah_chanina"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_nevelah_chanina"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_shechutah_chanina"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "bucket_purification_water.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "nevelah_in_shechutah.item": "counted_always",
+      "ram_foreleg.item": "altar",
+      "shechutah_in_nevelah.item": "altar",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "bucket_purification_water.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "milk_drop.matirin": "yes",
+      "nevelah_in_shechutah.matirin": "yes",
+      "ram_foreleg.matirin": "no",
+      "shechutah_in_nevelah.matirin": "no",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/abaye [the piece dissolved]": {
+   "authority": "r_yehuda",
+   "reader": "abaye",
+   "branch": "the piece dissolved",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_bucket_abaye",
+    "p_yehuda_foreleg",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_pieces_stam",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_pieces_stam"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_foreleg",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_pieces_stam"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_bucket_abaye",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_pieces_stam",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "bucket_purification_water.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "ram_foreleg.item": "altar",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "bucket_purification_water.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "milk_drop.matirin": "yes",
+      "offering_pieces.matirin": "yes",
+      "ram_foreleg.matirin": "no",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/r_yochanan [judged by the nullifier (Rav Chisda)]": {
+   "authority": "r_yehuda",
+   "reader": "r_yochanan",
+   "branch": "judged by the nullifier (Rav Chisda)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_bull_goat",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chisda",
+    "p_yehuda_shechutah_chisda",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_bull_goat",
+     "p_yehuda_nevelah_chisda"
+    ],
+    [
+     "p_yehuda_bull_goat",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_shechutah_chisda",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "altar",
+      "brine_fish.item": "counted_always",
+      "handful_in_unscooped.item": "altar",
+      "milk_drop.item": "altar",
+      "nevelah_in_shechutah.item": "counted_always",
+      "shechutah_in_nevelah.item": "altar",
+      "unscooped_offerings.item": "altar"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "bull_goat_blood.matirin": "no",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "nevelah_in_shechutah.matirin": "yes",
+      "shechutah_in_nevelah.matirin": "no",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/r_yochanan [judged by what is nullified (R. Chanina)]": {
+   "authority": "r_yehuda",
+   "reader": "r_yochanan",
+   "branch": "judged by what is nullified (R. Chanina)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_bull_goat",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chanina",
+    "p_yehuda_shechutah_chanina",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_bull_goat",
+     "p_yehuda_shechutah_chanina"
+    ],
+    [
+     "p_yehuda_bull_goat",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_shechutah_chanina"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "altar",
+      "brine_fish.item": "counted_always",
+      "handful_in_unscooped.item": "altar",
+      "milk_drop.item": "altar",
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "altar"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "bull_goat_blood.matirin": "no",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/r_yochanan [the piece dissolved]": {
+   "authority": "r_yehuda",
+   "reader": "r_yochanan",
+   "branch": "the piece dissolved",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_bull_goat",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_pieces_stam",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_bull_goat",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_pieces_stam",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "altar",
+      "brine_fish.item": "counted_always",
+      "handful_in_unscooped.item": "altar",
+      "milk_drop.item": "altar",
+      "unscooped_offerings.item": "altar"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "bull_goat_blood.matirin": "no",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "offering_pieces.matirin": "no",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rashi [judged by the nullifier (Rav Chisda)]": {
+   "authority": "r_yehuda",
+   "reader": "rashi",
+   "branch": "judged by the nullifier (Rav Chisda)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chisda",
+    "p_yehuda_shechutah_chisda",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_shechutah_chisda",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "milk_drop.matirin": "yes",
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rashi [judged by what is nullified (R. Chanina)]": {
+   "authority": "r_yehuda",
+   "reader": "rashi",
+   "branch": "judged by what is nullified (R. Chanina)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chanina",
+    "p_yehuda_shechutah_chanina",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_shechutah_chanina"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "altar",
+      "brine_fish.item": "counted_always",
+      "handful_in_unscooped.item": "altar",
+      "milk_drop.item": "altar",
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "altar"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rashi [the piece dissolved]": {
+   "authority": "r_yehuda",
+   "reader": "rashi",
+   "branch": "the piece dissolved",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_pieces_stam",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_pieces_stam",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "offering_pieces.matirin": "no",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rashi [the piece is whole]": {
+   "authority": "r_yehuda",
+   "reader": "rashi",
+   "branch": "the piece is whole",
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_pieces_rashi",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_pieces_rashi",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "offering_pieces.matirin": "no",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rava [judged by the nullifier (Rav Chisda)]": {
+   "authority": "r_yehuda",
+   "reader": "rava",
+   "branch": "judged by the nullifier (Rav Chisda)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_kometz",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chisda",
+    "p_yehuda_shechutah_chisda",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_shechutah_chisda",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "kometz_oil.matirin": "no",
+      "milk_drop.matirin": "yes",
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rava [judged by what is nullified (R. Chanina)]": {
+   "authority": "r_yehuda",
+   "reader": "rava",
+   "branch": "judged by what is nullified (R. Chanina)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_kometz",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chanina",
+    "p_yehuda_shechutah_chanina",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_nevelah_chanina"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_shechutah_chanina"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "nevelah_in_shechutah.item": "counted_always",
+      "shechutah_in_nevelah.item": "altar",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "kometz_oil.matirin": "no",
+      "milk_drop.matirin": "yes",
+      "nevelah_in_shechutah.matirin": "yes",
+      "shechutah_in_nevelah.matirin": "no",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rava [the piece dissolved]": {
+   "authority": "r_yehuda",
+   "reader": "rava",
+   "branch": "the piece dissolved",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_kometz",
+    "p_yehuda_milk",
+    "p_yehuda_pieces_stam",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_pieces_stam"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_kometz",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_pieces_stam",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "kometz_oil.matirin": "no",
+      "milk_drop.matirin": "yes",
+      "offering_pieces.matirin": "yes",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/tosafot [judged by the nullifier (Rav Chisda)]": {
+   "authority": "r_yehuda",
+   "reader": "tosafot",
+   "branch": "judged by the nullifier (Rav Chisda)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chisda",
+    "p_yehuda_shechutah_chisda",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_shechutah_chisda"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_nevelah_chisda",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_shechutah_chisda",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "brine_fish.matirin": "no",
+      "handful_in_unscooped.matirin": "yes",
+      "milk_drop.matirin": "yes",
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/tosafot [judged by what is nullified (R. Chanina)]": {
+   "authority": "r_yehuda",
+   "reader": "tosafot",
+   "branch": "judged by what is nullified (R. Chanina)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_nevelah_chanina",
+    "p_yehuda_shechutah_chanina",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_shechutah_chanina"
+    ],
+    [
+     "p_yehuda_nevelah_chanina",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_blood"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_unscooped"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_handful"
+    ],
+    [
+     "p_yehuda_shechutah_chanina",
+     "p_yehuda_milk"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "altar",
+      "brine_fish.item": "counted_always",
+      "handful_in_unscooped.item": "altar",
+      "milk_drop.item": "altar",
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always",
+      "unscooped_offerings.item": "altar"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/tosafot [the piece dissolved]": {
+   "authority": "r_yehuda",
+   "reader": "tosafot",
+   "branch": "the piece dissolved",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_pieces_stam",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_pieces_stam",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "offering_pieces.matirin": "no",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/tosafot [the piece is whole]": {
+   "authority": "r_yehuda",
+   "reader": "tosafot",
+   "branch": "the piece is whole",
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "item",
+    "alike"
+   ],
+   "rows": [
+    "p_yehuda_blood",
+    "p_yehuda_brine",
+    "p_yehuda_handful",
+    "p_yehuda_milk",
+    "p_yehuda_pieces_tosafot",
+    "p_yehuda_unscooped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_pieces_tosafot",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_blood",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_unscooped",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_handful",
+     "p_yehuda_brine"
+    ],
+    [
+     "p_yehuda_milk",
+     "p_yehuda_brine"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "blood_in_blood.item": "counted_always",
+      "brine_fish.item": "altar",
+      "handful_in_unscooped.item": "counted_always",
+      "milk_drop.item": "counted_always",
+      "unscooped_offerings.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "no",
+      "brine_fish.matirin": "yes",
+      "handful_in_unscooped.matirin": "no",
+      "milk_drop.matirin": "no",
+      "offering_pieces.matirin": "no",
+      "unscooped_offerings.matirin": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_yochanan_all",
+    "p_yochanan_chametz",
+    "p_yochanan_pieces",
+    "p_yochanan_pit",
+    "p_yochanan_tevel",
+    "p_yochanan_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_all",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pit"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pit"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_pit",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_pieces"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind",
+      "item"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item",
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.matirin": "no",
+      "wine_in_wine.matirin": "no",
+      "wine_water_pit.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "wine_in_wine.alike": "majority",
+      "wine_water_pit.alike": "minority"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.kind": "other",
+      "all_prohibitions.matirin": "yes",
+      "chametz_pesach.kind": "other",
+      "offering_pieces.matirin": "no",
+      "wine_in_wine.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "all_prohibitions.kind": "other",
+      "chametz_pesach.kind": "other",
+      "offering_pieces.alike": "minority",
+      "tevel.alike": "majority",
+      "wine_in_wine.alike": "majority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rav_dimi": {
+   "authority": "r_yochanan",
+   "reader": "rav_dimi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "no_fit",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_yochanan_all",
+    "p_yochanan_chametz",
+    "p_yochanan_pieces",
+    "p_yochanan_pit",
+    "p_yochanan_tevel",
+    "p_yochanan_wine",
+    "p_yochanan_wine_dimi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_wine_dimi",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_wine_dimi",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_wine_dimi",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pit"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pit"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_pit",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_pieces"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_wine_dimi",
+     "p_yochanan_wine"
+    ]
+   ]
+  },
+  "r_yochanan/rav_shmuel_b_yehuda": {
+   "authority": "r_yochanan",
+   "reader": "rav_shmuel_b_yehuda",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_yochanan_all",
+    "p_yochanan_chametz",
+    "p_yochanan_pieces",
+    "p_yochanan_tevel",
+    "p_yochanan_wine"
+   ],
+   "unplaced": [
+    "p_yochanan_pit_shmuel"
+   ],
+   "clashing_pairs": [
+    [
+     "p_yochanan_all",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_pieces"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.kind": "other",
+      "all_prohibitions.matirin": "yes",
+      "chametz_pesach.kind": "other",
+      "offering_pieces.matirin": "no",
+      "wine_in_wine.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "all_prohibitions.kind": "other",
+      "chametz_pesach.kind": "other",
+      "offering_pieces.alike": "minority",
+      "tevel.alike": "majority",
+      "wine_in_wine.alike": "majority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rav_yitzchak_b_yosef": {
+   "authority": "r_yochanan",
+   "reader": "rav_yitzchak_b_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_yochanan_all",
+    "p_yochanan_chametz",
+    "p_yochanan_pieces",
+    "p_yochanan_pit",
+    "p_yochanan_tevel",
+    "p_yochanan_wine"
+   ],
+   "unplaced": [
+    "p_yochanan_wine_yitzchak"
+   ],
+   "clashing_pairs": [
+    [
+     "p_yochanan_all",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pit"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pit"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_pit",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_pieces"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind",
+      "item"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item",
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.matirin": "no",
+      "wine_in_wine.matirin": "no",
+      "wine_water_pit.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "wine_in_wine.alike": "majority",
+      "wine_water_pit.alike": "minority"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.kind": "other",
+      "all_prohibitions.matirin": "yes",
+      "chametz_pesach.kind": "other",
+      "offering_pieces.matirin": "no",
+      "wine_in_wine.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "all_prohibitions.kind": "other",
+      "chametz_pesach.kind": "other",
+      "offering_pieces.alike": "minority",
+      "tevel.alike": "majority",
+      "wine_in_wine.alike": "majority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/ravin": {
+   "authority": "r_yochanan",
+   "reader": "ravin",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_yochanan_all",
+    "p_yochanan_chametz",
+    "p_yochanan_pieces",
+    "p_yochanan_pit_ravin",
+    "p_yochanan_tevel",
+    "p_yochanan_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_pit_ravin",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_pit_ravin",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_pit_ravin",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_pieces"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind",
+      "item"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item",
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.matirin": "yes",
+      "wine_in_wine.matirin": "yes",
+      "wine_water_pit.matirin": "no"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "minority",
+      "wine_in_wine.alike": "minority",
+      "wine_water_pit.alike": "majority"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.kind": "other",
+      "all_prohibitions.matirin": "yes",
+      "chametz_pesach.kind": "other",
+      "offering_pieces.matirin": "no",
+      "wine_in_wine.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "all_prohibitions.kind": "other",
+      "chametz_pesach.kind": "other",
+      "offering_pieces.alike": "minority",
+      "tevel.alike": "majority",
+      "wine_in_wine.alike": "majority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/tosafot": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "no_fit",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_yochanan_all",
+    "p_yochanan_chametz",
+    "p_yochanan_pieces",
+    "p_yochanan_pit",
+    "p_yochanan_tevel",
+    "p_yochanan_wine",
+    "p_yochanan_wine_dimi_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_wine_dimi_tosafot",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_wine_dimi_tosafot",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_wine_dimi_tosafot",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_all"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_wine"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pit"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_all",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pit"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_wine",
+     "p_yochanan_pieces"
+    ],
+    [
+     "p_yochanan_pit",
+     "p_yochanan_tevel"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_chametz"
+    ],
+    [
+     "p_yochanan_tevel",
+     "p_yochanan_pieces"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_wine_dimi_tosafot",
+     "p_yochanan_wine"
+    ]
+   ]
+  },
+  "rabba_bar_bar_chana/plain": {
+   "authority": "rabba_bar_bar_chana",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rbbc_pot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_blood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_menachot_22a/plain": {
+   "authority": "rabbanan_menachot_22a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_rabbanan_blood",
+    "p_rabbanan_nevelah",
+    "p_rabbanan_shechutah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_menachot_22a/r_yochanan": {
+   "authority": "rabbanan_menachot_22a",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_rabbanan_blood",
+    "p_rabbanan_bull_goat",
+    "p_rabbanan_nevelah",
+    "p_rabbanan_shechutah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rabbanan_bull_goat",
+     "p_rabbanan_blood"
+    ],
+    [
+     "p_rabbanan_bull_goat",
+     "p_rabbanan_nevelah"
+    ],
+    [
+     "p_rabbanan_bull_goat",
+     "p_rabbanan_shechutah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "bull_goat_blood.matirin": "no",
+      "nevelah_in_shechutah.matirin": "yes",
+      "shechutah_in_nevelah.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_menachot_22a/rashi": {
+   "authority": "rabbanan_menachot_22a",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_rabbanan_blood",
+    "p_rabbanan_kometz",
+    "p_rabbanan_nevelah",
+    "p_rabbanan_shechutah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rabbanan_kometz",
+     "p_rabbanan_blood"
+    ],
+    [
+     "p_rabbanan_kometz",
+     "p_rabbanan_nevelah"
+    ],
+    [
+     "p_rabbanan_kometz",
+     "p_rabbanan_shechutah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "blood_in_blood.matirin": "yes",
+      "kometz_oil.matirin": "no",
+      "nevelah_in_shechutah.matirin": "yes",
+      "shechutah_in_nevelah.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbeinu_tam/tosafot": {
+   "authority": "rabbeinu_tam",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_tam_all"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "item",
+    "matirin",
+    "alike"
+   ],
+   "rows": [
+    "p_rambam_all",
+    "p_rambam_animals",
+    "p_rambam_blood",
+    "p_rambam_bundles",
+    "p_rambam_chametz",
+    "p_rambam_chullin",
+    "p_rambam_egg",
+    "p_rambam_figs",
+    "p_rambam_gid",
+    "p_rambam_grapes",
+    "p_rambam_konam",
+    "p_rambam_nevelah",
+    "p_rambam_piece",
+    "p_rambam_pieces",
+    "p_rambam_pit",
+    "p_rambam_tevel",
+    "p_rambam_vinegar"
+   ],
+   "unplaced": [
+    "p_rambam_wine"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_blood",
+     "p_rambam_all"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_tevel"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_chametz"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_egg"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_chullin"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_piece"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_gid"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_animals"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_konam"
+    ],
+    [
+     "p_rambam_blood",
+     "p_rambam_vinegar"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_all"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_tevel"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_chametz"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_egg"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_chullin"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_piece"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_gid"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_animals"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_konam"
+    ],
+    [
+     "p_rambam_nevelah",
+     "p_rambam_vinegar"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_all"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_tevel"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_chametz"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_egg"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_chullin"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_piece"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_gid"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_animals"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_konam"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_vinegar"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_pit"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_bundles"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_pieces"
+    ],
+    [
+     "p_rambam_all",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_tevel"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_chametz"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_egg"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_chullin"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_piece"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_gid"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_animals"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_konam"
+    ],
+    [
+     "p_rambam_pit",
+     "p_rambam_vinegar"
+    ],
+    [
+     "p_rambam_tevel",
+     "p_rambam_bundles"
+    ],
+    [
+     "p_rambam_tevel",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_tevel",
+     "p_rambam_pieces"
+    ],
+    [
+     "p_rambam_tevel",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_chametz",
+     "p_rambam_bundles"
+    ],
+    [
+     "p_rambam_chametz",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_chametz",
+     "p_rambam_pieces"
+    ],
+    [
+     "p_rambam_chametz",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_egg",
+     "p_rambam_bundles"
+    ],
+    [
+     "p_rambam_egg",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_egg",
+     "p_rambam_pieces"
+    ],
+    [
+     "p_rambam_egg",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_bundles",
+     "p_rambam_chullin"
+    ],
+    [
+     "p_rambam_bundles",
+     "p_rambam_piece"
+    ],
+    [
+     "p_rambam_bundles",
+     "p_rambam_gid"
+    ],
+    [
+     "p_rambam_bundles",
+     "p_rambam_animals"
+    ],
+    [
+     "p_rambam_bundles",
+     "p_rambam_konam"
+    ],
+    [
+     "p_rambam_bundles",
+     "p_rambam_vinegar"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_chullin"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_piece"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_gid"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_animals"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_konam"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_vinegar"
+    ],
+    [
+     "p_rambam_pieces",
+     "p_rambam_chullin"
+    ],
+    [
+     "p_rambam_pieces",
+     "p_rambam_piece"
+    ],
+    [
+     "p_rambam_pieces",
+     "p_rambam_gid"
+    ],
+    [
+     "p_rambam_pieces",
+     "p_rambam_animals"
+    ],
+    [
+     "p_rambam_pieces",
+     "p_rambam_konam"
+    ],
+    [
+     "p_rambam_pieces",
+     "p_rambam_vinegar"
+    ],
+    [
+     "p_rambam_chullin",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_piece",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_gid",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_animals",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_konam",
+     "p_rambam_grapes"
+    ],
+    [
+     "p_rambam_grapes",
+     "p_rambam_vinegar"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.matirin": "yes",
+      "blood_in_blood.matirin": "no",
+      "chametz_pesach.matirin": "yes",
+      "gid_creature.matirin": "yes",
+      "living_animals.matirin": "yes",
+      "nevelah_among_pieces.matirin": "yes",
+      "nevelah_in_shechutah.matirin": "no",
+      "new_wine_grapes.matirin": "no",
+      "offering_in_chullin.matirin": "yes",
+      "offering_pieces.matirin": "no",
+      "two_vinegars.matirin": "yes",
+      "wine_water_pit.matirin": "no"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "blood_in_blood.item": "counted_always",
+      "chametz_pesach.alike": "minority",
+      "egg_yom_tov.alike": "minority",
+      "konam.item": "altar",
+      "nevelah_in_shechutah.item": "counted_always",
+      "new_wine_grapes.alike": "minority",
+      "offering_in_chullin.alike": "minority",
+      "offering_pieces.alike": "majority",
+      "pressed_figs.alike": "majority",
+      "two_vinegars.alike": "majority",
+      "wine_water_pit.alike": "minority"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "all_prohibitions.kind": "other",
+      "chametz_pesach.alike": "majority",
+      "chametz_pesach.kind": "same",
+      "egg_yom_tov.alike": "majority",
+      "fenugreek_bundles.kind": "other",
+      "gid_creature.alike": "majority",
+      "gid_creature.kind": "same",
+      "konam.alike": "majority",
+      "living_animals.alike": "majority",
+      "living_animals.kind": "same",
+      "nevelah_among_pieces.alike": "majority",
+      "nevelah_among_pieces.kind": "same",
+      "offering_in_chullin.alike": "majority",
+      "offering_pieces.alike": "minority",
+      "pressed_figs.kind": "other",
+      "tevel.alike": "majority",
+      "two_vinegars.alike": "majority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashi/plain": {
+   "authority": "rashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "no_fit",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_rashi_az",
+    "p_rashi_chullin",
+    "p_rashi_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rashi_chullin",
+     "p_rashi_az"
+    ],
+    [
+     "p_rashi_az",
+     "p_rashi_wine"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_rashi_chullin",
+     "p_rashi_az"
+    ]
+   ]
+  },
+  "rav/plain": {
+   "authority": "rav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_rav_all",
+    "p_rav_chametz",
+    "p_rav_milk",
+    "p_rav_pot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rav_milk",
+     "p_rav_all"
+    ],
+    [
+     "p_rav_pot",
+     "p_rav_all"
+    ],
+    [
+     "p_rav_all",
+     "p_rav_all"
+    ],
+    [
+     "p_rav_all",
+     "p_rav_chametz"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "chametz_pesach.kind": "same"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/plain": {
+   "authority": "rav_ashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "matirin"
+   ],
+   "rows": [
+    "p_ashi_matirin"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_chisda/plain": {
+   "authority": "rav_chisda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "alike"
+   ],
+   "rows": [
+    "p_chisda_nevelah",
+    "p_chisda_shechutah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_chisda_nevelah",
+     "p_chisda_shechutah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "nevelah_in_shechutah.item": "altar",
+      "shechutah_in_nevelah.item": "counted_always"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "nevelah_in_shechutah.matirin": "no",
+      "shechutah_in_nevelah.matirin": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_rava_all",
+    "p_rava_chametz",
+    "p_rava_grapes",
+    "p_rava_vinegar"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_all",
+     "p_rava_chametz"
+    ],
+    [
+     "p_rava_all",
+     "p_rava_vinegar"
+    ],
+    [
+     "p_rava_chametz",
+     "p_rava_grapes"
+    ],
+    [
+     "p_rava_grapes",
+     "p_rava_vinegar"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "all_prohibitions.item": "altar",
+      "two_vinegars.item": "counted_always"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "all_prohibitions.matirin": "no",
+      "chametz_pesach.matirin": "yes",
+      "new_wine_grapes.matirin": "no",
+      "two_vinegars.matirin": "yes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "chametz_pesach.alike": "minority",
+      "new_wine_grapes.alike": "majority",
+      "two_vinegars.alike": "minority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/plain": {
+   "authority": "reish_lakish",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "item"
+   ],
+   "rows": [
+    "p_reish_lakish_all",
+    "p_reish_lakish_tevel",
+    "p_reish_lakish_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_reish_lakish_all",
+     "p_reish_lakish_all"
+    ],
+    [
+     "p_reish_lakish_all",
+     "p_reish_lakish_wine"
+    ],
+    [
+     "p_reish_lakish_all",
+     "p_reish_lakish_tevel"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "all_prohibitions.kind": "other"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "item",
+    "matirin"
+   ],
+   "rows": [
+    "p_rema_all",
+    "p_rema_bundles",
+    "p_rema_konam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_all",
+     "p_rema_bundles"
+    ],
+    [
+     "p_rema_all",
+     "p_rema_konam"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "item"
+     ],
+     "fill": {
+      "konam.item": "altar"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "all_prohibitions.kind": "other",
+      "fenugreek_bundles.kind": "same"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "fenugreek_bundles.alike": "minority",
+      "konam.alike": "minority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_shmuel_all",
+    "p_shmuel_chametz"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_all",
+     "p_shmuel_all"
+    ],
+    [
+     "p_shmuel_all",
+     "p_shmuel_chametz"
+    ],
+    [
+     "p_shmuel_all",
+     "p_shmuel_chametz"
+    ],
+    [
+     "p_shmuel_chametz",
+     "p_shmuel_chametz"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "item",
+    "matirin"
+   ],
+   "rows": [
+    "p_sa_all",
+    "p_sa_animals",
+    "p_sa_bundles",
+    "p_sa_chametz",
+    "p_sa_egg",
+    "p_sa_gid",
+    "p_sa_grapes",
+    "p_sa_konam",
+    "p_sa_piece",
+    "p_sa_pit",
+    "p_sa_vinegar"
+   ],
+   "unplaced": [
+    "p_sa_wine"
+   ],
+   "clashing_pairs": [
+    [
+     "p_sa_all",
+     "p_sa_chametz"
+    ],
+    [
+     "p_sa_all",
+     "p_sa_egg"
+    ],
+    [
+     "p_sa_all",
+     "p_sa_piece"
+    ],
+    [
+     "p_sa_all",
+     "p_sa_gid"
+    ],
+    [
+     "p_sa_all",
+     "p_sa_animals"
+    ],
+    [
+     "p_sa_all",
+     "p_sa_konam"
+    ],
+    [
+     "p_sa_all",
+     "p_sa_vinegar"
+    ],
+    [
+     "p_sa_pit",
+     "p_sa_chametz"
+    ],
+    [
+     "p_sa_pit",
+     "p_sa_egg"
+    ],
+    [
+     "p_sa_pit",
+     "p_sa_piece"
+    ],
+    [
+     "p_sa_pit",
+     "p_sa_gid"
+    ],
+    [
+     "p_sa_pit",
+     "p_sa_animals"
+    ],
+    [
+     "p_sa_pit",
+     "p_sa_konam"
+    ],
+    [
+     "p_sa_pit",
+     "p_sa_vinegar"
+    ],
+    [
+     "p_sa_chametz",
+     "p_sa_bundles"
+    ],
+    [
+     "p_sa_chametz",
+     "p_sa_grapes"
+    ],
+    [
+     "p_sa_egg",
+     "p_sa_bundles"
+    ],
+    [
+     "p_sa_egg",
+     "p_sa_grapes"
+    ],
+    [
+     "p_sa_bundles",
+     "p_sa_piece"
+    ],
+    [
+     "p_sa_bundles",
+     "p_sa_gid"
+    ],
+    [
+     "p_sa_bundles",
+     "p_sa_animals"
+    ],
+    [
+     "p_sa_bundles",
+     "p_sa_konam"
+    ],
+    [
+     "p_sa_bundles",
+     "p_sa_vinegar"
+    ],
+    [
+     "p_sa_piece",
+     "p_sa_grapes"
+    ],
+    [
+     "p_sa_gid",
+     "p_sa_grapes"
+    ],
+    [
+     "p_sa_animals",
+     "p_sa_grapes"
+    ],
+    [
+     "p_sa_konam",
+     "p_sa_grapes"
+    ],
+    [
+     "p_sa_grapes",
+     "p_sa_vinegar"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind",
+      "item"
+     ],
+     "fill": {
+      "chametz_pesach.kind": "with_other",
+      "konam.item": "altar"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "matirin"
+     ],
+     "fill": {
+      "chametz_pesach.matirin": "yes",
+      "gid_creature.matirin": "yes",
+      "living_animals.matirin": "yes",
+      "nevelah_among_pieces.matirin": "yes",
+      "new_wine_grapes.matirin": "no",
+      "two_vinegars.matirin": "yes",
+      "wine_water_pit.matirin": "no"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "alike"
+     ],
+     "fill": {
+      "all_prohibitions.alike": "majority",
+      "chametz_pesach.alike": "minority",
+      "egg_yom_tov.alike": "minority",
+      "fenugreek_bundles.alike": "majority",
+      "gid_creature.alike": "minority",
+      "konam.alike": "minority",
+      "living_animals.alike": "minority",
+      "nevelah_among_pieces.alike": "minority",
+      "new_wine_grapes.alike": "majority",
+      "two_vinegars.alike": "minority",
+      "wine_water_pit.alike": "majority"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_brine_vs_bull": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "brine_fish.item": "counted_always"
+   }
+  },
+  "l_bucket_vs_blood": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "bucket_purification_water.alike": "majority"
+   }
+  },
+  "l_chullin_vs_pieces": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "offering_in_chullin.matirin": "no",
+    "offering_pieces.matirin": "yes"
+   }
+  },
+  "l_handful_vs_chanina": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "handful_in_unscooped.item": "altar",
+    "shechutah_in_nevelah.item": "counted_always"
+   }
+  },
+  "l_kometz_vs_bull": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "kind"
+   ],
+   "by": "values",
+   "frames": {
+    "p_yehuda_kometz": "no_fit",
+    "p_yehuda_bull_goat": "no_fit"
+   }
+  },
+  "l_rashi_vs_rashi": {
+   "kind": "unresolved",
+   "separation": "outside_schema"
+  },
+  "l_rava_chametz_vs_all": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "chametz_pesach.kind": "other"
+   }
+  },
+  "l_rava_vinegar_vs_all": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "all_prohibitions.item": "counted_always",
+    "two_vinegars.item": "altar"
+   }
+  },
+  "l_unscooped_vs_chisda": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "nevelah_in_shechutah.item": "counted_always",
+    "unscooped_offerings.item": "altar"
+   }
+  },
+  "l_yehuda_nevelah_vs_blood": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "blood_in_blood.item": "counted_always",
+    "nevelah_in_shechutah.item": "altar"
+   }
+  },
+  "l_yehuda_nevelah_vs_bull": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "nevelah_in_shechutah.item": "counted_always"
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_baraita_chullin_ashi",
+   "frame": "baraita_yevamot_81b/rav_ashi",
+   "reading": {
+    "authority": "baraita_yevamot_81b",
+    "reader": "rav_ashi",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "matirin"
+   ],
+   "on": "named",
+   "fill": {
+    "offering_pieces.matirin": "no"
+   },
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "blood_in_blood.item",
+   "value": "counted_always",
+   "needed_by": [
+    "r_yehuda/plain [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/plain [the piece dissolved]",
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [the piece dissolved]",
+    "r_yehuda/rashi [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rashi [the piece dissolved]",
+    "r_yehuda/rashi [the piece is whole]",
+    "r_yehuda/rava [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rava [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rava [the piece dissolved]",
+    "r_yehuda/tosafot [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [the piece dissolved]",
+    "r_yehuda/tosafot [the piece is whole]",
+    "l_yehuda_nevelah_vs_blood"
+   ]
+  },
+  {
+   "slot": "brine_fish.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/plain [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/plain [the piece dissolved]",
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [the piece dissolved]",
+    "r_yehuda/rashi [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rashi [the piece dissolved]",
+    "r_yehuda/rashi [the piece is whole]",
+    "r_yehuda/rava [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rava [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rava [the piece dissolved]",
+    "r_yehuda/tosafot [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [the piece dissolved]",
+    "r_yehuda/tosafot [the piece is whole]"
+   ]
+  },
+  {
+   "slot": "handful_in_unscooped.item",
+   "value": "counted_always",
+   "needed_by": [
+    "r_yehuda/plain [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/plain [the piece dissolved]",
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [the piece dissolved]",
+    "r_yehuda/rashi [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rashi [the piece dissolved]",
+    "r_yehuda/rashi [the piece is whole]",
+    "r_yehuda/rava [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rava [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rava [the piece dissolved]",
+    "r_yehuda/tosafot [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [the piece dissolved]",
+    "r_yehuda/tosafot [the piece is whole]"
+   ]
+  },
+  {
+   "slot": "milk_drop.item",
+   "value": "counted_always",
+   "needed_by": [
+    "r_yehuda/plain [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/plain [the piece dissolved]",
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [the piece dissolved]",
+    "r_yehuda/rashi [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rashi [the piece dissolved]",
+    "r_yehuda/rashi [the piece is whole]",
+    "r_yehuda/rava [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rava [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rava [the piece dissolved]",
+    "r_yehuda/tosafot [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [the piece dissolved]",
+    "r_yehuda/tosafot [the piece is whole]"
+   ]
+  },
+  {
+   "slot": "unscooped_offerings.item",
+   "value": "counted_always",
+   "needed_by": [
+    "r_yehuda/plain [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/plain [the piece dissolved]",
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [the piece dissolved]",
+    "r_yehuda/rashi [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rashi [the piece dissolved]",
+    "r_yehuda/rashi [the piece is whole]",
+    "r_yehuda/rava [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rava [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rava [the piece dissolved]",
+    "r_yehuda/tosafot [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [the piece dissolved]",
+    "r_yehuda/tosafot [the piece is whole]"
+   ]
+  },
+  {
+   "slot": "nevelah_in_shechutah.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/plain [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/plain [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/r_yochanan [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rashi [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rashi [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rava [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [judged by what is nullified (R. Chanina)]",
+    "l_yehuda_nevelah_vs_blood"
+   ]
+  },
+  {
+   "slot": "shechutah_in_nevelah.item",
+   "value": "counted_always",
+   "needed_by": [
+    "r_yehuda/plain [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/plain [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/r_yochanan [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rashi [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rashi [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/rava [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/tosafot [judged by what is nullified (R. Chanina)]",
+    "l_handful_vs_chanina"
+   ]
+  },
+  {
+   "slot": "brine_fish.item",
+   "value": "counted_always",
+   "needed_by": [
+    "r_yehuda/plain [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/r_yochanan [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [the piece dissolved]",
+    "r_yehuda/rashi [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/tosafot [judged by what is nullified (R. Chanina)]",
+    "l_brine_vs_bull"
+   ]
+  },
+  {
+   "slot": "handful_in_unscooped.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/plain [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/r_yochanan [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [the piece dissolved]",
+    "r_yehuda/rashi [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/tosafot [judged by what is nullified (R. Chanina)]",
+    "l_handful_vs_chanina"
+   ]
+  },
+  {
+   "slot": "unscooped_offerings.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/plain [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/r_yochanan [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [the piece dissolved]",
+    "r_yehuda/rashi [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/tosafot [judged by what is nullified (R. Chanina)]",
+    "l_unscooped_vs_chisda"
+   ]
+  },
+  {
+   "slot": "blood_in_blood.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/plain [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/r_yochanan [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [the piece dissolved]",
+    "r_yehuda/rashi [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/tosafot [judged by what is nullified (R. Chanina)]"
+   ]
+  },
+  {
+   "slot": "milk_drop.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/plain [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/r_yochanan [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [the piece dissolved]",
+    "r_yehuda/rashi [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/tosafot [judged by what is nullified (R. Chanina)]"
+   ]
+  },
+  {
+   "slot": "nevelah_in_shechutah.item",
+   "value": "counted_always",
+   "needed_by": [
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rava [judged by what is nullified (R. Chanina)]",
+    "l_unscooped_vs_chisda",
+    "l_yehuda_nevelah_vs_bull"
+   ]
+  },
+  {
+   "slot": "bucket_purification_water.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [the piece dissolved]"
+   ]
+  },
+  {
+   "slot": "offering_in_chullin.matirin",
+   "value": "no",
+   "needed_by": [
+    "baraita_yevamot_81b/rabba",
+    "baraita_yevamot_81b/rav_shisha_b_rav_idi",
+    "l_chullin_vs_pieces"
+   ]
+  },
+  {
+   "slot": "offering_in_chullin.matirin",
+   "value": "yes",
+   "needed_by": [
+    "baraita_yevamot_81b/plain",
+    "baraita_yevamot_81b/r_chiya_b_rav_huna",
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "offering_pieces.matirin",
+   "value": "no",
+   "needed_by": [
+    "baraita_yevamot_81b/plain",
+    "baraita_yevamot_81b/r_chiya_b_rav_huna",
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "offering_pieces.matirin",
+   "value": "yes",
+   "needed_by": [
+    "baraita_yevamot_81b/rabba",
+    "baraita_yevamot_81b/rav_shisha_b_rav_idi",
+    "l_chullin_vs_pieces"
+   ]
+  },
+  {
+   "slot": "ram_foreleg.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/abaye [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/abaye [the piece dissolved]"
+   ]
+  },
+  {
+   "slot": "shechutah_in_nevelah.item",
+   "value": "altar",
+   "needed_by": [
+    "r_yehuda/abaye [judged by what is nullified (R. Chanina)]",
+    "r_yehuda/r_yochanan [judged by the nullifier (Rav Chisda)]",
+    "r_yehuda/rava [judged by what is nullified (R. Chanina)]"
+   ]
+  },
+  {
+   "slot": "konam.item",
+   "value": "altar",
+   "needed_by": [
+    "rema/plain",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "all_prohibitions.item",
+   "value": "altar",
+   "needed_by": [
+    "rava/plain"
+   ]
+  },
+  {
+   "slot": "all_prohibitions.item",
+   "value": "counted_always",
+   "needed_by": [
+    "l_rava_vinegar_vs_all"
+   ]
+  },
+  {
+   "slot": "all_prohibitions.matirin",
+   "value": "yes",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "blood_in_blood.matirin",
+   "value": "no",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "bucket_purification_water.alike",
+   "value": "majority",
+   "needed_by": [
+    "l_bucket_vs_blood"
+   ]
+  },
+  {
+   "slot": "chametz_pesach.kind",
+   "value": "other",
+   "needed_by": [
+    "l_rava_chametz_vs_all"
+   ]
+  },
+  {
+   "slot": "chametz_pesach.kind",
+   "value": "same",
+   "needed_by": [
+    "rav/plain"
+   ]
+  },
+  {
+   "slot": "chametz_pesach.kind",
+   "value": "with_other",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "chametz_pesach.matirin",
+   "value": "yes",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "gid_creature.matirin",
+   "value": "yes",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "living_animals.matirin",
+   "value": "yes",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "nevelah_among_pieces.matirin",
+   "value": "yes",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "nevelah_in_shechutah.matirin",
+   "value": "no",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "new_wine_grapes.matirin",
+   "value": "no",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "two_vinegars.item",
+   "value": "altar",
+   "needed_by": [
+    "l_rava_vinegar_vs_all"
+   ]
+  },
+  {
+   "slot": "two_vinegars.item",
+   "value": "counted_always",
+   "needed_by": [
+    "rava/plain"
+   ]
+  },
+  {
+   "slot": "two_vinegars.matirin",
+   "value": "yes",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "wine_water_pit.matirin",
+   "value": "no",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  }
+ ]
+}

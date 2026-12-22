@@ -1,0 +1,159 @@
+{
+ "case": {
+  "id": "wine_water_pit",
+  "title": "Libation wine, wine and water",
+  "summary": "Libation wine fell into a pit of wine, and a jug of water fell in too. Ravin in R. Yochanan's name: view the permitted wine as if it were absent, and the water exceeds the forbidden wine and nullifies it. Rav Shmuel bar Yehuda in R. Yochanan's name: only if the water fell first; by another version he said this about the Mishna and the order does not matter. Chizkiyah: if the forbidden wine brought it to its final volume it is forbidden, if the permitted wine did it is permitted; R. Yochanan permits either way. The Gemara explains that Chizkiyah does not accept viewing the permitted wine as absent. The Rambam and the Shulchan Arukh write the case with the water falling first.",
+  "refs": [
+   "Avodah Zarah 73a:9",
+   "Avodah Zarah 73a:10",
+   "Avodah Zarah 73a:11",
+   "Avodah Zarah 73a:12",
+   "Avodah Zarah 73a:13",
+   "Avodah Zarah 73b:1",
+   "Avodah Zarah 73b:2",
+   "Avodah Zarah 73b:7",
+   "Avodah Zarah 73b:8",
+   "Avodah Zarah 73b:9",
+   "Mishneh Torah, Forbidden Foods 16:31",
+   "Shulchan Arukh, Yoreh De'ah 134:4"
+  ],
+  "features": {
+   "kind": "with_other",
+   "item": "libation_wine"
+  },
+  "features_note": "Libation wine with wine and water: 'יין נסך שנפל לבור, ונפל שם קיתון של מים' (Avodah Zarah 73a:9)."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_pit",
+   "authority": "r_yochanan",
+   "case": "wine_water_pit",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 73b:2",
+    "Avodah Zarah 73b:7"
+   ],
+   "quote_he": "אפילו הגדילו באיסור — מותר",
+   "note": "The Gemara: R. Yochanan accepts 'viewing' (רואין). R. Assi once asked him about two cups and he did not resolve it; in the end he did (73b:8-9)."
+  },
+  {
+   "id": "p_yochanan_pit_ravin",
+   "authority": "r_yochanan",
+   "case": "wine_water_pit",
+   "stance": "yesh",
+   "according_to": "ravin",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Avodah Zarah 73a:9"
+   ],
+   "quote_he": "רואין את ההיתר כאילו אינו, והשאר מים רבין עליו ומבטלין אותו"
+  },
+  {
+   "id": "p_yochanan_pit_shmuel",
+   "authority": "r_yochanan",
+   "case": "wine_water_pit",
+   "stance": "split",
+   "conditions": "yesh if the water fell in before the libation wine; ein if it did not",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_shmuel_b_yehuda",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Avodah Zarah 73a:10"
+   ],
+   "quote_he": "לא שנו אלא שנפל קיתון של מים תחלה",
+   "note": "By the other version, taught on the Mishna, the order does not matter (73a:11-12)."
+  },
+  {
+   "id": "p_chizkiyah_pit",
+   "authority": "chizkiyah",
+   "case": "wine_water_pit",
+   "stance": "split",
+   "conditions": "yesh if the permitted part made the final volume; ein if the forbidden part did",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 73b:1"
+   ],
+   "quote_he": "הגדילו באיסור — אסור, הגדילו בהיתר — מותר",
+   "note": "The Gemara: he does not accept 'viewing' (לית ליה רואין)."
+  },
+  {
+   "id": "p_rambam_pit",
+   "authority": "rambam",
+   "case": "wine_water_pit",
+   "stance": "yesh",
+   "conditions": "the water fell in first",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:31"
+   ],
+   "quote_he": "רואים את יין ההתר כאלו אינו",
+   "note": "He describes only this order and does not say what happens if the water fell later."
+  },
+  {
+   "id": "p_sa_pit",
+   "authority": "shulchan_arukh",
+   "case": "wine_water_pit",
+   "stance": "yesh",
+   "conditions": "the water fell in first",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 134:4"
+   ],
+   "quote_he": "רואין את יין ההיתר כאילו אינו",
+   "note": "For stam yeinam he permits even if the water fell in last."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_pit_opposes",
+   "type": "opposes",
+   "from": "p_chizkiyah_pit",
+   "to": "p_yochanan_pit",
+   "refs": [
+    "Avodah Zarah 73b:7"
+   ],
+   "quote_he": "לחזקיה לית ליה רואין, לרבי יוחנן אית ליה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_pit_alt",
+   "type": "alternative_reading",
+   "from": "p_yochanan_pit_shmuel",
+   "to": "p_yochanan_pit_ravin",
+   "refs": [
+    "Avodah Zarah 73a:9",
+    "Avodah Zarah 73a:10",
+    "Avodah Zarah 73a:12"
+   ],
+   "quote_he": "ומאן דמתני לה אדרבין — בעי תחלה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_pit_like_yochanan_pit_shmuel",
+   "type": "rules_like",
+   "from": "p_rambam_pit",
+   "to": "p_yochanan_pit_shmuel",
+   "according_to": "kesef_mishneh",
+   "stance_note": "The Rambam states only the case where the water fell first, the permitted half of Rav Shmuel bar Yehuda's version.",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:31:1"
+   ],
+   "quote_he": "ורבינו פסק כלישנא קמא",
+   "evidence": "commentator"
+  }
+ ]
+}

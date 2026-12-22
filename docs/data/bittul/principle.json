@@ -1,0 +1,317 @@
+{
+ "id": "bittul",
+ "he": "ביטול",
+ "en": "Nullification in a mixture (bittul): whether the smaller part of a mixture, usually something forbidden among permitted things, can lose its status to the larger part at all, at whatever measure (a majority, sixty, a hundred or two hundred, no taste). Above all, a kind in its own kind (מין במינו), and the things the Sages said are never nullified: what can become permitted, what is sold by number, a piece fit to honour a guest, a creature.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "kind": [
+   "same",
+   "other",
+   "with_other"
+  ],
+  "item": [
+   "ordinary",
+   "altar",
+   "counted_sometimes",
+   "counted_always",
+   "guest_piece",
+   "creature",
+   "living",
+   "libation_wine",
+   "tevel"
+  ],
+  "matirin": [
+   "yes",
+   "no"
+  ],
+  "alike": [
+   "minority",
+   "majority"
+  ]
+ },
+ "feature_labels": {
+  "kind": {
+   "label": "what it is mixed with",
+   "values": {
+    "same": "its own kind (מין במינו)",
+    "other": "another kind (מין בשאינו מינו)",
+    "with_other": "its own kind and another kind together (מין ומינו ודבר אחר)"
+   }
+  },
+  "item": {
+   "label": "what the item is",
+   "values": {
+    "ordinary": "none of the things below (שאר איסורין)",
+    "altar": "one of two things both offered on the altar (עולין)",
+    "counted_sometimes": "sometimes sold by number (כל שדרכו לימנות)",
+    "counted_always": "always sold by number (את שדרכו לימנות)",
+    "guest_piece": "a piece fit to honour a guest (חתיכה הראויה להתכבד)",
+    "creature": "a creature (בריה)",
+    "living": "a living animal (בעלי חיים)",
+    "libation_wine": "libation wine (יין נסך)",
+    "tevel": "untithed produce (טבל)"
+   }
+  },
+  "matirin": {
+   "label": "can it become permitted",
+   "values": {
+    "yes": "it can become permitted (דבר שיש לו מתירין)",
+    "no": "it cannot become permitted (דבר שאין לו מתירין)"
+   }
+  },
+  "alike": {
+   "label": "which part can become like the other",
+   "values": {
+    "minority": "the smaller part can become like the larger (בטל כמבטל)",
+    "majority": "the larger part can become like the smaller (מבטל כבטל)"
+   }
+  }
+ },
+ "search_terms": [
+  "מין במינו",
+  "יש לו מתירין",
+  "(?:באלף|אלפים|באלפים|ברוב) (?:אינו|אינה|אינם|לא) בט",
+  "שדרכ[ון] לי?מנות",
+  "בעלי חיים חשוב",
+  "הראויה להתכבד",
+  "אין האסו?רין מבטלין"
+ ],
+ "cases": [
+  "bull_goat_blood",
+  "blood_in_blood",
+  "kometz_oil",
+  "nevelah_in_shechutah",
+  "shechutah_in_nevelah",
+  "unscooped_offerings",
+  "handful_in_unscooped",
+  "milk_drop",
+  "nevelah_piece_pot",
+  "brine_fish",
+  "ram_foreleg",
+  "bucket_purification_water",
+  "all_prohibitions",
+  "wine_in_wine",
+  "wine_water_pit",
+  "tevel",
+  "chametz_pesach",
+  "egg_yom_tov",
+  "fenugreek_bundles",
+  "pressed_figs",
+  "offering_pieces",
+  "offering_in_chullin",
+  "nevelah_among_pieces",
+  "gid_creature",
+  "living_animals",
+  "konam",
+  "new_wine_grapes",
+  "two_vinegars"
+ ],
+ "open_questions": [
+  {
+   "q": "What does Rava hold about one kind in its own kind? He gives it sixty (Chullin 97b:2) and speaks of a majority (Zevachim 79a:4), yet says that one kind forbids in any amount about vinegars and leavens (Avodah Zarah 66a:8), and our text has him rule on chametz 'in any amount, like Rav' (Pesachim 30a:1). Rashi takes the last two as his general rule. Rabbeinu Tam (Tosafot on Pesachim 30a:1:1) answers that the ruling on vinegars and leavens is about tevel and libation wine, and the one on chametz about chametz alone, and says he does not have the words 'in any amount, like Rav'. Which text of Rava's ruling is right?",
+   "refs": [
+    "Chullin 97b:2",
+    "Zevachim 79a:4",
+    "Avodah Zarah 66a:8",
+    "Pesachim 30a:1",
+    "Rashi on Chullin 109a:8:2",
+    "Rashi on Pesachim 30a:1:1",
+    "Tosafot on Pesachim 30a:1:1"
+   ]
+  },
+  {
+   "q": "Rashi rules like R. Yehuda that one kind is not nullified in its own kind (Chullin 109a:8:2; so too Pesachim 30a:1:1), and brings Abaye and Rava in Avodah Zarah 66a as proof. In his commentary there he writes that the halacha is not so, and one kind forbids only by taste, except tevel and libation wine (Avodah Zarah 66a:8:1). Tosafot (Pesachim 30a:1:1) set the second against the first and give no reconciliation, and the map records none.",
+   "refs": [
+    "Rashi on Chullin 109a:8:2",
+    "Rashi on Pesachim 30a:1:1",
+    "Rashi on Avodah Zarah 66a:8:1",
+    "Tosafot on Pesachim 30a:1:1"
+   ]
+  },
+  {
+   "q": "R. Yochanan says that libation wine forbids its own kind in any amount (Avodah Zarah 73b:13), but Rav Dimi reports in his name that wine poured into a pit is nullified as it falls (73a:4), and reads the Mishna's 'any amount' as permitted wine falling into forbidden (73a:5). Does R. Yochanan's own exception mean only that too? Rashi (73a:7:2) rules against Rav Dimi, because Rav Yitzchak and Ravin were stricter and because libation wine forbids its own kind in any amount. Tosafot (73a:4:1) ask how Rav Dimi's report fits R. Yochanan on growths of teruma, not on this exception, and answer that he meant only while sixty remain.",
+   "refs": [
+    "Avodah Zarah 73a:4",
+    "Avodah Zarah 73a:5",
+    "Avodah Zarah 73b:13",
+    "Rashi on Avodah Zarah 73a:7:2",
+    "Tosafot on Avodah Zarah 73a:4:1"
+   ]
+  },
+  {
+   "q": "How far does R. Yehuda's rule for one kind reach? Tosafot on Yevamot (82a:1:1) limit it to moist things that mix. In Tosafot on Zevachim (73a:5:1) Rabbeinu Tam first says the same, then retracts: moist and dry do not differ, and what matters is which part can become like the other, so teruma is nullified in mended produce, which cannot become teruma. Tosafot raise difficulties on both, and near the end offer a way to uphold the first answer after all. The map records which part can become like the other, but not moist and dry.",
+   "refs": [
+    "Tosafot on Yevamot 82a:1:1",
+    "Tosafot on Zevachim 73a:5:1",
+    "Menachot 23b:4",
+    "Zevachim 73a:5"
+   ]
+  },
+  {
+   "q": "Why does the Rambam rule like Rav Chisda on carcass meat (Other Sources of Defilement 1:17), when the Gemara explains Rav Chisda only by R. Yehuda (Menachot 23a:18-23b:4) and the Rambam nullifies one kind in its own kind? The Kesef Mishneh reports the Raavad's objection and offers that the Rambam wrote a reason good even for R. Yehuda; he also brings R. Yosef Corcos, for whom this nullification, which does not remove impurity by carrying, differs from others.",
+   "refs": [
+    "Mishneh Torah, Other Sources of Defilement 1:17",
+    "Menachot 23a:18",
+    "Menachot 23b:4",
+    "Kessef Mishneh on Mishneh Torah, Other Sources of Defilement 1:17:2",
+    "Kessef Mishneh on Mishneh Torah, Other Sources of Defilement 1:17:3"
+   ]
+  },
+  {
+   "q": "What is the Rambam's reason that a pure sin-offering piece is not nullified among non-sacred pieces (Sacrifices Rendered Unfit 6:24), while an impure one is nullified among pure ones (6:23)? The Gemara dismisses Rav Ashi's reason that it can become permitted (Yevamot 82a:10). The Kesef Mishneh (6:23:1) cites Rashi that it can be sold to a priest at a small loss.",
+   "refs": [
+    "Mishneh Torah, Sacrifices Rendered Unfit 6:23",
+    "Mishneh Torah, Sacrifices Rendered Unfit 6:24",
+    "Yevamot 82a:4",
+    "Yevamot 82a:9",
+    "Yevamot 82a:10",
+    "Kessef Mishneh on Mishneh Torah, Sacrifices Rendered Unfit 6:23:1"
+   ]
+  },
+  {
+   "q": "Is chametz during Passover a thing that can become permitted? The Rambam says so (Forbidden Foods 15:9). The Rema (Yoreh De'ah 102:4) cites the Mordechai that it is not, since it was permitted and becomes forbidden again, and notes that some dispute this. The case leaves the feature blank.",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 15:9",
+    "Mishneh Torah, Forbidden Foods 15:12",
+    "Shulchan Arukh, Yoreh De'ah 102:4"
+   ]
+  },
+  {
+   "q": "Many cases do not record what the item is or whether it can become permitted, because no source read here says so. Most unanswered candidates for the Rambam in the Tensions list come from these blanks. Eight of them set his ruling on touching carcass meat, where a majority is enough (Other Sources of Defilement 1:17), beside a case where he rules that nothing is nullified.",
+   "refs": [
+    "Mishneh Torah, Other Sources of Defilement 1:17",
+    "Mishneh Torah, Forbidden Foods 15:6",
+    "Mishneh Torah, Forbidden Foods 16:3",
+    "Mishneh Torah, Forbidden Foods 16:7",
+    "Shulchan Arukh, Yoreh De'ah 98:1",
+    "Shulchan Arukh, Yoreh De'ah 110:1"
+   ]
+  },
+  {
+   "q": "Left for a second pass or another map: a piece that itself becomes like carcass (חתיכה נעשית נבילה) and whether what it absorbed can be squeezed out (Chullin 108a-109a); a nullified prohibition that wakes again (חוזר וניעור); adding on purpose to nullify (Beitzah 4b:4); the measures of a hundred and two hundred, and spices and leaven; whether prohibitions or mitzvot nullify one another (Zevachim 78a:5, 79a:5); growths and seventh-year produce (Nedarim 57b-59b); dough and Yom Tov boundaries (Beitzah 38a-39a); chametz after Passover; mixtures of mixtures (Forbidden Foods 16:10); the Rif, reported by the Ran (Nedarim 52a:2:5), on bread baked with roast meat as a thing that can become permitted; Reish Lakish on a teruma round among rounds (Yevamot 81a:9); and Rebbi's division of the milk drop by stirring and covering (Chullin 108b:11).",
+   "refs": [
+    "Ran on Nedarim 52a:2:5",
+    "Yevamot 81a:9",
+    "Chullin 108b:11",
+    "Chullin 108a:6",
+    "Beitzah 4b:4",
+    "Zevachim 78a:5",
+    "Zevachim 79a:5",
+    "Nedarim 57b:8",
+    "Beitzah 38b:6",
+    "Mishneh Torah, Forbidden Foods 16:10"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 651:1",
+   "reason": "Whether a thing of the same kind counts as a barrier (חציצה); not nullification."
+  },
+  {
+   "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 1:5",
+   "reason": "Whether a thing of the same kind counts as a barrier (חציצה); not nullification."
+  },
+  {
+   "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 7:12",
+   "reason": "Whether a thing of the same kind counts as a barrier (חציצה); not nullification."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 1:21",
+   "reason": "Whether a thing of the same kind counts as a barrier (חציצה); not nullification."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 673:1",
+   "reason": "The Rema's gloss on a Hanukkah lamp forbidden for benefit that was mixed with other lamps; it applies the rule for things sold by number and is not mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 81:2",
+   "reason": "The Rema's gloss on cheeses from a tereifah's milk, which counts them as fit to honour a guest; an application of 101:1."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 87:11",
+   "reason": "Cheese set with the stomach of a carcass, and the Rema's reason that a forbidden setting agent is not nullified: a question of what sets or leavens the whole, not mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 98:8",
+   "reason": "The udder, nullified in fifty-nine, and the Rema's gloss that spices forbidden in themselves are not nullified while their taste is felt: questions of measure. The gloss's rule that every prohibition today is nullified in sixty is mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 99:4",
+   "reason": "How to reckon the sixty in a pot when part was absorbed or boiled away; a question of measure."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 99:6",
+   "reason": "Adding on purpose to nullify a rabbinic prohibition, in the Shulchan Arukh's own text and in the Rema's gloss, and the gloss on a nullified prohibition that wakes again when more is added (חוזר וניעור); both left out of this map."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 102:3",
+   "reason": "A utensil that absorbed something forbidden is nullified among others, since mending it costs money: a limit on what counts as able to become permitted, not mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 106:1",
+   "reason": "A piece that absorbed something forbidden falls into another pot: whether the piece itself becomes like carcass, left out of this map."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 110:5",
+   "reason": "Meat bought before a tereifah was found in the market; a question of kavua, mapped under the majority principle."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 110:7",
+   "reason": "One of the mixture was eaten or lost, so the rest may be permitted; a doubt about where the forbidden piece is, not nullification."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 110:8",
+   "reason": "A second and third mixture (ספק ספיקא); not mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 114:6",
+   "reason": "The Rema's gloss on wine lees put in beer for taste; a question of measure."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 126:7",
+   "reason": "Wine in a press touched by a gentile's stream, with the Rema's gloss setting the same kind aside; about a stream as a connection, not mapped."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 13:2",
+   "reason": "Teruma's measure of one in a hundred; a question of measure."
+  },
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 6:14",
+   "reason": "Second tithe mixed with ordinary produce in Jerusalem, counted as able to become permitted; an application, not mapped."
+  },
+  {
+   "ref": "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 4:15",
+   "reason": "First fruits mixed with ordinary produce in Jerusalem, counted as able to become permitted; an application, not mapped."
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 7:22",
+   "reason": "Seventh-year produce forbids its own kind in any amount; the sugya of growths and seventh-year produce (Nedarim 57b-59b) is left out."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 6:4",
+   "reason": "A consecrated ox among ordinary oxen, where the largest is taken as consecrated and the rest are sold for offerings of that kind, and owners' offerings mixed with each other, each brought for its owner; neither passage speaks of nullification."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 6:16",
+   "reason": "Which offerings can be mistaken for one another; not nullification."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 13:3",
+   "reason": "'What has something that permits it' here means an offering permitted by its blood, in the law of piggul; not nullification."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 18:16",
+   "reason": "'What has something that permits it' here means holy food permitted by its offering, for liability to karet; not nullification."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 18:20",
+   "reason": "Piggul, notar and impure offerings mixed together: whether prohibitions nullify one another (Zevachim 78a:5-6, 79a:5), left out of this map."
+  }
+ ]
+}

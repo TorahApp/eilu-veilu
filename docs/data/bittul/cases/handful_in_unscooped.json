@@ -1,0 +1,95 @@
+{
+ "case": {
+  "id": "handful_in_unscooped",
+  "title": "Handful in an unscooped offering",
+  "summary": "A Mishna: a handful that was mixed into a flour offering from which none was taken is not burned; if it was burned, the offering it came from counts for its owner and the other does not. So the unscooped offering does not nullify the handful. The Gemara says this too can only be R. Yehuda, and asks R. Chanina, who judges by what is nullified: a handful cannot become an unscooped offering, so it should be nullified. It answers with R. Zeira, as before. The Gemara goes on to a handful in another offering's remainder, which is not nullified though the remainder cannot become a handful; R. Zeira's words are said there too (23b:17-19). Last, it asks Rav Chisda from matza with more spice than matza, since spices cannot become matza, and answers that the matza is the larger part (23b:20-22). The Rambam writes the Mishna's rule without a reason (Sacrifices Rendered Unfit 11:30).",
+  "refs": [
+   "Menachot 23a:13",
+   "Menachot 23b:13",
+   "Menachot 23b:14",
+   "Menachot 23b:15",
+   "Menachot 23b:16",
+   "Menachot 23b:17",
+   "Menachot 23b:18",
+   "Menachot 23b:19",
+   "Menachot 23b:20",
+   "Menachot 23b:21",
+   "Menachot 23b:22",
+   "Mishneh Torah, Sacrifices Rendered Unfit 11:30"
+  ],
+  "features": {
+   "kind": "same",
+   "alike": "majority"
+  },
+  "features_note": "The Gemara counts it as one kind: 'והוי ליה מין ומינו, ומין במינו לא בטל' (Menachot 23b:15). What would nullify, the unscooped offering, can become a handful like the other: 'מבטל הוי כבטל, דכל פורתא חזי למקמץ מיניה' (23b:15)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_handful",
+   "authority": "r_yehuda",
+   "case": "handful_in_unscooped",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "alike": [
+      "majority"
+     ]
+    },
+    "text": "for the view that judges by the nullifier: the larger part can become like the smaller"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Menachot 23b:13",
+    "Menachot 23b:14",
+    "Menachot 23b:15"
+   ],
+   "quote_he": "מבטל הוי כבטל, דכל פורתא חזי למקמץ מיניה, והוי ליה מין ומינו, ומין במינו לא בטל",
+   "note": "The Gemara assigns the anonymous Mishna to him: 'אלא פשיטא – רבי יהודה'. This reading fits the view that judges by the nullifier. For R. Chanina, who judges by what is nullified, the Gemara asks from here and answers with R. Zeira."
+  },
+  {
+   "id": "p_mishna_handful_zeira",
+   "authority": "mishna_menachot_23a",
+   "case": "handful_in_unscooped",
+   "stance": "ein",
+   "conditions": "the handful of a flour offering, of which burning is said",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_zeira",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Menachot 23a:13",
+    "Menachot 23b:11",
+    "Menachot 23b:16"
+   ],
+   "quote_he": "הא נמי כדרבי זירא",
+   "note": "So the Mishna no longer bears on which part must be able to become like the other. The Gemara applies R. Zeira's words on the remainder (23b:11-12) here and does not spell out how."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_handful_vs_chanina",
+   "type": "contradicts",
+   "from": "p_yehuda_handful",
+   "to": "p_yehuda_shechutah_chanina",
+   "refs": [
+    "Menachot 23b:16"
+   ],
+   "quote_he": "אלא למאן דאמר בתר בטל אזלינן, קומץ מי קא הוי טיבלא",
+   "evidence": "stam_attributes",
+   "note": "Asked of R. Chanina's reading of R. Yehuda: 'לימא דלא כרבי חייא'.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Menachot 23b:16"
+    ],
+    "quote_he": "הא נמי כדרבי זירא",
+    "evidence": "amora_attributes",
+    "according_to": "r_zeira",
+    "note": "The handful is not nullified for another reason, the one R. Zeira gives from burning."
+   }
+  }
+ ]
+}

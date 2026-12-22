@@ -1,0 +1,165 @@
+{
+ "case": {
+  "id": "konam",
+  "title": "Vowed food in a mixture",
+  "summary": "R. Abba: konam vows are different, since one can have them released if one wishes, so they are like a thing that can become permitted and are not nullified in a majority. The Gemara asks from teruma, which can also be released yet is nullified, and concludes that releasing a vow is a mitzvah while releasing teruma is not. A Mishna says that one who vowed from a particular item that was mixed with another is forbidden only if it gives taste; the Ran explains that it speaks of another kind. The Rambam, the Shulchan Arukh and the Rema rule that a vowed item is not nullified.",
+  "refs": [
+   "Nedarim 52a:2",
+   "Nedarim 59a:3",
+   "Nedarim 59a:4",
+   "Nedarim 59a:5",
+   "Nedarim 59a:7",
+   "Ran on Nedarim 52a:2:5",
+   "Mishneh Torah, Vows 5:11",
+   "Mishneh Torah, Vows 5:12",
+   "Mishneh Torah, Vows 5:15",
+   "Shulchan Arukh, Yoreh De'ah 216:10",
+   "Shulchan Arukh, Yoreh De'ah 102:4"
+  ],
+  "features": {
+   "matirin": "yes"
+  },
+  "features_note": "'הוו להו כדבר שיש לו מתירין' (Nedarim 59a:3)."
+ },
+ "positions": [
+  {
+   "id": "p_abba_konam",
+   "authority": "r_abba",
+   "case": "konam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matirin": [
+      "yes"
+     ]
+    },
+    "text": "a thing that can become permitted (דבר שיש לו מתירין)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 59a:3"
+   ],
+   "quote_he": "הואיל ואי בעי מתשיל עלייהו — הוו להו כדבר שיש לו מתירין, ואין בטיל ברוב",
+   "note": "The Gemara refines the reason: 'קונמות — מצוה לאיתשולי עליהן' (59a:7)."
+  },
+  {
+   "id": "p_mishna_konam",
+   "authority": "mishna_nedarim_52a",
+   "case": "konam",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "other"
+     ]
+    },
+    "text": "mixed in another kind"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Nedarim 52a:2",
+    "Ran on Nedarim 52a:2:5"
+   ],
+   "quote_he": "הכא כי קתני ונתערב באחר שאינו מינו",
+   "note": "The Mishna: 'אם יש בו בנותן טעם — אסור'."
+  },
+  {
+   "id": "p_rambam_konam",
+   "authority": "rambam",
+   "case": "konam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matirin": [
+      "yes"
+     ],
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "in its own kind, as a thing that can become permitted"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Vows 5:12"
+   ],
+   "quote_he": "נעשה כדבר שיש לו מתירין שאינו בטל במינו",
+   "note": "Cooked with another kind, it goes by taste (5:11)."
+  },
+  {
+   "id": "p_sa_konam",
+   "authority": "shulchan_arukh",
+   "case": "konam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matirin": [
+      "yes"
+     ],
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "in its own kind, as a thing that can become permitted"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 216:10"
+   ],
+   "quote_he": "נעשה כדבר שיש לו מתירין שאינו בטל במינו"
+  },
+  {
+   "id": "p_rema_konam",
+   "authority": "rema",
+   "case": "konam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matirin": [
+      "yes"
+     ],
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "in its own kind, as a thing that can become permitted"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 102:4",
+    "Shulchan Arukh, Yoreh De'ah 102:1"
+   ],
+   "quote_he": "מי שנדר מדבר אחד ונתערב אח\"כ לדידיה מקרי דבר שיש לו מתירין",
+   "note": "The gloss only classes the vow as a thing that can become permitted. That this holds in its own kind is our inference from 102:1, where the Shulchan Arukh nullifies such a thing in another kind in sixty."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_konam_like_abba_konam",
+   "type": "rules_like",
+   "from": "p_rambam_konam",
+   "to": "p_abba_konam",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Vows 5:12:1"
+   ],
+   "quote_he": "בס״פ הנודר מן הירק",
+   "evidence": "commentator"
+  }
+ ]
+}

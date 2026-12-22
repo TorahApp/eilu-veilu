@@ -1,0 +1,248 @@
+{
+ "case": {
+  "id": "chametz_pesach",
+  "title": "Chametz mixed during Passover",
+  "summary": "Chametz mixed during Passover. Rav forbids any amount in either kind, extending the rule for its own kind to another kind. Shmuel forbids any amount only in its own kind. R. Yochanan forbids in either kind by taste. Rava rules that it is forbidden in either kind in any amount, like Rav. The Rambam gives a different reason: the mixture will be permitted after Passover. The Shulchan Arukh rules any amount, in either kind. The status of the mixture after Passover is outside this map.",
+  "refs": [
+   "Pesachim 29b:6",
+   "Pesachim 29b:8",
+   "Pesachim 29b:9",
+   "Pesachim 29b:11",
+   "Pesachim 29b:12",
+   "Pesachim 29b:13",
+   "Pesachim 29b:14",
+   "Pesachim 30a:1",
+   "Tosafot on Pesachim 30a:1:1",
+   "Mishneh Torah, Leavened and Unleavened Bread 1:5",
+   "Mishneh Torah, Forbidden Foods 15:9",
+   "Mishneh Torah, Forbidden Foods 15:12",
+   "Shulchan Arukh, Orach Chayim 447:1",
+   "Shulchan Arukh, Orach Chayim 447:9"
+  ],
+  "features": {
+   "item": "ordinary"
+  },
+  "features_note": "The Gemara places it under the general rule for 'כל איסורין שבתורה' (Pesachim 29b:8, 29b:14). Whether it can become permitted is disputed (Forbidden Foods 15:9; Yoreh De'ah 102:4), so that feature is blank."
+ },
+ "positions": [
+  {
+   "id": "p_rav_chametz",
+   "authority": "rav",
+   "case": "chametz_pesach",
+   "stance": "ein",
+   "conditions": "chametz during Passover",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 29b:6",
+    "Pesachim 29b:8",
+    "Pesachim 29b:9"
+   ],
+   "quote_he": "חמץ בזמנו, בין במינו בין שלא במינו — אסור",
+   "note": "In another kind by decree: 'רב גזר חמץ בזמנו שלא במינו אטו מינו'."
+  },
+  {
+   "id": "p_shmuel_chametz",
+   "authority": "shmuel",
+   "case": "chametz_pesach",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "kind": [
+      "other"
+     ]
+    },
+    "ein": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "in another kind it is nullified; in its own kind it forbids in any amount"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 29b:11",
+    "Pesachim 29b:12"
+   ],
+   "quote_he": "חמץ בזמנו, במינו — אסור, שלא במינו — מותר"
+  },
+  {
+   "id": "p_yochanan_chametz",
+   "authority": "r_yochanan",
+   "case": "chametz_pesach",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 29b:13",
+    "Pesachim 29b:14"
+   ],
+   "quote_he": "חמץ בזמנו, בין במינו ובין שלא במינו — אסור בנותן טעם",
+   "note": "The measure is taste."
+  },
+  {
+   "id": "p_rava_chametz",
+   "authority": "rava",
+   "case": "chametz_pesach",
+   "stance": "ein",
+   "conditions": "chametz during Passover",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 30a:1"
+   ],
+   "quote_he": "בין במינו בין שלא במינו — אסור במשהו, כרב",
+   "note": "Tosafot (30a:1:1) report that Rabbeinu Tam does not have the words 'in any amount, like Rav' in his text, and that Rava then holds like R. Yochanan here too; with the words, Rava follows Rav only for chametz, because of its severity."
+  },
+  {
+   "id": "p_rambam_chametz",
+   "authority": "rambam",
+   "case": "chametz_pesach",
+   "stance": "ein",
+   "conditions": "chametz during Passover",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Leavened and Unleavened Bread 1:5",
+    "Mishneh Torah, Forbidden Foods 15:9",
+    "Mishneh Torah, Forbidden Foods 15:12"
+   ],
+   "quote_he": "הרי זה אוסר בכל שהוא",
+   "note": "In either kind. For another thing that can become permitted he allows a mixture in another kind that gives no taste, and singles out chametz as the Torah's stringency (15:12). His reason: 'שהרי לאחר הפסח תהיה כל התערבת מתרת' (Forbidden Foods 15:9)."
+  },
+  {
+   "id": "p_sa_chametz",
+   "authority": "shulchan_arukh",
+   "case": "chametz_pesach",
+   "stance": "ein",
+   "conditions": "chametz during Passover",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 447:1"
+   ],
+   "quote_he": "חמץ בפסח אוסר תערובתו בין במינו בין שלא במינו במשהו אפילו בהנאה",
+   "note": "Dry chametz among dry matza is also not nullified in a thousand; he adds that some count it like other prohibitions (447:9)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_chametz_opposes",
+   "type": "opposes",
+   "from": "p_yochanan_chametz",
+   "to": "p_rav_chametz",
+   "refs": [
+    "Pesachim 29b:8",
+    "Pesachim 29b:14"
+   ],
+   "quote_he": "רבי יוחנן לטעמיה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rava_chametz_vs_all",
+   "type": "contradicts",
+   "from": "p_rava_chametz",
+   "to": "p_rava_all",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Pesachim 30a:1:1"
+   ],
+   "quote_he": "דבהדיא סבירא ליה לרבא בפ' גיד הנשה",
+   "evidence": "commentator",
+   "note": "Tosafot do not ask it as a question on Rava. Rabbeinu Tam is answering Rashi, who proves from this ruling that Rava forbids any amount in every prohibition, and brings Rava's sixty in Chullin 97b against him.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Pesachim 30a:1:1"
+    ],
+    "quote_he": "ורבא לית ליה אלא דוקא בחמץ בפסח משום חומרא דחמץ",
+    "evidence": "commentator",
+    "according_to": "rabbeinu_tam",
+    "note": "Rava rules like Rav only for chametz, because of its severity. Rabbeinu Tam also says he does not have the words 'in any amount, like Rav'."
+   }
+  },
+  {
+   "id": "l_chametz_rav_shmuel",
+   "type": "opposes",
+   "from": "p_shmuel_chametz",
+   "to": "p_rav_chametz",
+   "refs": [
+    "Pesachim 29b:12"
+   ],
+   "quote_he": "שלא במינן אטו מינן לא גזר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rav_chametz_all",
+   "type": "follows_from",
+   "from": "p_rav_chametz",
+   "to": "p_rav_all",
+   "basis": "agreement",
+   "refs": [
+    "Pesachim 29b:8"
+   ],
+   "quote_he": "רב לטעמיה, דרב ושמואל דאמרי תרוייהו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shmuel_chametz_all",
+   "type": "follows_from",
+   "from": "p_shmuel_chametz",
+   "to": "p_shmuel_all",
+   "basis": "agreement",
+   "refs": [
+    "Pesachim 29b:11"
+   ],
+   "quote_he": "שמואל לטעמיה — דרב ושמואל דאמרי תרוייהו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yochanan_chametz_all",
+   "type": "follows_from",
+   "from": "p_yochanan_chametz",
+   "to": "p_yochanan_all",
+   "basis": "agreement",
+   "refs": [
+    "Pesachim 29b:14"
+   ],
+   "quote_he": "רבי יוחנן לטעמיה, דרבי יוחנן וריש לקיש",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rava_like_rav",
+   "type": "follows_from",
+   "from": "p_rava_chametz",
+   "to": "p_rav_chametz",
+   "basis": "agreement",
+   "refs": [
+    "Pesachim 30a:1"
+   ],
+   "quote_he": "אסור במשהו, כרב",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_chametz_like_rava_chametz",
+   "type": "rules_like",
+   "from": "p_rambam_chametz",
+   "to": "p_rava_chametz",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Leavened and Unleavened Bread 1:5:1"
+   ],
+   "quote_he": "אמר רבא הלכתא חמץ בזמנו בין במינו בין שלא במינו אסור",
+   "evidence": "commentator"
+  }
+ ]
+}

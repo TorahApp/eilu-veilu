@@ -1,0 +1,174 @@
+{
+ "case": {
+  "id": "two_vinegars",
+  "title": "Two vinegars, two leavens",
+  "summary": "The same dispute with the outcome reversed: the names match and the tastes differ. Abaye goes by taste, so it is another kind and forbids only by taste. Rava goes by name, so it is one kind and forbids in any amount. The Rambam and the Shulchan Arukh rule that forbidden wine vinegar forbids beer vinegar in any amount, because both are vinegar; the Rema writes that one kind is decided by name (Yoreh De'ah 98:2).",
+  "refs": [
+   "Avodah Zarah 66a:7",
+   "Avodah Zarah 66a:8",
+   "Mishneh Torah, Forbidden Foods 16:35",
+   "Shulchan Arukh, Yoreh De'ah 134:7",
+   "Shulchan Arukh, Yoreh De'ah 98:2"
+  ]
+ },
+ "positions": [
+  {
+   "id": "p_abaye_vinegar",
+   "authority": "abaye",
+   "case": "two_vinegars",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "other"
+     ]
+    },
+    "text": "counted as another kind, because the tastes differ"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 66a:7"
+   ],
+   "quote_he": "והאי טעמא לחוד והאי טעמא לחוד, והוה ליה מין בשאינו מינו",
+   "note": "The measure is taste."
+  },
+  {
+   "id": "p_rava_vinegar",
+   "authority": "rava",
+   "case": "two_vinegars",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "counted as one kind, because the name is one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 66a:8"
+   ],
+   "quote_he": "בתר שמא אזלינן, והאי חלא מיקרי והאי חלא מיקרי",
+   "note": "He says 'וכל מין במינו במשהו'. Rabbeinu Tam (Tosafot on Pesachim 30a:1:1) takes this dispute as about vinegar and leaven of tevel or libation wine, which even R. Yochanan forbids in any amount."
+  },
+  {
+   "id": "p_rambam_vinegar",
+   "authority": "rambam",
+   "case": "two_vinegars",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ],
+     "item": [
+      "libation_wine"
+     ]
+    },
+    "text": "vinegar from libation wine in beer vinegar, counted as one kind"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:35"
+   ],
+   "quote_he": "אוסר בכל שהוא מפני שהוא במינו ששניהן חמץ הן"
+  },
+  {
+   "id": "p_sa_vinegar",
+   "authority": "shulchan_arukh",
+   "case": "two_vinegars",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ],
+     "item": [
+      "libation_wine"
+     ]
+    },
+    "text": "a gentile's wine vinegar in beer vinegar, counted as one kind"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 134:7"
+   ],
+   "quote_he": "אוסר בכל שהוא מפני שהוא במינו ששניהם חומץ הם",
+   "note": "That it is one kind is his own reason. Placing a gentile's wine under libation wine is ours: he writes it in the laws of mixtures of libation wine (134)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_vinegar_opposes",
+   "type": "opposes",
+   "from": "p_rava_vinegar",
+   "to": "p_abaye_vinegar",
+   "refs": [
+    "Avodah Zarah 66a:7",
+    "Avodah Zarah 66a:8"
+   ],
+   "quote_he": "ורבא אמר: במשהו, בתר שמא אזלינן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rava_vinegar_vs_all",
+   "type": "contradicts",
+   "from": "p_rava_vinegar",
+   "to": "p_rava_all",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Pesachim 30a:1:1"
+   ],
+   "quote_he": "דבהדיא סבירא ליה לרבא בפ' גיד הנשה",
+   "evidence": "commentator",
+   "note": "Tosafot do not ask it as a question on Rava. Rabbeinu Tam is answering Rashi, who proves from this dispute that Rava forbids one kind in any amount, and brings Rava's sixty in Chullin 97b against him.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Pesachim 30a:1:1"
+    ],
+    "quote_he": "מצי למימר דחמירא וחלא דטבל ויין נסך",
+    "evidence": "commentator",
+    "according_to": "rabbeinu_tam",
+    "note": "The vinegar and leaven are of tevel or libation wine, which even R. Yochanan forbids in any amount in their own kind."
+   }
+  },
+  {
+   "id": "l_grapes_same_dispute",
+   "type": "same_dispute_as",
+   "from": "two_vinegars",
+   "to": "new_wine_grapes",
+   "refs": [
+    "Avodah Zarah 66a:2",
+    "Avodah Zarah 66a:7"
+   ],
+   "quote_he": "אביי אמר: בנותן טעם, בתר טעמא אזלינן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_vinegar_like_rava_vinegar",
+   "type": "rules_like",
+   "from": "p_rambam_vinegar",
+   "to": "p_rava_vinegar",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:35:1"
+   ],
+   "quote_he": "ופסק כרבא דאמר חלא דחמרא וחלא דשיכרא במשהו",
+   "evidence": "commentator"
+  }
+ ]
+}

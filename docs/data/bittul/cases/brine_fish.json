@@ -1,0 +1,58 @@
+{
+ "case": {
+  "id": "brine_fish",
+  "title": "Brine of a non-kosher fish",
+  "summary": "Brine of a non-kosher fish is forbidden. R. Yehuda gives a measure: a quarter-log in two se'ah, which R. Yosei b. R. Chanina calls close to one in two hundred. The Gemara asks how a measure fits R. Yehuda, who says a kind is not nullified in its own kind, and answers that brine is different, being mere sweat.",
+  "refs": [
+   "Chullin 99b:6",
+   "Chullin 99b:7"
+  ],
+  "features": {
+   "kind": "same"
+  },
+  "features_note": "The Gemara's question treats it as one kind: 'והאמר רבי יהודה: מין במינו לא בטיל' (Chullin 99b:7)."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_brine",
+   "authority": "r_yehuda",
+   "case": "brine_fish",
+   "stance": "yesh",
+   "conditions": "brine, which is mere sweat",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 99b:6",
+    "Chullin 99b:7"
+   ],
+   "quote_he": "רבי יהודה אומר: רביעית בסאתים",
+   "note": "Any measure implies that less than it is nullified. By Tosafot (99b:7:2) brine of fish is forbidden only by the Sages."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_brine_vs_bull",
+   "type": "contradicts",
+   "from": "p_yehuda_brine",
+   "to": "p_yehuda_bull_goat",
+   "refs": [
+    "Chullin 99b:7"
+   ],
+   "quote_he": "והאמר רבי יהודה: מין במינו לא בטיל",
+   "evidence": "stam_attributes",
+   "note": "Rabbeinu Tam asks (Tosafot 99b:7:1) why the Gemara does not answer, as in Zevachim 79a, that one is R. Yehuda's own view and the other his teacher's; Tosafot say it had another answer here.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Chullin 99b:7"
+    ],
+    "quote_he": "שאני ציר, דזיעה בעלמא הוא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Brine is mere sweat."
+   }
+  }
+ ]
+}

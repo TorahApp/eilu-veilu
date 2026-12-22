@@ -264,6 +264,16 @@ class JointFit(unittest.TestCase):
             m = logic_map([pos("a", "x", "c1", "yesh", **clause)], features={"c1": {"stipulation": known}})
             self.assertEqual(frame(sl.analyse(m), "x/plain")["space"]["allowed"], allowed)
 
+    def test_disjoint_counts_pairs_that_share_no_case(self):
+        a, b, c, d = (atom(x, "yesh") for x in ("c1", "c2", "c3", "c4"))
+        self.assertEqual(sl.disjoint([(a, b), (b, c), (c, d)]), 2)
+        self.assertEqual(sl.disjoint([]), 0)
+
+    def test_search_does_not_revisit_a_fill(self):
+        atoms = [atom(f"y{i}", "yesh") for i in range(3)] + [atom(f"e{i}", "ein") for i in range(3)]
+        fill = sl.search(sl.clash_pairs(atoms), ["law_level", "stipulation"], SP, "t", budget=30)  # 41+ nodes if revisited
+        self.assertEqual(len(fill), 6)
+
     def test_node_budget_fails_hard(self):
         pairs = sl.clash_pairs([atom("c1", "yesh"), atom("c2", "ein")])
         with self.assertRaises(SystemExit):

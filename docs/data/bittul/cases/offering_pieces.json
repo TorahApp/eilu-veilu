@@ -1,0 +1,260 @@
+{
+ "case": {
+  "id": "offering_pieces",
+  "title": "Impure piece among pure pieces",
+  "summary": "A baraita: a piece of an impure sin-offering among a hundred pieces of pure ones is nullified; R. Yehuda says it is not. R. Yochanan uses it to show Reish Lakish that a piece is nullified though pieces are often counted, since only what is always counted is not. For Reish Lakish, R. Chiya b. Rav Huna reads the baraita of a piece that dissolved, and the Gemara then explains R. Yehuda by his rule for one kind. On a whole piece, Rashi gives R. Yehuda the same reason; Tosafot hold that his rule for one kind is only for things that blend, and that his reason there is that what is sometimes counted is not nullified.",
+  "refs": [
+   "Yevamot 81a:9",
+   "Yevamot 81a:10",
+   "Yevamot 81b:4",
+   "Yevamot 81b:6",
+   "Yevamot 81b:7",
+   "Yevamot 82a:1",
+   "Yevamot 82a:2",
+   "Rashi on Yevamot 81b:4:1",
+   "Tosafot on Yevamot 81b:4:1",
+   "Mishneh Torah, Sacrifices Rendered Unfit 6:23"
+  ],
+  "features": {
+   "kind": "same",
+   "item": "counted_sometimes"
+  },
+  "features_note": "One kind: 'רבי יהודה לטעמיה, דאמר: מין במינו לא בטיל' (Yevamot 82a:1). Pieces are often counted but are also sold by estimate: 'חתיכה ועיגול פעמים שהם נמכרים באומד אף על גב דרגילים לימנות' (Rashi on Yevamot 81a:10:1)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_pieces",
+   "authority": "baraita_yevamot_81b",
+   "case": "offering_pieces",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 81b:4"
+   ],
+   "quote_he": "שנתערבה במאה פרוסות של לחם הפנים טהורות — תעלה",
+   "note": "In a hundred."
+  },
+  {
+   "id": "p_baraita_pieces_rl",
+   "authority": "baraita_yevamot_81b",
+   "case": "offering_pieces",
+   "stance": "yesh",
+   "conditions": "when the piece dissolved, so that it is no longer counted",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_chiya_b_rav_huna",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 81b:6"
+   ],
+   "quote_he": "קתני מיהת רישא תעלה! אמר רבי חייא בריה דרב הונא: בנימוחה"
+  },
+  {
+   "id": "p_yochanan_pieces",
+   "authority": "r_yochanan",
+   "case": "offering_pieces",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "item": [
+      "counted_sometimes"
+     ]
+    },
+    "text": "what is only sometimes sold by number"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 81a:10"
+   ],
+   "quote_he": "חתיכה בחתיכות — עולה"
+  },
+  {
+   "id": "p_yehuda_pieces_stam",
+   "authority": "r_yehuda",
+   "case": "offering_pieces",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "a kind in its own kind (מין במינו)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "branch": "the piece dissolved",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 81b:7",
+    "Yevamot 82a:1"
+   ],
+   "quote_he": "רבי יהודה לטעמיה, דאמר: מין במינו לא בטיל",
+   "note": "On the reading that the piece dissolved. Tosafot (82a:1:1): his rule is only for moist things that mix."
+  },
+  {
+   "id": "p_yehuda_pieces_tosafot",
+   "authority": "r_yehuda",
+   "case": "offering_pieces",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "counted_always",
+      "counted_sometimes"
+     ]
+    },
+    "text": "whatever is sold by number, even only sometimes"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "branch": "the piece is whole",
+   "evidence": "commentator",
+   "refs": [
+    "Yevamot 81b:4",
+    "Tosafot on Yevamot 81b:4:1"
+   ],
+   "quote_he": "דקסבר כל שדרכו למנות לא בטיל",
+   "note": "Against Rashi, who gives his rule for one kind here too."
+  },
+  {
+   "id": "p_yehuda_pieces_rashi",
+   "authority": "r_yehuda",
+   "case": "offering_pieces",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "same"
+     ]
+    },
+    "text": "a kind in its own kind (מין במינו)"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "branch": "the piece is whole",
+   "evidence": "commentator",
+   "refs": [
+    "Yevamot 81b:4",
+    "Rashi on Yevamot 81b:4:1"
+   ],
+   "quote_he": "דקסבר ר' יהודה בכל דוכתא מין במינו לא בטיל"
+  },
+  {
+   "id": "p_rambam_pieces",
+   "authority": "rambam",
+   "case": "offering_pieces",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrifices Rendered Unfit 6:23"
+   ],
+   "quote_he": "הרי זו תעלה כמו שבארנו בתרומות"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_pieces_opposes",
+   "type": "opposes",
+   "from": "p_yehuda_pieces_stam",
+   "to": "p_baraita_pieces_rl",
+   "refs": [
+    "Yevamot 81b:4",
+    "Yevamot 81b:7"
+   ],
+   "quote_he": "רבי יהודה אומר: לא תעלה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_yehuda_pieces_letaamei",
+   "type": "follows_from",
+   "from": "p_yehuda_pieces_stam",
+   "to": "p_yehuda_bull_goat",
+   "basis": "agreement",
+   "refs": [
+    "Yevamot 82a:1"
+   ],
+   "quote_he": "רבי יהודה לטעמיה, דאמר: מין במינו לא בטיל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_pieces_opposes_whole",
+   "type": "opposes",
+   "from": "p_yehuda_pieces_tosafot",
+   "to": "p_baraita_pieces",
+   "refs": [
+    "Yevamot 81b:4"
+   ],
+   "quote_he": "רבי יהודה אומר: לא תעלה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_yehuda_pieces_whole_alt",
+   "type": "alternative_reading",
+   "from": "p_yehuda_pieces_tosafot",
+   "to": "p_yehuda_pieces_rashi",
+   "refs": [
+    "Tosafot on Yevamot 81b:4:1"
+   ],
+   "quote_he": "פי' בקונטרס משום דקסבר מין במינו לא בטיל ואין נראה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_pieces_opposes_whole_rashi",
+   "type": "opposes",
+   "from": "p_yehuda_pieces_rashi",
+   "to": "p_baraita_pieces",
+   "refs": [
+    "Yevamot 81b:4"
+   ],
+   "quote_he": "רבי יהודה אומר: לא תעלה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_pieces_baraita_alt",
+   "type": "alternative_reading",
+   "from": "p_baraita_pieces_rl",
+   "to": "p_baraita_pieces",
+   "refs": [
+    "Yevamot 81b:6"
+   ],
+   "quote_he": "אמר רבי חייא בריה דרב הונא: בנימוחה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yochanan_pieces_baraita",
+   "type": "follows_from",
+   "from": "p_yochanan_pieces",
+   "to": "p_baraita_pieces",
+   "basis": "derivation",
+   "refs": [
+    "Yevamot 81a:10",
+    "Yevamot 81b:4"
+   ],
+   "quote_he": "מאי חתיכה — דתניא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_pieces_like_baraita_pieces",
+   "type": "rules_like",
+   "from": "p_rambam_pieces",
+   "to": "p_baraita_pieces",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sacrifices Rendered Unfit 6:23:1"
+   ],
+   "quote_he": "ברייתא בפרק הערל",
+   "evidence": "commentator"
+  }
+ ]
+}

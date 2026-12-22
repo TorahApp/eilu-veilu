@@ -152,14 +152,28 @@ def clash_pairs(atoms, others=None):
     return [(a, b) for a, b in pairs if a is not b and stances_clash(a["stance"], b["stance"])]
 
 
+def disjoint(pairs):
+    """How many of the pairs, picked greedily, share no case: each needs a value of its own."""
+    used, count = set(), 0
+    for a, b in pairs:
+        if used.isdisjoint((a["case"], b["case"])):
+            used |= {a["case"], b["case"]}
+            count += 1
+    return count
+
+
 def search(pairs, S, sp, label, budget=NODE_BUDGET):
     """The fill with the fewest assigned values under which S separates every pair, or None if no fill does (always
     None when some unknown has no allowed value)."""
     if sp["empty"]:
         return None
-    best, nodes = [None], [0]
+    best, nodes, seen = [None], [0], set()
 
     def visit(fill):
+        key = frozenset(fill.items())
+        if key in seen:  # reached by another order of the same choices; its subtree is already searched
+            return
+        seen.add(key)
         nodes[0] += 1
         if nodes[0] > budget:
             raise SystemExit(f"{label}: the fill search for {sorted(S)} exceeded {budget} nodes")
@@ -167,7 +181,7 @@ def search(pairs, S, sp, label, budget=NODE_BUDGET):
         if any(s == NO for _, s in seps):
             return
         undecided = [p for p, s in seps if s == MAYBE]
-        if best[0] is not None and len(fill) + bool(undecided) >= len(best[0]):
+        if best[0] is not None and len(fill) + disjoint(undecided) >= len(best[0]):
             return
         if not undecided:
             best[0] = dict(fill)

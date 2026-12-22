@@ -1,0 +1,107 @@
+{
+ "case": {
+  "id": "kometz_oil",
+  "title": "Oil of two flour offerings",
+  "summary": "A Mishna: if the handful of one flour offering was mixed with a priest's flour offering, the anointed priest's, or the libations' flour offering, it is valid. R. Yehuda disqualifies it with the last two, because one is mixed thick with oil and the other thin, and they absorb from each other. The Gemara asks what the absorbing matters, since oil in oil is one kind. Rava answers that where the same kind and another kind are both present, R. Yehuda sets the same kind aside and lets the other kind nullify. The Rambam rules that all are valid (Sacrifices Rendered Unfit 11:28).",
+  "refs": [
+   "Menachot 22a:6",
+   "Menachot 22a:7",
+   "Menachot 22b:8",
+   "Menachot 23a:1",
+   "Menachot 23a:5",
+   "Menachot 23a:6",
+   "Mishneh Torah, Sacrifices Rendered Unfit 11:28"
+  ],
+  "features": {
+   "kind": "with_other",
+   "item": "altar"
+  },
+  "features_note": "Rava names the kind: 'כל שהוא מין במינו ודבר אחר' (Menachot 23a:1). Handfuls are offered on the altar, and Rashi explains the Rabbanan by that: 'דאין עולין מבטלין זה את זה' (Rashi on Menachot 23a:6:2)."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_kometz",
+   "authority": "rabbanan_menachot_22a",
+   "case": "kometz_oil",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "altar"
+     ]
+    },
+    "text": "where both are offered on the altar (עולין)"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Menachot 22a:6",
+    "Menachot 23a:6",
+    "Rashi on Menachot 23a:6:2"
+   ],
+   "quote_he": "דאין עולין מבטלין זה את זה",
+   "note": "The Mishna says only 'valid'. Rashi gives this reason for the Rabbanan in the baraita of a dry flour offering mixed into an oily one, a case the Gemara reads as the same dispute."
+  },
+  {
+   "id": "p_yehuda_kometz",
+   "authority": "r_yehuda",
+   "case": "kometz_oil",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "with_other"
+     ]
+    },
+    "text": "the same kind together with another kind"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Menachot 23a:1",
+    "Menachot 22a:7"
+   ],
+   "quote_he": "סלק את מינו כמי שאינו, ושאינו מינו רבה עליו ומבטלו",
+   "note": "So the offering is disqualified: the oil that passed from one to the other is nullified in the flour."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_kometz_opposes",
+   "type": "opposes",
+   "from": "p_yehuda_kometz",
+   "to": "p_rabbanan_kometz",
+   "refs": [
+    "Menachot 22a:6",
+    "Menachot 22a:7"
+   ],
+   "quote_he": "רבי יהודה אומר: במנחת כהן משיח, במנחת נסכים – פסולה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_kometz_vs_bull",
+   "type": "contradicts",
+   "from": "p_yehuda_kometz",
+   "to": "p_yehuda_bull_goat",
+   "refs": [
+    "Menachot 22b:8"
+   ],
+   "quote_he": "וכי בולעות זו מזו מה הוי? מין במינו הוא!",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Menachot 23a:1"
+    ],
+    "quote_he": "כל שהוא מין במינו ודבר אחר – סלק את מינו כמי שאינו",
+    "evidence": "amora_attributes",
+    "according_to": "rava",
+    "note": "A third thing is present, the flour. R. Yehuda ignores the same kind and the flour nullifies the oil."
+   }
+  }
+ ]
+}

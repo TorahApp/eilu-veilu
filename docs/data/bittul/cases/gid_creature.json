@@ -1,0 +1,115 @@
+{
+ "case": {
+  "id": "gid_creature",
+  "title": "Unrecognised sciatic nerve",
+  "summary": "A Mishna: a sciatic nerve cooked with other sinews and no longer recognised makes them all forbidden. The Gemara asks why it is not nullified in the majority and answers that a creature (בריה) is different. The Rambam and the Shulchan Arukh rule that a creature is not nullified; the Shulchan Arukh limits this to something that was alive, forbidden from its creation, whole, and named only when whole.",
+  "refs": [
+   "Chullin 96b:7",
+   "Chullin 99b:12",
+   "Chullin 100a:1",
+   "Chullin 100a:4",
+   "Mishneh Torah, Forbidden Foods 16:6",
+   "Shulchan Arukh, Yoreh De'ah 100:1"
+  ],
+  "features": {
+   "item": "creature"
+  },
+  "features_note": "'בריה שאני' (Chullin 100a:1)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_gid",
+   "authority": "mishna_chullin_96b",
+   "case": "gid_creature",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "creature"
+     ]
+    },
+    "text": "a creature (בריה)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 96b:7",
+    "Chullin 99b:12",
+    "Chullin 100a:1"
+   ],
+   "quote_he": "בריה שאני"
+  },
+  {
+   "id": "p_rambam_gid",
+   "authority": "rambam",
+   "case": "gid_creature",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "creature"
+     ]
+    },
+    "text": "a creature (בריה)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:6"
+   ],
+   "quote_he": "הכל אסור מפני שהוא בריה בפני עצמו הרי הוא חשוב ואוסר בכל שהוא"
+  },
+  {
+   "id": "p_sa_gid",
+   "authority": "shulchan_arukh",
+   "case": "gid_creature",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "item": [
+      "creature"
+     ]
+    },
+    "text": "a creature (בריה)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 100:1"
+   ],
+   "quote_he": "וגיד הנשה ואבר מן החי וביצה שיש בה אפרוח וכיוצא בהם אפי' באלף לא בטלה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_gid_like_mishna_gid",
+   "type": "rules_like",
+   "from": "p_rambam_gid",
+   "to": "p_mishna_gid",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:6:1"
+   ],
+   "quote_he": "ומשני אגיד בריה שאני",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_gid_like_mishna_gid",
+   "type": "rules_like",
+   "from": "p_sa_gid",
+   "to": "p_mishna_gid",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Yoreh De'ah 100:1"
+   ],
+   "quote_he": "מסקנת הגמ' אמשנה דגיד הנשה",
+   "evidence": "commentator"
+  }
+ ]
+}
