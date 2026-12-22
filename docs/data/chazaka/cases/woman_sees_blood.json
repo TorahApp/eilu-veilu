@@ -1,0 +1,284 @@
+{
+ "case": {
+  "id": "woman_sees_blood",
+  "title": "Woman finds blood",
+  "summary": "A woman who was handling pure food finds blood. Shammai: her impurity starts now. Hillel: it reaches back to her last check, even many days. The Sages take the shorter of twenty-four hours and the time since the last check. The status asked about is the woman's, as pure.",
+  "refs": [
+   "Niddah 2a:1",
+   "Niddah 2a:2",
+   "Niddah 2a:6",
+   "Niddah 2b:1",
+   "Niddah 2b:4",
+   "Niddah 3a:14",
+   "Niddah 3b:6",
+   "Niddah 3b:8"
+  ],
+  "features": {
+   "question": "tumah",
+   "doubt": "found",
+   "flaw": "one",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Impurity of food she handled. The blood is found ('הרי דם לפניך', Niddah 2b:6), and here there is one flaw: 'הכא איכא חדא לריעותא' (2b:8). No money is at stake. The status is an established one: 'ואשה בחזקת טהורה עומדת' (Niddah 2a:6)."
+ },
+ "positions": [
+  {
+   "id": "p_shammai_woman",
+   "authority": "shammai",
+   "case": "woman_sees_blood",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "one"
+     ]
+    },
+    "text": "where only one flaw counts against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 2a:1",
+    "Niddah 2a:6",
+    "Niddah 2b:8"
+   ],
+   "quote_he": "העמד אשה על חזקתה, ואשה בחזקת טהורה עומדת",
+   "note": "His own ruling: 'כל הנשים דיין שעתן' (2a:1). The Gemara offers three other reasons (3a:14, 3a:19, 3b:6)."
+  },
+  {
+   "id": "p_shammai_woman_feels",
+   "authority": "shammai",
+   "case": "woman_sees_blood",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 3a:14"
+   ],
+   "quote_he": "הואיל ואשה מרגשת בעצמה",
+   "note": "The second answer: she would have felt it."
+  },
+  {
+   "id": "p_shammai_woman_out",
+   "authority": "shammai",
+   "case": "woman_sees_blood",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 3a:19",
+    "Niddah 3b:4"
+   ],
+   "quote_he": "דאם איתא דהוה דם מעיקרא — הוה אתי",
+   "note": "The third answer: blood that had been there earlier would have come out. A baraita teaches the same (3b:4); by the other version it was Hillel who mistook this for Shammai's reason (3b:7)."
+  },
+  {
+   "id": "p_shammai_woman_rava",
+   "authority": "shammai",
+   "case": "woman_sees_blood",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Niddah 3b:6"
+   ],
+   "quote_he": "טעמא דשמאי משום בטול פריה ורביה",
+   "note": "A baraita supports Rava: Shammai tells Hillel that his rule would keep the daughters of Israel from having children (3b:6)."
+  },
+  {
+   "id": "p_hillel_woman",
+   "authority": "hillel",
+   "case": "woman_sees_blood",
+   "stance": "safek",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "one"
+     ]
+    },
+    "text": "where only one flaw counts against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 2a:6",
+    "Niddah 2b:1",
+    "Niddah 2b:4",
+    "Niddah 2b:8"
+   ],
+   "quote_he": "כיון דמגופה קחזיא — לא אמרינן אוקמה אחזקתה",
+   "note": "Prior status holds only 'היכא דלית ליה ריעותא מגופיה' (2a:6). The food is suspended, not surely impure (2b:4); Rashi (2b:4:1) applies this to Hillel's reckoning from check to check."
+  },
+  {
+   "id": "p_chachamim_woman",
+   "authority": "chachamim_niddah_2a",
+   "case": "woman_sees_blood",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 2a:2",
+    "Niddah 2b:4"
+   ],
+   "quote_he": "מעת לעת שבנדה תולין — לא אוכלין ולא שורפין"
+  },
+  {
+   "id": "p_rambam_woman",
+   "authority": "rambam",
+   "case": "woman_sees_blood",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Those Who Defile Bed or Seat 3:4",
+    "Mishneh Torah, Those Who Defile Bed or Seat 3:9"
+   ],
+   "quote_he": "וטמאתן מספק לפיכך אין שורפין עליהן תרומה וקדשים אלא תולין",
+   "note": "The retroactive impurity is 'מדברי סופרים' (3:9). A woman with a fixed time is only impure from when she sees (the Mishna, Niddah 2a:3)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shammai_hillel_woman",
+   "type": "opposes",
+   "from": "p_shammai_woman",
+   "to": "p_hillel_woman",
+   "refs": [
+    "Niddah 2a:1"
+   ],
+   "quote_he": "הלל אומר: מפקידה לפקידה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_chachamim_shammai_woman",
+   "type": "opposes",
+   "from": "p_chachamim_woman",
+   "to": "p_shammai_woman",
+   "refs": [
+    "Niddah 2a:2"
+   ],
+   "quote_he": "לא כדברי זה, ולא כדברי זה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shammai_feels_alt",
+   "type": "alternative_reading",
+   "from": "p_shammai_woman_feels",
+   "to": "p_shammai_woman",
+   "refs": [
+    "Niddah 3a:14"
+   ],
+   "quote_he": "ואי בעית אימא, היינו טעמא דשמאי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shammai_out_alt",
+   "type": "alternative_reading",
+   "from": "p_shammai_woman_out",
+   "to": "p_shammai_woman",
+   "refs": [
+    "Niddah 3a:19"
+   ],
+   "quote_he": "אי בעית אימא, היינו טעמיה דשמאי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shammai_rava_alt",
+   "type": "alternative_reading",
+   "from": "p_shammai_woman_rava",
+   "to": "p_shammai_woman",
+   "refs": [
+    "Niddah 3b:6"
+   ],
+   "quote_he": "רבא אמר: טעמא דשמאי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_woman_sages",
+   "type": "rules_like",
+   "from": "p_rambam_woman",
+   "to": "p_chachamim_woman",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Those Who Defile Bed or Seat 3:4"
+   ],
+   "quote_he": "מטמאות למפרע מעת לעת או מפקידה לפקידה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_shammai_woman_mikveh",
+   "type": "contradicts",
+   "from": "p_shammai_woman",
+   "to": "p_shammai_mikveh",
+   "refs": [
+    "Niddah 2b:2",
+    "Niddah 2b:3"
+   ],
+   "quote_he": "לשמאי קשיא למפרע",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Niddah 2b:8"
+    ],
+    "quote_he": "התם איכא תרתי לריעותא, הכא איכא חדא לריעותא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The mikveh has two flaws against it, the woman one. An earlier answer, that a mikveh drains gradually, is set aside (2b:7)."
+   }
+  },
+  {
+   "id": "l_hillel_woman_mikveh",
+   "type": "contradicts",
+   "from": "p_hillel_woman",
+   "to": "p_hillel_mikveh",
+   "refs": [
+    "Niddah 2b:4"
+   ],
+   "quote_he": "להלל קשיא ודאי",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Niddah 2b:8"
+    ],
+    "quote_he": "התם איכא תרתי לריעותא, הכא איכא חדא לריעותא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Two flaws make the mikveh's case certain; one flaw leaves the woman's in doubt."
+   }
+  },
+  {
+   "id": "l_shammai_woman_barrel",
+   "type": "contradicts",
+   "from": "p_shammai_woman",
+   "to": "p_shammai_barrel",
+   "refs": [
+    "Niddah 2b:9",
+    "Niddah 2b:10"
+   ],
+   "quote_he": "קשיא לשמאי",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Niddah 2b:14"
+    ],
+    "quote_he": "התם איכא תרתי לריעותא, הכא איכא חדא לריעותא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The barrel has two flaws: the wine is now vinegar, and the produce is presumed untithed."
+   }
+  }
+ ]
+}

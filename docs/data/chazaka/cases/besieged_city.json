@@ -1,0 +1,100 @@
+{
+ "case": {
+  "id": "besieged_city",
+  "title": "City under siege",
+  "summary": "R. Elazar b. Parta told the Sages three things, and they upheld them: people in a besieged city, on a storm-tossed ship, or going out to be judged are presumed alive; but in a captured city, on a lost ship, or going out to be executed they are given the stringencies of the living and of the dead. The status asked about is theirs, as alive.",
+  "refs": [
+   "Gittin 28b:7",
+   "Gittin 28b:8",
+   "Gittin 28b:9",
+   "Gittin 28b:16"
+  ],
+  "features": {
+   "question": "teruma",
+   "doubt": "feared",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "The Mishna's own example is eating teruma: 'בת ישראל לכהן, ובת כהן לישראל, לא תאכל בתרומה' (Gittin 28b:8). Their death is feared, not known. No money is at stake. The status is an established one: 'בחזקת קיימין' (Gittin 28b:7)."
+ },
+ "positions": [
+  {
+   "id": "p_parta_siege",
+   "authority": "r_elazar_b_parta",
+   "case": "besieged_city",
+   "stance": "split",
+   "conditions": "presumed alive while the danger is open (a siege, a storm, a trial); once the city is captured, the ship lost or the sentence passed, the stringencies of both living and dead apply",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 28b:7",
+    "Gittin 28b:8"
+   ],
+   "quote_he": "שהן בחזקת קיימין",
+   "note": "Two versions of Rav Yosef limit the last case to a Jewish court or to a gentile one (28b:9, 28b:16)."
+  },
+  {
+   "id": "p_rambam_siege",
+   "authority": "rambam",
+   "case": "besieged_city",
+   "stance": "split",
+   "conditions": "presumed alive while the danger is open; once the city is captured or the ship lost, or he goes out to be executed by a gentile court, the stringencies of both living and dead apply",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 9:2",
+    "Mishneh Torah, Divorce 6:28",
+    "Mishneh Torah, Divorce 6:29"
+   ],
+   "quote_he": "הרי אלו בחזקת קימין",
+   "note": "One left at a Jewish court's place of stoning is presumed dead (Heave Offerings 9:2). For a get the same two groups are 'בחזקת חיים' and a doubtful divorce (Divorce 6:28-29)."
+  },
+  {
+   "id": "p_sa_siege",
+   "authority": "shulchan_arukh",
+   "case": "besieged_city",
+   "stance": "split",
+   "conditions": "presumed alive while the danger is open; once the city is captured or the ship lost, or he goes out to be executed, the stringencies of both living and dead apply",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 141:69",
+    "Shulchan Arukh, Even HaEzer 17:36"
+   ],
+   "quote_he": "הרי הן בחזקת חיים",
+   "note": "He rules on a get (141:69) and on testimony that frees a wife (17:36), not on teruma. In 141:69 he limits the besieged city to an army of the same kingdom."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_siege_parta",
+   "type": "rules_like",
+   "from": "p_rambam_siege",
+   "to": "p_parta_siege",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 9:2"
+   ],
+   "quote_he": "עיר שהקיפוה כרקום וספינה המטרפת בים והיוצא לדון הרי אלו בחזקת קימין",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_siege_parta",
+   "type": "rules_like",
+   "from": "p_sa_siege",
+   "to": "p_parta_siege",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 17:36"
+   ],
+   "quote_he": "עיר שהקיפוה כרכום וספינה המטורפת בים והיוצא לידון הרי הן בחזקת חיים",
+   "evidence": "explicit"
+  }
+ ]
+}

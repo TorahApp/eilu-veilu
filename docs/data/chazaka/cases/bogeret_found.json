@@ -1,0 +1,257 @@
+{
+ "case": {
+  "id": "bogeret_found",
+  "title": "Found to be grown",
+  "summary": "On the day a girl completes six months as a na'ara, her father betrothed her to one man on the road and she betrothed herself to another in town, and she is now found to be a bogeret, no longer in her father's power. Rav: she is a bogeret before us, so she was one in the morning too. Shmuel: we take both betrothals into account. The status asked about is hers as a na'ara.",
+  "refs": [
+   "Kiddushin 79a:5",
+   "Kiddushin 79a:6",
+   "Kiddushin 79a:7",
+   "Kiddushin 79a:10",
+   "Kiddushin 79a:11",
+   "Kiddushin 79b:3",
+   "Kiddushin 79b:4",
+   "Kiddushin 79b:5",
+   "Kiddushin 79b:6",
+   "Kiddushin 79b:9"
+  ],
+  "features": {
+   "question": "ishut",
+   "doubt": "found",
+   "flaw": "one",
+   "change": "due_today",
+   "money": "none"
+  },
+  "features_note": "Whose betrothal holds. She is a bogeret 'לפנינו' (Kiddushin 79a:5); 'הכא חדא לריעותא' (79a:11). She is due to change that day: Rashi (79a:11:2), 'שהיום היא עשויה להשתנות'. The dispute over the donor's money is set apart from hers (79b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_bogeret",
+   "authority": "rav",
+   "case": "bogeret_found",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "change": [
+      "due_today"
+     ]
+    },
+    "text": "on the day she is due to change"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 79a:5",
+    "Kiddushin 79a:7",
+    "Rashi on Kiddushin 79b:3:3"
+   ],
+   "quote_he": "מדהשתא בוגרת, בצפרא נמי בוגרת",
+   "note": "Speaking for Rav, the Gemara says her body cannot be left in its status here, 'מי נימא העמד גוף על חזקתו' (79b:3); Rashi (79b:3:3): she is due to change that day. Tosafot (Niddah 2b:6:1; Kiddushin 79b:3:1, from the Ri): the signs usually come in the morning."
+  },
+  {
+   "id": "p_shmuel_bogeret",
+   "authority": "shmuel",
+   "case": "bogeret_found",
+   "stance": "safek",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "one"
+     ]
+    },
+    "text": "where only one flaw counts against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 79a:5",
+    "Kiddushin 79a:7",
+    "Kiddushin 79a:11"
+   ],
+   "quote_he": "חיישינן לקידושי שניהם",
+   "note": "His reason: 'השתא הוא דאייתי סימנים' (79a:7). Tosafot (79a:5:1): had only her father betrothed her, Shmuel would agree that the betrothal fails, since she would keep her status as unmarried."
+  },
+  {
+   "id": "p_amemar_bogeret",
+   "authority": "amemar",
+   "case": "bogeret_found",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 79b:9"
+   ],
+   "quote_he": "הילכתא כוותיה דשמואל",
+   "note": "Reported by Mar Zutra to Rav Ashi."
+  },
+  {
+   "id": "p_ashi_bogeret",
+   "authority": "rav_ashi",
+   "case": "bogeret_found",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 79b:9"
+   ],
+   "quote_he": "הילכתא כוותיה דרב",
+   "note": "The Gemara closes with the same ruling."
+  },
+  {
+   "id": "p_sa_bogeret",
+   "authority": "shulchan_arukh",
+   "case": "bogeret_found",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "change": [
+      "due_today"
+     ]
+    },
+    "text": "on the day she is due to change"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 37:5",
+    "Beit Yosef, Even HaEzer 37:6:1"
+   ],
+   "quote_he": "ובדקוה ומצאוה בוגרת מחזיקים אותה בחזקת בוגרת וקידושי האב אינו כלום",
+   "note": "He adds two opinions: this holds even if she does not say the signs came in the morning, or only if she does say so. The condition is his own case: both betrothals were on the day her six months were completed ('ביום שנשלם בו ששה חדשים'). The Beit Yosef quotes Rashi's reason for Rav, whom he rules like: 'שכל היום היא בחזקת שתביא'. There is no Rambam row: the Maggid Mishneh (Marriage 3:14:1) says 'ורבינו לא הזכיר דין זה'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_shmuel_bogeret",
+   "type": "opposes",
+   "from": "p_rav_bogeret",
+   "to": "p_shmuel_bogeret",
+   "refs": [
+    "Kiddushin 79a:5"
+   ],
+   "quote_he": "ושמואל אמר: חיישינן לקידושי שניהם",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_amemar_ashi_bogeret",
+   "type": "opposes",
+   "from": "p_ashi_bogeret",
+   "to": "p_amemar_bogeret",
+   "refs": [
+    "Kiddushin 79b:9"
+   ],
+   "quote_he": "ורב אשי אמר: הילכתא כוותיה דרב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_ashi_rav_bogeret",
+   "type": "follows_from",
+   "from": "p_ashi_bogeret",
+   "to": "p_rav_bogeret",
+   "basis": "agreement",
+   "refs": [
+    "Kiddushin 79b:9"
+   ],
+   "quote_he": "הילכתא כוותיה דרב",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_amemar_shmuel_bogeret",
+   "type": "follows_from",
+   "from": "p_amemar_bogeret",
+   "to": "p_shmuel_bogeret",
+   "basis": "agreement",
+   "refs": [
+    "Kiddushin 79b:9"
+   ],
+   "quote_he": "הילכתא כוותיה דשמואל",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_bogeret_rav",
+   "type": "rules_like",
+   "from": "p_sa_bogeret",
+   "to": "p_rav_bogeret",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 37:5"
+   ],
+   "quote_he": "מחזיקים אותה בחזקת בוגרת וקידושי האב אינו כלום",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_shmuel_bogeret_mikveh",
+   "type": "contradicts",
+   "from": "p_shmuel_bogeret",
+   "to": "p_shmuel_mikveh",
+   "refs": [
+    "Kiddushin 79a:8"
+   ],
+   "quote_he": "ושמואל, מאי שנא ממקוה",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kiddushin 79a:11"
+    ],
+    "quote_he": "התם תרתי לריעותא, הכא חדא לריעותא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The mikveh has two flaws against it, the girl one."
+   }
+  },
+  {
+   "id": "l_shmuel_bogeret_barrel",
+   "type": "contradicts",
+   "from": "p_shmuel_bogeret",
+   "to": "p_shmuel_barrel",
+   "refs": [
+    "Kiddushin 79a:12",
+    "Kiddushin 79a:16"
+   ],
+   "quote_he": "ושמואל, מאי שנא מחבית",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kiddushin 79a:18"
+    ],
+    "quote_he": "התם תרתי לריעותא, הכא חדא לריעותא הוא דאיכא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The same answer: two flaws against one."
+   }
+  },
+  {
+   "id": "l_shmuel_bogeret_donkey",
+   "type": "contradicts",
+   "from": "p_shmuel_bogeret",
+   "to": "p_shmuel_donkey_yehuda",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Ketubot 76a:5:1"
+   ],
+   "quote_he": "ולא אמרינן כמו שהיא בוגרת עתה כן היתה קודם קדושין",
+   "evidence": "commentator",
+   "note": "Asked against explaining Shmuel's ruling on the donkey by reading its death back from when it was found.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Ketubot 76a:5:1"
+    ],
+    "quote_he": "שמחזיק עצמו מסופק בפרה ואין לו שום טענה ברורה והויא חזקתו כמאן דליתא",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "From the Riva: the donkey's owner is himself in doubt and makes no firm claim, so the cow goes by its first owner's status. The ruling does not rest on reading the present back."
+   }
+  }
+ ]
+}

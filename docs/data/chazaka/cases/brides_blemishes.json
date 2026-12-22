@@ -1,0 +1,172 @@
+{
+ "case": {
+  "id": "brides_blemishes",
+  "title": "Bride's blemishes",
+  "summary": "Blemishes are found on a betrothed woman. R. Meir's Mishna: while she is in her father's house, the father must prove they came after the betrothal; once she is in the husband's, he must prove they were there before. The first half sounds like R. Yehoshua and the second like Rabban Gamliel, and R. Elazar assigns them to two Tannaim. Rava and Rav Ashi read both halves as one view. The status asked about is her body's, as unblemished, at the time of betrothal.",
+  "refs": [
+   "Ketubot 75a:15",
+   "Ketubot 75b:2",
+   "Ketubot 75b:3",
+   "Ketubot 75b:4",
+   "Ketubot 75b:6",
+   "Ketubot 75b:7",
+   "Ketubot 75b:8",
+   "Ketubot 75b:9",
+   "Ketubot 76a:1",
+   "Ketubot 76a:2",
+   "Ketubot 76a:3",
+   "Ketubot 76a:4"
+  ],
+  "features": {
+   "question": "mamon",
+   "doubt": "found",
+   "money": "against"
+  },
+  "features_note": "The ketubah money; its status stands against the body's: 'והעמד ממון על חזקתו' (Ketubot 76a:1). The blemishes are found: 'כאן נמצאו' (75b:6). Where they are found is left blank, since the Mishna has both houses."
+ },
+ "positions": [
+  {
+   "id": "p_yehoshua_blemishes",
+   "authority": "r_yehoshua",
+   "case": "brides_blemishes",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "money": [
+      "against"
+     ]
+    },
+    "text": "where the money's status stands against the body's"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 75b:2",
+    "Rashi on Ketubot 75b:2:2"
+   ],
+   "quote_he": "מני? רבי יהושע היא, דאמר: לא מפיה אנו חיין",
+   "note": "The first half of the Mishna, before Rava. Rashi (75b:2:2): the money keeps its status and the body's status is not followed."
+  },
+  {
+   "id": "p_gamliel_blemishes",
+   "authority": "rabban_gamliel",
+   "case": "brides_blemishes",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 75b:3"
+   ],
+   "quote_he": "אתאן לרבן גמליאל דאמר נאמנת",
+   "note": "The second half of the Mishna. R. Elazar accepts the split: 'תברה, מי ששנה זו לא שנה זו'."
+  },
+  {
+   "id": "p_meir_blemishes_rava",
+   "authority": "r_meir",
+   "case": "brides_blemishes",
+   "stance": "split",
+   "conditions": "her body's status is followed when the blemishes are found in the husband's house, not when they are found in her father's",
+   "conditions_evidence": "commentator",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 75a:15",
+    "Ketubot 75b:6",
+    "Ketubot 75b:7",
+    "Ketubot 76a:1",
+    "Rashi on Ketubot 75b:6:1"
+   ],
+   "quote_he": "רישא, כאן נמצאו וכאן היו. סיפא נמי, כאן נמצאו וכאן היו",
+   "note": "Rashi (75b:6:1): the body's status is stronger, but blemishes found in the father's house weaken it. Answering Abaye, Rava adds that if the husband shows they came before the betrothal, her body's status can no longer be cited (76a:1)."
+  },
+  {
+   "id": "p_meir_blemishes_ashi",
+   "authority": "r_meir",
+   "case": "brides_blemishes",
+   "stance": "split",
+   "conditions": "her body's status is followed when the claim is hers, not when it is her father's",
+   "conditions_evidence": "commentator",
+   "according_to": "rav_ashi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 75a:15",
+    "Ketubot 76a:2"
+   ],
+   "quote_he": "רישא ״מנה לאבא בידך״, וסיפא ״מנה לי בידך״",
+   "note": "Rashi (76a:2:1): the ketubah of a betrothed girl belongs to her father, and the status of her body does not help him."
+  },
+  {
+   "id": "p_rambam_blemishes",
+   "authority": "rambam",
+   "case": "brides_blemishes",
+   "stance": "split",
+   "conditions": "the husband must bring proof if the blemishes are found in his house, the father if they are found in his",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Marriage 25:4"
+   ],
+   "quote_he": "אם נמצאו בה אחר שנכנסה לבית הבעל על הבעל להביא ראיה",
+   "note": "He gives the outcome without a reason; the Maggid Mishneh (25:4:2) says he follows Rava. He first sets apart blemishes that must have been there before, such as an extra finger."
+  },
+  {
+   "id": "p_sa_blemishes",
+   "authority": "shulchan_arukh",
+   "case": "brides_blemishes",
+   "stance": "split",
+   "conditions": "the husband must bring proof if the blemishes are found in his house, the father if they are found in his",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 117:8"
+   ],
+   "quote_he": "אם נמצאו בה אחר שכנסה לבית הבעל על הבעל להביא ראיה",
+   "note": "He gives the outcome without a reason. The Rema's gloss reports, from the Rashba, that the husband must bring proof where the father claims with certainty; this row is the Shulchan Arukh's own ruling."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_blemishes_two_tannaim",
+   "type": "opposes",
+   "from": "p_yehoshua_blemishes",
+   "to": "p_gamliel_blemishes",
+   "refs": [
+    "Ketubot 75b:3"
+   ],
+   "quote_he": "תברה, מי ששנה זו לא שנה זו",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_blemishes_ashi_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_blemishes_ashi",
+   "to": "p_meir_blemishes_rava",
+   "refs": [
+    "Ketubot 76a:2"
+   ],
+   "quote_he": "רב אשי אמר: רישא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_blemishes_rava",
+   "type": "rules_like",
+   "from": "p_rambam_blemishes",
+   "to": "p_meir_blemishes_rava",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Marriage 25:4:2"
+   ],
+   "quote_he": "ופסק רבינו כאוקימתא זו",
+   "evidence": "commentator"
+  }
+ ]
+}

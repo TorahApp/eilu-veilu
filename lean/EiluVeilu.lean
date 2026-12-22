@@ -10,3 +10,4 @@ import EiluVeilu.Yeush
 import EiluVeilu.Bittul
 import EiluVeilu.Shlichut
 import EiluVeilu.Grama
+import EiluVeilu.Chazaka

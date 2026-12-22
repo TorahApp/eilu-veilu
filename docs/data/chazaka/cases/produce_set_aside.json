@@ -1,0 +1,140 @@
+{
+ "case": {
+  "id": "produce_set_aside",
+  "title": "Produce set aside lost",
+  "summary": "Someone sets produce aside and relies on it to tithe other produce, and then finds it gone. R. Elazar, in the Mishna: he must fear for the time 'from hour to hour'. R. Yochanan takes this as the day before he checked; R. Elazar b. R. Yannai, as all the time after the first day. R. Elazar (the Amora) says that his colleagues disagree with him. The status asked about is the produce's, as still there.",
+  "refs": [
+   "Gittin 31a:2",
+   "Gittin 31a:4",
+   "Gittin 31b:1",
+   "Gittin 31b:2",
+   "Gittin 31b:3",
+   "Gittin 31b:4",
+   "Gittin 31b:5"
+  ],
+  "features": {
+   "question": "teruma",
+   "doubt": "found",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Whether tithes were validly separated. The loss is found: 'אם אבדו' (Gittin 31a:2), and the Gemara does not count flaws here. No money is at stake. The status is an established one: 'בחזקת שהן קיימין' (Gittin 31a:2)."
+ },
+ "positions": [
+  {
+   "id": "p_elazar_produce_yochanan",
+   "authority": "r_elazar_b_shamua",
+   "case": "produce_set_aside",
+   "stance": "yesh",
+   "conditions": "for the time more than a day before he checked; for that last day he must separate again out of doubt",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 31a:2",
+    "Gittin 31a:4",
+    "Rashi on Gittin 31a:4:1"
+   ],
+   "quote_he": "מעת לעת של בדיקה",
+   "note": "His own words: 'אם אבדו – הרי זה חושש מעת לעת'. Rashi (31a:4:1) gives the reason: beyond one day the Sages did not make him fear, 'אלא סמכי' אחזקה'. The page says only R. Elazar; Rashi (31b:3:1) names him as R. Elazar b. Shamua."
+  },
+  {
+   "id": "p_elazar_produce_yannai",
+   "authority": "r_elazar_b_shamua",
+   "case": "produce_set_aside",
+   "stance": "safek",
+   "conditions": "for all the time after the first day",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_elazar_b_r_yannai",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 31a:4",
+    "Gittin 31b:1",
+    "Gittin 31b:3"
+   ],
+   "quote_he": "מעת לעת של הנחה",
+   "note": "Reported by R. Elazar b. Antigonus. Rashi (31b:1:1): for one full day after he set it aside it is taken as surely there, and from then on it is in doubt. The Mishna's wording is raised against this and left as a difficulty ('קשיא', 31b:3)."
+  },
+  {
+   "id": "p_colleagues_produce",
+   "authority": "chachamim_mikveh",
+   "case": "produce_set_aside",
+   "stance": "safek",
+   "according_to": "r_elazar",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 31b:4",
+    "Gittin 31b:5",
+    "Rashi on Gittin 31b:4:1"
+   ],
+   "quote_he": "חלוקין עליו חביריו על רבי אלעזר",
+   "note": "No ruling of theirs on produce is quoted; he learns it from the Mishna on the mikveh found short, which undoes everything since it was last known to be full. The Gemara asks what he adds, and answers: one might have limited that Mishna to one day back as well. Rashi (31b:4:1): 'דלעולם חיישינן', and he must separate again for everything. The row is in doubt on the strength of that word; on the barrel of wine found to be vinegar the Gemara says of the same Sages that the produce is untithed (Kiddushin 79a:16), so that row is certain. No source compares the two, and in practice both must separate again."
+  },
+  {
+   "id": "p_rambam_produce",
+   "authority": "rambam",
+   "case": "produce_set_aside",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 5:26"
+   ],
+   "quote_he": "הרי הן בחזקת קימין. מצאן שאבדו הרי זה חושש לכל מה שתקן",
+   "note": "Until they are found lost, he relies on their being there; once they are, he separates a second teruma for all that he fixed by them."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_elazar_produce_alt",
+   "type": "alternative_reading",
+   "from": "p_elazar_produce_yannai",
+   "to": "p_elazar_produce_yochanan",
+   "refs": [
+    "Gittin 31a:4",
+    "Gittin 31b:1"
+   ],
+   "quote_he": "מעת לעת של הנחה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_colleagues_elazar_produce",
+   "type": "opposes",
+   "from": "p_colleagues_produce",
+   "to": "p_elazar_produce_yochanan",
+   "refs": [
+    "Gittin 31b:4"
+   ],
+   "quote_he": "חלוקין עליו חביריו על רבי אלעזר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_colleagues_produce_mikveh",
+   "type": "follows_from",
+   "from": "p_colleagues_produce",
+   "to": "p_chachamim_mikveh",
+   "refs": [
+    "Gittin 31b:4"
+   ],
+   "quote_he": "דתנן: מקוה שנמדד ונמצא חסר",
+   "evidence": "amora_attributes",
+   "note": "The Mishna on the mikveh is certain, by the Gemara in Niddah because of two flaws; here Rashi speaks only of fear."
+  },
+  {
+   "id": "l_rambam_produce_colleagues",
+   "type": "rules_like",
+   "from": "p_rambam_produce",
+   "to": "p_colleagues_produce",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 5:26:1"
+   ],
+   "quote_he": "הא אמרינן בגמרא דחלוקים עליו חביריו",
+   "evidence": "commentator"
+  }
+ ]
+}

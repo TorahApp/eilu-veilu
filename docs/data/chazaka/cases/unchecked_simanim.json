@@ -1,0 +1,145 @@
+{
+ "case": {
+  "id": "unchecked_simanim",
+  "title": "Slaughter not checked",
+  "summary": "Someone slaughtered and did not check that the windpipe and gullet were cut. R. Elazar b. R. Yannai calls the animal a trefa, forbidden to eat; a baraita calls it a nevela that also conveys impurity. The status asked about is the living animal's, as forbidden.",
+  "refs": [
+   "Chullin 9a:7",
+   "Chullin 9a:8",
+   "Chullin 9a:9"
+  ],
+  "features": {
+   "doubt": "act",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Whether the act of slaughter was valid: 'עד שיודע לך במה נשחטה' (Chullin 9a:8). The question is left blank because the dispute itself runs between eating and impurity (9a:7, 9a:9). The status is an established one: 'בחזקת איסור עומדת' (Chullin 9a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_elazar_yannai_simanim",
+   "authority": "r_elazar_b_r_yannai",
+   "case": "unchecked_simanim",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "question": [
+      "issur"
+     ]
+    },
+    "ein": {
+     "question": [
+      "tumah"
+     ]
+    },
+    "text": "the living animal's status keeps it forbidden to eat, but gives it no impurity"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 9a:7",
+    "Chullin 9a:9"
+   ],
+   "quote_he": "בחזקת איסור אמרינן, בחזקת טומאה לא אמרינן",
+   "note": "His ruling, reported by R. Eliezer b. Antigonus: 'טרפה, ואסורה באכילה'."
+  },
+  {
+   "id": "p_baraita_simanim",
+   "authority": "baraita_chullin_9a",
+   "case": "unchecked_simanim",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 9a:7",
+    "Chullin 9a:9"
+   ],
+   "quote_he": "בחזקת איסור קיימא, והשתא מתה היא",
+   "note": "Its own ruling: 'נבלה, ומטמאה במשא'. The animal stays forbidden, and since it is now dead it is a nevela."
+  },
+  {
+   "id": "p_huna_simanim",
+   "authority": "rav_huna",
+   "case": "unchecked_simanim",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 9a:8"
+   ],
+   "quote_he": "בהמה בחייה בחזקת איסור עומדת, עד שיודע לך במה נשחטה"
+  },
+  {
+   "id": "p_rambam_simanim",
+   "authority": "rambam",
+   "case": "unchecked_simanim",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ritual Slaughter 1:13",
+    "Mishneh Torah, Ritual Slaughter 1:12"
+   ],
+   "quote_he": "כל בהמה בחייה בחזקת אסור עומדת עד שיודע בודאי שנשחטה שחיטה כשרה",
+   "note": "He states the reason right after ruling that an unchecked animal whose head was cut off is a nevela (1:12)."
+  },
+  {
+   "id": "p_sa_simanim",
+   "authority": "shulchan_arukh",
+   "case": "unchecked_simanim",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 25:1"
+   ],
+   "quote_he": "ואם לא ראה שרובן שחוטין אסור",
+   "note": "He gives the ruling without the reason."
+  },
+  {
+   "id": "p_rema_simanim",
+   "authority": "rema",
+   "case": "unchecked_simanim",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 25:3"
+   ],
+   "quote_he": "קודם שידעינן שנשחטה כראוי בחזקת איסור עומדת",
+   "note": "The Rema's gloss, citing the Tur."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_baraita_elazar_simanim",
+   "type": "opposes",
+   "from": "p_baraita_simanim",
+   "to": "p_elazar_yannai_simanim",
+   "refs": [
+    "Chullin 9a:8"
+   ],
+   "quote_he": "במאי קמיפלגי? בדרב הונא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_simanim_baraita",
+   "type": "rules_like",
+   "from": "p_rambam_simanim",
+   "to": "p_baraita_simanim",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Ritual Slaughter 1:12:1"
+   ],
+   "quote_he": "ורבינו פסק דנבלה ולחומרא",
+   "evidence": "commentator"
+  }
+ ]
+}

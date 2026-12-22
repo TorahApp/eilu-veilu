@@ -1,0 +1,163 @@
+{
+ "case": {
+  "id": "doubtful_immersion",
+  "title": "Doubtful immersion",
+  "summary": "An impure person went down to immerse and is unsure whether they did, or whether the mikveh held forty se'ah, or which of two mikvaot they used. The Mishna (quoted in Eruvin 35b) leaves them impure after a severe impurity and calls them pure after a light, rabbinic one, where R. Yose disagrees. The status asked about is the person's, as impure. A related baraita (Chullin 10a:8-9) voids an immersion after which something that blocks the water is found on the body, for the same reason.",
+  "refs": [
+   "Eruvin 35b:2",
+   "Eruvin 35b:3",
+   "Eruvin 35b:4",
+   "Eruvin 35b:5",
+   "Eruvin 36a:5",
+   "Eruvin 36a:6",
+   "Chullin 10a:8",
+   "Chullin 10a:9"
+  ],
+  "features": {
+   "question": "tumah",
+   "doubt": "act",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Impurity; whether the immersion took effect: 'ספק טבל ספק לא טבל' (Eruvin 35b:2). No money is at stake. The status is an established one: 'העמד טמא על חזקתו' (Eruvin 36a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_immersion",
+   "authority": "r_meir",
+   "case": "doubtful_immersion",
+   "stance": "split",
+   "conditions": "after a severe impurity the person stays impure; after a light one they are pure",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Eruvin 35b:2",
+    "Eruvin 35b:3",
+    "Eruvin 35b:4"
+   ],
+   "quote_he": "ספיקו טמא",
+   "note": "The Gemara takes the anonymous Mishna as R. Meir's. It gives no reason for the severe case; that the person's own status decides is our reading, from Rava's reason for R. Yose (36a:5) and the Rambam."
+  },
+  {
+   "id": "p_yose_immersion",
+   "authority": "r_yose",
+   "case": "doubtful_immersion",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 35b:5",
+    "Eruvin 36a:5"
+   ],
+   "quote_he": "העמד טמא על חזקתו, ואימא לא טבל",
+   "note": "R. Yose's own ruling is 'מטמא' (35b:5), also after a light impurity. The Gemara (36a:6) adds that the mikveh had never been measured, so it has no status of its own to set against the person's. The Gemara's first answer is Rav Huna b. Chinena's, in its own row."
+  },
+  {
+   "id": "p_yose_immersion_huna",
+   "authority": "r_yose",
+   "case": "doubtful_immersion",
+   "stance": "not_this_principle",
+   "according_to": "rav_huna_b_chinena",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 36a:3"
+   ],
+   "quote_he": "שאני טומאה, הואיל ויש לה עיקר מן התורה",
+   "note": "He is strict because impurity has a root in the Torah. Rashi (36a:3:1): the Sages were strict even about a rabbinic impurity, so that no one would make light of a doubtful immersion after a Torah one."
+  },
+  {
+   "id": "p_rambam_immersion",
+   "authority": "rambam",
+   "case": "doubtful_immersion",
+   "stance": "split",
+   "conditions": "after a severe impurity the person stays impure; after a light, rabbinic one the doubt is pure",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Immersion Pools 10:6"
+   ],
+   "quote_he": "ספקו טמא לפי שהטמא בחזקתו עד שיודע שטבל כראוי"
+  },
+  {
+   "id": "p_sa_immersion",
+   "authority": "shulchan_arukh",
+   "case": "doubtful_immersion",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 201:71"
+   ],
+   "quote_he": "טמא לפי שהטמא בחזקתו עד שיודע שטבל כראוי",
+   "note": "He gives the ruling without the exception for a light impurity."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_immersion_huna_alt",
+   "type": "alternative_reading",
+   "from": "p_yose_immersion",
+   "to": "p_yose_immersion_huna",
+   "refs": [
+    "Eruvin 36a:5"
+   ],
+   "quote_he": "רבא אמר, התם היינו טעמא דרבי יוסי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yose_immersion_eruv",
+   "type": "contradicts",
+   "from": "p_yose_immersion",
+   "to": "p_yose_eruv",
+   "refs": [
+    "Eruvin 36a:2"
+   ],
+   "quote_he": "קשיא דרבי יוסי אדרבי יוסי",
+   "evidence": "stam_attributes",
+   "note": "Strict about a doubtful immersion, lenient about a doubtful eruv. Both rows are yes, each about its own status, so the question is about doubts and not about prior status alone.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Eruvin 36a:5",
+     "Eruvin 36a:3",
+     "Eruvin 36a:4"
+    ],
+    "quote_he": "העמד טמא על חזקתו, ואימא לא טבל",
+    "evidence": "amora_attributes",
+    "according_to": "rava",
+    "note": "Three answers. Rav Huna b. Chinena: impurity has a root in the Torah, while R. Yose holds that the Shabbat limits are rabbinic (36a:3). Or: the ruling on the eruv is his teacher's, 'הא דידיה, הא דרביה' (36a:4). Rava: the impure person is left in that status; Rashi (36a:5:1) adds that the eruv has a status on each side, and in rabbinic law we are lenient."
+   }
+  },
+  {
+   "id": "l_yose_meir_immersion",
+   "type": "opposes",
+   "from": "p_yose_immersion",
+   "to": "p_meir_immersion",
+   "refs": [
+    "Eruvin 35b:5"
+   ],
+   "quote_he": "רבי יוסי מטמא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_immersion_meir",
+   "type": "rules_like",
+   "from": "p_rambam_immersion",
+   "to": "p_meir_immersion",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Immersion Pools 10:6"
+   ],
+   "quote_he": "הואיל ועקר דברים אלו מדבריהן הרי ספקו טהור",
+   "evidence": "explicit",
+   "note": "Pure after a light impurity is the Mishna's side against R. Yose."
+  }
+ ]
+}

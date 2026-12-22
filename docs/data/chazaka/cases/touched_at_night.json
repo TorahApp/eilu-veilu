@@ -1,0 +1,92 @@
+{
+ "case": {
+  "id": "touched_at_night",
+  "title": "Touched him at night",
+  "summary": "Someone touched a person at night, not knowing whether they were alive or dead, and in the morning found them dead. R. Meir: pure. The Sages: impure, since all impurities are taken as they are found. The status asked about is that of the person touched, as alive.",
+  "refs": [
+   "Niddah 4a:7",
+   "Niddah 4a:8",
+   "Niddah 4a:9",
+   "Eruvin 35b:11",
+   "Eruvin 36a:1"
+  ],
+  "features": {
+   "question": "tumah",
+   "doubt": "found",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Impurity; the body is found dead in the morning: 'ולמחר השכים ומצאו מת' (Niddah 4a:7). Two statuses favour purity: 'התם תרי חזקי לקולא' (Eruvin 36a:1). No money is at stake. How many flaws there are is not said. The status is an established one: 'והעמד מת על חזקתו ראשונה' (Rashi on Eruvin 36a:1:2)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_touched",
+   "authority": "r_meir",
+   "case": "touched_at_night",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 35b:11",
+    "Eruvin 36a:1"
+   ],
+   "quote_he": "התם תרי חזקי לקולא",
+   "note": "His own ruling: 'מטהר'. Rashi (36a:1:2) names the two: the dead person was alive, and the one who touched was pure."
+  },
+  {
+   "id": "p_chachamim_touched",
+   "authority": "chachamim_niddah_4a",
+   "case": "touched_at_night",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Niddah 4a:8"
+   ],
+   "quote_he": "וחכמים מטמאין, שכל הטמאות כשעת מציאתן",
+   "note": "Tosafot (Eruvin 35b:11:1), from the Ri: this is said only for teruma and holy things."
+  },
+  {
+   "id": "p_rambam_touched",
+   "authority": "rambam",
+   "case": "touched_at_night",
+   "stance": "ein",
+   "conditions": "unless the person was seen alive that evening; then the one who touched is pure, as with any doubt in the public domain",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Other Sources of Defilement 18:14"
+   ],
+   "quote_he": "הרי זה טמא שכל הטמאות כשעת מציאתן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_chachamim_touched",
+   "type": "opposes",
+   "from": "p_meir_touched",
+   "to": "p_chachamim_touched",
+   "refs": [
+    "Eruvin 35b:11"
+   ],
+   "quote_he": "רבי מאיר מטהר וחכמים מטמאין",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_touched_sages",
+   "type": "rules_like",
+   "from": "p_rambam_touched",
+   "to": "p_chachamim_touched",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Other Sources of Defilement 18:14:1"
+   ],
+   "quote_he": "ג\"ז שם וכחכמים",
+   "evidence": "commentator"
+  }
+ ]
+}

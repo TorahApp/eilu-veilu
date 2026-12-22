@@ -1,0 +1,272 @@
+{
+ "case": {
+  "id": "sick_donor",
+  "title": "Was the donor ill",
+  "summary": "A deed of gift does not say whether the giver was healthy or on his sickbed. He says he was ill, and may retract; the recipients say he was healthy. R. Yaakov lets him take the property back without proof. R. Natan: if he is healthy now, he must prove that he was ill. The status asked about is his body's, as healthy, set against the money's status as his.",
+  "refs": [
+   "Kiddushin 79b:1",
+   "Kiddushin 79b:2",
+   "Kiddushin 79b:3",
+   "Kiddushin 79b:4",
+   "Bava Batra 153a:11",
+   "Bava Batra 153b:2",
+   "Bava Batra 153b:3",
+   "Bava Batra 154a:1",
+   "Bava Batra 154a:2",
+   "Bava Batra 154a:3",
+   "Bava Batra 154a:4",
+   "Bava Batra 154a:9",
+   "Bava Batra 154a:10"
+  ],
+  "features": {
+   "question": "mamon",
+   "money": "against"
+  },
+  "features_note": "Money, and the money's status stands against the body's: 'העמד ממון על חזקתו' (Kiddushin 79b:3). How the doubt arose is left blank: the giver's state then was never known."
+ },
+ "positions": [
+  {
+   "id": "p_yaakov_donor",
+   "authority": "r_yaakov",
+   "case": "sick_donor",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 79b:2",
+    "Kiddushin 79b:3"
+   ],
+   "quote_he": "התם דאיכא למימר העמד ממון על חזקתו",
+   "note": "His own ruling: 'הוא מוציא מידם בלא ראיה' (79b:2). The reason is given on Rav's behalf. The page says only R. Yaakov; taking him as R. Yaakov b. Karshi is the standard identification."
+  },
+  {
+   "id": "p_natan_donor",
+   "authority": "r_natan",
+   "case": "sick_donor",
+   "stance": "yesh",
+   "conditions": "when he is healthy now",
+   "conditions_evidence": "explicit",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 79b:2",
+    "Kiddushin 79b:4"
+   ],
+   "quote_he": "דכולי עלמא בחזקת בריאים קיימי",
+   "note": "His own words: 'אם בריא הוא – עליו להביא ראיה שהיה שכיב מרע' (79b:2); if he is ill now, the recipients must prove he was healthy. The reason is given on Shmuel's behalf. Tosafot (Bava Batra 153b:3:1) find that the sugya there does not accept this reason."
+  },
+  {
+   "id": "p_meir_donor",
+   "authority": "r_meir",
+   "case": "sick_donor",
+   "stance": "yesh",
+   "according_to": "rav_huna",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 153a:11",
+    "Bava Batra 154a:1",
+    "Bava Batra 154a:2",
+    "Bava Batra 154a:3"
+   ],
+   "quote_he": "רבי מאיר – כרבי נתן",
+   "note": "R. Meir's words in the Mishna: 'צריך להביא ראיה ששכיב מרע היה'. The Gemara spells out Rav Huna's view: the proof meant is witnesses. The dispute over what proof is meant goes on between R. Yochanan and Resh Lakish ('ובפלוגתא', 154a:10)."
+  },
+  {
+   "id": "p_chachamim_donor",
+   "authority": "chachamim_bb_153a",
+   "case": "sick_donor",
+   "stance": "ein",
+   "according_to": "rav_huna",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 153a:11",
+    "Bava Batra 154a:1",
+    "Bava Batra 154a:2",
+    "Bava Batra 154a:3"
+   ],
+   "quote_he": "ורבנן – כרבי יעקב",
+   "note": "Their words: 'המוציא מחברו – עליו הראיה'."
+  },
+  {
+   "id": "p_chachamim_donor_rabba",
+   "authority": "chachamim_bb_153a",
+   "case": "sick_donor",
+   "stance": "ein",
+   "according_to": "rabba",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 154a:8",
+    "Bava Batra 154a:9"
+   ],
+   "quote_he": "איכא למימר הכי ואיכא למימר הכי, אוקי ממונא בחזקת מריה",
+   "note": "Rabba too says the proof is witnesses. Abaye asks why, since the missing wording can point either way; the answer is that the money stays with its owner."
+  },
+  {
+   "id": "p_meir_donor_chisda",
+   "authority": "r_meir",
+   "case": "sick_donor",
+   "stance": "not_this_principle",
+   "according_to": "rav_chisda",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 154a:1",
+    "Bava Batra 154a:4"
+   ],
+   "quote_he": "מודה בשטר שכתבו – אינו צריך לקיימו",
+   "note": "Rav Chisda and Rabba bar Rav Huna: the dispute is whether a deed one admits writing needs its signatures confirmed."
+  },
+  {
+   "id": "p_chachamim_donor_chisda",
+   "authority": "chachamim_bb_153a",
+   "case": "sick_donor",
+   "stance": "not_this_principle",
+   "according_to": "rav_chisda",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 154a:1",
+    "Bava Batra 154a:4"
+   ],
+   "quote_he": "מודה בשטר שכתבו – צריך לקיימו"
+  },
+  {
+   "id": "p_rambam_donor",
+   "authority": "rambam",
+   "case": "sick_donor",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "money": [
+      "against"
+     ]
+    },
+    "text": "where the money's status stands against the body's"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ownerless Property and Gifts 9:22",
+    "Maggid Mishneh on Mishneh Torah, Ownerless Property and Gifts 9:22:1"
+   ],
+   "quote_he": "ותעמד הקרקע בחזקת הנותן",
+   "note": "The recipient must prove that the giver was healthy. Movables already in the recipient's hands stay there on his oath (9:23). He does not state the condition; it is the Maggid Mishneh's reason for him: 'דאוקי ממונא בחזקת מריה' (9:22:1)."
+  },
+  {
+   "id": "p_rema_donor",
+   "authority": "rema",
+   "case": "sick_donor",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 251:2",
+    "Beit Yosef, Choshen Mishpat 251:3:1"
+   ],
+   "quote_he": "והמקבל אומר שבריא היה ולא יוכל לחזור על המקבל להביא ראיה",
+   "note": "The Rema's gloss, from the Tur, gives the ruling without a reason. The Shulchan Arukh's own words in this se'if are about a giver who died, which has its own case. The Beit Yosef quotes the Rif's reason for it, 'אוקי ממונא בחזקת מריה'; the gloss does not say so."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yaakov_natan_donor",
+   "type": "opposes",
+   "from": "p_natan_donor",
+   "to": "p_yaakov_donor",
+   "refs": [
+    "Kiddushin 79b:2"
+   ],
+   "quote_he": "רבי נתן אומר: אם בריא הוא – עליו להביא ראיה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_chachamim_donor",
+   "type": "opposes",
+   "from": "p_meir_donor",
+   "to": "p_chachamim_donor",
+   "refs": [
+    "Bava Batra 153a:11"
+   ],
+   "quote_he": "וחכמים אומרים: המוציא מחברו – עליו הראיה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_natan_donor",
+   "type": "follows_from",
+   "from": "p_meir_donor",
+   "to": "p_natan_donor",
+   "basis": "agreement",
+   "refs": [
+    "Bava Batra 154a:3"
+   ],
+   "quote_he": "רבי מאיר – כרבי נתן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_chachamim_yaakov_donor",
+   "type": "follows_from",
+   "from": "p_chachamim_donor",
+   "to": "p_yaakov_donor",
+   "basis": "agreement",
+   "refs": [
+    "Bava Batra 154a:3"
+   ],
+   "quote_he": "ורבנן – כרבי יעקב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_donor_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_donor_chisda",
+   "to": "p_meir_donor",
+   "refs": [
+    "Bava Batra 154a:1"
+   ],
+   "quote_he": "ראיה בקיום השטר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_chachamim_donor_alt",
+   "type": "alternative_reading",
+   "from": "p_chachamim_donor_chisda",
+   "to": "p_chachamim_donor",
+   "refs": [
+    "Bava Batra 154a:1"
+   ],
+   "quote_he": "ראיה בקיום השטר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_chachamim_donor_rabba_alt",
+   "type": "alternative_reading",
+   "from": "p_chachamim_donor_rabba",
+   "to": "p_chachamim_donor",
+   "refs": [
+    "Bava Batra 154a:8"
+   ],
+   "quote_he": "וכן אמר רבה: ראיה בעדים",
+   "evidence": "amora_attributes",
+   "note": "The same proof as in Rav Huna's reading, with its reason stated."
+  },
+  {
+   "id": "l_rambam_donor_sages",
+   "type": "rules_like",
+   "from": "p_rambam_donor",
+   "to": "p_chachamim_donor",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Ownerless Property and Gifts 9:22:1"
+   ],
+   "quote_he": "ופסק כחכמים דאמרי המוציא מחבירו עליו להביא הראיה",
+   "evidence": "commentator"
+  }
+ ]
+}

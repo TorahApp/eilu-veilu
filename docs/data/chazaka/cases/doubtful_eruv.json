@@ -1,0 +1,295 @@
+{
+ "case": {
+  "id": "doubtful_eruv",
+  "title": "Eruv spoiled at dusk",
+  "summary": "Teruma set out as an eruv, which lets a person walk farther on Shabbat, is found to have become impure, and it is unknown whether that was before nightfall. R. Meir and R. Yehuda: the person is a 'donkey-driver and camel-driver', held back on both sides. R. Yose and R. Shimon: a doubtful eruv is valid. The status asked about is the eruv's, as pure and fit at nightfall.",
+  "refs": [
+   "Eruvin 35a:11",
+   "Eruvin 35a:12",
+   "Eruvin 35a:13",
+   "Eruvin 35b:2",
+   "Eruvin 35b:6",
+   "Eruvin 35b:10",
+   "Eruvin 35b:12",
+   "Eruvin 35b:13",
+   "Eruvin 36a:1",
+   "Eruvin 36a:7",
+   "Eruvin 36a:8",
+   "Eruvin 36a:9"
+  ],
+  "features": {
+   "question": "shabbat",
+   "doubt": "found",
+   "flaw": "one",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "The Shabbat limit. The teruma is found impure, 'ספק מבעוד יום נטמאת ספק משחשיכה נטמאת' (Eruvin 36a:7), so it was once pure; the baraita sets apart teruma that may never have been (36a:8). The flaw is Tosafot's word for this Mishna (Ketubot 26b:2:1): 'דאיכא ריעותא דהרי נטמאת לפניך'. One status in favour: 'והכא חדא חזקה לקולא' (36a:1). No money is at stake."
+ },
+ "positions": [
+  {
+   "id": "p_meir_eruv",
+   "authority": "r_meir",
+   "case": "doubtful_eruv",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Eruvin 35a:12"
+   ],
+   "quote_he": "הרי זה חמר גמל",
+   "note": "The Gemara explains his strictness: he holds that the Shabbat limits are Torah law (35b:6)."
+  },
+  {
+   "id": "p_meir_eruv_rabba",
+   "authority": "r_meir",
+   "case": "doubtful_eruv",
+   "stance": "safek",
+   "conditions": "two pairs of witnesses contradict each other",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rabba",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 35b:13"
+   ],
+   "quote_he": "הכא בשתי כיתי עדים עסקינן, אחת אומרת: מבעוד יום נטמאה, ואחת אומרת: משחשיכה",
+   "note": "Rabba and Rav Yosef together."
+  },
+  {
+   "id": "p_meir_eruv_rava",
+   "authority": "r_meir",
+   "case": "doubtful_eruv",
+   "stance": "safek",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 36a:1"
+   ],
+   "quote_he": "התם תרי חזקי לקולא, והכא חדא חזקה לקולא",
+   "note": "One status in favour is not enough for him. Rashi (36a:5:1) finds a status on each side: the person's, in the limit of their house, and the teruma's."
+  },
+  {
+   "id": "p_yehuda_eruv",
+   "authority": "r_yehuda",
+   "case": "doubtful_eruv",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Eruvin 35a:12"
+   ],
+   "quote_he": "רבי מאיר ורבי יהודה אומרים: הרי זה חמר גמל"
+  },
+  {
+   "id": "p_yose_eruv",
+   "authority": "r_yose",
+   "case": "doubtful_eruv",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "yes"
+     ]
+    },
+    "text": "the eruv was known to be fit; teruma that may never have been pure does not count (36a:8)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 35a:13",
+    "Eruvin 36a:7",
+    "Eruvin 36a:9"
+   ],
+   "quote_he": "העמד תרומה על חזקתה, ואימא טהורה היא",
+   "note": "His own ruling: 'ספק עירוב כשר' (35a:13). Rashi (36a:9:1): R. Yose validates it 'משום חזקה קמייתא'."
+  },
+  {
+   "id": "p_shimon_eruv",
+   "authority": "r_shimon",
+   "case": "doubtful_eruv",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Eruvin 35a:13"
+   ],
+   "quote_he": "רבי יוסי ורבי שמעון אומרים: ספק עירוב כשר",
+   "note": "The Gemara gives the reason of prior status only for R. Yose; extending it to R. Shimon is ours. Rashi (36a:5:1) also points to leniency in rabbinic law: 'ובדרבנן לקולא אזלינן'."
+  },
+  {
+   "id": "p_yose_eruv_huna",
+   "authority": "r_yose",
+   "case": "doubtful_eruv",
+   "stance": "not_this_principle",
+   "according_to": "rav_huna_b_chinena",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 36a:3"
+   ],
+   "quote_he": "קסבר רבי יוסי: תחומין דרבנן",
+   "note": "The other side of his answer on impurity: R. Yose is lenient with an eruv because the Shabbat limits are rabbinic."
+  },
+  {
+   "id": "p_rambam_eruv",
+   "authority": "rambam",
+   "case": "doubtful_eruv",
+   "stance": "not_this_principle",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Eruvin 6:13:1",
+    "Mishneh Torah, Eruvin 6:12",
+    "Mishneh Torah, Eruvin 6:13"
+   ],
+   "quote_he": "ספק העירוב אפילו לא הויא ליה חזקה ברורה כל שאין חזקה כנגדו כשר וכן בדין דהוה ספק דרבנן ולקולא",
+   "note": "The Rambam's own ruling: 'שספק הערוב כשר' (6:12), and even an eruv set down at twilight is valid (6:13), though it never had a status as fit. The Maggid Mishneh, against the Rashba, who requires a clear status of fitness: a rabbinic doubt is judged leniently, as long as no status stands against it. Teruma that may have been impure from the start fails for another reason: a meal fit to eat is needed while it is still day."
+  },
+  {
+   "id": "p_sa_eruv",
+   "authority": "shulchan_arukh",
+   "case": "doubtful_eruv",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "yes"
+     ]
+    },
+    "text": "the eruv was known to be fit, for example it was set down there and a doubt arose"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 394:1"
+   ],
+   "quote_he": "והוא שיהיה לו חזקת כשרו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_meir_eruv",
+   "type": "opposes",
+   "from": "p_yose_eruv",
+   "to": "p_meir_eruv",
+   "refs": [
+    "Eruvin 35a:13"
+   ],
+   "quote_he": "רבי יוסי ורבי שמעון אומרים: ספק עירוב כשר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_eruv_rabba_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_eruv_rabba",
+   "to": "p_meir_eruv",
+   "refs": [
+    "Eruvin 35b:13"
+   ],
+   "quote_he": "הכא בשתי כיתי עדים עסקינן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_meir_eruv_rava_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_eruv_rava",
+   "to": "p_meir_eruv_rabba",
+   "refs": [
+    "Eruvin 36a:1"
+   ],
+   "quote_he": "רבא אמר: התם תרי חזקי לקולא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_eruv_yose",
+   "type": "rules_like",
+   "from": "p_rambam_eruv",
+   "to": "p_yose_eruv",
+   "according_to": "maggid_mishneh",
+   "stance_note": "He rules like R. Yose and R. Shimon, but by the Maggid Mishneh (6:13:1) because a rabbinic doubt is judged leniently, not because of the eruv's prior status.",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Eruvin 6:12:1"
+   ],
+   "quote_he": "אם ספק ר' יוסי ור\"ש אומרים ספק עירוב כשר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_eruv_yose",
+   "type": "rules_like",
+   "from": "p_sa_eruv",
+   "to": "p_yose_eruv",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 394:1"
+   ],
+   "quote_he": "והוא שיהיה לו חזקת כשרו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_yose_eruv_huna_alt",
+   "type": "alternative_reading",
+   "from": "p_yose_eruv_huna",
+   "to": "p_yose_eruv",
+   "refs": [
+    "Eruvin 36a:3"
+   ],
+   "quote_he": "קסבר רבי יוסי: תחומין דרבנן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_meir_eruv_immersion",
+   "type": "contradicts",
+   "from": "p_meir_eruv",
+   "to": "p_meir_immersion",
+   "refs": [
+    "Eruvin 35b:2",
+    "Eruvin 35b:4"
+   ],
+   "quote_he": "וסבר רבי מאיר ספיקא לחומרא",
+   "evidence": "stam_attributes",
+   "note": "The Gemara asks from the Mishna that a doubtful immersion after a light impurity is pure.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Eruvin 35b:6"
+    ],
+    "quote_he": "קסבר רבי מאיר: תחומין דאורייתא נינהו",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "He holds that the Shabbat limits are Torah law, so the doubtful eruv is like a severe impurity and not a light one."
+   }
+  },
+  {
+   "id": "l_meir_eruv_touched",
+   "type": "contradicts",
+   "from": "p_meir_eruv",
+   "to": "p_meir_touched",
+   "refs": [
+    "Eruvin 35b:10",
+    "Eruvin 35b:11"
+   ],
+   "quote_he": "ורמי דאורייתא אדאורייתא לרבי מאיר",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Eruvin 36a:1"
+    ],
+    "quote_he": "התם תרי חזקי לקולא, והכא חדא חזקה לקולא",
+    "evidence": "amora_attributes",
+    "according_to": "rava",
+    "note": "R. Yirmeya and then Rabba with Rav Yosef first limit the eruv case (35b:12-13); Rava counts two statuses for the one touched at night against one for the eruv."
+   }
+  }
+ ]
+}

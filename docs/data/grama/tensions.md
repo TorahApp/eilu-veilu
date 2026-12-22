@@ -366,25 +366,27 @@ None.
 
 Rows are compared across principles only where an external proposition here records a stance on a mapped principle (directly, or inherited through `depends_on` and one hop of `rules_like` without `stance_note` or a derivation `follows_from`); the rest are pointers for a reader.
 
-- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh), `gorem_lemamon` (yesh), `ein_adam_motzi_devarav_levatala` (not_this_principle, yesh), `rov_vekavua` (ein, yesh), `yeush` (not_this_principle, yesh), `bittul` (ein), `shlichut` (yesh), `grama` (not_this_principle, yesh).
-- R. Yose has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (safek), `ein_adam_motzi_devarav_levatala` (not_this_principle, yesh), `rov_vekavua` (yesh), `shlichut` (ein, yesh), `grama` (yesh).
-- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (ein, not_this_principle), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (ein, yesh), `rov_vekavua` (ein, not_this_principle, split, yesh), `yeush` (ein, split, yesh), `bittul` (ein, split, yesh), `shlichut` (ein, not_this_principle, yesh), `grama` (ein, not_this_principle, split, yesh).
-- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle), `ein_adam_motzi_devarav_levatala` (not_this_principle), `davar_sheeino_mitkaven` (safek, yesh), `rov_vekavua` (ein, split, yesh), `yeush` (ein, split, yesh), `bittul` (ein, split, yesh), `shlichut` (ein, yesh), `grama` (ein, split, yesh).
-- Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, split, yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh), `rov_vekavua` (ein, not_this_principle, yesh), `yeush` (not_this_principle, yesh), `bittul` (ein, split), `shlichut` (yesh), `grama` (not_this_principle, yesh).
-- Rav Nachman has positions in `bereira` (ein, not_this_principle, yesh), `davar_shelo_ba` (ein, not_this_principle, split), `grama` (ein, not_this_principle, yesh).
+- R. Meir has positions in `bereira` (safek, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, yesh), `kinyan_peirot` (yesh), `gorem_lemamon` (yesh), `ein_adam_motzi_devarav_levatala` (not_this_principle, yesh), `rov_vekavua` (ein, yesh), `yeush` (not_this_principle, yesh), `bittul` (ein), `shlichut` (yesh), `grama` (not_this_principle, yesh), `chazaka` (not_this_principle, safek, split, yesh).
+- R. Yose has positions in `bereira` (ein, not_this_principle, yesh), `kinyan_peirot` (safek), `ein_adam_motzi_devarav_levatala` (not_this_principle, yesh), `rov_vekavua` (yesh), `shlichut` (ein, yesh), `grama` (yesh), `chazaka` (not_this_principle, yesh).
+- Rambam (Mishneh Torah) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, safek, split), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (ein, not_this_principle), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (ein, yesh), `rov_vekavua` (ein, not_this_principle, split, yesh), `yeush` (ein, split, yesh), `bittul` (ein, split, yesh), `shlichut` (ein, not_this_principle, yesh), `grama` (ein, not_this_principle, split, yesh), `chazaka` (ein, not_this_principle, safek, split, yesh).
+- Shulchan Arukh (R. Yosef Karo) has positions in `bereira` (ein, not_this_principle, safek, split, yesh), `davar_shelo_ba` (ein, not_this_principle, split, yesh), `kinyan_peirot` (ein, not_this_principle), `gorem_lemamon` (not_this_principle), `ein_adam_motzi_devarav_levatala` (not_this_principle), `davar_sheeino_mitkaven` (safek, yesh), `rov_vekavua` (ein, split, yesh), `yeush` (ein, split, yesh), `bittul` (ein, split, yesh), `shlichut` (ein, yesh), `grama` (ein, split, yesh), `chazaka` (ein, safek, split, yesh).
+- Rav has positions in `bereira` (yesh), `davar_shelo_ba` (yesh), `ein_adam_motzi_devarav_levatala` (ein, not_this_principle, split, yesh), `davar_sheeino_mitkaven` (ein, not_this_principle, yesh), `rov_vekavua` (ein, not_this_principle, yesh), `yeush` (not_this_principle, yesh), `bittul` (ein, split), `shlichut` (yesh), `grama` (not_this_principle, yesh), `chazaka` (ein).
+- Rav Nachman has positions in `bereira` (ein, not_this_principle, yesh), `davar_shelo_ba` (ein, not_this_principle, split), `grama` (ein, not_this_principle, yesh), `chazaka` (yesh).
 - R. Elazar has positions in `bereira` (split, yesh), `grama` (yesh).
 - Rabban Shimon ben Gamliel has positions in `bereira` (not_this_principle, yesh), `kinyan_peirot` (yesh), `grama` (not_this_principle, yesh).
-- Rava has positions in `bereira` (safek), `kinyan_peirot` (ein), `gorem_lemamon` (not_this_principle, yesh), `davar_sheeino_mitkaven` (ein), `yeush` (ein, not_this_principle, split, yesh), `bittul` (ein, yesh), `shlichut` (ein, yesh), `grama` (ein).
-- Rema (R. Moshe Isserles) has positions in `davar_shelo_ba` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (yesh), `rov_vekavua` (split), `yeush` (split), `bittul` (ein, yesh), `shlichut` (ein, safek, yesh), `grama` (ein, yesh).
+- Rava has positions in `bereira` (safek), `kinyan_peirot` (ein), `gorem_lemamon` (not_this_principle, yesh), `davar_sheeino_mitkaven` (ein), `yeush` (ein, not_this_principle, split, yesh), `bittul` (ein, yesh), `shlichut` (ein, yesh), `grama` (ein), `chazaka` (ein, not_this_principle, split).
+- Rema (R. Moshe Isserles) has positions in `davar_shelo_ba` (ein, not_this_principle, yesh), `davar_sheeino_mitkaven` (yesh), `rov_vekavua` (split), `yeush` (split), `bittul` (ein, yesh), `shlichut` (ein, safek, yesh), `grama` (ein, yesh), `chazaka` (ein, yesh).
 - R. Chiya has positions in `davar_shelo_ba` (yesh), `bittul` (yesh), `grama` (not_this_principle).
-- Rav Yosef has positions in `davar_shelo_ba` (yesh), `yeush` (ein, split), `grama` (yesh).
+- Rav Yosef has positions in `davar_shelo_ba` (yesh), `yeush` (ein, split), `grama` (yesh), `chazaka` (safek).
 - Reish Lakish has positions in `davar_shelo_ba` (not_this_principle), `kinyan_peirot` (ein), `rov_vekavua` (yesh), `yeush` (yesh), `bittul` (ein, split), `grama` (ein, yesh).
-- Rabba has positions in `gorem_lemamon` (ein), `davar_sheeino_mitkaven` (yesh), `yeush` (yesh), `grama` (ein, yesh).
+- Rabba has positions in `gorem_lemamon` (ein), `davar_sheeino_mitkaven` (yesh), `yeush` (yesh), `grama` (ein, yesh), `chazaka` (ein, safek).
 - Rabbeinu Tam has positions in `davar_sheeino_mitkaven` (yesh), `bittul` (yesh), `grama` (yesh).
-- Ri (R. Yitzchak of Dampierre) has positions in `davar_sheeino_mitkaven` (ein, not_this_principle), `grama` (ein, yesh).
-- Tosafot has positions in `davar_sheeino_mitkaven` (ein), `rov_vekavua` (not_this_principle), `grama` (ein).
-- Rav Ashi has positions in `rov_vekavua` (yesh), `yeush` (ein, split, yesh), `bittul` (ein), `shlichut` (yesh), `grama` (ein).
-- Rashi has positions in `bittul` (ein, yesh), `grama` (yesh).
-- R. Yehoshua has positions in `bittul` (ein, yesh), `grama` (ein, yesh).
+- Ri (R. Yitzchak of Dampierre) has positions in `davar_sheeino_mitkaven` (ein, not_this_principle), `grama` (ein, yesh), `chazaka` (safek).
+- Tosafot has positions in `davar_sheeino_mitkaven` (ein), `rov_vekavua` (not_this_principle), `grama` (ein), `chazaka` (ein, yesh).
+- Rav Ashi has positions in `rov_vekavua` (yesh), `yeush` (ein, split, yesh), `bittul` (ein), `shlichut` (yesh), `grama` (ein), `chazaka` (ein, yesh).
+- Rashi has positions in `bittul` (ein, yesh), `grama` (yesh), `chazaka` (ein).
+- R. Yehoshua has positions in `bittul` (ein, yesh), `grama` (ein, yesh), `chazaka` (ein, yesh).
 - Ravina has positions in `shlichut` (ein, yesh), `grama` (ein, yesh).
 - Shach (R. Shabtai HaKohen) has positions in `shlichut` (ein), `grama` (ein).
+- Rosh (R. Asher b. Yechiel) has positions in `grama` (ein, yesh), `chazaka` (ein).
+- Rif (R. Yitzchak Alfasi) has positions in `grama` (ein, yesh), `chazaka` (yesh).

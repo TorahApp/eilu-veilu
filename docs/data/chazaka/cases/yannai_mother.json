@@ -1,0 +1,92 @@
+{
+ "case": {
+  "id": "yannai_mother",
+  "title": "King Yannai's mother",
+  "summary": "It was said that King Yannai's mother had been held captive, which would bar her son from the priesthood; the matter was looked into and not found. What were the witnesses? If two said she was captured and two said she was not, why rely on the second pair rather than the first? Abaye concludes that it was one witness against two. Rava keeps two against two, where the second pair shows that the first was elsewhere. The status asked about is King Yannai's, as fit for the priesthood; Rashi separates it from his mother's, which would hold for her but not for him.",
+  "refs": [
+   "Kiddushin 66a:8",
+   "Kiddushin 66a:10",
+   "Kiddushin 66a:13",
+   "Kiddushin 66a:14",
+   "Kiddushin 66a:15"
+  ],
+  "features": {
+   "question": "yuchasin",
+   "doubt": "witnesses",
+   "money": "none"
+  },
+  "features_note": "Fitness of lineage, with two pairs of witnesses: 'דבי תרי אמרי: ״אישתבאי״ ובי תרי אמרי: ״לא אישתבאי״' (Kiddushin 66a:13). No money is at stake."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_yannai",
+   "authority": "abaye",
+   "case": "yannai_mother",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 66a:13",
+    "Kiddushin 66a:14"
+   ],
+   "quote_he": "מאי חזית דסמכת אהני, סמוך אהני",
+   "note": "Part of the argument for his proof ('ואמר אביי: מנא אמינא לה', 66a:8): with two against two there would be no ground to clear him."
+  },
+  {
+   "id": "p_rava_yannai",
+   "authority": "rava",
+   "case": "yannai_mother",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 66a:15"
+   ],
+   "quote_he": "לעולם תרי ותרי, וכדאמר רב אחא בר רב מניומי: בעדי הזמה",
+   "note": "Witnesses shown to have been elsewhere are disqualified, so no doubt is left."
+  },
+  {
+   "id": "p_rashi_yannai",
+   "authority": "rashi",
+   "case": "yannai_mother",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Kiddushin 66a:13:2"
+   ],
+   "quote_he": "אבל בנה זה הנדון אין לו חזקה דכשרות",
+   "note": "He asks why the mother is not left in her status. That would hold if she herself came to be permitted; the son has no status of fitness, since the testimony is about his birth."
+  },
+  {
+   "id": "p_ri_yannai",
+   "authority": "ri",
+   "case": "yannai_mother",
+   "stance": "safek",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 26b:2:1"
+   ],
+   "quote_he": "דתרי ותרי ספיקא דרבנן הוא ומדרבנן החמירו דלא מוקמינן לה אחזקה",
+   "note": "He rejects Rashi's reason, because a mother's status does help her child. By Torah law the status would hold; the Sages were strict and did not leave him in it. So the row is doubt and not no: 'ספיקא דרבנן', where the status is held back out of stringency and not denied. They were lenient with rabbinic teruma. The printed Tosafot on Kiddushin (66a:13:1) say the same of lineage."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ri_rashi_yannai",
+   "type": "opposes",
+   "from": "p_ri_yannai",
+   "to": "p_rashi_yannai",
+   "refs": [
+    "Tosafot on Ketubot 26b:2:1"
+   ],
+   "quote_he": "ואין נראה לר\"י דחזקת האם מהניא גם לינאי",
+   "evidence": "commentator"
+  }
+ ]
+}

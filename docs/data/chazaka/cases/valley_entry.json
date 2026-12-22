@@ -1,0 +1,87 @@
+{
+ "case": {
+  "id": "valley_entry",
+  "title": "Entered a valley, season unknown",
+  "summary": "Someone entered a valley where there may be impurity, and does not know whether it was in summer, when it counts as a public domain and a doubt is pure, or in the rainy season, when it is private and a doubt is impure. R. Elazar says that R. Yaakov and R. Natan, who dispute the sick donor, dispute this too. The status asked about is the person's, as pure.",
+  "refs": [
+   "Bava Batra 153b:4",
+   "Bava Batra 153b:5",
+   "Bava Batra 153b:6"
+  ],
+  "features": {
+   "question": "tumah",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Impurity; no money is at stake. How the doubt arose is left blank: it is over when the person entered, not when something changed. The case is as Rashbam explains R. Elazar's few words (on Bava Batra 153b:4). The Gemara says nothing against R. Elazar. Rava's limit on the valley (153b:6) is for Rashbam a separate statement; he reports R. Chananel, for whom Rava disagrees with R. Elazar. The Rambam rules on the valley (Other Sources of Defilement 20:6), and says nothing of an unknown time of entry. The status is an established one: 'העמד טהור על חזקתו' (Rashbam on Bava Batra 153b:4)."
+ },
+ "positions": [
+  {
+   "id": "p_yaakov_valley",
+   "authority": "r_yaakov",
+   "case": "valley_entry",
+   "stance": "yesh",
+   "according_to": "r_elazar",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 153b:4"
+   ],
+   "quote_he": "ולטומאה – כמחלוקת",
+   "note": "Rashbam (on this line): R. Yaakov goes by prior status, so the one who entered stays pure until witnesses say it was in the rainy season."
+  },
+  {
+   "id": "p_natan_valley",
+   "authority": "r_natan",
+   "case": "valley_entry",
+   "stance": "ein",
+   "according_to": "r_elazar",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 153b:4"
+   ],
+   "quote_he": "ולטומאה – כמחלוקת",
+   "note": "Rashbam (on this line): R. Natan goes by the present, so the ruling follows the season in which the question is asked: pure in summer, impure in the rainy season."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yaakov_natan_valley",
+   "type": "opposes",
+   "from": "p_yaakov_valley",
+   "to": "p_natan_valley",
+   "refs": [
+    "Bava Batra 153b:4"
+   ],
+   "quote_he": "ולטומאה – כמחלוקת",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yaakov_valley_donor",
+   "type": "follows_from",
+   "from": "p_yaakov_valley",
+   "to": "p_yaakov_donor",
+   "basis": "agreement",
+   "refs": [
+    "Bava Batra 153b:4"
+   ],
+   "quote_he": "ולטומאה – כמחלוקת",
+   "evidence": "amora_attributes",
+   "note": "The two rows ask about different statuses: there the donor's health, here the purity of the one who entered. By Rashbam R. Yaakov goes there by the status of the property, and here by that of the person."
+  },
+  {
+   "id": "l_natan_valley_donor",
+   "type": "follows_from",
+   "from": "p_natan_valley",
+   "to": "p_natan_donor",
+   "basis": "agreement",
+   "refs": [
+    "Bava Batra 153b:4"
+   ],
+   "quote_he": "ולטומאה – כמחלוקת",
+   "evidence": "amora_attributes",
+   "note": "By Rashbam R. Natan goes by the present in both. Kiddushin (79b:4), which the other row follows, gives him another reason, that everyone is presumed healthy; Tosafot (Bava Batra 153b:3:1) say this sugya does not accept it."
+  }
+ ]
+}

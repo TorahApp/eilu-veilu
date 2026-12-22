@@ -1,0 +1,151 @@
+{
+ "case": {
+  "id": "cowife_doubtful_divorce",
+  "title": "Co-wife after doubtful divorce",
+  "summary": "A man's wife is forbidden to his brother, so her co-wife is free of the brother too and may marry anyone. If the forbidden wife's betrothal or divorce was in doubt when the man died, the Mishna gives the co-wife chalitza but not levirate marriage. The Mishna's example of a doubt where the document was thrown is given for betrothal only. Rabba explains why. The status asked about is the co-wife's, as free to marry, when the doubt is whether a thrown get landed nearer to him or to her.",
+  "refs": [
+   "Yevamot 30b:7",
+   "Yevamot 30b:8",
+   "Yevamot 30b:9",
+   "Yevamot 30b:10",
+   "Yevamot 30b:11",
+   "Yevamot 30b:12",
+   "Yevamot 31a:2",
+   "Yevamot 31a:3",
+   "Yevamot 31a:4",
+   "Yevamot 31a:5",
+   "Yevamot 31b:2",
+   "Yevamot 31b:4"
+  ],
+  "features": {
+   "question": "ishut",
+   "doubt": "act",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Permission to marry. The doubt is whether the divorce took effect: 'ספק קרוב לו ספק קרוב לה' (Yevamot 30b:9). No money is at stake. The status is an established one: 'בחזקת היתר לשוק עומדת' (Yevamot 30b:10)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_cowife_rabba",
+   "authority": "mishna_yevamot_30b",
+   "case": "cowife_doubtful_divorce",
+   "stance": "yesh",
+   "according_to": "rabba",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 30b:9",
+    "Yevamot 30b:10"
+   ],
+   "quote_he": "אשה זו בחזקת היתר לשוק עומדת, ומספק אתה בא לאוסרה — אל תאסרנה מספק",
+   "note": "So the Mishna leaves this doubt out of its divorce list. Asked why betrothal is different, the Gemara answers that there it is a stringency (30b:12). Abaye also objects from a house that fell on a man and his wife, his brother's daughter (31a:3-4). The reading gives way to Abaye's and Rava's."
+  },
+  {
+   "id": "p_mishna_cowife_abaye",
+   "authority": "mishna_yevamot_30b",
+   "case": "cowife_doubtful_divorce",
+   "stance": "safek",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 30b:7",
+    "Yevamot 31b:2"
+   ],
+   "quote_he": "תנא בקידושין, והוא הדין לגירושין",
+   "note": "What is taught for betrothal holds for divorce: 'חולצות ולא מתייבמות' (30b:7)."
+  },
+  {
+   "id": "p_mishna_cowife_rava",
+   "authority": "mishna_yevamot_30b",
+   "case": "cowife_doubtful_divorce",
+   "stance": "safek",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 30b:7",
+    "Yevamot 31b:4"
+   ],
+   "quote_he": "כל שיש בקידושין יש בגירושין",
+   "note": "Every doubt in betrothal applies in divorce too, and the Mishna's 'this is' for divorce is not exact."
+  },
+  {
+   "id": "p_rambam_cowife",
+   "authority": "rambam",
+   "case": "cowife_doubtful_divorce",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Levirate Marriage and Release 6:22"
+   ],
+   "quote_he": "מקדשת לאחיו שמת בספק או מגרשת ממנו בספק",
+   "note": "His ruling: 'צרתה חולצת ולא מתיבמת'. The Maggid Mishneh (6:22:1) gives the Mishna as its source, and adds that even a certain divorce by a defective get counts."
+  },
+  {
+   "id": "p_sa_cowife",
+   "authority": "shulchan_arukh",
+   "case": "cowife_doubtful_divorce",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 173:6"
+   ],
+   "quote_he": "ספק קידושין או ספק גירושין ולו אשה אחרת אותה הצרה חולצת ולא מתייבמת",
+   "note": "The same ruling where it is unknown whether the forbidden wife died before the husband (173:8)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_cowife_abaye_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_cowife_abaye",
+   "to": "p_mishna_cowife_rabba",
+   "refs": [
+    "Yevamot 31b:2"
+   ],
+   "quote_he": "אלא אמר אביי: ״יגיד עליו ריעו״",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_cowife_rava_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_cowife_rava",
+   "to": "p_mishna_cowife_abaye",
+   "refs": [
+    "Yevamot 31b:4"
+   ],
+   "quote_he": "אלא אמר רבא: כל שיש בקידושין יש בגירושין",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_cowife_abaye",
+   "type": "rules_like",
+   "from": "p_rambam_cowife",
+   "to": "p_mishna_cowife_abaye",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Levirate Marriage and Release 6:22"
+   ],
+   "quote_he": "צרתה חולצת ולא מתיבמת",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_cowife_abaye",
+   "type": "rules_like",
+   "from": "p_sa_cowife",
+   "to": "p_mishna_cowife_abaye",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 173:6"
+   ],
+   "quote_he": "אותה הצרה חולצת ולא מתייבמת",
+   "evidence": "explicit"
+  }
+ ]
+}

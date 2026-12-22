@@ -210,6 +210,13 @@ class JointFit(unittest.TestCase):
         fill = sl.search(sl.clash_pairs(atoms), ["law_level"], SP, "t")
         self.assertEqual(fill, {("c2", "law_level"): "torah", ("c3", "law_level"): "torah"})
 
+    def test_many_blank_cases_take_few_nodes(self):
+        """Two blank cases part only when both get a value, so eight against eight need all sixteen."""
+        atoms = [atom(f"y{i}", "yesh") for i in range(8)] + [atom(f"e{i}", "ein") for i in range(8)]
+        pairs = sl.clash_pairs(atoms)
+        self.assertEqual(sl.least_fills(pairs, ["law_level"], SP, {}), 16)
+        self.assertEqual(len(sl.search(pairs, list(SCHEMA), SP, "t", budget=200)), 16)
+
     def test_search_does_not_ask_again_about_a_settled_pair(self):
         atoms = [atom("c1", "yesh"), atom("c2", "ein"), atom("c3", "yesh"), atom("c4", "ein")]
         settled, real = [], sl.sep

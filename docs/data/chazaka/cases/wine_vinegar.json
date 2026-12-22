@@ -1,0 +1,201 @@
+{
+ "case": {
+  "id": "wine_vinegar",
+  "title": "Wine turned to vinegar",
+  "summary": "Someone checks a barrel of wine and sets it aside, meaning to count from it the teruma for other wine, and later finds it is vinegar. A baraita: 'all three days certain, from then on doubtful'. R. Yochanan reads: for the first three days after the check it was certainly wine; R. Yehoshua b. Levi: for the last three days before the find it was certainly vinegar (Bava Batra 96a). The status asked about is the wine's, as wine, in the time the baraita calls doubtful.",
+  "refs": [
+   "Niddah 2b:9",
+   "Niddah 2b:10",
+   "Niddah 2b:11",
+   "Niddah 2b:12",
+   "Niddah 2b:13",
+   "Niddah 2b:14",
+   "Niddah 2b:15",
+   "Niddah 2b:16",
+   "Kiddushin 79a:12",
+   "Kiddushin 79a:14",
+   "Kiddushin 79a:16",
+   "Kiddushin 79a:18",
+   "Bava Batra 96a:1",
+   "Bava Batra 96a:2",
+   "Bava Batra 96a:4"
+  ],
+  "features": {
+   "question": "teruma",
+   "doubt": "found",
+   "flaw": "two",
+   "change": "gradual",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Whether teruma was validly separated. The wine has turned ('הרי החמיץ לפניך', Niddah 2b:12); two flaws ('התם איכא תרתי לריעותא', 2b:14); it sours bit by bit ('החמיץ ואתא, החמיץ ואתא', 2b:13). No sage sets a money status against it. The status is an established one: 'העמד יין על חזקתו' (Niddah 2b:11)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_barrel",
+   "authority": "r_shimon",
+   "case": "wine_vinegar",
+   "stance": "safek",
+   "according_to": "rav_chanina_of_sura",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Niddah 2b:9",
+    "Niddah 2b:10",
+    "Niddah 2b:16"
+   ],
+   "quote_he": "מאן תנא חבית? רבי שמעון היא, דלגבי מקוה נמי ספקא משוי ליה",
+   "note": "The baraita is anonymous; Rav Chanina of Sura identifies it as R. Shimon's."
+  },
+  {
+   "id": "p_chachamim_barrel",
+   "authority": "chachamim_mikveh",
+   "case": "wine_vinegar",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 79a:14",
+    "Kiddushin 79a:16"
+   ],
+   "quote_he": "אבל לרבנן, טבל למפרע",
+   "note": "What the Sages of the mikveh would say here, drawn by the Gemara from Rav Chanina's answer; no such ruling of theirs is quoted. Here the Gemara says the produce is untithed; on produce set aside and found lost (Gittin 31b:4) it does not say whether the ruling is certain, and Rashi speaks of fear, so that row is in doubt. No source compares the two."
+  },
+  {
+   "id": "p_shammai_barrel",
+   "authority": "shammai",
+   "case": "wine_vinegar",
+   "stance": "safek",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "two"
+     ]
+    },
+    "text": "where two flaws count against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 2b:9",
+    "Niddah 2b:10",
+    "Niddah 2b:11",
+    "Niddah 2b:14",
+    "Niddah 2b:16"
+   ],
+   "quote_he": "העמד טבל על חזקתו, ואימר לא נתקן",
+   "note": "Only the question's assumption that Shammai accepts the baraita. The Gemara then asks how the barrel can be in doubt when the mikveh is certain, and gives the barrel to R. Shimon (2b:15-16)."
+  },
+  {
+   "id": "p_shmuel_barrel",
+   "authority": "shmuel",
+   "case": "wine_vinegar",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "two"
+     ]
+    },
+    "text": "where two flaws count against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 79a:16",
+    "Kiddushin 79a:18"
+   ],
+   "quote_he": "התם תרתי לריעותא",
+   "note": "The question on Shmuel is from the Sages' view, that the produce is untithed retroactively."
+  },
+  {
+   "id": "p_rambam_barrel",
+   "authority": "rambam",
+   "case": "wine_vinegar",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 5:24"
+   ],
+   "quote_he": "מכאן ואילך ספק וצריך להפריש ממנו תרומה שניה",
+   "note": "He reads the certain days as R. Yochanan does: 'מעת שבדקה תחלה עד שלשה ימים ודאי יין'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_barrel_mikveh",
+   "type": "follows_from",
+   "from": "p_shimon_barrel",
+   "to": "p_shimon_mikveh",
+   "refs": [
+    "Niddah 2b:16"
+   ],
+   "quote_he": "דלגבי מקוה נמי ספקא משוי ליה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_chachamim_barrel_mikveh",
+   "type": "follows_from",
+   "from": "p_chachamim_barrel",
+   "to": "p_chachamim_mikveh",
+   "refs": [
+    "Kiddushin 79a:14",
+    "Kiddushin 79a:16"
+   ],
+   "quote_he": "אבל לרבנן, טבל למפרע",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shimon_chachamim_barrel",
+   "type": "opposes",
+   "from": "p_shimon_barrel",
+   "to": "p_chachamim_barrel",
+   "refs": [
+    "Kiddushin 79a:16"
+   ],
+   "quote_he": "אבל לרבנן, טבל למפרע",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_barrel_shimon",
+   "type": "rules_like",
+   "from": "p_rambam_barrel",
+   "to": "p_shimon_barrel",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 5:24:1"
+   ],
+   "quote_he": "ולמה פסק רבינו כר״ש במקום רבנן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_barrel_mikveh",
+   "type": "contradicts",
+   "from": "p_rambam_barrel",
+   "to": "p_rambam_mikveh",
+   "raised_by": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 5:24:1"
+   ],
+   "quote_he": "יש לתמוה דהא בסוף קידושין ובריש נדה רמי האי ברייתא אברייתא דמקוה",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kessef Mishneh on Mishneh Torah, Heave Offerings 5:24:1"
+    ],
+    "quote_he": "דכיון דבפ' המוכר פירות איפליגו אמוראי בההיא ברייתא שמע מינה דהלכתא היא",
+    "evidence": "commentator",
+    "according_to": "kesef_mishneh",
+    "note": "Offered as possible ('ואפשר'): since Amoraim dispute how to read the baraita (Bava Batra 96a), it must be halacha. This explains the ruling's authority, not how the two cases differ."
+   }
+  }
+ ]
+}

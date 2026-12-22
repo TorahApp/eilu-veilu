@@ -1,0 +1,124 @@
+{
+ "case": {
+  "id": "get_before_death",
+  "title": "Get an hour before death",
+  "summary": "A priest tells his wife: this is your get, from one hour before I die. A baraita forbids her to eat teruma at once, since the hour may be now. Abaye finds this against the Mishna that presumes a distant husband alive, and assigns the two to R. Yehuda and R. Meir. Rava separates them: we do not fear that he has died, but whether we fear that he will die is a dispute of Tannaim. The status asked about is the husband's, as alive, carried forward.",
+  "refs": [
+   "Gittin 28a:10",
+   "Gittin 28a:11",
+   "Gittin 28a:13",
+   "Gittin 28a:14",
+   "Gittin 28a:15",
+   "Gittin 28a:16",
+   "Gittin 28a:17",
+   "Gittin 28b:1",
+   "Gittin 28b:2",
+   "Gittin 28b:3"
+  ],
+  "features": {
+   "question": "teruma",
+   "doubt": "future",
+   "money": "none"
+  },
+  "features_note": "Eating teruma: 'אסורה לאכול בתרומה מיד' (Gittin 28a:13). The fear is of what is still to come: 'שמא ימות' (28b:1). No money is at stake."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_hour",
+   "authority": "baraita_gittin_28a_hour",
+   "case": "get_before_death",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 28a:13"
+   ],
+   "quote_he": "אסורה לאכול בתרומה מיד",
+   "note": "The reason, that he may die at any moment, is the Gemara's."
+  },
+  {
+   "id": "p_meir_hour",
+   "authority": "r_meir",
+   "case": "get_before_death",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 28a:15",
+    "Gittin 28a:16"
+   ],
+   "quote_he": "רבי מאיר – דלא חייש למיתה",
+   "note": "Drawn from R. Meir's leave to drink wine from Kutim before separating its tithes. Rava still counts this dispute as one over 'he may die' (28b:3)."
+  },
+  {
+   "id": "p_yehuda_hour",
+   "authority": "r_yehuda",
+   "case": "get_before_death",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 28a:15",
+    "Gittin 28a:17"
+   ],
+   "quote_he": "רבי יהודה – דחייש למיתה",
+   "note": "Drawn from his forbidding the wine. Rav Adda b. Matna likens the wineskin that may burst to the fear that the husband will die (28b:2)."
+  },
+  {
+   "id": "p_rava_hour_first",
+   "authority": "rava",
+   "case": "get_before_death",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 28b:1"
+   ],
+   "quote_he": "שמא מת לא חיישינן, שמא ימות חיישינן",
+   "note": "His first answer. Rav Adda b. Matna objects that the wineskin is also a fear about the future, and it is disputed (28b:2); Rava then says 'שמא ימות – תנאי היא' (28b:3)."
+  },
+  {
+   "id": "p_rambam_hour",
+   "authority": "rambam",
+   "case": "get_before_death",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 9:1"
+   ],
+   "quote_he": "אסורה לאכל בתרומה מיד",
+   "note": "He gives no reason. Rava's distinction, which Rashi (28b:1:1) explains, would be that here the fear is that he will die, not that he has died."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_yehuda_hour",
+   "type": "opposes",
+   "from": "p_meir_hour",
+   "to": "p_yehuda_hour",
+   "refs": [
+    "Gittin 28a:15"
+   ],
+   "quote_he": "הא רבי מאיר – דלא חייש למיתה, הא רבי יהודה – דחייש למיתה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_hour_baraita",
+   "type": "rules_like",
+   "from": "p_rambam_hour",
+   "to": "p_baraita_hour",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 9:1"
+   ],
+   "quote_he": "שעה אחת קדם למיתתי אסורה לאכל בתרומה מיד",
+   "evidence": "explicit"
+  }
+ ]
+}

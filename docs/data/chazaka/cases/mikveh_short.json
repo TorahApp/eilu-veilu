@@ -1,0 +1,273 @@
+{
+ "case": {
+  "id": "mikveh_short",
+  "title": "Mikveh found short",
+  "summary": "A mikveh is measured and found to hold too little water. What of everything purified in it since it was last known to be full? The Mishna: impure retroactively, in public and private domain alike. R. Shimon: pure in the public domain, suspended in the private. In a story about a pool in Yavneh, R. Tarfon rules pure and R. Akiva impure. The status asked about is the mikveh's, as full.",
+  "refs": [
+   "Niddah 2b:2",
+   "Niddah 2b:5",
+   "Niddah 2b:7",
+   "Niddah 2b:8",
+   "Niddah 2b:16",
+   "Niddah 2b:18",
+   "Niddah 3a:5",
+   "Kiddushin 66b:1",
+   "Kiddushin 66b:2",
+   "Kiddushin 79a:8",
+   "Kiddushin 79a:11"
+  ],
+  "features": {
+   "question": "tumah",
+   "doubt": "found",
+   "flaw": "two",
+   "change": "gradual",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Impurity. The mikveh was known to be full: 'שהיתה עומדת בחזקת שלימה' (Kiddushin 66b:1). The shortage is found ('הרי חסר לפניך', Niddah 2b:5), there are two flaws ('התם איכא תרתי לריעותא', 2b:8), and water drains bit by bit ('חסר ואתא, חסר ואתא', 2b:7). No money is at stake."
+ },
+ "positions": [
+  {
+   "id": "p_chachamim_mikveh",
+   "authority": "chachamim_mikveh",
+   "case": "mikveh_short",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "two"
+     ]
+    },
+    "text": "where two flaws count against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 2b:2",
+    "Niddah 2b:5",
+    "Niddah 3a:5"
+   ],
+   "quote_he": "כיון דאיכא תרתי לריעותא — כודאי טומאה דמי",
+   "note": "Rashi (2b:8:1) names the two: the person's status is impure, and the mikveh's own status is flawed since it is short before us."
+  },
+  {
+   "id": "p_shimon_mikveh",
+   "authority": "r_shimon",
+   "case": "mikveh_short",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Niddah 2b:18"
+   ],
+   "quote_he": "ברשות הרבים טהורות, ברשות היחיד תולין",
+   "note": "The Gemara explains the public domain from the law of a sota (3a:6) or from doubtful contact (3a:9-10), not from the mikveh's status. Rabbeinu Tam (Tosafot 3a:1:1): for him the two statuses balance, 'וכנגד העמד מקוה בחזקת שלם איכא למימר העמד טמא על חזקתו'."
+  },
+  {
+   "id": "p_tarfon_mikveh",
+   "authority": "r_tarfon",
+   "case": "mikveh_short",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 66b:2",
+    "Kiddushin 66b:6"
+   ],
+   "quote_he": "מקוה זה בחזקת שלם הוא עומד, מספק אתה בא לחסרו – אל תחסרנו מספק",
+   "note": "He gives way to R. Akiva in the end: 'עקיבא! כל הפורש ממך כפורש מן החיים' (66b:6)."
+  },
+  {
+   "id": "p_akiva_mikveh",
+   "authority": "r_akiva",
+   "case": "mikveh_short",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 66b:2"
+   ],
+   "quote_he": "אדם זה בחזקת טמא הוא עומד, מספק אתה בא לטהרו – אל תטהרנו מספק",
+   "note": "He sets the person's status against the mikveh's."
+  },
+  {
+   "id": "p_shammai_mikveh",
+   "authority": "shammai",
+   "case": "mikveh_short",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "two"
+     ]
+    },
+    "text": "where two flaws count against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 2b:3",
+    "Niddah 2b:8"
+   ],
+   "quote_he": "לשמאי קשיא למפרע",
+   "note": "The question assumes that Shammai accepts the Mishna on the mikveh; the answer keeps that."
+  },
+  {
+   "id": "p_hillel_mikveh",
+   "authority": "hillel",
+   "case": "mikveh_short",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "two"
+     ]
+    },
+    "text": "where two flaws count against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 2b:4",
+    "Niddah 2b:8"
+   ],
+   "quote_he": "ואילו הכא טומאה ודאי",
+   "note": "The question assumes that Hillel accepts the Mishna on the mikveh; the answer keeps that."
+  },
+  {
+   "id": "p_shmuel_mikveh",
+   "authority": "shmuel",
+   "case": "mikveh_short",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "flaw": [
+      "two"
+     ]
+    },
+    "text": "where two flaws count against the status"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 79a:8",
+    "Kiddushin 79a:9",
+    "Kiddushin 79a:11"
+   ],
+   "quote_he": "התם תרתי לריעותא",
+   "note": "The question on Shmuel assumes that he accepts the Mishna on the mikveh."
+  },
+  {
+   "id": "p_tosafot_mikveh",
+   "authority": "tosafot",
+   "case": "mikveh_short",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "change": [
+      "gradual"
+     ]
+    },
+    "text": "where the thing usually changes bit by bit (Tosafot on Niddah 2b:8:1)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Chullin 10b:8:1",
+    "Tosafot on Niddah 2b:8:1"
+   ],
+   "quote_he": "דשבקינן לחזקה דמקוה ומטמאינן לגברא שטבל משום העמד טמא על חזקתו"
+  },
+  {
+   "id": "p_rambam_mikveh",
+   "authority": "rambam",
+   "case": "mikveh_short",
+   "stance": "ein",
+   "conditions": "after a severe impurity; after a light, rabbinic one the person is pure even if the mikveh is later found short",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Immersion Pools 10:6"
+   ],
+   "quote_he": "כל הטהרות שנעשו על גביו למפרע טמאות עד שיודע זמן שנמדד בו והיה שלם",
+   "note": "The Gemara's reason for the Mishna he rules like is two flaws (Niddah 2b:8); he does not give it."
+  },
+  {
+   "id": "p_sa_mikveh",
+   "authority": "shulchan_arukh",
+   "case": "mikveh_short",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 201:71"
+   ],
+   "quote_he": "כל הטהרות שנעשו על גביו למפרע טמאות עד שיודע זמן שנמדד בו והיה שלם",
+   "note": "The Gemara's reason for the Mishna he rules like is two flaws (Niddah 2b:8); he does not give it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_chachamim_mikveh",
+   "type": "opposes",
+   "from": "p_shimon_mikveh",
+   "to": "p_chachamim_mikveh",
+   "refs": [
+    "Niddah 2b:18"
+   ],
+   "quote_he": "רבי שמעון אומר: ברשות הרבים טהורות",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_tarfon_akiva_mikveh",
+   "type": "opposes",
+   "from": "p_tarfon_mikveh",
+   "to": "p_akiva_mikveh",
+   "refs": [
+    "Kiddushin 66b:2"
+   ],
+   "quote_he": "היה רבי טרפון מטהר, ורבי עקיבא מטמא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_mikveh_sages",
+   "type": "rules_like",
+   "from": "p_rambam_mikveh",
+   "to": "p_chachamim_mikveh",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Immersion Pools 10:6"
+   ],
+   "quote_he": "בין שהיה המקוה ברשות הרבים בין שהיה ברשות היחיד",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_mikveh_sages",
+   "type": "rules_like",
+   "from": "p_sa_mikveh",
+   "to": "p_chachamim_mikveh",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 201:71"
+   ],
+   "quote_he": "בין שהיה המקוה ברשות הרבים בין שהיה ברשות היחיד",
+   "evidence": "explicit"
+  }
+ ]
+}

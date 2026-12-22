@@ -1,0 +1,168 @@
+{
+ "case": {
+  "id": "nicked_knife",
+  "title": "Knife found nicked",
+  "summary": "A knife checked before slaughter is found nicked afterwards. Rav Huna invalidates the slaughter even if bones were broken with the knife all day, since the hide may have nicked it first; Rav Chisda validates it, since the bone may have done it. The status asked about is the living animal's, as forbidden: the Gemara says for Rav Huna's side 'העמד בהמה על חזקתה, ואימר לא נשחטה' (10a:10). The Gemara rules like Rav Huna where no bone was broken with the knife and like Rav Chisda where one was (10b:2).",
+  "refs": [
+   "Chullin 10a:6",
+   "Chullin 10a:7",
+   "Chullin 10a:8",
+   "Chullin 10a:9",
+   "Chullin 10a:10",
+   "Chullin 10a:11",
+   "Chullin 10a:12",
+   "Chullin 10b:1",
+   "Chullin 10b:2"
+  ],
+  "features": {
+   "question": "issur",
+   "doubt": "found",
+   "flaw": "elsewhere",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Food prohibition. The nick is found, but in the knife and not in the animal: 'סכין איתרעאי, בהמה לא איתרעאי' (Chullin 10a:12). No money is at stake. The status is an established one: 'העמד בהמה על חזקתה' (Chullin 10a:10)."
+ },
+ "positions": [
+  {
+   "id": "p_huna_knife",
+   "authority": "rav_huna",
+   "case": "nicked_knife",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 10a:6"
+   ],
+   "quote_he": "אפילו שיבר בה עצמות כל היום – פסולה, חיישינן שמא בעור נפגמה",
+   "note": "The Gemara calls this consistent with his rule ('כשמעתיה', 10a:7); Rashi (10a:7:1): the living animal is presumed forbidden, 'וזו נולד בה ספק בשחיטה'."
+  },
+  {
+   "id": "p_chisda_knife",
+   "authority": "rav_chisda",
+   "case": "nicked_knife",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 10a:6",
+    "Chullin 10a:7",
+    "Chullin 10a:10",
+    "Chullin 10a:12"
+   ],
+   "quote_he": "עצם – ודאי פוגם, עור – ספק פוגם ספק לא פוגם, הוי ספק וודאי, ואין ספק מוציא מידי ודאי",
+   "note": "His own words: 'כשרה, שמא בעצם נפגמה' (10a:6). When the animal's status as forbidden is raised against him, the Gemara answers 'הרי שחוטה לפניך' (10a:10), and that the flaw is in the knife and not in the animal (10a:12)."
+  },
+  {
+   "id": "p_rambam_knife",
+   "authority": "rambam",
+   "case": "nicked_knife",
+   "stance": "split",
+   "conditions": "the animal stays forbidden, as a doubtful nevela, where nothing else explains the nick (1:24); its status is set aside where he broke a bone or wood with the knife before checking it, or lost the knife (1:25)",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ritual Slaughter 1:24",
+    "Mishneh Torah, Ritual Slaughter 1:25"
+   ],
+   "quote_he": "הרי זו ספק נבלה שמא בעור נפגמה",
+   "note": "The Kesef Mishneh (1:24:2) explains why only doubtful: the flaw is in the knife, not in the animal, so that even Rav Huna invalidates it only out of doubt."
+  },
+  {
+   "id": "p_sa_knife",
+   "authority": "shulchan_arukh",
+   "case": "nicked_knife",
+   "stance": "split",
+   "conditions": "the animal stays forbidden, as a nevela, where nothing else explains the nick (18:1); its status is set aside where he broke bones with the knife (18:15), or lost it before checking and later found it nicked (18:13)",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 18:1",
+    "Shulchan Arukh, Yoreh De'ah 18:11",
+    "Shulchan Arukh, Yoreh De'ah 18:13",
+    "Shulchan Arukh, Yoreh De'ah 18:15"
+   ],
+   "quote_he": "ונמצא פגום שחיטתו כשרה דאנו תולים שבשבירת העצמות נפגמה",
+   "note": "On the lost knife he names the rule for the knife: 'דאוקי סכין אחזקתיה' (18:13). For many animals slaughtered with one knife he says 'הכל ספק נבילות' (18:11), as the Rambam does; in 18:1, 'נבלה' without 'doubtful'. The Shakh (18:2:1) gives the reason: a living animal is presumed forbidden."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_huna_chisda_knife",
+   "type": "opposes",
+   "from": "p_huna_knife",
+   "to": "p_chisda_knife",
+   "refs": [
+    "Chullin 10a:6"
+   ],
+   "quote_he": "ורב חסדא אמר: כשרה, שמא בעצם נפגמה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_huna_knife_simanim",
+   "type": "follows_from",
+   "from": "p_huna_knife",
+   "to": "p_huna_simanim",
+   "basis": "agreement",
+   "refs": [
+    "Chullin 10a:7"
+   ],
+   "quote_he": "בשלמא רב הונא כשמעתיה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_knife_huna",
+   "type": "rules_like",
+   "from": "p_rambam_knife",
+   "to": "p_huna_knife",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Ritual Slaughter 1:24:1"
+   ],
+   "quote_he": "והלכתא כוותיה דרב הונא בשלא שבר בה עצם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_knife_chisda",
+   "type": "rules_like",
+   "from": "p_rambam_knife",
+   "to": "p_chisda_knife",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Ritual Slaughter 1:24:1"
+   ],
+   "quote_he": "והלכתא כוותיה דרב חסדא כששבר בה עצם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_knife_huna",
+   "type": "rules_like",
+   "from": "p_sa_knife",
+   "to": "p_huna_knife",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 18:1"
+   ],
+   "quote_he": "אלא חיישינן שמא בעור נפגמה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_knife_chisda",
+   "type": "rules_like",
+   "from": "p_sa_knife",
+   "to": "p_chisda_knife",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 18:15"
+   ],
+   "quote_he": "שחיטתו כשרה דאנו תולים שבשבירת העצמות נפגמה",
+   "evidence": "explicit"
+  }
+ ]
+}

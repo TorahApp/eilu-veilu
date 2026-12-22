@@ -1,0 +1,316 @@
+{
+ "id": "chazaka",
+ "he": "חזקה קמייתא",
+ "en": "Leaving a person or thing in its last known status (חזקה קמייתא, אוקי מילתא אחזקיה): when it is unknown whether or when something changed, is the doubt settled by that status? Each case names whose status is asked about. Yes: the ruling leaves them in it. No: that status is set aside, and the ruling goes by another status, by what is found now, or by another reason. In doubt: the ruling itself leaves the matter doubtful or suspended. Not covered: possession of land for three years; presumptions about how people behave (אין אדם פורע תוך זמנו and the like); a fact established by three occurrences; and the presumption of whoever holds the money, except where a source sets it against a prior status. Majority against presumption is in the map of the majority.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "tumah",
+   "issur",
+   "ishut",
+   "mamon",
+   "teruma",
+   "yuchasin",
+   "shabbat"
+  ],
+  "doubt": [
+   "found",
+   "feared",
+   "future",
+   "act",
+   "witnesses",
+   "witnesses_clear"
+  ],
+  "flaw": [
+   "one",
+   "two",
+   "elsewhere"
+  ],
+  "change": [
+   "gradual",
+   "at_once",
+   "due_today"
+  ],
+  "known": [
+   "yes",
+   "never"
+  ],
+  "money": [
+   "against",
+   "none"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what is being decided",
+   "values": {
+    "tumah": "impurity (טומאה)",
+    "issur": "forbidden food (איסור)",
+    "ishut": "permission to marry (אישות)",
+    "mamon": "money (ממון)",
+    "teruma": "teruma (תרומה)",
+    "yuchasin": "fitness of lineage (יוחסין)",
+    "shabbat": "the Shabbat limit (תחומין)"
+   }
+  },
+  "doubt": {
+   "label": "how the doubt arose",
+   "values": {
+    "found": "a change is found; when it happened is unknown (הרי ... לפניך)",
+    "feared": "a past change is only feared (שמא מת)",
+    "future": "a coming change is feared (שמא ימות)",
+    "act": "it is unknown whether an act took effect (ספק טבל ספק לא טבל)",
+    "witnesses": "two sets of witnesses contradict each other (תרי ותרי)",
+    "witnesses_clear": "two sets of witnesses, and the doubt can be cleared up (איכא לברורה)"
+   }
+  },
+  "flaw": {
+   "label": "flaws against the status",
+   "values": {
+    "one": "one flaw (חדא לריעותא)",
+    "two": "two flaws (תרתי לריעותא)",
+    "elsewhere": "the flaw is in something else (סכין איתרעאי, בהמה לא איתרעאי)"
+   }
+  },
+  "change": {
+   "label": "how it changes",
+   "values": {
+    "gradual": "bit by bit (חסר ואתא)",
+    "at_once": "all at once (בבת אחת)",
+    "due_today": "due to change that day (עשויה להשתנות)"
+   }
+  },
+  "known": {
+   "label": "whether the status was ever established",
+   "values": {
+    "yes": "it was (בחזקת ... עומדת)",
+    "never": "it never was (לא היתה אותה שעה מבוררת)"
+   }
+  },
+  "money": {
+   "label": "presumption of money",
+   "values": {
+    "against": "stands against the status (חזקה דממונא)",
+    "none": "not in play (ליכא חזקה דממונא)"
+   }
+  }
+ },
+ "search_terms": [
+  "אח?זקת(?:יה|ה|יהו|ו)(?![א-ת])",
+  "(?:על|אח?) ?חזקת(?:ו|ה|ם|ן)(?![א-ת])",
+  "השתא הוא ד",
+  "תרתי לריעותא",
+  "בחזקת (?:שהוא )?(?:קיים|קים|חי|חיים|קיימין|קימין)(?![א-ת])",
+  "בחזקת (?:איסור|אסור|היתר|התר)(?![א-ת])"
+ ],
+ "cases": [
+  "house_plague",
+  "wolf_innards",
+  "unchecked_simanim",
+  "slaughterer_found_ignorant",
+  "nicked_knife",
+  "doubtful_immersion",
+  "woman_sees_blood",
+  "mikveh_short",
+  "wine_vinegar",
+  "produce_set_aside",
+  "bogeret_found",
+  "sick_donor",
+  "donor_died",
+  "valley_entry",
+  "raped_after_betrothal",
+  "brides_blemishes",
+  "bright_spot",
+  "cow_for_donkey",
+  "get_old_husband",
+  "get_before_death",
+  "besieged_city",
+  "cowife_doubtful_divorce",
+  "two_say_dead",
+  "two_say_divorced",
+  "get_thrown_two_pairs",
+  "bar_shatya",
+  "yannai_mother",
+  "doubtful_eruv",
+  "touched_at_night",
+  "cheese_from_trefa",
+  "son_abroad",
+  "wife_reports_deaths",
+  "son_abroad_estate",
+  "witness_found_unfit",
+  "vessel_of_forbidden_egg",
+  "fringes_on_shabbat"
+ ],
+ "open_questions": [
+  {
+   "q": "If the knife's flaw is not the animal's ('סכין איתרעאי, בהמה לא איתרעאי', Chullin 10a:12), why not say of the mikveh found short that the mikveh is flawed and the person is not? Tosafot ask this in both places. They answer that a mikveh drains gradually, or that a bone surely nicks a knife, or that the knife leaves several doubts together. On which answer does the difference between a flaw in the thing and a flaw elsewhere still count?",
+   "refs": [
+    "Chullin 10a:12",
+    "Niddah 2b:8",
+    "Tosafot on Chullin 10a:12:1",
+    "Tosafot on Niddah 2b:8:1"
+   ]
+  },
+  {
+   "q": "Is two witnesses against two a doubt by Torah law, or only rabbinic, with the person left in their status? In Yevamot 31a Rabba and Rav Yosef's explanation calls it a Torah doubt (31a:9), and the Gemara objects from the property of Bar Shatya that it is rabbinic (31a:11). The question about King Yannai's mother ('מאי חזית', Kiddushin 66a:13) does not mention her status at all. The Ri (Tosafot on Ketubot 26b:2:1) holds that it is rabbinic, and that the Sages were strict except with rabbinic teruma. Rashi leaves a priest in his first status there (Ketubot 26b:2:2) and explains Yannai's case by the son's having none (Kiddushin 66a:13:2).",
+   "refs": [
+    "Yevamot 31a:9",
+    "Yevamot 31a:11",
+    "Kiddushin 66a:13",
+    "Tosafot on Ketubot 26b:2:1",
+    "Rashi on Ketubot 26b:2:2",
+    "Rashi on Kiddushin 66a:13:2"
+   ]
+  },
+  {
+   "q": "The Kesef Mishneh asks why the Rambam follows R. Shimon on the barrel (Heave Offerings 5:24) after following the Sages on the mikveh (Immersion Pools 10:6), and suggests that the Amoraim's dispute over the baraita shows it is halacha. How then do the two cases differ, when the Gemara (Kiddushin 79a:16) says that the Sages of the mikveh would call the produce untithed retroactively? He is also in doubt where produce set aside is found lost (Heave Offerings 5:26); there the Kesef Mishneh says that he follows R. Elazar's colleagues, whom the Gemara (Gittin 31b:4) knows from the same mikveh.",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 5:26",
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 5:26:1",
+    "Gittin 31b:4",
+    "Mishneh Torah, Heave Offerings 5:24",
+    "Mishneh Torah, Immersion Pools 10:6",
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 5:24:1",
+    "Kiddushin 79a:16"
+   ]
+  },
+  {
+   "q": "In Kiddushin 79b:4 the Gemara explains R. Natan by the presumption that everyone is healthy. In Bava Batra 153b:2 his ruling is used to explain Rabba, who treats a man's death as proof that he died of the illness in which he gave. Tosafot (153b:3:1), from the Ri, conclude that the second sugya does not accept the first one's reason. What is R. Natan's reason there: that the present state shows the past?",
+   "refs": [
+    "Kiddushin 79b:4",
+    "Bava Batra 153b:1",
+    "Bava Batra 153b:2",
+    "Bava Batra 153b:3",
+    "Tosafot on Bava Batra 153b:3:1"
+   ]
+  },
+  {
+   "q": "Tosafot (Niddah 2b:1:1) say that a living animal's freedom from a fatal defect is no status, since it was never established, and leave cheese from an animal later found a trefa in need of study; the Shulchan Arukh permits it, 'דאמרינן השתא הוא דנטרפה'. The Beit Yosef (Yoreh De'ah 81:3:1) reports others who permit because a status that rests on the majority does count, and R. Yonah, who permits because a living animal is in the status of being free of a fatal defect. Is the ruling one of prior status or of majority?",
+   "refs": [
+    "Tosafot on Niddah 2b:1:1",
+    "Shulchan Arukh, Yoreh De'ah 81:2",
+    "Beit Yosef, Yoreh De'ah 81:3:1"
+   ]
+  },
+  {
+   "q": "Rava and Rav Ashi agree on the Mishna's outcome for a bride's blemishes, but not on its reason. The Maggid Mishneh says the Rambam follows Rava, and that the Rashba rules like Rav Ashi, so that the husband must bring proof even for blemishes found in her father's house if the claim is her own or her father is certain. The Shulchan Arukh words the ruling like the Rambam; whom does he follow?",
+   "refs": [
+    "Ketubot 75b:6",
+    "Ketubot 76a:2",
+    "Mishneh Torah, Marriage 25:4",
+    "Maggid Mishneh on Mishneh Torah, Marriage 25:4:2",
+    "Shulchan Arukh, Even HaEzer 117:8"
+   ]
+  },
+  {
+   "q": "The Rambam gives a woman with a fixed time to her husband on his return without asking, as long as it is not her time (Forbidden Intercourse 4:9). The Mishna (Niddah 15a:16) presumes all women pure to their husbands, and the Amoraim limit this by whether fixed times are Torah law or rabbinic. The map leaves this sugya out, because the dispute is over the force of the fixed time; how far is it also about her prior status?",
+   "refs": [
+    "Niddah 15a:16",
+    "Niddah 15a:21",
+    "Niddah 15a:22",
+    "Mishneh Torah, Forbidden Intercourse 4:9",
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 4:9:1",
+    "Shulchan Arukh, Yoreh De'ah 184:11"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 39:16",
+   "reason": "Two people contradict each other over whether the lobes of a lung were in order; the animal stays permitted. It turns on what one witness is worth against another, not on when something changed; in the map one against one appears only as Abaye's reading of R. Yochanan (Ketubot 22b:5)."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 110:9",
+   "reason": "The Rema's rules of a double doubt, which hold even against a presumption of prohibition. A different principle."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:17",
+   "reason": "'חזקתן מן ההפקר': plants usually taken from ownerless land. A presumption about what is usual, not a prior status."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 15:27",
+   "reason": "'בחזקת היתר' here means that the couple married believing it was permitted."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 22:1",
+   "reason": "'תרתי לריעותא' here is the Rema's report of an opinion about accepting two disqualified witnesses or judges. Unrelated."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 43:14",
+   "reason": "A deed dated on Shabbat is presumed to be postdated, since people do not write on Shabbat: a presumption about how deeds are written."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 112:2",
+   "reason": "A buyer and a creditor dispute when the debtor acquired land. Whether the land is presumed to have been the debtor's all along is a question of the law of liens; the Shulchan Arukh quotes two opinions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 149:20",
+   "reason": "'חזקתו' is possession of land for three years, outside the map."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 173:3",
+   "reason": "'חזקתו' is a right of use in a shared well, outside the map."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 211:7",
+   "reason": "A deposit is presumed still to exist, so its owner can transfer it: said to explain the law of transfer, not to settle a doubt about a change."
+  },
+  {
+   "ref": "Mishneh Torah, Foundations of the Torah 7:7",
+   "reason": "A prophet fit for prophecy who gives a sign is believed on the strength of their standing. Not a doubt about a change."
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 7:24",
+   "reason": "A get in the woman's hand is presumed valid and not forged: a presumption about documents."
+  },
+  {
+   "ref": "Mishneh Torah, Divorce 10:9",
+   "reason": "'בחזקת התר' here means that the couple married believing it was permitted."
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 11:3",
+   "reason": "Animals are presumed healthy and need no check for a trefa: a presumption from the majority, covered in the map of the majority."
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 11:13",
+   "reason": "A slaughtered animal whose lung was taken before it was checked is permitted. It is the same rule as the wolf case (6:14), but nothing was found wrong, so it is also about the majority of sound animals."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 2:12",
+   "reason": "'חזקתן מן ההפקר': plants usually taken from ownerless land. A presumption about what is usual."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:14",
+   "reason": "The third clause of the same Mishna as the get from an old husband (Gittin 28a:6): an offering sent from abroad is brought on the presumption that its owner is alive."
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 16:3",
+   "reason": "The child beside the dough, mapped under the majority."
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 18:3",
+   "reason": "'חזקתו שנגע': a corpse lying across a road is presumed to have been touched. A presumption from the circumstances, not a prior status."
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 8:7",
+   "reason": "A minor convert is presumed to have no heirs: a presumption about what is usual."
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 15:16",
+   "reason": "'חזקתן' is that owners give up dates blown down by the wind, mapped under despair."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 22:9",
+   "reason": "A deposit is presumed still to exist, so its owner can transfer it: said to explain the law of transfer, not to settle a doubt about a change."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 23:4",
+   "reason": "A deed dated on Shabbat is presumed to be postdated: a presumption about how deeds are written."
+  }
+ ]
+}

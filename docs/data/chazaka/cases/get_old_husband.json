@@ -1,0 +1,139 @@
+{
+ "case": {
+  "id": "get_old_husband",
+  "title": "Get from an old man",
+  "summary": "An agent brings a get and had left the husband old or sick. The Mishna: he gives it to her on the presumption that the husband is alive, for a get cannot take effect after death. The same Mishna lets a priest's wife whose husband is abroad eat teruma, and an offering sent from abroad be brought. The status asked about is the husband's, as alive.",
+  "refs": [
+   "Gittin 28a:5",
+   "Gittin 28a:6",
+   "Gittin 28a:7",
+   "Gittin 28a:8",
+   "Gittin 28a:9"
+  ],
+  "features": {
+   "question": "ishut",
+   "doubt": "feared",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Whether she is divorced. His death is only feared: 'שמא מת לא חיישינן' (Gittin 28b:1). No money is at stake. The Mishna's teruma and offering clauses are left to the summary. The status is an established one: 'בחזקת שהוא קיים' (Gittin 28a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_old",
+   "authority": "mishna_gittin_28a",
+   "case": "get_old_husband",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 28a:5"
+   ],
+   "quote_he": "נותן לה בחזקת שהוא קיים",
+   "note": "Rashi (28a:5:1) derives it from the house plague in Chullin 10b."
+  },
+  {
+   "id": "p_baraita_old",
+   "authority": "baraita_gittin_28a",
+   "case": "get_old_husband",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 28a:8"
+   ],
+   "quote_he": "אפילו בן מאה שנה, נותן לה בחזקת שהוא קיים"
+  },
+  {
+   "id": "p_rava_old",
+   "authority": "rava",
+   "case": "get_old_husband",
+   "stance": "split",
+   "conditions": "the husband is presumed alive if old but short of eighty, or sick, since most sick people live; not if he has reached eighty or is dying, since most dying people die",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 28a:7",
+    "Gittin 28a:8",
+    "Gittin 28a:9"
+   ],
+   "quote_he": "זקן שהגיע לגבורות, וגוסס – שרוב גוססין למיתה; לא",
+   "note": "Abaye refutes him from the baraita on a man of a hundred ('תיובתא', 28a:8); a second answer saves him: once a man is exceptional, he is exceptional (28a:9). The baraita does not touch his exception for the dying."
+  },
+  {
+   "id": "p_rambam_old",
+   "authority": "rambam",
+   "case": "get_old_husband",
+   "stance": "yesh",
+   "conditions": "where he was not left dying, since most dying people die",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Divorce 6:28",
+    "Tosafot on Bava Batra 153b:1:1"
+   ],
+   "quote_he": "נותנו לה בחזקת שהוא קים",
+   "note": "Tosafot's first answer on the same Mishna limits the presumption to one who has not been found dead ('דהתם לא מת לבסוף', Bava Batra 153b:1:1); their second answer does not use that limit, and he does not state it. A get given for a man left dying makes a doubtful divorce. The Maggid Mishneh (6:28:1): he makes no exception for a man past eighty."
+  },
+  {
+   "id": "p_sa_old",
+   "authority": "shulchan_arukh",
+   "case": "get_old_husband",
+   "stance": "yesh",
+   "conditions": "where he was not left dying, since most dying people die",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 141:68",
+    "Tosafot on Bava Batra 153b:1:1"
+   ],
+   "quote_he": "ונתנו לאשה בחזקת שהוא חי אפי' הניחו זקן או חולה",
+   "note": "That the presumption is about one not found dead is only Tosafot's first answer on the same Mishna (Bava Batra 153b:1:1); he does not state it. He adds 'one opinion' that a man between eighty and a hundred is treated as dying."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_baraita_rava_old",
+   "type": "opposes",
+   "from": "p_baraita_old",
+   "to": "p_rava_old",
+   "refs": [
+    "Gittin 28a:8"
+   ],
+   "quote_he": "איתיביה אביי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_old_mishna",
+   "type": "rules_like",
+   "from": "p_rambam_old",
+   "to": "p_mishna_old",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Divorce 6:28"
+   ],
+   "quote_he": "והניח הבעל חולה או שהיה זקן נותנו לה בחזקת שהוא קים",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_old_mishna",
+   "type": "rules_like",
+   "from": "p_sa_old",
+   "to": "p_mishna_old",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 141:68"
+   ],
+   "quote_he": "בחזקת שהוא חי אפי' הניחו זקן או חולה",
+   "evidence": "explicit"
+  }
+ ]
+}

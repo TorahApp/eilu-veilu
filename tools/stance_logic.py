@@ -162,6 +162,14 @@ def disjoint(pairs):
     return count
 
 
+def least_fills(pairs, S, sp, fill):
+    """At least how many more values the undecided pairs need: one for each case that every way of parting some pair
+    assigns, and one for each further pair that shares no case with those or with another."""
+    ways = [[{case for case, _ in option} for g in S for option in options(p, g, sp, fill)] for p in pairs]
+    forced = set().union(*(set.intersection(*w) for w in ways))
+    return len(forced) + disjoint([(a, b) for a, b in pairs if forced.isdisjoint((a["case"], b["case"]))])
+
+
 def search(pairs, S, sp, label, budget=NODE_BUDGET):
     """The fill with the fewest assigned values under which S separates every pair, or None if no fill does (always
     None when some unknown has no allowed value). A pair that is settled stays settled as the fill grows, so only the
@@ -182,7 +190,7 @@ def search(pairs, S, sp, label, budget=NODE_BUDGET):
         if any(s == NO for _, s in seps):
             return
         undecided = [p for p, s in seps if s == MAYBE]
-        if best[0] is not None and len(fill) + disjoint(undecided) >= len(best[0]):
+        if best[0] is not None and len(fill) + least_fills(undecided, S, sp, fill) >= len(best[0]):
             return
         if not undecided:
             best[0] = dict(fill)

@@ -1,0 +1,103 @@
+{
+ "case": {
+  "id": "wife_reports_deaths",
+  "title": "Which died first abroad",
+  "summary": "A woman comes back from abroad and reports that her husband and her son both died, and in what order. If the husband died first she is free to marry anyone; if the son died first she is bound to the husband's brother. The Mishna believes her when her report fits the status she left with: free, if she left with a son, and bound to the brother, if she left with none and says a son was born and died there. If her report changes that status she is not believed, but it is feared to be true: she needs chalitza and may not be married by the brother. The status asked about is hers, as she left.",
+  "refs": [
+   "Yevamot 118b:10",
+   "Yevamot 118b:11",
+   "Mishneh Torah, Levirate Marriage and Release 3:13",
+   "Mishneh Torah, Levirate Marriage and Release 3:14",
+   "Shulchan Arukh, Even HaEzer 156:11",
+   "Shulchan Arukh, Even HaEzer 156:12"
+  ],
+  "features": {
+   "question": "ishut",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Permission to marry. How the doubt arose is left blank: the only source for the deaths is her own word, which is none of the map's values. No money is at stake. The status is an established one: 'בחזקת התר לזר' (Levirate Marriage 3:13)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_reports",
+   "authority": "mishna_yevamot_118b",
+   "case": "wife_reports_deaths",
+   "stance": "yesh",
+   "conditions": "if her report takes her out of that status she is not believed, but she still needs chalitza",
+   "conditions_evidence": "explicit",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Yevamot 118b:10:1",
+    "Rashi on Yevamot 118b:10:2",
+    "Rashi on Yevamot 118b:11:1",
+    "Yevamot 118b:10",
+    "Yevamot 118b:11"
+   ],
+   "quote_he": "שהרי בחזקת לשוק יצאה והפה שאסר הוא הפה שהתיר",
+   "note": "The Mishna itself only rules 'נאמנת' and 'אינה נאמנת'. Rashi gives two reasons together: the status she left with, and that the mouth that forbade is the mouth that permits. On the other report he says 'דאפקה נפשה מחזקה': she takes herself out of her status, and by her own word she is forbidden without chalitza."
+  },
+  {
+   "id": "p_rambam_reports",
+   "authority": "rambam",
+   "case": "wife_reports_deaths",
+   "stance": "yesh",
+   "conditions": "if her report takes her out of that status she is not believed, but she still needs chalitza",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Levirate Marriage and Release 3:13",
+    "Mishneh Torah, Levirate Marriage and Release 3:14"
+   ],
+   "quote_he": "שהרי היתה בחזקת התר לזר בעת שהלכה",
+   "note": "The same reason for a woman who left with no child: 'שהרי היתה בחזקת התר ליבמה בעת שהלכה' (3:14)."
+  },
+  {
+   "id": "p_sa_reports",
+   "authority": "shulchan_arukh",
+   "case": "wife_reports_deaths",
+   "stance": "yesh",
+   "conditions": "if her report takes her out of that status she is not believed, but she still needs chalitza; for one who left with no child, only if she was already unfit to marry a priest or says the son died in a cave, with no one there to testify; otherwise she waits for witnesses",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 156:11",
+    "Shulchan Arukh, Even HaEzer 156:12"
+   ],
+   "quote_he": "ובאת ואמרה מת בעלי ואח\"כ מת בני נאמנת",
+   "note": "He gives the outcomes and not the reason; that they rest on the status she left with is our reading, after the Rambam's wording."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_reports_mishna",
+   "type": "rules_like",
+   "from": "p_rambam_reports",
+   "to": "p_mishna_reports",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:13:1"
+   ],
+   "quote_he": "במשנה שם מפורשת כל בבא זו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_reports_mishna",
+   "type": "rules_like",
+   "from": "p_sa_reports",
+   "to": "p_mishna_reports",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 156:11"
+   ],
+   "quote_he": "אינה נאמנת להתייבם אלא חולצת ולא מתייבמת",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "case": {
+  "id": "donor_died",
+  "title": "Sick donor who died",
+  "summary": "A deed says that the giver was sick in bed when he gave, but not that he died of that illness; he is now dead. Rabba: his grave shows it, and the gift stands. Abaye: most sick people live, so he may have recovered, and with that the gift was void, and died later of something else. The status asked about is the property's, as the donor's and now his heirs'.",
+  "refs": [
+   "Bava Batra 153a:12",
+   "Bava Batra 153b:1",
+   "Bava Batra 153b:2",
+   "Tosafot on Bava Batra 153a:12:1"
+  ],
+  "features": {
+   "question": "mamon",
+   "doubt": "feared"
+  },
+  "features_note": "Money. A recovery in between is only feared; Tosafot (Bava Batra 153a:12:1): the heirs claim 'שעמד'. Money is not marked as standing against the status, because here the money's status is the one asked about."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_died",
+   "authority": "rabba",
+   "case": "donor_died",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 153b:1"
+   ],
+   "quote_he": "הרי מת, והרי קברו מוכיח עליו",
+   "note": "Rashbam, as the Beit Yosef quotes him (Choshen Mishpat 251:3:1): we go by the present and take him as dead of that illness."
+  },
+  {
+   "id": "p_abaye_died",
+   "authority": "abaye",
+   "case": "donor_died",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 153b:1"
+   ],
+   "quote_he": "חולין – שרוב חולין לחיים, לא כל שכן",
+   "note": "His argument is from the majority of the sick, and from a lost ship, whose passengers are given the stringencies of both the living and the dead. That the property then stays with the heirs is the Rambam's wording for the ruling."
+  },
+  {
+   "id": "p_rambam_died",
+   "authority": "rambam",
+   "case": "donor_died",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ownerless Property and Gifts 8:27"
+   ],
+   "quote_he": "לפיכך הנכסים בחזקת היורשין. עד שיביא ראיה",
+   "note": "He may have recovered from that illness and died of another."
+  },
+  {
+   "id": "p_sa_died",
+   "authority": "shulchan_arukh",
+   "case": "donor_died",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 251:2"
+   ],
+   "quote_he": "לפיכך הנכסים בחזקת היורשים עד שיביא ראיה",
+   "note": "The Shulchan Arukh's own words. The Rema's gloss: a recipient who has already taken movables is believed that the donor died of the first illness."
+  },
+  {
+   "id": "p_rosh_died",
+   "authority": "rosh",
+   "case": "donor_died",
+   "stance": "ein",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 251:3:1"
+   ],
+   "quote_he": "אבל הכא ודאי מת ואית לן למימר שלא נתרפא אלא מת מתוך אותו חולי",
+   "note": "The Rosh, as the Beit Yosef quotes him, defends Rabba (whom he calls Rava) against Abaye's ship: its passengers were not seen dead. The Tur reports that his father agreed with the opposite ruling; the Beit Yosef: 'אדרבא משמע מדבריו שפסק כרבא'."
+  },
+  {
+   "id": "p_rif_died",
+   "authority": "rif",
+   "case": "donor_died",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 251:3:1"
+   ],
+   "quote_he": "אוקי ממונא בחזקת מריה והאי טעמא עדיף טפי",
+   "note": "The Rif, as the Beit Yosef quotes him: 'ולית הלכתא כרבא', since that view goes with R. Natan, and the halacha follows the Sages, who are like R. Yaakov. The Beit Yosef follows him because the Rambam agrees."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_abaye_rabba_died",
+   "type": "opposes",
+   "from": "p_abaye_died",
+   "to": "p_rabba_died",
+   "refs": [
+    "Bava Batra 153b:1"
+   ],
+   "quote_he": "אמר ליה אביי: השתא, ומה ספינה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rabba_natan_died",
+   "type": "follows_from",
+   "from": "p_rabba_died",
+   "to": "p_natan_donor",
+   "basis": "agreement",
+   "refs": [
+    "Bava Batra 153b:2"
+   ],
+   "quote_he": "כמאן אזלא הא שמעתא דרבה – כרבי נתן",
+   "evidence": "amora_attributes",
+   "note": "Said by Rav Huna b. R. Yehoshua. The two rows are about different statuses, the property's here and the donor's health there; Tosafot (153b:3:1) say that this sugya does not accept the reason Kiddushin gives for R. Natan."
+  },
+  {
+   "id": "l_rambam_abaye_died",
+   "type": "rules_like",
+   "from": "p_rambam_died",
+   "to": "p_abaye_died",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Ownerless Property and Gifts 8:27:1"
+   ],
+   "quote_he": "במעשה ופסק כאביי ומפורש בהלכות",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_abaye_died",
+   "type": "rules_like",
+   "from": "p_sa_died",
+   "to": "p_abaye_died",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 251:2"
+   ],
+   "quote_he": "הרי המתנה בטלה שאין מיתתו ראיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rosh_rif_died",
+   "type": "opposes",
+   "from": "p_rosh_died",
+   "to": "p_rif_died",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 251:3:1"
+   ],
+   "quote_he": "ולית הלכתא כרבא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rosh_rabba_died",
+   "type": "follows_from",
+   "from": "p_rosh_died",
+   "to": "p_rabba_died",
+   "basis": "agreement",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 251:3:1"
+   ],
+   "quote_he": "אדרבא משמע מדבריו שפסק כרבא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rif_rabba_died",
+   "type": "opposes",
+   "from": "p_rif_died",
+   "to": "p_rabba_died",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 251:3:1"
+   ],
+   "quote_he": "ולית הלכתא כרבא",
+   "evidence": "commentator"
+  }
+ ]
+}

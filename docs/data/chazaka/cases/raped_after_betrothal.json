@@ -1,0 +1,182 @@
+{
+ "case": {
+  "id": "raped_after_betrothal",
+  "title": "Raped after betrothal",
+  "summary": "A man finds his bride not a virgin. She says she was raped after the betrothal, and claims her full ketubah; he says it was before, so that the marriage was a mistake. Rabban Gamliel and R. Eliezer believe her; R. Yehoshua does not. The status asked about is her body's, as a virgin, at the time of betrothal.",
+  "refs": [
+   "Ketubot 12b:5",
+   "Ketubot 12b:6",
+   "Ketubot 12b:8",
+   "Ketubot 12b:10",
+   "Ketubot 12b:11",
+   "Ketubot 75b:4",
+   "Tosafot on Ketubot 75b:6:1"
+  ],
+  "features": {
+   "question": "mamon",
+   "doubt": "found",
+   "money": "against"
+  },
+  "features_note": "The claim is over the ketubah, and the husband holds the money: 'אף על גב דאיכא למימר אוקי ממונא בחזקת מריה' (Ketubot 12b:8, on Rabban Gamliel). The change is found: 'ולא מצא לה בתולים' (12b:5), and in the husband's domain: Tosafot (75b:6:1), 'התם נמצאת ריעותא ברשות הבעל'."
+ },
+ "positions": [
+  {
+   "id": "p_gamliel_raped",
+   "authority": "rabban_gamliel",
+   "case": "raped_after_betrothal",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 12b:5",
+    "Ketubot 12b:11"
+   ],
+   "quote_he": "לא קאמר רבן גמליאל התם אלא דאמרינן אוקמה אחזקה",
+   "note": "His own ruling: 'נאמנת'. The reason is given on Rav Nachman's behalf. Rashi (12b:11:1): she was born a virgin, and the rape came only now, after betrothal."
+  },
+  {
+   "id": "p_gamliel_raped_migo",
+   "authority": "rabban_gamliel",
+   "case": "raped_after_betrothal",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 12b:10"
+   ],
+   "quote_he": "לא קאמר רבן גמליאל התם, אלא דאיכא מגו",
+   "note": "The first answer on Rav Nachman's behalf: she could have made a better claim."
+  },
+  {
+   "id": "p_gamliel_raped_shmuel",
+   "authority": "rabban_gamliel",
+   "case": "raped_after_betrothal",
+   "stance": "not_this_principle",
+   "according_to": "shmuel",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 12b:8"
+   ],
+   "quote_he": "אמר רבן גמליאל: ברי עדיף",
+   "note": "On Shmuel's ruling like Rabban Gamliel: her claim is certain and the husband's is not, and that outweighs the presumption of money."
+  },
+  {
+   "id": "p_yehoshua_raped",
+   "authority": "r_yehoshua",
+   "case": "raped_after_betrothal",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "money": [
+      "against"
+     ]
+    },
+    "text": "where the money's status stands against the body's"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 12b:5",
+    "Ketubot 75b:4"
+   ],
+   "quote_he": "כי לא אזיל רבי יהושע בתר חזקה דגופא, היכא דאיכא חזקה דממונא",
+   "note": "His own words: 'לא מפיה אנו חיין' (12b:5)."
+  },
+  {
+   "id": "p_rambam_raped",
+   "authority": "rambam",
+   "case": "raped_after_betrothal",
+   "stance": "yesh",
+   "conditions": "where she is certain and the husband can only say 'perhaps'",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Marriage 11:11"
+   ],
+   "quote_he": "הרי זו נאמנת וכתבתה מאתים כמו שהיתה",
+   "note": "He gives no reason, so that this rests on her body's status rather than on a better claim is our reading. In his case the husband can only say 'perhaps' ('ואם טען ואמר שמא'), and Shmuel gives Rabban Gamliel's reason as 'ברי עדיף' (Ketubot 12b:8); a sick donor's case, where both sides claim to be certain (Gifts 9:22), is decided the other way. That comparison is ours: no commentator we read makes it. Tosafot (Ketubot 75b:6:1) explain why a bride who was not found a virgin is believed: there the change was found in the husband's domain, so the status of her father's domain is not weakened ('התם נמצאת ריעותא ברשות הבעל'). They say it of the Mishna on blemishes; that it also keeps the bride apart from the donkey is our use of it."
+  },
+  {
+   "id": "p_sa_raped",
+   "authority": "shulchan_arukh",
+   "case": "raped_after_betrothal",
+   "stance": "yesh",
+   "conditions": "where she is certain and the husband can only say 'perhaps'",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 68:9"
+   ],
+   "quote_he": "הרי זו נאמנת וכתובתה ר' כמו שהיתה",
+   "note": "He gives no reason, as in the Rambam. In his case the husband can only say 'perhaps' ('ואם טען שמא'), and Shmuel gives Rabban Gamliel's reason as 'ברי עדיף' (Ketubot 12b:8); a sick donor's case, where both sides claim to be certain (Gifts 9:22), is decided the other way. That comparison is ours: no commentator we read makes it. Tosafot (Ketubot 75b:6:1) explain why a bride who was not found a virgin is believed: there the change was found in the husband's domain, so the status of her father's domain is not weakened ('התם נמצאת ריעותא ברשות הבעל'). They say it of the Mishna on blemishes; that it also keeps the bride apart from the donkey is our use of it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehoshua_gamliel_raped",
+   "type": "opposes",
+   "from": "p_yehoshua_raped",
+   "to": "p_gamliel_raped",
+   "refs": [
+    "Ketubot 12b:5"
+   ],
+   "quote_he": "רבי יהושע אומר: לא מפיה אנו חיין",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_gamliel_raped_alt",
+   "type": "alternative_reading",
+   "from": "p_gamliel_raped",
+   "to": "p_gamliel_raped_migo",
+   "refs": [
+    "Ketubot 12b:11"
+   ],
+   "quote_he": "אי נמי: עד כאן לא קאמר רבן גמליאל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_gamliel_raped_shmuel_alt",
+   "type": "alternative_reading",
+   "from": "p_gamliel_raped_shmuel",
+   "to": "p_gamliel_raped",
+   "refs": [
+    "Ketubot 12b:8"
+   ],
+   "quote_he": "אמר רבן גמליאל: ברי עדיף",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_raped_gamliel",
+   "type": "rules_like",
+   "from": "p_rambam_raped",
+   "to": "p_gamliel_raped",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Marriage 11:11:1"
+   ],
+   "quote_he": "וכן רבן גמליאל וכן נפסקה הלכ'",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_raped_gamliel",
+   "type": "rules_like",
+   "from": "p_sa_raped",
+   "to": "p_gamliel_raped",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 68:9"
+   ],
+   "quote_he": "הרי זו נאמנת",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "case": {
+  "id": "wolf_innards",
+  "title": "Wolf took the innards",
+  "summary": "R. Abba asked Rav Huna: a wolf took a slaughtered animal's innards and brought them back pierced. Do we fear that it bit where there was already a hole that made the animal a trefa? The status asked about is the animal's, as permitted once it was properly slaughtered.",
+  "refs": [
+   "Chullin 9a:10",
+   "Chullin 9a:11",
+   "Chullin 9a:12",
+   "Chullin 9a:13"
+  ],
+  "features": {
+   "question": "issur",
+   "doubt": "found",
+   "flaw": "one",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Food prohibition. The holes are in front of us ('נטלן והחזירן כשהן נקובין', Chullin 9a:12), and the animal keeps its status 'אף על גב דאיתיליד בה ריעותא' (9a:10): one flaw. No money is at stake. The status is an established one: 'בחזקת היתר עומדת' (Chullin 9a:10)."
+ },
+ "positions": [
+  {
+   "id": "p_huna_wolf",
+   "authority": "rav_huna",
+   "case": "wolf_innards",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 9a:10",
+    "Chullin 9a:13"
+   ],
+   "quote_he": "נשחטה – בחזקת היתר עומדת עד שיודע לך במה נטרפה",
+   "note": "His answer to R. Abba: 'אין חוששין שמא במקום נקב נקב' (9a:13). R. Abba objects from pecked fruit, where we do fear that a hole hides an earlier one, and he answers that danger is treated more strictly (9b:2). Rava asks why, since a doubtful prohibition is judged strictly too (9b:2); the exchange with Abaye ends 'שמע מינה' that danger is the stricter (10a:3)."
+  },
+  {
+   "id": "p_rambam_wolf",
+   "authority": "rambam",
+   "case": "wolf_innards",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ritual Slaughter 6:14"
+   ],
+   "quote_he": "תולין בו ומתרת ואין אומרין שמא במקום נקב נקב",
+   "note": "Where holes are found and nothing explains them, he compares them with a new hole (same halakha)."
+  },
+  {
+   "id": "p_sa_wolf",
+   "authority": "shulchan_arukh",
+   "case": "wolf_innards",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 25:3"
+   ],
+   "quote_he": "כשרה ולא חיישינן שמא במקום נקב ניקב"
+  },
+  {
+   "id": "p_rema_wolf",
+   "authority": "rema",
+   "case": "wolf_innards",
+   "stance": "yesh",
+   "conditions": "only where the flaw could have arisen after the slaughter",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 50:1"
+   ],
+   "quote_he": "אלא בדבר שנוכל לומר שנעשה הריעותא לאחר שחיטה דלא יצאתה מחזקתה מחיים",
+   "note": "The Rema's gloss: elsewhere, a defect that was not or cannot be checked makes the animal a doubtful trefa, and 'נשחטה הותרה' is not said."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_wolf_huna",
+   "type": "rules_like",
+   "from": "p_rambam_wolf",
+   "to": "p_huna_wolf",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Ritual Slaughter 6:14"
+   ],
+   "quote_he": "ואין אומרין שמא במקום נקב נקב",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_wolf_huna",
+   "type": "rules_like",
+   "from": "p_sa_wolf",
+   "to": "p_huna_wolf",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 25:3"
+   ],
+   "quote_he": "ולא חיישינן שמא במקום נקב ניקב",
+   "evidence": "explicit"
+  }
+ ]
+}

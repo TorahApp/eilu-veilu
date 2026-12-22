@@ -1,0 +1,4825 @@
+{
+ "principle": "chazaka",
+ "schema": {
+  "question": [
+   "tumah",
+   "issur",
+   "ishut",
+   "mamon",
+   "teruma",
+   "yuchasin",
+   "shabbat"
+  ],
+  "doubt": [
+   "found",
+   "feared",
+   "future",
+   "act",
+   "witnesses",
+   "witnesses_clear"
+  ],
+  "flaw": [
+   "one",
+   "two",
+   "elsewhere"
+  ],
+  "change": [
+   "gradual",
+   "at_once",
+   "due_today"
+  ],
+  "known": [
+   "yes",
+   "never"
+  ],
+  "money": [
+   "against",
+   "none"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what is being decided",
+   "values": {
+    "tumah": "impurity (טומאה)",
+    "issur": "forbidden food (איסור)",
+    "ishut": "permission to marry (אישות)",
+    "mamon": "money (ממון)",
+    "teruma": "teruma (תרומה)",
+    "yuchasin": "fitness of lineage (יוחסין)",
+    "shabbat": "the Shabbat limit (תחומין)"
+   }
+  },
+  "doubt": {
+   "label": "how the doubt arose",
+   "values": {
+    "found": "a change is found; when it happened is unknown (הרי ... לפניך)",
+    "feared": "a past change is only feared (שמא מת)",
+    "future": "a coming change is feared (שמא ימות)",
+    "act": "it is unknown whether an act took effect (ספק טבל ספק לא טבל)",
+    "witnesses": "two sets of witnesses contradict each other (תרי ותרי)",
+    "witnesses_clear": "two sets of witnesses, and the doubt can be cleared up (איכא לברורה)"
+   }
+  },
+  "flaw": {
+   "label": "flaws against the status",
+   "values": {
+    "one": "one flaw (חדא לריעותא)",
+    "two": "two flaws (תרתי לריעותא)",
+    "elsewhere": "the flaw is in something else (סכין איתרעאי, בהמה לא איתרעאי)"
+   }
+  },
+  "change": {
+   "label": "how it changes",
+   "values": {
+    "gradual": "bit by bit (חסר ואתא)",
+    "at_once": "all at once (בבת אחת)",
+    "due_today": "due to change that day (עשויה להשתנות)"
+   }
+  },
+  "known": {
+   "label": "whether the status was ever established",
+   "values": {
+    "yes": "it was (בחזקת ... עומדת)",
+    "never": "it never was (לא היתה אותה שעה מבוררת)"
+   }
+  },
+  "money": {
+   "label": "presumption of money",
+   "values": {
+    "against": "stands against the status (חזקה דממונא)",
+    "none": "not in play (ליכא חזקה דממונא)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/Chazaka.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [],
+ "frames": {
+  "abaye/plain": {
+   "authority": "abaye",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_abaye_died",
+    "p_abaye_yannai"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_abaye_died",
+     "p_abaye_yannai"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "money"
+     ],
+     "fill": {
+      "donor_died.money": "against"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "donor_died.flaw": "elsewhere",
+      "yannai_mother.flaw": "one"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "donor_died.change": "at_once",
+      "yannai_mother.change": "due_today"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "donor_died.known": "never",
+      "yannai_mother.known": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "amemar/plain": {
+   "authority": "amemar",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_amemar_bogeret"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_chullin_10b/rashi": {
+   "authority": "baraita_chullin_10b",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_plague"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_chullin_9a/plain": {
+   "authority": "baraita_chullin_9a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_simanim"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_gittin_28a/plain": {
+   "authority": "baraita_gittin_28a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_old"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_gittin_28a_hour/plain": {
+   "authority": "baraita_gittin_28a_hour",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_hour"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_bb_153a/rabba": {
+   "authority": "chachamim_bb_153a",
+   "reader": "rabba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chachamim_donor_rabba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_bb_153a/rav_huna": {
+   "authority": "chachamim_bb_153a",
+   "reader": "rav_huna",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chachamim_donor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_mikveh/plain": {
+   "authority": "chachamim_mikveh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_chachamim_barrel",
+    "p_chachamim_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_mikveh/r_elazar": {
+   "authority": "chachamim_mikveh",
+   "reader": "r_elazar",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_chachamim_barrel",
+    "p_chachamim_mikveh",
+    "p_colleagues_produce"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_colleagues_produce",
+     "p_chachamim_mikveh"
+    ],
+    [
+     "p_colleagues_produce",
+     "p_chachamim_barrel"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "produce_set_aside.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "produce_set_aside.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_niddah_2a/plain": {
+   "authority": "chachamim_niddah_2a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chachamim_woman"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_niddah_4a/plain": {
+   "authority": "chachamim_niddah_4a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chachamim_touched"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gemara_yevamot_31a/plain": {
+   "authority": "gemara_yevamot_31a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_stam_two_pairs"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "hillel/plain": {
+   "authority": "hillel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_hillel_mikveh",
+    "p_hillel_woman"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_hillel_woman",
+     "p_hillel_mikveh"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "woman_sees_blood.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_gittin_28a/plain": {
+   "authority": "mishna_gittin_28a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_old"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_yevamot_118b/rashi": {
+   "authority": "mishna_yevamot_118b",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_reports"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_yevamot_30b/abaye": {
+   "authority": "mishna_yevamot_30b",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_cowife_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_yevamot_30b/rava": {
+   "authority": "mishna_yevamot_30b",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_cowife_rava"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_akiva/plain": {
+   "authority": "r_akiva",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_akiva_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_elazar_b_r_yannai/plain": {
+   "authority": "r_elazar_b_r_yannai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_elazar_yannai_simanim"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_elazar_yannai_simanim",
+     "p_elazar_yannai_simanim"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_elazar_b_shamua/r_elazar_b_r_yannai": {
+   "authority": "r_elazar_b_shamua",
+   "reader": "r_elazar_b_r_yannai",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_elazar_produce_yannai"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_elazar_b_shamua/r_yochanan": {
+   "authority": "r_elazar_b_shamua",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_elazar_produce_yochanan"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_eruv"
+   ],
+   "unplaced": [
+    "p_meir_immersion"
+   ],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/abaye": {
+   "authority": "r_meir",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_meir_eruv",
+    "p_meir_hour"
+   ],
+   "unplaced": [
+    "p_meir_immersion"
+   ],
+   "clashing_pairs": [
+    [
+     "p_meir_hour",
+     "p_meir_eruv"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "get_before_death.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "get_before_death.known": "never"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "doubtful_eruv.change": "due_today",
+      "get_before_death.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rabba": {
+   "authority": "r_meir",
+   "reader": "rabba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_eruv_rabba"
+   ],
+   "unplaced": [
+    "p_meir_immersion"
+   ],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav_ashi": {
+   "authority": "r_meir",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_eruv"
+   ],
+   "unplaced": [
+    "p_meir_blemishes_ashi",
+    "p_meir_immersion"
+   ],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav_chisda": {
+   "authority": "r_meir",
+   "reader": "rav_chisda",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_eruv"
+   ],
+   "unplaced": [
+    "p_meir_immersion"
+   ],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav_huna": {
+   "authority": "r_meir",
+   "reader": "rav_huna",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_meir_donor",
+    "p_meir_eruv"
+   ],
+   "unplaced": [
+    "p_meir_immersion"
+   ],
+   "clashing_pairs": [
+    [
+     "p_meir_donor",
+     "p_meir_eruv"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "money"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {
+      "sick_donor.doubt": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "sick_donor.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "sick_donor.known": "never"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "doubtful_eruv.change": "due_today",
+      "sick_donor.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rava": {
+   "authority": "r_meir",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_meir_eruv_rava",
+    "p_meir_touched"
+   ],
+   "unplaced": [
+    "p_meir_blemishes_rava",
+    "p_meir_immersion"
+   ],
+   "clashing_pairs": [
+    [
+     "p_meir_eruv_rava",
+     "p_meir_touched"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "touched_at_night.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "doubtful_eruv.change": "at_once",
+      "touched_at_night.change": "due_today"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_menachem_b_yose/plain": {
+   "authority": "r_menachem_b_yose",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_menachem_dead",
+    "p_menachem_divorced"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_natan/plain": {
+   "authority": "r_natan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_natan_donor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_natan/r_elazar": {
+   "authority": "r_natan",
+   "reader": "r_elazar",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_natan_donor",
+    "p_natan_valley"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_natan_valley",
+     "p_natan_donor"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "money"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "sick_donor.known": "never"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {
+      "sick_donor.doubt": "feared",
+      "valley_entry.doubt": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "sick_donor.flaw": "one",
+      "valley_entry.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "sick_donor.change": "due_today",
+      "valley_entry.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/plain": {
+   "authority": "r_shimon",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_shimon_eruv",
+    "p_shimon_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_mikveh",
+     "p_shimon_eruv"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "doubtful_eruv.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_chanina_of_sura": {
+   "authority": "r_shimon",
+   "reader": "rav_chanina_of_sura",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_shimon_barrel",
+    "p_shimon_eruv",
+    "p_shimon_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_barrel",
+     "p_shimon_eruv"
+    ],
+    [
+     "p_shimon_mikveh",
+     "p_shimon_eruv"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "doubtful_eruv.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yaakov/plain": {
+   "authority": "r_yaakov",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yaakov_donor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yaakov/r_elazar": {
+   "authority": "r_yaakov",
+   "reader": "r_elazar",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_yaakov_donor",
+    "p_yaakov_valley"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yaakov_valley",
+     "p_yaakov_donor"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "money"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "sick_donor.known": "never"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {
+      "sick_donor.doubt": "feared",
+      "valley_entry.doubt": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "sick_donor.flaw": "one",
+      "valley_entry.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "sick_donor.change": "due_today",
+      "valley_entry.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua/plain": {
+   "authority": "r_yehoshua",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "money"
+   ],
+   "rows": [
+    "p_yehoshua_blemishes"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua/rava": {
+   "authority": "r_yehoshua",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "money"
+   ],
+   "rows": [
+    "p_yehoshua_blemishes",
+    "p_yehoshua_raped",
+    "p_yehoshua_spot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehoshua_raped",
+     "p_yehoshua_spot"
+    ],
+    [
+     "p_yehoshua_spot",
+     "p_yehoshua_blemishes"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "money"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "brides_blemishes.flaw": "elsewhere",
+      "bright_spot.flaw": "one",
+      "raped_after_betrothal.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "brides_blemishes.change": "at_once",
+      "bright_spot.change": "due_today",
+      "raped_after_betrothal.change": "at_once"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "brides_blemishes.known": "never",
+      "bright_spot.known": "yes",
+      "raped_after_betrothal.known": "never"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/plain": {
+   "authority": "r_yehuda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_eruv"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/abaye": {
+   "authority": "r_yehuda",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_yehuda_eruv",
+    "p_yehuda_hour"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_hour",
+     "p_yehuda_eruv"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "get_before_death.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "get_before_death.known": "never"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "doubtful_eruv.change": "due_today",
+      "get_before_death.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/abaye": {
+   "authority": "r_yochanan",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_divorced_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rav_assi": {
+   "authority": "r_yochanan",
+   "reader": "rav_assi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "doubt"
+   ],
+   "rows": [
+    "p_yochanan_divorced_assi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yonatan_b_elazar/plain": {
+   "authority": "r_yonatan_b_elazar",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yonatan_plague"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/plain": {
+   "authority": "r_yose",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "known"
+   ],
+   "rows": [
+    "p_yose_eruv"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/rava": {
+   "authority": "r_yose",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "known"
+   ],
+   "rows": [
+    "p_yose_eruv",
+    "p_yose_immersion"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/plain": {
+   "authority": "rabba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_rabba_died",
+    "p_rabba_two_pairs"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rabba_died",
+     "p_rabba_two_pairs"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "donor_died.known": "never"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "money"
+     ],
+     "fill": {
+      "donor_died.money": "against"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "donor_died.flaw": "elsewhere",
+      "get_thrown_two_pairs.flaw": "one"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "donor_died.change": "at_once",
+      "get_thrown_two_pairs.change": "due_today"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain #p_gamliel_raped": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_gamliel_raped"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_blemishes",
+    "p_gamliel_raped"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain #p_gamliel_raped_migo": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_gamliel_raped_migo"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_blemishes"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/shmuel": {
+   "authority": "rabban_gamliel",
+   "reader": "shmuel",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_blemishes"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "doubt",
+    "money"
+   ],
+   "rows": [
+    "p_rambam_barrel",
+    "p_rambam_cowife",
+    "p_rambam_dead",
+    "p_rambam_died",
+    "p_rambam_divorced",
+    "p_rambam_donkey",
+    "p_rambam_donor",
+    "p_rambam_hour",
+    "p_rambam_mikveh",
+    "p_rambam_old",
+    "p_rambam_plague",
+    "p_rambam_produce",
+    "p_rambam_raped",
+    "p_rambam_reports",
+    "p_rambam_simanim",
+    "p_rambam_son",
+    "p_rambam_spot",
+    "p_rambam_touched",
+    "p_rambam_wolf",
+    "p_rambam_woman"
+   ],
+   "unplaced": [
+    "p_rambam_knife",
+    "p_rambam_immersion",
+    "p_rambam_blemishes",
+    "p_rambam_siege"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_plague",
+     "p_rambam_woman"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_mikveh"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_barrel"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_produce"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_woman"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_mikveh"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_barrel"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_produce"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_woman"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_mikveh"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_barrel"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_produce"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_mikveh"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_barrel"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_produce"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_old",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_old",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_old",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_old",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_cowife",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_cowife",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_cowife",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_cowife",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_dead",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_dead",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_dead",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_dead",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_divorced",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_touched",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_touched",
+     "p_rambam_reports"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question",
+      "flaw"
+     ],
+     "fill": {
+      "bright_spot.flaw": "one",
+      "cow_for_donkey.flaw": "elsewhere",
+      "cowife_doubtful_divorce.flaw": "one",
+      "donor_died.flaw": "one",
+      "get_before_death.flaw": "elsewhere",
+      "get_old_husband.flaw": "elsewhere",
+      "house_plague.flaw": "elsewhere",
+      "produce_set_aside.flaw": "one",
+      "raped_after_betrothal.flaw": "one",
+      "sick_donor.flaw": "elsewhere",
+      "son_abroad.flaw": "elsewhere",
+      "touched_at_night.flaw": "two",
+      "two_say_dead.flaw": "one",
+      "two_say_divorced.flaw": "elsewhere",
+      "unchecked_simanim.question": "issur",
+      "wife_reports_deaths.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "change"
+     ],
+     "fill": {
+      "bright_spot.change": "due_today",
+      "cow_for_donkey.change": "at_once",
+      "cowife_doubtful_divorce.change": "due_today",
+      "donor_died.change": "due_today",
+      "get_before_death.change": "at_once",
+      "get_old_husband.change": "at_once",
+      "produce_set_aside.change": "due_today",
+      "raped_after_betrothal.change": "due_today",
+      "sick_donor.change": "at_once",
+      "son_abroad.change": "at_once",
+      "touched_at_night.change": "gradual",
+      "two_say_dead.change": "due_today",
+      "two_say_divorced.change": "at_once",
+      "unchecked_simanim.question": "issur",
+      "wife_reports_deaths.change": "at_once",
+      "woman_sees_blood.change": "due_today"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "doubt",
+    "money"
+   ],
+   "rows": [
+    "p_rambam_barrel",
+    "p_rambam_cowife",
+    "p_rambam_dead",
+    "p_rambam_died",
+    "p_rambam_divorced",
+    "p_rambam_donkey",
+    "p_rambam_donor",
+    "p_rambam_hour",
+    "p_rambam_mikveh",
+    "p_rambam_old",
+    "p_rambam_plague",
+    "p_rambam_produce",
+    "p_rambam_raped",
+    "p_rambam_reports",
+    "p_rambam_simanim",
+    "p_rambam_son",
+    "p_rambam_spot",
+    "p_rambam_touched",
+    "p_rambam_wolf",
+    "p_rambam_woman"
+   ],
+   "unplaced": [
+    "p_rambam_knife",
+    "p_rambam_immersion",
+    "p_rambam_blemishes",
+    "p_rambam_siege"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_plague",
+     "p_rambam_woman"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_mikveh"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_barrel"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_produce"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_plague",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_woman"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_mikveh"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_barrel"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_produce"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_wolf",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_woman"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_mikveh"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_barrel"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_produce"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_simanim",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_mikveh"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_woman",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_barrel"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_produce"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_mikveh",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_barrel",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_donor"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_produce",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_died"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_raped"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_donor",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_died",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_spot"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_raped",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_spot",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_old"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_old",
+     "p_rambam_hour"
+    ],
+    [
+     "p_rambam_old",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_old",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_old",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_cowife"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_dead"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_hour",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_cowife",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_cowife",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_cowife",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_cowife",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_dead",
+     "p_rambam_divorced"
+    ],
+    [
+     "p_rambam_dead",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_dead",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_dead",
+     "p_rambam_reports"
+    ],
+    [
+     "p_rambam_divorced",
+     "p_rambam_touched"
+    ],
+    [
+     "p_rambam_touched",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_touched",
+     "p_rambam_reports"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question",
+      "flaw"
+     ],
+     "fill": {
+      "bright_spot.flaw": "one",
+      "cow_for_donkey.flaw": "elsewhere",
+      "cowife_doubtful_divorce.flaw": "one",
+      "donor_died.flaw": "one",
+      "get_before_death.flaw": "elsewhere",
+      "get_old_husband.flaw": "elsewhere",
+      "house_plague.flaw": "elsewhere",
+      "produce_set_aside.flaw": "one",
+      "raped_after_betrothal.flaw": "one",
+      "sick_donor.flaw": "elsewhere",
+      "son_abroad.flaw": "elsewhere",
+      "touched_at_night.flaw": "two",
+      "two_say_dead.flaw": "one",
+      "two_say_divorced.flaw": "elsewhere",
+      "unchecked_simanim.question": "issur",
+      "wife_reports_deaths.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "change"
+     ],
+     "fill": {
+      "bright_spot.change": "due_today",
+      "cow_for_donkey.change": "at_once",
+      "cowife_doubtful_divorce.change": "due_today",
+      "donor_died.change": "due_today",
+      "get_before_death.change": "at_once",
+      "get_old_husband.change": "at_once",
+      "produce_set_aside.change": "due_today",
+      "raped_after_betrothal.change": "due_today",
+      "sick_donor.change": "at_once",
+      "son_abroad.change": "at_once",
+      "touched_at_night.change": "gradual",
+      "two_say_dead.change": "due_today",
+      "two_say_divorced.change": "at_once",
+      "unchecked_simanim.question": "issur",
+      "wife_reports_deaths.change": "at_once",
+      "woman_sees_blood.change": "due_today"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashi/plain": {
+   "authority": "rashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashi_yannai"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/plain": {
+   "authority": "rav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "change"
+   ],
+   "rows": [
+    "p_rav_bogeret"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_acha_bar_yaakov/rashi": {
+   "authority": "rav_acha_bar_yaakov",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_acha_plague"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/plain": {
+   "authority": "rav_ashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_ashi_bogeret",
+    "p_ashi_shatya"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ashi_bogeret",
+     "p_ashi_shatya"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "bar_shatya.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "bar_shatya.change": "at_once"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "bogeret_found.known": "never"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "money"
+     ],
+     "fill": {
+      "bar_shatya.money": "against"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_chisda/plain": {
+   "authority": "rav_chisda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chisda_knife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/plain": {
+   "authority": "rav_huna",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_huna_knife",
+    "p_huna_simanim",
+    "p_huna_wolf"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_nachman/plain": {
+   "authority": "rav_nachman",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nachman_shatya"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/plain": {
+   "authority": "rav_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yosef_two_pairs"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_rema_donor",
+    "p_rema_estate",
+    "p_rema_shatya",
+    "p_rema_simanim",
+    "p_rema_slaughterer",
+    "p_rema_vessel",
+    "p_rema_witness",
+    "p_rema_wolf"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_wolf",
+     "p_rema_donor"
+    ],
+    [
+     "p_rema_simanim",
+     "p_rema_donor"
+    ],
+    [
+     "p_rema_slaughterer",
+     "p_rema_donor"
+    ],
+    [
+     "p_rema_donor",
+     "p_rema_shatya"
+    ],
+    [
+     "p_rema_donor",
+     "p_rema_estate"
+    ],
+    [
+     "p_rema_donor",
+     "p_rema_witness"
+    ],
+    [
+     "p_rema_donor",
+     "p_rema_vessel"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {
+      "sick_donor.doubt": "future"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "sick_donor.known": "never"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "money"
+     ],
+     "fill": {
+      "bar_shatya.money": "none",
+      "son_abroad_estate.money": "none",
+      "witness_found_unfit.money": "none"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "bar_shatya.flaw": "one",
+      "sick_donor.flaw": "elsewhere",
+      "slaughterer_found_ignorant.flaw": "one",
+      "son_abroad_estate.flaw": "one",
+      "unchecked_simanim.flaw": "one",
+      "vessel_of_forbidden_egg.flaw": "one",
+      "witness_found_unfit.flaw": "one"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "bar_shatya.change": "at_once",
+      "sick_donor.change": "due_today",
+      "slaughterer_found_ignorant.change": "at_once",
+      "son_abroad_estate.change": "at_once",
+      "unchecked_simanim.change": "at_once",
+      "vessel_of_forbidden_egg.change": "at_once",
+      "witness_found_unfit.change": "at_once",
+      "wolf_innards.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/tosafot": {
+   "authority": "ri",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ri_yannai"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/beit_yosef": {
+   "authority": "rif",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rif_died"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/beit_yosef": {
+   "authority": "rosh",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rosh_died"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/plain #p_shammai_woman": {
+   "authority": "shammai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_shammai_woman"
+   ],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_shammai_mikveh",
+    "p_shammai_woman"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shammai_woman",
+     "p_shammai_mikveh"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "woman_sees_blood.change": "at_once"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/plain #p_shammai_woman_feels": {
+   "authority": "shammai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_shammai_woman_feels"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_shammai_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/plain #p_shammai_woman_out": {
+   "authority": "shammai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_shammai_woman_out"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_shammai_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shammai/rava": {
+   "authority": "shammai",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_shammai_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_shmuel_barrel",
+    "p_shmuel_bogeret",
+    "p_shmuel_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_mikveh",
+     "p_shmuel_bogeret"
+    ],
+    [
+     "p_shmuel_barrel",
+     "p_shmuel_bogeret"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "bogeret_found.known": "never"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/rashi": {
+   "authority": "shmuel",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_shmuel_barrel",
+    "p_shmuel_bogeret",
+    "p_shmuel_donkey_rashi",
+    "p_shmuel_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_donkey_rashi",
+     "p_shmuel_mikveh"
+    ],
+    [
+     "p_shmuel_donkey_rashi",
+     "p_shmuel_barrel"
+    ],
+    [
+     "p_shmuel_donkey_rashi",
+     "p_shmuel_bogeret"
+    ],
+    [
+     "p_shmuel_mikveh",
+     "p_shmuel_bogeret"
+    ],
+    [
+     "p_shmuel_barrel",
+     "p_shmuel_bogeret"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "cow_for_donkey.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "cow_for_donkey.change": "at_once"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known",
+      "money"
+     ],
+     "fill": {
+      "bogeret_found.known": "never",
+      "cow_for_donkey.money": "against"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/rif": {
+   "authority": "shmuel",
+   "reader": "rif",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "flaw"
+   ],
+   "rows": [
+    "p_shmuel_barrel",
+    "p_shmuel_bogeret",
+    "p_shmuel_donkey_rif",
+    "p_shmuel_mikveh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_donkey_rif",
+     "p_shmuel_bogeret"
+    ],
+    [
+     "p_shmuel_mikveh",
+     "p_shmuel_bogeret"
+    ],
+    [
+     "p_shmuel_barrel",
+     "p_shmuel_bogeret"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "cow_for_donkey.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "cow_for_donkey.change": "at_once"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "known"
+     ],
+     "fill": {
+      "bogeret_found.known": "never"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "doubt",
+    "change",
+    "known"
+   ],
+   "rows": [
+    "p_sa_bogeret",
+    "p_sa_cheese",
+    "p_sa_cowife",
+    "p_sa_dead",
+    "p_sa_died",
+    "p_sa_divorced",
+    "p_sa_donkey",
+    "p_sa_eruv",
+    "p_sa_fringes",
+    "p_sa_immersion",
+    "p_sa_mikveh",
+    "p_sa_old",
+    "p_sa_raped",
+    "p_sa_reports",
+    "p_sa_simanim",
+    "p_sa_son",
+    "p_sa_wolf"
+   ],
+   "unplaced": [
+    "p_sa_knife",
+    "p_sa_blemishes",
+    "p_sa_siege"
+   ],
+   "clashing_pairs": [
+    [
+     "p_sa_wolf",
+     "p_sa_mikveh"
+    ],
+    [
+     "p_sa_wolf",
+     "p_sa_bogeret"
+    ],
+    [
+     "p_sa_wolf",
+     "p_sa_donkey"
+    ],
+    [
+     "p_sa_wolf",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_wolf",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_simanim",
+     "p_sa_mikveh"
+    ],
+    [
+     "p_sa_simanim",
+     "p_sa_bogeret"
+    ],
+    [
+     "p_sa_simanim",
+     "p_sa_donkey"
+    ],
+    [
+     "p_sa_simanim",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_simanim",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_immersion",
+     "p_sa_mikveh"
+    ],
+    [
+     "p_sa_immersion",
+     "p_sa_bogeret"
+    ],
+    [
+     "p_sa_immersion",
+     "p_sa_donkey"
+    ],
+    [
+     "p_sa_immersion",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_immersion",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_died"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_raped"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_old"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_divorced"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_eruv"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_cheese"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_reports"
+    ],
+    [
+     "p_sa_mikveh",
+     "p_sa_fringes"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_died"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_raped"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_old"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_divorced"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_eruv"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_cheese"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_reports"
+    ],
+    [
+     "p_sa_bogeret",
+     "p_sa_fringes"
+    ],
+    [
+     "p_sa_died",
+     "p_sa_donkey"
+    ],
+    [
+     "p_sa_died",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_died",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_raped",
+     "p_sa_donkey"
+    ],
+    [
+     "p_sa_raped",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_raped",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_old"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_divorced"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_eruv"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_cheese"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_reports"
+    ],
+    [
+     "p_sa_donkey",
+     "p_sa_fringes"
+    ],
+    [
+     "p_sa_old",
+     "p_sa_cowife"
+    ],
+    [
+     "p_sa_old",
+     "p_sa_dead"
+    ],
+    [
+     "p_sa_cowife",
+     "p_sa_divorced"
+    ],
+    [
+     "p_sa_cowife",
+     "p_sa_eruv"
+    ],
+    [
+     "p_sa_cowife",
+     "p_sa_cheese"
+    ],
+    [
+     "p_sa_cowife",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_cowife",
+     "p_sa_reports"
+    ],
+    [
+     "p_sa_cowife",
+     "p_sa_fringes"
+    ],
+    [
+     "p_sa_dead",
+     "p_sa_divorced"
+    ],
+    [
+     "p_sa_dead",
+     "p_sa_eruv"
+    ],
+    [
+     "p_sa_dead",
+     "p_sa_cheese"
+    ],
+    [
+     "p_sa_dead",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_dead",
+     "p_sa_reports"
+    ],
+    [
+     "p_sa_dead",
+     "p_sa_fringes"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "doubt",
+      "change"
+     ],
+     "fill": {
+      "cheese_from_trefa.change": "at_once",
+      "cow_for_donkey.change": "due_today",
+      "cowife_doubtful_divorce.change": "due_today",
+      "doubtful_eruv.change": "at_once",
+      "doubtful_immersion.change": "at_once",
+      "raped_after_betrothal.change": "at_once",
+      "unchecked_simanim.change": "at_once",
+      "wife_reports_deaths.doubt": "feared",
+      "wolf_innards.change": "at_once"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change",
+      "known"
+     ],
+     "fill": {
+      "bogeret_found.known": "never",
+      "cheese_from_trefa.change": "at_once",
+      "cow_for_donkey.change": "gradual",
+      "cowife_doubtful_divorce.change": "due_today",
+      "donor_died.change": "at_once",
+      "doubtful_eruv.change": "at_once",
+      "doubtful_immersion.change": "at_once",
+      "fringes_on_shabbat.change": "at_once",
+      "get_old_husband.change": "at_once",
+      "raped_after_betrothal.change": "at_once",
+      "son_abroad.change": "at_once",
+      "two_say_dead.change": "due_today",
+      "two_say_divorced.change": "at_once",
+      "unchecked_simanim.change": "at_once",
+      "wife_reports_deaths.change": "at_once",
+      "wolf_innards.change": "at_once"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "doubt",
+      "known"
+     ],
+     "fill": {
+      "raped_after_betrothal.known": "never",
+      "unchecked_simanim.question": "issur",
+      "wife_reports_deaths.doubt": "feared"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "doubt",
+      "money"
+     ],
+     "fill": {
+      "cow_for_donkey.money": "none",
+      "unchecked_simanim.question": "issur",
+      "wife_reports_deaths.doubt": "feared"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "flaw"
+     ],
+     "fill": {
+      "cow_for_donkey.flaw": "one",
+      "cowife_doubtful_divorce.flaw": "two",
+      "donor_died.flaw": "elsewhere",
+      "doubtful_immersion.flaw": "elsewhere",
+      "fringes_on_shabbat.question": "issur",
+      "get_old_husband.flaw": "elsewhere",
+      "raped_after_betrothal.flaw": "elsewhere",
+      "son_abroad.flaw": "elsewhere",
+      "two_say_dead.flaw": "two",
+      "two_say_divorced.flaw": "elsewhere",
+      "unchecked_simanim.question": "issur",
+      "wife_reports_deaths.flaw": "elsewhere"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "change"
+     ],
+     "fill": {
+      "cow_for_donkey.change": "due_today",
+      "cowife_doubtful_divorce.change": "gradual",
+      "donor_died.change": "at_once",
+      "doubtful_immersion.change": "at_once",
+      "fringes_on_shabbat.question": "issur",
+      "get_old_husband.change": "at_once",
+      "raped_after_betrothal.change": "at_once",
+      "son_abroad.change": "at_once",
+      "two_say_dead.change": "gradual",
+      "two_say_divorced.change": "at_once",
+      "unchecked_simanim.question": "issur",
+      "wife_reports_deaths.change": "at_once"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw",
+      "change"
+     ],
+     "fill": {
+      "cheese_from_trefa.flaw": "elsewhere",
+      "cow_for_donkey.flaw": "two",
+      "cowife_doubtful_divorce.change": "gradual",
+      "cowife_doubtful_divorce.flaw": "one",
+      "donor_died.flaw": "elsewhere",
+      "doubtful_eruv.change": "at_once",
+      "doubtful_immersion.flaw": "elsewhere",
+      "fringes_on_shabbat.flaw": "elsewhere",
+      "get_old_husband.flaw": "elsewhere",
+      "raped_after_betrothal.flaw": "elsewhere",
+      "son_abroad.flaw": "elsewhere",
+      "two_say_dead.change": "gradual",
+      "two_say_dead.flaw": "one",
+      "two_say_divorced.flaw": "elsewhere",
+      "unchecked_simanim.flaw": "elsewhere",
+      "wife_reports_deaths.flaw": "elsewhere",
+      "wolf_innards.change": "at_once"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw",
+      "known"
+     ],
+     "fill": {
+      "bogeret_found.known": "never",
+      "cheese_from_trefa.flaw": "elsewhere",
+      "cheese_from_trefa.known": "never",
+      "cow_for_donkey.flaw": "two",
+      "cowife_doubtful_divorce.flaw": "elsewhere",
+      "donor_died.flaw": "elsewhere",
+      "donor_died.known": "never",
+      "doubtful_immersion.flaw": "one",
+      "fringes_on_shabbat.flaw": "one",
+      "get_old_husband.flaw": "one",
+      "raped_after_betrothal.flaw": "elsewhere",
+      "raped_after_betrothal.known": "never",
+      "son_abroad.flaw": "one",
+      "two_say_dead.flaw": "elsewhere",
+      "two_say_divorced.flaw": "one",
+      "unchecked_simanim.flaw": "one",
+      "wife_reports_deaths.flaw": "one"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tanna_kamma_ketubot_22b/plain": {
+   "authority": "tanna_kamma_ketubot_22b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tk_dead",
+    "p_tk_divorced"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tanna_kamma_ketubot_75b/rabbeinu_tam": {
+   "authority": "tanna_kamma_ketubot_75b",
+   "reader": "rabbeinu_tam",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tk_spot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "change",
+    "known"
+   ],
+   "rows": [
+    "p_tosafot_cheese",
+    "p_tosafot_mikveh",
+    "p_tosafot_plague"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_plague",
+     "p_tosafot_mikveh"
+    ],
+    [
+     "p_tosafot_plague",
+     "p_tosafot_cheese"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "cheese_from_trefa.change": "due_today"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "doubt"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "flaw"
+     ],
+     "fill": {
+      "cheese_from_trefa.flaw": "one",
+      "house_plague.flaw": "elsewhere"
+     },
+     "degenerate": true
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_hillel_woman_mikveh": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "flaw"
+   ],
+   "by": "values",
+   "frames": {
+    "p_hillel_woman": "fits",
+    "p_hillel_mikveh": "fits"
+   }
+  },
+  "l_meir_eruv_immersion": {
+   "kind": "unchecked"
+  },
+  "l_meir_eruv_touched": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "question"
+   ],
+   "by": "values",
+   "frames": {
+    "p_meir_eruv": "fits",
+    "p_meir_touched": "fits"
+   }
+  },
+  "l_rambam_barrel_mikveh": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "question"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_barrel": "no_fit",
+    "p_rambam_mikveh": "no_fit"
+   }
+  },
+  "l_shammai_woman_barrel": {
+   "kind": "dropped_end",
+   "row": "p_shammai_barrel",
+   "separation": "named",
+   "features": [
+    "flaw"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shammai_woman": "fits",
+    "p_shammai_barrel": "no_fit"
+   },
+   "reinstated": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_shammai_mikveh"
+    ]
+   }
+  },
+  "l_shammai_woman_mikveh": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "flaw"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shammai_woman": "fits",
+    "p_shammai_mikveh": "fits"
+   }
+  },
+  "l_shmuel_bogeret_barrel": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "flaw"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shmuel_bogeret": "fits",
+    "p_shmuel_barrel": "fits"
+   }
+  },
+  "l_shmuel_bogeret_donkey": {
+   "kind": "dropped_end",
+   "row": "p_shmuel_donkey_yehuda",
+   "separation": "unnamed",
+   "features": [
+    "question"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shmuel_bogeret": "fits",
+    "p_shmuel_donkey_yehuda": "fits"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "cow_for_donkey.flaw"
+    ]
+   }
+  },
+  "l_shmuel_bogeret_mikveh": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "flaw"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shmuel_bogeret": "fits",
+    "p_shmuel_mikveh": "fits"
+   }
+  },
+  "l_tosafot_plague_mikveh": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "change"
+   ],
+   "by": "values",
+   "frames": {
+    "p_tosafot_plague": "fits_if_filled",
+    "p_tosafot_mikveh": "fits_if_filled"
+   }
+  },
+  "l_yose_immersion_eruv": {
+   "kind": "answered",
+   "separation": "no_clash"
+  }
+ },
+ "drops": [
+  {
+   "row": "p_mishna_cowife_rabba",
+   "frame": "mishna_yevamot_30b/rabba",
+   "reading": {
+    "authority": "mishna_yevamot_30b",
+    "reader": "rabba",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "doubt",
+    "flaw",
+    "change",
+    "known",
+    "money"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rava_hour_first",
+   "frame": "rava/plain",
+   "reading": {
+    "authority": "rava",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "doubt",
+    "flaw",
+    "change",
+    "known",
+    "money"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_shammai_barrel",
+   "frame": "shammai/plain #p_shammai_woman",
+   "reading": {
+    "authority": "shammai",
+    "reader": "plain",
+    "branch": null,
+    "kept": [
+     "p_shammai_woman"
+    ],
+    "paired": false
+   },
+   "kind": "conflicts",
+   "S": [
+    "flaw"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": [
+    [
+     "p_shammai_barrel",
+     "p_shammai_mikveh"
+    ]
+   ]
+  },
+  {
+   "row": "p_shmuel_donkey_yehuda",
+   "frame": "shmuel/rav_yehuda",
+   "reading": {
+    "authority": "shmuel",
+    "reader": "rav_yehuda",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "flaw"
+   ],
+   "on": "named",
+   "fill": {
+    "cow_for_donkey.flaw": "elsewhere"
+   },
+   "core": []
+  },
+  {
+   "row": "p_tarfon_mikveh",
+   "frame": "r_tarfon/plain",
+   "reading": {
+    "authority": "r_tarfon",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "doubt",
+    "flaw",
+    "change",
+    "known",
+    "money"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "cow_for_donkey.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh",
+    "shmuel/rashi",
+    "shmuel/rif"
+   ]
+  },
+  {
+   "slot": "bright_spot.flaw",
+   "value": "one",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "cowife_doubtful_divorce.flaw",
+   "value": "one",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "donor_died.flaw",
+   "value": "one",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "get_before_death.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "get_old_husband.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "house_plague.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "produce_set_aside.flaw",
+   "value": "one",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "raped_after_betrothal.flaw",
+   "value": "one",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "sick_donor.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "son_abroad.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "touched_at_night.flaw",
+   "value": "two",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "two_say_dead.flaw",
+   "value": "one",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "two_say_divorced.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "unchecked_simanim.question",
+   "value": "issur",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "wife_reports_deaths.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "cheese_from_trefa.change",
+   "value": "at_once",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "cheese_from_trefa.change",
+   "value": "due_today",
+   "needed_by": [
+    "tosafot/plain"
+   ]
+  },
+  {
+   "slot": "cow_for_donkey.change",
+   "value": "due_today",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "cowife_doubtful_divorce.change",
+   "value": "due_today",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "doubtful_eruv.change",
+   "value": "at_once",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "doubtful_immersion.change",
+   "value": "at_once",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "produce_set_aside.flaw",
+   "value": "elsewhere",
+   "needed_by": [
+    "chachamim_mikveh/r_elazar"
+   ]
+  },
+  {
+   "slot": "raped_after_betrothal.change",
+   "value": "at_once",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "sick_donor.doubt",
+   "value": "future",
+   "needed_by": [
+    "rema/plain"
+   ]
+  },
+  {
+   "slot": "unchecked_simanim.change",
+   "value": "at_once",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "wife_reports_deaths.doubt",
+   "value": "feared",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "wolf_innards.change",
+   "value": "at_once",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  }
+ ]
+}

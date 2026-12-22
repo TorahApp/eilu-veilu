@@ -1,0 +1,86 @@
+{
+ "case": {
+  "id": "bright_spot",
+  "title": "White hair or spot first",
+  "summary": "A bright spot that came before the white hair in it is impure; if the hair came first, it is pure. What if the order is unknown? The Tanna kamma: impure. R. Yehoshua says 'keheh', which Rabba explains as pure. The status asked about is the body's, as clear of plague.",
+  "refs": [
+   "Ketubot 75b:5"
+  ],
+  "features": {
+   "question": "tumah",
+   "doubt": "found",
+   "money": "none"
+  },
+  "features_note": "Impurity. The case is cited as one 'היכא דליכא חזקה דממונא' (Ketubot 75b:5). The spot and the hair are both there; only their order is unknown."
+ },
+ "positions": [
+  {
+   "id": "p_yehoshua_spot",
+   "authority": "r_yehoshua",
+   "case": "bright_spot",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 75b:5"
+   ],
+   "quote_he": "אבל היכא דליכא חזקה דממונא — אזיל רבי יהושע בתר חזקה דגופא",
+   "note": "That 'כהה' means pure is Rabba's explanation (75b:5). Tosafot (75b:5:2) add that he follows the body's status even against a standing status of impurity."
+  },
+  {
+   "id": "p_tk_spot",
+   "authority": "tanna_kamma_ketubot_75b",
+   "case": "bright_spot",
+   "stance": "ein",
+   "according_to": "rabbeinu_tam",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ketubot 75b:5",
+    "Tosafot on Ketubot 75b:5:2"
+   ],
+   "quote_he": "דהכא מיירי כשנזקק לטומאה",
+   "note": "His own ruling: 'ספק — טמא'. Rabbeinu Tam asks why he does not leave the body in its status, and answers that this person was already confirmed impure from an earlier plague."
+  },
+  {
+   "id": "p_rambam_spot",
+   "authority": "rambam",
+   "case": "bright_spot",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Defilement by Leprosy 2:9"
+   ],
+   "quote_he": "הרי זו טמא. ויראה לי שטמאתו בספק"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehoshua_tk_spot",
+   "type": "opposes",
+   "from": "p_yehoshua_spot",
+   "to": "p_tk_spot",
+   "refs": [
+    "Ketubot 75b:5"
+   ],
+   "quote_he": "ספק — טמא. ורבי יהושע אומר: כהה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_spot_tk",
+   "type": "rules_like",
+   "from": "p_rambam_spot",
+   "to": "p_tk_spot",
+   "according_to": "kesef_mishneh",
+   "stance_note": "The Rambam rules impure like the Tanna kamma but adds, as his own view, that the impurity is one of doubt.",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Defilement by Leprosy 2:9:2"
+   ],
+   "quote_he": "הרי זה טמא. שם בסוף הפרק וכתנא קמא",
+   "evidence": "commentator"
+  }
+ ]
+}

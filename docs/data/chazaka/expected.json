@@ -1,0 +1,876 @@
+{
+ "candidates": {
+  "answered": [
+   "p_rava_hour_first vs p_rava_old (same_authority)",
+   "p_shammai_barrel vs p_shammai_mikveh (same_authority)"
+  ],
+  "explained": [
+   "p_ashi_bogeret<=p_rav_bogeret vs p_ashi_shatya (inherited)",
+   "p_meir_blemishes_ashi vs p_meir_touched (cross_reader)",
+   "p_meir_donor<=p_natan_donor vs p_meir_eruv_rabba (inherited)",
+   "p_meir_eruv_rabba vs p_meir_touched (cross_reader)",
+   "p_rambam_barrel vs p_rambam_divorced (same_authority)",
+   "p_rambam_barrel vs p_rambam_donor (same_authority)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_divorced (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_donor (inherited)",
+   "p_rambam_cowife vs p_rambam_divorced (same_authority)",
+   "p_rambam_cowife vs p_rambam_donor (same_authority)",
+   "p_rambam_dead vs p_rambam_divorced (same_authority)",
+   "p_rambam_dead vs p_rambam_donkey (same_authority)",
+   "p_rambam_dead vs p_rambam_donor (same_authority)",
+   "p_rambam_dead vs p_rambam_mikveh (same_authority)",
+   "p_rambam_dead vs p_rambam_old (same_authority)",
+   "p_rambam_dead vs p_rambam_raped (same_authority)",
+   "p_rambam_dead vs p_rambam_reports (same_authority)",
+   "p_rambam_dead vs p_rambam_touched (same_authority)",
+   "p_rambam_divorced vs p_rambam_donkey (same_authority)",
+   "p_rambam_divorced vs p_rambam_donor (same_authority)",
+   "p_rambam_divorced vs p_rambam_hour (same_authority)",
+   "p_rambam_divorced vs p_rambam_mikveh (same_authority)",
+   "p_rambam_divorced vs p_rambam_produce (same_authority)",
+   "p_rambam_divorced vs p_rambam_spot (same_authority)",
+   "p_rambam_divorced vs p_rambam_touched (same_authority)",
+   "p_rambam_divorced vs p_rambam_woman (same_authority)",
+   "p_rambam_donkey vs p_rambam_old (same_authority)",
+   "p_rambam_donkey vs p_rambam_raped (same_authority)",
+   "p_rambam_donkey vs p_rambam_reports (same_authority)",
+   "p_rambam_donor vs p_rambam_old (same_authority)",
+   "p_rambam_donor vs p_rambam_plague (same_authority)",
+   "p_rambam_donor vs p_rambam_produce (same_authority)",
+   "p_rambam_donor vs p_rambam_raped (same_authority)",
+   "p_rambam_donor vs p_rambam_reports (same_authority)",
+   "p_rambam_donor vs p_rambam_simanim (same_authority)",
+   "p_rambam_donor vs p_rambam_son (same_authority)",
+   "p_rambam_donor vs p_rambam_spot (same_authority)",
+   "p_rambam_donor vs p_rambam_wolf (same_authority)",
+   "p_rambam_donor vs p_rambam_woman (same_authority)",
+   "p_rambam_mikveh vs p_rambam_old (same_authority)",
+   "p_rambam_mikveh vs p_rambam_raped (same_authority)",
+   "p_rambam_mikveh vs p_rambam_reports (same_authority)",
+   "p_rambam_old vs p_rambam_touched (same_authority)",
+   "p_rambam_raped vs p_rambam_touched (same_authority)",
+   "p_rambam_reports vs p_rambam_touched (same_authority)",
+   "p_sa_bogeret vs p_sa_cheese (same_authority)",
+   "p_sa_bogeret vs p_sa_dead (same_authority)",
+   "p_sa_bogeret vs p_sa_divorced (same_authority)",
+   "p_sa_bogeret vs p_sa_old (same_authority)",
+   "p_sa_bogeret vs p_sa_raped (same_authority)",
+   "p_sa_bogeret vs p_sa_reports (same_authority)",
+   "p_sa_cheese vs p_sa_dead (same_authority)",
+   "p_sa_cheese vs p_sa_donkey (same_authority)",
+   "p_sa_cowife vs p_sa_divorced (same_authority)",
+   "p_sa_dead vs p_sa_divorced (same_authority)",
+   "p_sa_dead vs p_sa_donkey (same_authority)",
+   "p_sa_dead vs p_sa_eruv (same_authority)",
+   "p_sa_dead vs p_sa_old (same_authority)",
+   "p_sa_dead vs p_sa_raped (same_authority)",
+   "p_sa_dead vs p_sa_reports (same_authority)",
+   "p_sa_divorced vs p_sa_donkey (same_authority)",
+   "p_sa_divorced vs p_sa_mikveh (same_authority)",
+   "p_sa_donkey vs p_sa_eruv (same_authority)",
+   "p_sa_donkey vs p_sa_old (same_authority)",
+   "p_sa_donkey vs p_sa_raped (same_authority)",
+   "p_sa_donkey vs p_sa_reports (same_authority)",
+   "p_shmuel_barrel vs p_shmuel_donkey_rashi (same_authority)",
+   "p_shmuel_bogeret vs p_shmuel_donkey_rashi (same_authority)",
+   "p_shmuel_bogeret vs p_shmuel_donkey_rif (same_authority)",
+   "p_shmuel_donkey_rashi vs p_shmuel_mikveh (same_authority)",
+   "p_tosafot_cheese vs p_tosafot_plague (same_authority)",
+   "p_yehoshua_blemishes vs p_yehoshua_spot (same_authority)",
+   "p_yehoshua_raped vs p_yehoshua_spot (same_authority)"
+  ],
+  "false_positive": [],
+  "unanswered": [
+   "p_abaye_died vs p_abaye_yannai (same_authority)",
+   "p_ashi_bogeret vs p_ashi_shatya (same_authority)",
+   "p_chachamim_barrel vs p_colleagues_produce (same_authority)",
+   "p_chachamim_mikveh vs p_colleagues_produce (same_authority)",
+   "p_colleagues_produce vs p_elazar_produce_yochanan (link_structure)",
+   "p_meir_donor vs p_meir_eruv (same_authority)",
+   "p_meir_donor vs p_meir_eruv_rabba (cross_reader)",
+   "p_meir_donor vs p_meir_eruv_rava (cross_reader)",
+   "p_meir_donor<=p_natan_donor vs p_meir_eruv (inherited)",
+   "p_meir_donor<=p_natan_donor vs p_meir_eruv_rava (inherited)",
+   "p_meir_eruv vs p_meir_hour (same_authority)",
+   "p_meir_eruv_rabba vs p_meir_hour (cross_reader)",
+   "p_meir_eruv_rava vs p_meir_hour (cross_reader)",
+   "p_meir_eruv_rava vs p_meir_touched (same_authority)",
+   "p_natan_donor vs p_natan_valley (same_authority)",
+   "p_natan_donor vs p_rabba_died (inference)",
+   "p_rabba_died vs p_rabba_died<=p_natan_donor (inherited)",
+   "p_rabba_died vs p_rabba_two_pairs (same_authority)",
+   "p_rabba_died<=p_natan_donor vs p_rabba_two_pairs (inherited)",
+   "p_rambam_barrel vs p_rambam_died (same_authority)",
+   "p_rambam_barrel vs p_rambam_donkey (same_authority)",
+   "p_rambam_barrel vs p_rambam_hour (same_authority)",
+   "p_rambam_barrel vs p_rambam_old (same_authority)",
+   "p_rambam_barrel vs p_rambam_plague (same_authority)",
+   "p_rambam_barrel vs p_rambam_raped (same_authority)",
+   "p_rambam_barrel vs p_rambam_reports (same_authority)",
+   "p_rambam_barrel vs p_rambam_simanim (same_authority)",
+   "p_rambam_barrel vs p_rambam_son (same_authority)",
+   "p_rambam_barrel vs p_rambam_touched (same_authority)",
+   "p_rambam_barrel vs p_rambam_wolf (same_authority)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_died (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_donkey (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_hour (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_old (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_plague (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_raped (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_reports (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_simanim (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_son (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_touched (inherited)",
+   "p_rambam_barrel<=p_shimon_mikveh vs p_rambam_wolf (inherited)",
+   "p_rambam_cowife vs p_rambam_died (same_authority)",
+   "p_rambam_cowife vs p_rambam_donkey (same_authority)",
+   "p_rambam_cowife vs p_rambam_hour (same_authority)",
+   "p_rambam_cowife vs p_rambam_mikveh (same_authority)",
+   "p_rambam_cowife vs p_rambam_old (same_authority)",
+   "p_rambam_cowife vs p_rambam_plague (same_authority)",
+   "p_rambam_cowife vs p_rambam_raped (same_authority)",
+   "p_rambam_cowife vs p_rambam_reports (same_authority)",
+   "p_rambam_cowife vs p_rambam_simanim (same_authority)",
+   "p_rambam_cowife vs p_rambam_son (same_authority)",
+   "p_rambam_cowife vs p_rambam_touched (same_authority)",
+   "p_rambam_cowife vs p_rambam_wolf (same_authority)",
+   "p_rambam_dead vs p_rambam_died (same_authority)",
+   "p_rambam_dead vs p_rambam_hour (same_authority)",
+   "p_rambam_dead vs p_rambam_plague (same_authority)",
+   "p_rambam_dead vs p_rambam_simanim (same_authority)",
+   "p_rambam_dead vs p_rambam_son (same_authority)",
+   "p_rambam_dead vs p_rambam_wolf (same_authority)",
+   "p_rambam_died vs p_rambam_donkey (same_authority)",
+   "p_rambam_died vs p_rambam_donor (same_authority)",
+   "p_rambam_died vs p_rambam_hour (same_authority)",
+   "p_rambam_died vs p_rambam_mikveh (same_authority)",
+   "p_rambam_died vs p_rambam_produce (same_authority)",
+   "p_rambam_died vs p_rambam_spot (same_authority)",
+   "p_rambam_died vs p_rambam_touched (same_authority)",
+   "p_rambam_died vs p_rambam_woman (same_authority)",
+   "p_rambam_donkey vs p_rambam_plague (same_authority)",
+   "p_rambam_donkey vs p_rambam_produce (same_authority)",
+   "p_rambam_donkey vs p_rambam_simanim (same_authority)",
+   "p_rambam_donkey vs p_rambam_son (same_authority)",
+   "p_rambam_donkey vs p_rambam_spot (same_authority)",
+   "p_rambam_donkey vs p_rambam_wolf (same_authority)",
+   "p_rambam_donkey vs p_rambam_woman (same_authority)",
+   "p_rambam_hour vs p_rambam_old (same_authority)",
+   "p_rambam_hour vs p_rambam_plague (same_authority)",
+   "p_rambam_hour vs p_rambam_produce (same_authority)",
+   "p_rambam_hour vs p_rambam_raped (same_authority)",
+   "p_rambam_hour vs p_rambam_reports (same_authority)",
+   "p_rambam_hour vs p_rambam_simanim (same_authority)",
+   "p_rambam_hour vs p_rambam_son (same_authority)",
+   "p_rambam_hour vs p_rambam_spot (same_authority)",
+   "p_rambam_hour vs p_rambam_wolf (same_authority)",
+   "p_rambam_hour vs p_rambam_woman (same_authority)",
+   "p_rambam_mikveh vs p_rambam_plague (same_authority)",
+   "p_rambam_mikveh vs p_rambam_produce (same_authority)",
+   "p_rambam_mikveh vs p_rambam_simanim (same_authority)",
+   "p_rambam_mikveh vs p_rambam_son (same_authority)",
+   "p_rambam_mikveh vs p_rambam_spot (same_authority)",
+   "p_rambam_mikveh vs p_rambam_wolf (same_authority)",
+   "p_rambam_mikveh vs p_rambam_woman (same_authority)",
+   "p_rambam_old vs p_rambam_produce (same_authority)",
+   "p_rambam_old vs p_rambam_spot (same_authority)",
+   "p_rambam_old vs p_rambam_woman (same_authority)",
+   "p_rambam_plague vs p_rambam_produce (same_authority)",
+   "p_rambam_plague vs p_rambam_spot (same_authority)",
+   "p_rambam_plague vs p_rambam_touched (same_authority)",
+   "p_rambam_plague vs p_rambam_woman (same_authority)",
+   "p_rambam_produce vs p_rambam_raped (same_authority)",
+   "p_rambam_produce vs p_rambam_reports (same_authority)",
+   "p_rambam_produce vs p_rambam_simanim (same_authority)",
+   "p_rambam_produce vs p_rambam_son (same_authority)",
+   "p_rambam_produce vs p_rambam_touched (same_authority)",
+   "p_rambam_produce vs p_rambam_wolf (same_authority)",
+   "p_rambam_raped vs p_rambam_spot (same_authority)",
+   "p_rambam_raped vs p_rambam_woman (same_authority)",
+   "p_rambam_reports vs p_rambam_spot (same_authority)",
+   "p_rambam_reports vs p_rambam_woman (same_authority)",
+   "p_rambam_simanim vs p_rambam_spot (same_authority)",
+   "p_rambam_simanim vs p_rambam_touched (same_authority)",
+   "p_rambam_simanim vs p_rambam_woman (same_authority)",
+   "p_rambam_son vs p_rambam_spot (same_authority)",
+   "p_rambam_son vs p_rambam_touched (same_authority)",
+   "p_rambam_son vs p_rambam_woman (same_authority)",
+   "p_rambam_spot vs p_rambam_touched (same_authority)",
+   "p_rambam_spot vs p_rambam_wolf (same_authority)",
+   "p_rambam_touched vs p_rambam_wolf (same_authority)",
+   "p_rambam_touched vs p_rambam_woman (same_authority)",
+   "p_rambam_wolf vs p_rambam_woman (same_authority)",
+   "p_rema_donor vs p_rema_estate (same_authority)",
+   "p_rema_donor vs p_rema_shatya (same_authority)",
+   "p_rema_donor vs p_rema_simanim (same_authority)",
+   "p_rema_donor vs p_rema_slaughterer (same_authority)",
+   "p_rema_donor vs p_rema_vessel (same_authority)",
+   "p_rema_donor vs p_rema_witness (same_authority)",
+   "p_rema_donor vs p_rema_wolf (same_authority)",
+   "p_sa_bogeret vs p_sa_cowife (same_authority)",
+   "p_sa_bogeret vs p_sa_died (same_authority)",
+   "p_sa_bogeret vs p_sa_eruv (same_authority)",
+   "p_sa_bogeret vs p_sa_fringes (same_authority)",
+   "p_sa_bogeret vs p_sa_immersion (same_authority)",
+   "p_sa_bogeret vs p_sa_simanim (same_authority)",
+   "p_sa_bogeret vs p_sa_son (same_authority)",
+   "p_sa_bogeret vs p_sa_wolf (same_authority)",
+   "p_sa_cheese vs p_sa_cowife (same_authority)",
+   "p_sa_cheese vs p_sa_mikveh (same_authority)",
+   "p_sa_cowife vs p_sa_died (same_authority)",
+   "p_sa_cowife vs p_sa_donkey (same_authority)",
+   "p_sa_cowife vs p_sa_eruv (same_authority)",
+   "p_sa_cowife vs p_sa_fringes (same_authority)",
+   "p_sa_cowife vs p_sa_immersion (same_authority)",
+   "p_sa_cowife vs p_sa_mikveh (same_authority)",
+   "p_sa_cowife vs p_sa_old (same_authority)",
+   "p_sa_cowife vs p_sa_raped (same_authority)",
+   "p_sa_cowife vs p_sa_reports (same_authority)",
+   "p_sa_cowife vs p_sa_simanim (same_authority)",
+   "p_sa_cowife vs p_sa_son (same_authority)",
+   "p_sa_cowife vs p_sa_wolf (same_authority)",
+   "p_sa_dead vs p_sa_died (same_authority)",
+   "p_sa_dead vs p_sa_fringes (same_authority)",
+   "p_sa_dead vs p_sa_immersion (same_authority)",
+   "p_sa_dead vs p_sa_mikveh (same_authority)",
+   "p_sa_dead vs p_sa_simanim (same_authority)",
+   "p_sa_dead vs p_sa_son (same_authority)",
+   "p_sa_dead vs p_sa_wolf (same_authority)",
+   "p_sa_died vs p_sa_donkey (same_authority)",
+   "p_sa_died vs p_sa_mikveh (same_authority)",
+   "p_sa_donkey vs p_sa_fringes (same_authority)",
+   "p_sa_donkey vs p_sa_immersion (same_authority)",
+   "p_sa_donkey vs p_sa_simanim (same_authority)",
+   "p_sa_donkey vs p_sa_son (same_authority)",
+   "p_sa_donkey vs p_sa_wolf (same_authority)",
+   "p_sa_eruv vs p_sa_mikveh (same_authority)",
+   "p_sa_fringes vs p_sa_mikveh (same_authority)",
+   "p_sa_immersion vs p_sa_mikveh (same_authority)",
+   "p_sa_mikveh vs p_sa_old (same_authority)",
+   "p_sa_mikveh vs p_sa_raped (same_authority)",
+   "p_sa_mikveh vs p_sa_reports (same_authority)",
+   "p_sa_mikveh vs p_sa_simanim (same_authority)",
+   "p_sa_mikveh vs p_sa_son (same_authority)",
+   "p_sa_mikveh vs p_sa_wolf (same_authority)",
+   "p_shimon_barrel vs p_shimon_eruv (same_authority)",
+   "p_shimon_eruv vs p_shimon_mikveh (same_authority)",
+   "p_tk_spot vs p_yehoshua_spot (link_structure)",
+   "p_yaakov_donor vs p_yaakov_valley (same_authority)",
+   "p_yehuda_eruv vs p_yehuda_hour (same_authority)"
+  ],
+  "unchecked": [
+   "p_meir_blemishes_ashi vs p_meir_donor (cross_reader)",
+   "p_meir_blemishes_ashi vs p_meir_donor<=p_natan_donor (inherited)",
+   "p_meir_blemishes_ashi vs p_meir_hour (cross_reader)",
+   "p_meir_blemishes_rava vs p_meir_donor (cross_reader)",
+   "p_meir_blemishes_rava vs p_meir_donor<=p_natan_donor (inherited)",
+   "p_meir_blemishes_rava vs p_meir_hour (cross_reader)",
+   "p_meir_blemishes_rava vs p_meir_touched (same_authority)",
+   "p_meir_donor vs p_meir_immersion (same_authority)",
+   "p_meir_donor<=p_natan_donor vs p_meir_immersion (inherited)",
+   "p_meir_hour vs p_meir_immersion (same_authority)",
+   "p_meir_immersion vs p_meir_touched (same_authority)",
+   "p_rambam_blemishes vs p_rambam_died (same_authority)",
+   "p_rambam_blemishes vs p_rambam_divorced (same_authority)",
+   "p_rambam_blemishes vs p_rambam_donkey (same_authority)",
+   "p_rambam_blemishes vs p_rambam_donor (same_authority)",
+   "p_rambam_blemishes vs p_rambam_hour (same_authority)",
+   "p_rambam_blemishes vs p_rambam_mikveh (same_authority)",
+   "p_rambam_blemishes vs p_rambam_old (same_authority)",
+   "p_rambam_blemishes vs p_rambam_plague (same_authority)",
+   "p_rambam_blemishes vs p_rambam_raped (same_authority)",
+   "p_rambam_blemishes vs p_rambam_reports (same_authority)",
+   "p_rambam_blemishes vs p_rambam_simanim (same_authority)",
+   "p_rambam_blemishes vs p_rambam_son (same_authority)",
+   "p_rambam_blemishes vs p_rambam_touched (same_authority)",
+   "p_rambam_blemishes vs p_rambam_wolf (same_authority)",
+   "p_rambam_died vs p_rambam_immersion (same_authority)",
+   "p_rambam_died vs p_rambam_knife (same_authority)",
+   "p_rambam_died vs p_rambam_siege (same_authority)",
+   "p_rambam_divorced vs p_rambam_immersion (same_authority)",
+   "p_rambam_divorced vs p_rambam_knife (same_authority)",
+   "p_rambam_divorced vs p_rambam_siege (same_authority)",
+   "p_rambam_donkey vs p_rambam_immersion (same_authority)",
+   "p_rambam_donkey vs p_rambam_knife (same_authority)",
+   "p_rambam_donkey vs p_rambam_siege (same_authority)",
+   "p_rambam_donor vs p_rambam_immersion (same_authority)",
+   "p_rambam_donor vs p_rambam_knife (same_authority)",
+   "p_rambam_donor vs p_rambam_siege (same_authority)",
+   "p_rambam_hour vs p_rambam_immersion (same_authority)",
+   "p_rambam_hour vs p_rambam_knife (same_authority)",
+   "p_rambam_hour vs p_rambam_siege (same_authority)",
+   "p_rambam_immersion vs p_rambam_mikveh (same_authority)",
+   "p_rambam_immersion vs p_rambam_old (same_authority)",
+   "p_rambam_immersion vs p_rambam_plague (same_authority)",
+   "p_rambam_immersion vs p_rambam_raped (same_authority)",
+   "p_rambam_immersion vs p_rambam_reports (same_authority)",
+   "p_rambam_immersion vs p_rambam_simanim (same_authority)",
+   "p_rambam_immersion vs p_rambam_son (same_authority)",
+   "p_rambam_immersion vs p_rambam_touched (same_authority)",
+   "p_rambam_immersion vs p_rambam_wolf (same_authority)",
+   "p_rambam_knife vs p_rambam_mikveh (same_authority)",
+   "p_rambam_knife vs p_rambam_old (same_authority)",
+   "p_rambam_knife vs p_rambam_plague (same_authority)",
+   "p_rambam_knife vs p_rambam_raped (same_authority)",
+   "p_rambam_knife vs p_rambam_reports (same_authority)",
+   "p_rambam_knife vs p_rambam_simanim (same_authority)",
+   "p_rambam_knife vs p_rambam_son (same_authority)",
+   "p_rambam_knife vs p_rambam_touched (same_authority)",
+   "p_rambam_knife vs p_rambam_wolf (same_authority)",
+   "p_rambam_mikveh vs p_rambam_siege (same_authority)",
+   "p_rambam_old vs p_rambam_siege (same_authority)",
+   "p_rambam_plague vs p_rambam_siege (same_authority)",
+   "p_rambam_raped vs p_rambam_siege (same_authority)",
+   "p_rambam_reports vs p_rambam_siege (same_authority)",
+   "p_rambam_siege vs p_rambam_simanim (same_authority)",
+   "p_rambam_siege vs p_rambam_son (same_authority)",
+   "p_rambam_siege vs p_rambam_touched (same_authority)",
+   "p_rambam_siege vs p_rambam_wolf (same_authority)",
+   "p_sa_blemishes vs p_sa_bogeret (same_authority)",
+   "p_sa_blemishes vs p_sa_cheese (same_authority)",
+   "p_sa_blemishes vs p_sa_died (same_authority)",
+   "p_sa_blemishes vs p_sa_divorced (same_authority)",
+   "p_sa_blemishes vs p_sa_donkey (same_authority)",
+   "p_sa_blemishes vs p_sa_eruv (same_authority)",
+   "p_sa_blemishes vs p_sa_fringes (same_authority)",
+   "p_sa_blemishes vs p_sa_immersion (same_authority)",
+   "p_sa_blemishes vs p_sa_mikveh (same_authority)",
+   "p_sa_blemishes vs p_sa_old (same_authority)",
+   "p_sa_blemishes vs p_sa_raped (same_authority)",
+   "p_sa_blemishes vs p_sa_reports (same_authority)",
+   "p_sa_blemishes vs p_sa_simanim (same_authority)",
+   "p_sa_blemishes vs p_sa_son (same_authority)",
+   "p_sa_blemishes vs p_sa_wolf (same_authority)",
+   "p_sa_bogeret vs p_sa_knife (same_authority)",
+   "p_sa_bogeret vs p_sa_siege (same_authority)",
+   "p_sa_cheese vs p_sa_knife (same_authority)",
+   "p_sa_cheese vs p_sa_siege (same_authority)",
+   "p_sa_died vs p_sa_knife (same_authority)",
+   "p_sa_died vs p_sa_siege (same_authority)",
+   "p_sa_divorced vs p_sa_knife (same_authority)",
+   "p_sa_divorced vs p_sa_siege (same_authority)",
+   "p_sa_donkey vs p_sa_knife (same_authority)",
+   "p_sa_donkey vs p_sa_siege (same_authority)",
+   "p_sa_eruv vs p_sa_knife (same_authority)",
+   "p_sa_eruv vs p_sa_siege (same_authority)",
+   "p_sa_fringes vs p_sa_knife (same_authority)",
+   "p_sa_fringes vs p_sa_siege (same_authority)",
+   "p_sa_immersion vs p_sa_knife (same_authority)",
+   "p_sa_immersion vs p_sa_siege (same_authority)",
+   "p_sa_knife vs p_sa_mikveh (same_authority)",
+   "p_sa_knife vs p_sa_old (same_authority)",
+   "p_sa_knife vs p_sa_raped (same_authority)",
+   "p_sa_knife vs p_sa_reports (same_authority)",
+   "p_sa_knife vs p_sa_simanim (same_authority)",
+   "p_sa_knife vs p_sa_son (same_authority)",
+   "p_sa_knife vs p_sa_wolf (same_authority)",
+   "p_sa_mikveh vs p_sa_siege (same_authority)",
+   "p_sa_old vs p_sa_siege (same_authority)",
+   "p_sa_raped vs p_sa_siege (same_authority)",
+   "p_sa_reports vs p_sa_siege (same_authority)",
+   "p_sa_siege vs p_sa_simanim (same_authority)",
+   "p_sa_siege vs p_sa_son (same_authority)",
+   "p_sa_siege vs p_sa_wolf (same_authority)"
+  ]
+ },
+ "contradicts": {
+  "l_hillel_woman_mikveh": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_meir_eruv_immersion": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "stam",
+   "rule": null
+  },
+  "l_meir_eruv_touched": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_rambam_barrel_mikveh": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "kesef_mishneh",
+   "rule": "same_authority"
+  },
+  "l_shammai_woman_barrel": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_shammai_woman_mikveh": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_shmuel_bogeret_barrel": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_shmuel_bogeret_donkey": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "tosafot",
+   "rule": "same_authority"
+  },
+  "l_shmuel_bogeret_mikveh": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_tosafot_plague_mikveh": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "tosafot",
+   "rule": "same_authority"
+  },
+  "l_yose_immersion_eruv": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "stam",
+   "rule": null
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "abaye",
+   "amemar",
+   "r_akiva",
+   "r_meir",
+   "r_shimon",
+   "r_yehoshua",
+   "r_yehuda",
+   "r_yochanan",
+   "r_yose",
+   "rabba",
+   "rabban_gamliel",
+   "rambam",
+   "rashi",
+   "rav",
+   "rav_ashi",
+   "rav_chisda",
+   "rav_huna",
+   "rav_nachman",
+   "rav_yosef",
+   "rava",
+   "rema",
+   "ri",
+   "rif",
+   "rosh",
+   "shammai",
+   "shmuel",
+   "shulchan_arukh",
+   "tosafot"
+  ]
+ },
+ "logic": {
+  "beyond_schema": [],
+  "contradicts": {
+   "l_hillel_woman_mikveh": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "flaw"
+    ],
+    "by": "values",
+    "frames": {
+     "p_hillel_woman": "fits",
+     "p_hillel_mikveh": "fits"
+    }
+   },
+   "l_meir_eruv_immersion": {
+    "kind": "unchecked"
+   },
+   "l_meir_eruv_touched": {
+    "kind": "answered",
+    "separation": "unnamed",
+    "features": [
+     "question"
+    ],
+    "by": "values",
+    "frames": {
+     "p_meir_eruv": "fits",
+     "p_meir_touched": "fits"
+    }
+   },
+   "l_rambam_barrel_mikveh": {
+    "kind": "answered",
+    "separation": "unnamed",
+    "features": [
+     "question"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rambam_barrel": "no_fit",
+     "p_rambam_mikveh": "no_fit"
+    }
+   },
+   "l_shammai_woman_barrel": {
+    "kind": "dropped_end",
+    "row": "p_shammai_barrel",
+    "separation": "named",
+    "features": [
+     "flaw"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shammai_woman": "fits",
+     "p_shammai_barrel": "no_fit"
+    },
+    "reinstated": {
+     "kind": "conflicts",
+     "on": "named",
+     "against": [
+      "p_shammai_mikveh"
+     ]
+    }
+   },
+   "l_shammai_woman_mikveh": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "flaw"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shammai_woman": "fits",
+     "p_shammai_mikveh": "fits"
+    }
+   },
+   "l_shmuel_bogeret_barrel": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "flaw"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shmuel_bogeret": "fits",
+     "p_shmuel_barrel": "fits"
+    }
+   },
+   "l_shmuel_bogeret_donkey": {
+    "kind": "dropped_end",
+    "row": "p_shmuel_donkey_yehuda",
+    "separation": "unnamed",
+    "features": [
+     "question"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shmuel_bogeret": "fits",
+     "p_shmuel_donkey_yehuda": "fits"
+    },
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "named",
+     "against": [],
+     "fills": [
+      "cow_for_donkey.flaw"
+     ]
+    }
+   },
+   "l_shmuel_bogeret_mikveh": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "flaw"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shmuel_bogeret": "fits",
+     "p_shmuel_mikveh": "fits"
+    }
+   },
+   "l_tosafot_plague_mikveh": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "change"
+    ],
+    "by": "values",
+    "frames": {
+     "p_tosafot_plague": "fits_if_filled",
+     "p_tosafot_mikveh": "fits_if_filled"
+    }
+   },
+   "l_yose_immersion_eruv": {
+    "kind": "answered",
+    "separation": "no_clash"
+   }
+  },
+  "drops": {
+   "p_shammai_barrel": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_shammai_mikveh"
+    ]
+   },
+   "p_shmuel_donkey_yehuda": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "cow_for_donkey.flaw"
+    ]
+   }
+  },
+  "fill_queue_top": [
+   "cow_for_donkey.flaw",
+   "bright_spot.flaw",
+   "cowife_doubtful_divorce.flaw",
+   "donor_died.flaw",
+   "get_before_death.flaw",
+   "get_old_husband.flaw",
+   "house_plague.flaw",
+   "produce_set_aside.flaw",
+   "raped_after_betrothal.flaw",
+   "sick_donor.flaw"
+  ],
+  "frames": {
+   "abaye/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{doubt}: 0 fills",
+     "{money}: 1 fills",
+     "{flaw}: 2 fills",
+     "{change}: 2 fills",
+     "{known}: 2 fills"
+    ]
+   },
+   "chachamim_mikveh/r_elazar": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{flaw}: 1 fills",
+     "{change}: 1 fills"
+    ]
+   },
+   "hillel/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{flaw}: 0 fills",
+     "{change}: 1 fills"
+    ]
+   },
+   "r_elazar_b_r_yannai/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills"
+    ]
+   },
+   "r_meir/abaye": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{doubt}: 0 fills",
+     "{flaw}: 1 fills",
+     "{known}: 1 fills",
+     "{change}: 2 fills"
+    ]
+   },
+   "r_meir/rav_huna": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{money}: 0 fills",
+     "{doubt}: 1 fills",
+     "{flaw}: 1 fills",
+     "{known}: 1 fills",
+     "{change}: 2 fills"
+    ]
+   },
+   "r_meir/rava": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{flaw}: 1 fills",
+     "{change}: 2 fills"
+    ]
+   },
+   "r_natan/r_elazar": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{money}: 0 fills",
+     "{known}: 1 fills",
+     "{doubt}: 2 fills",
+     "{flaw}: 2 fills",
+     "{change}: 2 fills"
+    ]
+   },
+   "r_shimon/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{flaw}: 0 fills",
+     "{change}: 1 fills"
+    ]
+   },
+   "r_shimon/rav_chanina_of_sura": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills (degenerate)",
+     "{flaw}: 0 fills",
+     "{change}: 1 fills"
+    ]
+   },
+   "r_yaakov/r_elazar": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{money}: 0 fills",
+     "{known}: 1 fills",
+     "{doubt}: 2 fills",
+     "{flaw}: 2 fills",
+     "{change}: 2 fills"
+    ]
+   },
+   "r_yehoshua/rava": {
+    "verdict": "fits",
+    "sets": [
+     "{money}: 0 fills",
+     "{question}: 0 fills",
+     "{flaw}: 3 fills",
+     "{change}: 3 fills",
+     "{known}: 3 fills"
+    ]
+   },
+   "r_yehuda/abaye": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{doubt}: 0 fills",
+     "{flaw}: 1 fills",
+     "{known}: 1 fills",
+     "{change}: 2 fills"
+    ]
+   },
+   "rabba/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{doubt}: 0 fills",
+     "{known}: 1 fills",
+     "{money}: 1 fills",
+     "{flaw}: 2 fills",
+     "{change}: 2 fills"
+    ]
+   },
+   "rambam/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{question, flaw}: 16 fills",
+     "{question, change}: 16 fills"
+    ]
+   },
+   "rambam/maggid_mishneh": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{question, flaw}: 16 fills",
+     "{question, change}: 16 fills"
+    ]
+   },
+   "rav_ashi/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills",
+     "{doubt}: 0 fills",
+     "{flaw}: 1 fills",
+     "{change}: 1 fills",
+     "{known}: 1 fills",
+     "{money}: 1 fills"
+    ]
+   },
+   "rema/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{doubt}: 1 fills",
+     "{known}: 1 fills",
+     "{money}: 3 fills",
+     "{flaw}: 7 fills",
+     "{change}: 8 fills"
+    ]
+   },
+   "shammai/plain #p_shammai_woman": {
+    "verdict": "fits",
+    "sets": [
+     "{flaw}: 0 fills",
+     "{change}: 1 fills"
+    ]
+   },
+   "shmuel/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{flaw}: 0 fills",
+     "{question}: 0 fills (degenerate)",
+     "{change}: 0 fills",
+     "{known}: 1 fills"
+    ]
+   },
+   "shmuel/rashi": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{flaw}: 1 fills",
+     "{question}: 0 fills (degenerate)",
+     "{change}: 1 fills",
+     "{known, money}: 2 fills"
+    ]
+   },
+   "shmuel/rif": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{flaw}: 1 fills",
+     "{question}: 0 fills (degenerate)",
+     "{change}: 1 fills",
+     "{known}: 1 fills"
+    ]
+   },
+   "shulchan_arukh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{doubt, change}: 9 fills",
+     "{change, known}: 16 fills",
+     "{question, doubt, known}: 3 fills",
+     "{question, doubt, money}: 3 fills",
+     "{question, flaw}: 12 fills",
+     "{question, change}: 12 fills",
+     "{flaw, change}: 17 fills",
+     "{flaw, known}: 17 fills"
+    ]
+   },
+   "tosafot/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{change}: 1 fills (degenerate)",
+     "{doubt}: 0 fills",
+     "{flaw}: 2 fills (degenerate)"
+    ]
+   }
+  }
+ }
+}

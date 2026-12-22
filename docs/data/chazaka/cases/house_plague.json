@@ -1,0 +1,171 @@
+{
+ "case": {
+  "id": "house_plague",
+  "title": "Plague in a house",
+  "summary": "The Gemara asks where the Sages learned to leave a thing in its status. R. Yonatan learns it from the priest, who leaves the house and only then shuts it up for seven days: the plague might have shrunk below the measure while he walked out. The status asked about is the plague's, as the priest last saw it. Rav Acha b. Yaakov objects that the priest may back out with his eyes on it; Abaye gives two answers and Rava rejects both.",
+  "refs": [
+   "Chullin 10b:7",
+   "Chullin 10b:8",
+   "Chullin 10b:9",
+   "Chullin 10b:10",
+   "Chullin 10b:11",
+   "Chullin 10b:12",
+   "Chullin 10b:14",
+   "Chullin 11a:1"
+  ],
+  "features": {
+   "question": "tumah",
+   "doubt": "feared",
+   "change": "at_once",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Impurity of a house plague. The plague was established: the priest 'כבר הכיר שהוא נגע' (Rashi 10b:11:4). The change is only feared: 'דלמא אדנפיק ואתא בצר ליה שיעורא' (Chullin 10b:8). A plague usually shrinks at once: Tosafot (Niddah 2b:8:1), 'הנגע רגילות להתחסר בבת אחת'. No one's money is at stake."
+ },
+ "positions": [
+  {
+   "id": "p_yonatan_plague",
+   "authority": "r_yonatan_b_elazar",
+   "case": "house_plague",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 10b:8"
+   ],
+   "quote_he": "אלא לאו משום דאמרינן אוקי אחזקיה",
+   "note": "Reported by R. Shmuel b. Nachmani. The page says only R. Yonatan; taking him as R. Yonatan b. Elazar is the standard identification. Rashi (10b:8:1) spells out the doubt: if the plague shrank below the measure, the shutting-up is void."
+  },
+  {
+   "id": "p_acha_plague",
+   "authority": "rav_acha_bar_yaakov",
+   "case": "house_plague",
+   "stance": "ein",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Chullin 10b:12:1",
+    "Chullin 10b:9",
+    "Chullin 10b:15",
+    "Chullin 11a:1"
+   ],
+   "quote_he": "דלא מוקי אחזקתו אלא ביצא דרך אחוריו דחזי ליה עד שעת הסגר",
+   "note": "He disputes the proof: the priest may see the plague until he shuts the house. Rashi (10b:12:1) takes him to rely on prior status only in that setting: 'דלא מוקי אחזקתו אלא ביצא דרך אחוריו'. Against the baraita that a priest who went home and shut it has shut it, he answers that a line of men told him it was still as it was (11a:1)."
+  },
+  {
+   "id": "p_baraita_plague",
+   "authority": "baraita_chullin_10b",
+   "case": "house_plague",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Chullin 10b:12:1",
+    "Chullin 10b:14"
+   ],
+   "quote_he": "והכא ודאי איכסי נגע מיניה ומוקמי ליה אחזקיה",
+   "note": "The baraita itself only rules that if he went home and shut the house, 'שהסגרו מוסגר' (10b:14); the reason is Rashi's."
+  },
+  {
+   "id": "p_rava_plague",
+   "authority": "rava",
+   "case": "house_plague",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 10b:11"
+   ],
+   "quote_he": "אבל היכא דאיתחזק – איתחזק",
+   "note": "Not a ruling to rely on a prior status. He rejects Abaye's second answer, that the priest cannot see the plague in a dark house: the rule against opening windows is only for a plague not yet established, and an established one may be looked at. This helps Rav Acha's objection, since the priest could have looked again. Rashi (10b:11:4): 'אין צריך חלון אלא להעמידו בחזקתו'."
+  },
+  {
+   "id": "p_tosafot_plague",
+   "authority": "tosafot",
+   "case": "house_plague",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "change": [
+      "at_once"
+     ]
+    },
+    "text": "where the thing usually changes all at once (Tosafot on Niddah 2b:8:1)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Chullin 10b:8:1",
+    "Tosafot on Niddah 2b:8:1"
+   ],
+   "quote_he": "דאע\"ג דאישתכח שחסר לאחר שבעה אפ\"ה לא מטהרים למפרע",
+   "note": "They extend the source to a case with a flaw: the plague is found smaller after seven days, yet those who entered meanwhile are not cleared retroactively."
+  },
+  {
+   "id": "p_rambam_plague",
+   "authority": "rambam",
+   "case": "house_plague",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Defilement by Leprosy 14:5"
+   ],
+   "quote_he": "או שהלך לביתו והסגיר הרי זה מסגר",
+   "note": "He codifies the baraita's ruling and gives no reason; reading it as prior status follows Rashi on the baraita."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_acha_yonatan_plague",
+   "type": "opposes",
+   "from": "p_acha_plague",
+   "to": "p_yonatan_plague",
+   "refs": [
+    "Chullin 10b:9"
+   ],
+   "quote_he": "מתקיף לה רב אחא בר יעקב",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_baraita_acha_plague",
+   "type": "opposes",
+   "from": "p_baraita_plague",
+   "to": "p_acha_plague",
+   "refs": [
+    "Chullin 10b:12"
+   ],
+   "quote_he": "תניא דלא כרב אחא בר יעקב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_tosafot_plague_mikveh",
+   "type": "contradicts",
+   "from": "p_tosafot_plague",
+   "to": "p_tosafot_mikveh",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Chullin 10b:8:1"
+   ],
+   "quote_he": "ומיהו קשה דהך מילתא דמיא למקוה שנמדד ונמצא חסר",
+   "evidence": "commentator",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Niddah 2b:8:1"
+    ],
+    "quote_he": "דגבי מקוה רגילות להתחסר מעט מעט ולכך איכא למימר דמעיקרא חסר אבל הנגע רגילות להתחסר בבת אחת",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "Tosafot on Chullin leave the question; Tosafot on Niddah answer that a mikveh drains little by little, while a plague shrinks at once."
+   }
+  }
+ ]
+}

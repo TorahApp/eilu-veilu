@@ -1,0 +1,231 @@
+{
+ "case": {
+  "id": "two_say_divorced",
+  "title": "Two say she was divorced",
+  "summary": "Two witnesses say a woman was divorced and two say she was not. The baraita above rules alike for death and divorce, and Rav Sheshet's limit (she married one of her own witnesses and says she is sure) stands on both. R. Yochanan separates them: after a disputed divorce, if she married she must leave. Abaye, Rava and Rav Assi each explain why. The status asked about is hers, as a married woman.",
+  "refs": [
+   "Ketubot 22b:2",
+   "Ketubot 22b:3",
+   "Ketubot 22b:4",
+   "Ketubot 22b:7",
+   "Ketubot 22b:8",
+   "Ketubot 22b:9",
+   "Ketubot 22b:10"
+  ],
+  "features": {
+   "question": "ishut",
+   "doubt": "witnesses_clear",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Permission to marry, with witnesses who contradict each other: 'ושנים אומרים ״לא נתגרשה״' (Ketubot 22b:4). Rav Assi: 'גירושין איכא לברורה' (22b:10). Abaye reads R. Yochanan as one against one; his row says so. No money is at stake. The status is an established one: 'היתה בחזקת אשת איש' (Tosafot on Ketubot 26b:2:1)."
+ },
+ "positions": [
+  {
+   "id": "p_tk_divorced",
+   "authority": "tanna_kamma_ketubot_22b",
+   "case": "two_say_divorced",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 22b:2",
+    "Ketubot 22b:3",
+    "Tosafot on Ketubot 26b:2:1"
+   ],
+   "quote_he": "הבא עליה באשם תלוי קאי",
+   "note": "His own ruling: 'לא תצא'. The Gemara says of the baraita as a whole that it is a doubt, though Rashi (22b:3:2) words it for death. Rav Sheshet limits it: she married one of the witnesses who support her ('כגון שנשאת לאחד מעדיה', 22b:3) and says 'ברי לי'; Rashi (22b:3:2-3): so neither of them is troubled by the doubt. Tosafot: also here a woman checks before she marries, since she fears that her witnesses will be refuted, and this weakens her status as married ('דמכל מקום דייקא לפי שיראה שיוזמו עדיה')."
+  },
+  {
+   "id": "p_menachem_divorced",
+   "authority": "r_menachem_b_yose",
+   "case": "two_say_divorced",
+   "stance": "yesh",
+   "conditions": "the witnesses came before she married; if they came after, she need not leave",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ketubot 22b:2",
+    "Ketubot 22b:8"
+   ],
+   "quote_he": "רבי מנחם בר יוסי אומר: תצא",
+   "note": "He gives no reason; that she is left in her status as married is our reading. Rava: R. Yochanan accepts his view on divorce and not on death (22b:8)."
+  },
+  {
+   "id": "p_yochanan_divorced_abaye",
+   "authority": "r_yochanan",
+   "case": "two_say_divorced",
+   "stance": "yesh",
+   "conditions": "one witness against one",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 22b:4",
+    "Ketubot 22b:7"
+   ],
+   "quote_he": "תרוייהו באשת איש קמסהדי",
+   "note": "Both testify about a woman known to be married (Rashi 22b:7:1), so the one who says she was divorced stands alone against two."
+  },
+  {
+   "id": "p_yochanan_divorced_assi",
+   "authority": "r_yochanan",
+   "case": "two_say_divorced",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "doubt": [
+      "witnesses_clear"
+     ]
+    },
+    "text": "where the doubt can be cleared up, since the witnesses say she was divorced just now"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_assi",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ketubot 22b:4",
+    "Ketubot 22b:10"
+   ],
+   "quote_he": "אם איתא דהכי הוה, אחזי לן גיטיך",
+   "note": "Rav Assi says only that she could clear up the doubt by showing the get. That she therefore stays in her status as married is our reading, after the Rambam's wording for this case ('בחזקת אשת איש גמורה', Divorce 12:6)."
+  },
+  {
+   "id": "p_yochanan_divorced_rava",
+   "authority": "r_yochanan",
+   "case": "two_say_divorced",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 22b:8"
+   ],
+   "quote_he": "גרושין — יכולה מכחשתו",
+   "note": "Two against two. In a divorce she can contradict her husband, so her word is not trusted against him."
+  },
+  {
+   "id": "p_rambam_divorced",
+   "authority": "rambam",
+   "case": "two_say_divorced",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "doubt": [
+      "witnesses_clear"
+     ]
+    },
+    "text": "where two pairs of witnesses contradict each other and she could clear it up by showing the get, since they say she was divorced just now; if they say it was days ago and she is sure, she need not leave if she married one of her witnesses; if she married someone else, or says she does not know, she must leave and the child is a doubtful mamzer"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Divorce 12:6",
+    "Mishneh Torah, Divorce 12:7"
+   ],
+   "quote_he": "הרי זו בחזקת אשת איש גמורה"
+  },
+  {
+   "id": "p_sa_divorced",
+   "authority": "shulchan_arukh",
+   "case": "two_say_divorced",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "doubt": [
+      "witnesses_clear"
+     ]
+    },
+    "text": "where two pairs of witnesses contradict each other and she could clear it up by showing the get, since they say she was divorced just now; if they say it was days ago and she is sure, she need not leave if she married one of her witnesses; if she married someone else, or says she does not know, she must leave and the child is a doubtful mamzer"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 152:3"
+   ],
+   "quote_he": "הרי זו בחזקת אשת איש גמורה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_menachem_tk_divorced",
+   "type": "opposes",
+   "from": "p_menachem_divorced",
+   "to": "p_tk_divorced",
+   "refs": [
+    "Ketubot 22b:2"
+   ],
+   "quote_he": "רבי מנחם בר יוסי אומר: תצא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yochanan_assi_alt",
+   "type": "alternative_reading",
+   "from": "p_yochanan_divorced_assi",
+   "to": "p_yochanan_divorced_abaye",
+   "refs": [
+    "Ketubot 22b:10"
+   ],
+   "quote_he": "רב אסי אמר: כגון דאמרי עדים",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yochanan_rava_alt",
+   "type": "alternative_reading",
+   "from": "p_yochanan_divorced_rava",
+   "to": "p_yochanan_divorced_abaye",
+   "refs": [
+    "Ketubot 22b:8"
+   ],
+   "quote_he": "רבא אמר: לעולם תרי ותרי נינהו",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_divorced_assi",
+   "type": "rules_like",
+   "from": "p_rambam_divorced",
+   "to": "p_yochanan_divorced_assi",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Divorce 12:7"
+   ],
+   "quote_he": "כשאמרו עכשו נתגרשה שהרי אומרין לה אם אמת הדבר הוציאי גטך",
+   "evidence": "explicit",
+   "note": "Rav Assi's setting and reason. The Maggid Mishneh (12:6:1) cites this same page for the ruling, and calls the speaker Rav Ashi ('וכאוקימתא דרב אשי התם דהוא בתרא'): another form of the name for one statement."
+  },
+  {
+   "id": "l_sa_divorced_assi",
+   "type": "rules_like",
+   "from": "p_sa_divorced",
+   "to": "p_yochanan_divorced_assi",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 152:3"
+   ],
+   "quote_he": "כשאמרו עכשיו נתגרשה שהרי אומרים לה אם אמת הדבר הוציאי גיטיך",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_yochanan_rava_menachem",
+   "type": "follows_from",
+   "from": "p_yochanan_divorced_rava",
+   "to": "p_menachem_divorced",
+   "basis": "agreement",
+   "refs": [
+    "Ketubot 22b:8"
+   ],
+   "quote_he": "וראה רבי יוחנן דבריו של רבי מנחם בר יוסי בגרושין",
+   "evidence": "amora_attributes",
+   "note": "Rava: R. Yochanan accepts R. Menachem b. Yose's ruling on divorce. The reason he gives is her credibility, since a woman can contradict her husband about a divorce, and not her prior status; so the ruling agrees, and the stance does not follow."
+  }
+ ]
+}

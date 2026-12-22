@@ -1,0 +1,94 @@
+{
+ "case": {
+  "id": "get_thrown_two_pairs",
+  "title": "Get thrown, two pairs",
+  "summary": "A husband throws a get to his wife in the public domain. Two witnesses say it fell nearer to her, so that she is divorced, and two say nearer to him. Rabba and Rav Yosef explain the Mishna's 'half and half' this way. In Yevamot the question is the co-wife of a woman who was forbidden to the brother: if the divorce took effect the co-wife is bound to him, and if not she is free. The status asked about is the co-wife's, as free to marry anyone.",
+  "refs": [
+   "Yevamot 31a:7",
+   "Yevamot 31a:8",
+   "Yevamot 31a:9",
+   "Yevamot 31a:10",
+   "Yevamot 31a:11",
+   "Yevamot 31b:1",
+   "Gittin 78b:2"
+  ],
+  "features": {
+   "question": "ishut",
+   "doubt": "witnesses",
+   "known": "yes",
+   "money": "none"
+  },
+  "features_note": "Permission to marry, with two pairs of witnesses: 'הכא בשתי כיתי עדים עסקינן' (Yevamot 31a:9). Here showing the get clears up nothing, since the question is where it fell. No money is at stake. The status is an established one: 'ואשה אוקמה אחזקה' (Yevamot 31a:11)."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_two_pairs",
+   "authority": "rabba",
+   "case": "get_thrown_two_pairs",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 31a:9",
+    "Gittin 78b:2"
+   ],
+   "quote_he": "הכא בשתי כיתי עדים עסקינן, אחת אומרת: קרוב לה, ואחת אומרת: קרוב לו, דהוה ליה ספיקא דאורייתא",
+   "note": "Rashi (Yevamot 31a:9:1): with two who say it fell nearer to her, the co-wife cannot be left in her status and freed without chalitza. The Gemara then objects that two pairs too are a rabbinic doubt (31a:11), and does not answer."
+  },
+  {
+   "id": "p_yosef_two_pairs",
+   "authority": "rav_yosef",
+   "case": "get_thrown_two_pairs",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 31a:9",
+    "Gittin 78b:2"
+   ],
+   "quote_he": "רבה ורב יוסף דאמרי תרווייהו: הכא בשתי כיתי עדים עסקינן"
+  },
+  {
+   "id": "p_stam_two_pairs",
+   "authority": "gemara_yevamot_31a",
+   "case": "get_thrown_two_pairs",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 31a:11",
+    "Yevamot 31a:12",
+    "Yevamot 31b:1"
+   ],
+   "quote_he": "אוקי תרי לבהדי תרי, ואשה אוקמה אחזקה",
+   "note": "The objection to Rabba and Rav Yosef, learned from the property of Bar Shatya. It stands: nothing answers it, and Abaye explains the Mishna another way (31b:2). The Ri accepts it as the Torah rule, and says the Sages were strict (Tosafot on Ketubot 26b:2:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_stam_rabba_pairs",
+   "type": "opposes",
+   "from": "p_stam_two_pairs",
+   "to": "p_rabba_two_pairs",
+   "refs": [
+    "Yevamot 31a:11"
+   ],
+   "quote_he": "ותו — בשתי כיתי עדים נמי, ספיקא דרבנן היא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_stam_yosef_pairs",
+   "type": "opposes",
+   "from": "p_stam_two_pairs",
+   "to": "p_yosef_two_pairs",
+   "refs": [
+    "Yevamot 31a:11"
+   ],
+   "quote_he": "ותו — בשתי כיתי עדים נמי, ספיקא דרבנן היא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}
