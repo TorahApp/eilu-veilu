@@ -1,0 +1,171 @@
+{
+ "case": {
+  "id": "orla_oven",
+  "title": "Oven fired with orla",
+  "summary": "A new oven was first fired with orla peels or kilayim straw, which finishes it. One baraita has it shattered, another only cooled and then heated with permitted wood. The bread would come from a forbidden cause (the oven) and a permitted one (the new fire). The Gemara first gives the two to Rebbi and the Sages, and then, since Rebbi is not known to forbid a joint cause, to R. Eliezer and the Sages. Abaye leaves open that Rebbi agrees with R. Eliezer. The Rambam rules that it is only cooled.",
+  "refs": [
+   "Pesachim 26b:11",
+   "Pesachim 27a:5",
+   "Pesachim 26b:10",
+   "Tosafot on Pesachim 26b:10:1",
+   "Pesachim 27a:6",
+   "Pesachim 27a:7",
+   "Rashi on Pesachim 27a:6:3",
+   "Mishneh Torah, Forbidden Foods 16:22",
+   "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:24:2",
+   "Pesachim 27a:3"
+  ],
+  "features": {
+   "question": "benefit",
+   "stage": "after",
+   "prohibition": "other",
+   "causes": "together"
+  },
+  "features_note": "Using an oven already fired; Tosafot (Pesachim 26b:10:1) count it as after the fact, since shattering would lose the oven. The causes are 'עצי איסור שגמרו את התנור ועצי היתר שגמרו את הפת' (from Rashi 26b:11:1)."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_orla_oven",
+   "authority": "r_eliezer",
+   "case": "orla_oven",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 26b:11",
+    "Pesachim 27a:5"
+   ],
+   "quote_he": "וכן היה רבי אליעזר אוסר בכל איסורין שבתורה",
+   "note": "The source is his view of ashera wood; this baraita extends it to every prohibition."
+  },
+  {
+   "id": "p_sages_orla_oven",
+   "authority": "chachamim_pesachim_26b",
+   "case": "orla_oven",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Pesachim 26b:10",
+    "Pesachim 26b:11",
+    "Tosafot on Pesachim 26b:10:1"
+   ],
+   "quote_he": "דזה וזה גורם מותר",
+   "note": "Tosafot's reason for the baraita 'בין חדש ובין ישן יוצן'. Rashi (27a:4:1) identifies them as the Sages who oppose Rebbi, and adds that they do not count the fire's benefit even where it is the only cause."
+  },
+  {
+   "id": "p_rebbi_orla_oven_first",
+   "authority": "rebbi",
+   "case": "orla_oven",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 26b:10",
+    "Pesachim 26b:11"
+   ],
+   "quote_he": "זה וזה גורם מי שמעת ליה",
+   "note": "The Gemara's first pairing gave him 'it is to be shattered'; it is dropped because he is only known to forbid bread that holds the wood's gain."
+  },
+  {
+   "id": "p_rebbi_orla_oven_yes",
+   "authority": "rebbi",
+   "case": "orla_oven",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 27a:6"
+   ],
+   "quote_he": "אם תמצא לומר ״זה וזה גורם אסור״ — רבי היינו רבי אליעזר",
+   "note": "Abaye states two possibilities and does not choose."
+  },
+  {
+   "id": "p_rebbi_orla_oven_no",
+   "authority": "rebbi",
+   "case": "orla_oven",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 27a:6",
+    "Pesachim 27a:7",
+    "Rashi on Pesachim 27a:6:3"
+   ],
+   "quote_he": "ואם תמצי לומר ״זה וזה גורם מותר״",
+   "note": "The other possibility: he forbids only the bread, for the wood's gain in it. Rashi: a new oven that was cooled would then be permitted."
+  },
+  {
+   "id": "p_rambam_orla_oven",
+   "authority": "rambam",
+   "case": "orla_oven",
+   "stance": "ein",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:22",
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:24:2"
+   ],
+   "quote_he": "היינו כרבנן דאמרי זוז\"ג מותר",
+   "note": "The Rambam's words: 'בין חדש בין ישן יוצן'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_sages_oven",
+   "type": "opposes",
+   "from": "p_eliezer_orla_oven",
+   "to": "p_sages_orla_oven",
+   "refs": [
+    "Pesachim 26b:11"
+   ],
+   "quote_he": "הא — רבי אליעזר, הא — רבנן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rebbi_oven_alt",
+   "type": "alternative_reading",
+   "from": "p_rebbi_orla_oven_no",
+   "to": "p_rebbi_orla_oven_yes",
+   "refs": [
+    "Pesachim 27a:6"
+   ],
+   "quote_he": "ואם תמצי לומר ״זה וזה גורם מותר״",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_eliezer_oven_asheira",
+   "type": "follows_from",
+   "from": "p_eliezer_orla_oven",
+   "to": "p_eliezer_asheira_oven",
+   "basis": "derivation",
+   "refs": [
+    "Pesachim 27a:3",
+    "Pesachim 27a:5"
+   ],
+   "quote_he": "אימור דשמעת ליה לרבי אליעזר בעבודה זרה",
+   "evidence": "stam_attributes",
+   "note": "The Gemara asks whether idolatry is stricter, and answers that the oven baraita needs an author and that he is said to forbid in every prohibition."
+  },
+  {
+   "id": "l_rambam_orla_oven",
+   "type": "rules_like",
+   "from": "p_rambam_orla_oven",
+   "to": "p_sages_orla_oven",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:24:2"
+   ],
+   "quote_he": "היינו כרבנן דאמרי זוז\"ג מותר",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "case": {
+  "id": "orla_nut",
+  "title": "Planting an orla nut",
+  "summary": "R. Yose: one may plant a shoot of an orla tree but not an orla nut, because it is fruit. Tosafot take this as showing that even one who permits a joint cause does so only after the fact. In Avodah Zarah they read him as forbidding what grew as well, because a nut is fruit. The Rambam rules that one may not plant it, for that reason; the Shulchan Arukh rules the same, and the Shach explains that a joint cause is forbidden from the outset.",
+  "refs": [
+   "Avodah Zarah 48b:19",
+   "Tosafot on Pesachim 26b:10:1",
+   "Tosafot on Avodah Zarah 48b:19:2",
+   "Tosafot on Avodah Zarah 49a:1:1",
+   "Mishneh Torah, Second Tithes and Fourth Year's Fruit 10:20",
+   "Shulchan Arukh, Yoreh De'ah 294:12",
+   "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 294:23:1",
+   "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:25:1"
+  ],
+  "features": {
+   "question": "benefit",
+   "stage": "outset",
+   "prohibition": "other",
+   "causes": "together"
+  },
+  "features_note": "May one plant it: 'ואין נוטעין אגוז של ערלה' (Avodah Zarah 48b:19). The causes are the forbidden nut and the permitted soil (Rashi 48b:19:3; Tosafot 49a:1:1 disagree, see the case of a nut already planted)."
+ },
+ "positions": [
+  {
+   "id": "p_yose_orla_plant",
+   "authority": "r_yose",
+   "case": "orla_nut",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stage": [
+      "outset"
+     ]
+    },
+    "text": "from the outset (לכתחלה)"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Avodah Zarah 48b:19",
+    "Tosafot on Pesachim 26b:10:1"
+   ],
+   "quote_he": "דזה וזה גורם דוקא בדיעבד מותר",
+   "note": "Tosafot's inference from his words 'one may not plant' beside his admission that what was planted is permitted as a joint cause. Tosafot in Avodah Zarah (48b:19:2) read him otherwise: see p_yose_orla_plant_az."
+  },
+  {
+   "id": "p_yose_orla_plant_az",
+   "authority": "r_yose",
+   "case": "orla_nut",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Avodah Zarah 48b:19:2",
+    "Tosafot on Avodah Zarah 49a:1:1"
+   ],
+   "quote_he": "וכדמפרש טעמא מפני שהוא פרי",
+   "note": "Tosafot in Avodah Zarah: no one disputes that the nut may not be planted from the outset, so his words teach that what grows is forbidden even after the fact, since the nut is fruit. A nut and soil are not a joint cause (49a:1:1)."
+  },
+  {
+   "id": "p_rambam_orla_plant",
+   "authority": "rambam",
+   "case": "orla_nut",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Second Tithes and Fourth Year's Fruit 10:20"
+   ],
+   "quote_he": "ואין נוטעין אגוז של ערלה מפני שהוא פרי",
+   "note": "His stated reason is that a nut is fruit. He does not say here that a joint cause is forbidden from the outset, and he permits sowing under an ashera from the outset (Foreign Worship 7:14)."
+  },
+  {
+   "id": "p_sa_orla_plant",
+   "authority": "shulchan_arukh",
+   "case": "orla_nut",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stage": [
+      "outset"
+     ]
+    },
+    "text": "from the outset"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 294:12",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 294:23:1"
+   ],
+   "quote_he": "דזה וזה גורם אסור לכתחלה",
+   "note": "The Shulchan Arukh's words are 'אסור ליטע פרי של ערלה'; the reason is the Shach's."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_plant_alt",
+   "type": "alternative_reading",
+   "from": "p_yose_orla_plant_az",
+   "to": "p_yose_orla_plant",
+   "refs": [
+    "Tosafot on Avodah Zarah 48b:19:2"
+   ],
+   "quote_he": "אלא ודאי בדיעבד פליגי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_nut_rain",
+   "type": "contradicts",
+   "from": "p_sa_orla_plant",
+   "to": "p_sa_rain",
+   "raised_by": "siftei_kohen",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:25:1"
+    ],
+    "quote_he": "מכל מקום ירקות דהנאה דממילא אתי מותר אפילו לכתחלה",
+    "evidence": "commentator",
+    "according_to": "siftei_kohen",
+    "note": "In the Ran's name: the benefit to the vegetables comes by itself."
+   },
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:25:1"
+   ],
+   "quote_he": "ואף ע\"ג דזה וז\"ג אסור לכתחלה",
+   "evidence": "commentator",
+   "note": "He asks it on the planting under an ashera, from the rule he states in 142:10; for the nut he gives that rule in 294:23:1."
+  },
+  {
+   "id": "l_sa_nut_summer",
+   "type": "contradicts",
+   "from": "p_sa_orla_plant",
+   "to": "p_sa_summer",
+   "raised_by": "siftei_kohen",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:25:1"
+    ],
+    "quote_he": "מכל מקום ירקות דהנאה דממילא אתי מותר אפילו לכתחלה",
+    "evidence": "commentator",
+    "according_to": "siftei_kohen",
+    "note": "In the Ran's name: the benefit to the vegetables comes by itself."
+   },
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:25:1"
+   ],
+   "quote_he": "ואף ע\"ג דזה וז\"ג אסור לכתחלה",
+   "evidence": "commentator",
+   "note": "He asks it on the planting under an ashera, from the rule he states in 142:10; for the nut he gives that rule in 294:23:1."
+  }
+ ]
+}

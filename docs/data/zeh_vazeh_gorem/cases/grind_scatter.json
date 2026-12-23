@@ -1,0 +1,122 @@
+{
+ "case": {
+  "id": "grind_scatter",
+  "title": "Grinding an idol to dust",
+  "summary": "R. Yose: one grinds an idol and scatters it to the wind or throws it into the sea. The Sages: that too becomes manure, and 'nothing of the ban shall cling to your hand' (Deuteronomy 13:18). The Gemara reads this as a dispute over joint causes: the dust and the soil together feed the crop. For a time it says that R. Yose permits only because the idol is on its way to waste; in the end he permits a joint cause. The Rambam rules like him, and the Kesef Mishneh gives the joint cause as the reason.",
+  "refs": [
+   "Avodah Zarah 43b:19",
+   "Avodah Zarah 48b:13",
+   "Avodah Zarah 49a:15",
+   "Rashi on Avodah Zarah 49a:15:1",
+   "Avodah Zarah 48b:15",
+   "Mishneh Torah, Foreign Worship and Customs of the Nations 8:6",
+   "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 8:6:1"
+  ],
+  "features": {
+   "question": "benefit",
+   "stage": "outset",
+   "prohibition": "idolatry",
+   "causes": "together"
+  },
+  "features_note": "How one may dispose of an idol, when its dust may feed a crop: 'אף היא נעשה זבל' (Avodah Zarah 48b:13). The dust works with the soil (Rashi 48b:15:1 speaks of 'זה וזה גורם')."
+ },
+ "positions": [
+  {
+   "id": "p_yose_grind",
+   "authority": "r_yose",
+   "case": "grind_scatter",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Avodah Zarah 43b:19",
+    "Avodah Zarah 48b:13",
+    "Avodah Zarah 49a:15",
+    "Rashi on Avodah Zarah 49a:15:1"
+   ],
+   "quote_he": "רבי יוסי אומר: שוחק וזורה לרוח או מטיל לים",
+   "note": "The Gemara cites it as the reverse of his supposed ban on a joint cause. Rashi on the conclusion (49a:15:1): his reason here is the joint cause and not that the idol goes to waste."
+  },
+  {
+   "id": "p_yose_grind_lost",
+   "authority": "r_yose",
+   "case": "grind_scatter",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Avodah Zarah 48b:15"
+   ],
+   "quote_he": "התם, דקאזיל לאיבוד — מתיר",
+   "note": "The interim answer. Rashi (48b:15:1): the idol is already void; Tosafot (48b:15:1) reject this and explain that so little falls in one place that it is unlikely to serve as manure."
+  },
+  {
+   "id": "p_sages_grind",
+   "authority": "chachamim_az_48b",
+   "case": "grind_scatter",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Avodah Zarah 43b:19",
+    "Avodah Zarah 48b:13"
+   ],
+   "quote_he": "אמרו לו: אף היא נעשה זבל",
+   "note": "Rashi (48b:15:1), on the interim answer that the idol is going to waste: there is then no joint cause, and even the Sages forbid only by decree."
+  },
+  {
+   "id": "p_rambam_grind",
+   "authority": "rambam",
+   "case": "grind_scatter",
+   "stance": "ein",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 8:6",
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 8:6:1"
+   ],
+   "quote_he": "והכא הוי גורם זבל דאיסור וקרקע דהיתר",
+   "note": "The Rambam's words are 'שוחק וזורה לרוח', with no reason. The Kesef Mishneh: this is permitted because a joint cause is."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_grind",
+   "type": "rules_like",
+   "from": "p_rambam_grind",
+   "to": "p_yose_grind",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 8:6:1"
+   ],
+   "quote_he": "ואיפסקא הלכתא בפרקין כר' יוסי דזה וזה גורם מותר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_yose_sages_grind",
+   "type": "opposes",
+   "from": "p_yose_grind",
+   "to": "p_sages_grind",
+   "refs": [
+    "Avodah Zarah 48b:13"
+   ],
+   "quote_he": "הא איפכא שמעינן להו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yose_grind_alt",
+   "type": "alternative_reading",
+   "from": "p_yose_grind_lost",
+   "to": "p_yose_grind",
+   "refs": [
+    "Avodah Zarah 48b:15"
+   ],
+   "quote_he": "דקאזיל לאיבוד",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

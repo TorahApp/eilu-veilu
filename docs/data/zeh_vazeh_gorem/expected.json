@@ -1,0 +1,392 @@
+{
+ "candidates": {
+  "answered": [
+   "p_eliezer_asheira_bread vs p_eliezer_sire_first (same_authority)",
+   "p_eliezer_asheira_oven vs p_eliezer_sire_first (same_authority)",
+   "p_eliezer_leaven_abaye vs p_eliezer_sire_first (same_authority)",
+   "p_eliezer_leaven_abaye vs p_eliezer_violated_nachman (cross_reader)",
+   "p_eliezer_leaven_last vs p_eliezer_manure (same_authority)",
+   "p_eliezer_manure vs p_eliezer_sire_first (same_authority)",
+   "p_eliezer_manure vs p_eliezer_violated_nachman (same_authority)",
+   "p_eliezer_orla_oven vs p_eliezer_sire_first (same_authority)",
+   "p_eliezer_pot vs p_eliezer_sire_first (same_authority)",
+   "p_eliezer_sire_first vs p_eliezer_violated_rava (same_authority)",
+   "p_rebbi_orla_oven_first vs p_rebbi_pot (same_authority)",
+   "p_sages_manure vs p_sages_rain_first (same_authority)",
+   "p_sages_rain_first vs p_sages_summer (same_authority)",
+   "p_yose_grind vs p_yose_manure_strict (same_authority)",
+   "p_yose_manure vs p_yose_rain_first (same_authority)",
+   "p_yose_manure_strict vs p_yose_orla_grown (same_authority)",
+   "p_yose_manure_strict vs p_yose_orla_grown_pesachim (same_authority)",
+   "p_yose_manure_strict vs p_yose_rain (same_authority)",
+   "p_yose_manure_strict vs p_yose_rain_swapped (same_authority)",
+   "p_yose_orla_grown_pesachim vs p_yose_rain_first (same_authority)"
+  ],
+  "explained": [
+   "p_rambam_asheira_bread_taz vs p_rambam_kohen_leaven (same_authority)",
+   "p_rambam_asheira_bread_taz vs p_rambam_orla_grown (same_authority)",
+   "p_sa_asheira_oven vs p_sa_orla_plant (same_authority)",
+   "p_sa_manure vs p_sa_orla_plant (same_authority)",
+   "p_sa_orla_grown vs p_sa_orla_plant (same_authority)",
+   "p_taz_asheira_bread vs p_taz_rennet (same_authority)",
+   "p_taz_asheira_oven vs p_taz_rennet (same_authority)",
+   "p_yose_manure vs p_yose_orla_plant (same_authority)",
+   "p_yose_orla_grown vs p_yose_orla_plant (same_authority)",
+   "p_yose_orla_grown_pesachim vs p_yose_orla_plant (same_authority)"
+  ],
+  "false_positive": [],
+  "unanswered": [
+   "p_eliezer_asheira_bread vs p_eliezer_leaven_last (same_authority)",
+   "p_eliezer_asheira_oven vs p_eliezer_leaven_last (same_authority)",
+   "p_eliezer_asheira_oven vs p_eliezer_violated_nachman (same_authority)",
+   "p_eliezer_leaven_abaye vs p_sages_leaven (link_structure)",
+   "p_eliezer_leaven_last vs p_eliezer_orla_oven (same_authority)",
+   "p_eliezer_leaven_last vs p_eliezer_pot (same_authority)",
+   "p_eliezer_leaven_last vs p_eliezer_trefa (same_authority)",
+   "p_eliezer_leaven_last vs p_eliezer_violated_rava (same_authority)",
+   "p_eliezer_trefa vs p_eliezer_violated_nachman (same_authority)",
+   "p_ramah_asheira_oven vs p_ramah_manure (same_authority)",
+   "p_taz_asheira_bread vs p_taz_manure (same_authority)",
+   "p_taz_asheira_bread vs p_taz_rain (same_authority)",
+   "p_taz_asheira_bread vs p_taz_summer (same_authority)",
+   "p_taz_asheira_oven vs p_taz_manure (same_authority)",
+   "p_taz_asheira_oven vs p_taz_rain (same_authority)",
+   "p_taz_asheira_oven vs p_taz_summer (same_authority)",
+   "p_yose_grind vs p_yose_orla_plant (same_authority)",
+   "p_yose_orla_plant vs p_yose_rain (same_authority)",
+   "p_yose_orla_plant vs p_yose_rain_swapped (same_authority)"
+  ],
+  "unchecked": []
+ },
+ "contradicts": {
+  "l_eliezer_sire_trefa": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_eliezer_violated_oven": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "tosafot",
+   "rule": "same_authority"
+  },
+  "l_ramah_bread_manure": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "beit_yosef",
+   "rule": "same_authority"
+  },
+  "l_rambam_bread_manure": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "kesef_mishneh",
+   "rule": "same_authority"
+  },
+  "l_rambam_bread_rain": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "kesef_mishneh",
+   "rule": "same_authority"
+  },
+  "l_rambam_bread_summer": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "kesef_mishneh",
+   "rule": "same_authority"
+  },
+  "l_sa_nut_rain": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "siftei_kohen",
+   "rule": "same_authority"
+  },
+  "l_sa_nut_summer": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "siftei_kohen",
+   "rule": "same_authority"
+  },
+  "l_sages_rain_grind": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_yehoshua_sire_trefa": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_yose_rain_grind": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_yose_rain_orla": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "amemar",
+   "r_eliezer",
+   "r_yehoshua",
+   "r_yose",
+   "rambam",
+   "ramban",
+   "rav_yosef",
+   "rebbi",
+   "rema",
+   "rosh",
+   "shmuel",
+   "shulchan_arukh",
+   "siftei_kohen",
+   "tosafot"
+  ]
+ },
+ "logic": {
+  "beyond_schema": [
+   "r_eliezer/rav_nachman #p_eliezer_trefa #p_eliezer_violated_nachman: p_eliezer_trefa, p_eliezer_violated_nachman",
+   "ramah/turei_zahav: p_ramah_asheira_oven, p_ramah_manure",
+   "rambam/turei_zahav: p_rambam_asheira_bread_taz, p_rambam_manure",
+   "turei_zahav/plain: p_taz_asheira_oven, p_taz_manure"
+  ],
+  "contradicts": {
+   "l_eliezer_sire_trefa": {
+    "kind": "dropped_end",
+    "row": "p_eliezer_sire_first",
+    "separation": "unnamed",
+    "features": [
+     "question"
+    ],
+    "by": "values",
+    "frames": {
+     "p_eliezer_sire_first": "fits",
+     "p_eliezer_trefa": "fits"
+    },
+    "reinstated": {
+     "kind": "no_conflict",
+     "on": "schema",
+     "against": []
+    }
+   },
+   "l_eliezer_violated_oven": {
+    "kind": "reader_shadow",
+    "row": "p_eliezer_violated_indignity",
+    "separation": "unnamed",
+    "features": [
+     "question"
+    ],
+    "by": "values",
+    "frames": {
+     "p_eliezer_violated_nachman": "fits",
+     "p_eliezer_orla_oven": "fits"
+    }
+   },
+   "l_ramah_bread_manure": {
+    "kind": "answered",
+    "separation": "outside_schema"
+   },
+   "l_rambam_bread_manure": {
+    "kind": "reader_shadow",
+    "row": "p_rambam_asheira_bread",
+    "separation": "outside_schema"
+   },
+   "l_rambam_bread_rain": {
+    "kind": "reader_shadow",
+    "row": "p_rambam_asheira_bread",
+    "separation": "unnamed",
+    "features": [
+     "stage"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rambam_asheira_bread_taz": "no_fit",
+     "p_rambam_rain": "fits"
+    }
+   },
+   "l_rambam_bread_summer": {
+    "kind": "reader_shadow",
+    "row": "p_rambam_asheira_bread",
+    "separation": "unnamed",
+    "features": [
+     "stage"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rambam_asheira_bread_taz": "no_fit",
+     "p_rambam_summer": "fits"
+    }
+   },
+   "l_sa_nut_rain": {
+    "kind": "answered",
+    "separation": "unnamed",
+    "features": [
+     "prohibition"
+    ],
+    "by": "values",
+    "frames": {
+     "p_sa_orla_plant": "no_fit",
+     "p_sa_rain": "fits"
+    }
+   },
+   "l_sa_nut_summer": {
+    "kind": "answered",
+    "separation": "unnamed",
+    "features": [
+     "prohibition"
+    ],
+    "by": "values",
+    "frames": {
+     "p_sa_orla_plant": "no_fit",
+     "p_sa_summer": "fits"
+    }
+   },
+   "l_sages_rain_grind": {
+    "kind": "dropped_end",
+    "row": "p_sages_rain_first",
+    "via": "swap",
+    "separation": "outside_schema",
+    "reinstated": {
+     "kind": "conflicts",
+     "on": "schema",
+     "against": [
+      "p_sages_grind"
+     ]
+    }
+   },
+   "l_yehoshua_sire_trefa": {
+    "kind": "dropped_end",
+    "row": "p_yehoshua_sire_first",
+    "separation": "unnamed",
+    "features": [
+     "question"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yehoshua_sire_first": "fits",
+     "p_yehoshua_trefa": "fits"
+    },
+    "reinstated": {
+     "kind": "no_conflict",
+     "on": "schema",
+     "against": []
+    }
+   },
+   "l_yose_rain_grind": {
+    "kind": "dropped_end",
+    "row": "p_yose_rain_first",
+    "via": "swap",
+    "separation": "outside_schema",
+    "reinstated": {
+     "kind": "conflicts",
+     "on": "schema",
+     "against": [
+      "p_yose_grind"
+     ]
+    }
+   },
+   "l_yose_rain_orla": {
+    "kind": "dropped_end",
+    "row": "p_yose_rain_first",
+    "via": "swap",
+    "separation": "unnamed",
+    "features": [
+     "stage",
+     "prohibition"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yose_rain_first": "no_fit",
+     "p_yose_orla_grown": "fits"
+    },
+    "reinstated": {
+     "kind": "conflicts",
+     "on": "schema",
+     "against": [
+      "p_yose_grind"
+     ]
+    }
+   }
+  },
+  "drops": {
+   "p_sages_rain_first": {
+    "kind": "conflicts",
+    "on": "schema",
+    "against": [
+     "p_sages_grind"
+    ]
+   },
+   "p_yose_rain_first": {
+    "kind": "conflicts",
+    "on": "schema",
+    "against": [
+     "p_yose_grind"
+    ]
+   }
+  },
+  "fill_queue_top": [],
+  "frames": {
+   "r_eliezer/rav_nachman #p_eliezer_trefa #p_eliezer_violated_nachman": {
+    "verdict": "no_fit",
+    "sets": []
+   },
+   "r_eliezer/rav_nachman #p_eliezer_trefa_limb #p_eliezer_violated_nachman": {
+    "verdict": "fits",
+    "sets": [
+     "{question}: 0 fills"
+    ]
+   },
+   "r_yose/tosafot [names_swapped] #p_yose_orla_plant #p_yose_orla_grown_pesachim": {
+    "verdict": "fits",
+    "sets": [
+     "{stage, prohibition}: 0 fills"
+    ]
+   },
+   "r_yose/tosafot [names_swapped] #p_yose_orla_plant #p_yose_orla_grown_tosafot": {
+    "verdict": "fits",
+    "sets": [
+     "{prohibition}: 0 fills"
+    ]
+   },
+   "ramah/turei_zahav": {
+    "verdict": "no_fit",
+    "sets": []
+   },
+   "rambam/turei_zahav": {
+    "verdict": "no_fit",
+    "sets": []
+   },
+   "shulchan_arukh/siftei_kohen": {
+    "verdict": "fits",
+    "sets": [
+     "{stage, prohibition}: 0 fills"
+    ]
+   },
+   "turei_zahav/plain": {
+    "verdict": "no_fit",
+    "sets": []
+   }
+  }
+ }
+}

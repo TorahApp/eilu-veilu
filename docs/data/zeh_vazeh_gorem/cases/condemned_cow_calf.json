@@ -1,0 +1,93 @@
+{
+ "case": {
+  "id": "condemned_cow_calf",
+  "title": "Calf of a condemned cow",
+  "summary": "A baraita: if a cow killed a person and then bore, her calf is permitted if this was before the verdict and forbidden if after. Since Rava forbids a calf she carried when she gored, the Gemara reads the baraita of a cow that conceived after the verdict; that fits one who forbids a joint cause, but not one who permits it. Ravina reads it of a cow that conceived before the verdict and bore after: the embryo is her limb. The Rambam rules by Ravina's reading.",
+  "refs": [
+   "Sanhedrin 80a:4",
+   "Sanhedrin 80a:6",
+   "Sanhedrin 80a:7",
+   "Sanhedrin 80b:2",
+   "Mishneh Torah, Damages to Property 11:12",
+   "Sanhedrin 80b:1"
+  ],
+  "features": {
+   "question": "benefit",
+   "stage": "after",
+   "prohibition": "other",
+   "causes": "together"
+  },
+  "features_note": "The calf of a condemned animal is forbidden 'אף להדיוט' (Rashi, Sanhedrin 80a:5:1), and Rashi calls all of the mixed condemned animals forbidden for any use (80a:2:1). The causes are dam and sire (Rashi 80b:1:1), on the reading that she conceived after the verdict."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_calf",
+   "authority": "baraita_sanhedrin_80a",
+   "case": "condemned_cow_calf",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sanhedrin 80a:4",
+    "Sanhedrin 80a:6",
+    "Sanhedrin 80a:7"
+   ],
+   "quote_he": "הניחא למאן דאמר: זה וזה גורם – אסור",
+   "note": "The baraita read of a cow that conceived after the verdict. It holds only for one who forbids a joint cause."
+  },
+  {
+   "id": "p_baraita_calf_ravina",
+   "authority": "baraita_sanhedrin_80a",
+   "case": "condemned_cow_calf",
+   "stance": "not_this_principle",
+   "according_to": "ravina",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 80b:2"
+   ],
+   "quote_he": "ולדה אסור. עובר ירך אמו הוא",
+   "note": "Offered so that one who permits a joint cause can accept the baraita (80b:1)."
+  },
+  {
+   "id": "p_rambam_calf",
+   "authority": "rambam",
+   "case": "condemned_cow_calf",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Damages to Property 11:12"
+   ],
+   "quote_he": "ואם ילדה אחר גמר דין ולדה אסור שהעבר ירך אמו הוא",
+   "note": "He speaks of a cow that conceived before the verdict, and says nothing here of one that conceived after it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_baraita_calf_alt",
+   "type": "alternative_reading",
+   "from": "p_baraita_calf_ravina",
+   "to": "p_baraita_calf",
+   "refs": [
+    "Sanhedrin 80b:1"
+   ],
+   "quote_he": "אלא למאן דאמר: זה וזה גורם – מותר, מאי איכא למימר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_calf",
+   "type": "rules_like",
+   "from": "p_rambam_calf",
+   "to": "p_baraita_calf_ravina",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Damages to Property 11:12"
+   ],
+   "quote_he": "ולדה אסור שהעבר ירך אמו הוא",
+   "evidence": "explicit"
+  }
+ ]
+}

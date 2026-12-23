@@ -1,0 +1,409 @@
+{
+ "case": {
+  "id": "asheira_bread",
+  "title": "Bread baked with ashera",
+  "summary": "The Mishna forbids bread baked with ashera wood and cloth woven with a shuttle made from it; R. Eliezer lets one send the value of the benefit to the Dead Sea. Rashi explains that the bread always has two causes, one of them permitted. The Rambam and the Shulchan Arukh forbid the bread. Three accounts are given of why, although a joint cause is permitted. The Kesef Mishneh limits the ban to a flame opposite the bread, for the wood's gain in it, and the Rema's gloss adds that limit. The Taz holds that in idolatry a joint cause is forbidden where the product could not be without the forbidden thing, and finds this in the Ramah, the Rosh and the Rambam. The Shach holds that they forbid the bread because an idol's ash is itself forbidden and its gain is in the bread.",
+  "refs": [
+   "Avodah Zarah 49a:10",
+   "Avodah Zarah 49b:2",
+   "Rashi on Avodah Zarah 49a:10:5",
+   "Avodah Zarah 49a:13",
+   "Avodah Zarah 49b:1",
+   "Mishneh Torah, Foreign Worship and Customs of the Nations 7:13",
+   "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:13:2",
+   "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4",
+   "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4",
+   "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:5",
+   "Shulchan Arukh, Yoreh De'ah 142:4",
+   "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:10",
+   "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:2"
+  ],
+  "features": {
+   "question": "benefit",
+   "stage": "after",
+   "prohibition": "idolatry",
+   "causes": "together"
+  },
+  "features_note": "The bread is baked: 'אפה בו את הפת' (Avodah Zarah 49b:1). Rashi (49a:10:5) finds one forbidden and one permitted cause whether the oven is new or old."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_asheira_bread",
+   "authority": "r_eliezer",
+   "case": "asheira_bread",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Avodah Zarah 49a:10",
+    "Avodah Zarah 49b:2",
+    "Rashi on Avodah Zarah 49a:10:5"
+   ],
+   "quote_he": "הפת אסורה לר\"א עד שיוליך הני דמי עצים דאיסור לים המלח",
+   "note": "Rashi concludes: 'אלמא זה וזה גורם אסור'. Tosafot (49a:11:2) read him as sending the value of the bread, not of the wood. Zeiri rules like R. Eliezer (49b:6). That is on the Mishna's dispute, whether the benefit can be sent to the Dead Sea, as Rashi explains the next line ('דיש פדיון', 49b:7:1); it does not say whether a joint cause is forbidden."
+  },
+  {
+   "id": "p_mishna_asheira_bread",
+   "authority": "mishna_az_49b",
+   "case": "asheira_bread",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Avodah Zarah 49a:10",
+    "Avodah Zarah 49a:13",
+    "Avodah Zarah 49b:1"
+   ],
+   "quote_he": "אילימא רבנן דעצים, אחמורי מחמרי",
+   "note": "Stricter than R. Eliezer: there is no redeeming an idol. The Gemara says this while looking for Sages who permit a joint cause."
+  },
+  {
+   "id": "p_rambam_asheira_bread",
+   "authority": "rambam",
+   "case": "asheira_bread",
+   "stance": "not_this_principle",
+   "according_to": "kesef_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:13",
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:13:2"
+   ],
+   "quote_he": "דהתם מיירי כשאבוקה כנגדו",
+   "note": "The Rambam forbids bread from an oven that was not cooled. The Kesef Mishneh: this is where the flame is opposite it. He also quotes the Ramach, who suggests that wood from an ashera taken by a Jew is a Jew's idol, which is never void."
+  },
+  {
+   "id": "p_rambam_asheira_bread_shach",
+   "authority": "rambam",
+   "case": "asheira_bread",
+   "stance": "not_this_principle",
+   "according_to": "siftei_kohen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:13",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ],
+   "quote_he": "ודעת הרמב\"ם נמי מוכח כדעת הרמ\"ה והרא\"ש",
+   "note": "The Shach against the Kesef Mishneh: the Rambam did not limit the ban to a flame. An idol's ash is itself forbidden, so any bread baked with its wood holds its gain. The oven itself, once cooled, is only a joint cause and permitted."
+  },
+  {
+   "id": "p_rambam_asheira_bread_taz",
+   "authority": "rambam",
+   "case": "asheira_bread",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "idolatry"
+     ]
+    },
+    "text": "in idolatry, where the product could not come about without the forbidden thing, which finishes it; not where that only helps or improves it; and, in the Rambam, only where nothing more is needed before one benefits, so not a new oven, which gives no benefit until bread is baked in it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:13",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:5"
+   ],
+   "quote_he": "אפ\"ה אסור מטעם זה וזה גורם",
+   "note": "The Taz's proof: in Forbidden Foods the Rambam gives the wood's gain as his reason, and here he does not. The limit on the new oven is from 142:5: 'דלא שייך נגמר באיסור אלא באין צורך אחר זה לשום תיקון'."
+  },
+  {
+   "id": "p_sa_asheira_bread",
+   "authority": "shulchan_arukh",
+   "case": "asheira_bread",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 142:4"
+   ],
+   "quote_he": "הרי זה אסור בהנאה דיש שבח עצי איסור בפת",
+   "note": "The words 'בעוד שהאבוקה כנגדו' in the middle of the ruling are a gloss (see p_rema_asheira_bread)."
+  },
+  {
+   "id": "p_rema_asheira_bread",
+   "authority": "rema",
+   "case": "asheira_bread",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 142:4",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:5"
+   ],
+   "quote_he": "בעוד שהאבוקה כנגדו",
+   "note": "A gloss inside the Shulchan Arukh's sentence, marked there as from the Beit Yosef; the Taz (142:4) names the Rema as its author."
+  },
+  {
+   "id": "p_ramah_asheira_bread",
+   "authority": "ramah",
+   "case": "asheira_bread",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "idolatry"
+     ]
+    },
+    "text": "in idolatry, where the product could not come about without the forbidden thing, which finishes it; not where that only helps or improves it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4"
+   ],
+   "quote_he": "ע\"כ ס\"ל להרמ\"ה והרא\"ש דגבי עבודת כוכבים אין להתיר",
+   "note": "The Ramah is known here only from the Tur, as the Taz and the Shach quote it: bread baked with an idol's wood is forbidden even for one who permits a joint cause. The rule is the Taz's account of him."
+  },
+  {
+   "id": "p_ramah_asheira_bread_shach",
+   "authority": "ramah",
+   "case": "asheira_bread",
+   "stance": "not_this_principle",
+   "according_to": "siftei_kohen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ],
+   "quote_he": "כל שנאפה בעצי איסור יש שבח אפר בפת",
+   "note": "The Shach's account: since even an idol's ash is forbidden, its gain is in the bread, and this is forbidden even for one who permits a joint cause."
+  },
+  {
+   "id": "p_rosh_asheira_bread",
+   "authority": "rosh",
+   "case": "asheira_bread",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "idolatry"
+     ]
+    },
+    "text": "in idolatry, where the product could not come about without the forbidden thing, which finishes it; not where that only helps or improves it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4"
+   ],
+   "quote_he": "ע\"כ ס\"ל להרמ\"ה והרא\"ש דגבי עבודת כוכבים אין להתיר",
+   "note": "Known here only from the Taz, who relies on the Rosh's first chapter of Chullin and says that the Rosh himself tells the oven, bread and shuttle from sowing under an ashera."
+  },
+  {
+   "id": "p_rosh_asheira_bread_shach",
+   "authority": "rosh",
+   "case": "asheira_bread",
+   "stance": "not_this_principle",
+   "according_to": "siftei_kohen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ],
+   "quote_he": "אלא דעת הרמ\"ה והרא\"ש כדפי'",
+   "note": "As he explains the Ramah: the gain of the ash is in the bread."
+  },
+  {
+   "id": "p_taz_asheira_bread",
+   "authority": "turei_zahav",
+   "case": "asheira_bread",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "idolatry"
+     ]
+    },
+    "text": "in idolatry, where the product could not come about without the forbidden thing, which finishes it; not where that only helps or improves it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:10"
+   ],
+   "quote_he": "דכל מה שיש הכרח אל האיסור וא\"א זולתו",
+   "note": "Bread cannot be baked without wood, nor cloth woven without a shuttle, so both are forbidden in idolatry although there is also a permitted cause. He says that the Rif, who brings the Mishna as it stands, is strict as well: 'דס\"ל כן להחמיר'."
+  },
+  {
+   "id": "p_shach_asheira_bread",
+   "authority": "siftei_kohen",
+   "case": "asheira_bread",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ],
+   "quote_he": "באליל דאפילו אפרה אסור פשיטא דאפילו בחומו של תנור אסור",
+   "note": "He holds that bread baked in the heat of an oven fired with an idol's wood is forbidden even with no coals left, unlike the Shulchan Arukh."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_bread_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_asheira_bread_taz",
+   "to": "p_rambam_asheira_bread",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4"
+   ],
+   "quote_he": "ולסמוך על פירוש דחוק ברמב\"ם ולהקל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_bread_alt_shach",
+   "type": "alternative_reading",
+   "from": "p_rambam_asheira_bread_shach",
+   "to": "p_rambam_asheira_bread",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ],
+   "quote_he": "והב\"י כתב שהרמב\"ם מיירי בפ\"ז מהלכות עבודת כוכבים כשהאבוקה כנגדו וקשה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_bread_shach_taz",
+   "type": "alternative_reading",
+   "from": "p_rambam_asheira_bread_shach",
+   "to": "p_rambam_asheira_bread_taz",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ],
+   "quote_he": "ודעת הרמב\"ם נמי מוכח כדעת הרמ\"ה והרא\"ש",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ramah_bread_alt",
+   "type": "alternative_reading",
+   "from": "p_ramah_asheira_bread_shach",
+   "to": "p_ramah_asheira_bread",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ],
+   "quote_he": "וזה שכתב הרמ\"ה הכי גבי אליל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rosh_bread_alt",
+   "type": "alternative_reading",
+   "from": "p_rosh_asheira_bread_shach",
+   "to": "p_rosh_asheira_bread",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ],
+   "quote_he": "אלא דעת הרמ\"ה והרא\"ש כדפי'",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ramah_bread_manure",
+   "type": "contradicts",
+   "from": "p_ramah_asheira_bread",
+   "to": "p_ramah_manure",
+   "raised_by": "beit_yosef",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4"
+    ],
+    "quote_he": "דהזבל משביח הקרקע",
+    "evidence": "commentator",
+    "according_to": "turei_zahav",
+    "note": "Manure only improves the ground, and the field could do without it; bread cannot be without the wood."
+   },
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:2"
+   ],
+   "quote_he": "ותמה ב\"י דהא בגינתא דאזדבל בזבל דעבודת כוכבים אמרינן בגמרא זה וזה גורם מותר",
+   "evidence": "commentator",
+   "note": "The Beit Yosef's question on the Ramah from the Gemara's garden, as the Taz and the Shach quote it. That the Ramah himself permits the field is from the Taz (142:16)."
+  },
+  {
+   "id": "l_rambam_bread_manure",
+   "type": "contradicts",
+   "from": "p_rambam_asheira_bread_taz",
+   "to": "p_rambam_manure",
+   "raised_by": "kesef_mishneh",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4"
+    ],
+    "quote_he": "אלו דברים עושים שבח לחוד אבל מ\"מ אפשר להיות זולתם",
+    "evidence": "commentator",
+    "according_to": "turei_zahav",
+    "note": "The answer that fits this reading: manure and shade only improve what could have been without them. The Kesef Mishneh, who asks, has his own answer: the bread is forbidden where the flame is opposite it (7:13:2)."
+   },
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:13:2"
+   ],
+   "quote_he": "וכן פסק בסמוך גבי נטיעת ירקות תחת האשרה וכן גבי שדה שזבלה בזבל של עבודת כוכבים דזה וזה גורם מותר",
+   "evidence": "commentator",
+   "note": "The Kesef Mishneh asks how the Rambam can forbid the bread when he permits a joint cause here. His own answer makes the bread no joint cause (a flame opposite it), and so is a different row."
+  },
+  {
+   "id": "l_rambam_bread_rain",
+   "type": "contradicts",
+   "from": "p_rambam_asheira_bread_taz",
+   "to": "p_rambam_rain",
+   "raised_by": "kesef_mishneh",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4"
+    ],
+    "quote_he": "אלו דברים עושים שבח לחוד אבל מ\"מ אפשר להיות זולתם",
+    "evidence": "commentator",
+    "according_to": "turei_zahav",
+    "note": "The answer that fits this reading: manure and shade only improve what could have been without them. The Kesef Mishneh, who asks, has his own answer: the bread is forbidden where the flame is opposite it (7:13:2)."
+   },
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:13:2"
+   ],
+   "quote_he": "וכן פסק בסמוך גבי נטיעת ירקות תחת האשרה וכן גבי שדה שזבלה בזבל של עבודת כוכבים דזה וזה גורם מותר",
+   "evidence": "commentator",
+   "note": "The Kesef Mishneh asks how the Rambam can forbid the bread when he permits a joint cause here. His own answer makes the bread no joint cause (a flame opposite it), and so is a different row."
+  },
+  {
+   "id": "l_rambam_bread_summer",
+   "type": "contradicts",
+   "from": "p_rambam_asheira_bread_taz",
+   "to": "p_rambam_summer",
+   "raised_by": "kesef_mishneh",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4"
+    ],
+    "quote_he": "אלו דברים עושים שבח לחוד אבל מ\"מ אפשר להיות זולתם",
+    "evidence": "commentator",
+    "according_to": "turei_zahav",
+    "note": "The answer that fits this reading: manure and shade only improve what could have been without them. The Kesef Mishneh, who asks, has his own answer: the bread is forbidden where the flame is opposite it (7:13:2)."
+   },
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:13:2"
+   ],
+   "quote_he": "וכן פסק בסמוך גבי נטיעת ירקות תחת האשרה וכן גבי שדה שזבלה בזבל של עבודת כוכבים דזה וזה גורם מותר",
+   "evidence": "commentator",
+   "note": "The Kesef Mishneh asks how the Rambam can forbid the bread when he permits a joint cause here. His own answer makes the bread no joint cause (a flame opposite it), and so is a different row."
+  }
+ ]
+}

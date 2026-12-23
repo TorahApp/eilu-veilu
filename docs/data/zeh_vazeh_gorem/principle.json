@@ -1,0 +1,215 @@
+{
+ "id": "zeh_vazeh_gorem",
+ "he": "זה וזה גורם",
+ "en": "Joint causes (zeh vazeh gorem): when a thing comes about through two causes together, one forbidden and one permitted, is the product forbidden? Each case names the question it answers: may one have any use of the product, may it be eaten, or may it be offered; and whether one asks from the outset or after the fact. Yes: in that case the forbidden cause makes the product forbidden (זה וזה גורם אסור). No: the product is permitted because a permitted cause shared in it (זה וזה גורם מותר). A ruling that rests on something else, such as a single cause, the wood's gain in the bread, or an embryo as its mother's limb, is neither. Left out: a forbidden thing lost in a mixture, which has its own map (nullification); two people who together cause damage (indirect damage has its own map, and a pit or an ox shared by two is not mapped); and a thing forbidden in its own right that only changed form.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "benefit",
+   "food",
+   "altar"
+  ],
+  "stage": [
+   "outset",
+   "after"
+  ],
+  "prohibition": [
+   "idolatry",
+   "other"
+  ],
+  "causes": [
+   "together",
+   "first"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what is asked",
+   "values": {
+    "benefit": "may one have any use of it (הנאה)",
+    "food": "may it be eaten (אכילה)",
+    "altar": "may it be offered (לגבוה)"
+   }
+  },
+  "stage": {
+   "label": "when it is asked",
+   "values": {
+    "outset": "from the outset (לכתחלה)",
+    "after": "after the fact (דיעבד)"
+   }
+  },
+  "prohibition": {
+   "label": "what the forbidden cause is",
+   "values": {
+    "idolatry": "idolatry and what serves it (עבודה זרה)",
+    "other": "any other prohibition (שאר איסורין)"
+   }
+  },
+  "causes": {
+   "label": "how the two causes act",
+   "values": {
+    "together": "both share in what is used (זה וזה גורם)",
+    "first": "the forbidden one gave its benefit before the permitted one came (מקמי דניתן עצים דהיתירא)"
+   }
+  }
+ },
+ "search_terms": [
+  "וזה גורם",
+  "זוז\"ג",
+  "ודבר מ(?:ו)?תר גורמי[ןם]",
+  "שני גורמי[ןם]",
+  "שבח עצי",
+  "שבשל[הן] היוצר",
+  "כרשיני (?:עבוד|אליל)",
+  "שנתפטמה",
+  "אפרוח(?: שנולד)? (?:מ)?ביצת"
+ ],
+ "cases": [
+  "asheira_vegetables_rain",
+  "asheira_vegetables_summer",
+  "grind_scatter",
+  "idol_manure_vetch",
+  "orla_nut",
+  "orla_nut_grown",
+  "two_leavens",
+  "kilayim_teruma_leaven",
+  "orla_oven",
+  "orla_bread",
+  "asheira_oven",
+  "asheira_bread",
+  "fired_pots",
+  "mixed_wood_pot",
+  "trefa_offspring",
+  "violated_offspring",
+  "trefa_chick",
+  "trefa_eggs",
+  "condemned_cow_calf",
+  "unclean_sire",
+  "fed_for_altar",
+  "fattened_animal",
+  "mixed_rennet"
+ ],
+ "open_questions": [
+  {
+   "q": "Why is bread baked with ashera wood forbidden, if a joint cause is permitted even in idolatry (Avodah Zarah 49a:15-19)? The Beit Yosef wonders at the Ramah, who forbids it, from the Gemara's garden, and in the Kesef Mishneh explains the Rambam's bread by a flame opposite it (Foreign Worship 7:13:2). The Taz (142:4) answers that in idolatry a joint cause is forbidden where the product could not be without the forbidden thing, as with bread, cloth and a new oven, and permitted where that only improves it, as with manure and shade; he excepts the Rambam's new oven (142:5). The Shach (142:10:4) answers that an idol's ash is itself forbidden, so its gain is in the bread, and that the Ramah, the Rosh and the Rambam all permit a new oven once cooled. By the Beit Yosef and the Shach the reason is not a joint cause. The Taz asks what the Beit Yosef would do with cloth woven with a forbidden shuttle, where there is no 'gain of the wood'. The Ramach (in the Kesef Mishneh 7:13:2) suggests that a Jew who took the wood makes it a Jew's idol, which is never void.",
+   "refs": [
+    "Avodah Zarah 49b:3",
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:13:2",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:4",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:5",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:2",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:10:4"
+   ]
+  },
+  {
+   "q": "Why may one sow under an ashera from the outset, but not plant an orla nut? The Rambam and the Shulchan Arukh rule both. The Shach (142:25:1) and the Vilna Gaon (142:30) answer from the Ran: a joint cause is forbidden from the outset, but the benefit to vegetables comes by itself; the Vilna Gaon adds that this is not like nullifying a prohibition on purpose. The Rosh, as the Kesef Mishneh quotes him (Forbidden Foods 16:24:1), says that in the case at the end of the chapter in Avodah Zarah one may not benefit from the outset from the forbidden thing itself, unlike an oven that forbidden wood only finished; the quotation does not name the nut. The Rambam gives another reason for the nut, that it is fruit, and in the words cited here does not say that a joint cause is forbidden from the outset. Does he hold so? The same question stands on R. Yose, if his ban on planting the nut is a ban on a joint cause from the outset (as from Tosafot, Pesachim 26b:10:1): he himself permits the sowing under an ashera (Avodah Zarah 49a:16). No source read for this map asks it of him.",
+   "refs": [
+    "Avodah Zarah 49a:16",
+    "Tosafot on Pesachim 26b:10:1",
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:14",
+    "Mishneh Torah, Second Tithes and Fourth Year's Fruit 10:20",
+    "Shulchan Arukh, Yoreh De'ah 142:11",
+    "Shulchan Arukh, Yoreh De'ah 294:12",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:25:1",
+    "Beur HaGra on Shulchan Arukh, Yoreh De'ah 142:30",
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:24:1"
+   ]
+  },
+  {
+   "q": "Is planting under an ashera in summer permitted? The Rambam (Foreign Worship 7:14) counts the shade as one of two causes. The Ramach (in the Kesef Mishneh 7:14:4) wonders at this, since on the Gemara's first reading shade is a single cause even for one who permits a joint cause; he suggests that in the conclusion summer may be permitted too, and leaves it in need of study. The Kesef Mishneh holds that his explanation settles the question. The Vilna Gaon (142:29) says the same of the conclusion, for the Rambam and the Shulchan Arukh, and reports that the Ramban forbids the summer even in the conclusion. What stays open is the Ramban against the Rambam.",
+   "refs": [
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:14",
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:14:4",
+    "Beur HaGra on Shulchan Arukh, Yoreh De'ah 142:29",
+    "Tosafot on Avodah Zarah 48b:12:1"
+   ]
+  },
+  {
+   "q": "Are a nut and the soil two causes? Rashi (Avodah Zarah 48b:19:3) says so, and asks on his other explanation why layering and grafting are needed at all (49a:1:1). Tosafot (49a:1:1) answer that only two causes of one kind count. The Rambam names the soil as the permitted cause (Second Tithes and Fourth Year's Fruit 10:21). Tosafot there count leaves and soil as one kind, and in Pesachim (26b:10:1) call the planted nut a joint cause.",
+   "refs": [
+    "Tosafot on Pesachim 26b:10:1",
+    "Rashi on Avodah Zarah 48b:19:3",
+    "Rashi on Avodah Zarah 49a:1:1",
+    "Tosafot on Avodah Zarah 49a:1:1",
+    "Mishneh Torah, Second Tithes and Fourth Year's Fruit 10:21"
+   ]
+  },
+  {
+   "q": "Why does the Rambam give two reasons for a cow fattened on an idol's vetch? In Foreign Worship 7:14 it may be eaten because of the joint cause; in Things Forbidden on the Altar 3:14 it may be offered because the vetch has changed. The Kesef Mishneh (3:14:2) only gives the source. Would a joint cause not be enough for the altar?",
+   "refs": [
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:14",
+    "Mishneh Torah, Things Forbidden on the Altar 3:14",
+    "Kessef Mishneh on Mishneh Torah, Things Forbidden on the Altar 3:14:2"
+   ]
+  },
+  {
+   "q": "Must the forbidden cause be too weak to act alone? The Taz (87:13) proves from Abaye on the two leavens that this is what a joint cause means, and concludes that the Rema's leniency about rennet applies only where it is clear that the forbidden agent could not have set the cheese alone. The Shach (87:36:1) shows the same from the Mordechai and from Tosafot; he then weighs a distinction, that leaven enough to act alone gives real taste, and leaves the law in need of study. Tosafot (Avodah Zarah 49a:6:1) say that the Sages forbid where the forbidden leaven was enough, even if the permitted one was too; Tosafot in Pesachim (27a:1:1) report from Rashba (the Tosafist) that they permit it.",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:13",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 87:36:1",
+    "Shulchan Arukh, Yoreh De'ah 87:11",
+    "Tosafot on Avodah Zarah 49a:6:1",
+    "Tosafot on Pesachim 27a:1:1"
+   ]
+  },
+  {
+   "q": "Why does the Rambam forbid the dish cooked over forbidden and then permitted wood at all (Forbidden Foods 16:24)? The Kesef Mishneh (16:24:8) asks: even without the permitted wood, a permitted pot and forbidden wood are already two causes, like a new oven that was cooled. He offers a strained reading, that the pot itself was fired with both, and leaves it in need of study. The Taz (142:9) sees no difficulty: the forbidden wood is burning under the pot, so its gain is in the dish, which is forbidden even for one who permits a joint cause.",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:24",
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:24:8",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 142:9"
+   ]
+  },
+  {
+   "q": "The Shulchan Arukh (Yoreh De'ah 146:14) rules that an idol is ground and scattered to the wind, which is R. Yose's way, and gives no reason. Is it because a joint cause is permitted, as the Kesef Mishneh explains the same ruling in the Rambam (Foreign Worship 8:6:1)?",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 146:14",
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 8:6:1"
+   ]
+  },
+  {
+   "q": "What of a calf conceived after the cow was condemned? The Gemara leaves it to the dispute over joint causes (Sanhedrin 80a:7-80b:1). The Rambam (Damages to Property 11:12) speaks only of one conceived before the verdict. By his general rule (Foreign Worship 7:14) it would be permitted; he does not say so.",
+   "refs": [
+    "Sanhedrin 80a:7",
+    "Sanhedrin 80b:1",
+    "Mishneh Torah, Damages to Property 11:12",
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:14"
+   ]
+  },
+  {
+   "q": "Does a joint cause depend on whether one regards the sire at all (חוששין לזרע האב)? Tosafot in Sanhedrin (80b:1:1) first say that without that there is only one cause, and then that where one parent is forbidden and the other permitted all agree that the sire counts. Tosafot in Bekhorot (7a:17:1) leave a similar question open.",
+   "refs": [
+    "Tosafot on Sanhedrin 80b:1:1",
+    "Tosafot on Bekhorot 7a:17:1",
+    "Tosafot on Chullin 58a:1:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 445:2",
+   "reason": "Bread baked over chametz burned after it was forbidden. The Shach (Yoreh De'ah 142:10:4) explains the same ruling of the Rambam by the ash, which is itself forbidden, so that its gain is in the bread; the ruling is not given as one on joint causes."
+  },
+  {
+   "ref": "Mishneh Torah, Leavened and Unleavened Bread 3:11",
+   "reason": "The same ruling on bread baked over chametz; see the Shach, Yoreh De'ah 142:10:4."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 16:26",
+   "reason": "Cheese set with a forbidden agent alone: a single cause, and a question of nullification."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 15:6",
+   "reason": "Leaven of teruma taken out before the dough was leavened: no permitted leaven is named."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 81:6",
+   "reason": "Milk in the stomach of a sound animal that suckled from a trefa: whether that milk counts as food or as waste."
+  }
+ ]
+}

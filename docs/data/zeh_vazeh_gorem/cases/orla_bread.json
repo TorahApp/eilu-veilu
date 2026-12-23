@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "orla_bread",
+  "title": "Bread baked over orla peels",
+  "summary": "Bread was baked in that same firing. Rebbi forbids it and the Sages permit it. The Gemara gives Rebbi's reason: the wood's gain is in the bread (יש שבח עצים בפת). This forbids it whatever the rule for a joint cause; the Kesef Mishneh says that it does so even where the oven is a permitted cause. Rav Papa limits it to a flame burning opposite the bread, for the view that permits even glowing coals. Shmuel wants the ban to stand and teaches it in the Sages' name. The Rambam forbids for the wood's gain.",
+  "refs": [
+   "Pesachim 26b:9",
+   "Pesachim 26b:11",
+   "Pesachim 27a:12",
+   "Rashi on Pesachim 26b:9:3",
+   "Pesachim 27a:9",
+   "Pesachim 27a:10",
+   "Tosafot on Pesachim 27a:10:1",
+   "Mishneh Torah, Forbidden Foods 16:22",
+   "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:24:2"
+  ],
+  "features": {
+   "question": "benefit",
+   "stage": "after",
+   "prohibition": "other"
+  },
+  "features_note": "The bread is already baked: 'אפה בו את הפת' (Pesachim 26b:9). `causes` is blank: Rashi finds one cause, 'הוא הנהנה מן האיסור בגורם אחד' (27a:6:3), and the Kesef Mishneh (Forbidden Foods 16:24:2) counts an old oven as a second, permitted one."
+ },
+ "positions": [
+  {
+   "id": "p_rebbi_bread",
+   "authority": "rebbi",
+   "case": "orla_bread",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 26b:9",
+    "Pesachim 26b:11",
+    "Pesachim 27a:12"
+   ],
+   "quote_he": "אימור דשמעת ליה לרבי משום דיש שבח עצים בפת",
+   "note": "He forbids the bread."
+  },
+  {
+   "id": "p_sages_bread",
+   "authority": "chachamim_pesachim_26b",
+   "case": "orla_bread",
+   "stance": "not_this_principle",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Pesachim 26b:9",
+    "Rashi on Pesachim 26b:9:3"
+   ],
+   "quote_he": "סברי אין שבח עצים בפת ממש",
+   "note": "They permit the bread."
+  },
+  {
+   "id": "p_shmuel_bread",
+   "authority": "shmuel",
+   "case": "orla_bread",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Pesachim 27a:9",
+    "Pesachim 27a:10",
+    "Tosafot on Pesachim 27a:10:1"
+   ],
+   "quote_he": "ולא מטעם דזה וזה גורם",
+   "note": "He rules like Rebbi here even against the many. Tosafot: he cannot be forbidding a joint cause, since he rules like R. Yose (Avodah Zarah 49a:19)."
+  },
+  {
+   "id": "p_rambam_bread",
+   "authority": "rambam",
+   "case": "orla_bread",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:22"
+   ],
+   "quote_he": "יש שבח עצי אסור בפת או בתבשיל",
+   "note": "The Kesef Mishneh (16:24:2): an old oven and forbidden wood are two causes, and it is forbidden all the same, because the wood's gain in the bread is far stricter."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_bread",
+   "type": "rules_like",
+   "from": "p_rambam_bread",
+   "to": "p_rebbi_bread",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 16:24:2"
+   ],
+   "quote_he": "אסור כרבי דאמר יש שבח עצים בפת",
+   "evidence": "commentator"
+  }
+ ]
+}

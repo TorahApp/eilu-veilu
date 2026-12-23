@@ -1,0 +1,144 @@
+{
+ "case": {
+  "id": "unclean_sire",
+  "title": "Clean cow, unclean sire",
+  "summary": "R. Eliezer permits eating the offspring of a clean dam by a sire counted as unclean, and R. Yehoshua forbids it. The Gemara asks: this reverses their views on a trefa's offspring. It answers that in general R. Eliezer forbids a joint cause and R. Yehoshua permits it, and that here each follows a verse.",
+  "refs": [
+   "Bekhorot 7a:16",
+   "Bekhorot 7a:8",
+   "Bekhorot 7a:18",
+   "Bekhorot 7a:19",
+   "Bekhorot 7a:17"
+  ],
+  "features": {
+   "question": "food",
+   "stage": "after",
+   "prohibition": "other",
+   "causes": "together"
+  },
+  "features_note": "Which animals may be eaten: 'אתה אוכל' (Bekhorot 7a:9). The causes are the unclean sire and the clean dam (Rashi 7a:16:1)."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_sire_first",
+   "authority": "r_eliezer",
+   "case": "unclean_sire",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bekhorot 7a:16"
+   ],
+   "quote_he": "דרבי אליעזר סבר: זה וזה גורם — מותר"
+  },
+  {
+   "id": "p_yehoshua_sire_first",
+   "authority": "r_yehoshua",
+   "case": "unclean_sire",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bekhorot 7a:16"
+   ],
+   "quote_he": "ורבי יהושע סבר: זה וזה גורם — אסור"
+  },
+  {
+   "id": "p_eliezer_sire",
+   "authority": "r_eliezer",
+   "case": "unclean_sire",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bekhorot 7a:8",
+    "Bekhorot 7a:18"
+   ],
+   "quote_he": "שאני הכא, דאם כן נכתוב קרא",
+   "note": "He permits it from the verse, though 'בעלמא סבר רבי אליעזר: זה וזה גורם — אסור'."
+  },
+  {
+   "id": "p_yehoshua_sire",
+   "authority": "r_yehoshua",
+   "case": "unclean_sire",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bekhorot 7a:19"
+   ],
+   "quote_he": "שמע מינה עד שיהא אביו כבש ואמו כבשה",
+   "note": "He forbids it from the verse, though 'בעלמא זה וזה גורם — מותר'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_sire_trefa",
+   "type": "contradicts",
+   "from": "p_eliezer_sire_first",
+   "to": "p_eliezer_trefa",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bekhorot 7a:18"
+    ],
+    "quote_he": "בעלמא סבר רבי אליעזר: זה וזה גורם — אסור, ושאני הכא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Here a verse permits it."
+   },
+   "refs": [
+    "Bekhorot 7a:17"
+   ],
+   "quote_he": "והא איפכא שמעינן להו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yehoshua_sire_trefa",
+   "type": "contradicts",
+   "from": "p_yehoshua_sire_first",
+   "to": "p_yehoshua_trefa",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bekhorot 7a:19"
+    ],
+    "quote_he": "בעלמא זה וזה גורם — מותר",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Here a verse forbids it."
+   },
+   "refs": [
+    "Bekhorot 7a:17"
+   ],
+   "quote_he": "והא איפכא שמעינן להו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_eliezer_sire_alt",
+   "type": "alternative_reading",
+   "from": "p_eliezer_sire",
+   "to": "p_eliezer_sire_first",
+   "refs": [
+    "Bekhorot 7a:18"
+   ],
+   "quote_he": "ושאני הכא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yehoshua_sire_alt",
+   "type": "alternative_reading",
+   "from": "p_yehoshua_sire",
+   "to": "p_yehoshua_sire_first",
+   "refs": [
+    "Bekhorot 7a:19"
+   ],
+   "quote_he": "ורבי יהושע אמר לך",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

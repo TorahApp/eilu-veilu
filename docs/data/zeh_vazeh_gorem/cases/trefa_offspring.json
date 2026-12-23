@@ -1,0 +1,170 @@
+{
+ "case": {
+  "id": "trefa_offspring",
+  "title": "Offspring of a trefa",
+  "summary": "R. Eliezer: the offspring of a trefa may not be offered; R. Yehoshua (in the Mishna, the first Tanna) says it may. If a trefa can bear, they speak of one that conceived after it became a trefa, and dispute whether a joint cause, the forbidden mother and the permitted sire, forbids. If it cannot, it had conceived before, and they dispute whether an embryo is its mother's limb. The Gemara (Chullin 58a:14) rules that a trefa does not bear.",
+  "refs": [
+   "Temurah 30b:10",
+   "Temurah 31a:2",
+   "Chullin 58a:4",
+   "Chullin 58a:6",
+   "Temurah 31a:3",
+   "Chullin 58a:11",
+   "Chullin 58a:5"
+  ],
+  "features": {
+   "question": "altar",
+   "stage": "after",
+   "prohibition": "other",
+   "causes": "together"
+  },
+  "features_note": "Whether it may be offered: 'לא יקרב לגבי מזבח' (Chullin 58a:4). The offspring is born. The causes are dam and sire (Rashi, Bekhorot 7a:17:1)."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_trefa",
+   "authority": "r_eliezer",
+   "case": "trefa_offspring",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 30b:10",
+    "Temurah 31a:2",
+    "Chullin 58a:4",
+    "Chullin 58a:6"
+   ],
+   "quote_he": "רבי אליעזר סבר: זה וזה גורם אסור",
+   "note": "On the view that a trefa can bear. The Gemara adds that he forbids it even for ordinary eating (58a:6)."
+  },
+  {
+   "id": "p_eliezer_trefa_limb",
+   "authority": "r_eliezer",
+   "case": "trefa_offspring",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 31a:3",
+    "Chullin 58a:11"
+   ],
+   "quote_he": "רבי אליעזר סבר: עובר ירך אמו הוא",
+   "note": "On the view that a trefa cannot bear."
+  },
+  {
+   "id": "p_yehoshua_trefa",
+   "authority": "r_yehoshua",
+   "case": "trefa_offspring",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 58a:4",
+    "Chullin 58a:5"
+   ],
+   "quote_he": "ורבי יהושע סבר: זה וזה גורם מותר",
+   "note": "On the view that a trefa can bear."
+  },
+  {
+   "id": "p_yehoshua_trefa_limb",
+   "authority": "r_yehoshua",
+   "case": "trefa_offspring",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 58a:11"
+   ],
+   "quote_he": "ורבי יהושע סבר: עובר לאו ירך אמו הוא",
+   "note": "On the view that a trefa cannot bear."
+  },
+  {
+   "id": "p_sages_trefa",
+   "authority": "chachamim_temurah_30b",
+   "case": "trefa_offspring",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 30b:10",
+    "Temurah 31a:2"
+   ],
+   "quote_he": "ורבנן סברי: זה וזה גורם מותר"
+  },
+  {
+   "id": "p_sages_trefa_limb",
+   "authority": "chachamim_temurah_30b",
+   "case": "trefa_offspring",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 31a:3"
+   ],
+   "quote_he": "ורבנן סברי עובר לאו ירך אמו הוא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_yehoshua_trefa",
+   "type": "opposes",
+   "from": "p_eliezer_trefa",
+   "to": "p_yehoshua_trefa",
+   "refs": [
+    "Chullin 58a:4"
+   ],
+   "quote_he": "במאי קא מיפלגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_eliezer_sages_trefa",
+   "type": "opposes",
+   "from": "p_eliezer_trefa",
+   "to": "p_sages_trefa",
+   "refs": [
+    "Temurah 31a:2"
+   ],
+   "quote_he": "ובהא פליגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_eliezer_trefa_alt",
+   "type": "alternative_reading",
+   "from": "p_eliezer_trefa_limb",
+   "to": "p_eliezer_trefa",
+   "refs": [
+    "Chullin 58a:11"
+   ],
+   "quote_he": "כשעיברה ולבסוף נטרפה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yehoshua_trefa_alt",
+   "type": "alternative_reading",
+   "from": "p_yehoshua_trefa_limb",
+   "to": "p_yehoshua_trefa",
+   "refs": [
+    "Chullin 58a:11"
+   ],
+   "quote_he": "כשעיברה ולבסוף נטרפה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_sages_trefa_alt",
+   "type": "alternative_reading",
+   "from": "p_sages_trefa_limb",
+   "to": "p_sages_trefa",
+   "refs": [
+    "Temurah 31a:3"
+   ],
+   "quote_he": "כגון שעיברה ולבסוף נטרפה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

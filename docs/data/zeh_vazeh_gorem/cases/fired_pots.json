@@ -1,0 +1,110 @@
+{
+ "case": {
+  "id": "fired_pots",
+  "title": "Pots fired with forbidden wood",
+  "summary": "Bowls, cups, flasks and pots fired with forbidden peels or wood. Abaye: bowls and the like are forbidden even if a joint cause is permitted, as one uses them with no second cause. A pot, on his first version, is like an oven and depends on the dispute over joint causes; on the second it is forbidden for all, because it takes in the food before the permitted wood is lit. The Rambam (orla) and the Shulchan Arukh (idol's wood) forbid all of them.",
+  "refs": [
+   "Pesachim 27a:7",
+   "Rashi on Pesachim 27a:7:1",
+   "Pesachim 27a:8",
+   "Mishneh Torah, Forbidden Foods 16:23",
+   "Shulchan Arukh, Yoreh De'ah 142:5",
+   "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:11:1"
+  ],
+  "features": {
+   "question": "benefit",
+   "stage": "after"
+  },
+  "features_note": "Using vessels already fired. `causes` is blank: on the first version the pot has two causes, like an oven (Rashi, Pesachim 27a:7:1), and on the second it serves before the permitted wood comes, 'מקמי דניתן עצים דהיתירא' (27a:8). `prohibition` is blank: Abaye and the Rambam speak of orla, Rashi (27a:6:4) and the Shulchan Arukh (Yoreh De'ah 142:5) of idolatry."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_pot",
+   "authority": "r_eliezer",
+   "case": "fired_pots",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Pesachim 27a:7",
+    "Rashi on Pesachim 27a:7:1"
+   ],
+   "quote_he": "ור' אליעזר אית ליה זה וזה גורם אסור בתנור וקדירה",
+   "note": "By Abaye's first version; he is the one who forbids a joint cause."
+  },
+  {
+   "id": "p_rebbi_pot",
+   "authority": "rebbi",
+   "case": "fired_pots",
+   "stance": "ein",
+   "according_to": "rashi",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Pesachim 27a:7",
+    "Rashi on Pesachim 27a:7:1"
+   ],
+   "quote_he": "רבי דלא אסר אלא בפת",
+   "note": "By Abaye's first version, and only on the possibility that Rebbi permits a joint cause."
+  },
+  {
+   "id": "p_rebbi_pot_second",
+   "authority": "rebbi",
+   "case": "fired_pots",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Pesachim 27a:8"
+   ],
+   "quote_he": "אפילו למאן דאמר ״זה וזה גורם מותר״, קדירה — אסורה",
+   "note": "The second version names no one; that it fits Rebbi, on the possibility that he permits a joint cause, is our inference. The pot is forbidden as a benefit with no second cause."
+  },
+  {
+   "id": "p_rambam_pots",
+   "authority": "rambam",
+   "case": "fired_pots",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:23"
+   ],
+   "quote_he": "שהרי דבר האסור בהנאה עשה אותן חדש",
+   "note": "The Kesef Mishneh (16:24:6): there is only a forbidden cause here, and for pots he follows the second version."
+  },
+  {
+   "id": "p_sa_pots",
+   "authority": "shulchan_arukh",
+   "case": "fired_pots",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 142:5",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 142:11:1"
+   ],
+   "quote_he": "שהרי דבר האסור בהנאה עשה אותם חדשים",
+   "note": "Of an idol's wood. The Shach: if a pot was certainly not used until it stood on permitted wood, the food is permitted."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rebbi_pot_alt",
+   "type": "alternative_reading",
+   "from": "p_rebbi_pot_second",
+   "to": "p_rebbi_pot",
+   "refs": [
+    "Pesachim 27a:8"
+   ],
+   "quote_he": "איכא דאמרי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

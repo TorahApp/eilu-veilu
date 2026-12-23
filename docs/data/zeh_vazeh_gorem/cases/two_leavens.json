@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "two_leavens",
+  "title": "Two leavens, neither enough",
+  "summary": "Leaven of chullin and of teruma fell into a dough, neither enough to leaven it, and together they did. R. Eliezer goes by the last to fall; the Sages forbid only if the forbidden leaven alone was enough. Abaye limits R. Eliezer to a case where the forbidden leaven was first taken out; otherwise he forbids. That makes a joint cause forbidden for him. The Gemara answers that perhaps he always goes by the last, and would permit if both fell together. When a forbidden thing is lost in a mixture is the subject of the map of nullification.",
+  "refs": [
+   "Avodah Zarah 49a:6",
+   "Avodah Zarah 49a:7",
+   "Pesachim 27a:1",
+   "Avodah Zarah 49a:8",
+   "Pesachim 27a:2",
+   "Rashi on Pesachim 27a:2:2",
+   "Rashi on Avodah Zarah 49a:7:2",
+   "Rashi on Avodah Zarah 49a:14:1"
+  ],
+  "features": {
+   "question": "food",
+   "stage": "after",
+   "prohibition": "other",
+   "causes": "together"
+  },
+  "features_note": "Whether non-priests may eat the dough (Rashi, Avodah Zarah 49a:6:1). It is already leavened, and by both: 'ונצטרפו וחימצו' (49a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_leaven_abaye",
+   "authority": "r_eliezer",
+   "case": "two_leavens",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Avodah Zarah 49a:6",
+    "Avodah Zarah 49a:7",
+    "Pesachim 27a:1"
+   ],
+   "quote_he": "אבל לא קדם וסילק את האיסור — אסור",
+   "note": "The Gemara's conclusion from Abaye is 'אלמא זה וזה גורם אסור' (Pesachim 27a:1). It then says that this does not prove it, and takes his ban from ashera wood instead (27a:3)."
+  },
+  {
+   "id": "p_eliezer_leaven_last",
+   "authority": "r_eliezer",
+   "case": "two_leavens",
+   "stance": "ein",
+   "conditions": "where both leavens fell in at once (בבת אחת)",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Avodah Zarah 49a:8",
+    "Pesachim 27a:2",
+    "Rashi on Pesachim 27a:2:2"
+   ],
+   "quote_he": "אבל בבת אחת, הכי נמי דשרי",
+   "note": "A 'perhaps' that blocks the proof from Abaye: his rule is only that the last to fall decides, whether or not the forbidden leaven was taken out. Rashi: where both fell at once a joint cause is permitted."
+  },
+  {
+   "id": "p_sages_leaven",
+   "authority": "chachamim_orlah_2_11",
+   "case": "two_leavens",
+   "stance": "ein",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Avodah Zarah 49a:6",
+    "Rashi on Avodah Zarah 49a:7:2",
+    "Rashi on Avodah Zarah 49a:14:1"
+   ],
+   "quote_he": "ולרבנן זה וזה גורם מותר",
+   "note": "The Gemara calls them lenient about leaven (49a:14)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_sages_leaven",
+   "type": "opposes",
+   "from": "p_eliezer_leaven_abaye",
+   "to": "p_sages_leaven",
+   "refs": [
+    "Rashi on Avodah Zarah 49a:7:2"
+   ],
+   "quote_he": "דזה וזה גורם אסור ולרבנן זה וזה גורם מותר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_eliezer_leaven_blocked",
+   "type": "defeats_inference",
+   "from": "p_eliezer_leaven_last",
+   "to": "p_eliezer_leaven_abaye",
+   "refs": [
+    "Pesachim 27a:2"
+   ],
+   "quote_he": "וממאי דטעמא דרבי אליעזר כאביי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}
