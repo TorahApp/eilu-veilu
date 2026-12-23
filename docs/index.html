@@ -1425,14 +1425,23 @@ function renderStarts() {
   $("#starts").innerHTML = picks.length ? `<span class="muted">Start here:</span>${picks.map(([label, s]) =>
     `<button data-go="${esc(`${s.kind}:${s.id}`)}">${esc(label)}: ${esc(who(s))}</button>`).join("")}` : "";
 }
-async function load(name, sel, scroll = false) {
-  clearMap();
+// One map's files, put together: { map, sages }.
+async function fetchMap(name) {
   const dir = `data/${encodeURIComponent(name)}`;
   // The logic check is one tab's data: when it cannot load, that tab says why and the rest of the map still works.
   const logic = getJson(`${dir}/logic.json`).catch(e => ({ error: e.message }));
   const [registry, sages, principle] = await getAll(["data/authorities.json", "data/sages.json", `${dir}/principle.json`]);
   const caseDocs = await getAll(principle.cases.map(c => `${dir}/cases/${encodeURIComponent(c)}.json`));
-  M = { ...assemble(principle, caseDocs, registry), logic: await logic }; SAGES = sages.sages;
+  return { map: { ...assemble(principle, caseDocs, registry), logic: await logic }, sages: sages.sages };
+}
+let lastLoad = 0;
+async function load(name, sel, scroll = false) {
+  const turn = ++lastLoad;
+  clearMap();
+  const loaded = await fetchMap(name).catch(error => ({ error }));
+  if (turn !== lastLoad) return; // a newer pick is loading: neither this map nor its error may cover it
+  if (loaded.error) throw loaded.error;
+  M = loaded.map; SAGES = loaded.sages;
   M.linksById = Object.fromEntries(M.links.map(l => [l.id, l]));
   $("#detail").innerHTML = EMPTY_DETAIL;
   byId = Object.fromEntries([...M.authorities, ...M.cases, ...M.positions, ...(M.external_propositions || [])].map(x => [x.id, x]));
