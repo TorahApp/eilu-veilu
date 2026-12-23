@@ -2868,7 +2868,6 @@
     "p_rema_damage_mine",
     "p_rema_others",
     "p_rema_seen",
-    "p_rema_signed",
     "p_rema_vessel"
    ],
    "unplaced": [],
@@ -2878,24 +2877,12 @@
      "p_rema_damage_mine"
     ],
     [
-     "p_rema_court",
-     "p_rema_signed"
-    ],
-    [
      "p_rema_others",
      "p_rema_damage_mine"
     ],
     [
-     "p_rema_others",
-     "p_rema_signed"
-    ],
-    [
      "p_rema_damage",
      "p_rema_damage_mine"
-    ],
-    [
-     "p_rema_damage",
-     "p_rema_signed"
     ],
     [
      "p_rema_damage_mine",
@@ -2908,18 +2895,6 @@
     [
      "p_rema_damage_mine",
      "p_rema_vessel"
-    ],
-    [
-     "p_rema_seen",
-     "p_rema_signed"
-    ],
-    [
-     "p_rema_condition",
-     "p_rema_signed"
-    ],
-    [
-     "p_rema_vessel",
-     "p_rema_signed"
     ]
    ],
    "minimal": [
@@ -2932,8 +2907,7 @@
       "court_acceptance.better": "able",
       "goods_of_others.better": "able",
       "permitted_damage.better": "able",
-      "permitted_damage_mine.better": "brazen",
-      "signed_witnesses.better": "brazen"
+      "permitted_damage_mine.better": "brazen"
      },
      "degenerate": false
     },
@@ -2942,13 +2916,13 @@
       "raised"
      ],
      "fill": {
-      "conditional_bond.raised": "open",
-      "court_acceptance.raised": "open",
-      "goods_of_others.raised": "open",
-      "permitted_damage.raised": "open",
-      "permitted_damage_mine.raised": "by_him",
-      "seen_money.raised": "open",
-      "similar_vessel.raised": "open"
+      "conditional_bond.raised": "by_him",
+      "court_acceptance.raised": "by_him",
+      "goods_of_others.raised": "by_him",
+      "permitted_damage.raised": "by_him",
+      "permitted_damage_mine.raised": "open",
+      "seen_money.raised": "by_him",
+      "similar_vessel.raised": "by_him"
      },
      "degenerate": false
     }
@@ -2974,7 +2948,6 @@
     "p_rema_minor",
     "p_rema_others",
     "p_rema_seen",
-    "p_rema_signed",
     "p_rema_vessel"
    ],
    "unplaced": [],
@@ -3008,24 +2981,12 @@
      "p_rema_damage_mine"
     ],
     [
-     "p_rema_court",
-     "p_rema_signed"
-    ],
-    [
      "p_rema_others",
      "p_rema_damage_mine"
     ],
     [
-     "p_rema_others",
-     "p_rema_signed"
-    ],
-    [
      "p_rema_damage",
      "p_rema_damage_mine"
-    ],
-    [
-     "p_rema_damage",
-     "p_rema_signed"
     ],
     [
      "p_rema_damage_mine",
@@ -3038,18 +2999,6 @@
     [
      "p_rema_damage_mine",
      "p_rema_vessel"
-    ],
-    [
-     "p_rema_seen",
-     "p_rema_signed"
-    ],
-    [
-     "p_rema_condition",
-     "p_rema_signed"
-    ],
-    [
-     "p_rema_vessel",
-     "p_rema_signed"
     ]
    ],
    "minimal": [
@@ -3063,8 +3012,7 @@
       "goods_of_others.better": "able",
       "permitted_damage.better": "able",
       "permitted_damage_mine.better": "brazen",
-      "signed_as_minor.better": "brazen",
-      "signed_witnesses.better": "brazen"
+      "signed_as_minor.better": "brazen"
      },
      "degenerate": false
     },
@@ -3367,6 +3315,7 @@
     "p_sa_scribe",
     "p_sa_seen",
     "p_sa_siege",
+    "p_sa_signed",
     "p_sa_silver",
     "p_sa_son",
     "p_sa_sons",
@@ -3442,6 +3391,10 @@
     ],
     [
      "p_sa_scribe",
+     "p_sa_signed"
+    ],
+    [
+     "p_sa_scribe",
      "p_sa_married"
     ],
     [
@@ -3503,6 +3456,10 @@
     [
      "p_sa_silver",
      "p_sa_wood"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_signed"
     ],
     [
      "p_sa_silver",
@@ -3586,6 +3543,10 @@
     ],
     [
      "p_sa_bond",
+     "p_sa_signed"
+    ],
+    [
+     "p_sa_bond",
      "p_sa_married"
     ],
     [
@@ -3694,6 +3655,10 @@
     ],
     [
      "p_sa_orphans",
+     "p_sa_signed"
+    ],
+    [
+     "p_sa_orphans",
      "p_sa_married"
     ],
     [
@@ -3754,6 +3719,10 @@
     ],
     [
      "p_sa_bailee",
+     "p_sa_signed"
+    ],
+    [
+     "p_sa_bailee",
      "p_sa_married"
     ],
     [
@@ -3787,6 +3756,10 @@
     [
      "p_sa_partner",
      "p_sa_wood"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_signed"
     ],
     [
      "p_sa_partner",
@@ -3822,6 +3795,10 @@
     ],
     [
      "p_sa_wood",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_signed",
      "p_sa_war"
     ],
     [
@@ -3864,6 +3841,7 @@
       "lost_mortgage.better": "able",
       "other_debt.better": "able",
       "scribal_error.better": "brazen",
+      "signed_witnesses.better": "able",
       "snatched_silver.better": "brazen",
       "sons_at_betrothal.better": "able",
       "this_is_my_son.better": "able",
@@ -3921,6 +3899,7 @@
     "p_sa_scribe",
     "p_sa_seen",
     "p_sa_siege",
+    "p_sa_signed",
     "p_sa_silver",
     "p_sa_son",
     "p_sa_sons",
@@ -3970,6 +3949,10 @@
     [
      "p_sa_vessel",
      "p_sa_wood"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_signed"
     ],
     [
      "p_sa_vessel",
@@ -4065,6 +4048,10 @@
     ],
     [
      "p_sa_scribe",
+     "p_sa_signed"
+    ],
+    [
+     "p_sa_scribe",
      "p_sa_married"
     ],
     [
@@ -4126,6 +4113,10 @@
     [
      "p_sa_silver",
      "p_sa_wood"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_signed"
     ],
     [
      "p_sa_silver",
@@ -4209,6 +4200,10 @@
     ],
     [
      "p_sa_bond",
+     "p_sa_signed"
+    ],
+    [
+     "p_sa_bond",
      "p_sa_married"
     ],
     [
@@ -4317,6 +4312,10 @@
     ],
     [
      "p_sa_orphans",
+     "p_sa_signed"
+    ],
+    [
+     "p_sa_orphans",
      "p_sa_married"
     ],
     [
@@ -4377,6 +4376,10 @@
     ],
     [
      "p_sa_bailee",
+     "p_sa_signed"
+    ],
+    [
+     "p_sa_bailee",
      "p_sa_married"
     ],
     [
@@ -4410,6 +4413,10 @@
     [
      "p_sa_partner",
      "p_sa_wood"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_signed"
     ],
     [
      "p_sa_partner",
@@ -4445,6 +4452,10 @@
     ],
     [
      "p_sa_wood",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_signed",
      "p_sa_war"
     ],
     [
@@ -4510,6 +4521,7 @@
       "lost_mortgage.against": "chashash",
       "orphans_field.against": "edim",
       "other_debt.better": "able",
+      "signed_witnesses.against": "chashash",
       "similar_vessel.against": "edim",
       "snatched_silver.against": "edim",
       "sons_at_betrothal.better": "able",
@@ -4551,6 +4563,7 @@
       "lost_mortgage.better": "able",
       "other_debt.better": "able",
       "scribal_error.better": "brazen",
+      "signed_witnesses.better": "able",
       "similar_vessel.raised": "open",
       "snatched_silver.better": "brazen",
       "sons_at_betrothal.better": "able",
@@ -5005,10 +5018,10 @@
   },
   {
    "slot": "signed_witnesses.better",
-   "value": "brazen",
+   "value": "able",
    "needed_by": [
-    "rema/plain",
-    "rema/siftei_kohen"
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain"
    ]
   },
   {
@@ -5181,13 +5194,6 @@
    "value": "brazen",
    "needed_by": [
     "rema/siftei_kohen"
-   ]
-  },
-  {
-   "slot": "signed_witnesses.better",
-   "value": "able",
-   "needed_by": [
-    "rambam/maggid_mishneh"
    ]
   },
   {

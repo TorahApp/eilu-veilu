@@ -405,8 +405,8 @@ def a_p_sages_signed : Atom := ⟨120, 29, .yesh, [none, none, some [0], none]�
 /-- `p_meir_signed` (signed_witnesses, ein) -/
 def a_p_meir_signed : Atom := ⟨121, 29, .ein, [none, none, none, none]⟩
 
-/-- `p_rema_signed` (signed_witnesses, yesh) -/
-def a_p_rema_signed : Atom := ⟨123, 29, .yesh, [none, none, none, none]⟩
+/-- `p_sa_signed` (signed_witnesses, yesh) -/
+def a_p_sa_signed : Atom := ⟨123, 29, .yesh, [none, none, none, none]⟩
 
 /-- `p_rambam_signed` (signed_witnesses, yesh) -/
 def a_p_rambam_signed : Atom := ⟨124, 29, .yesh, [none, none, none, none]⟩
@@ -751,11 +751,11 @@ def F_rebbi_abaye : List Atom :=
 
 /-- Reading `rema/plain`. -/
 def F_rema_plain : List Atom :=
-  [a_p_rema_court, a_p_rema_others, a_p_rema_damage, a_p_rema_damage_mine, a_p_rema_seen, a_p_rema_condition, a_p_rema_vessel, a_p_rema_signed]
+  [a_p_rema_court, a_p_rema_others, a_p_rema_damage, a_p_rema_damage_mine, a_p_rema_seen, a_p_rema_condition, a_p_rema_vessel]
 
 /-- Reading `rema/siftei_kohen`. -/
 def F_rema_siftei_kohen : List Atom :=
-  [a_p_rema_minor, a_p_rema_court, a_p_rema_others, a_p_rema_damage, a_p_rema_damage_mine, a_p_rema_seen, a_p_rema_condition, a_p_rema_vessel, a_p_rema_signed]
+  [a_p_rema_minor, a_p_rema_court, a_p_rema_others, a_p_rema_damage, a_p_rema_damage_mine, a_p_rema_seen, a_p_rema_condition, a_p_rema_vessel]
 
 /-- Reading `ri/tosafot`. -/
 def F_ri_tosafot : List Atom :=
@@ -795,11 +795,11 @@ def F_shmuel_tosafot : List Atom :=
 
 /-- Reading `shulchan_arukh/plain`. -/
 def F_shulchan_arukh_plain : List Atom :=
-  [a_p_sa_debt, a_p_sa_scribe, a_p_sa_silver, a_p_sa_deed, a_p_sa_bond, a_p_sa_other, a_p_sa_seen, a_p_sa_wage, a_p_sa_mortgage, a_p_sa_orphans, a_p_sa_orphans_quiet, a_p_sa_deposit, a_p_sa_bailee, a_p_sa_partner, a_p_sa_bride, a_p_sa_wood, a_p_sa_married, a_p_sa_captive, a_p_sa_siege, a_p_sa_firstborn, a_p_sa_son, a_p_sa_sons, a_p_sa_war]
+  [a_p_sa_debt, a_p_sa_scribe, a_p_sa_silver, a_p_sa_deed, a_p_sa_bond, a_p_sa_other, a_p_sa_seen, a_p_sa_wage, a_p_sa_mortgage, a_p_sa_orphans, a_p_sa_orphans_quiet, a_p_sa_deposit, a_p_sa_bailee, a_p_sa_partner, a_p_sa_bride, a_p_sa_wood, a_p_sa_signed, a_p_sa_married, a_p_sa_captive, a_p_sa_siege, a_p_sa_firstborn, a_p_sa_son, a_p_sa_sons, a_p_sa_war]
 
 /-- Reading `shulchan_arukh/rema`. -/
 def F_shulchan_arukh_rema : List Atom :=
-  [a_p_sa_vessel, a_p_sa_debt, a_p_sa_scribe, a_p_sa_silver, a_p_sa_deed, a_p_sa_bond, a_p_sa_other, a_p_sa_seen, a_p_sa_wage, a_p_sa_mortgage, a_p_sa_orphans, a_p_sa_orphans_quiet, a_p_sa_deposit, a_p_sa_bailee, a_p_sa_partner, a_p_sa_bride, a_p_sa_wood, a_p_sa_married, a_p_sa_captive, a_p_sa_siege, a_p_sa_firstborn, a_p_sa_son, a_p_sa_sons, a_p_sa_war]
+  [a_p_sa_vessel, a_p_sa_debt, a_p_sa_scribe, a_p_sa_silver, a_p_sa_deed, a_p_sa_bond, a_p_sa_other, a_p_sa_seen, a_p_sa_wage, a_p_sa_mortgage, a_p_sa_orphans, a_p_sa_orphans_quiet, a_p_sa_deposit, a_p_sa_bailee, a_p_sa_partner, a_p_sa_bride, a_p_sa_wood, a_p_sa_signed, a_p_sa_married, a_p_sa_captive, a_p_sa_siege, a_p_sa_firstborn, a_p_sa_son, a_p_sa_sons, a_p_sa_war]
 
 /-- Reading `siftei_kohen/plain`. -/
 def F_siftei_kohen_plain : List Atom :=
@@ -1574,9 +1574,9 @@ theorem F_rebbi_abaye_fits_none :
     FitsAsRecorded ctx F_rebbi_abaye [] :=
   fitsAsRecorded_of_check (by decide +kernel)
 
-/-- `rema/plain` fits on {better} if filled: conditional_bond.better = able, court_acceptance.better = able, goods_of_others.better = able, permitted_damage.better = able, permitted_damage_mine.better = brazen, signed_witnesses.better = brazen. -/
+/-- `rema/plain` fits on {better} if filled: conditional_bond.better = able, court_acceptance.better = able, goods_of_others.better = able, permitted_damage.better = able, permitted_damage_mine.better = brazen. -/
 theorem F_rema_plain_fits_better :
-    FitsIfFilled ctx F_rema_plain [3] [((14, 3), 0), ((1, 3), 0), ((2, 3), 0), ((3, 3), 0), ((4, 3), 1), ((29, 3), 1)] :=
+    FitsIfFilled ctx F_rema_plain [3] [((14, 3), 0), ((1, 3), 0), ((2, 3), 0), ((3, 3), 0), ((4, 3), 1)] :=
   fits_of_check (by decide +kernel)
 
 /-- `rema/plain` without better: no completion fits on {}. Core: `p_rema_court` (ein) against `p_rema_damage_mine` (yesh). -/
@@ -1584,9 +1584,9 @@ theorem F_rema_plain_fits_better_without_better :
     NoCompletionFits ctx F_rema_plain [] :=
   noFit_of_core (core := [(a_p_rema_court, a_p_rema_damage_mine)]) (by decide +kernel)
 
-/-- `rema/plain` fits on {raised} if filled: conditional_bond.raised = open, court_acceptance.raised = open, goods_of_others.raised = open, permitted_damage.raised = open, permitted_damage_mine.raised = by_him, seen_money.raised = open, similar_vessel.raised = open. -/
+/-- `rema/plain` fits on {raised} if filled: conditional_bond.raised = by_him, court_acceptance.raised = by_him, goods_of_others.raised = by_him, permitted_damage.raised = by_him, permitted_damage_mine.raised = open, seen_money.raised = by_him, similar_vessel.raised = by_him. -/
 theorem F_rema_plain_fits_raised :
-    FitsIfFilled ctx F_rema_plain [2] [((14, 2), 1), ((1, 2), 1), ((2, 2), 1), ((3, 2), 1), ((4, 2), 0), ((13, 2), 1), ((19, 2), 1)] :=
+    FitsIfFilled ctx F_rema_plain [2] [((14, 2), 0), ((1, 2), 0), ((2, 2), 0), ((3, 2), 0), ((4, 2), 1), ((13, 2), 0), ((19, 2), 0)] :=
   fits_of_check (by decide +kernel)
 
 /-- `rema/plain` without raised: no completion fits on {}. Core: `p_rema_court` (ein) against `p_rema_damage_mine` (yesh). -/
@@ -1594,9 +1594,9 @@ theorem F_rema_plain_fits_raised_without_raised :
     NoCompletionFits ctx F_rema_plain [] :=
   noFit_of_core (core := [(a_p_rema_court, a_p_rema_damage_mine)]) (by decide +kernel)
 
-/-- `rema/siftei_kohen` fits on {better} if filled: conditional_bond.better = able, court_acceptance.better = able, goods_of_others.better = able, permitted_damage.better = able, permitted_damage_mine.better = brazen, signed_as_minor.better = brazen, signed_witnesses.better = brazen. -/
+/-- `rema/siftei_kohen` fits on {better} if filled: conditional_bond.better = able, court_acceptance.better = able, goods_of_others.better = able, permitted_damage.better = able, permitted_damage_mine.better = brazen, signed_as_minor.better = brazen. -/
 theorem F_rema_siftei_kohen_fits_better :
-    FitsIfFilled ctx F_rema_siftei_kohen [3] [((14, 3), 0), ((1, 3), 0), ((2, 3), 0), ((3, 3), 0), ((4, 3), 1), ((5, 3), 1), ((29, 3), 1)] :=
+    FitsIfFilled ctx F_rema_siftei_kohen [3] [((14, 3), 0), ((1, 3), 0), ((2, 3), 0), ((3, 3), 0), ((4, 3), 1), ((5, 3), 1)] :=
   fits_of_check (by decide +kernel)
 
 /-- `rema/siftei_kohen` without better: no completion fits on {}. Core: `p_rema_minor` (yesh) against `p_rema_court` (ein). -/
@@ -1689,9 +1689,9 @@ theorem F_shmuel_tosafot_fits_none :
     FitsAsRecorded ctx F_shmuel_tosafot [] :=
   fitsAsRecorded_of_check (by decide +kernel)
 
-/-- `shulchan_arukh/plain` fits on {better} if filled: bride_claim.better = able, captive_pure.better = able, debt_early.better = able, firstborn_blemish.better = able, forged_bond_money.better = brazen, hired_worker.better = able, lost_mortgage.better = able, other_debt.better = able, scribal_error.better = brazen, snatched_silver.better = brazen, sons_at_betrothal.better = able, this_is_my_son.better = able, war_claim.better = afraid, was_married.better = able, wood_accident.better = able. -/
+/-- `shulchan_arukh/plain` fits on {better} if filled: bride_claim.better = able, captive_pure.better = able, debt_early.better = able, firstborn_blemish.better = able, forged_bond_money.better = brazen, hired_worker.better = able, lost_mortgage.better = able, other_debt.better = able, scribal_error.better = brazen, signed_witnesses.better = able, snatched_silver.better = brazen, sons_at_betrothal.better = able, this_is_my_son.better = able, war_claim.better = afraid, was_married.better = able, wood_accident.better = able. -/
 theorem F_shulchan_arukh_plain_fits_better :
-    FitsIfFilled ctx F_shulchan_arukh_plain [3] [((26, 3), 0), ((31, 3), 0), ((0, 3), 0), ((33, 3), 0), ((11, 3), 1), ((15, 3), 0), ((16, 3), 0), ((12, 3), 0), ((6, 3), 1), ((7, 3), 1), ((36, 3), 0), ((34, 3), 0), ((37, 3), 2), ((30, 3), 0), ((27, 3), 0)] :=
+    FitsIfFilled ctx F_shulchan_arukh_plain [3] [((26, 3), 0), ((31, 3), 0), ((0, 3), 0), ((33, 3), 0), ((11, 3), 1), ((15, 3), 0), ((16, 3), 0), ((12, 3), 0), ((6, 3), 1), ((29, 3), 0), ((7, 3), 1), ((36, 3), 0), ((34, 3), 0), ((37, 3), 2), ((30, 3), 0), ((27, 3), 0)] :=
   fits_of_check (by decide +kernel)
 
 /-- `shulchan_arukh/plain` without better: no completion fits on {}. Core: `p_sa_debt` (yesh) against `p_sa_scribe` (ein). -/
@@ -1734,9 +1734,9 @@ theorem F_shulchan_arukh_rema_fits_aim_better_without_better :
     NoCompletionFits ctx F_shulchan_arukh_rema [0] :=
   noFit_of_core (core := [(a_p_sa_vessel, a_p_sa_debt)]) (by decide +kernel)
 
-/-- `shulchan_arukh/rema` fits on {against, better} if filled: bride_claim.better = able, captive_pure.better = able, debt_early.better = able, forged_bond_money.better = afraid, hired_worker.better = able, lost_mortgage.against = chashash, orphans_field.against = edim, other_debt.better = able, similar_vessel.against = edim, snatched_silver.against = edim, sons_at_betrothal.better = able, this_is_my_son.better = able, war_claim.better = afraid, was_married.better = able, wood_accident.better = able. -/
+/-- `shulchan_arukh/rema` fits on {against, better} if filled: bride_claim.better = able, captive_pure.better = able, debt_early.better = able, forged_bond_money.better = afraid, hired_worker.better = able, lost_mortgage.against = chashash, orphans_field.against = edim, other_debt.better = able, signed_witnesses.against = chashash, similar_vessel.against = edim, snatched_silver.against = edim, sons_at_betrothal.better = able, this_is_my_son.better = able, war_claim.better = afraid, was_married.better = able, wood_accident.better = able. -/
 theorem F_shulchan_arukh_rema_fits_against_better :
-    FitsIfFilled ctx F_shulchan_arukh_rema [1, 3] [((26, 3), 0), ((31, 3), 0), ((0, 3), 0), ((11, 3), 2), ((15, 3), 0), ((16, 1), 4), ((17, 1), 0), ((12, 3), 0), ((19, 1), 0), ((7, 1), 0), ((36, 3), 0), ((34, 3), 0), ((37, 3), 2), ((30, 3), 0), ((27, 3), 0)] :=
+    FitsIfFilled ctx F_shulchan_arukh_rema [1, 3] [((26, 3), 0), ((31, 3), 0), ((0, 3), 0), ((11, 3), 2), ((15, 3), 0), ((16, 1), 4), ((17, 1), 0), ((12, 3), 0), ((29, 1), 4), ((19, 1), 0), ((7, 1), 0), ((36, 3), 0), ((34, 3), 0), ((37, 3), 2), ((30, 3), 0), ((27, 3), 0)] :=
   fits_of_check (by decide +kernel)
 
 /-- `shulchan_arukh/rema` without against: no completion fits on {better}. Core: `p_sa_vessel` (ein) against `p_sa_war` (safek); `p_sa_orphans` (ein) against `p_sa_war` (safek); `p_sa_partner` (ein) against `p_sa_war` (safek); `p_sa_siege` (yesh) against `p_sa_war` (safek). -/
@@ -1769,9 +1769,9 @@ theorem F_shulchan_arukh_rema_fits_aim_against_raised_without_raised :
     NoCompletionFits ctx F_shulchan_arukh_rema [0, 1] :=
   noFit_of_core (core := [(a_p_sa_son, a_p_sa_war)]) (by decide +kernel)
 
-/-- `shulchan_arukh/rema` fits on {raised, better} if filled: bride_claim.better = able, captive_pure.better = able, debt_early.better = able, firstborn_blemish.better = able, forged_bond_money.better = brazen, hired_worker.better = able, lost_mortgage.better = able, other_debt.better = able, scribal_error.better = brazen, similar_vessel.raised = open, snatched_silver.better = brazen, sons_at_betrothal.better = able, this_is_my_son.better = able, war_claim.better = afraid, was_married.better = able, wood_accident.better = able. -/
+/-- `shulchan_arukh/rema` fits on {raised, better} if filled: bride_claim.better = able, captive_pure.better = able, debt_early.better = able, firstborn_blemish.better = able, forged_bond_money.better = brazen, hired_worker.better = able, lost_mortgage.better = able, other_debt.better = able, scribal_error.better = brazen, signed_witnesses.better = able, similar_vessel.raised = open, snatched_silver.better = brazen, sons_at_betrothal.better = able, this_is_my_son.better = able, war_claim.better = afraid, was_married.better = able, wood_accident.better = able. -/
 theorem F_shulchan_arukh_rema_fits_raised_better :
-    FitsIfFilled ctx F_shulchan_arukh_rema [2, 3] [((26, 3), 0), ((31, 3), 0), ((0, 3), 0), ((33, 3), 0), ((11, 3), 1), ((15, 3), 0), ((16, 3), 0), ((12, 3), 0), ((6, 3), 1), ((19, 2), 1), ((7, 3), 1), ((36, 3), 0), ((34, 3), 0), ((37, 3), 2), ((30, 3), 0), ((27, 3), 0)] :=
+    FitsIfFilled ctx F_shulchan_arukh_rema [2, 3] [((26, 3), 0), ((31, 3), 0), ((0, 3), 0), ((33, 3), 0), ((11, 3), 1), ((15, 3), 0), ((16, 3), 0), ((12, 3), 0), ((6, 3), 1), ((29, 3), 0), ((19, 2), 1), ((7, 3), 1), ((36, 3), 0), ((34, 3), 0), ((37, 3), 2), ((30, 3), 0), ((27, 3), 0)] :=
   fits_of_check (by decide +kernel)
 
 /-- `shulchan_arukh/rema` without raised: no completion fits on {better}. Core: `p_sa_vessel` (ein) against `p_sa_war` (safek); `p_sa_orphans` (ein) against `p_sa_war` (safek); `p_sa_partner` (ein) against `p_sa_war` (safek); `p_sa_siege` (yesh) against `p_sa_war` (safek). -/
@@ -1779,10 +1779,10 @@ theorem F_shulchan_arukh_rema_fits_raised_better_without_raised :
     NoCompletionFits ctx F_shulchan_arukh_rema [3] :=
   noFit_of_core (core := [(a_p_sa_vessel, a_p_sa_war), (a_p_sa_orphans, a_p_sa_war), (a_p_sa_partner, a_p_sa_war), (a_p_sa_siege, a_p_sa_war)]) (by decide +kernel)
 
-/-- `shulchan_arukh/rema` without better: no completion fits on {raised}. Core: `p_sa_married` (yesh) against `p_sa_war` (safek). -/
+/-- `shulchan_arukh/rema` without better: no completion fits on {raised}. Core: `p_sa_signed` (yesh) against `p_sa_war` (safek). -/
 theorem F_shulchan_arukh_rema_fits_raised_better_without_better :
     NoCompletionFits ctx F_shulchan_arukh_rema [2] :=
-  noFit_of_core (core := [(a_p_sa_married, a_p_sa_war)]) (by decide +kernel)
+  noFit_of_core (core := [(a_p_sa_signed, a_p_sa_war)]) (by decide +kernel)
 
 /-- `siftei_kohen/plain` fits on {aim} as recorded. -/
 theorem F_siftei_kohen_plain_fits_aim :

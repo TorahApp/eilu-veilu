@@ -199,6 +199,7 @@
    "p_rambam_touched vs p_rambam_woman (same_authority)",
    "p_rambam_wolf vs p_rambam_woman (same_authority)",
    "p_rema_donor vs p_rema_estate (same_authority)",
+   "p_rema_donor vs p_rema_fringes (same_authority)",
    "p_rema_donor vs p_rema_shatya (same_authority)",
    "p_rema_donor vs p_rema_simanim (same_authority)",
    "p_rema_donor vs p_rema_slaughterer (same_authority)",
@@ -210,7 +211,6 @@
    "p_sa_cowife vs p_sa_died (same_authority)",
    "p_sa_cowife vs p_sa_donkey (same_authority)",
    "p_sa_cowife vs p_sa_eruv (same_authority)",
-   "p_sa_cowife vs p_sa_fringes (same_authority)",
    "p_sa_cowife vs p_sa_immersion (same_authority)",
    "p_sa_cowife vs p_sa_mikveh (same_authority)",
    "p_sa_cowife vs p_sa_old (same_authority)",
@@ -220,7 +220,6 @@
    "p_sa_cowife vs p_sa_son (same_authority)",
    "p_sa_cowife vs p_sa_wolf (same_authority)",
    "p_sa_dead vs p_sa_died (same_authority)",
-   "p_sa_dead vs p_sa_fringes (same_authority)",
    "p_sa_dead vs p_sa_immersion (same_authority)",
    "p_sa_dead vs p_sa_mikveh (same_authority)",
    "p_sa_dead vs p_sa_simanim (same_authority)",
@@ -228,13 +227,11 @@
    "p_sa_dead vs p_sa_wolf (same_authority)",
    "p_sa_died vs p_sa_donkey (same_authority)",
    "p_sa_died vs p_sa_mikveh (same_authority)",
-   "p_sa_donkey vs p_sa_fringes (same_authority)",
    "p_sa_donkey vs p_sa_immersion (same_authority)",
    "p_sa_donkey vs p_sa_simanim (same_authority)",
    "p_sa_donkey vs p_sa_son (same_authority)",
    "p_sa_donkey vs p_sa_wolf (same_authority)",
    "p_sa_eruv vs p_sa_mikveh (same_authority)",
-   "p_sa_fringes vs p_sa_mikveh (same_authority)",
    "p_sa_immersion vs p_sa_mikveh (same_authority)",
    "p_sa_mikveh vs p_sa_old (same_authority)",
    "p_sa_mikveh vs p_sa_raped (same_authority)",
@@ -324,7 +321,6 @@
    "p_sa_blemishes vs p_sa_divorced (same_authority)",
    "p_sa_blemishes vs p_sa_donkey (same_authority)",
    "p_sa_blemishes vs p_sa_eruv (same_authority)",
-   "p_sa_blemishes vs p_sa_fringes (same_authority)",
    "p_sa_blemishes vs p_sa_immersion (same_authority)",
    "p_sa_blemishes vs p_sa_mikveh (same_authority)",
    "p_sa_blemishes vs p_sa_old (same_authority)",
@@ -336,7 +332,6 @@
    "p_sa_bogeret vs p_sa_cowife (same_authority)",
    "p_sa_bogeret vs p_sa_died (same_authority)",
    "p_sa_bogeret vs p_sa_eruv (same_authority)",
-   "p_sa_bogeret vs p_sa_fringes (same_authority)",
    "p_sa_bogeret vs p_sa_immersion (same_authority)",
    "p_sa_bogeret vs p_sa_knife (same_authority)",
    "p_sa_bogeret vs p_sa_siege (same_authority)",
@@ -353,8 +348,6 @@
    "p_sa_donkey vs p_sa_siege (same_authority)",
    "p_sa_eruv vs p_sa_knife (same_authority)",
    "p_sa_eruv vs p_sa_siege (same_authority)",
-   "p_sa_fringes vs p_sa_knife (same_authority)",
-   "p_sa_fringes vs p_sa_siege (same_authority)",
    "p_sa_immersion vs p_sa_knife (same_authority)",
    "p_sa_immersion vs p_sa_siege (same_authority)",
    "p_sa_knife vs p_sa_mikveh (same_authority)",
@@ -815,8 +808,8 @@
      "{doubt}: 1 fills",
      "{known}: 1 fills",
      "{money}: 3 fills",
-     "{flaw}: 7 fills",
-     "{change}: 8 fills"
+     "{flaw}: 8 fills",
+     "{change}: 9 fills"
     ]
    },
    "shammai/plain #p_shammai_woman": {
@@ -857,13 +850,13 @@
     "verdict": "fits_if_filled",
     "sets": [
      "{doubt, change}: 9 fills",
-     "{change, known}: 16 fills",
+     "{change, known}: 15 fills",
      "{question, doubt, known}: 3 fills",
      "{question, doubt, money}: 3 fills",
-     "{question, flaw}: 12 fills",
-     "{question, change}: 12 fills",
-     "{flaw, change}: 17 fills",
-     "{flaw, known}: 17 fills"
+     "{question, flaw}: 11 fills",
+     "{question, change}: 11 fills",
+     "{flaw, change}: 16 fills",
+     "{flaw, known}: 16 fills"
     ]
    },
    "tosafot/plain": {

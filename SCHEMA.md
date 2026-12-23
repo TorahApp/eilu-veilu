@@ -286,8 +286,10 @@ it opens the period of the Acharonim; his Beit Yosef and Kesef Mishneh are filed
 with it, so one author's works share an era. The Maggid Mishneh is a Rishon.
 The `shulchan_arukh` rows are R. Karo's text, not the Rema's glosses. Sefaria
 prints most glosses in small type or after הגה, but not all of them (Yoreh De'ah
-234:71 is unmarked), so read a quote in context and check the commentators
-before taking it as Karo's. A gloss worth recording goes in its own `rema` row.
+234:71 is unmarked), and the text server that the tools read drops the small
+type, so run `tools/check_glosses.py`, read a quote in context and check the
+commentators before taking it as Karo's. A gloss worth recording goes in its
+own `rema` row.
 
 Refs: `Mishneh Torah, Sales 22:1` (chapter, halakha), `Shulchan Arukh, Choshen
 Mishpat 209:4` (siman, se'if), and commentaries in their Sefaria form, e.g.

@@ -183,7 +183,7 @@ python3 -m unittest discover -s tools -p 'test_*.py'  # all the tests
 python3 tools/privacy_check.py
 ```
 
-Four read-only reports help find and check work. They print to stdout (or
+Five read-only reports help find and check work. They print to stdout (or
 `--out`, never under `docs/data/`) and change no data:
 
 ```bash
@@ -191,6 +191,7 @@ python3 tools/discover_coverage.py docs/data/bereira  # cross-referenced passage
 python3 tools/discover_codes.py docs/data/bereira     # Shulchan Arukh and Mishneh Torah hits for a principle's search_terms
 python3 tools/audit_claims.py docs/data/bereira       # blind audit queue (JSONL): rows, context, flags
 python3 tools/upgrade_inferred.py docs/data/bereira   # llm_inferred rows and the commentaries on their refs
+python3 tools/check_glosses.py docs/data/bereira      # the Rema's glosses quoted as the Shulchan Arukh, or the reverse
 ```
 
 The cross-references come from Sefaria's public links API (refs and titles
@@ -200,8 +201,9 @@ Mishneh Torah through the same `.cache/` text cache using each principle's
 `search_terms`; it finds rulings that use the principle's wording, not ones that
 apply it silently, so a missing hit means nothing (it needs the API, so leave
 `BAVLI_DATA_DIR` unset). `audit_claims.py --codes-only` keeps the Rambam,
-Shulchan Arukh and Rema rows. A listed passage or flag is a place to read, not
-a finding.
+Shulchan Arukh and Rema rows. `check_glosses.py` reads each quoted seif from
+Sefaria, which keeps the small type of the glosses, and caches it under
+`.cache/sefaria/`; it has no `--out`, and exits 1 when it lists a row. A listed passage or flag is a place to read, not a finding.
 
 ## Sources and licensing
 

@@ -24,7 +24,7 @@ Shulchan Arukh entries in the four standard parts also link to [Shulchan Aruch L
   - `mitzvah_baaveirah` · **Fringes of stolen wool** (`fringes_wool`): Rema (R. Moshe Isserles), `ein` (maskana), `p_rema_fringes`
   - `mitzvah_baaveirah` · **Fringes of stolen wool** (`fringes_wool`) (case)
 - **13:2** ([TorahLM](https://torahlm.org/web/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/13:2), [Shulchan Aruch Lab](https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/13/2))
-  - `chazaka` · **Fringes before Shabbat walk** (`fringes_on_shabbat`): Shulchan Arukh (R. Yosef Karo), `yesh` (maskana), `p_sa_fringes`
+  - `chazaka` · **Fringes before Shabbat walk** (`fringes_on_shabbat`): Rema (R. Moshe Isserles), `yesh` (maskana), `p_rema_fringes`
   - `chazaka` · **Fringes before Shabbat walk** (`fringes_on_shabbat`) (case)
 - **25:12** ([TorahLM](https://torahlm.org/web/book/Shulchan%20Arukh%2C%20Orach%20Chayim/r/25:12), [Shulchan Aruch Lab](https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/25/12))
   - `mitzvah_baaveirah` · **Blessing over stolen tefillin** (`stolen_tefillin`): Shulchan Arukh (R. Yosef Karo), `yesh` (maskana), `p_sa_tefillin`
@@ -995,7 +995,7 @@ Shulchan Arukh entries in the four standard parts also link to [Shulchan Aruch L
 - **46:2** ([TorahLM](https://torahlm.org/web/book/Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:2), [Shulchan Aruch Lab](https://matanpaul.github.io/lean-shulchan-aruch/#en/read/cm/46/2))
   - `migo` · set-aside hit: Left for later, not outside the subject: further claims on bonds, debts and admissions.
 - **46:37** ([TorahLM](https://torahlm.org/web/book/Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/46:37), [Shulchan Aruch Lab](https://matanpaul.github.io/lean-shulchan-aruch/#en/read/cm/46/37))
-  - `migo` · **Witnesses undo their bond** (`signed_witnesses`): Rema (R. Moshe Isserles), `yesh` (maskana), `p_rema_signed`
+  - `migo` · **Witnesses undo their bond** (`signed_witnesses`): Shulchan Arukh (R. Yosef Karo), `yesh` (maskana), `p_sa_signed`
   - `migo` · **Witnesses undo their bond** (`signed_witnesses`) (case)
 - **54:1** ([TorahLM](https://torahlm.org/web/book/Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/54:1), [Shulchan Aruch Lab](https://matanpaul.github.io/lean-shulchan-aruch/#en/read/cm/54/1))
   - `asmachta` · set-aside hit: Only the heading of the siman names asmachta; the seif is about a new deed or a receipt after part payment.

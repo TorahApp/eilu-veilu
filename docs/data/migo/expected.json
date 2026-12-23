@@ -115,15 +115,9 @@
    "p_rava_deposit_tosafot vs p_rava_land (same_authority)",
    "p_rema_condition vs p_rema_damage_mine (same_authority)",
    "p_rema_condition vs p_rema_minor (same_authority)",
-   "p_rema_condition vs p_rema_signed (same_authority)",
-   "p_rema_court vs p_rema_signed (same_authority)",
-   "p_rema_damage vs p_rema_signed (same_authority)",
    "p_rema_damage_mine vs p_rema_seen (same_authority)",
    "p_rema_minor vs p_rema_seen (same_authority)",
    "p_rema_minor vs p_rema_vessel (same_authority)",
-   "p_rema_others vs p_rema_signed (same_authority)",
-   "p_rema_seen vs p_rema_signed (same_authority)",
-   "p_rema_signed vs p_rema_vessel (same_authority)",
    "p_ri_bond vs p_ri_deed (same_authority)",
    "p_ri_bond vs p_ri_other (same_authority)",
    "p_sa_bailee vs p_sa_bride (same_authority)",
@@ -138,6 +132,7 @@
    "p_sa_bailee vs p_sa_other (same_authority)",
    "p_sa_bailee vs p_sa_seen (same_authority)",
    "p_sa_bailee vs p_sa_siege (same_authority)",
+   "p_sa_bailee vs p_sa_signed (same_authority)",
    "p_sa_bailee vs p_sa_son (same_authority)",
    "p_sa_bailee vs p_sa_sons (same_authority)",
    "p_sa_bailee vs p_sa_wage (same_authority)",
@@ -155,6 +150,7 @@
    "p_sa_bond vs p_sa_other (same_authority)",
    "p_sa_bond vs p_sa_seen (same_authority)",
    "p_sa_bond vs p_sa_siege (same_authority)",
+   "p_sa_bond vs p_sa_signed (same_authority)",
    "p_sa_bond vs p_sa_son (same_authority)",
    "p_sa_bond vs p_sa_sons (same_authority)",
    "p_sa_bond vs p_sa_wage (same_authority)",
@@ -201,6 +197,7 @@
    "p_sa_orphans vs p_sa_other (same_authority)",
    "p_sa_orphans vs p_sa_seen (same_authority)",
    "p_sa_orphans vs p_sa_siege (same_authority)",
+   "p_sa_orphans vs p_sa_signed (same_authority)",
    "p_sa_orphans vs p_sa_wage (same_authority)",
    "p_sa_orphans vs p_sa_war (same_authority)",
    "p_sa_orphans_quiet vs p_sa_partner (same_authority)",
@@ -215,6 +212,7 @@
    "p_sa_other vs p_sa_war (same_authority)",
    "p_sa_partner vs p_sa_seen (same_authority)",
    "p_sa_partner vs p_sa_siege (same_authority)",
+   "p_sa_partner vs p_sa_signed (same_authority)",
    "p_sa_partner vs p_sa_son (same_authority)",
    "p_sa_partner vs p_sa_sons (same_authority)",
    "p_sa_partner vs p_sa_wage (same_authority)",
@@ -222,6 +220,7 @@
    "p_sa_partner vs p_sa_wood (same_authority)",
    "p_sa_scribe vs p_sa_seen (same_authority)",
    "p_sa_scribe vs p_sa_siege (same_authority)",
+   "p_sa_scribe vs p_sa_signed (same_authority)",
    "p_sa_scribe vs p_sa_son (same_authority)",
    "p_sa_scribe vs p_sa_sons (same_authority)",
    "p_sa_scribe vs p_sa_wage (same_authority)",
@@ -231,6 +230,9 @@
    "p_sa_seen vs p_sa_war (same_authority)",
    "p_sa_siege vs p_sa_vessel (same_authority)",
    "p_sa_siege vs p_sa_war (same_authority)",
+   "p_sa_signed vs p_sa_silver (same_authority)",
+   "p_sa_signed vs p_sa_vessel (same_authority)",
+   "p_sa_signed vs p_sa_war (same_authority)",
    "p_sa_silver vs p_sa_wage (same_authority)",
    "p_sa_silver vs p_sa_war (same_authority)",
    "p_sa_son vs p_sa_war (same_authority)",
@@ -591,14 +593,14 @@
    "rema/plain": {
     "verdict": "fits_if_filled",
     "sets": [
-     "{better}: 6 fills",
+     "{better}: 5 fills",
      "{raised}: 7 fills"
     ]
    },
    "rema/siftei_kohen": {
     "verdict": "fits_if_filled",
     "sets": [
-     "{better}: 7 fills",
+     "{better}: 6 fills",
      "{raised}: 8 fills"
     ]
    },
@@ -619,7 +621,7 @@
    "shulchan_arukh/plain": {
     "verdict": "fits_if_filled",
     "sets": [
-     "{better}: 15 fills",
+     "{better}: 16 fills",
      "{aim, against, raised}: 5 fills"
     ]
    },
@@ -627,9 +629,9 @@
     "verdict": "fits_if_filled",
     "sets": [
      "{aim, better}: 14 fills",
-     "{against, better}: 15 fills",
+     "{against, better}: 16 fills",
      "{aim, against, raised}: 6 fills",
-     "{raised, better}: 16 fills"
+     "{raised, better}: 17 fills"
     ]
    },
    "siftei_kohen/plain": {

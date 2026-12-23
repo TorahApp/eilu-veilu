@@ -3289,6 +3289,7 @@
    "rows": [
     "p_rema_donor",
     "p_rema_estate",
+    "p_rema_fringes",
     "p_rema_shatya",
     "p_rema_simanim",
     "p_rema_slaughterer",
@@ -3325,6 +3326,10 @@
     [
      "p_rema_donor",
      "p_rema_vessel"
+    ],
+    [
+     "p_rema_donor",
+     "p_rema_fringes"
     ]
    ],
    "minimal": [
@@ -3363,6 +3368,7 @@
      ],
      "fill": {
       "bar_shatya.flaw": "one",
+      "fringes_on_shabbat.flaw": "one",
       "sick_donor.flaw": "elsewhere",
       "slaughterer_found_ignorant.flaw": "one",
       "son_abroad_estate.flaw": "one",
@@ -3378,6 +3384,7 @@
      ],
      "fill": {
       "bar_shatya.change": "at_once",
+      "fringes_on_shabbat.change": "at_once",
       "sick_donor.change": "due_today",
       "slaughterer_found_ignorant.change": "at_once",
       "son_abroad_estate.change": "at_once",
@@ -3805,7 +3812,6 @@
     "p_sa_divorced",
     "p_sa_donkey",
     "p_sa_eruv",
-    "p_sa_fringes",
     "p_sa_immersion",
     "p_sa_mikveh",
     "p_sa_old",
@@ -3922,10 +3928,6 @@
      "p_sa_reports"
     ],
     [
-     "p_sa_mikveh",
-     "p_sa_fringes"
-    ],
-    [
      "p_sa_bogeret",
      "p_sa_died"
     ],
@@ -3966,10 +3968,6 @@
      "p_sa_reports"
     ],
     [
-     "p_sa_bogeret",
-     "p_sa_fringes"
-    ],
-    [
      "p_sa_died",
      "p_sa_donkey"
     ],
@@ -4026,10 +4024,6 @@
      "p_sa_reports"
     ],
     [
-     "p_sa_donkey",
-     "p_sa_fringes"
-    ],
-    [
      "p_sa_old",
      "p_sa_cowife"
     ],
@@ -4058,10 +4052,6 @@
      "p_sa_reports"
     ],
     [
-     "p_sa_cowife",
-     "p_sa_fringes"
-    ],
-    [
      "p_sa_dead",
      "p_sa_divorced"
     ],
@@ -4080,10 +4070,6 @@
     [
      "p_sa_dead",
      "p_sa_reports"
-    ],
-    [
-     "p_sa_dead",
-     "p_sa_fringes"
     ]
    ],
    "minimal": [
@@ -4118,7 +4104,6 @@
       "donor_died.change": "at_once",
       "doubtful_eruv.change": "at_once",
       "doubtful_immersion.change": "at_once",
-      "fringes_on_shabbat.change": "at_once",
       "get_old_husband.change": "at_once",
       "raped_after_betrothal.change": "at_once",
       "son_abroad.change": "at_once",
@@ -4166,7 +4151,6 @@
       "cowife_doubtful_divorce.flaw": "two",
       "donor_died.flaw": "elsewhere",
       "doubtful_immersion.flaw": "elsewhere",
-      "fringes_on_shabbat.question": "issur",
       "get_old_husband.flaw": "elsewhere",
       "raped_after_betrothal.flaw": "elsewhere",
       "son_abroad.flaw": "elsewhere",
@@ -4187,7 +4171,6 @@
       "cowife_doubtful_divorce.change": "gradual",
       "donor_died.change": "at_once",
       "doubtful_immersion.change": "at_once",
-      "fringes_on_shabbat.question": "issur",
       "get_old_husband.change": "at_once",
       "raped_after_betrothal.change": "at_once",
       "son_abroad.change": "at_once",
@@ -4211,7 +4194,6 @@
       "donor_died.flaw": "elsewhere",
       "doubtful_eruv.change": "at_once",
       "doubtful_immersion.flaw": "elsewhere",
-      "fringes_on_shabbat.flaw": "elsewhere",
       "get_old_husband.flaw": "elsewhere",
       "raped_after_betrothal.flaw": "elsewhere",
       "son_abroad.flaw": "elsewhere",
@@ -4238,7 +4220,6 @@
       "donor_died.flaw": "elsewhere",
       "donor_died.known": "never",
       "doubtful_immersion.flaw": "one",
-      "fringes_on_shabbat.flaw": "one",
       "get_old_husband.flaw": "one",
       "raped_after_betrothal.flaw": "elsewhere",
       "raped_after_betrothal.known": "never",

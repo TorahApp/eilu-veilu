@@ -452,8 +452,8 @@ def a_p_rema_witness : Atom := ⟨156, 33, .yesh, [none, none, none, none, none,
 /-- `p_rema_vessel` (vessel_of_forbidden_egg, yesh) -/
 def a_p_rema_vessel : Atom := ⟨157, 34, .yesh, [none, none, none, none, none, none]⟩
 
-/-- `p_sa_fringes` (fringes_on_shabbat, yesh) -/
-def a_p_sa_fringes : Atom := ⟨158, 35, .yesh, [none, none, none, none, none, none]⟩
+/-- `p_rema_fringes` (fringes_on_shabbat, yesh) -/
+def a_p_rema_fringes : Atom := ⟨158, 35, .yesh, [none, none, none, none, none, none]⟩
 
 /-! ## Readings and ends -/
 
@@ -695,7 +695,7 @@ def F_rav_yosef_plain : List Atom :=
 
 /-- Reading `rema/plain`. -/
 def F_rema_plain : List Atom :=
-  [a_p_rema_wolf, a_p_rema_simanim, a_p_rema_slaughterer, a_p_rema_donor, a_p_rema_shatya, a_p_rema_estate, a_p_rema_witness, a_p_rema_vessel]
+  [a_p_rema_wolf, a_p_rema_simanim, a_p_rema_slaughterer, a_p_rema_donor, a_p_rema_shatya, a_p_rema_estate, a_p_rema_witness, a_p_rema_vessel, a_p_rema_fringes]
 
 /-- Reading `ri/tosafot`. -/
 def F_ri_tosafot : List Atom :=
@@ -739,7 +739,7 @@ def F_shmuel_rif : List Atom :=
 
 /-- Reading `shulchan_arukh/plain`. -/
 def F_shulchan_arukh_plain : List Atom :=
-  [a_p_sa_wolf, a_p_sa_simanim, a_p_sa_immersion, a_p_sa_mikveh, a_p_sa_bogeret, a_p_sa_died, a_p_sa_raped, a_p_sa_donkey, a_p_sa_old, a_p_sa_cowife, a_p_sa_dead, a_p_sa_divorced, a_p_sa_eruv, a_p_sa_cheese, a_p_sa_son, a_p_sa_reports, a_p_sa_fringes]
+  [a_p_sa_wolf, a_p_sa_simanim, a_p_sa_immersion, a_p_sa_mikveh, a_p_sa_bogeret, a_p_sa_died, a_p_sa_raped, a_p_sa_donkey, a_p_sa_old, a_p_sa_cowife, a_p_sa_dead, a_p_sa_divorced, a_p_sa_eruv, a_p_sa_cheese, a_p_sa_son, a_p_sa_reports]
 
 /-- Reading `tanna_kamma_ketubot_22b/plain`. -/
 def F_tanna_kamma_ketubot_22b_plain : List Atom :=
@@ -1925,9 +1925,9 @@ theorem F_rema_plain_fits_money_without_money :
     NoCompletionFits ctx F_rema_plain [] :=
   noFit_of_core (core := [(a_p_rema_wolf, a_p_rema_donor)]) (by decide +kernel)
 
-/-- `rema/plain` fits on {flaw} if filled: bar_shatya.flaw = one, sick_donor.flaw = elsewhere, slaughterer_found_ignorant.flaw = one, son_abroad_estate.flaw = one, unchecked_simanim.flaw = one, vessel_of_forbidden_egg.flaw = one, witness_found_unfit.flaw = one. -/
+/-- `rema/plain` fits on {flaw} if filled: bar_shatya.flaw = one, fringes_on_shabbat.flaw = one, sick_donor.flaw = elsewhere, slaughterer_found_ignorant.flaw = one, son_abroad_estate.flaw = one, unchecked_simanim.flaw = one, vessel_of_forbidden_egg.flaw = one, witness_found_unfit.flaw = one. -/
 theorem F_rema_plain_fits_flaw :
-    FitsIfFilled ctx F_rema_plain [2] [((25, 2), 0), ((11, 2), 2), ((3, 2), 0), ((32, 2), 0), ((2, 2), 0), ((34, 2), 0), ((33, 2), 0)] :=
+    FitsIfFilled ctx F_rema_plain [2] [((25, 2), 0), ((35, 2), 0), ((11, 2), 2), ((3, 2), 0), ((32, 2), 0), ((2, 2), 0), ((34, 2), 0), ((33, 2), 0)] :=
   fits_of_check (by decide +kernel)
 
 /-- `rema/plain` without flaw: no completion fits on {}. Core: `p_rema_wolf` (yesh) against `p_rema_donor` (ein). -/
@@ -1935,9 +1935,9 @@ theorem F_rema_plain_fits_flaw_without_flaw :
     NoCompletionFits ctx F_rema_plain [] :=
   noFit_of_core (core := [(a_p_rema_wolf, a_p_rema_donor)]) (by decide +kernel)
 
-/-- `rema/plain` fits on {change} if filled: bar_shatya.change = at_once, sick_donor.change = due_today, slaughterer_found_ignorant.change = at_once, son_abroad_estate.change = at_once, unchecked_simanim.change = at_once, vessel_of_forbidden_egg.change = at_once, witness_found_unfit.change = at_once, wolf_innards.change = at_once. -/
+/-- `rema/plain` fits on {change} if filled: bar_shatya.change = at_once, fringes_on_shabbat.change = at_once, sick_donor.change = due_today, slaughterer_found_ignorant.change = at_once, son_abroad_estate.change = at_once, unchecked_simanim.change = at_once, vessel_of_forbidden_egg.change = at_once, witness_found_unfit.change = at_once, wolf_innards.change = at_once. -/
 theorem F_rema_plain_fits_change :
-    FitsIfFilled ctx F_rema_plain [3] [((25, 3), 1), ((11, 3), 2), ((3, 3), 1), ((32, 3), 1), ((2, 3), 1), ((34, 3), 1), ((33, 3), 1), ((1, 3), 1)] :=
+    FitsIfFilled ctx F_rema_plain [3] [((25, 3), 1), ((35, 3), 1), ((11, 3), 2), ((3, 3), 1), ((32, 3), 1), ((2, 3), 1), ((34, 3), 1), ((33, 3), 1), ((1, 3), 1)] :=
   fits_of_check (by decide +kernel)
 
 /-- `rema/plain` without change: no completion fits on {}. Core: `p_rema_wolf` (yesh) against `p_rema_donor` (ein). -/
@@ -2125,19 +2125,19 @@ theorem F_shulchan_arukh_plain_fits_doubt_change :
     FitsIfFilled ctx F_shulchan_arukh_plain [1, 3] [((29, 3), 1), ((17, 3), 2), ((21, 3), 2), ((27, 3), 1), ((5, 3), 1), ((14, 3), 1), ((2, 3), 1), ((31, 1), 1), ((1, 3), 1)] :=
   fits_of_check (by decide +kernel)
 
-/-- `shulchan_arukh/plain` without doubt: no completion fits on {change}. Core: `p_sa_mikveh` (ein) against `p_sa_dead` (safek); `p_sa_mikveh` (ein) against `p_sa_fringes` (yesh); `p_sa_bogeret` (ein) against `p_sa_dead` (safek); `p_sa_bogeret` (ein) against `p_sa_fringes` (yesh); `p_sa_dead` (safek) against `p_sa_fringes` (yesh). -/
+/-- `shulchan_arukh/plain` without doubt: no completion fits on {change}. Core: `p_sa_mikveh` (ein) against `p_sa_dead` (safek); `p_sa_mikveh` (ein) against `p_sa_reports` (yesh); `p_sa_bogeret` (ein) against `p_sa_dead` (safek); `p_sa_bogeret` (ein) against `p_sa_reports` (yesh); `p_sa_dead` (safek) against `p_sa_reports` (yesh). -/
 theorem F_shulchan_arukh_plain_fits_doubt_change_without_doubt :
     NoCompletionFits ctx F_shulchan_arukh_plain [3] :=
-  noFit_of_core (core := [(a_p_sa_mikveh, a_p_sa_dead), (a_p_sa_mikveh, a_p_sa_fringes), (a_p_sa_bogeret, a_p_sa_dead), (a_p_sa_bogeret, a_p_sa_fringes), (a_p_sa_dead, a_p_sa_fringes)]) (by decide +kernel)
+  noFit_of_core (core := [(a_p_sa_mikveh, a_p_sa_dead), (a_p_sa_mikveh, a_p_sa_reports), (a_p_sa_bogeret, a_p_sa_dead), (a_p_sa_bogeret, a_p_sa_reports), (a_p_sa_dead, a_p_sa_reports)]) (by decide +kernel)
 
 /-- `shulchan_arukh/plain` without change: no completion fits on {doubt}. Core: `p_sa_wolf` (yesh) against `p_sa_mikveh` (ein). -/
 theorem F_shulchan_arukh_plain_fits_doubt_change_without_change :
     NoCompletionFits ctx F_shulchan_arukh_plain [1] :=
   noFit_of_core (core := [(a_p_sa_wolf, a_p_sa_mikveh)]) (by decide +kernel)
 
-/-- `shulchan_arukh/plain` fits on {change, known} if filled: bogeret_found.known = never, cheese_from_trefa.change = at_once, cow_for_donkey.change = gradual, cowife_doubtful_divorce.change = due_today, donor_died.change = at_once, doubtful_eruv.change = at_once, doubtful_immersion.change = at_once, fringes_on_shabbat.change = at_once, get_old_husband.change = at_once, raped_after_betrothal.change = at_once, son_abroad.change = at_once, two_say_dead.change = due_today, two_say_divorced.change = at_once, unchecked_simanim.change = at_once, wife_reports_deaths.change = at_once, wolf_innards.change = at_once. -/
+/-- `shulchan_arukh/plain` fits on {change, known} if filled: bogeret_found.known = never, cheese_from_trefa.change = at_once, cow_for_donkey.change = gradual, cowife_doubtful_divorce.change = due_today, donor_died.change = at_once, doubtful_eruv.change = at_once, doubtful_immersion.change = at_once, get_old_husband.change = at_once, raped_after_betrothal.change = at_once, son_abroad.change = at_once, two_say_dead.change = due_today, two_say_divorced.change = at_once, unchecked_simanim.change = at_once, wife_reports_deaths.change = at_once, wolf_innards.change = at_once. -/
 theorem F_shulchan_arukh_plain_fits_change_known :
-    FitsIfFilled ctx F_shulchan_arukh_plain [3, 4] [((10, 4), 1), ((29, 3), 1), ((17, 3), 0), ((21, 3), 2), ((12, 3), 1), ((27, 3), 1), ((5, 3), 1), ((35, 3), 1), ((18, 3), 1), ((14, 3), 1), ((30, 3), 1), ((22, 3), 2), ((23, 3), 1), ((2, 3), 1), ((31, 3), 1), ((1, 3), 1)] :=
+    FitsIfFilled ctx F_shulchan_arukh_plain [3, 4] [((10, 4), 1), ((29, 3), 1), ((17, 3), 0), ((21, 3), 2), ((12, 3), 1), ((27, 3), 1), ((5, 3), 1), ((18, 3), 1), ((14, 3), 1), ((30, 3), 1), ((22, 3), 2), ((23, 3), 1), ((2, 3), 1), ((31, 3), 1), ((1, 3), 1)] :=
   fits_of_check (by decide +kernel)
 
 /-- `shulchan_arukh/plain` without change: no completion fits on {known}. Core: `p_sa_wolf` (yesh) against `p_sa_mikveh` (ein). -/
@@ -2145,10 +2145,10 @@ theorem F_shulchan_arukh_plain_fits_change_known_without_change :
     NoCompletionFits ctx F_shulchan_arukh_plain [4] :=
   noFit_of_core (core := [(a_p_sa_wolf, a_p_sa_mikveh)]) (by decide +kernel)
 
-/-- `shulchan_arukh/plain` without known: no completion fits on {change}. Core: `p_sa_mikveh` (ein) against `p_sa_dead` (safek); `p_sa_mikveh` (ein) against `p_sa_fringes` (yesh); `p_sa_bogeret` (ein) against `p_sa_dead` (safek); `p_sa_bogeret` (ein) against `p_sa_fringes` (yesh); `p_sa_dead` (safek) against `p_sa_fringes` (yesh). -/
+/-- `shulchan_arukh/plain` without known: no completion fits on {change}. Core: `p_sa_mikveh` (ein) against `p_sa_dead` (safek); `p_sa_mikveh` (ein) against `p_sa_reports` (yesh); `p_sa_bogeret` (ein) against `p_sa_dead` (safek); `p_sa_bogeret` (ein) against `p_sa_reports` (yesh); `p_sa_dead` (safek) against `p_sa_reports` (yesh). -/
 theorem F_shulchan_arukh_plain_fits_change_known_without_known :
     NoCompletionFits ctx F_shulchan_arukh_plain [3] :=
-  noFit_of_core (core := [(a_p_sa_mikveh, a_p_sa_dead), (a_p_sa_mikveh, a_p_sa_fringes), (a_p_sa_bogeret, a_p_sa_dead), (a_p_sa_bogeret, a_p_sa_fringes), (a_p_sa_dead, a_p_sa_fringes)]) (by decide +kernel)
+  noFit_of_core (core := [(a_p_sa_mikveh, a_p_sa_dead), (a_p_sa_mikveh, a_p_sa_reports), (a_p_sa_bogeret, a_p_sa_dead), (a_p_sa_bogeret, a_p_sa_reports), (a_p_sa_dead, a_p_sa_reports)]) (by decide +kernel)
 
 /-- `shulchan_arukh/plain` fits on {question, doubt, known} if filled: raped_after_betrothal.known = never, unchecked_simanim.question = issur, wife_reports_deaths.doubt = feared. -/
 theorem F_shulchan_arukh_plain_fits_question_doubt_known :
@@ -2190,9 +2190,9 @@ theorem F_shulchan_arukh_plain_fits_question_doubt_money_without_money :
     NoCompletionFits ctx F_shulchan_arukh_plain [0, 1] :=
   noFit_of_core (core := [(a_p_sa_raped, a_p_sa_donkey)]) (by decide +kernel)
 
-/-- `shulchan_arukh/plain` fits on {question, flaw} if filled: cow_for_donkey.flaw = one, cowife_doubtful_divorce.flaw = two, donor_died.flaw = elsewhere, doubtful_immersion.flaw = elsewhere, fringes_on_shabbat.question = issur, get_old_husband.flaw = elsewhere, raped_after_betrothal.flaw = elsewhere, son_abroad.flaw = elsewhere, two_say_dead.flaw = two, two_say_divorced.flaw = elsewhere, unchecked_simanim.question = issur, wife_reports_deaths.flaw = elsewhere. -/
+/-- `shulchan_arukh/plain` fits on {question, flaw} if filled: cow_for_donkey.flaw = one, cowife_doubtful_divorce.flaw = two, donor_died.flaw = elsewhere, doubtful_immersion.flaw = elsewhere, get_old_husband.flaw = elsewhere, raped_after_betrothal.flaw = elsewhere, son_abroad.flaw = elsewhere, two_say_dead.flaw = two, two_say_divorced.flaw = elsewhere, unchecked_simanim.question = issur, wife_reports_deaths.flaw = elsewhere. -/
 theorem F_shulchan_arukh_plain_fits_question_flaw :
-    FitsIfFilled ctx F_shulchan_arukh_plain [0, 2] [((17, 2), 0), ((21, 2), 1), ((12, 2), 2), ((5, 2), 2), ((35, 0), 1), ((18, 2), 2), ((14, 2), 2), ((30, 2), 2), ((22, 2), 1), ((23, 2), 2), ((2, 0), 1), ((31, 2), 2)] :=
+    FitsIfFilled ctx F_shulchan_arukh_plain [0, 2] [((17, 2), 0), ((21, 2), 1), ((12, 2), 2), ((5, 2), 2), ((18, 2), 2), ((14, 2), 2), ((30, 2), 2), ((22, 2), 1), ((23, 2), 2), ((2, 0), 1), ((31, 2), 2)] :=
   fits_of_check (by decide +kernel)
 
 /-- `shulchan_arukh/plain` without question: no completion fits on {flaw}. Core: `p_sa_wolf` (yesh) against `p_sa_bogeret` (ein). -/
@@ -2205,39 +2205,39 @@ theorem F_shulchan_arukh_plain_fits_question_flaw_without_flaw :
     NoCompletionFits ctx F_shulchan_arukh_plain [0] :=
   noFit_of_core (core := [(a_p_sa_immersion, a_p_sa_mikveh)]) (by decide +kernel)
 
-/-- `shulchan_arukh/plain` fits on {question, change} if filled: cow_for_donkey.change = due_today, cowife_doubtful_divorce.change = gradual, donor_died.change = at_once, doubtful_immersion.change = at_once, fringes_on_shabbat.question = issur, get_old_husband.change = at_once, raped_after_betrothal.change = at_once, son_abroad.change = at_once, two_say_dead.change = gradual, two_say_divorced.change = at_once, unchecked_simanim.question = issur, wife_reports_deaths.change = at_once. -/
+/-- `shulchan_arukh/plain` fits on {question, change} if filled: cow_for_donkey.change = due_today, cowife_doubtful_divorce.change = gradual, donor_died.change = at_once, doubtful_immersion.change = at_once, get_old_husband.change = at_once, raped_after_betrothal.change = at_once, son_abroad.change = at_once, two_say_dead.change = gradual, two_say_divorced.change = at_once, unchecked_simanim.question = issur, wife_reports_deaths.change = at_once. -/
 theorem F_shulchan_arukh_plain_fits_question_change :
-    FitsIfFilled ctx F_shulchan_arukh_plain [0, 3] [((17, 3), 2), ((21, 3), 0), ((12, 3), 1), ((5, 3), 1), ((35, 0), 1), ((18, 3), 1), ((14, 3), 1), ((30, 3), 1), ((22, 3), 0), ((23, 3), 1), ((2, 0), 1), ((31, 3), 1)] :=
+    FitsIfFilled ctx F_shulchan_arukh_plain [0, 3] [((17, 3), 2), ((21, 3), 0), ((12, 3), 1), ((5, 3), 1), ((18, 3), 1), ((14, 3), 1), ((30, 3), 1), ((22, 3), 0), ((23, 3), 1), ((2, 0), 1), ((31, 3), 1)] :=
   fits_of_check (by decide +kernel)
 
-/-- `shulchan_arukh/plain` without question: no completion fits on {change}. Core: `p_sa_mikveh` (ein) against `p_sa_dead` (safek); `p_sa_mikveh` (ein) against `p_sa_fringes` (yesh); `p_sa_bogeret` (ein) against `p_sa_dead` (safek); `p_sa_bogeret` (ein) against `p_sa_fringes` (yesh); `p_sa_dead` (safek) against `p_sa_fringes` (yesh). -/
+/-- `shulchan_arukh/plain` without question: no completion fits on {change}. Core: `p_sa_mikveh` (ein) against `p_sa_dead` (safek); `p_sa_mikveh` (ein) against `p_sa_reports` (yesh); `p_sa_bogeret` (ein) against `p_sa_dead` (safek); `p_sa_bogeret` (ein) against `p_sa_reports` (yesh); `p_sa_dead` (safek) against `p_sa_reports` (yesh). -/
 theorem F_shulchan_arukh_plain_fits_question_change_without_question :
     NoCompletionFits ctx F_shulchan_arukh_plain [3] :=
-  noFit_of_core (core := [(a_p_sa_mikveh, a_p_sa_dead), (a_p_sa_mikveh, a_p_sa_fringes), (a_p_sa_bogeret, a_p_sa_dead), (a_p_sa_bogeret, a_p_sa_fringes), (a_p_sa_dead, a_p_sa_fringes)]) (by decide +kernel)
+  noFit_of_core (core := [(a_p_sa_mikveh, a_p_sa_dead), (a_p_sa_mikveh, a_p_sa_reports), (a_p_sa_bogeret, a_p_sa_dead), (a_p_sa_bogeret, a_p_sa_reports), (a_p_sa_dead, a_p_sa_reports)]) (by decide +kernel)
 
 /-- `shulchan_arukh/plain` without change: no completion fits on {question}. Core: `p_sa_immersion` (yesh) against `p_sa_mikveh` (ein). -/
 theorem F_shulchan_arukh_plain_fits_question_change_without_change :
     NoCompletionFits ctx F_shulchan_arukh_plain [0] :=
   noFit_of_core (core := [(a_p_sa_immersion, a_p_sa_mikveh)]) (by decide +kernel)
 
-/-- `shulchan_arukh/plain` fits on {flaw, change} if filled: cheese_from_trefa.flaw = elsewhere, cow_for_donkey.flaw = two, cowife_doubtful_divorce.change = gradual, cowife_doubtful_divorce.flaw = one, donor_died.flaw = elsewhere, doubtful_eruv.change = at_once, doubtful_immersion.flaw = elsewhere, fringes_on_shabbat.flaw = elsewhere, get_old_husband.flaw = elsewhere, raped_after_betrothal.flaw = elsewhere, son_abroad.flaw = elsewhere, two_say_dead.change = gradual, two_say_dead.flaw = one, two_say_divorced.flaw = elsewhere, unchecked_simanim.flaw = elsewhere, wife_reports_deaths.flaw = elsewhere, wolf_innards.change = at_once. -/
+/-- `shulchan_arukh/plain` fits on {flaw, change} if filled: cheese_from_trefa.flaw = elsewhere, cow_for_donkey.flaw = two, cowife_doubtful_divorce.change = gradual, cowife_doubtful_divorce.flaw = one, donor_died.flaw = elsewhere, doubtful_eruv.change = at_once, doubtful_immersion.flaw = elsewhere, get_old_husband.flaw = elsewhere, raped_after_betrothal.flaw = elsewhere, son_abroad.flaw = elsewhere, two_say_dead.change = gradual, two_say_dead.flaw = one, two_say_divorced.flaw = elsewhere, unchecked_simanim.flaw = elsewhere, wife_reports_deaths.flaw = elsewhere, wolf_innards.change = at_once. -/
 theorem F_shulchan_arukh_plain_fits_flaw_change :
-    FitsIfFilled ctx F_shulchan_arukh_plain [2, 3] [((29, 2), 2), ((17, 2), 1), ((21, 3), 0), ((21, 2), 0), ((12, 2), 2), ((27, 3), 1), ((5, 2), 2), ((35, 2), 2), ((18, 2), 2), ((14, 2), 2), ((30, 2), 2), ((22, 3), 0), ((22, 2), 0), ((23, 2), 2), ((2, 2), 2), ((31, 2), 2), ((1, 3), 1)] :=
+    FitsIfFilled ctx F_shulchan_arukh_plain [2, 3] [((29, 2), 2), ((17, 2), 1), ((21, 3), 0), ((21, 2), 0), ((12, 2), 2), ((27, 3), 1), ((5, 2), 2), ((18, 2), 2), ((14, 2), 2), ((30, 2), 2), ((22, 3), 0), ((22, 2), 0), ((23, 2), 2), ((2, 2), 2), ((31, 2), 2), ((1, 3), 1)] :=
   fits_of_check (by decide +kernel)
 
-/-- `shulchan_arukh/plain` without flaw: no completion fits on {change}. Core: `p_sa_mikveh` (ein) against `p_sa_dead` (safek); `p_sa_mikveh` (ein) against `p_sa_fringes` (yesh); `p_sa_bogeret` (ein) against `p_sa_dead` (safek); `p_sa_bogeret` (ein) against `p_sa_fringes` (yesh); `p_sa_dead` (safek) against `p_sa_fringes` (yesh). -/
+/-- `shulchan_arukh/plain` without flaw: no completion fits on {change}. Core: `p_sa_mikveh` (ein) against `p_sa_dead` (safek); `p_sa_mikveh` (ein) against `p_sa_reports` (yesh); `p_sa_bogeret` (ein) against `p_sa_dead` (safek); `p_sa_bogeret` (ein) against `p_sa_reports` (yesh); `p_sa_dead` (safek) against `p_sa_reports` (yesh). -/
 theorem F_shulchan_arukh_plain_fits_flaw_change_without_flaw :
     NoCompletionFits ctx F_shulchan_arukh_plain [3] :=
-  noFit_of_core (core := [(a_p_sa_mikveh, a_p_sa_dead), (a_p_sa_mikveh, a_p_sa_fringes), (a_p_sa_bogeret, a_p_sa_dead), (a_p_sa_bogeret, a_p_sa_fringes), (a_p_sa_dead, a_p_sa_fringes)]) (by decide +kernel)
+  noFit_of_core (core := [(a_p_sa_mikveh, a_p_sa_dead), (a_p_sa_mikveh, a_p_sa_reports), (a_p_sa_bogeret, a_p_sa_dead), (a_p_sa_bogeret, a_p_sa_reports), (a_p_sa_dead, a_p_sa_reports)]) (by decide +kernel)
 
 /-- `shulchan_arukh/plain` without change: no completion fits on {flaw}. Core: `p_sa_wolf` (yesh) against `p_sa_bogeret` (ein). -/
 theorem F_shulchan_arukh_plain_fits_flaw_change_without_change :
     NoCompletionFits ctx F_shulchan_arukh_plain [2] :=
   noFit_of_core (core := [(a_p_sa_wolf, a_p_sa_bogeret)]) (by decide +kernel)
 
-/-- `shulchan_arukh/plain` fits on {flaw, known} if filled: bogeret_found.known = never, cheese_from_trefa.flaw = elsewhere, cheese_from_trefa.known = never, cow_for_donkey.flaw = two, cowife_doubtful_divorce.flaw = elsewhere, donor_died.flaw = elsewhere, donor_died.known = never, doubtful_immersion.flaw = one, fringes_on_shabbat.flaw = one, get_old_husband.flaw = one, raped_after_betrothal.flaw = elsewhere, raped_after_betrothal.known = never, son_abroad.flaw = one, two_say_dead.flaw = elsewhere, two_say_divorced.flaw = one, unchecked_simanim.flaw = one, wife_reports_deaths.flaw = one. -/
+/-- `shulchan_arukh/plain` fits on {flaw, known} if filled: bogeret_found.known = never, cheese_from_trefa.flaw = elsewhere, cheese_from_trefa.known = never, cow_for_donkey.flaw = two, cowife_doubtful_divorce.flaw = elsewhere, donor_died.flaw = elsewhere, donor_died.known = never, doubtful_immersion.flaw = one, get_old_husband.flaw = one, raped_after_betrothal.flaw = elsewhere, raped_after_betrothal.known = never, son_abroad.flaw = one, two_say_dead.flaw = elsewhere, two_say_divorced.flaw = one, unchecked_simanim.flaw = one, wife_reports_deaths.flaw = one. -/
 theorem F_shulchan_arukh_plain_fits_flaw_known :
-    FitsIfFilled ctx F_shulchan_arukh_plain [2, 4] [((10, 4), 1), ((29, 2), 2), ((29, 4), 1), ((17, 2), 1), ((21, 2), 2), ((12, 2), 2), ((12, 4), 1), ((5, 2), 0), ((35, 2), 0), ((18, 2), 0), ((14, 2), 2), ((14, 4), 1), ((30, 2), 0), ((22, 2), 2), ((23, 2), 0), ((2, 2), 0), ((31, 2), 0)] :=
+    FitsIfFilled ctx F_shulchan_arukh_plain [2, 4] [((10, 4), 1), ((29, 2), 2), ((29, 4), 1), ((17, 2), 1), ((21, 2), 2), ((12, 2), 2), ((12, 4), 1), ((5, 2), 0), ((18, 2), 0), ((14, 2), 2), ((14, 4), 1), ((30, 2), 0), ((22, 2), 2), ((23, 2), 0), ((2, 2), 0), ((31, 2), 0)] :=
   fits_of_check (by decide +kernel)
 
 /-- `shulchan_arukh/plain` without flaw: no completion fits on {known}. Core: `p_sa_wolf` (yesh) against `p_sa_mikveh` (ein). -/

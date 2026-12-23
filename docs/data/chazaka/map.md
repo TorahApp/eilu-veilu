@@ -226,7 +226,6 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 61 
 | `cheese_from_trefa` | yesh (a defect that could have arisen just now; if it was surely there before the milking, all the cheese is forbidden) | own words | maskana | explicit | Shulchan Arukh, Yoreh De'ah 81:2 |
 | `son_abroad` | yesh | own words | maskana | explicit | Shulchan Arukh, Even HaEzer 157:10 |
 | `wife_reports_deaths` | yesh (if her report takes her out of that status she is not believed, but she still needs chalitza; for one who left with no child, only if she was already unfit to marry a priest or says the son died in a cave, with no one there to testify; otherwise she waits for witnesses) | own words | maskana | llm_inferred | Shulchan Arukh, Even HaEzer 156:11; Shulchan Arukh, Even HaEzer 156:12 |
-| `fringes_on_shabbat` | yesh | own words | maskana | explicit | Shulchan Arukh, Orach Chayim 13:2 |
 
 ### Rema (R. Moshe Isserles) (רמ"א)
 
@@ -240,6 +239,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 61 
 | `son_abroad_estate` | yesh | own words | maskana | explicit | Shulchan Arukh, Choshen Mishpat 280:7 |
 | `witness_found_unfit` | yesh (until it is known that he sinned before he testified) | own words | maskana | explicit | Shulchan Arukh, Choshen Mishpat 34:23 |
 | `vessel_of_forbidden_egg` | yesh | own words | maskana | explicit | Shulchan Arukh, Yoreh De'ah 107:1 |
+| `fringes_on_shabbat` | yesh | own words | maskana | explicit | Shulchan Arukh, Orach Chayim 13:2 |
 
 ### Rashi (רש"י)
 
@@ -486,7 +486,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 61 
 - `son_abroad_estate`: **Heir abroad**. Reuven's son went abroad, and it is not known whether he is alive. Do Reuven's brothers take the estate? A ruling of the Rema, not of the Gemara. The status asked about is the son's, as alive. The case of the widow whose son is abroad asks about her marriage instead. (Shulchan Arukh, Choshen Mishpat 280:7) Features: question: mamon, doubt: feared, known: yes.
 - `witness_found_unfit`: **Witness later found unfit**. A witness testified in court, and later other witnesses say that he had committed a sin that disqualifies him. It is unknown whether he did so before he testified or after. A ruling of the Rema, not of the Gemara. The status asked about is the witness's, as fit. (Shulchan Arukh, Choshen Mishpat 34:23) Features: doubt: found, known: yes.
 - `vessel_of_forbidden_egg`: **Pot of a forbidden egg**. Eggs were cooked together and poured into a bowl, and one is found forbidden. Some forbid them all, fearing that the forbidden egg stayed in the pot until too little was left to nullify it. Is the pot then forbidden too? A ruling of the Rema, not of the Gemara. The status asked about is the pot's, as permitted. (Shulchan Arukh, Yoreh De'ah 107:1) Features: question: issur, doubt: feared, known: yes, money: none.
-- `fringes_on_shabbat`: **Fringes before Shabbat walk**. May one go out on Shabbat in a fringed garment without checking that the fringes are still whole? A ruling of the codes, not of the Gemara. The status asked about is the garment's, as properly fringed. (Shulchan Arukh, Orach Chayim 13:2) Features: doubt: feared, known: yes, money: none.
+- `fringes_on_shabbat`: **Fringes before Shabbat walk**. May one go out on Shabbat in a fringed garment without checking that the fringes are still whole? A ruling of the Rema, not of the Gemara. The status asked about is the garment's, as properly fringed. (Shulchan Arukh, Orach Chayim 13:2) Features: doubt: feared, known: yes, money: none.
 
 ## Links between positions and sugyot
 

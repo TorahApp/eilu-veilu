@@ -221,6 +221,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 65 
 | `partner_oath` | ein (to be free of an oath) | own words | maskana | explicit | Shulchan Arukh, Choshen Mishpat 93:2 |
 | `bride_claim` | yesh | own words | maskana | llm_inferred | Shulchan Arukh, Even HaEzer 68:9 |
 | `wood_accident` | yesh | own words | maskana | llm_inferred | Shulchan Arukh, Even HaEzer 68:9 |
+| `signed_witnesses` | yesh (where the writing is known only from them, they say it in the same breath, and the duress was for their lives and not for money) | own words | maskana | llm_inferred | Shulchan Arukh, Choshen Mishpat 46:37 |
 | `was_married` | yesh (without witnesses to the marriage) | own words | maskana | explicit | Shulchan Arukh, Even HaEzer 152:6; Shulchan Arukh, Even HaEzer 152:7 |
 | `captive_pure` | yesh (without two witnesses to the capture) | own words | maskana | explicit | Shulchan Arukh, Even HaEzer 7:4 |
 | `siege_hideout` | yesh | own words | maskana | explicit | Shulchan Arukh, Even HaEzer 7:10 |
@@ -242,7 +243,6 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 65 
 | `seen_money` | ein (to collect from another, where two witnesses saw the money given) | own words | maskana | explicit | Shulchan Arukh, Choshen Mishpat 58:2 |
 | `conditional_bond` | ein (to take from another) | own words | maskana | explicit | Shulchan Arukh, Choshen Mishpat 82:12 |
 | `similar_vessel` | ein (where he would be afraid to make the better claim) | own words | maskana | explicit | Shulchan Arukh, Choshen Mishpat 134:3 |
-| `signed_witnesses` | yesh (where the writing is known only from them, they say it in the same breath, and the duress was for their lives and not for money) | own words | maskana | llm_inferred | Shulchan Arukh, Choshen Mishpat 46:37 |
 
 ### Ri (R. Yitzchak of Dampierre) (ר"י)
 
@@ -731,7 +731,7 @@ The data is in `principle.json` and `cases/` (schema in `SCHEMA.md`). It has 65 
 - Rambam (Mishneh Torah) on `wood_accident` (yesh): He rules like Rabban Gamliel (Maggid Mishneh 11:10:1) and gives no reason. She gets a hundred where her husband would leave her nothing, which are R. Elazar's sums, and by them she had a better claim (Ketubot 16a:10); that this is the reason is our reading.
 - Shulchan Arukh (R. Yosef Karo) on `wood_accident` (yesh): As in the Rambam: the sums are R. Elazar's, and the reason is our reading.
 - R. Eliezer (b. Hyrcanus) on `seen_with_man` (yesh): The Mishna names him beside Rabban Gamliel; that he shares the reason the Gemara gives is our reading.
-- Rema (R. Moshe Isserles) on `signed_witnesses` (yesh): A gloss near the end of a long seif whose main text is about two other witnesses. It gives no reason; that this is 'the mouth that forbade' is our reading, from the Gemara. Those who say that they were forced over money, or were unfit through a sin, are not believed.
+- Shulchan Arukh (R. Yosef Karo) on `signed_witnesses` (yesh): The seif opens with two other witnesses who come to confirm the writing, then a gloss, and then these words. They give no reason; that this is 'the mouth that forbade' is our reading, from the Gemara. Those who say that they were forced over money, or were unfit through a sin, are not believed.
 - Rambam (Mishneh Torah) on `signed_witnesses` (yesh): The words 'the mouth that forbade' are not in this halakha; the reason is our reading, from the Gemara.
 - Shulchan Arukh (R. Yosef Karo) on `firstborn_blemish` (yesh): He gives no reason; that it is a migo is our reading, from the Gemara.
 - Rambam (Mishneh Torah) on `this_is_my_son` (yesh): He gives no reason, and by the Maggid Mishneh (3:1:1) he means even one known to have brothers. That it is a migo is our reading, from the Gemara.
