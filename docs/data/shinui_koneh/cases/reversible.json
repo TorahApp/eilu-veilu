@@ -1,0 +1,438 @@
+{
+ "case": {
+  "id": "reversible",
+  "title": "Change that can be undone",
+  "summary": "Planed boards were joined into a box, a leaf was twisted into a rope: he can take it apart and it is as before. Does such a change acquire?",
+  "refs": [
+   "Bava Kamma 93b:7",
+   "Bava Kamma 94b:4",
+   "Bava Kamma 96a:10",
+   "Mishneh Torah, Robbery and Lost Property 2:10",
+   "Shulchan Arukh, Choshen Mishpat 353:1",
+   "Shulchan Arukh, Choshen Mishpat 360:5"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "act",
+   "returns": "returns"
+  },
+  "features_note": "'דשינוי דהדר לברייתיה הוא' (Bava Kamma 93b:7); 'הגוזל עצים ודבקן במסמרים ועשה מהן תבה' (Robbery 2:10)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_rev_abaye",
+   "authority": "mishna_bk_93b",
+   "case": "reversible",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "law": [
+      "enactment"
+     ]
+    },
+    "text": "by rabbinic law"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:7"
+   ],
+   "quote_he": "דשינוי דהדר לברייתיה הוא – דאי בעי משליף להו",
+   "note": "The Mishna's wood is planed boards. He calls this a rabbinic change."
+  },
+  {
+   "id": "p_yochanan_rev",
+   "authority": "r_yochanan",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "torah"
+     ],
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "by Torah law, for a change that can be undone"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yaakov_bk_94b",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 94b:4"
+   ],
+   "quote_he": "כגון שגזל עצים משופין ועשאן כלים, דהוה ליה שינוי החוזר לברייתו",
+   "note": "His 'by Torah law it goes back' speaks only of this kind of change."
+  },
+  {
+   "id": "p_rava_rope",
+   "authority": "rava",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 96a:10"
+   ],
+   "quote_he": "חופיא ועבדיה שרשורא – לא קני. מאי טעמא? דהדר סתר ליה",
+   "note": "Split leaves twisted into a rope can be untwisted."
+  },
+  {
+   "id": "p_rabba_rev",
+   "authority": "rabba",
+   "case": "reversible",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 65b:21:1"
+   ],
+   "quote_he": "ורבה דבסמוך סבר דאפי' שינוי החוזר לברייתו נמי קני",
+   "note": "The Ri's reading: Rabba needs the verse and the Mishna for this kind of change. The Rosh (7:2:1) reports it and notes that the later sugya rules otherwise."
+  },
+  {
+   "id": "p_ashi_rev",
+   "authority": "rav_ashi",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Bava Kamma 93b:9:1",
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "אבל שינוי דרבנן לא קני",
+   "note": "Rav Ashi himself says only that the Mishna speaks of a change that does not go back. The Rosh (9:1:1) reads him the same way: not even by rabbinic law."
+  },
+  {
+   "id": "p_tosafot_rev",
+   "authority": "tosafot",
+   "case": "reversible",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "law": [
+      "enactment"
+     ],
+     "change": [
+      "act"
+     ]
+    },
+    "ein": {
+     "law": [
+      "torah"
+     ],
+     "change": [
+      "act"
+     ]
+    },
+    "text": "acquires by enactment, not by Torah law"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sukkah 30b:5:1",
+    "Tosafot on Sukkah 30b:4:1"
+   ],
+   "quote_he": "ושינוי מעשה החוזר קונה בלא יאוש מדרבנן",
+   "note": "By Torah law it does not acquire ('כיון דמדאורייתא לא קני', 30b:4:1). They tie the rabbinic acquisition to the enactment for penitents."
+  },
+  {
+   "id": "p_rif_rev",
+   "authority": "rif",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Bava Kamma 34a:1"
+   ],
+   "quote_he": "דשינוי החוזר לברייתו לא הוי שינוי ולפיכך לא קני וכן הלכתא",
+   "note": "He learns it from Rav Papa on silver made into coins."
+  },
+  {
+   "id": "p_rosh_rev",
+   "authority": "rosh",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "אינו קונה באף מדרבנן. וכן הלכתא",
+   "note": "It does not acquire even by rabbinic law."
+  },
+  {
+   "id": "p_rashba_rev",
+   "authority": "rashba",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Kamma 96b:1"
+   ],
+   "quote_he": "הא נסרים משופין ועשאן כלים לא קנה",
+   "note": "He rules like Rav Ashi, against Abaye and R. Yochanan."
+  },
+  {
+   "id": "p_rambam_rev",
+   "authority": "rambam",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:10"
+   ],
+   "quote_he": "שנוי החוזר לבריתו אינו שנוי"
+  },
+  {
+   "id": "p_meiri_rev",
+   "authority": "meiri",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 93b:5"
+   ],
+   "quote_he": "שנוי החוזר לברייתו כשהיה אינו שנוי"
+  },
+  {
+   "id": "p_tur_rev",
+   "authority": "tur",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 360:4",
+    "Tur, Choshen Mishpat 353:2"
+   ],
+   "quote_he": "אבל שינוי החוזר לברייתו אינו קונה"
+  },
+  {
+   "id": "p_sa_rev",
+   "authority": "shulchan_arukh",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 353:1",
+    "Shulchan Arukh, Choshen Mishpat 360:5"
+   ],
+   "quote_he": "שינוי החוזר אינו קונה אפי' מדרבנן",
+   "note": "The Rema (a gloss to 362:8) adds that the robber still gets the gain ('שבח מיהא קנה'). That is about the gain, not about the thing."
+  },
+  {
+   "id": "p_rema_rev",
+   "authority": "rema",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 358:12"
+   ],
+   "quote_he": "דשינוי החוזר אינו קונה",
+   "note": "A gloss, on buying a pillow full of soft stuffing from a wool comber. In a doubtful theft he still allows it."
+  },
+  {
+   "id": "p_yonatan_rev",
+   "authority": "r_yonatan_b_elazar",
+   "case": "reversible",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that can be undone"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 65b:21:1"
+   ],
+   "quote_he": "דלקמן מיירי בשינוי החוזר לברייתו",
+   "note": "The Ri's reading of Rav Chisda's report that a change does not acquire (67a:12): it speaks of a change that can be undone."
+  },
+  {
+   "id": "p_yosef_rev",
+   "authority": "rav_yosef",
+   "case": "reversible",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 66b:6:1"
+   ],
+   "quote_he": "אבל שינוי מעשה אפי' בחוזר לברייתו דאיירי ביה רבה כדפרישית לעיל לא פליג עליה",
+   "note": "Rav Yosef disputes Rabba only about despair alone."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_narrowed",
+   "type": "follows_from",
+   "from": "p_yochanan_rev",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Bava Kamma 94b:4"
+   ],
+   "quote_he": "לדידי מפרשא לי מיניה דרבי יוחנן",
+   "evidence": "amora_attributes",
+   "note": "R. Yaakov's reading of the same statement."
+  },
+  {
+   "id": "l_rosh_ashi",
+   "type": "follows_from",
+   "from": "p_rosh_rev",
+   "to": "p_ashi_rev",
+   "basis": "agreement",
+   "refs": [
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "וכן הלכתא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_tosafot_rosh_rev",
+   "type": "opposes",
+   "from": "p_rosh_rev",
+   "to": "p_tosafot_rev",
+   "refs": [
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "אינו קונה באף מדרבנן",
+   "evidence": "llm_inferred",
+   "note": "For the Rosh not even by rabbinic law; for Tosafot on Sukkah it does acquire by rabbinic law. The pairing is ours."
+  },
+  {
+   "id": "l_yochanan_rabba_rev",
+   "type": "opposes",
+   "from": "p_yochanan_rev",
+   "to": "p_rabba_rev",
+   "refs": [
+    "Tosafot on Bava Kamma 65b:21:1"
+   ],
+   "quote_he": "ורבה דבסמוך סבר דאפי' שינוי החוזר לברייתו נמי קני",
+   "evidence": "commentator",
+   "note": "By the Ri, this is what divides them."
+  }
+ ]
+}

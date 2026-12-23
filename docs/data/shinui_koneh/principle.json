@@ -1,0 +1,238 @@
+{
+ "id": "shinui_koneh",
+ "he": "שינוי קונה",
+ "en": "A change acquires (shinui koneh): when a thief or robber changes what he took, or it changes in his hands, does it become his, so that he owes its value and not the thing? The same question is asked of a harlot's hire that was changed, of gifts to the poor and the priest, and of a dyer or agent who departed from his orders. Yes: in that case the change takes the thing out of its former standing, so that it is his and he owes at most its value, or the ban or the duty no longer rests on it. No: it stays as it was, since a change does not acquire (שינוי במקומו עומד). Where a source says instead that this is not a change that acquires, the row names what disqualifies it, such as that it can be undone or that the name stayed. Where a yes or no holds only by Torah law, or only by the enactment for penitents, the row says so. A ruling that rests on something else, such as a fine, an extra verse, or a commandment done through a transgression, is marked as not this principle. Left out: an owner's despair (ye'ush), which has its own map; a change of possession (שינוי רשות); and who gets the gain where that is only the enactment for penitents (תקנת השבים), which is a separate question from whether the change acquires.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "field": [
+   "theft",
+   "altar",
+   "gifts",
+   "worker",
+   "mitzvah"
+  ],
+  "change": [
+   "act",
+   "name",
+   "itself"
+  ],
+  "returns": [
+   "stays",
+   "returns"
+  ],
+  "name": [
+   "changed",
+   "same"
+  ],
+  "law": [
+   "torah",
+   "enactment"
+  ]
+ },
+ "feature_labels": {
+  "field": {
+   "label": "where the question is asked",
+   "values": {
+    "theft": "a stolen or robbed thing (גזילה, גניבה)",
+    "altar": "a harlot's hire, for the altar (אתנן)",
+    "gifts": "gifts to the poor or the priest (פאה, ראשית הגז)",
+    "worker": "a craftsman or agent who departed from his orders (כל המשנה)",
+    "mitzvah": "a stolen thing used for a commandment or a blessing"
+   }
+  },
+  "change": {
+   "label": "what kind of change",
+   "values": {
+    "act": "he worked on it (שינוי מעשה)",
+    "name": "only its name changed (שינוי השם)",
+    "itself": "it changed of itself (ממילא)"
+   }
+  },
+  "returns": {
+   "label": "can it go back to what it was",
+   "values": {
+    "stays": "it cannot go back (לא הדר)",
+    "returns": "it can go back (שינוי החוזר לברייתו)"
+   }
+  },
+  "name": {
+   "label": "does its name change",
+   "values": {
+    "changed": "it is called by a new name",
+    "same": "it keeps its name (שמו עליו)"
+   }
+  },
+  "law": {
+   "label": "by what law",
+   "values": {
+    "torah": "by Torah law (דבר תורה)",
+    "enactment": "by rabbinic law or the enactment for penitents (דרבנן, תקנת השבים)"
+   }
+  }
+ },
+ "search_terms": [
+  "(?:קונה|קנה|קנאה?|קנאו|קנאן|קני|קונ[הי]ן?) ב?שינוי",
+  "קנא(?:ה|ו)? בשנוי",
+  "קנה בשנוי",
+  "קנ(?:אן|ייה|ייא|א') בשינוי",
+  "שינוי (?:מעשה|השם)",
+  "שי?נוי החוזר",
+  "החוזר לברי?י?תו"
+ ],
+ "cases": [
+  "changed_theft",
+  "wood_vessels",
+  "reversible",
+  "thread_garment",
+  "planed_wood",
+  "whitened_wool",
+  "dyed_wool",
+  "whitened_fleece",
+  "dyed_fleece",
+  "harlots_hire",
+  "lamb_ram",
+  "name_only",
+  "beam",
+  "consecrated",
+  "stolen_challah",
+  "stolen_matza",
+  "wasted_animal",
+  "wasted_beyond",
+  "aged_animal",
+  "peah_dough",
+  "shorn_ewe",
+  "dyer_colour",
+  "agent_grain",
+  "palm",
+  "palm_beams",
+  "lulav_leaves",
+  "bricks_coins",
+  "coins_melted",
+  "stolen_lulav",
+  "tzitzit_wool",
+  "pipe",
+  "spoiled_goods",
+  "voided_goods"
+ ],
+ "open_questions": [
+  {
+   "q": "Do birth and shearing count as a change? The Rambam (Robbery 2:7) and the Shulchan Arukh (Choshen Mishpat 362:8) say that before despair the young and the shearings are the owner's, since the thing has not changed. The Raavad calls that an error: there is no greater change. The Rosh (9:3:1) and the Tur (354:1) side with him, and so does the gloss of the Rema (354:1) as the Sma explains it. The Lechem Mishneh (2:7:1) finds the Gemara against the Rambam, since it weighs R. Meir's reason as if shearing were a full change. The Sma (354:1) explains that for the Rambam it is like a change that can go back, since she can be pregnant or grow wool again.",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:7",
+    "Shulchan Arukh, Choshen Mishpat 362:8",
+    "Hasagot HaRaavad on Mishneh Torah, Robbery and Lost Property 2:7:1",
+    "Rosh on Bava Kamma 9:3:1",
+    "Tur, Choshen Mishpat 354:1",
+    "Shulchan Arukh, Choshen Mishpat 354:1",
+    "Lechem Mishneh on Mishneh Torah, Robbery and Lost Property 2:7:1",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 354:1"
+   ]
+  },
+  {
+   "q": "Why does spun thread woven into a garment acquire for the Rambam (Robbery 2:12) and the Tur (360:4), who rule that a change that can be undone does not? The Gemara calls it such a change (93b:7). The Kesef Mishneh, the Beit Yosef and the Lechem Mishneh leave it unresolved. The Meiri answers that the thread's form is gone.",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:12",
+    "Tur, Choshen Mishpat 360:4",
+    "Bava Kamma 93b:7",
+    "Kessef Mishneh on Mishneh Torah, Robbery and Lost Property 2:11:1",
+    "Beit Yosef, Choshen Mishpat 360:3:1",
+    "Lechem Mishneh on Mishneh Torah, Robbery and Lost Property 2:12:2",
+    "Meiri on Bava Kamma 93b:5"
+   ]
+  },
+  {
+   "q": "Is silver made into a vessel acquired? Tosafot (96b:4:1) say yes, though it can be melted again. The Rashba (96b:1) disagrees, and the Shach (360:1:1) rules like him, since Tosafot's proof is from boards made into vessels, and we rule that a change that can be undone does not acquire.",
+   "refs": [
+    "Tosafot on Bava Kamma 96b:4:1",
+    "Rashba on Bava Kamma 96b:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:1:1"
+   ]
+  },
+  {
+   "q": "Does a change of name acquire without despair? Tosafot say no of Rav Yosef's rule (66b:14:1). Elsewhere they give two answers for him: only a great change of name acquires alone, or any change of name does (67a:1:1). On Sukkah (30b:5:1) they say that a name that cannot go back acquires alone. The Rashba says yes (66b:5) and the Meiri no (66b:7). The Rosh (7:2:1) separates a proper change of name from a weak one, and the Tur (353:4) says that even a name that can go back acquires together with despair. The Shulchan Arukh brings that last ruling as 'some say' (353:2, and again 361:2).",
+   "refs": [
+    "Tosafot on Bava Kamma 66b:14:1",
+    "Tosafot on Bava Kamma 67a:1:1",
+    "Tosafot on Sukkah 30b:5:1",
+    "Rashba on Bava Kamma 66b:5",
+    "Meiri on Bava Kamma 66b:7",
+    "Rosh on Bava Kamma 7:2:1",
+    "Tur, Choshen Mishpat 353:4",
+    "Shulchan Arukh, Choshen Mishpat 353:2",
+    "Shulchan Arukh, Choshen Mishpat 361:2"
+   ]
+  },
+  {
+   "q": "Is a lamb that became a ram a change of name or of the thing itself? Rava answers that a day-old lamb is already called a ram (65b:17-18), yet the Tur and the Shulchan Arukh write 'he acquired it by a change of name' (353:1). The Maharshal wonders at it; the Shach (353:1:1) defends it by the way people speak; the Gra (353:1) says that the Rosh gave it only as an example, by R. Zeira's first thought.",
+   "refs": [
+    "Bava Kamma 65b:17",
+    "Bava Kamma 65b:18",
+    "Tur, Choshen Mishpat 353:1",
+    "Shulchan Arukh, Choshen Mishpat 353:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 353:1:1",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 353:1"
+   ]
+  },
+  {
+   "q": "Is stolen wool acquired by any dye? The Shulchan Arukh writes 'dyed it' without a limit (360:6). The Rema, in a gloss to 360:7, limits it to a dye that does not come out, as does the Tur; the Sma (360:14) and the Shach (360:2:1) read the Shulchan Arukh so too. The Gra (360:8) takes the Shulchan Arukh and the Rambam to mean even an ordinary dye, and the Shach reports that Rabbeinu Yerucham rules so.",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:6",
+    "Shulchan Arukh, Choshen Mishpat 360:7",
+    "Tur, Choshen Mishpat 360:4",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 360:14",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:2:1",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 360:8"
+   ]
+  },
+  {
+   "q": "Must the name change for a change of act to count? Tosafot on Bava Kamma (93b:9:1), the Rosh, the Rashba, the Tur and the Rema require it of planed wood. Tosafot on Sukkah (30b:4:1) list planed wood, dressed stone and whitened wool among changes that count though the name stays, and the Meiri (93b:4) counts smoothed wood with no word of a new name. The Shach (360:4:1) reads the Shulchan Arukh as requiring it, and reports the book Torat Chayim against it. The Gra (360:10) says that the Rema's gloss is no general rule, and that a change of act needs no change of name.",
+   "refs": [
+    "Tosafot on Bava Kamma 93b:9:1",
+    "Rosh on Bava Kamma 9:1:1",
+    "Rashba on Bava Kamma 93b:1",
+    "Tur, Choshen Mishpat 360:4",
+    "Shulchan Arukh, Choshen Mishpat 360:6",
+    "Tosafot on Sukkah 30b:4:1",
+    "Meiri on Bava Kamma 93b:4",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:4:1",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 360:10"
+   ]
+  },
+  {
+   "q": "Why may he not bless on a stolen lulav that he trimmed, if it is his by the change (Orach Chayim 649:1)? The Gra (649:1:2) brings R. Eliezer b. Yaakov, whose words on the blessing hold even though it was acquired. The Magen Avraham (649:2) asks from the Gemara's search for a way for the myrtle merchants to acquire by a change of name, and ends unsure.",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 649:1",
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 649:1:2",
+    "Magen Avraham 649:2"
+   ]
+  },
+  {
+   "q": "Is a coin that the kingdom voided a changed thing? Rav Huna says that it has not changed, and he hands it back; Rav Yehuda counts it as cracked (97a:10-15). The Rambam (Robbery 3:4), the Meiri (97a:4) and the Shulchan Arukh (363:1) rule like Rav Yehuda. The Rosh (9:10:1) rules like Rav Huna, and the Rema brings that as 'some say' in a gloss there.",
+   "refs": [
+    "Bava Kamma 97a:10",
+    "Bava Kamma 97a:11",
+    "Bava Kamma 97a:13",
+    "Bava Kamma 97a:15",
+    "Mishneh Torah, Robbery and Lost Property 3:4",
+    "Meiri on Bava Kamma 97a:4",
+    "Rosh on Bava Kamma 9:10:1",
+    "Shulchan Arukh, Choshen Mishpat 363:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 335:10",
+   "reason": "Changing a sick person's name, that the decree against him be torn up: nothing is acquired."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 361:1",
+   "reason": "Despair alone does not acquire. The words 'change of name' are in the siman's heading only; despair has its own map."
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "case": {
+  "id": "peah_dough",
+  "title": "Peah from the dough",
+  "summary": "He did not leave the corner of the field for the poor, and by now the grain is dough. R. Yishmael has him set it aside even from the dough.",
+  "refs": [
+   "Bava Kamma 94a:9",
+   "Bava Kamma 94a:10",
+   "Bava Kamma 94a:16",
+   "Bava Kamma 94a:17",
+   "Temurah 6a:9",
+   "Temurah 6a:11",
+   "Mishneh Torah, Gifts to the Poor 1:2",
+   "Tosafot on Temurah 6a:11:1"
+  ],
+  "features": {
+   "field": "gifts",
+   "change": "act"
+  },
+  "features_note": "'אף מפריש מן העיסה' (Bava Kamma 94a:10)."
+ },
+ "positions": [
+  {
+   "id": "p_tk_peah",
+   "authority": "tanna_kamma_bk_94a",
+   "case": "peah_dough",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Bava Kamma 94a:10:2"
+   ],
+   "quote_he": "ואילו לת\"ק מן העיסה לא דקנייה בשינוי",
+   "note": "Until the pile is smoothed he gives it untithed, and once it is smoothed he tithes it and still gives (94a:10); only dough exempts him. Threshing is no change, since it was food before (Rashi)."
+  },
+  {
+   "id": "p_yishmael_abaye",
+   "authority": "r_yishmael",
+   "case": "peah_dough",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:17",
+    "Bava Kamma 94a:10"
+   ],
+   "quote_he": "ורבי ישמעאל – כולהו סבירא להו: שינוי במקומו עומד",
+   "note": "R. Yonatan had left it in doubt whether this is his reason (94a:17)."
+  },
+  {
+   "id": "p_yishmael_rava",
+   "authority": "r_yishmael",
+   "case": "peah_dough",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 94a:16"
+   ],
+   "quote_he": "אלא לענין פאה – משום דכתיב ״תעזב״ יתירא",
+   "note": "Perhaps a change acquires elsewhere, and here the extra 'you shall leave' obligates him. R. Yonatan raises this as the other side of his doubt (94a:17)."
+  },
+  {
+   "id": "p_rambam_peah",
+   "authority": "rambam",
+   "case": "peah_dough",
+   "stance": "not_this_principle",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Gifts to the Poor 1:2:2"
+   ],
+   "quote_he": "דלעולם קסבר ר' ישמעאל שינוי קונה כסתם מתני'",
+   "note": "He rules that one who ground, kneaded and baked still gives peah. The Kesef Mishneh explains that he takes Rava's answer as the true one."
+  },
+  {
+   "id": "p_meiri_peah",
+   "authority": "meiri",
+   "case": "peah_dough",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 94a:3"
+   ],
+   "quote_he": "ואע\"פ ששנוי קונה כל מקום תעזוב יתירא כתיב"
+  },
+  {
+   "id": "p_tk_peah_tosafot",
+   "authority": "tanna_kamma_bk_94a",
+   "case": "peah_dough",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Temurah 6a:11:1"
+   ],
+   "quote_he": "לת\"ק אי אשתני בידו ועשה ממנו עיסה קנאה בשינוי",
+   "note": "So for both Abaye and Rava. The extra 'you shall leave' is needed for him, by Abaye, where the grain has not changed."
+  },
+  {
+   "id": "p_yishmael_temurah",
+   "authority": "r_yishmael",
+   "case": "peah_dough",
+   "stance": "not_this_principle",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Temurah 6a:11",
+    "Temurah 6a:10"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״תעזוב״, ״תעזוב״ יתירא",
+   "note": "On the plain order of the page: R. Yishmael's words are brought against Abaye, and he answers by the extra verse. Tosafot take the answer as speaking of the first Tanna."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tk_yishmael",
+   "type": "opposes",
+   "from": "p_yishmael_abaye",
+   "to": "p_tk_peah",
+   "refs": [
+    "Bava Kamma 94a:10"
+   ],
+   "quote_he": "משום רבי ישמעאל אמרו: אף מפריש מן העיסה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yishmael_defeat",
+   "type": "defeats_inference",
+   "from": "p_yishmael_rava",
+   "to": "p_yishmael_abaye",
+   "refs": [
+    "Bava Kamma 94a:16"
+   ],
+   "quote_he": "ועד כאן לא קאמר רבי ישמעאל התם, אלא לענין פאה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_yishmael",
+   "type": "rules_like",
+   "from": "p_rambam_peah",
+   "to": "p_yishmael_rava",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Gifts to the Poor 1:2:2"
+   ],
+   "quote_he": "ופסק רבינו כמותו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_yishmael_abaye_temurah",
+   "type": "contradicts",
+   "from": "p_yishmael_abaye",
+   "to": "p_yishmael_temurah",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Temurah 6a:11:1"
+   ],
+   "quote_he": "משמע איפכא דאביי מוכח מהך מילתא דרבי ישמעאל דשינוי במקומו עומד",
+   "evidence": "commentator",
+   "note": "In Bava Kamma Abaye proves from R. Yishmael that a change does not acquire, and Rava answers by the extra verse; in Temurah it is Abaye who needs the verse.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Temurah 6a:11:1"
+    ],
+    "quote_he": "וי\"ל דהכא אליבא דת\"ק איירי",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "Temurah speaks for the first Tanna. For R. Yishmael, by Abaye, a change leaves the thing as it was, or he would not give from the dough."
+   }
+  }
+ ]
+}

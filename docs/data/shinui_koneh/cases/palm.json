@@ -1,0 +1,187 @@
+{
+ "case": {
+  "id": "palm",
+  "title": "Palm felled or cut",
+  "summary": "He robbed a palm and felled it, or cut it into logs. It is still called a palm, or a palm's logs. Does he acquire it?",
+  "refs": [
+   "Bava Kamma 96a:8",
+   "Mishneh Torah, Robbery and Lost Property 2:13",
+   "Shulchan Arukh, Choshen Mishpat 360:8"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "act",
+   "returns": "stays",
+   "name": "same"
+  },
+  "features_note": "'מעיקרא ״דיקלא״ מיקרי, והשתא נמי ״דיקלא״ מיקרי' (Bava Kamma 96a:8). The palm does not go back to what it was (Maggid Mishneh 2:14:3)."
+ },
+ "positions": [
+  {
+   "id": "p_papa_palm",
+   "authority": "rav_papa",
+   "case": "palm",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "since it keeps its name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 96a:8"
+   ],
+   "quote_he": "מעיקרא ״דיקלא״ מיקרי, והשתא נמי ״דיקלא״ מיקרי"
+  },
+  {
+   "id": "p_tosafot_palm",
+   "authority": "tosafot",
+   "case": "palm",
+   "stance": "ein",
+   "conditions": "only felled",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Kamma 96a:8:1"
+   ],
+   "quote_he": "אע\"ג דגזל בהמה וקטלה קני התם הוי שינוי דמינכר טפי",
+   "note": "A slaughtered animal is acquired, since that change is more visible."
+  },
+  {
+   "id": "p_rambam_palm",
+   "authority": "rambam",
+   "case": "palm",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "since it keeps its name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:13",
+    "Mishneh Torah, Robbery and Lost Property 2:14"
+   ],
+   "quote_he": "לא קנה ואפלו כרתו חליות חליות",
+   "note": "That the name is what counts is said of the boards, in the next halakha."
+  },
+  {
+   "id": "p_meiri_palm",
+   "authority": "meiri",
+   "case": "palm",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "since it keeps its name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 96a:4"
+   ],
+   "quote_he": "לא קנאו שהרי לא נשתנה שמו ולא מראיתו"
+  },
+  {
+   "id": "p_tur_palm",
+   "authority": "tur",
+   "case": "palm",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "since it keeps its name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 360:4"
+   ],
+   "quote_he": "גזל דקל מחובר וקצצו לא קנאו אפילו עשאו חתיכות קטנות"
+  },
+  {
+   "id": "p_sa_palm",
+   "authority": "shulchan_arukh",
+   "case": "palm",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "since it keeps its name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:8",
+    "Shulchan Arukh, Choshen Mishpat 360:9"
+   ],
+   "quote_he": "גזל דקל מחובר וקצצו לא קנה אפילו כרתו חוליות חוליות",
+   "note": "That the name is what counts is said of the boards, in the next se'if."
+  },
+  {
+   "id": "p_rosh_palm",
+   "authority": "rosh",
+   "case": "palm",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "since it keeps its name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 9:4:1"
+   ],
+   "quote_he": "מעיקרא דיקלא מיקרי והשתא נמי דיקלא מיקרי"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_papa_palm",
+   "type": "rules_like",
+   "from": "p_rambam_palm",
+   "to": "p_papa_palm",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 2:13:1"
+   ],
+   "quote_he": "גזל דקל וכו'. מפורש שם",
+   "evidence": "commentator"
+  }
+ ]
+}

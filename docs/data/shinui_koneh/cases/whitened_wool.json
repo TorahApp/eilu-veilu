@@ -1,0 +1,303 @@
+{
+ "case": {
+  "id": "whitened_wool",
+  "title": "Stolen wool whitened",
+  "summary": "He robbed wool and whitened it. The baraita counts it as a change; the Mishna on the first shearing does not.",
+  "refs": [
+   "Bava Kamma 93b:5",
+   "Bava Kamma 93b:10",
+   "Bava Kamma 93b:12",
+   "Mishneh Torah, Robbery and Lost Property 2:12",
+   "Shulchan Arukh, Choshen Mishpat 360:6"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "act",
+   "returns": "stays",
+   "name": "same"
+  },
+  "features_note": "'צמר [וליבנו]' (Bava Kamma 93b:5); 'ליבון לא הדר לברייתו' (Rashi 93b:16:1). 'צמר וליבנן', counted among changes where the name stays (Tosafot on Sukkah 30b:4:1)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_white",
+   "authority": "baraita_bk_93b",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 93b:10",
+    "Bava Kamma 93b:5"
+   ],
+   "quote_he": "וליבון מי הוי שינוי",
+   "note": "The Gemara takes the baraita so when it asks this. The baraita itself says only that he pays as at the time of the robbery."
+  },
+  {
+   "id": "p_shimon_white_abaye",
+   "authority": "r_shimon",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:11"
+   ],
+   "quote_he": "לא קשיא; הא רבי שמעון, הא רבנן",
+   "note": "The baraita on robbery is R. Shimon's, and the Mishna that obligates whitened fleece is the Sages'. It belongs to the first Tanna's version of R. Shimon, in which dye is a change too (93b:15).",
+   "branch": "as the first Tanna reports R. Shimon"
+  },
+  {
+   "id": "p_shimon_white_rava",
+   "authority": "r_shimon",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "conditions": "by Rashi, where it was combed and not only beaten by hand",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:12"
+   ],
+   "quote_he": "הא דסרקיה סרוקי",
+   "note": "Both sources are R. Shimon's. Rashi (93b:12:1) explains that wool beaten by hand is not much of a change and combed wool is; the Lechem Mishneh (2:12:1) reads the Rambam the other way round."
+  },
+  {
+   "id": "p_rosh_white",
+   "authority": "rosh",
+   "case": "whitened_wool",
+   "stance": "split",
+   "conditions": "whitening with sulphur is a change; beating, combing or washing is not",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "אבל בכברי כברויי מודו רבנן דהוי שינוי",
+   "note": "He says that the baraita on whitened wool is R. Shimon's and not the law."
+  },
+  {
+   "id": "p_tur_white",
+   "authority": "tur",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "conditions": "where he whitened it with sulphur",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 360:4"
+   ],
+   "quote_he": "צמר ולבנו בגפרית"
+  },
+  {
+   "id": "p_rambam_white",
+   "authority": "rambam",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "conditions": "beaten and whitened",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:12",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:3:1",
+    "Lechem Mishneh on Mishneh Torah, Robbery and Lost Property 2:12:1"
+   ],
+   "quote_he": "או נפצו ולבנו",
+   "note": "The Shach (Choshen Mishpat 360:3:1) sees no difficulty in the Rambam, who writes 'beaten and whitened' here and only 'whitened' of the first shearing. The Lechem Mishneh (2:12:1) takes beating as the change, and asks two things: why the Rambam does not say there that beaten wool is exempt (perhaps he relied on what he wrote here), and why he rules like R. Shimon (perhaps because Rava explained both sources by him)."
+  },
+  {
+   "id": "p_meiri_white",
+   "authority": "meiri",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "field": [
+      "theft"
+     ]
+    },
+    "text": "for robbery"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 93b:9"
+   ],
+   "quote_he": "לבון זה שאמרנו לענין גזלה בצמר שהוא שנוי",
+   "note": "Even washed in water only. He sets robbery apart from the first shearing, where whitening is not a change."
+  },
+  {
+   "id": "p_sa_white",
+   "authority": "shulchan_arukh",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:6"
+   ],
+   "quote_he": "שגזל צמר וצבעו או נפצו או לבנו"
+  },
+  {
+   "id": "p_tosafot_white",
+   "authority": "tosafot",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sukkah 30b:4:1"
+   ],
+   "quote_he": "וכן עצים ושיפן אבנים וסיתתן צמר וליבנן"
+  },
+  {
+   "id": "p_baraita_white_chiya",
+   "authority": "baraita_bk_93b",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "conditions": "where it was treated with sulphur",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_chiyya_b_avin",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:13",
+    "Bava Kamma 93b:5"
+   ],
+   "quote_he": "הא דכבריה כברויי",
+   "note": "Rashi (93b:13:1): with sulphur, so that it is well whitened."
+  },
+  {
+   "id": "p_rema_white",
+   "authority": "rema",
+   "case": "whitened_wool",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "where it does not go back to what it was"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:7"
+   ],
+   "quote_he": "צמר וצבעו או לבנו בענין שאינו חוזר לברייתו קנה",
+   "note": "A gloss, from the Tur. The Shach (360:5:1) asks how whitening could go back, and says that in the Tur the words belong to dyeing only, while whitening needs sulphur."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_white_readings",
+   "type": "alternative_reading",
+   "from": "p_shimon_white_rava",
+   "to": "p_shimon_white_abaye",
+   "refs": [
+    "Bava Kamma 93b:12"
+   ],
+   "quote_he": "הא והא רבי שמעון, ולא קשיא",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_white_fleece_same",
+   "type": "same_dispute_as",
+   "from": "whitened_wool",
+   "to": "whitened_fleece",
+   "refs": [
+    "Bava Kamma 93b:11"
+   ],
+   "quote_he": "הא רבי שמעון, הא רבנן",
+   "evidence": "amora_attributes",
+   "note": "Abaye's answer: robbery and the first shearing turn on the one dispute."
+  },
+  {
+   "id": "l_sa_white_fleece",
+   "type": "contradicts",
+   "from": "p_sa_white",
+   "to": "p_sa_fleece",
+   "raised_by": "siftei_kohen",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:3:1"
+   ],
+   "quote_he": "תימה דבש\"ס ריש הגוזל אמרי' דלבנו לא הוי שינוי כמו בראשית הגז",
+   "evidence": "commentator",
+   "note": "He asks why whitening is a change in robbery and not in the first shearing (Yoreh De'ah 333:3).",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:3:1"
+    ],
+    "quote_he": "וצריך לומר דט\"ס הוא בספרי המחבר",
+    "evidence": "commentator",
+    "according_to": "siftei_kohen",
+    "note": "He takes 'או לבנו' as a copyist's error for 'ולבנו': beaten and then whitened."
+   }
+  },
+  {
+   "id": "l_meiri_white_fleece",
+   "type": "contradicts",
+   "from": "p_meiri_white",
+   "to": "p_meiri_fleece",
+   "raised_by": "meiri",
+   "refs": [
+    "Meiri on Bava Kamma 93b:9"
+   ],
+   "quote_he": "אינן דומות זו לזו",
+   "evidence": "commentator",
+   "note": "The Gemara sets the two sources against each other (93b:10).",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Meiri on Bava Kamma 93b:9"
+    ],
+    "quote_he": "אינן דומות זו לזו על הדרך שבארנו",
+    "evidence": "commentator",
+    "according_to": "meiri",
+    "note": "He holds that robbery and the first shearing are not measured alike."
+   }
+  },
+  {
+   "id": "l_shimon_white_dye",
+   "type": "contradicts",
+   "from": "p_shimon_white_abaye",
+   "to": "p_shimon_dye_yehuda",
+   "raised_by": "stam",
+   "refs": [
+    "Bava Kamma 93b:14"
+   ],
+   "quote_he": "השתא יש לומר צבע לרבי שמעון לא הוי שינוי, ליבון הוי שינוי",
+   "evidence": "stam_attributes",
+   "note": "If dye is no change for R. Shimon, can whitening be one?",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Kamma 93b:15",
+     "Bava Kamma 93b:16"
+    ],
+    "quote_he": "הא רבנן אליבא דרבי שמעון, הא רבי שמעון בן יהודה אליבא דרבי שמעון",
+    "evidence": "amora_attributes",
+    "according_to": "abaye",
+    "note": "Abaye: two versions of R. Shimon. Rava: dye is different, since soap removes it."
+   }
+  }
+ ]
+}

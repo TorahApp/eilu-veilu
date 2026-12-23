@@ -1,0 +1,207 @@
+{
+ "case": {
+  "id": "voided_goods",
+  "title": "Voided coin, impure terumah",
+  "summary": "The Mishna: for a coin that was voided, terumah that became impure or chametz after Passover he says 'here is yours before you'. Rav Huna and Rav Yehuda dispute which voided coin is meant.",
+  "refs": [
+   "Bava Kamma 96b:12",
+   "Bava Kamma 97a:10",
+   "Bava Kamma 97a:11",
+   "Bava Kamma 97a:13",
+   "Bava Kamma 97a:14",
+   "Bava Kamma 97a:15",
+   "Mishneh Torah, Robbery and Lost Property 3:4",
+   "Shulchan Arukh, Choshen Mishpat 363:1"
+  ],
+  "features": {
+   "field": "theft"
+  },
+  "features_note": "'מטבע ונפסל; תרומה ונטמאת' (Bava Kamma 96b:12). Whether the coin itself changed is what Rav Huna denies (97a:13), so the rest is blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_void_huna",
+   "authority": "mishna_bk_96b",
+   "case": "voided_goods",
+   "stance": "ein",
+   "conditions": "for a coin voided by the kingdom, which has not itself changed",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_huna",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 97a:13",
+    "Bava Kamma 97a:10",
+    "Bava Kamma 96b:12"
+   ],
+   "quote_he": "הכא לא נשתנה",
+   "note": "He takes the Mishna's 'voided' as voided by the kingdom."
+  },
+  {
+   "id": "p_mishna_void_yehuda",
+   "authority": "mishna_bk_96b",
+   "case": "voided_goods",
+   "stance": "split",
+   "conditions": "a coin voided by the kingdom counts as cracked; one voided in one province and still current in another does not",
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Bava Kamma 97a:4",
+    "Bava Kamma 97a:11"
+   ],
+   "quote_he": "הא פסלתו מלכות מכל וכל עד שאינו יוצא בשום מקום הרי זה שנוי",
+   "note": "Rav Yehuda says that a coin the kingdom voided is the Mishna's 'cracked' (97a:11), and gives as his reason that the loss is visible (97a:15). That this is a change is how the Meiri explains the Mishna."
+  },
+  {
+   "id": "p_rosh_void",
+   "authority": "rosh",
+   "case": "voided_goods",
+   "stance": "ein",
+   "conditions": "for a coin voided by the kingdom",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Rosh on Bava Kamma 9:10:1"
+   ],
+   "quote_he": "ונראה דהלכה כרב הונא",
+   "note": "He rules like Rav Huna and does not repeat his reason, that the coin has not changed."
+  },
+  {
+   "id": "p_rambam_void",
+   "authority": "rambam",
+   "case": "voided_goods",
+   "stance": "split",
+   "conditions": "a coin voided by the kingdom counts as cracked; one voided in one province and still current in another does not",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 3:4:4",
+    "Mishneh Torah, Robbery and Lost Property 3:4"
+   ],
+   "quote_he": "בגמ' (דף צ\"ז) מחלוקת ופסק כרב יהודה",
+   "note": "The Rambam compares a cracked or voided coin, rotted fruit and soured wine to one who robbed a vessel and broke it, and does not name a change."
+  },
+  {
+   "id": "p_meiri_void",
+   "authority": "meiri",
+   "case": "voided_goods",
+   "stance": "split",
+   "conditions": "a coin voided by the kingdom counts as cracked; one voided in one province and still current in another does not",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 97a:4"
+   ],
+   "quote_he": "הרי זה שנוי ומשלם כשעת הגזלה",
+   "note": "Voided in one province only, 'אינו נקרא שנוי'."
+  },
+  {
+   "id": "p_sa_void",
+   "authority": "shulchan_arukh",
+   "case": "voided_goods",
+   "stance": "split",
+   "conditions": "a coin voided by the kingdom counts as cracked; one voided in one province and still current in another does not",
+   "conditions_evidence": "commentator",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 363:4",
+    "Shulchan Arukh, Choshen Mishpat 363:1"
+   ],
+   "quote_he": "תבואת תרומה ולחם חמץ לא נשתנה משאר תבואות ולחמין",
+   "note": "The Sma's reason: grain of terumah and chametz are as they were, while the loss in a coin that the kingdom voided is visible."
+  },
+  {
+   "id": "p_rema_void",
+   "authority": "rema",
+   "case": "voided_goods",
+   "stance": "ein",
+   "conditions": "for a coin voided by the kingdom",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 363:1"
+   ],
+   "quote_he": "וי\"א דמטבע אפי' פסלה המלך אומר לו הרי שלך לפניך",
+   "note": "A gloss, from the Tur in the Rosh's name. He gives no reason; that the coin has not changed is Rav Huna's."
+  },
+  {
+   "id": "p_mishna_terumah",
+   "authority": "mishna_bk_96b",
+   "case": "voided_goods",
+   "stance": "ein",
+   "conditions": "for impure terumah, where the loss does not show",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_yehuda",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 97a:15",
+    "Bava Kamma 97a:14",
+    "Bava Kamma 96b:12"
+   ],
+   "quote_he": "התם לא מינכר היזיקה",
+   "note": "His answer to Rava. The Mishna puts chametz after Passover next to it. The Sma (363:4) says of both that they have not changed from other grain and bread."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_void_readings",
+   "type": "alternative_reading",
+   "from": "p_mishna_void_yehuda",
+   "to": "p_mishna_void_huna",
+   "refs": [
+    "Bava Kamma 97a:11"
+   ],
+   "quote_he": "ורב יהודה אמר: פסלתו מלכות נמי – היינו נסדק",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_rambam_void_yehuda",
+   "type": "rules_like",
+   "from": "p_rambam_void",
+   "to": "p_mishna_void_yehuda",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 3:4:4"
+   ],
+   "quote_he": "ופסק כרב יהודה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_yehuda_coin_terumah",
+   "type": "contradicts",
+   "from": "p_mishna_void_yehuda",
+   "to": "p_mishna_terumah",
+   "raised_by": "rava",
+   "refs": [
+    "Bava Kamma 97a:14"
+   ],
+   "quote_he": "הרי תרומה ונטמאת, דכי פסלתו מלכות דמי",
+   "evidence": "amora_attributes",
+   "note": "Rava to Rav Yehuda: impure terumah is like a coin that the kingdom voided, and he hands it back.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Kamma 97a:15"
+    ],
+    "quote_he": "התם לא מינכר היזיקה, הכא מינכר היזיקה",
+    "evidence": "amora_attributes",
+    "according_to": "rav_yehuda",
+    "note": "In terumah the loss does not show; in the coin it does."
+   }
+  }
+ ]
+}

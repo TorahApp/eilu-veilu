@@ -1,0 +1,379 @@
+{
+ "case": {
+  "id": "planed_wood",
+  "title": "Planed wood, dressed stone",
+  "summary": "He planed wood, dressed stones or cleaned flax, and made nothing further. The baraita has him pay as at the time of the robbery.",
+  "refs": [
+   "Bava Kamma 93b:4",
+   "Bava Kamma 93b:5",
+   "Bava Kamma 93b:8",
+   "Mishneh Torah, Robbery and Lost Property 2:12",
+   "Shulchan Arukh, Choshen Mishpat 360:6"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "act",
+   "returns": "stays"
+  },
+  "features_note": "'שינוי דאורייתא' (Bava Kamma 93b:8), against 'שינוי דרבנן – דהדר' (93b:6). Whether its name must change is disputed, so it is blank."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_planed",
+   "authority": "baraita_bk_93b",
+   "case": "planed_wood",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:8",
+    "Bava Kamma 93b:5"
+   ],
+   "quote_he": "ותנא ברא – שינוי דאורייתא קתני",
+   "note": "The baraita itself says only that he pays as at the time of the robbery."
+  },
+  {
+   "id": "p_mishna_planed_stam",
+   "authority": "mishna_bk_93b",
+   "case": "planed_wood",
+   "stance": "ein",
+   "conditions": "planed only, not made into vessels",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 93b:4"
+   ],
+   "quote_he": "עצים ועשאן כלים – אין, שיפן – לא",
+   "note": "Inferred from the Mishna's choice of vessels, and set against the baraita."
+  },
+  {
+   "id": "p_mishna_planed_abaye",
+   "authority": "mishna_bk_93b",
+   "case": "planed_wood",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:7"
+   ],
+   "quote_he": "וכל שכן שינוי דאורייתא",
+   "note": "The Mishna names the lesser change to teach that the greater one acquires too."
+  },
+  {
+   "id": "p_mishna_planed_ashi",
+   "authority": "mishna_bk_93b",
+   "case": "planed_wood",
+   "stance": "yesh",
+   "according_to": "rav_ashi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:9"
+   ],
+   "quote_he": "עצים ועשאן כלים – בוכאני, דהיינו שיפן",
+   "note": "The Mishna's vessels are themselves made by planing."
+  },
+  {
+   "id": "p_tosafot_planed",
+   "authority": "tosafot",
+   "case": "planed_wood",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "name": [
+      "changed"
+     ]
+    },
+    "ein": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "only where its name changes with the work"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Kamma 93b:9:1"
+   ],
+   "quote_he": "אבל שיפוי שאין משתנה שמו בכך לא מהני"
+  },
+  {
+   "id": "p_rosh_planed",
+   "authority": "rosh",
+   "case": "planed_wood",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "name": [
+      "changed"
+     ]
+    },
+    "ein": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "only where its name changes with the work"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "אבל שיפוי בעלמא שאין שמן משתנה בשיפוי זה לא חשיב שינוי",
+   "note": "Dressed stones count, since they are then called dressed stones."
+  },
+  {
+   "id": "p_rashba_planed",
+   "authority": "rashba",
+   "case": "planed_wood",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "name": [
+      "changed"
+     ]
+    },
+    "ein": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "only where its name changes with the work"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Kamma 93b:1",
+    "Rashba on Bava Kamma 96a:2"
+   ],
+   "quote_he": "אבל שפוי בעלמא שאין שמו נשתנה על ידי אותו שפוי אינו מועיל",
+   "note": "He asks why dyed wool counts, since it is still called dyed wool, and answers that there its look has changed (96a:2)."
+  },
+  {
+   "id": "p_tur_planed",
+   "authority": "tur",
+   "case": "planed_wood",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "name": [
+      "changed"
+     ]
+    },
+    "ein": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "only where its name changes with the work"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 360:4"
+   ],
+   "quote_he": "ואפילו שיפן אינו נקרא שינוי אם לא שישתנה שמם על ידי השינוי"
+  },
+  {
+   "id": "p_rambam_planed",
+   "authority": "rambam",
+   "case": "planed_wood",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:12"
+   ],
+   "quote_he": "אבנים וסתתן",
+   "note": "The Rambam's text on the wood reads 'ושרפן', so this row rests on the stones. He states no need for a change of name here."
+  },
+  {
+   "id": "p_sa_planed",
+   "authority": "shulchan_arukh",
+   "case": "planed_wood",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:6"
+   ],
+   "quote_he": "הגוזל עצים ושיפן וקצצן",
+   "note": "The Shach (360:4:1) says that he too means planing that changes the name."
+  },
+  {
+   "id": "p_sa_planed_shach",
+   "authority": "shulchan_arukh",
+   "case": "planed_wood",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "name": [
+      "changed"
+     ]
+    },
+    "ein": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "only where its name changes with the work"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:4:1"
+   ],
+   "quote_he": "מ\"ש ושיפן ר\"ל שנשתנה שמם מחמת השפוי",
+   "note": "The Shach argues from 360:9, 'until their name changed'. He reports the book Torat Chayim against it."
+  },
+  {
+   "id": "p_rema_planed",
+   "authority": "rema",
+   "case": "planed_wood",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "name": [
+      "changed"
+     ]
+    },
+    "ein": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "only where its name changes with the work"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:6"
+   ],
+   "quote_he": "ואין נקרא שינוי אא\"כ נשתנה שם הגזילה מכח השינוי",
+   "note": "A gloss, from the Tur."
+  },
+  {
+   "id": "p_tosafot_planed_sukkah",
+   "authority": "tosafot",
+   "case": "planed_wood",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sukkah 30b:4:1"
+   ],
+   "quote_he": "וכן עצים ושיפן אבנים וסיתתן צמר וליבנן",
+   "note": "Listed among changes that count 'אע\"ג דלא נשתנה שמם', though the name has not changed. On Bava Kamma (93b:9:1) they require a change of name."
+  },
+  {
+   "id": "p_meiri_planed",
+   "authority": "meiri",
+   "case": "planed_wood",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 93b:4"
+   ],
+   "quote_he": "אלא אף עצים ששיפן ר\"ל שתקנן והחליקן לעשות בהם כלים",
+   "note": "'הרי זה שנוי מעשה וקנאו'. He asks for no new name."
+  },
+  {
+   "id": "p_gra_planed",
+   "authority": "gra",
+   "case": "planed_wood",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 360:10"
+   ],
+   "quote_he": "דשינוי מעשה א\"צ לשינוי השם",
+   "note": "On the Rema's gloss: 'ומיהו לאו כללא הוא', this is no general rule. He brings Tosafot on Sukkah, the Gemara there, and the lamb that became a ram."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_planed_abaye_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_planed_abaye",
+   "to": "p_mishna_planed_stam",
+   "refs": [
+    "Bava Kamma 93b:6"
+   ],
+   "quote_he": "תנא דידן קתני שינוי דרבנן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_planed_ashi_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_planed_ashi",
+   "to": "p_mishna_planed_stam",
+   "refs": [
+    "Bava Kamma 93b:9"
+   ],
+   "quote_he": "תנא דידן נמי שינוי דאורייתא קתני",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_planed_ashi_abaye",
+   "type": "alternative_reading",
+   "from": "p_mishna_planed_ashi",
+   "to": "p_mishna_planed_abaye",
+   "refs": [
+    "Bava Kamma 93b:9"
+   ],
+   "quote_he": "רב אשי אמר, תנא דידן נמי",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_sa_planed_readings",
+   "type": "alternative_reading",
+   "from": "p_sa_planed_shach",
+   "to": "p_sa_planed",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:4:1"
+   ],
+   "quote_he": "מ\"ש ושיפן ר\"ל שנשתנה שמם",
+   "evidence": "commentator",
+   "status": "contested"
+  },
+  {
+   "id": "l_tosafot_planed_versions",
+   "type": "alternative_reading",
+   "from": "p_tosafot_planed_sukkah",
+   "to": "p_tosafot_planed",
+   "refs": [
+    "Tosafot on Sukkah 30b:4:1"
+   ],
+   "quote_he": "דחשיב שינוי אע\"ג דלא נשתנה שמם",
+   "evidence": "explicit",
+   "note": "The two comments of Tosafot differ; the pairing is ours.",
+   "status": "contested"
+  }
+ ]
+}

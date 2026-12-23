@@ -1,0 +1,148 @@
+{
+ "case": {
+  "id": "dyer_colour",
+  "title": "Wool dyed the wrong colour",
+  "summary": "He gave wool to a dyer to dye red, and he dyed it black. Is the wool the dyer's, so that he owes the price of the wool, or still the owner's?",
+  "refs": [
+   "Bava Kamma 100b:3",
+   "Bava Kamma 95a:9",
+   "Bava Kamma 95a:10",
+   "Bava Metzia 78b:4",
+   "Bava Metzia 117b:2",
+   "Mishneh Torah, Hiring 10:4",
+   "Shulchan Arukh, Choshen Mishpat 306:3"
+  ],
+  "features": {
+   "field": "worker",
+   "change": "act"
+  },
+  "features_note": "'לצבוע לו אדום וצבעו שחור' (Bava Kamma 100b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_dyer",
+   "authority": "r_meir",
+   "case": "dyer_colour",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 95a:10",
+    "Bava Kamma 95a:9"
+   ],
+   "quote_he": "קסבר רבי מאיר שינוי קונה, והכא קנסא הוא דקא קניס? שמע מינה",
+   "note": "He pays the price of the wool and keeps what it gained. This is the proof that decides R. Meir's view (95a:9-10); Bava Metzia 78b:4 also takes it so: 'דקניא בשינוי מעשה'. A dyer acts unknowingly, so there is no fine (Rashi 95a:10:1)."
+  },
+  {
+   "id": "p_yehuda_dyer_tosafot",
+   "authority": "r_yehuda",
+   "case": "dyer_colour",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 95b:7:1"
+   ],
+   "quote_he": "דהא ס\"ל בההיא דצבוע לו אדום שינוי לא קני",
+   "note": "The dyer gets the smaller of his outlay and the gain, and the owner takes the wool."
+  },
+  {
+   "id": "p_yehuda_dyer_tam",
+   "authority": "r_yehuda",
+   "case": "dyer_colour",
+   "stance": "not_this_principle",
+   "according_to": "rabbeinu_tam",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 95b:7:1",
+    "Tosafot on Bava Metzia 117b:1:1"
+   ],
+   "quote_he": "והא דלא קני בצבע לפי שאין מתכוין לקנותו",
+   "note": "A change does acquire for R. Yehuda; the dyer does not mean to acquire. Tosafot on Bava Metzia (117b:1:1) say that the Sages enacted that he should not acquire, since he does not mean to rob or to acquire ('הכא תקינו דלא ליקני'). At the end they offer that by law too he did not acquire, for the same reason."
+  },
+  {
+   "id": "p_rosh_dyer",
+   "authority": "rosh",
+   "case": "dyer_colour",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Rosh on Bava Kamma 9:17:1"
+   ],
+   "quote_he": "והלכתא כר' יהודה",
+   "note": "He rules like R. Yehuda without naming the principle here."
+  },
+  {
+   "id": "p_rambam_dyer",
+   "authority": "rambam",
+   "case": "dyer_colour",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 10:4"
+   ],
+   "quote_he": "שאין האמן קונה בשבח כלי שעשה",
+   "note": "His reason is another rule, that a craftsman does not acquire through the improvement of the vessel. He does not speak of a change."
+  },
+  {
+   "id": "p_sa_dyer",
+   "authority": "shulchan_arukh",
+   "case": "dyer_colour",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 306:3"
+   ],
+   "quote_he": "שאין האומן קונה בשבח כלי שעשה",
+   "note": "The same reason as the Rambam: a craftsman does not acquire through the improvement of the vessel."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_yehuda_dyer",
+   "type": "opposes",
+   "from": "p_meir_dyer",
+   "to": "p_yehuda_dyer_tosafot",
+   "refs": [
+    "Tosafot on Bava Kamma 95b:7:1"
+   ],
+   "quote_he": "ולרבי יהודה בצבע שינוי לא קני",
+   "evidence": "commentator",
+   "note": "The Mishna (100b:3) gives the two rulings and does not mention a change. For R. Meir the Gemara itself supplies it (95a:9-10)."
+  },
+  {
+   "id": "l_yehuda_dyer_readings",
+   "type": "alternative_reading",
+   "from": "p_yehuda_dyer_tam",
+   "to": "p_yehuda_dyer_tosafot",
+   "refs": [
+    "Tosafot on Bava Kamma 95b:7:1"
+   ],
+   "quote_he": "ור\"ת מפרש",
+   "evidence": "commentator",
+   "status": "contested"
+  },
+  {
+   "id": "l_rambam_yehuda_dyer",
+   "type": "rules_like",
+   "from": "p_rambam_dyer",
+   "to": "p_yehuda_dyer_tosafot",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Hiring 10:4:3"
+   ],
+   "quote_he": "ופסק כר' יהודה",
+   "evidence": "commentator",
+   "stance_note": "He rules like R. Yehuda, but by the rule that a craftsman does not acquire through the improvement of the vessel."
+  }
+ ]
+}

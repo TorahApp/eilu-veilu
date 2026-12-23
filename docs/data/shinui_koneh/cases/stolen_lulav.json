@@ -1,0 +1,76 @@
+{
+ "case": {
+  "id": "stolen_lulav",
+  "title": "A stolen lulav, changed",
+  "summary": "A stolen myrtle was bound with the other kinds; a stolen lulav was trimmed. Has he acquired it by the change, so that it is no longer stolen for the commandment?",
+  "refs": [
+   "Sukkah 30b:3",
+   "Sukkah 30b:4",
+   "Sukkah 30b:5",
+   "Sukkah 31a:1",
+   "Shulchan Arukh, Orach Chayim 649:1"
+  ],
+  "features": {
+   "field": "mitzvah",
+   "change": "act"
+  },
+  "features_note": "'וליקניוה בשינוי מעשה' (Sukkah 30b:3); 'כגון גזל לולב ושיפהו' (Orach Chayim 649:1). Binding can be undone and trimming cannot, so that feature is blank."
+ },
+ "positions": [
+  {
+   "id": "p_gemara_lulav",
+   "authority": "gemara_sukkah_30b",
+   "case": "stolen_lulav",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "binding, which can be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sukkah 30b:4",
+    "Sukkah 30b:3"
+   ],
+   "quote_he": "ושינוי החוזר לברייתו — לא שמיה שינוי",
+   "note": "The Gemara first answers that a lulav need not be bound at all. A change of name fails too, since the myrtle was called 'hoshana' before (31a:1)."
+  },
+  {
+   "id": "p_tosafot_lulav",
+   "authority": "tosafot",
+   "case": "stolen_lulav",
+   "stance": "ein",
+   "conditions": "only cut from the ground",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sukkah 30b:4:1"
+   ],
+   "quote_he": "ומה שנקצץ מן המחובר לא חשיב שינוי מעשה כיון דלא נשתנה שמו בכך",
+   "note": "Cutting it from the tree is no change either, as with the felled palm. They add that this is so though ageing, wasting and planed wood count as a change with no change of name."
+  },
+  {
+   "id": "p_sa_lulav649",
+   "authority": "shulchan_arukh",
+   "case": "stolen_lulav",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 649:1"
+   ],
+   "quote_he": "גזל לולב ושיפהו כשר דקנייה בשינוי מעשה",
+   "note": "'ומיהו לא יברך עליו': still, he does not bless on it. The Gra (649:1:2) takes that from R. Eliezer b. Yaakov."
+  }
+ ],
+ "links": []
+}

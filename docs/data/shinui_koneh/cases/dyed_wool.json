@@ -1,0 +1,230 @@
+{
+ "case": {
+  "id": "dyed_wool",
+  "title": "Stolen wool, dyed",
+  "summary": "He robbed wool and dyed it. Is it his by any dye, or only by one that does not come out?",
+  "refs": [
+   "Mishneh Torah, Robbery and Lost Property 2:12",
+   "Shulchan Arukh, Choshen Mishpat 360:6",
+   "Shulchan Arukh, Choshen Mishpat 360:7",
+   "Tur, Choshen Mishpat 360:4",
+   "Rashba on Bava Kamma 96a:2"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "act",
+   "name": "same"
+  },
+  "features_note": "'או שגזל צמר וצבעו' (Robbery 2:12). It is still called wool, dyed wool ('דצמר צבוע מיקרי', Rashba 96a:2). Whether the dye can be removed is what the readers dispute, so it is blank."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_dyed",
+   "authority": "rambam",
+   "case": "dyed_wool",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:12"
+   ],
+   "quote_he": "או שגזל צמר וצבעו",
+   "note": "He gives no limit. The Gra (360:8) takes his wording to include an ordinary dye."
+  },
+  {
+   "id": "p_rashba_dyed",
+   "authority": "rashba",
+   "case": "dyed_wool",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Kamma 96a:2"
+   ],
+   "quote_he": "דשאני התם דנשתנה מראיתו",
+   "note": "Dyed wool is still called wool; it is acquired because its look has changed."
+  },
+  {
+   "id": "p_meiri_dyed",
+   "authority": "meiri",
+   "case": "dyed_wool",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "ein": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change where the dye cannot be removed, and not where it can"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 93b:8"
+   ],
+   "quote_he": "ואינו נקרא שנוי לא לענין ראשית הגז ולא לענין גזלה"
+  },
+  {
+   "id": "p_tur_dyed",
+   "authority": "tur",
+   "case": "dyed_wool",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "where he dyed it so that it does not go back"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 360:4"
+   ],
+   "quote_he": "או צבעו בענין שאינו חוזר לברייתו קנה"
+  },
+  {
+   "id": "p_yerucham_dyed",
+   "authority": "rabbeinu_yerucham",
+   "case": "dyed_wool",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "even a dye that can be removed"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 360:2:1"
+   ],
+   "quote_he": "ואפ\"ה פסק דאע\"ג דיכול להעבירו הוי שינוי",
+   "note": "The Shach explains that he rules like the Sages, for whom dyeing is a change and whitening is not. The Shach himself does not accept it."
+  },
+  {
+   "id": "p_sa_dyed",
+   "authority": "shulchan_arukh",
+   "case": "dyed_wool",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:6"
+   ],
+   "quote_he": "או שגזל צמר וצבעו",
+   "note": "He gives no limit."
+  },
+  {
+   "id": "p_sa_dyed_sma",
+   "authority": "shulchan_arukh",
+   "case": "dyed_wool",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "only a dye that cannot be removed"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "sma",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 360:14"
+   ],
+   "quote_he": "היינו בצבע שאינו יכול להעבירה",
+   "note": "The Shach (360:2:1) agrees, from the rule that a change that can be undone does not acquire."
+  },
+  {
+   "id": "p_sa_dyed_gra",
+   "authority": "shulchan_arukh",
+   "case": "dyed_wool",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "even an ordinary dye, not only one that does not come out"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "gra",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 360:8"
+   ],
+   "quote_he": "אפי' בסתם צבע שלא בקלא אילן"
+  },
+  {
+   "id": "p_rema_dyed",
+   "authority": "rema",
+   "case": "dyed_wool",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "where it does not go back to what it was"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:7"
+   ],
+   "quote_he": "צמר וצבעו או לבנו בענין שאינו חוזר לברייתו קנה",
+   "note": "A gloss, from the Tur."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_dyed_readings",
+   "type": "alternative_reading",
+   "from": "p_sa_dyed_gra",
+   "to": "p_sa_dyed_sma",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 360:8"
+   ],
+   "quote_he": "וכ\"מ מלשון הרמב\"ם וש\"ע",
+   "evidence": "commentator",
+   "status": "contested"
+  },
+  {
+   "id": "l_dyed_wool_fleece",
+   "type": "same_dispute_as",
+   "from": "dyed_wool",
+   "to": "dyed_fleece",
+   "refs": [
+    "Meiri on Bava Kamma 93b:8"
+   ],
+   "quote_he": "לא לענין ראשית הגז ולא לענין גזלה",
+   "evidence": "commentator",
+   "note": "The Meiri judges dye alike in robbery and in the first shearing."
+  }
+ ]
+}

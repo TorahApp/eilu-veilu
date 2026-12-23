@@ -1,0 +1,307 @@
+{
+ "case": {
+  "id": "dyed_fleece",
+  "title": "Dyed fleece, first shearing",
+  "summary": "He dyed the fleece before giving the first shearing to the priest: the Mishna exempts him. A dispute in R. Shimon's name asks whether fleeces dyed one by one join to make up the measure.",
+  "refs": [
+   "Chullin 135a:6",
+   "Bava Kamma 66a:6",
+   "Bava Kamma 93b:14",
+   "Bava Kamma 93b:15",
+   "Bava Kamma 93b:16",
+   "Bava Kamma 94a:12",
+   "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 10:6"
+  ],
+  "features": {
+   "field": "gifts",
+   "change": "act"
+  },
+  "features_note": "'לא הספיק ליתנו לו עד שצבעו' (Chullin 135a:6). Whether the dye can be removed differs between the texts (Bava Kamma 93b:16), so it is blank. The name is blank: the Rashba (96a:2) says that dyed wool is still called wool, and that dyeing counts because the look has changed ('דנשתנה מראיתו')."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_dye_rabba",
+   "authority": "mishna_chullin_135a",
+   "case": "dyed_fleece",
+   "stance": "yesh",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 66a:6"
+   ],
+   "quote_he": "לא הספיק ליתנו לו עד שצבעו, פטור. אלמא שינוי קונה",
+   "note": "Rashi (66a:6:2): he does not pay even the value, since no one priest can claim it. The Ri (Tosafot 65b:21:1) says that Rabba takes even this Mishna to speak of a dye that soap can remove."
+  },
+  {
+   "id": "p_mishna_dye_rava",
+   "authority": "mishna_chullin_135a",
+   "case": "dyed_fleece",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "where the dye cannot be removed"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:16"
+   ],
+   "quote_he": "בקלא אילן דלא עבר",
+   "note": "He sets the Mishna in a dye that does not come out."
+  },
+  {
+   "id": "p_yochanan_dye",
+   "authority": "r_yochanan",
+   "case": "dyed_fleece",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 94b:3"
+   ],
+   "quote_he": "הלכה כסתם משנה",
+   "note": "The Gemara applies his rule to this Mishna. The enactment for penitents has no place there, and still it acquires (Rashi 94b:3:1)."
+  },
+  {
+   "id": "p_shimon_dye_rabbanan",
+   "authority": "r_shimon",
+   "case": "dyed_fleece",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:14",
+    "Bava Kamma 93b:15"
+   ],
+   "quote_he": "הא רבנן אליבא דרבי שמעון",
+   "note": "The first Tanna's version: fleeces that were dyed, spun or woven one by one do not join.",
+   "branch": "as the first Tanna reports R. Shimon"
+  },
+  {
+   "id": "p_shimon_dye_yehuda",
+   "authority": "r_shimon",
+   "case": "dyed_fleece",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:15",
+    "Bava Kamma 93b:14"
+   ],
+   "quote_he": "הא רבי שמעון בן יהודה אליבא דרבי שמעון",
+   "note": "R. Shimon b. Yehuda's version: dyed fleeces do join. In this version whitening is no change either: the Gemara cannot accept that whitening is a change where dye is not (93b:14).",
+   "branch": "as R. Shimon b. Yehuda reports R. Shimon"
+  },
+  {
+   "id": "p_ben_yehuda_abaye",
+   "authority": "r_shimon_b_yehuda",
+   "case": "dyed_fleece",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:17"
+   ],
+   "quote_he": "כולהו סבירא להו: שינוי במקומו עומד",
+   "note": "He heads Abaye's list. Tosafot (93b:17:1) hold that he says so of dye only and agrees about spinning and weaving; the Rashba (93b:5) prefers the reading that he says it of all of them."
+  },
+  {
+   "id": "p_ben_yehuda_rava",
+   "authority": "r_shimon_b_yehuda",
+   "case": "dyed_fleece",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "only of dye, which soap removes"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 94a:12",
+    "Bava Kamma 93b:16"
+   ],
+   "quote_he": "אלא בצבע – הואיל ויכול להעבירו על ידי צפון"
+  },
+  {
+   "id": "p_rambam_dye",
+   "authority": "rambam",
+   "case": "dyed_fleece",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 10:6"
+   ],
+   "quote_he": "גזז הצמר וצבעו קדם שיתן נפטר מראשית הגז",
+   "note": "He does not name the principle; that the exemption rests on it is our reading."
+  },
+  {
+   "id": "p_tur_dye",
+   "authority": "tur",
+   "case": "dyed_fleece",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Yoreh Deah 333:1"
+   ],
+   "quote_he": "עד שצבעו פטור שקנאו בשינוי"
+  },
+  {
+   "id": "p_sa_dye",
+   "authority": "shulchan_arukh",
+   "case": "dyed_fleece",
+   "stance": "yesh",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 333:3:1",
+    "Shulchan Arukh, Yoreh De'ah 333:3"
+   ],
+   "quote_he": "פטור מראשית הגז שקנאו בשינוי"
+  },
+  {
+   "id": "p_meiri_dye",
+   "authority": "meiri",
+   "case": "dyed_fleece",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "ein": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change where the dye cannot be removed, and not where it can"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 93b:8"
+   ],
+   "quote_he": "הא צבע שיכול להעבירו חוזר לברייתו הוא ואינו נקרא שנוי",
+   "note": "He says it of the first shearing and of robbery alike."
+  },
+  {
+   "id": "p_yochanan_dye_tosafot",
+   "authority": "r_yochanan",
+   "case": "dyed_fleece",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "of a dye that does not come out"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 65b:21:1"
+   ],
+   "quote_he": "דלר' יוחנן מיירי בשינוי שאינו חוזר ומוקי לה בקלא אילן",
+   "note": "The Ri: for R. Yochanan the Mishna speaks of a dye that does not come out, so it does not clash with his rule on a change that can be undone."
+  },
+  {
+   "id": "p_shimon_dye_rava",
+   "authority": "r_shimon",
+   "case": "dyed_fleece",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "of a dye that soap can remove"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:16"
+   ],
+   "quote_he": "ושאני צבע – הואיל ויכול להעבירו על ידי צפון",
+   "note": "Rava: the Sages do not dispute R. Shimon b. Yehuda's report. Dye is no change for R. Shimon because soap removes it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_dye_versions",
+   "type": "alternative_reading",
+   "from": "p_shimon_dye_yehuda",
+   "to": "p_shimon_dye_rabbanan",
+   "refs": [
+    "Bava Kamma 93b:14"
+   ],
+   "quote_he": "רבי שמעון בן יהודה אומר משום רבי שמעון: צבעו – מצטרף",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_ben_yehuda_readings",
+   "type": "alternative_reading",
+   "from": "p_ben_yehuda_rava",
+   "to": "p_ben_yehuda_abaye",
+   "refs": [
+    "Bava Kamma 94a:12"
+   ],
+   "quote_he": "דלמא עד כאן לא קאמר רבי שמעון בן יהודה התם, אלא בצבע",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_ben_yehuda_defeat",
+   "type": "defeats_inference",
+   "from": "p_ben_yehuda_rava",
+   "to": "p_ben_yehuda_abaye",
+   "refs": [
+    "Bava Kamma 94a:12"
+   ],
+   "quote_he": "אמר רבא: ממאי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_shimon_dye_rava_reading",
+   "type": "alternative_reading",
+   "from": "p_shimon_dye_rava",
+   "to": "p_shimon_dye_yehuda",
+   "refs": [
+    "Bava Kamma 93b:16"
+   ],
+   "quote_he": "רבא אמר: לעולם לא פליגי רבנן עליה דרבי שמעון בן יהודה",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  }
+ ]
+}

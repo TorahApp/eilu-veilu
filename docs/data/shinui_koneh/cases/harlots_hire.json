@@ -1,0 +1,184 @@
+{
+ "case": {
+  "id": "harlots_hire",
+  "title": "Harlot's hire, ground",
+  "summary": "He gave a harlot wheat as her hire and she made it into flour, or olives into oil, or grapes into wine. The hire itself is forbidden to the altar. Is the changed thing?",
+  "refs": [
+   "Bava Kamma 65b:20",
+   "Bava Kamma 65b:21",
+   "Bava Kamma 93b:18",
+   "Bava Kamma 94a:1",
+   "Bava Kamma 94a:13",
+   "Temurah 30b:11",
+   "Mishneh Torah, Things Forbidden on the Altar 4:15"
+  ],
+  "features": {
+   "field": "altar",
+   "change": "act",
+   "returns": "stays",
+   "name": "changed"
+  },
+  "features_note": "'נתן לה חטין באתננה, ועשאן סולת' (Bava Kamma 93b:18). Tosafot (65b:21:1) set this change apart from the later sugyot, which speak of one that goes back: 'דלקמן מיירי בשינוי החוזר לברייתו'. 'מעיקרא חיטי והשתא קמחא' (Avodah Zarah 47a:3), said there of wheat made into flour."
+ },
+ "positions": [
+  {
+   "id": "p_bsh_hire_sheshet",
+   "authority": "beit_shammai",
+   "case": "harlots_hire",
+   "stance": "ein",
+   "according_to": "rav_sheshet",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 65b:19"
+   ],
+   "quote_he": "בית שמאי היא, דאמרי: שינוי במקומו עומד(ת), ולא קני",
+   "note": "Their verse is 'also both of them', which takes in the changed thing (65b:21)."
+  },
+  {
+   "id": "p_bsh_hire_abaye",
+   "authority": "beit_shammai",
+   "case": "harlots_hire",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:17"
+   ],
+   "quote_he": "ובית שמאי, ורבי אליעזר בן יעקב, ורבי שמעון בן אלעזר, ורבי ישמעאל – כולהו סבירא להו: שינוי במקומו עומד"
+  },
+  {
+   "id": "p_bsh_hire_rava",
+   "authority": "beit_shammai",
+   "case": "harlots_hire",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 94a:13"
+   ],
+   "quote_he": "אלא לגבוה – משום דאימאיס",
+   "note": "Perhaps they said so only for the altar, since the thing is repulsive there. Tosafot (65b:19:1) note that this sets aside Rav Sheshet's answer too."
+  },
+  {
+   "id": "p_bh_hire",
+   "authority": "beit_hillel",
+   "case": "harlots_hire",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 65b:21",
+    "Bava Kamma 94a:1",
+    "Tosafot on Bava Kamma 66b:6:1"
+   ],
+   "quote_he": "ובית הלל – ״הם״ ולא שינוייהם",
+   "note": "They permit it. 'Also' is left as a difficulty for them (66a:1). Tosafot (66b:6:1) sum up: 'הלכה כב\"ה דשינוי קונה'."
+  },
+  {
+   "id": "p_bh_hire_abaye",
+   "authority": "beit_hillel",
+   "case": "harlots_hire",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 94a:11"
+   ],
+   "quote_he": "לא נחלקו בית שמאי ובית הלל בדבר זה",
+   "note": "Rav Papa asks whether all the Tannaim on the list came to teach Beit Shammai's view. Abaye answers that by their account the two schools did not dispute this."
+  },
+  {
+   "id": "p_rambam_hire",
+   "authority": "rambam",
+   "case": "harlots_hire",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Things Forbidden on the Altar 4:15"
+   ],
+   "quote_he": "הרי אלו כשרים שכבר נשתנו"
+  },
+  {
+   "id": "p_meiri_hire",
+   "authority": "meiri",
+   "case": "harlots_hire",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 93b:10"
+   ],
+   "quote_he": "שכל שנשתנה או נתחלף כשר למזבח"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bsh_bh_hire",
+   "type": "opposes",
+   "from": "p_bsh_hire_sheshet",
+   "to": "p_bh_hire",
+   "refs": [
+    "Bava Kamma 93b:18"
+   ],
+   "quote_he": "תני חדא: אסור, ותניא אידך: מותר",
+   "evidence": "stam_attributes",
+   "note": "Rav Yosef assigns the prohibition to Beit Shammai and the permission to Beit Hillel (65b:20; 94a:1)."
+  },
+  {
+   "id": "l_bsh_hire_defeat",
+   "type": "defeats_inference",
+   "from": "p_bsh_hire_rava",
+   "to": "p_bsh_hire_abaye",
+   "refs": [
+    "Bava Kamma 94a:13"
+   ],
+   "quote_he": "ועד כאן לא קאמרי בית שמאי התם, אלא לגבוה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_bh_hire_readings",
+   "type": "alternative_reading",
+   "from": "p_bh_hire_abaye",
+   "to": "p_bh_hire",
+   "refs": [
+    "Bava Kamma 94a:11"
+   ],
+   "quote_he": "הכי קאמרי: לא נחלקו",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_rambam_bh_hire",
+   "type": "rules_like",
+   "from": "p_rambam_hire",
+   "to": "p_bh_hire",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Things Forbidden on the Altar 4:15"
+   ],
+   "quote_he": "הרי אלו כשרים שכבר נשתנו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_bsh_hire_versions",
+   "type": "alternative_reading",
+   "from": "p_bsh_hire_rava",
+   "to": "p_bsh_hire_sheshet",
+   "refs": [
+    "Tosafot on Bava Kamma 65b:19:1"
+   ],
+   "quote_he": "האי שנויא ליתא לרבא",
+   "evidence": "commentator",
+   "status": "contested"
+  }
+ ]
+}

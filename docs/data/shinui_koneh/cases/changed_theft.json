@@ -1,0 +1,397 @@
+{
+ "case": {
+  "id": "changed_theft",
+  "title": "A changed stolen thing",
+  "summary": "The rule stated generally: a thief or robber changed what he took. Does he owe its value, or must he give the thing back as it now is?",
+  "refs": [
+   "Bava Kamma 66a:4",
+   "Bava Kamma 67a:9",
+   "Bava Kamma 67a:12",
+   "Bava Kamma 68a:13",
+   "Bava Kamma 94b:2",
+   "Temurah 6b:9",
+   "Mishneh Torah, Robbery and Lost Property 2:1",
+   "Shulchan Arukh, Choshen Mishpat 360:5",
+   "Temurah 6a:4",
+   "Temurah 6a:5"
+  ],
+  "features": {
+   "field": "theft"
+  },
+  "features_note": "'גזלה' (Bava Kamma 66a:4). What kind of change, and whether it can be undone, is left blank: the speakers differ on it."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_general",
+   "authority": "rabba",
+   "case": "changed_theft",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 66a:4"
+   ],
+   "quote_he": "שינוי קונה – כתיבא ותנינא",
+   "note": "From the verse 'which he robbed': if it is as he robbed it he returns it, and if not he owes only its value. Rashi (66a:4:1) takes him to speak of a change made by hand."
+  },
+  {
+   "id": "p_rava_general",
+   "authority": "rava",
+   "case": "changed_theft",
+   "stance": "yesh",
+   "conditions": {
+    "text": "for a change of act (שינוי מעשה)",
+    "when": {
+     "change": [
+      "act"
+     ]
+    }
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 68a:13",
+    "Bava Kamma 66b:6"
+   ],
+   "quote_he": "ומי איכא למאן דאמר שינוי מעשה לא קני",
+   "note": "He asks it about a stolen animal that was slaughtered, and in the same words about stolen wool made into bedding (66b:6): does anyone say that a change of act does not acquire?"
+  },
+  {
+   "id": "p_rava_temurah",
+   "authority": "rava",
+   "case": "changed_theft",
+   "stance": "ein",
+   "according_to": "rashi",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "ולרבא לא קנה ומשלם הבגדים והכלים",
+   "note": "From a second explanation on the page, headed 'ונ\"ב', of the words 'Abaye and Rava dispute whether a change acquires' (Temurah 6b:9). By the first, Rava accepts it only where a verse says so, and for robbery he has a verse (6a:4)."
+  },
+  {
+   "id": "p_abaye_temurah",
+   "authority": "abaye",
+   "case": "changed_theft",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Temurah 6b:6:1",
+    "Temurah 6b:9"
+   ],
+   "quote_he": "דלאביי קנה ואינו משלם אלא עצים וצמר",
+   "note": "From the second explanation on the page, headed 'ונ\"ב', which applies the dispute to wood made into vessels. By the first, 'a change acquires' is wider than ours: an act done against the Torah's word takes effect. For Abaye 'which he robbed' teaches another law, that a son does not add a fifth for his father's robbery (6a:5)."
+  },
+  {
+   "id": "p_yonatan_yesh",
+   "authority": "r_yonatan_b_elazar",
+   "case": "changed_theft",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 67a:9"
+   ],
+   "quote_he": "מניין לשנוי שהוא קונה",
+   "note": "As Rav Chisda reports him, in the first version. The verse is 'which he robbed'."
+  },
+  {
+   "id": "p_yonatan_ein",
+   "authority": "r_yonatan_b_elazar",
+   "case": "changed_theft",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 67a:12"
+   ],
+   "quote_he": "מניין לשנוי שאינו קונה",
+   "note": "As Rav Chisda reports him, in the second version, from 'he shall return the thing robbed', whatever its state."
+  },
+  {
+   "id": "p_yochanan_general",
+   "authority": "r_yochanan",
+   "case": "changed_theft",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "torah"
+     ]
+    },
+    "text": "by Torah law"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "hava_amina",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 94b:2"
+   ],
+   "quote_he": "דבר תורה – גזילה הנשתנית, חוזרת בעיניה",
+   "note": "As first understood, of every change. R. Yaakov then limits it to a change that can be undone (94b:4). He adds that the Mishna, which has the robber pay, rests on the enactment for penitents."
+  },
+  {
+   "id": "p_tosafot_general",
+   "authority": "tosafot",
+   "case": "changed_theft",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "change": [
+      "act"
+     ]
+    },
+    "text": "a change of act (שינוי מעשה), the words of Rava that they explain"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Kamma 66b:6:1"
+   ],
+   "quote_he": "הלכה כב\"ה דשינוי קונה"
+  },
+  {
+   "id": "p_rambam_general",
+   "authority": "rambam",
+   "case": "changed_theft",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "ein": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that cannot be undone acquires; one that can be undone does not"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:1",
+    "Mishneh Torah, Robbery and Lost Property 2:2",
+    "Mishneh Torah, Robbery and Lost Property 2:10",
+    "Mishneh Torah, Theft 1:18"
+   ],
+   "quote_he": "קנאה בשנוי ומשלם דמיה כשעת הגזלה",
+   "note": "Even before the owners despair, and by Torah law ('ודין זה דין תורה הוא', 2:2). 'שנוי החוזר לבריתו אינו שנוי' (2:10). A thief who slaughtered the animal 'קנה בשנוי מעשה' (Theft 1:18)."
+  },
+  {
+   "id": "p_meiri_general",
+   "authority": "meiri",
+   "case": "changed_theft",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "ein": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that cannot be undone acquires; one that can be undone does not"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 66a:1",
+    "Meiri on Bava Kamma 93b:5"
+   ],
+   "quote_he": "אפילו לא נתיאשו הבעלים קנאה בשנוי מעשה",
+   "note": "'שנוי החוזר לברייתו כשהיה אינו שנוי' (93b:5)."
+  },
+  {
+   "id": "p_tur_general",
+   "authority": "tur",
+   "case": "changed_theft",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "ein": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that cannot be undone acquires; one that can be undone does not"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 360:3",
+    "Tur, Choshen Mishpat 360:4"
+   ],
+   "quote_he": "והוא שלא יהא שינוי החוזר לברייתו"
+  },
+  {
+   "id": "p_sa_general",
+   "authority": "shulchan_arukh",
+   "case": "changed_theft",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "ein": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "a change that cannot be undone acquires; one that can be undone does not"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:5",
+    "Shulchan Arukh, Choshen Mishpat 362:1"
+   ],
+   "quote_he": "אין צריך להחזיר אלא דמיה כמו שהיתה שוה בשעת הגזילה והוא שלא יהא שינוי החוזר לברייתו",
+   "note": "'קנאה בשינוי', even before despair (362:1)."
+  },
+  {
+   "id": "p_rava_temurah_robbery",
+   "authority": "rava",
+   "case": "changed_theft",
+   "stance": "yesh",
+   "conditions": "for robbery, from the verse",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Temurah 6a:4",
+    "Temurah 6a:3"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״אשר גזל״",
+   "note": "The Gemara brings our Mishna against his view that a forbidden act has no effect, and gives his answer: robbery is different, since the verse says 'which he robbed', as he robbed it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yonatan_versions",
+   "type": "alternative_reading",
+   "from": "p_yonatan_ein",
+   "to": "p_yonatan_yesh",
+   "refs": [
+    "Bava Kamma 67a:12"
+   ],
+   "quote_he": "ואיכא דאמרי, אמר רב חסדא אמר רבי יונתן",
+   "evidence": "stam_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_abaye_rava_temurah",
+   "type": "opposes",
+   "from": "p_abaye_temurah",
+   "to": "p_rava_temurah",
+   "refs": [
+    "Temurah 6b:9"
+   ],
+   "quote_he": "אלא, כי קא מיפלגי אביי ורבא בשינוי קונה",
+   "evidence": "stam_attributes",
+   "note": "Which side is whose follows Rashi.",
+   "status": "contested"
+  },
+  {
+   "id": "l_yochanan_rabba",
+   "type": "opposes",
+   "from": "p_yochanan_general",
+   "to": "p_rabba_general",
+   "refs": [
+    "Tosafot on Bava Kamma 65b:21:1"
+   ],
+   "quote_he": "דשינוי קונה מקרא אחרינא",
+   "evidence": "commentator",
+   "note": "Tosafot set the two uses of the verse side by side. The Ri answers that Rav Chisda and R. Yochanan speak of a change that can be undone, while for Rabba even such a change acquires.",
+   "status": "hava_amina"
+  },
+  {
+   "id": "l_rabba_from_wood",
+   "type": "follows_from",
+   "from": "p_rabba_general",
+   "to": "p_mishna_wood_rabba",
+   "refs": [
+    "Bava Kamma 66a:6"
+   ],
+   "quote_he": "אלמא שינוי קונה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yochanan_general_dye",
+   "type": "contradicts",
+   "from": "p_yochanan_general",
+   "to": "p_yochanan_dye",
+   "raised_by": "stam",
+   "refs": [
+    "Bava Kamma 94b:3"
+   ],
+   "quote_he": "ומי אמר רבי יוחנן הכי",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Kamma 94b:4"
+    ],
+    "quote_he": "כגון שגזל עצים משופין ועשאן כלים",
+    "evidence": "amora_attributes",
+    "according_to": "r_yaakov_bk_94b",
+    "note": "He spoke only of a change that can be undone, such as planed wood made into vessels."
+   }
+  },
+  {
+   "id": "l_rabba_from_dye",
+   "type": "follows_from",
+   "from": "p_rabba_general",
+   "to": "p_mishna_dye_rabba",
+   "refs": [
+    "Bava Kamma 66a:6"
+   ],
+   "quote_he": "אלמא שינוי קונה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rava_temurah_readings",
+   "type": "alternative_reading",
+   "from": "p_rava_temurah",
+   "to": "p_rava_temurah_robbery",
+   "refs": [
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "לא תימא שאני התם דכתיב אשר גזל",
+   "evidence": "commentator",
+   "note": "The second explanation on the page drops the answer that the Gemara gave Rava at 6a:4, and has him say that he follows the view that a change does not acquire.",
+   "status": "contested"
+  }
+ ]
+}

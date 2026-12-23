@@ -1,0 +1,189 @@
+{
+ "case": {
+  "id": "aged_animal",
+  "title": "A robbed animal that aged",
+  "summary": "The Mishna: one who robbed an animal and it grew old pays as at the time of the robbery. R. Meir differs about slaves only.",
+  "refs": [
+   "Bava Kamma 96b:10",
+   "Bava Kamma 95a:6",
+   "Bava Kamma 95a:8",
+   "Bava Kamma 95a:11",
+   "Mishneh Torah, Robbery and Lost Property 3:4",
+   "Shulchan Arukh, Choshen Mishpat 363:1"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "itself",
+   "returns": "stays",
+   "name": "same"
+  },
+  "features_note": "'הזקינה' (Bava Kamma 96b:10); 'כגון הזקינה, דלא הדר' (96b:13). 'אע\"ג דלא נשתנה שמם' (Tosafot on Sukkah 30b:4:1)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_aged",
+   "authority": "mishna_bk_96b",
+   "case": "aged_animal",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 95a:8",
+    "Bava Kamma 95a:6",
+    "Bava Kamma 96b:10"
+   ],
+   "quote_he": "אלא לדידכו, דאמריתו שינוי קונה",
+   "note": "So the Gemara has R. Meir address the Sages, who are the Mishna's first view. The Mishna itself says only that he pays as at the time of the robbery."
+  },
+  {
+   "id": "p_meir_aged",
+   "authority": "r_meir",
+   "case": "aged_animal",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 95a:7",
+    "Bava Kamma 95a:6"
+   ],
+   "quote_he": "קסבר רבי מאיר שינוי קונה – והכא קנסא הוא דקא קניס",
+   "note": "He differs about slaves and not about the animal, so he seems to agree that a change acquires."
+  },
+  {
+   "id": "p_meir_aged_deflect",
+   "authority": "r_meir",
+   "case": "aged_animal",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 95a:8"
+   ],
+   "quote_he": "לדידי – שינוי אין קונה, ואפילו בהמה נמי",
+   "note": "The Gemara pushes the proof off: he may be arguing within the Sages' view, that at least a slave is like land and cannot be stolen."
+  },
+  {
+   "id": "p_meir_aged_rav",
+   "authority": "r_meir",
+   "case": "aged_animal",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 95a:11"
+   ],
+   "quote_he": "ודאי לרבי מאיר שינוי קונה",
+   "note": "A second version: Rav taught the names the other way round, with R. Meir as the one who has him pay for slaves too, so there was never a doubt."
+  },
+  {
+   "id": "p_rambam_aged",
+   "authority": "rambam",
+   "case": "aged_animal",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "ageing, like a wasting that cannot be healed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 3:4"
+   ],
+   "quote_he": "גזל בהמה והזקינה"
+  },
+  {
+   "id": "p_meiri_aged",
+   "authority": "meiri",
+   "case": "aged_animal",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "ageing, like a wasting that cannot be healed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 96b:8"
+   ],
+   "quote_he": "גזל בהמה והזקינה או כחשה בדרך שאינה חוזרת כבר בארנו שנעשה זה שנוי בידו וקנאו"
+  },
+  {
+   "id": "p_sa_aged",
+   "authority": "shulchan_arukh",
+   "case": "aged_animal",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "ageing, like a wasting that cannot be healed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 363:1"
+   ],
+   "quote_he": "גזל בהמ' והזקינ'",
+   "note": "Slaves who aged he may give back as they are, in the same se'if."
+  },
+  {
+   "id": "p_tosafot_aged",
+   "authority": "tosafot",
+   "case": "aged_animal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sukkah 30b:4:1"
+   ],
+   "quote_he": "מבהמה והזקינה דחשיב שינוי אע\"ג דלא נשתנה שמם"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_aged_defeat",
+   "type": "defeats_inference",
+   "from": "p_meir_aged_deflect",
+   "to": "p_meir_aged",
+   "refs": [
+    "Bava Kamma 95a:8"
+   ],
+   "quote_he": "רבי מאיר לדבריהם דרבנן קאמר להו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_aged_versions",
+   "type": "alternative_reading",
+   "from": "p_meir_aged_rav",
+   "to": "p_meir_aged",
+   "refs": [
+    "Bava Kamma 95a:11"
+   ],
+   "quote_he": "מדאפיך רב ותני",
+   "evidence": "stam_attributes",
+   "status": "contested"
+  }
+ ]
+}

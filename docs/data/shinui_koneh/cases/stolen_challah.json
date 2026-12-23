@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "stolen_challah",
+  "title": "Blessing on stolen challah",
+  "summary": "He robbed a measure of wheat, ground it, kneaded it, baked it and set aside challah. How can he bless?",
+  "refs": [
+   "Bava Kamma 94a:5",
+   "Bava Kamma 94a:14"
+  ],
+  "features": {
+   "field": "mitzvah",
+   "change": "act"
+  },
+  "features_note": "'טחנה, לשה ואפאה, והפריש ממנה חלה, כיצד מברך' (Bava Kamma 94a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_reby_abaye",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "stolen_challah",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:17",
+    "Bava Kamma 94a:5"
+   ],
+   "quote_he": "ורבי אליעזר בן יעקב, ורבי שמעון בן אלעזר, ורבי ישמעאל – כולהו סבירא להו: שינוי במקומו עומד",
+   "note": "'אין זה מברך אלא מנאץ': this is no blessing but blasphemy (94a:5)."
+  },
+  {
+   "id": "p_reby_rava",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "stolen_challah",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 94a:14"
+   ],
+   "quote_he": "אלא לענין ברכה – משום דהוה ליה מצוה הבאה בעבירה",
+   "note": "Perhaps he said so only of the blessing, since it is a commandment that comes through a transgression."
+  },
+  {
+   "id": "p_reby_rosh",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "stolen_challah",
+   "stance": "not_this_principle",
+   "according_to": "rosh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "אע\"ג דשינוי קונה. ברכה שאני"
+  },
+  {
+   "id": "p_meiri_challah",
+   "authority": "meiri",
+   "case": "stolen_challah",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 94a:1"
+   ],
+   "quote_he": "מאחר שהשינוי קונה הרי שגזל סאה של חטה וטחנה ולשה ואפאה רשאי לאכלה ולברך עליה",
+   "note": "He owes its value. He may bless on eating it, but does not bless on the challah, a commandment done in transgression."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_reby_defeat",
+   "type": "defeats_inference",
+   "from": "p_reby_rava",
+   "to": "p_reby_abaye",
+   "refs": [
+    "Bava Kamma 94a:14"
+   ],
+   "quote_he": "ועד כאן לא קאמר רבי אליעזר בן יעקב התם, אלא לענין ברכה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_reby_rosh_rava",
+   "type": "follows_from",
+   "from": "p_reby_rosh",
+   "to": "p_reby_rava",
+   "basis": "agreement",
+   "refs": [
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "ברכה שאני",
+   "evidence": "llm_inferred",
+   "note": "The Rosh does not name Rava; the match is ours."
+  }
+ ]
+}

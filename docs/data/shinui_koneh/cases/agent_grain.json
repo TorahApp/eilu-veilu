@@ -1,0 +1,131 @@
+{
+ "case": {
+  "id": "agent_grain",
+  "title": "Barley bought for wheat",
+  "summary": "He gave an agent money to buy wheat, and he bought barley. One baraita gives the agent any gain; the other has them share it.",
+  "refs": [
+   "Bava Kamma 102b:1",
+   "Bava Kamma 102b:3",
+   "Bava Kamma 102b:4",
+   "Bava Kamma 102b:5",
+   "Mishneh Torah, Agents and Partners 1:5",
+   "Shulchan Arukh, Choshen Mishpat 183:5"
+  ],
+  "features": {
+   "field": "worker"
+  },
+  "features_note": "'ליקח לו חטין – ולקח מהם שעורין' (Bava Kamma 102b:1). The agent departed from his orders. The thing itself was not worked on, so the kind of change is blank."
+ },
+ "positions": [
+  {
+   "id": "p_meir_agent",
+   "authority": "r_meir",
+   "case": "agent_grain",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 102b:3"
+   ],
+   "quote_he": "הא רבי מאיר, דאמר שינוי קונה"
+  },
+  {
+   "id": "p_yehuda_agent",
+   "authority": "r_yehuda",
+   "case": "agent_grain",
+   "stance": "ein",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 102b:3"
+   ],
+   "quote_he": "והא רבי יהודה, דאמר שינוי אינו קונה",
+   "note": "A loss is still the agent's, since he was not sent to do harm (Rashi 102b:3:1)."
+  },
+  {
+   "id": "p_meir_agent_elazar",
+   "authority": "r_meir",
+   "case": "agent_grain",
+   "stance": "split",
+   "conditions": "acquires where he wanted the grain to eat, not where he wanted it for trade",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_elazar",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 102b:5",
+    "Bava Kamma 102b:4"
+   ],
+   "quote_he": "הא והא רבי מאיר, ולא קשיא – כאן לאכילה, כאן לסחורה",
+   "note": "For trade any profitable purchase suits him, so it is no change (Rashi 102b:4:2)."
+  },
+  {
+   "id": "p_rif_agent",
+   "authority": "rif",
+   "case": "agent_grain",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Bava Kamma 36a:7"
+   ],
+   "quote_he": "וכיון דקי\"ל ברבי יהודה",
+   "note": "The words are 'since we rule like R. Yehuda', and he goes on to share the gain with the owner. The text reads 'ברבי' for 'כרבי'."
+  },
+  {
+   "id": "p_rosh_agent",
+   "authority": "rosh",
+   "case": "agent_grain",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 9:18:1"
+   ],
+   "quote_he": "ולרבי יהודה לא קני להו בשינוי",
+   "note": "He explains the baraita so and rules like R. Yehuda ('וכיון דקי\"ל כר' יהודה'). 'He does not mean to acquire' (אין מתכוין לקנות) is his answer to another question there, how the seller transfers the grain to the owner of the money. The Rambam (Agents and Partners 1:5) and the Shulchan Arukh (Choshen Mishpat 183:5) also give the gain to the owner of the money and the loss to the agent, for food or for trade, without naming this principle."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_yehuda_agent",
+   "type": "opposes",
+   "from": "p_meir_agent",
+   "to": "p_yehuda_agent",
+   "refs": [
+    "Bava Kamma 102b:3"
+   ],
+   "quote_he": "הא רבי מאיר, דאמר שינוי קונה; והא רבי יהודה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_meir_agent_readings",
+   "type": "alternative_reading",
+   "from": "p_meir_agent_elazar",
+   "to": "p_meir_agent",
+   "refs": [
+    "Bava Kamma 102b:5"
+   ],
+   "quote_he": "אלא אמר רבי אלעזר: הא והא רבי מאיר",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_dyer_agent",
+   "type": "follows_from",
+   "from": "p_meir_agent",
+   "to": "p_meir_dyer",
+   "basis": "agreement",
+   "refs": [
+    "Rashi on Bava Kamma 102b:4:1"
+   ],
+   "quote_he": "צמר ללבוש וספסל להשתמש",
+   "evidence": "commentator",
+   "note": "R. Elazar's question compares the agent with R. Meir's own rulings, on the wool and the bench."
+  }
+ ]
+}

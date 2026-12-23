@@ -1,0 +1,64 @@
+{
+ "case": {
+  "id": "pipe",
+  "title": "Pipe for a mikveh",
+  "summary": "Wood was hewn into a pipe. Hewn and then fixed in place, it disqualifies the mikveh with drawn water; fixed and then hewn, it does not. The Gemara asks from it on a change of name.",
+  "refs": [
+   "Bava Kamma 67a:3",
+   "Bava Kamma 67a:4",
+   "Bava Kamma 67a:5",
+   "Bava Kamma 67a:6"
+  ],
+  "features": {
+   "name": "changed",
+   "returns": "stays"
+  },
+  "features_note": "'דמעיקרא ״קציצתא״ והשתא ״צינורא״', brought as 'שינוי השם שאינו חוזר לברייתו' (Bava Kamma 67a:3). Nobody acquires anything here, so the field is blank."
+ },
+ "positions": [
+  {
+   "id": "p_pipe_name",
+   "authority": "baraita_pipe_bk_67a",
+   "case": "pipe",
+   "stance": "ein",
+   "conditions": "by a change of name",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 67a:5",
+    "Bava Kamma 67a:3"
+   ],
+   "quote_he": "ואי אמרת שינוי השם מילתא היא, אפילו קבעו ולבסוף חקקו נמי ליפסל",
+   "note": "If a new name counted, the pipe should disqualify even when it was fixed first."
+  },
+  {
+   "id": "p_pipe_answer",
+   "authority": "baraita_pipe_bk_67a",
+   "case": "pipe",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 67a:6"
+   ],
+   "quote_he": "שאני שאיבה, דמדרבנן היא",
+   "note": "Drawn water disqualifies only by rabbinic law. The two halves differ by whether the pipe was a vessel before it was fixed."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_pipe_defeat",
+   "type": "defeats_inference",
+   "from": "p_pipe_answer",
+   "to": "p_pipe_name",
+   "refs": [
+    "Bava Kamma 67a:6"
+   ],
+   "quote_he": "שאני שאיבה, דמדרבנן היא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

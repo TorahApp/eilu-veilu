@@ -25,14 +25,17 @@ class RefPattern(unittest.TestCase):
                     "Magen Avraham 397:12", "Mishnah Berurah 397:30", "Ran on Gittin 12b:16", "Ran on Nedarim 46b:3:2",
                     "Tosafot Rid on Pesachim 53a:1", "Rashbam on Bava Batra 31a:3:2",
                     "Rabbeinu Yonah on Berakhot 6a:4", "Rif Rosh Hashanah 7b:2",
-                    "Rosh on Rosh Hashanah 3:11:2", "Tur, Orach Chayim 589:1"]:
+                    "Rosh on Rosh Hashanah 3:11:2", "Tur, Orach Chayim 589:1", "Tur, Yoreh Deah 333:1",
+                    "Rashba on Bava Kamma 66b:5", "Meiri on Bava Kamma 93b:5",
+                    "Hasagot HaRaavad on Mishneh Torah, Robbery and Lost Property 2:7:1"]:
             self.assertRegex(ref, REF)
 
     def test_rejects_malformed(self):
         for ref in ["Mishneh Torah, Sales 22", "Mishneh Torah Sales 22:1", "Shulchan Arukh, Orach Chaim 397:10",
                     "Shulchan Arukh, Choshen Mishpat 209:4:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1",
                     "Rashi on Mishneh Torah, Sales 22:1:1", "Tosafot on Eruvin 37b:14",
-                    "Tosafot Rid on Pesachim 53a", "Rabbeinu Yonah on Berakhot 6a", "Rif Rosh Hashanah 7b", "Rosh on Rosh Hashanah 3:11", "Tur, Orach Chayim 589"]:
+                    "Tosafot Rid on Pesachim 53a", "Rabbeinu Yonah on Berakhot 6a", "Rif Rosh Hashanah 7b", "Rosh on Rosh Hashanah 3:11", "Tur, Orach Chayim 589",
+                    "Rashba on Bava Kamma 66b", "Meiri on Bava Kamma 93b:5:1", "Hasagot HaRaavad on Mishneh Torah, Theft 1:11"]:
             self.assertNotRegex(ref, REF)
 
 

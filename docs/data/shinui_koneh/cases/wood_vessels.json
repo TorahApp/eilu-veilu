@@ -1,0 +1,221 @@
+{
+ "case": {
+  "id": "wood_vessels",
+  "title": "Wood into vessels",
+  "summary": "The Mishna: one who robbed wood and made vessels of it, or wool and made garments, pays as at the time of the robbery.",
+  "refs": [
+   "Bava Kamma 93b:1",
+   "Bava Kamma 66a:5",
+   "Bava Kamma 93b:6",
+   "Bava Kamma 93b:9",
+   "Bava Kamma 94b:2",
+   "Mishneh Torah, Robbery and Lost Property 2:12",
+   "Shulchan Arukh, Choshen Mishpat 360:6"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "act",
+   "name": "changed"
+  },
+  "features_note": "'הגוזל עצים ועשאן כלים' (Bava Kamma 93b:1); 'מעיקרא עצים, השתא כלים' (66b:15). Whether it can be undone is what Abaye and Rav Ashi dispute, so it is blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_wood_rabba",
+   "authority": "mishna_bk_93b",
+   "case": "wood_vessels",
+   "stance": "yesh",
+   "according_to": "rabba",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 66a:5"
+   ],
+   "quote_he": "תנינא – הגוזל עצים ועשאן כלים, צמר ועשאן בגדים",
+   "note": "Rabba brings it as a proof that a change acquires."
+  },
+  {
+   "id": "p_mishna_wood_abaye",
+   "authority": "mishna_bk_93b",
+   "case": "wood_vessels",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:6",
+    "Bava Kamma 93b:7"
+   ],
+   "quote_he": "תנא דידן קתני שינוי דרבנן – דהדר, וכל שכן שינוי דאורייתא",
+   "note": "He sets the Mishna in planed boards and spun wool: even a change that can be undone acquires, by rabbinic law, and all the more one that cannot."
+  },
+  {
+   "id": "p_mishna_wood_ashi",
+   "authority": "mishna_bk_93b",
+   "case": "wood_vessels",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "the Mishna speaks of a change that cannot be undone"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:9"
+   ],
+   "quote_he": "תנא דידן נמי שינוי דאורייתא קתני",
+   "note": "He sets it in pestles, made by planing alone, and in felt, a change that does not go back."
+  },
+  {
+   "id": "p_mishna_wood_yochanan",
+   "authority": "mishna_bk_93b",
+   "case": "wood_vessels",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "law": [
+      "enactment"
+     ]
+    },
+    "text": "by the enactment, not by Torah law"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 94b:2",
+    "Bava Kamma 94b:4"
+   ],
+   "quote_he": "ואם תאמר: משנתנו! משום תקנת השבים",
+   "note": "For him the robber pays the value only by the enactment for penitents. By R. Yaakov's report he too sets the Mishna in planed wood, a change that can be undone."
+  },
+  {
+   "id": "p_rif_wood",
+   "authority": "rif",
+   "case": "wood_vessels",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "of a change that cannot be undone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Bava Kamma 34a:1"
+   ],
+   "quote_he": "מתני' דקתני הגוזל עצים ועשאן כלים משלם כשעת הגזילה עצים ושיפן נינהו",
+   "note": "He rules like Rav Ashi, 'דהוא בתרא', the later authority."
+  },
+  {
+   "id": "p_rambam_wood",
+   "authority": "rambam",
+   "case": "wood_vessels",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "as against a change that can be undone, which he says does not acquire"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:12",
+    "Mishneh Torah, Robbery and Lost Property 2:10"
+   ],
+   "quote_he": "חקק בהן ועשאן כלים",
+   "note": "The text before it reads 'ושרפן וקצצן' (burned and cut); the Shulchan Arukh has 'ושיפן' (planed)."
+  },
+  {
+   "id": "p_meiri_wood",
+   "authority": "meiri",
+   "case": "wood_vessels",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "since these do not go back to what they were"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 93b:2",
+    "Meiri on Bava Kamma 93b:4"
+   ],
+   "quote_he": "מפני שקנאו בשנוי מעשה",
+   "note": "'שהרי אין אלו חוזרין לברייתן' (93b:4)."
+  },
+  {
+   "id": "p_sa_wood",
+   "authority": "shulchan_arukh",
+   "case": "wood_vessels",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "returns": [
+      "stays"
+     ]
+    },
+    "text": "as against a change that can be undone, which he says does not acquire"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:6",
+    "Shulchan Arukh, Choshen Mishpat 360:5"
+   ],
+   "quote_he": "חקק בהם ועשה כלים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wood_ashi_abaye",
+   "type": "alternative_reading",
+   "from": "p_mishna_wood_ashi",
+   "to": "p_mishna_wood_abaye",
+   "refs": [
+    "Bava Kamma 93b:9"
+   ],
+   "quote_he": "רב אשי אמר, תנא דידן נמי",
+   "evidence": "amora_attributes",
+   "status": "contested"
+  },
+  {
+   "id": "l_wood_yochanan_abaye",
+   "type": "alternative_reading",
+   "from": "p_mishna_wood_yochanan",
+   "to": "p_mishna_wood_abaye",
+   "refs": [
+    "Bava Kamma 94b:4"
+   ],
+   "quote_he": "לדידי מפרשא לי מיניה דרבי יוחנן",
+   "evidence": "amora_attributes",
+   "note": "Both set the Mishna in planed boards. For Abaye it teaches a rabbinic acquisition; for R. Yochanan, the enactment for penitents.",
+   "status": "contested"
+  }
+ ]
+}

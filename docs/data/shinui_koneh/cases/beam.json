@@ -1,0 +1,141 @@
+{
+ "case": {
+  "id": "beam",
+  "title": "A beam built in",
+  "summary": "A stolen beam was built into a house. It was called a beam and is now called a roof. The Mishna gives the owner its value because of the enactment for penitents, so by law he would take the beam itself.",
+  "refs": [
+   "Bava Kamma 66b:16",
+   "Bava Kamma 66b:17",
+   "Bava Kamma 67a:1",
+   "Bava Kamma 67a:2",
+   "Bava Kamma 95a:2",
+   "Gittin 55a:4",
+   "Mishneh Torah, Robbery and Lost Property 1:5",
+   "Shulchan Arukh, Choshen Mishpat 360:1"
+  ],
+  "features": {
+   "field": "theft",
+   "returns": "returns"
+  },
+  "features_note": "'שינוי החוזר לברייתו' (R. Zeira, Bava Kamma 67a:2); Rashi: if the house is taken down it is a beam again (67a:2:1). Whether its name has changed is what Rav Yosef denies (67a:1), so it is blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_beam",
+   "authority": "mishna_gittin_55a",
+   "case": "beam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "torah"
+     ]
+    },
+    "text": "by law, without the enactment"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 66b:17",
+    "Bava Kamma 67a:1",
+    "Gittin 55a:4"
+   ],
+   "quote_he": "הא לאו הכי – הדר בעיניה",
+   "note": "Inferred from the Mishna's reason, the enactment for penitents."
+  },
+  {
+   "id": "p_yosef_beam",
+   "authority": "rav_yosef",
+   "case": "beam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "name": [
+      "same"
+     ]
+    },
+    "text": "since the beam keeps its name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 67a:1"
+   ],
+   "quote_he": "מריש – שמו עליו",
+   "note": "It is still called a beam: Scripture calls the beams of the Temple by the same word."
+  },
+  {
+   "id": "p_zeira_beam",
+   "authority": "r_zeira",
+   "case": "beam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "returns": [
+      "returns"
+     ]
+    },
+    "text": "where the change of name can go back"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 67a:2"
+   ],
+   "quote_he": "שינוי החוזר לברייתו – בשינוי השם – לא הוי שינוי"
+  },
+  {
+   "id": "p_rambam_beam",
+   "authority": "rambam",
+   "case": "beam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "torah"
+     ]
+    },
+    "text": "by Torah law, before the enactment"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 1:5"
+   ],
+   "quote_he": "הואיל ולא נשתנית דין תורה הוא שיהרס את כל הבנין",
+   "note": "By the enactment he gives its value. His reason is that the beam has not changed: 'הואיל ולא נשתנית'."
+  },
+  {
+   "id": "p_sa_beam",
+   "authority": "shulchan_arukh",
+   "case": "beam",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "torah"
+     ]
+    },
+    "text": "by Torah law, before the enactment"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:1"
+   ],
+   "quote_he": "הואיל ולא נשתנית דין תורה הוא שיהרוס כל הבנין",
+   "note": "By the enactment he gives its value. A stolen beam used in a sukkah is likewise paid for during the festival, and returned after it. His reason is that the beam has not changed: 'הואיל ולא נשתנית'."
+  }
+ ],
+ "links": []
+}

@@ -1,0 +1,266 @@
+{
+ "case": {
+  "id": "name_only",
+  "title": "A change of name alone",
+  "summary": "A tanner's hide was set aside as a table cover, with no work done on it. It was called a hide and is now called a cover. Is a change of name like a change of act?",
+  "refs": [
+   "Bava Kamma 66b:11",
+   "Bava Kamma 66b:12",
+   "Bava Kamma 66b:14",
+   "Bava Kamma 66b:15"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "name",
+   "name": "changed"
+  },
+  "features_note": "'מעיקרא קרו ליה ״משכא״, והשתא ״אברזין״' (Bava Kamma 66b:15). Whether it can go back is blank: Rashi (67a:2:1) says that a cover is no longer called a hide, and Tosafot on Sukkah (30b:5:1) say that it can."
+ },
+ "positions": [
+  {
+   "id": "p_yosef_hides",
+   "authority": "rav_yosef",
+   "case": "name_only",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 66b:14"
+   ],
+   "quote_he": "שינוי השם – כשינוי מעשה דמי",
+   "note": "His answer after twenty-two years, as Rava reports. The question was why a thief's thought makes the hide fit to become impure, if despair alone does not acquire; for that see the map of despair."
+  },
+  {
+   "id": "p_yosef_hides_cut",
+   "authority": "rav_yosef",
+   "case": "name_only",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 66b:11"
+   ],
+   "quote_he": "הכא במאי עסקינן – כגון שקיצען",
+   "note": "His first answer: the hides had been trimmed, so there was a change of act. Rabba bar Rav Chanan objects that this cover needs no trimming (66b:12). Rashi (66b:11:1): 'דאיכא תרתי שינוי מעשה ויאוש', so there are two things together, a change of act and despair."
+  },
+  {
+   "id": "p_tosafot_name",
+   "authority": "tosafot",
+   "case": "name_only",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "change": [
+      "name"
+     ]
+    },
+    "text": "a change of name alone, without despair"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Kamma 66b:14:1"
+   ],
+   "quote_he": "שינוי השם גרידא לא קני בלא יאוש או שינוי מעשה",
+   "note": "With the owner's despair it does acquire. They say it to explain Rav Yosef's words, 'a change of name is like a change of act': not quite like one."
+  },
+  {
+   "id": "p_yosef_name_alone",
+   "authority": "rav_yosef",
+   "case": "name_only",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "change": [
+      "name"
+     ]
+    },
+    "text": "a change of name alone"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 67a:1:1"
+   ],
+   "quote_he": "דבכל מקום הוי שינוי השם גרידא קני לרב יוסף בלא יאוש",
+   "note": "Tosafot's second answer: the hides need despair only so that the thief's thought can give them their new name."
+  },
+  {
+   "id": "p_tosafot_name_sukkah",
+   "authority": "tosafot",
+   "case": "name_only",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "returns": [
+      "stays"
+     ],
+     "change": [
+      "name"
+     ]
+    },
+    "ein": {
+     "returns": [
+      "returns"
+     ],
+     "change": [
+      "name"
+     ]
+    },
+    "text": "without despair, a name that cannot go back acquires and one that can does not"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sukkah 30b:5:1"
+   ],
+   "quote_he": "וכן שינוי השם שאינו חוזר קני מדאורייתא אע\"ג דלא נתייאש",
+   "note": "'ושינוי השם דהדר למלתיה בלא יאוש לא קני כלל'. They count the hides as a name that can go back, joined with despair."
+  },
+  {
+   "id": "p_rashba_name",
+   "authority": "rashba",
+   "case": "name_only",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "change": [
+      "name"
+     ]
+    },
+    "text": "a change of name alone"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Kamma 66b:5"
+   ],
+   "quote_he": "דשינוי השם קונה בלא יאוש כשינוי מעשה"
+  },
+  {
+   "id": "p_meiri_name",
+   "authority": "meiri",
+   "case": "name_only",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "change": [
+      "name"
+     ]
+    },
+    "text": "a change of name alone, not a great one, without despair"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 66b:7"
+   ],
+   "quote_he": "אבל שנוי השם דוקא ביאוש",
+   "note": "He reports that some learn from here that it acquires without despair, and answers that the lamb is a great change, unlike this. 'שנוי גדול הוא והרי הוא כשנוי מעשה'."
+  },
+  {
+   "id": "p_rosh_name",
+   "authority": "rosh",
+   "case": "name_only",
+   "stance": "split",
+   "conditions": "a proper change of name (a lamb into a ram) acquires alone; a weak one only with despair",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 7:2:1"
+   ],
+   "quote_he": "יאוש ושינוי השם גרוע קונה מדאורייתא"
+  },
+  {
+   "id": "p_yosef_name_great",
+   "authority": "rav_yosef",
+   "case": "name_only",
+   "stance": "split",
+   "conditions": "a great change of name acquires alone, a small one only with despair",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 67a:1:1"
+   ],
+   "quote_he": "שינוי השם גדול כי האי דמריש יש לו לקנותו בפני עצמו",
+   "note": "Tosafot's first answer, for why the Gemara asks from the beam on Rav Yosef: the hides are a small change of name ('שינוי השם קטן'), which acquires with despair."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yosef_cut_defeated",
+   "type": "alternative_reading",
+   "from": "p_yosef_hides",
+   "to": "p_yosef_hides_cut",
+   "refs": [
+    "Bava Kamma 66b:14"
+   ],
+   "quote_he": "ולא איפרקה עד דיתיב רב יוסף ברישא, ופרקה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_tosafot_name_versions2",
+   "type": "alternative_reading",
+   "from": "p_tosafot_name_sukkah",
+   "to": "p_tosafot_name",
+   "refs": [
+    "Tosafot on Sukkah 30b:5:1"
+   ],
+   "quote_he": "אבל היכא דלא הדר קני לחודיה",
+   "evidence": "explicit",
+   "status": "contested"
+  },
+  {
+   "id": "l_yosef_hides_beam",
+   "type": "contradicts",
+   "from": "p_yosef_hides",
+   "to": "p_yosef_beam",
+   "raised_by": "stam",
+   "refs": [
+    "Bava Kamma 66b:16"
+   ],
+   "quote_he": "והרי מריש – דאיכא שינוי השם",
+   "evidence": "stam_attributes",
+   "note": "The beam too has a new name, and yet only the enactment leaves it with the robber.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Kamma 67a:1",
+     "Bava Kamma 67a:2"
+    ],
+    "quote_he": "אמר רב יוסף: מריש – שמו עליו",
+    "evidence": "amora_attributes",
+    "according_to": "rav_yosef",
+    "note": "Rav Yosef: the beam keeps its name. R. Zeira: a change of name that can go back is no change."
+   }
+  },
+  {
+   "id": "l_yosef_name_versions",
+   "type": "alternative_reading",
+   "from": "p_yosef_name_alone",
+   "to": "p_yosef_name_great",
+   "refs": [
+    "Tosafot on Bava Kamma 67a:1:1"
+   ],
+   "quote_he": "ועוד יש לומר דבכל מקום הוי שינוי השם גרידא קני לרב יוסף",
+   "evidence": "commentator",
+   "status": "contested"
+  }
+ ]
+}

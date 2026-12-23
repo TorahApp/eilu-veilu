@@ -82,7 +82,7 @@ the premise; neither does an agreement-basis `follows_from` or a chain through a
 dropped row or dropped link.
 
 Refs use Sefaria segment form: `Beitzah 37b:11` for the Bavli, and
-`Tosafot on Eruvin 37b:14:1` (amud, comment, paragraph) for Tosafot. Where Sefaria prints the Ran on the Rif's pages (Gittin), his ref is the Rif page and comment, `Ran on Gittin 12b:16`; so too `Rabbeinu Yonah on Berakhot 6a:4`. The Rif is `Rif Rosh Hashanah 7b:2` (his page, paragraph), the Rosh `Rosh on Rosh Hashanah 3:11:2` (chapter, siman, paragraph), and the Tur `Tur, Orach Chayim 589:1`. Quotes are
+`Tosafot on Eruvin 37b:14:1` (amud, comment, paragraph) for Tosafot. Where Sefaria prints the Ran on the Rif's pages (Gittin), his ref is the Rif page and comment, `Ran on Gittin 12b:16`; so too `Rabbeinu Yonah on Berakhot 6a:4`. The Rif is `Rif Rosh Hashanah 7b:2` (his page, paragraph), the Rosh `Rosh on Rosh Hashanah 3:11:2` (chapter, siman, paragraph), and the Tur `Tur, Orach Chayim 589:1` (the API spells one of his sections without its apostrophe: `Tur, Yoreh Deah 333:1`). The Rashba and the Meiri are `Rashba on Bava Kamma 66b:5` and `Meiri on Bava Kamma 93b:5` (amud, comment), and the Raavad's glosses `Hasagot HaRaavad on Mishneh Torah, Robbery and Lost Property 2:7:1` (chapter, halakha, comment). Quotes are
 exact substrings of a ref's Hebrew or Aramaic, nikud stripped. The repo stores refs, quotes and our own
 English annotations, never a translation.
 

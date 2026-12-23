@@ -1,0 +1,78 @@
+{
+ "case": {
+  "id": "spoiled_goods",
+  "title": "Cracked coin, soured wine",
+  "summary": "The Mishna: one who robbed a coin and it cracked, fruit and it rotted, or wine and it soured pays as at the time of the robbery.",
+  "refs": [
+   "Bava Kamma 96b:11",
+   "Bava Kamma 97a:12",
+   "Bava Kamma 97a:13"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "itself"
+  },
+  "features_note": "'גזל מטבע ונסדק; פירות והרקיבו; יין והחמיץ' (Bava Kamma 96b:11); 'נשתנה טעמו וריחו' (97a:13)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_wine",
+   "authority": "mishna_bk_96b",
+   "case": "spoiled_goods",
+   "stance": "yesh",
+   "conditions": "for fruit and wine, whose taste and smell changed",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_huna",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 97a:13",
+    "Bava Kamma 97a:12",
+    "Bava Kamma 96b:11"
+   ],
+   "quote_he": "התם נשתנה טעמו וריחו",
+   "note": "His answer to Rav Chisda, on fruit that rotted and wine that soured."
+  },
+  {
+   "id": "p_mishna_cracked",
+   "authority": "mishna_bk_96b",
+   "case": "spoiled_goods",
+   "stance": "yesh",
+   "conditions": "for the cracked coin, a change that shows",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Bava Kamma 96b:11:1",
+    "Bava Kamma 96b:11"
+   ],
+   "quote_he": "שינוי הניכר הוא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_huna_wine_coin",
+   "type": "contradicts",
+   "from": "p_mishna_wine",
+   "to": "p_mishna_void_huna",
+   "raised_by": "rav_chisda",
+   "refs": [
+    "Bava Kamma 97a:12"
+   ],
+   "quote_he": "הרי פירות והרקיבו, יין והחמיץ – דכי פסלתו מלכות דמי",
+   "evidence": "amora_attributes",
+   "note": "Rav Chisda to Rav Huna: these are like a coin that the kingdom voided, and for them he pays.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Kamma 97a:13"
+    ],
+    "quote_he": "התם נשתנה טעמו וריחו, הכא לא נשתנה",
+    "evidence": "amora_attributes",
+    "according_to": "rav_huna",
+    "note": "Their taste and smell changed; the coin did not change."
+   }
+  }
+ ]
+}

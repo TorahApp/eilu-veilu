@@ -1,0 +1,9786 @@
+{
+ "principle": "shinui_koneh",
+ "schema": {
+  "field": [
+   "theft",
+   "altar",
+   "gifts",
+   "worker",
+   "mitzvah"
+  ],
+  "change": [
+   "act",
+   "name",
+   "itself"
+  ],
+  "returns": [
+   "stays",
+   "returns"
+  ],
+  "name": [
+   "changed",
+   "same"
+  ],
+  "law": [
+   "torah",
+   "enactment"
+  ]
+ },
+ "feature_labels": {
+  "field": {
+   "label": "where the question is asked",
+   "values": {
+    "theft": "a stolen or robbed thing (גזילה, גניבה)",
+    "altar": "a harlot's hire, for the altar (אתנן)",
+    "gifts": "gifts to the poor or the priest (פאה, ראשית הגז)",
+    "worker": "a craftsman or agent who departed from his orders (כל המשנה)",
+    "mitzvah": "a stolen thing used for a commandment or a blessing"
+   }
+  },
+  "change": {
+   "label": "what kind of change",
+   "values": {
+    "act": "he worked on it (שינוי מעשה)",
+    "name": "only its name changed (שינוי השם)",
+    "itself": "it changed of itself (ממילא)"
+   }
+  },
+  "returns": {
+   "label": "can it go back to what it was",
+   "values": {
+    "stays": "it cannot go back (לא הדר)",
+    "returns": "it can go back (שינוי החוזר לברייתו)"
+   }
+  },
+  "name": {
+   "label": "does its name change",
+   "values": {
+    "changed": "it is called by a new name",
+    "same": "it keeps its name (שמו עליו)"
+   }
+  },
+  "law": {
+   "label": "by what law",
+   "values": {
+    "torah": "by Torah law (דבר תורה)",
+    "enactment": "by rabbinic law or the enactment for penitents (דרבנן, תקנת השבים)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/ShinuiKoneh.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [
+  "p_rava_temurah",
+  "p_bsh_hire_rava",
+  "p_reby_rava",
+  "p_rsbe_rava_beyond",
+  "p_meir_aged_deflect",
+  "p_yishmael_rava",
+  "p_meir_ewe_stands",
+  "p_rambam_tzitzit"
+ ],
+ "frames": {
+  "abaye/rashi": {
+   "authority": "abaye",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_abaye_temurah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baal_hamaor/ketzot_hachoshen": {
+   "authority": "baal_hamaor",
+   "reader": "ketzot_hachoshen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_hamaor_ewe"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bk_65b/rav_sheshet": {
+   "authority": "baraita_bk_65b",
+   "reader": "rav_sheshet",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_lamb"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bk_67a/plain": {
+   "authority": "baraita_bk_67a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_hekdesh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bk_93b/plain": {
+   "authority": "baraita_bk_93b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bk_93b/abaye": {
+   "authority": "baraita_bk_93b",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_planed",
+    "p_baraita_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_bk_93b/r_chiyya_b_avin": {
+   "authority": "baraita_bk_93b",
+   "reader": "r_chiyya_b_avin",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_white_chiya"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_hillel/plain": {
+   "authority": "beit_hillel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bh_hire"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_hillel/abaye": {
+   "authority": "beit_hillel",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bh_hire_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_shammai/abaye": {
+   "authority": "beit_shammai",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bsh_hire_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_shammai/rav_sheshet": {
+   "authority": "beit_shammai",
+   "reader": "rav_sheshet",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bsh_hire_sheshet"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_bk_93b/abaye": {
+   "authority": "chachamim_bk_93b",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chachamim_fleece"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gemara_sukkah_30b/plain": {
+   "authority": "gemara_sukkah_30b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_gemara_lulav"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gra/plain": {
+   "authority": "gra",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gra_planed"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "maharshal/siftei_kohen": {
+   "authority": "maharshal",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_maharshal_lamb"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "meiri/plain": {
+   "authority": "meiri",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "change",
+    "returns",
+    "name"
+   ],
+   "rows": [
+    "p_meiri_aged",
+    "p_meiri_beams",
+    "p_meiri_beyond",
+    "p_meiri_bricks",
+    "p_meiri_challah",
+    "p_meiri_dye",
+    "p_meiri_dyed",
+    "p_meiri_fleece",
+    "p_meiri_general",
+    "p_meiri_hire",
+    "p_meiri_lamb",
+    "p_meiri_melted",
+    "p_meiri_name",
+    "p_meiri_palm",
+    "p_meiri_planed",
+    "p_meiri_rev",
+    "p_meiri_thread",
+    "p_meiri_wasted",
+    "p_meiri_white",
+    "p_meiri_wood"
+   ],
+   "unplaced": [
+    "p_meiri_void"
+   ],
+   "clashing_pairs": [
+    [
+     "p_meiri_general",
+     "p_meiri_general"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_rev"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_dyed"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_fleece"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_wood"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_thread"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_planed"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_white"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_dyed"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_hire"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_lamb"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_challah"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_beyond"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_aged"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_beams"
+    ],
+    [
+     "p_meiri_general",
+     "p_meiri_melted"
+    ],
+    [
+     "p_meiri_wood",
+     "p_meiri_rev"
+    ],
+    [
+     "p_meiri_wood",
+     "p_meiri_dyed"
+    ],
+    [
+     "p_meiri_wood",
+     "p_meiri_fleece"
+    ],
+    [
+     "p_meiri_wood",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_wood",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_wood",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_wood",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_wood",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_thread"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_planed"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_white"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_dyed"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_hire"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_lamb"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_challah"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_beyond"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_aged"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_beams"
+    ],
+    [
+     "p_meiri_rev",
+     "p_meiri_melted"
+    ],
+    [
+     "p_meiri_thread",
+     "p_meiri_dyed"
+    ],
+    [
+     "p_meiri_thread",
+     "p_meiri_fleece"
+    ],
+    [
+     "p_meiri_thread",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_thread",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_thread",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_thread",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_thread",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_planed",
+     "p_meiri_dyed"
+    ],
+    [
+     "p_meiri_planed",
+     "p_meiri_fleece"
+    ],
+    [
+     "p_meiri_planed",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_planed",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_planed",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_planed",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_planed",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_white",
+     "p_meiri_dyed"
+    ],
+    [
+     "p_meiri_white",
+     "p_meiri_fleece"
+    ],
+    [
+     "p_meiri_white",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_white",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_white",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_white",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_white",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_dyed"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_fleece"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_hire"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_lamb"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_challah"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_beyond"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_aged"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_beams"
+    ],
+    [
+     "p_meiri_dyed",
+     "p_meiri_melted"
+    ],
+    [
+     "p_meiri_fleece",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_fleece",
+     "p_meiri_hire"
+    ],
+    [
+     "p_meiri_fleece",
+     "p_meiri_lamb"
+    ],
+    [
+     "p_meiri_fleece",
+     "p_meiri_challah"
+    ],
+    [
+     "p_meiri_fleece",
+     "p_meiri_beyond"
+    ],
+    [
+     "p_meiri_fleece",
+     "p_meiri_aged"
+    ],
+    [
+     "p_meiri_fleece",
+     "p_meiri_beams"
+    ],
+    [
+     "p_meiri_fleece",
+     "p_meiri_melted"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_dye"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_hire"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_lamb"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_challah"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_beyond"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_aged"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_beams"
+    ],
+    [
+     "p_meiri_dye",
+     "p_meiri_melted"
+    ],
+    [
+     "p_meiri_hire",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_hire",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_hire",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_hire",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_lamb",
+     "p_meiri_name"
+    ],
+    [
+     "p_meiri_lamb",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_lamb",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_lamb",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_name",
+     "p_meiri_challah"
+    ],
+    [
+     "p_meiri_name",
+     "p_meiri_beyond"
+    ],
+    [
+     "p_meiri_name",
+     "p_meiri_aged"
+    ],
+    [
+     "p_meiri_name",
+     "p_meiri_beams"
+    ],
+    [
+     "p_meiri_name",
+     "p_meiri_melted"
+    ],
+    [
+     "p_meiri_challah",
+     "p_meiri_wasted"
+    ],
+    [
+     "p_meiri_challah",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_challah",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_wasted",
+     "p_meiri_beyond"
+    ],
+    [
+     "p_meiri_wasted",
+     "p_meiri_aged"
+    ],
+    [
+     "p_meiri_wasted",
+     "p_meiri_beams"
+    ],
+    [
+     "p_meiri_wasted",
+     "p_meiri_melted"
+    ],
+    [
+     "p_meiri_beyond",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_beyond",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_aged",
+     "p_meiri_palm"
+    ],
+    [
+     "p_meiri_aged",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_palm",
+     "p_meiri_beams"
+    ],
+    [
+     "p_meiri_palm",
+     "p_meiri_melted"
+    ],
+    [
+     "p_meiri_beams",
+     "p_meiri_bricks"
+    ],
+    [
+     "p_meiri_bricks",
+     "p_meiri_melted"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "enactment",
+      "bricks_coins.law": "enactment",
+      "changed_theft.law": "enactment",
+      "coins_melted.law": "enactment",
+      "dyed_fleece.law": "enactment",
+      "dyed_wool.law": "enactment",
+      "harlots_hire.law": "enactment",
+      "lamb_ram.law": "enactment",
+      "name_only.law": "enactment",
+      "name_only.returns": "returns",
+      "palm.law": "torah",
+      "palm_beams.law": "enactment",
+      "planed_wood.law": "enactment",
+      "reversible.law": "enactment",
+      "stolen_challah.law": "enactment",
+      "stolen_challah.returns": "stays",
+      "thread_garment.law": "torah",
+      "wasted_animal.law": "enactment",
+      "wasted_beyond.law": "enactment",
+      "whitened_fleece.law": "torah",
+      "whitened_wool.law": "enactment",
+      "wood_vessels.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_93b/plain": {
+   "authority": "mishna_bk_93b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_lamb"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_93b/abaye": {
+   "authority": "mishna_bk_93b",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "law"
+   ],
+   "rows": [
+    "p_mishna_lamb",
+    "p_mishna_planed_abaye",
+    "p_mishna_rev_abaye",
+    "p_mishna_thread_abaye",
+    "p_mishna_wood_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_93b/r_yochanan": {
+   "authority": "mishna_bk_93b",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "law"
+   ],
+   "rows": [
+    "p_mishna_lamb",
+    "p_mishna_wood_yochanan"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_93b/rabba": {
+   "authority": "mishna_bk_93b",
+   "reader": "rabba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_lamb",
+    "p_mishna_wood_rabba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_93b/rav_ashi": {
+   "authority": "mishna_bk_93b",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_mishna_lamb",
+    "p_mishna_planed_ashi",
+    "p_mishna_wood_ashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_93b/rosh": {
+   "authority": "mishna_bk_93b",
+   "reader": "rosh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_ewe",
+    "p_mishna_lamb"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_96b/plain": {
+   "authority": "mishna_bk_96b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_aged"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_96b/meiri": {
+   "authority": "mishna_bk_96b",
+   "reader": "meiri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_aged"
+   ],
+   "unplaced": [
+    "p_mishna_void_yehuda"
+   ],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_96b/rashi": {
+   "authority": "mishna_bk_96b",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_aged",
+    "p_mishna_cracked"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_96b/rav_huna": {
+   "authority": "mishna_bk_96b",
+   "reader": "rav_huna",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_mishna_aged",
+    "p_mishna_void_huna",
+    "p_mishna_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_mishna_wine",
+     "p_mishna_void_huna"
+    ],
+    [
+     "p_mishna_void_huna",
+     "p_mishna_aged"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "voided_goods.change": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {
+      "spoiled_goods.returns": "stays",
+      "voided_goods.returns": "returns"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "spoiled_goods.name": "same",
+      "voided_goods.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "enactment",
+      "spoiled_goods.law": "enactment",
+      "voided_goods.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bk_96b/rav_yehuda": {
+   "authority": "mishna_bk_96b",
+   "reader": "rav_yehuda",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_mishna_aged",
+    "p_mishna_terumah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_mishna_terumah",
+     "p_mishna_aged"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "voided_goods.change": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {
+      "voided_goods.returns": "returns"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "voided_goods.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "voided_goods.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_chullin_135a/abaye": {
+   "authority": "mishna_chullin_135a",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_fleece_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_chullin_135a/r_chiyya_b_avin": {
+   "authority": "mishna_chullin_135a",
+   "reader": "r_chiyya_b_avin",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_fleece_chiya"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_chullin_135a/rabba": {
+   "authority": "mishna_chullin_135a",
+   "reader": "rabba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_dye_rabba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_chullin_135a/rava": {
+   "authority": "mishna_chullin_135a",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_mishna_dye_rava",
+    "p_mishna_fleece_rava"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_mishna_fleece_rava",
+     "p_mishna_dye_rava"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "dyed_fleece.name": "same",
+      "whitened_fleece.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "dyed_fleece.law": "torah",
+      "whitened_fleece.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_gittin_55a/plain": {
+   "authority": "mishna_gittin_55a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "law"
+   ],
+   "rows": [
+    "p_mishna_beam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chanina/plain": {
+   "authority": "r_chanina",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chanina_lamb"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer_b_yaakov/abaye": {
+   "authority": "r_eliezer_b_yaakov",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_reby_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_ilaa/plain": {
+   "authority": "r_ilaa",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ilaa_lamb"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_aged_rav",
+    "p_meir_dyer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/r_elazar": {
+   "authority": "r_meir",
+   "reader": "r_elazar",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_aged_rav",
+    "p_meir_dyer"
+   ],
+   "unplaced": [
+    "p_meir_agent_elazar"
+   ],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/r_yochanan": {
+   "authority": "r_meir",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_aged_rav",
+    "p_meir_agent",
+    "p_meir_dyer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/abaye [as R. Shimon b. Yehuda reports R. Shimon]": {
+   "authority": "r_shimon",
+   "reader": "abaye",
+   "branch": "as R. Shimon b. Yehuda reports R. Shimon",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shimon_dye_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/abaye [as the first Tanna reports R. Shimon]": {
+   "authority": "r_shimon",
+   "reader": "abaye",
+   "branch": "as the first Tanna reports R. Shimon",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shimon_dye_rabbanan",
+    "p_shimon_fleece",
+    "p_shimon_white_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rashi": {
+   "authority": "r_shimon",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shimon_ewe"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rava": {
+   "authority": "r_shimon",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_shimon_dye_rava",
+    "p_shimon_white_rava"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_white_rava",
+     "p_shimon_dye_rava"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "dyed_fleece.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "dyed_fleece.law": "torah",
+      "whitened_wool.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon_b_elazar/abaye": {
+   "authority": "r_shimon_b_elazar",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rsbe_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon_b_elazar/rav_sheshet": {
+   "authority": "r_shimon_b_elazar",
+   "reader": "rav_sheshet",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rsbe_sheshet"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon_b_elazar/rava": {
+   "authority": "r_shimon_b_elazar",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_rsbe_rava"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon_b_yehuda/abaye": {
+   "authority": "r_shimon_b_yehuda",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ben_yehuda_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon_b_yehuda/rava": {
+   "authority": "r_shimon_b_yehuda",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_ben_yehuda_rava"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/r_yochanan": {
+   "authority": "r_yehuda",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_agent"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rabbeinu_tam #p_yehuda_ewe_tam_papa": {
+   "authority": "r_yehuda",
+   "reader": "rabbeinu_tam",
+   "branch": null,
+   "kept": [
+    "p_yehuda_ewe_tam_papa"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_yehuda_ewe_tam_papa"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rabbeinu_tam #p_yehuda_ewe_tam_zevid": {
+   "authority": "r_yehuda",
+   "reader": "rabbeinu_tam",
+   "branch": null,
+   "kept": [
+    "p_yehuda_ewe_tam_zevid"
+   ],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_yehuda_ewe_tam_zevid"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_ewe_tam_zevid",
+     "p_yehuda_ewe_tam_zevid"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rashi": {
+   "authority": "r_yehuda",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_ewe_rashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/tosafot": {
+   "authority": "r_yehuda",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_dyer_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yishmael/abaye": {
+   "authority": "r_yishmael",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yishmael_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_dye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_yaakov_bk_94b": {
+   "authority": "r_yochanan",
+   "reader": "r_yaakov_bk_94b",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "law"
+   ],
+   "rows": [
+    "p_yochanan_dye",
+    "p_yochanan_rev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_rev",
+     "p_yochanan_dye"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {
+      "dyed_fleece.returns": "stays"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "dyed_fleece.law": "enactment"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "dyed_fleece.name": "same",
+      "reversible.name": "changed"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/tosafot": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_yochanan_dye_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yonatan_b_elazar/plain #p_yonatan_ein": {
+   "authority": "r_yonatan_b_elazar",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_yonatan_ein"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yonatan_ein"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yonatan_b_elazar/plain #p_yonatan_yesh": {
+   "authority": "r_yonatan_b_elazar",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_yonatan_yesh"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yonatan_yesh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yonatan_b_elazar/tosafot #p_yonatan_ein": {
+   "authority": "r_yonatan_b_elazar",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_yonatan_ein"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_yonatan_ein",
+    "p_yonatan_rev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yonatan_b_elazar/tosafot #p_yonatan_yesh": {
+   "authority": "r_yonatan_b_elazar",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_yonatan_yesh"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_yonatan_rev",
+    "p_yonatan_yesh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yonatan_rev",
+     "p_yonatan_yesh"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {
+      "changed_theft.returns": "stays"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "changed_theft.change": "itself"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "changed_theft.name": "same",
+      "reversible.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "changed_theft.law": "torah",
+      "reversible.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_zeira/plain": {
+   "authority": "r_zeira",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_zeira_beam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raavad/plain": {
+   "authority": "raavad",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_raavad_ewe"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/plain": {
+   "authority": "rabba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rabba_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/tosafot": {
+   "authority": "rabba",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rabba_general",
+    "p_rabba_rev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbeinu_yerucham/siftei_kohen": {
+   "authority": "rabbeinu_yerucham",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_yerucham_dyed"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_rambam_aged",
+    "p_rambam_beam",
+    "p_rambam_beams",
+    "p_rambam_beyond",
+    "p_rambam_bricks",
+    "p_rambam_dye",
+    "p_rambam_dyed",
+    "p_rambam_ewe",
+    "p_rambam_fleece",
+    "p_rambam_general",
+    "p_rambam_hire",
+    "p_rambam_lamb",
+    "p_rambam_lulav",
+    "p_rambam_melted",
+    "p_rambam_palm",
+    "p_rambam_planed",
+    "p_rambam_rev",
+    "p_rambam_thread",
+    "p_rambam_wasted",
+    "p_rambam_white",
+    "p_rambam_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_general",
+     "p_rambam_general"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_lulav",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_bricks",
+     "p_rambam_melted"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "bricks_coins.law": "torah",
+      "changed_theft.law": "torah",
+      "coins_melted.law": "torah",
+      "dyed_fleece.law": "torah",
+      "dyed_fleece.returns": "stays",
+      "dyed_wool.law": "torah",
+      "dyed_wool.returns": "stays",
+      "harlots_hire.law": "torah",
+      "lamb_ram.law": "torah",
+      "lulav_leaves.law": "torah",
+      "palm.law": "enactment",
+      "palm_beams.law": "torah",
+      "planed_wood.law": "torah",
+      "reversible.law": "torah",
+      "shorn_ewe.law": "torah",
+      "shorn_ewe.returns": "returns",
+      "thread_garment.law": "enactment",
+      "wasted_animal.law": "torah",
+      "wasted_beyond.law": "torah",
+      "whitened_fleece.law": "enactment",
+      "whitened_wool.law": "torah",
+      "wood_vessels.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/kesef_mishneh": {
+   "authority": "rambam",
+   "reader": "kesef_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_rambam_aged",
+    "p_rambam_beam",
+    "p_rambam_beams",
+    "p_rambam_beyond",
+    "p_rambam_bricks",
+    "p_rambam_dye",
+    "p_rambam_dyed",
+    "p_rambam_ewe",
+    "p_rambam_fleece",
+    "p_rambam_general",
+    "p_rambam_hire",
+    "p_rambam_lamb",
+    "p_rambam_lulav",
+    "p_rambam_melted",
+    "p_rambam_palm",
+    "p_rambam_planed",
+    "p_rambam_rev",
+    "p_rambam_thread",
+    "p_rambam_wasted",
+    "p_rambam_white",
+    "p_rambam_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_general",
+     "p_rambam_general"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_lulav",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_bricks",
+     "p_rambam_melted"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "bricks_coins.law": "torah",
+      "changed_theft.law": "torah",
+      "coins_melted.law": "torah",
+      "dyed_fleece.law": "torah",
+      "dyed_fleece.returns": "stays",
+      "dyed_wool.law": "torah",
+      "dyed_wool.returns": "stays",
+      "harlots_hire.law": "torah",
+      "lamb_ram.law": "torah",
+      "lulav_leaves.law": "torah",
+      "palm.law": "enactment",
+      "palm_beams.law": "torah",
+      "planed_wood.law": "torah",
+      "reversible.law": "torah",
+      "shorn_ewe.law": "torah",
+      "shorn_ewe.returns": "returns",
+      "thread_garment.law": "enactment",
+      "wasted_animal.law": "torah",
+      "wasted_beyond.law": "torah",
+      "whitened_fleece.law": "enactment",
+      "whitened_wool.law": "torah",
+      "wood_vessels.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_rambam_aged",
+    "p_rambam_beam",
+    "p_rambam_beams",
+    "p_rambam_beyond",
+    "p_rambam_bricks",
+    "p_rambam_dye",
+    "p_rambam_dyed",
+    "p_rambam_ewe",
+    "p_rambam_fleece",
+    "p_rambam_general",
+    "p_rambam_hire",
+    "p_rambam_lamb",
+    "p_rambam_lulav",
+    "p_rambam_matza",
+    "p_rambam_melted",
+    "p_rambam_palm",
+    "p_rambam_planed",
+    "p_rambam_rev",
+    "p_rambam_thread",
+    "p_rambam_wasted",
+    "p_rambam_white",
+    "p_rambam_wood"
+   ],
+   "unplaced": [
+    "p_rambam_void"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_matza",
+     "p_rambam_general"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_general"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_lulav",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_bricks",
+     "p_rambam_melted"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "bricks_coins.law": "torah",
+      "changed_theft.law": "torah",
+      "coins_melted.law": "torah",
+      "dyed_fleece.law": "torah",
+      "dyed_fleece.returns": "stays",
+      "dyed_wool.law": "torah",
+      "dyed_wool.returns": "stays",
+      "harlots_hire.law": "torah",
+      "lamb_ram.law": "torah",
+      "lulav_leaves.law": "torah",
+      "palm.law": "enactment",
+      "palm_beams.law": "torah",
+      "planed_wood.law": "torah",
+      "reversible.law": "torah",
+      "shorn_ewe.law": "torah",
+      "shorn_ewe.returns": "returns",
+      "stolen_matza.law": "torah",
+      "stolen_matza.returns": "stays",
+      "thread_garment.law": "enactment",
+      "wasted_animal.law": "torah",
+      "wasted_beyond.law": "torah",
+      "whitened_fleece.law": "enactment",
+      "whitened_wool.law": "torah",
+      "wood_vessels.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/sma": {
+   "authority": "rambam",
+   "reader": "sma",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_rambam_aged",
+    "p_rambam_beam",
+    "p_rambam_beams",
+    "p_rambam_beyond",
+    "p_rambam_bricks",
+    "p_rambam_dye",
+    "p_rambam_dyed",
+    "p_rambam_ewe",
+    "p_rambam_ewe_sma",
+    "p_rambam_fleece",
+    "p_rambam_general",
+    "p_rambam_hire",
+    "p_rambam_lamb",
+    "p_rambam_lulav",
+    "p_rambam_melted",
+    "p_rambam_palm",
+    "p_rambam_planed",
+    "p_rambam_rev",
+    "p_rambam_thread",
+    "p_rambam_wasted",
+    "p_rambam_white",
+    "p_rambam_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_general"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_ewe_sma",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_general"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_general",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_rev"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_wood",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_thread"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_planed"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_white"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_dyed"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_rev",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_thread",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_planed",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_white",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_fleece"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_dyed",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_dye"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_hire"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_lamb"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_fleece",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_dye",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_hire",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_beam"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_wasted"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_lamb",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_beam",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_beyond"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_aged"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_wasted",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_beyond",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_ewe"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_palm"
+    ],
+    [
+     "p_rambam_aged",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_ewe",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_beams"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_lulav"
+    ],
+    [
+     "p_rambam_palm",
+     "p_rambam_melted"
+    ],
+    [
+     "p_rambam_beams",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_lulav",
+     "p_rambam_bricks"
+    ],
+    [
+     "p_rambam_bricks",
+     "p_rambam_melted"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "bricks_coins.law": "torah",
+      "changed_theft.law": "torah",
+      "coins_melted.law": "torah",
+      "dyed_fleece.law": "torah",
+      "dyed_fleece.returns": "stays",
+      "dyed_wool.law": "torah",
+      "dyed_wool.returns": "stays",
+      "harlots_hire.law": "torah",
+      "lamb_ram.law": "torah",
+      "lulav_leaves.law": "torah",
+      "palm.law": "enactment",
+      "palm_beams.law": "torah",
+      "planed_wood.law": "torah",
+      "reversible.law": "torah",
+      "shorn_ewe.law": "torah",
+      "thread_garment.law": "enactment",
+      "wasted_animal.law": "torah",
+      "wasted_beyond.law": "torah",
+      "whitened_fleece.law": "enactment",
+      "whitened_wool.law": "torah",
+      "wood_vessels.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/plain": {
+   "authority": "rashba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "change",
+    "returns",
+    "name"
+   ],
+   "rows": [
+    "p_rashba_cup",
+    "p_rashba_dyed",
+    "p_rashba_lamb",
+    "p_rashba_name",
+    "p_rashba_planed",
+    "p_rashba_rev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rashba_rev",
+     "p_rashba_planed"
+    ],
+    [
+     "p_rashba_rev",
+     "p_rashba_dyed"
+    ],
+    [
+     "p_rashba_rev",
+     "p_rashba_lamb"
+    ],
+    [
+     "p_rashba_rev",
+     "p_rashba_name"
+    ],
+    [
+     "p_rashba_planed",
+     "p_rashba_planed"
+    ],
+    [
+     "p_rashba_planed",
+     "p_rashba_cup"
+    ],
+    [
+     "p_rashba_planed",
+     "p_rashba_dyed"
+    ],
+    [
+     "p_rashba_planed",
+     "p_rashba_lamb"
+    ],
+    [
+     "p_rashba_planed",
+     "p_rashba_name"
+    ],
+    [
+     "p_rashba_dyed",
+     "p_rashba_cup"
+    ],
+    [
+     "p_rashba_lamb",
+     "p_rashba_cup"
+    ],
+    [
+     "p_rashba_name",
+     "p_rashba_cup"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "name"
+     ],
+     "fill": {
+      "bricks_coins.name": "changed",
+      "dyed_wool.returns": "returns",
+      "lamb_ram.name": "changed",
+      "name_only.returns": "stays",
+      "reversible.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "name",
+      "law"
+     ],
+     "fill": {
+      "bricks_coins.law": "enactment",
+      "bricks_coins.name": "same",
+      "dyed_wool.law": "torah",
+      "lamb_ram.name": "changed",
+      "planed_wood.law": "enactment",
+      "reversible.law": "enactment",
+      "reversible.name": "same"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/rashi": {
+   "authority": "rav_ashi",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_ashi_rev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_papa/plain": {
+   "authority": "rav_papa",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name"
+   ],
+   "rows": [
+    "p_papa_beams",
+    "p_papa_bricks",
+    "p_papa_melted",
+    "p_papa_palm",
+    "p_papa_wasted"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_papa_wasted",
+     "p_papa_palm"
+    ],
+    [
+     "p_papa_wasted",
+     "p_papa_bricks"
+    ],
+    [
+     "p_papa_palm",
+     "p_papa_beams"
+    ],
+    [
+     "p_papa_palm",
+     "p_papa_melted"
+    ],
+    [
+     "p_papa_beams",
+     "p_papa_bricks"
+    ],
+    [
+     "p_papa_bricks",
+     "p_papa_melted"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "change",
+      "name"
+     ],
+     "fill": {
+      "bricks_coins.name": "same",
+      "coins_melted.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "bricks_coins.law": "torah",
+      "coins_melted.law": "enactment",
+      "palm.law": "torah",
+      "palm_beams.law": "enactment",
+      "wasted_beyond.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/plain": {
+   "authority": "rav_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "name"
+   ],
+   "rows": [
+    "p_yosef_beam",
+    "p_yosef_hides"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yosef_hides",
+     "p_yosef_beam"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "beam.change": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {
+      "name_only.returns": "stays"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "beam.law": "torah",
+      "name_only.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/tosafot #p_yosef_name_alone": {
+   "authority": "rav_yosef",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_yosef_name_alone"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "change",
+    "name"
+   ],
+   "rows": [
+    "p_yosef_beam",
+    "p_yosef_name_alone",
+    "p_yosef_rev"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yosef_rev",
+     "p_yosef_beam"
+    ],
+    [
+     "p_yosef_name_alone",
+     "p_yosef_beam"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "beam.change": "itself"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "reversible.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "beam.law": "torah",
+      "name_only.law": "enactment",
+      "reversible.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/tosafot #p_yosef_name_great": {
+   "authority": "rav_yosef",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_yosef_name_great"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "name"
+   ],
+   "rows": [
+    "p_yosef_beam",
+    "p_yosef_rev"
+   ],
+   "unplaced": [
+    "p_yosef_name_great"
+   ],
+   "clashing_pairs": [
+    [
+     "p_yosef_rev",
+     "p_yosef_beam"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "reversible.name": "changed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "change"
+     ],
+     "fill": {
+      "beam.change": "itself"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "beam.law": "torah",
+      "reversible.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "change",
+    "returns"
+   ],
+   "rows": [
+    "p_rava_general",
+    "p_rava_lulav",
+    "p_rava_rope",
+    "p_rava_temurah_robbery"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_general",
+     "p_rava_rope"
+    ],
+    [
+     "p_rava_temurah_robbery",
+     "p_rava_rope"
+    ],
+    [
+     "p_rava_rope",
+     "p_rava_lulav"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {
+      "changed_theft.returns": "stays"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "name"
+     ],
+     "fill": {
+      "changed_theft.name": "changed",
+      "reversible.name": "same"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "changed_theft.law": "enactment",
+      "lulav_leaves.law": "enactment",
+      "reversible.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name"
+   ],
+   "rows": [
+    "p_rema_dyed",
+    "p_rema_lamb",
+    "p_rema_planed",
+    "p_rema_rev",
+    "p_rema_void",
+    "p_rema_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_rev",
+     "p_rema_planed"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_white"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_dyed"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_lamb"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_planed"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_white"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_dyed"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_lamb"
+    ],
+    [
+     "p_rema_white",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_dyed",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_lamb",
+     "p_rema_void"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "name",
+      "law"
+     ],
+     "fill": {
+      "dyed_wool.law": "torah",
+      "lamb_ram.name": "changed",
+      "planed_wood.law": "enactment",
+      "reversible.law": "enactment",
+      "reversible.name": "same",
+      "voided_goods.law": "enactment",
+      "voided_goods.name": "same",
+      "whitened_wool.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/magen_avraham": {
+   "authority": "rema",
+   "reader": "magen_avraham",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name"
+   ],
+   "rows": [
+    "p_rema_dyed",
+    "p_rema_lamb",
+    "p_rema_planed",
+    "p_rema_rev",
+    "p_rema_tzitzit",
+    "p_rema_void",
+    "p_rema_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_tzitzit",
+     "p_rema_rev"
+    ],
+    [
+     "p_rema_tzitzit",
+     "p_rema_planed"
+    ],
+    [
+     "p_rema_tzitzit",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_planed"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_white"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_dyed"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_lamb"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_planed"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_white"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_dyed"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_lamb"
+    ],
+    [
+     "p_rema_white",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_dyed",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_lamb",
+     "p_rema_void"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "name",
+      "law"
+     ],
+     "fill": {
+      "dyed_wool.law": "torah",
+      "lamb_ram.name": "changed",
+      "planed_wood.law": "enactment",
+      "reversible.law": "enactment",
+      "reversible.name": "same",
+      "tzitzit_wool.name": "changed",
+      "voided_goods.law": "enactment",
+      "voided_goods.name": "same",
+      "whitened_wool.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/sma": {
+   "authority": "rema",
+   "reader": "sma",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name"
+   ],
+   "rows": [
+    "p_rema_dyed",
+    "p_rema_ewe",
+    "p_rema_lamb",
+    "p_rema_planed",
+    "p_rema_rev",
+    "p_rema_void",
+    "p_rema_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_ewe",
+     "p_rema_rev"
+    ],
+    [
+     "p_rema_ewe",
+     "p_rema_planed"
+    ],
+    [
+     "p_rema_ewe",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_planed"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_white"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_dyed"
+    ],
+    [
+     "p_rema_rev",
+     "p_rema_lamb"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_planed"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_white"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_dyed"
+    ],
+    [
+     "p_rema_planed",
+     "p_rema_lamb"
+    ],
+    [
+     "p_rema_white",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_dyed",
+     "p_rema_void"
+    ],
+    [
+     "p_rema_lamb",
+     "p_rema_void"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "name",
+      "law"
+     ],
+     "fill": {
+      "dyed_wool.law": "torah",
+      "lamb_ram.name": "changed",
+      "planed_wood.law": "enactment",
+      "reversible.law": "enactment",
+      "reversible.name": "same",
+      "shorn_ewe.name": "changed",
+      "voided_goods.law": "enactment",
+      "voided_goods.name": "same",
+      "whitened_wool.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/plain": {
+   "authority": "rif",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_rif_agent",
+    "p_rif_beyond",
+    "p_rif_lamb",
+    "p_rif_rev",
+    "p_rif_wasted",
+    "p_rif_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rif_wood",
+     "p_rif_rev"
+    ],
+    [
+     "p_rif_wood",
+     "p_rif_wasted"
+    ],
+    [
+     "p_rif_wood",
+     "p_rif_agent"
+    ],
+    [
+     "p_rif_rev",
+     "p_rif_lamb"
+    ],
+    [
+     "p_rif_rev",
+     "p_rif_beyond"
+    ],
+    [
+     "p_rif_lamb",
+     "p_rif_wasted"
+    ],
+    [
+     "p_rif_lamb",
+     "p_rif_agent"
+    ],
+    [
+     "p_rif_wasted",
+     "p_rif_beyond"
+    ],
+    [
+     "p_rif_beyond",
+     "p_rif_agent"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {
+      "agent_grain.returns": "returns"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "agent_grain.law": "torah",
+      "lamb_ram.law": "enactment",
+      "reversible.law": "torah",
+      "wasted_animal.law": "torah",
+      "wasted_beyond.law": "enactment",
+      "wood_vessels.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/plain": {
+   "authority": "rosh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name"
+   ],
+   "rows": [
+    "p_rosh_agent",
+    "p_rosh_beams",
+    "p_rosh_beyond",
+    "p_rosh_bricks",
+    "p_rosh_dyer",
+    "p_rosh_ewe",
+    "p_rosh_lamb",
+    "p_rosh_melted",
+    "p_rosh_palm",
+    "p_rosh_planed",
+    "p_rosh_rev",
+    "p_rosh_void",
+    "p_rosh_wasted"
+   ],
+   "unplaced": [
+    "p_rosh_white",
+    "p_rosh_name"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rosh_rev",
+     "p_rosh_planed"
+    ],
+    [
+     "p_rosh_rev",
+     "p_rosh_lamb"
+    ],
+    [
+     "p_rosh_rev",
+     "p_rosh_beyond"
+    ],
+    [
+     "p_rosh_rev",
+     "p_rosh_ewe"
+    ],
+    [
+     "p_rosh_rev",
+     "p_rosh_beams"
+    ],
+    [
+     "p_rosh_rev",
+     "p_rosh_melted"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_planed"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_wasted"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_dyer"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_agent"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_palm"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_bricks"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_void"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_lamb"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_beyond"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_ewe"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_beams"
+    ],
+    [
+     "p_rosh_planed",
+     "p_rosh_melted"
+    ],
+    [
+     "p_rosh_lamb",
+     "p_rosh_wasted"
+    ],
+    [
+     "p_rosh_lamb",
+     "p_rosh_dyer"
+    ],
+    [
+     "p_rosh_lamb",
+     "p_rosh_agent"
+    ],
+    [
+     "p_rosh_lamb",
+     "p_rosh_palm"
+    ],
+    [
+     "p_rosh_lamb",
+     "p_rosh_bricks"
+    ],
+    [
+     "p_rosh_lamb",
+     "p_rosh_void"
+    ],
+    [
+     "p_rosh_wasted",
+     "p_rosh_beyond"
+    ],
+    [
+     "p_rosh_wasted",
+     "p_rosh_ewe"
+    ],
+    [
+     "p_rosh_wasted",
+     "p_rosh_beams"
+    ],
+    [
+     "p_rosh_wasted",
+     "p_rosh_melted"
+    ],
+    [
+     "p_rosh_beyond",
+     "p_rosh_dyer"
+    ],
+    [
+     "p_rosh_beyond",
+     "p_rosh_agent"
+    ],
+    [
+     "p_rosh_beyond",
+     "p_rosh_palm"
+    ],
+    [
+     "p_rosh_beyond",
+     "p_rosh_bricks"
+    ],
+    [
+     "p_rosh_beyond",
+     "p_rosh_void"
+    ],
+    [
+     "p_rosh_ewe",
+     "p_rosh_dyer"
+    ],
+    [
+     "p_rosh_ewe",
+     "p_rosh_agent"
+    ],
+    [
+     "p_rosh_ewe",
+     "p_rosh_palm"
+    ],
+    [
+     "p_rosh_ewe",
+     "p_rosh_bricks"
+    ],
+    [
+     "p_rosh_ewe",
+     "p_rosh_void"
+    ],
+    [
+     "p_rosh_dyer",
+     "p_rosh_beams"
+    ],
+    [
+     "p_rosh_dyer",
+     "p_rosh_melted"
+    ],
+    [
+     "p_rosh_agent",
+     "p_rosh_beams"
+    ],
+    [
+     "p_rosh_agent",
+     "p_rosh_melted"
+    ],
+    [
+     "p_rosh_palm",
+     "p_rosh_beams"
+    ],
+    [
+     "p_rosh_palm",
+     "p_rosh_melted"
+    ],
+    [
+     "p_rosh_beams",
+     "p_rosh_bricks"
+    ],
+    [
+     "p_rosh_beams",
+     "p_rosh_void"
+    ],
+    [
+     "p_rosh_bricks",
+     "p_rosh_melted"
+    ],
+    [
+     "p_rosh_melted",
+     "p_rosh_void"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "change",
+      "returns",
+      "name"
+     ],
+     "fill": {
+      "agent_grain.change": "name",
+      "coins_melted.name": "changed",
+      "dyer_colour.returns": "returns",
+      "shorn_ewe.change": "itself",
+      "voided_goods.change": "name"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "name",
+      "law"
+     ],
+     "fill": {
+      "agent_grain.law": "enactment",
+      "agent_grain.name": "same",
+      "bricks_coins.law": "enactment",
+      "bricks_coins.name": "same",
+      "coins_melted.name": "changed",
+      "dyer_colour.law": "enactment",
+      "dyer_colour.name": "same",
+      "lamb_ram.name": "changed",
+      "palm.law": "enactment",
+      "planed_wood.law": "enactment",
+      "reversible.law": "enactment",
+      "reversible.name": "same",
+      "shorn_ewe.name": "changed",
+      "voided_goods.law": "enactment",
+      "voided_goods.name": "same",
+      "wasted_animal.law": "enactment",
+      "wasted_beyond.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_shmuel_shards",
+    "p_shmuel_wasted"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_wasted",
+     "p_shmuel_shards"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "wasted_animal.law": "enactment",
+      "wasted_beyond.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/abaye": {
+   "authority": "shmuel",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "returns"
+   ],
+   "rows": [
+    "p_shmuel_wasted",
+    "p_shmuel_wasted_abaye"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_wasted_abaye",
+     "p_shmuel_wasted"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "wasted_animal.law": "torah",
+      "wasted_beyond.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_sa_aged",
+    "p_sa_beam",
+    "p_sa_beams",
+    "p_sa_beyond",
+    "p_sa_bricks",
+    "p_sa_dyed",
+    "p_sa_ewe",
+    "p_sa_general",
+    "p_sa_lamb",
+    "p_sa_lulav",
+    "p_sa_lulav649",
+    "p_sa_matza",
+    "p_sa_melted",
+    "p_sa_palm",
+    "p_sa_planed",
+    "p_sa_rev",
+    "p_sa_wasted",
+    "p_sa_white",
+    "p_sa_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_general",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_planed"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_dyed"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_planed"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_dyed"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_beams",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_lulav",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_bricks",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_bricks",
+     "p_sa_lulav649"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "enactment",
+      "changed_theft.law": "enactment",
+      "coins_melted.law": "enactment",
+      "dyed_wool.law": "enactment",
+      "dyed_wool.returns": "stays",
+      "lamb_ram.law": "enactment",
+      "lulav_leaves.law": "enactment",
+      "palm.law": "torah",
+      "palm_beams.law": "enactment",
+      "planed_wood.law": "enactment",
+      "shorn_ewe.returns": "returns",
+      "stolen_lulav.law": "enactment",
+      "stolen_lulav.returns": "stays",
+      "stolen_matza.law": "enactment",
+      "stolen_matza.returns": "stays",
+      "wasted_beyond.law": "enactment",
+      "whitened_wool.law": "enactment",
+      "wood_vessels.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/gra": {
+   "authority": "shulchan_arukh",
+   "reader": "gra",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_sa_aged",
+    "p_sa_beam",
+    "p_sa_beams",
+    "p_sa_beyond",
+    "p_sa_bricks",
+    "p_sa_dyed_gra",
+    "p_sa_ewe",
+    "p_sa_general",
+    "p_sa_lamb",
+    "p_sa_lulav",
+    "p_sa_lulav649",
+    "p_sa_matza",
+    "p_sa_melted",
+    "p_sa_palm",
+    "p_sa_planed",
+    "p_sa_rev",
+    "p_sa_wasted",
+    "p_sa_white",
+    "p_sa_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_dyed_gra",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_dyed_gra",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_dyed_gra",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_dyed_gra",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_dyed_gra",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_dyed_gra",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_dyed_gra",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_planed"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_planed"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_beams",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_lulav",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_bricks",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_bricks",
+     "p_sa_lulav649"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "bricks_coins.law": "torah",
+      "changed_theft.law": "torah",
+      "coins_melted.law": "torah",
+      "dyed_wool.law": "enactment",
+      "lamb_ram.law": "torah",
+      "lulav_leaves.law": "torah",
+      "palm.law": "enactment",
+      "palm_beams.law": "torah",
+      "planed_wood.law": "torah",
+      "reversible.law": "torah",
+      "shorn_ewe.law": "enactment",
+      "shorn_ewe.returns": "stays",
+      "stolen_lulav.law": "torah",
+      "stolen_lulav.returns": "stays",
+      "stolen_matza.law": "torah",
+      "stolen_matza.returns": "stays",
+      "wasted_animal.law": "torah",
+      "wasted_beyond.law": "torah",
+      "whitened_wool.law": "torah",
+      "wood_vessels.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/siftei_kohen": {
+   "authority": "shulchan_arukh",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_sa_aged",
+    "p_sa_beam",
+    "p_sa_beams",
+    "p_sa_beyond",
+    "p_sa_bricks",
+    "p_sa_dye",
+    "p_sa_dyed",
+    "p_sa_ewe",
+    "p_sa_fleece",
+    "p_sa_general",
+    "p_sa_lamb",
+    "p_sa_lulav",
+    "p_sa_lulav649",
+    "p_sa_matza",
+    "p_sa_melted",
+    "p_sa_palm",
+    "p_sa_planed_shach",
+    "p_sa_rev",
+    "p_sa_wasted",
+    "p_sa_white",
+    "p_sa_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_planed_shach",
+     "p_sa_planed_shach"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_fleece"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_dye"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_dyed"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_planed_shach",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_dye"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_dyed"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_fleece",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_dye",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_dye",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_dye",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_dye",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_dye",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_dye",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_dye",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_dyed"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_dyed"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_dyed",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_beams",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_lulav",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_bricks",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_bricks",
+     "p_sa_lulav649"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "name",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "changed_theft.name": "changed",
+      "coins_melted.name": "changed",
+      "dyed_fleece.name": "changed",
+      "dyed_fleece.returns": "stays",
+      "dyed_wool.law": "torah",
+      "dyed_wool.returns": "stays",
+      "lamb_ram.name": "changed",
+      "palm.law": "enactment",
+      "planed_wood.law": "enactment",
+      "shorn_ewe.returns": "returns",
+      "stolen_lulav.name": "changed",
+      "stolen_lulav.returns": "stays",
+      "stolen_matza.name": "changed",
+      "stolen_matza.returns": "stays",
+      "wasted_beyond.law": "torah",
+      "whitened_fleece.law": "enactment",
+      "whitened_fleece.name": "same",
+      "whitened_wool.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/sma": {
+   "authority": "shulchan_arukh",
+   "reader": "sma",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_sa_aged",
+    "p_sa_beam",
+    "p_sa_beams",
+    "p_sa_beyond",
+    "p_sa_bricks",
+    "p_sa_dyed_sma",
+    "p_sa_ewe",
+    "p_sa_general",
+    "p_sa_lamb",
+    "p_sa_lulav",
+    "p_sa_lulav649",
+    "p_sa_matza",
+    "p_sa_melted",
+    "p_sa_palm",
+    "p_sa_planed",
+    "p_sa_rev",
+    "p_sa_wasted",
+    "p_sa_white",
+    "p_sa_wood"
+   ],
+   "unplaced": [
+    "p_sa_void"
+   ],
+   "clashing_pairs": [
+    [
+     "p_sa_dyed_sma",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_dyed_sma",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_dyed_sma",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_dyed_sma",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_dyed_sma",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_dyed_sma",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_dyed_sma",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_planed"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_rev"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_planed"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_white"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lamb"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_rev",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_planed",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_white",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_beam"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_lamb",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_beam",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_wasted"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_beyond"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_aged"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_wasted",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_beyond",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_ewe"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_palm"
+    ],
+    [
+     "p_sa_aged",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_ewe",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_beams"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_lulav"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_palm",
+     "p_sa_lulav649"
+    ],
+    [
+     "p_sa_beams",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_lulav",
+     "p_sa_bricks"
+    ],
+    [
+     "p_sa_bricks",
+     "p_sa_melted"
+    ],
+    [
+     "p_sa_bricks",
+     "p_sa_lulav649"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "enactment",
+      "changed_theft.law": "enactment",
+      "coins_melted.law": "enactment",
+      "dyed_wool.law": "enactment",
+      "lamb_ram.law": "enactment",
+      "lulav_leaves.law": "enactment",
+      "palm.law": "torah",
+      "palm_beams.law": "enactment",
+      "planed_wood.law": "enactment",
+      "shorn_ewe.returns": "returns",
+      "stolen_lulav.law": "enactment",
+      "stolen_lulav.returns": "stays",
+      "stolen_matza.law": "enactment",
+      "stolen_matza.returns": "stays",
+      "wasted_beyond.law": "enactment",
+      "whitened_wool.law": "enactment",
+      "wood_vessels.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tanna_kamma_bk_94a/rashi": {
+   "authority": "tanna_kamma_bk_94a",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tk_peah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tanna_kamma_bk_94a/tosafot": {
+   "authority": "tanna_kamma_bk_94a",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tk_peah_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain #p_tosafot_planed #p_tosafot_name": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_tosafot_planed",
+    "p_tosafot_name"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "change",
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_tosafot_aged",
+    "p_tosafot_cup",
+    "p_tosafot_general",
+    "p_tosafot_lulav",
+    "p_tosafot_name",
+    "p_tosafot_palm",
+    "p_tosafot_planed",
+    "p_tosafot_rev",
+    "p_tosafot_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_general",
+     "p_tosafot_rev"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_planed"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_name"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_rev"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_planed"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_name"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_planed"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_white"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_planed"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_name"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_white"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_name"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_name",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_name",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_aged",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_aged",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_palm",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_cup",
+     "p_tosafot_lulav"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "name",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "bricks_coins.law": "torah",
+      "bricks_coins.name": "same",
+      "changed_theft.law": "torah",
+      "changed_theft.name": "same",
+      "name_only.law": "torah",
+      "palm.law": "enactment",
+      "planed_wood.law": "enactment",
+      "reversible.name": "changed",
+      "stolen_lulav.law": "torah",
+      "stolen_lulav.name": "changed",
+      "whitened_wool.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_tosafot_planed",
+    "p_tosafot_name_sukkah"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "change",
+    "returns",
+    "name",
+    "law"
+   ],
+   "rows": [
+    "p_tosafot_aged",
+    "p_tosafot_cup",
+    "p_tosafot_general",
+    "p_tosafot_lulav",
+    "p_tosafot_name_sukkah",
+    "p_tosafot_palm",
+    "p_tosafot_planed",
+    "p_tosafot_rev",
+    "p_tosafot_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_general",
+     "p_tosafot_rev"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_planed"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_rev"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_planed"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_planed"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_white"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_planed"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_white"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_planed",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_aged",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_aged",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_palm",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_cup",
+     "p_tosafot_lulav"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "name",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "enactment",
+      "bricks_coins.law": "enactment",
+      "changed_theft.law": "enactment",
+      "name_only.law": "torah",
+      "palm.law": "torah",
+      "planed_wood.law": "torah",
+      "stolen_lulav.law": "torah",
+      "stolen_lulav.returns": "returns",
+      "whitened_wool.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_tosafot_planed_sukkah",
+    "p_tosafot_name"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "change",
+    "returns",
+    "law"
+   ],
+   "rows": [
+    "p_tosafot_aged",
+    "p_tosafot_cup",
+    "p_tosafot_general",
+    "p_tosafot_lulav",
+    "p_tosafot_name",
+    "p_tosafot_palm",
+    "p_tosafot_planed_sukkah",
+    "p_tosafot_rev",
+    "p_tosafot_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_general",
+     "p_tosafot_rev"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_name"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_rev"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_name"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_planed_sukkah"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_white"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_planed_sukkah",
+     "p_tosafot_name"
+    ],
+    [
+     "p_tosafot_planed_sukkah",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_planed_sukkah",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_name"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_name",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_name",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_aged",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_aged",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_palm",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_cup",
+     "p_tosafot_lulav"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "enactment",
+      "bricks_coins.law": "enactment",
+      "changed_theft.law": "enactment",
+      "name_only.law": "torah",
+      "palm.law": "torah",
+      "planed_wood.law": "enactment",
+      "stolen_lulav.law": "torah",
+      "whitened_wool.law": "enactment"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_tosafot_planed_sukkah",
+    "p_tosafot_name_sukkah"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "change",
+    "returns",
+    "law"
+   ],
+   "rows": [
+    "p_tosafot_aged",
+    "p_tosafot_cup",
+    "p_tosafot_general",
+    "p_tosafot_lulav",
+    "p_tosafot_name_sukkah",
+    "p_tosafot_palm",
+    "p_tosafot_planed_sukkah",
+    "p_tosafot_rev",
+    "p_tosafot_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_general",
+     "p_tosafot_rev"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_general",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_rev"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_planed_sukkah"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_white"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_rev",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_planed_sukkah",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_planed_sukkah",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_planed_sukkah",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_white",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_name_sukkah"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_aged"
+    ],
+    [
+     "p_tosafot_name_sukkah",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_aged",
+     "p_tosafot_palm"
+    ],
+    [
+     "p_tosafot_aged",
+     "p_tosafot_lulav"
+    ],
+    [
+     "p_tosafot_palm",
+     "p_tosafot_cup"
+    ],
+    [
+     "p_tosafot_cup",
+     "p_tosafot_lulav"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "law"
+     ],
+     "fill": {
+      "aged_animal.law": "torah",
+      "bricks_coins.law": "enactment",
+      "changed_theft.law": "torah",
+      "changed_theft.returns": "stays",
+      "name_only.law": "torah",
+      "palm.law": "enactment",
+      "planed_wood.law": "torah",
+      "stolen_lulav.law": "torah",
+      "stolen_lulav.returns": "returns",
+      "whitened_wool.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tur/plain": {
+   "authority": "tur",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "returns",
+    "name"
+   ],
+   "rows": [
+    "p_tur_beams",
+    "p_tur_bricks",
+    "p_tur_dye",
+    "p_tur_dyed",
+    "p_tur_ewe",
+    "p_tur_fleece",
+    "p_tur_general",
+    "p_tur_lamb",
+    "p_tur_lulav",
+    "p_tur_melted",
+    "p_tur_palm",
+    "p_tur_planed",
+    "p_tur_rev",
+    "p_tur_thread",
+    "p_tur_white"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tur_general",
+     "p_tur_general"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_rev"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_planed"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_fleece"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_palm"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_thread"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_planed"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_white"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_dyed"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_dye"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_lamb"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_ewe"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_beams"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_lulav"
+    ],
+    [
+     "p_tur_general",
+     "p_tur_melted"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_thread"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_planed"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_white"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_dyed"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_dye"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_lamb"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_ewe"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_beams"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_lulav"
+    ],
+    [
+     "p_tur_rev",
+     "p_tur_melted"
+    ],
+    [
+     "p_tur_thread",
+     "p_tur_planed"
+    ],
+    [
+     "p_tur_thread",
+     "p_tur_fleece"
+    ],
+    [
+     "p_tur_thread",
+     "p_tur_palm"
+    ],
+    [
+     "p_tur_thread",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_planed"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_fleece"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_palm"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_white"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_dyed"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_dye"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_lamb"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_ewe"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_beams"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_lulav"
+    ],
+    [
+     "p_tur_planed",
+     "p_tur_melted"
+    ],
+    [
+     "p_tur_white",
+     "p_tur_fleece"
+    ],
+    [
+     "p_tur_white",
+     "p_tur_palm"
+    ],
+    [
+     "p_tur_white",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_dyed",
+     "p_tur_fleece"
+    ],
+    [
+     "p_tur_dyed",
+     "p_tur_palm"
+    ],
+    [
+     "p_tur_dyed",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_fleece",
+     "p_tur_dye"
+    ],
+    [
+     "p_tur_fleece",
+     "p_tur_lamb"
+    ],
+    [
+     "p_tur_fleece",
+     "p_tur_ewe"
+    ],
+    [
+     "p_tur_fleece",
+     "p_tur_beams"
+    ],
+    [
+     "p_tur_fleece",
+     "p_tur_lulav"
+    ],
+    [
+     "p_tur_fleece",
+     "p_tur_melted"
+    ],
+    [
+     "p_tur_dye",
+     "p_tur_palm"
+    ],
+    [
+     "p_tur_dye",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_lamb",
+     "p_tur_palm"
+    ],
+    [
+     "p_tur_lamb",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_ewe",
+     "p_tur_palm"
+    ],
+    [
+     "p_tur_ewe",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_palm",
+     "p_tur_beams"
+    ],
+    [
+     "p_tur_palm",
+     "p_tur_lulav"
+    ],
+    [
+     "p_tur_palm",
+     "p_tur_melted"
+    ],
+    [
+     "p_tur_beams",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_lulav",
+     "p_tur_bricks"
+    ],
+    [
+     "p_tur_bricks",
+     "p_tur_melted"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "returns",
+      "name",
+      "law"
+     ],
+     "fill": {
+      "bricks_coins.law": "enactment",
+      "changed_theft.law": "enactment",
+      "changed_theft.name": "changed",
+      "coins_melted.name": "changed",
+      "dyed_fleece.law": "torah",
+      "dyed_wool.law": "torah",
+      "lamb_ram.name": "changed",
+      "palm.law": "enactment",
+      "planed_wood.law": "enactment",
+      "reversible.law": "enactment",
+      "shorn_ewe.law": "torah",
+      "thread_garment.law": "torah",
+      "whitened_fleece.law": "enactment",
+      "whitened_fleece.name": "same",
+      "whitened_wool.law": "torah"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_huna_wine_coin": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "voided_goods.change": "act"
+   }
+  },
+  "l_meiri_white_fleece": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_meiri_white": "no_fit",
+    "p_meiri_fleece": "no_fit"
+   }
+  },
+  "l_rambam_thread_rev": {
+   "kind": "unresolved",
+   "separation": "if_filled",
+   "fills": {
+    "reversible.name": "same",
+    "thread_garment.name": "changed"
+   }
+  },
+  "l_sa_white_fleece": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_sa_white": "no_fit",
+    "p_sa_fleece": "no_fit"
+   }
+  },
+  "l_shimon_white_dye": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shimon_white_abaye": "fits",
+    "p_shimon_dye_yehuda": "fits"
+   }
+  },
+  "l_shmuel_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "returns"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shmuel_wasted": "fits",
+    "p_shmuel_shards": "fits"
+   }
+  },
+  "l_tur_thread_rev": {
+   "kind": "unresolved",
+   "separation": "if_filled",
+   "fills": {
+    "reversible.name": "same",
+    "thread_garment.name": "changed"
+   }
+  },
+  "l_yehuda_coin_terumah": {
+   "kind": "unchecked"
+  },
+  "l_yehuda_ewe_dyer": {
+   "kind": "reader_shadow",
+   "row": "p_yehuda_dyer_tam",
+   "separation": "unnamed",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_yehuda_ewe_tam_papa": "fits",
+    "p_yehuda_dyer_tosafot": "fits"
+   }
+  },
+  "l_yishmael_abaye_temurah": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_yochanan_general_dye": {
+   "kind": "dropped_end",
+   "row": "p_yochanan_general",
+   "separation": "unnamed",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_yochanan_general": "fits",
+    "p_yochanan_dye": "fits"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "dyed_fleece.law"
+    ]
+   }
+  },
+  "l_yosef_hides_beam": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "name"
+   ],
+   "by": "values_and_conditions",
+   "frames": {
+    "p_yosef_hides": "fits",
+    "p_yosef_beam": "fits"
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_lamb_name_zeira",
+   "frame": "baraita_bk_65b/r_zeira",
+   "reading": {
+    "authority": "baraita_bk_65b",
+    "reader": "r_zeira",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "field",
+    "change",
+    "returns",
+    "name",
+    "law"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_meir_aged",
+   "frame": "r_meir/plain",
+   "reading": {
+    "authority": "r_meir",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "field",
+    "change",
+    "returns",
+    "name",
+    "law"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_planed_stam",
+   "frame": "mishna_bk_93b/plain",
+   "reading": {
+    "authority": "mishna_bk_93b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "field",
+    "change",
+    "returns",
+    "name",
+    "law"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_pipe_name",
+   "frame": "baraita_pipe_bk_67a/plain",
+   "reading": {
+    "authority": "baraita_pipe_bk_67a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "field",
+    "change",
+    "returns",
+    "name",
+    "law"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_yochanan_general",
+   "frame": "r_yochanan/plain",
+   "reading": {
+    "authority": "r_yochanan",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "law"
+   ],
+   "on": "named",
+   "fill": {
+    "dyed_fleece.law": "enactment"
+   },
+   "core": []
+  },
+  {
+   "row": "p_yochanan_lamb",
+   "frame": "r_yochanan/plain",
+   "reading": {
+    "authority": "r_yochanan",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "field",
+    "change",
+    "returns",
+    "name",
+    "law"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "whitened_wool.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "rema/plain",
+    "rema/magen_avraham",
+    "rema/sma",
+    "shulchan_arukh/gra",
+    "shulchan_arukh/siftei_kohen",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "planed_wood.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "rema/plain",
+    "rema/magen_avraham",
+    "rema/sma",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/siftei_kohen",
+    "shulchan_arukh/sma",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "dyed_wool.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "rema/plain",
+    "rema/magen_avraham",
+    "rema/sma",
+    "shulchan_arukh/siftei_kohen",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "palm.law",
+   "value": "enactment",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra",
+    "shulchan_arukh/siftei_kohen",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "aged_animal.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra",
+    "shulchan_arukh/siftei_kohen",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah"
+   ]
+  },
+  {
+   "slot": "changed_theft.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah"
+   ]
+  },
+  {
+   "slot": "planed_wood.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah"
+   ]
+  },
+  {
+   "slot": "bricks_coins.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name"
+   ]
+  },
+  {
+   "slot": "changed_theft.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "dyed_fleece.returns",
+   "value": "stays",
+   "needed_by": [
+    "r_yochanan/r_yaakov_bk_94b",
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "dyed_wool.returns",
+   "value": "stays",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "lamb_ram.name",
+   "value": "changed",
+   "needed_by": [
+    "rashba/plain",
+    "rema/plain",
+    "rema/magen_avraham",
+    "rema/sma",
+    "shulchan_arukh/siftei_kohen",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "shorn_ewe.returns",
+   "value": "returns",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/siftei_kohen",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "wasted_beyond.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra",
+    "shulchan_arukh/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "whitened_fleece.law",
+   "value": "enactment",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/siftei_kohen",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "aged_animal.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name"
+   ]
+  },
+  {
+   "slot": "bricks_coins.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "coins_melted.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "dyed_fleece.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "lamb_ram.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "lulav_leaves.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "palm.law",
+   "value": "torah",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name"
+   ]
+  },
+  {
+   "slot": "palm_beams.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "reversible.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "rema/plain",
+    "rema/magen_avraham",
+    "rema/sma",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "reversible.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "reversible.name",
+   "value": "same",
+   "needed_by": [
+    "rema/plain",
+    "rema/magen_avraham",
+    "rema/sma",
+    "l_rambam_thread_rev",
+    "l_tur_thread_rev"
+   ]
+  },
+  {
+   "slot": "shorn_ewe.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "stolen_lulav.law",
+   "value": "torah",
+   "needed_by": [
+    "shulchan_arukh/gra",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah"
+   ]
+  },
+  {
+   "slot": "stolen_matza.returns",
+   "value": "stays",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/gra",
+    "shulchan_arukh/siftei_kohen",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "wasted_animal.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "whitened_wool.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name"
+   ]
+  },
+  {
+   "slot": "wood_vessels.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma",
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "coins_melted.name",
+   "value": "changed",
+   "needed_by": [
+    "rav_papa/plain",
+    "rosh/plain",
+    "shulchan_arukh/siftei_kohen",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "dyed_wool.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/gra",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "harlots_hire.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma"
+   ]
+  },
+  {
+   "slot": "name_only.law",
+   "value": "torah",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah"
+   ]
+  },
+  {
+   "slot": "stolen_lulav.returns",
+   "value": "stays",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "shulchan_arukh/gra",
+    "shulchan_arukh/siftei_kohen",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "thread_garment.law",
+   "value": "enactment",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rambam/maggid_mishneh",
+    "rambam/sma"
+   ]
+  },
+  {
+   "slot": "changed_theft.returns",
+   "value": "stays",
+   "needed_by": [
+    "r_yonatan_b_elazar/tosafot #p_yonatan_yesh",
+    "rava/plain",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah"
+   ]
+  },
+  {
+   "slot": "coins_melted.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "lamb_ram.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "palm_beams.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "reversible.name",
+   "value": "changed",
+   "needed_by": [
+    "rashba/plain",
+    "rav_yosef/tosafot #p_yosef_name_great",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name"
+   ]
+  },
+  {
+   "slot": "voided_goods.change",
+   "value": "act",
+   "needed_by": [
+    "mishna_bk_96b/rav_huna",
+    "mishna_bk_96b/rav_yehuda",
+    "l_huna_wine_coin"
+   ]
+  },
+  {
+   "slot": "voided_goods.law",
+   "value": "enactment",
+   "needed_by": [
+    "rema/plain",
+    "rema/magen_avraham",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "voided_goods.name",
+   "value": "same",
+   "needed_by": [
+    "rema/plain",
+    "rema/magen_avraham",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "wasted_beyond.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "wood_vessels.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "bricks_coins.name",
+   "value": "same",
+   "needed_by": [
+    "rav_papa/plain",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name"
+   ]
+  },
+  {
+   "slot": "changed_theft.name",
+   "value": "changed",
+   "needed_by": [
+    "shulchan_arukh/siftei_kohen",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "lulav_leaves.law",
+   "value": "enactment",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "stolen_lulav.law",
+   "value": "enactment",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "stolen_lulav.name",
+   "value": "changed",
+   "needed_by": [
+    "shulchan_arukh/siftei_kohen",
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name"
+   ]
+  },
+  {
+   "slot": "stolen_lulav.returns",
+   "value": "returns",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name_sukkah",
+    "tosafot/plain #p_tosafot_planed_sukkah #p_tosafot_name_sukkah"
+   ]
+  },
+  {
+   "slot": "stolen_matza.law",
+   "value": "enactment",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "shulchan_arukh/sma"
+   ]
+  },
+  {
+   "slot": "stolen_matza.law",
+   "value": "torah",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "thread_garment.law",
+   "value": "torah",
+   "needed_by": [
+    "meiri/plain",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "thread_garment.name",
+   "value": "changed",
+   "needed_by": [
+    "l_rambam_thread_rev",
+    "l_tur_thread_rev"
+   ]
+  },
+  {
+   "slot": "whitened_fleece.name",
+   "value": "same",
+   "needed_by": [
+    "shulchan_arukh/siftei_kohen",
+    "tur/plain"
+   ]
+  },
+  {
+   "slot": "agent_grain.change",
+   "value": "name",
+   "needed_by": [
+    "rosh/plain"
+   ]
+  },
+  {
+   "slot": "agent_grain.returns",
+   "value": "returns",
+   "needed_by": [
+    "rif/plain"
+   ]
+  },
+  {
+   "slot": "beam.change",
+   "value": "itself",
+   "needed_by": [
+    "rav_yosef/tosafot #p_yosef_name_alone"
+   ]
+  },
+  {
+   "slot": "bricks_coins.name",
+   "value": "changed",
+   "needed_by": [
+    "rashba/plain"
+   ]
+  },
+  {
+   "slot": "changed_theft.name",
+   "value": "same",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_planed #p_tosafot_name"
+   ]
+  },
+  {
+   "slot": "dyed_fleece.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "dyed_fleece.name",
+   "value": "changed",
+   "needed_by": [
+    "shulchan_arukh/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "dyed_fleece.name",
+   "value": "same",
+   "needed_by": [
+    "mishna_chullin_135a/rava"
+   ]
+  },
+  {
+   "slot": "dyed_wool.returns",
+   "value": "returns",
+   "needed_by": [
+    "rashba/plain"
+   ]
+  },
+  {
+   "slot": "dyer_colour.returns",
+   "value": "returns",
+   "needed_by": [
+    "rosh/plain"
+   ]
+  },
+  {
+   "slot": "harlots_hire.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "name_only.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "name_only.returns",
+   "value": "returns",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "name_only.returns",
+   "value": "stays",
+   "needed_by": [
+    "rashba/plain"
+   ]
+  },
+  {
+   "slot": "shorn_ewe.change",
+   "value": "itself",
+   "needed_by": [
+    "rosh/plain"
+   ]
+  },
+  {
+   "slot": "shorn_ewe.law",
+   "value": "enactment",
+   "needed_by": [
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "shorn_ewe.name",
+   "value": "changed",
+   "needed_by": [
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "shorn_ewe.returns",
+   "value": "stays",
+   "needed_by": [
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "stolen_challah.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "stolen_challah.returns",
+   "value": "stays",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "stolen_matza.name",
+   "value": "changed",
+   "needed_by": [
+    "shulchan_arukh/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "tzitzit_wool.name",
+   "value": "changed",
+   "needed_by": [
+    "rema/magen_avraham"
+   ]
+  },
+  {
+   "slot": "voided_goods.change",
+   "value": "name",
+   "needed_by": [
+    "rosh/plain"
+   ]
+  },
+  {
+   "slot": "wasted_animal.law",
+   "value": "enactment",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "whitened_fleece.law",
+   "value": "torah",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "whitened_fleece.name",
+   "value": "changed",
+   "needed_by": [
+    "mishna_chullin_135a/rava"
+   ]
+  }
+ ]
+}

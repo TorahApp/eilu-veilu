@@ -1,0 +1,115 @@
+{
+ "case": {
+  "id": "coins_melted",
+  "title": "Bricks crushed, coins melted",
+  "summary": "He made a robbed brick into earth, or coins into silver. If he makes a brick or coins again, they are new ones. Does he acquire it?",
+  "refs": [
+   "Bava Kamma 96b:3",
+   "Bava Kamma 96b:4",
+   "Bava Kamma 96b:5",
+   "Mishneh Torah, Robbery and Lost Property 2:12",
+   "Shulchan Arukh, Choshen Mishpat 360:6"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "act",
+   "returns": "stays"
+  },
+  "features_note": "'האי לבינתא אחריתי הוא, ופנים חדשות באו לכאן' (Bava Kamma 96b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_papa_melted",
+   "authority": "rav_papa",
+   "case": "coins_melted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 96b:3",
+    "Bava Kamma 96b:4"
+   ],
+   "quote_he": "לבינתא ועבדיה עפרא – קני"
+  },
+  {
+   "id": "p_rosh_melted",
+   "authority": "rosh",
+   "case": "coins_melted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 9:4:1"
+   ],
+   "quote_he": "לבינתא ועבדיה עפרא קני"
+  },
+  {
+   "id": "p_rambam_melted",
+   "authority": "rambam",
+   "case": "coins_melted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:12"
+   ],
+   "quote_he": "שאם יעשם מעות אחרות פנים חדשות הן"
+  },
+  {
+   "id": "p_meiri_melted",
+   "authority": "meiri",
+   "case": "coins_melted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 96b:2"
+   ],
+   "quote_he": "ואם גזל לבנה ועשאו עפר קנה"
+  },
+  {
+   "id": "p_tur_melted",
+   "authority": "tur",
+   "case": "coins_melted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 360:4"
+   ],
+   "quote_he": "לבינה ועשאה עפר קנאה שאם יחזיר ויעשה לבינה פנים חדשות באו לכאן"
+  },
+  {
+   "id": "p_sa_melted",
+   "authority": "shulchan_arukh",
+   "case": "coins_melted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:6"
+   ],
+   "quote_he": "שאם יעשה מעות אחרות פנים חדשות הן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_papa_melted",
+   "type": "rules_like",
+   "from": "p_rambam_melted",
+   "to": "p_papa_melted",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 2:12:2"
+   ],
+   "quote_he": "מפורש במימרות דרב פפא ורבא הנזכרות",
+   "evidence": "commentator"
+  }
+ ]
+}

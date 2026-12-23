@@ -1,0 +1,91 @@
+{
+ "case": {
+  "id": "lulav_leaves",
+  "title": "A palm branch pulled apart",
+  "summary": "He robbed a palm branch and pulled off its leaves, or took leaves and split them for a brush.",
+  "refs": [
+   "Bava Kamma 96a:10",
+   "Bava Kamma 96a:11",
+   "Bava Kamma 96b:2",
+   "Mishneh Torah, Robbery and Lost Property 2:14",
+   "Shulchan Arukh, Choshen Mishpat 360:10"
+  ],
+  "features": {
+   "field": "theft",
+   "change": "act",
+   "returns": "stays",
+   "name": "changed"
+  },
+  "features_note": "'דמעיקרא ״לוליבא״ מיקרי, והשתא ״הוצי״' (Bava Kamma 96a:10); 'שאינו חוזר לברייתו בשום צד' (Maggid Mishneh 2:14:3)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_lulav",
+   "authority": "rava",
+   "case": "lulav_leaves",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 96a:10"
+   ],
+   "quote_he": "לוליבא ועבדינהו הוצי – קני",
+   "note": "Rav Papa asks about one whose central leaf was split; in the second version it counts as taken off (96a:11-96b:2)."
+  },
+  {
+   "id": "p_rambam_lulav",
+   "authority": "rambam",
+   "case": "lulav_leaves",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:14"
+   ],
+   "quote_he": "גזל לולב והפריד עליו קנה העלים"
+  },
+  {
+   "id": "p_tur_lulav",
+   "authority": "tur",
+   "case": "lulav_leaves",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 360:4"
+   ],
+   "quote_he": "גזל לולב והפליג העלין מן השדרה קנה",
+   "note": "He adds that splitting the central leaf (תיומת) acquires."
+  },
+  {
+   "id": "p_sa_lulav",
+   "authority": "shulchan_arukh",
+   "case": "lulav_leaves",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 360:10"
+   ],
+   "quote_he": "גזל לולב והפריד עליו קנה העלין"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_rava_lulav",
+   "type": "rules_like",
+   "from": "p_rambam_lulav",
+   "to": "p_rava_lulav",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 2:14:2"
+   ],
+   "quote_he": "גזל לולב וכו'. שם",
+   "evidence": "commentator"
+  }
+ ]
+}
