@@ -1,0 +1,114 @@
+{
+ "case": {
+  "id": "sale_on_shabbat",
+  "title": "Sale made on Shabbat",
+  "summary": "He sold or gave something on Shabbat or Yom Tov, by a kinyan. The Sages forbade it.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 195:11",
+   "Shulchan Arukh, Choshen Mishpat 235:28",
+   "Rif Beitzah 20b:4"
+  ],
+  "features": {
+   "level": "rabbinic",
+   "where": "outside",
+   "kind": "money"
+  },
+  "features_note": "'Though he is lashed for having gone against the Sages' (Choshen Mishpat 235:28). The Taz (Choshen Mishpat 208:1): 'the prohibition is because the day causes it'. Whether a verse decides it is left blank: the Sha'ar HaMelekh's second answer learns from 'it is holy, and what is made on it is not holy' that every act forbidden on Shabbat takes effect, and his first needs no verse."
+ },
+ "positions": [
+  {
+   "id": "p_rif_shabbat_sale",
+   "authority": "rif",
+   "case": "sale_on_shabbat",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Beitzah 20b:4"
+   ],
+   "quote_he": "דמאן דעבר ואקני בשבת מקרקעי או מטלטלי הקנאתו הקנאה",
+   "note": "He learns it from the Yerushalmi: of all these, 'whatever they did is done', by mistake or on purpose."
+  },
+  {
+   "id": "p_rambam_shabbat_sale",
+   "authority": "rambam",
+   "case": "sale_on_shabbat",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 30:7",
+    "Mishneh Torah, Sabbath 23:15"
+   ],
+   "quote_he": "אף על פי שמכין אותו מעשיו קימין"
+  },
+  {
+   "id": "p_sa_shabbat_sale",
+   "authority": "shulchan_arukh",
+   "case": "sale_on_shabbat",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 195:11",
+    "Shulchan Arukh, Choshen Mishpat 235:28"
+   ],
+   "quote_he": "ואם קנו אע\"פ שעשו עבירה קנו"
+  },
+  {
+   "id": "p_shach_shabbat_sale",
+   "authority": "siftei_kohen",
+   "case": "sale_on_shabbat",
+   "stance": "ein",
+   "conditions": "Because it could have been done in a permitted way, on another day.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 208:2:1"
+   ],
+   "quote_he": "שאני בכל הני כיון דאפשר לעשות בהיתר",
+   "note": "The Ketzot (208:1:1) objects: teruma before the first fruits could also have been done in the right order, and the Gemara still raises it against Rava."
+  },
+  {
+   "id": "p_taz_shabbat_sale",
+   "authority": "turei_zahav",
+   "case": "sale_on_shabbat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "where": [
+      "outside"
+     ]
+    },
+    "text": "Where the day causes the prohibition, and not the thing itself."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1"
+   ],
+   "quote_he": "משא\"כ במוכר בשבת שהאיסור מצד שהיום גורם"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_rif_shabbat",
+   "type": "rules_like",
+   "from": "p_rambam_shabbat_sale",
+   "to": "p_rif_shabbat_sale",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 30:7:1"
+   ],
+   "quote_he": "הקנאתו הקנאה עד כאן בהלכות",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

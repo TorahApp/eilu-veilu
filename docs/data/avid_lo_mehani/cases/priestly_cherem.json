@@ -1,0 +1,132 @@
+{
+ "case": {
+  "id": "priestly_cherem",
+  "title": "Redeeming priests' cherem",
+  "summary": "Property devoted to the priests (חרמי כהנים) 'shall not be sold and shall not be redeemed'. The Mishna: it has no redemption, and goes to the kohen.",
+  "refs": [
+   "Temurah 5a:16",
+   "Temurah 5a:17",
+   "Temurah 5b:1"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "undone"
+  },
+  "features_note": "'לא ימכר ולא יגאל' (5a:16) forbids the redeeming itself. The verse 'it is most holy' (5a:17) keeps it as it is, on the answer given for Abaye."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_cherem",
+   "authority": "mishna_temurah_5a_cherem",
+   "case": "priestly_cherem",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:16"
+   ],
+   "quote_he": "חרמי כהנים אין פודין אותם, אלא נותנין לכהן"
+  },
+  {
+   "id": "p_abaye_cherem",
+   "authority": "abaye",
+   "case": "priestly_cherem",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "undone"
+     ]
+    },
+    "text": "Here a verse undoes the act."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:17"
+   ],
+   "quote_he": "שאני התם, דאמר רחמנא ״קדש קדשים הוא״ — בהווייתו יהא",
+   "note": "'It is': it stays as it is. Tosafot (5b:1:1), of Abaye: in the end he can learn this from the tithe, which is learned from the firstborn, and then he does not need the word here."
+  },
+  {
+   "id": "p_rava_cherem",
+   "authority": "rava",
+   "case": "priestly_cherem",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:1"
+   ],
+   "quote_he": "ולרבא, האי ״הוא״ למעוטי בכור",
+   "note": "He needs no verse for this. 'It' teaches that a firstborn, unlike this, may be sold."
+  },
+  {
+   "id": "p_rambam_cherem",
+   "authority": "rambam",
+   "case": "priestly_cherem",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 6:4"
+   ],
+   "quote_he": "וחרמי כהנים אין להן פדיון לעולם אלא נתנין לכהנים כתרומה",
+   "note": "Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_cherem_answer",
+   "type": "defeats_inference",
+   "from": "p_abaye_cherem",
+   "to": "p_tanna_cherem",
+   "refs": [
+    "Temurah 5a:17"
+   ],
+   "quote_he": "שאני התם, דאמר רחמנא ״קדש קדשים הוא״ — בהווייתו יהא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_cherem_kashya",
+   "type": "contradicts",
+   "from": "p_abaye_cherem",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5a:16"
+   ],
+   "quote_he": "אלמא לא מהני, תיובתא דאביי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5a:17"
+    ],
+    "quote_he": "שאני התם, דאמר רחמנא ״קדש קדשים הוא״ — בהווייתו יהא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Abaye, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_cherem_rule",
+   "type": "follows_from",
+   "from": "p_rava_cherem",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 5b:1"
+   ],
+   "quote_he": "ולרבא, האי ״הוא״ למעוטי בכור",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

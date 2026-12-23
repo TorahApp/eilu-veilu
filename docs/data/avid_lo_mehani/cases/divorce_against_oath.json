@@ -1,0 +1,107 @@
+{
+ "case": {
+  "id": "divorce_against_oath",
+  "title": "Divorce against his oath",
+  "summary": "He swore not to divorce his wife, and divorced her. Tosafot: why does the Gemara not say that this is where Abaye and Rava differ?",
+  "refs": [
+   "Tosafot on Temurah 6a:14:1"
+  ],
+  "features": {
+   "level": "oath",
+   "kind": "marriage",
+   "verse": "none"
+  },
+  "features_note": "'He made up the prohibition himself' (Tosafot 6a:14:1). Where the prohibition lies is not said."
+ },
+ "positions": [
+  {
+   "id": "p_rava_oath_get_ask",
+   "authority": "rava",
+   "case": "divorce_against_oath",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "deflected",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Temurah 6a:14:1"
+   ],
+   "quote_he": "ולרבא לא מהני גירושין כיון דעבר אמימרא דרחמנא",
+   "note": "What Tosafot's question supposes."
+  },
+  {
+   "id": "p_abaye_oath_get",
+   "authority": "abaye",
+   "case": "divorce_against_oath",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Temurah 6a:14:1"
+   ],
+   "quote_he": "דלאביי מהני"
+  },
+  {
+   "id": "p_rava_oath_get",
+   "authority": "rava",
+   "case": "divorce_against_oath",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "level": [
+      "oath"
+     ]
+    },
+    "text": "Where he made up the prohibition himself, by his oath."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Temurah 6a:14:1"
+   ],
+   "quote_he": "אלא שהוא בדה את האיסור בכה\"ג לא אמר רבא דלא מהני"
+  },
+  {
+   "id": "p_rava_oath_get_ketzot",
+   "authority": "rava",
+   "case": "divorce_against_oath",
+   "stance": "ein",
+   "conditions": "Only of divorce: a get frees her in any case, and once the oath is broken nothing forbids him any longer, so he need not take her back.",
+   "conditions_evidence": "commentator",
+   "according_to": "ketzot_hachoshen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 208:1:1"
+   ],
+   "quote_he": "אבל גבי איסור שבדה כיון דע\"כ הגט מהני תו ל\"ש בזה אי עביד ל\"מ שיצטרך להחזירה",
+   "note": "So Tosafot do not mean that a sale against an oath stands."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_oath_get_answer",
+   "type": "defeats_inference",
+   "from": "p_rava_oath_get",
+   "to": "p_rava_oath_get_ask",
+   "refs": [
+    "Tosafot on Temurah 6a:14:1"
+   ],
+   "quote_he": "כיון שאין האיסור כמו לא יוכל לשלחה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_oath_get_alt",
+   "type": "alternative_reading",
+   "from": "p_rava_oath_get_ketzot",
+   "to": "p_rava_oath_get",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 208:1:1"
+   ],
+   "quote_he": "דהתוס' לא מחלקו בין איסור תורה לאיסור שבדה אלא לענין חזרה",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "case": {
+  "id": "slaughter_on_shabbat",
+  "title": "Slaughter on Shabbat",
+  "summary": "He slaughtered on Shabbat or Yom Kippur. The Mishna: though he is liable for his life, his slaughter is valid.",
+  "refs": [
+   "Chullin 14a:1"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "outside",
+   "kind": "slaughter"
+  },
+  "features_note": "'Though he is liable for his life' (14a:1). The Sha'ar HaMelekh (Divorce 3:19:1): the act itself is not forbidden, the day causes it. Whether a verse decides it is disputed between his own two answers, so that value is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_shabbat_slaughter",
+   "authority": "mishna_chullin_14a",
+   "case": "slaughter_on_shabbat",
+   "stance": "ein",
+   "according_to": "shaar_hamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1",
+    "Chullin 14a:1"
+   ],
+   "quote_he": "אע\"פ שמתחייב בנפשו שחיטתו כשירה",
+   "note": "The Gemara in Chullin does not raise our rule. The Sha'ar HaMelekh, and before him the Maharashdam whom he quotes, ask why it is not void by Rava's rule."
+  },
+  {
+   "id": "p_rava_shabbat_slaughter",
+   "authority": "rava",
+   "case": "slaughter_on_shabbat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "where": [
+      "outside"
+     ]
+    },
+    "text": "Where the act itself is not forbidden and the day causes it."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "shaar_hamelech",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "ויומא הוא דקא גרים אז כ\"ע מודו דמהני"
+  },
+  {
+   "id": "p_rava_shabbat_slaughter_verse",
+   "authority": "rava",
+   "case": "slaughter_on_shabbat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "shaar_hamelech",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "גבי שבת אית ליה דהשחיטה כשרה דהיא קדש ואין מעשי' קדש",
+   "note": "His second answer, which he gives for Tosafot: a verse says of Shabbat that it is holy and what is made on it is not. He learns from it to every act forbidden on Shabbat."
+  },
+  {
+   "id": "p_rambam_shabbat_slaughter",
+   "authority": "rambam",
+   "case": "slaughter_on_shabbat",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ritual Slaughter 1:29"
+   ],
+   "quote_he": "אף על פי שאלו היה מזיד היה מתחיב בנפשו או מתחיב מלקות על יום הכפורים שחיטתו כשרה",
+   "note": "He writes it of one who slaughtered by mistake."
+  },
+  {
+   "id": "p_sa_shabbat_slaughter",
+   "authority": "shulchan_arukh",
+   "case": "slaughter_on_shabbat",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 11:2"
+   ],
+   "quote_he": "אע\"פ שאילו היה מזיד בשבת מתחייב בנפשו והיה לוקה ביו\"כ שחיטתו כשרה",
+   "note": "'Though, had he done it on purpose, he would be liable for his life': he speaks of one who did not act deliberately."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_slaughter_kashya",
+   "type": "contradicts",
+   "from": "p_rava_shabbat_slaughter",
+   "to": "p_rava_rule",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "ואמאי נימא כ\"מ דא\"ר ל\"ת אי עביד לא מהני ואין כאן שחיטה",
+   "evidence": "commentator",
+   "raised_by": "shaar_hamelech",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+    ],
+    "quote_he": "דע\"כ לא קאמר רבא דלא מהני אלא היכא דהמעשה עצמו הוא האיסור",
+    "evidence": "commentator",
+    "according_to": "shaar_hamelech",
+    "note": "Rava speaks only where the act itself is the prohibition."
+   }
+  },
+  {
+   "id": "l_slaughter_alt",
+   "type": "alternative_reading",
+   "from": "p_rava_shabbat_slaughter_verse",
+   "to": "p_rava_shabbat_slaughter",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "אמר קרא כי קדש היא לכם היא קדש ואין מעשי' קדש",
+   "evidence": "commentator"
+  }
+ ]
+}

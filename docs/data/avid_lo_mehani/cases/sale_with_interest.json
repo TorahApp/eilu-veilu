@@ -1,0 +1,199 @@
+{
+ "case": {
+  "id": "sale_with_interest",
+  "title": "Sale with interest added",
+  "summary": "He raised the price because the buyer would pay later, or fixed a price for produce before the market opened. The parties made a kinyan. Is the sale undone because it was made in prohibition?",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 208:1",
+   "Tur, Choshen Mishpat 208:1",
+   "Rosh on Bava Metzia 5:19:1"
+  ],
+  "features": {
+   "where": "term",
+   "kind": "money",
+   "verse": "none"
+  },
+  "features_note": "The Taz (Choshen Mishpat 208:1): 'the prohibition is not in the sale itself but in the added money'. The level is left blank: the Rambam (Creditor and Debtor 8:1) calls it dust of interest, and the codes here speak of a sale made in prohibition in general."
+ },
+ "positions": [
+  {
+   "id": "p_hai_interest_sale",
+   "authority": "rav_hai",
+   "case": "sale_with_interest",
+   "stance": "ein",
+   "according_to": "rosh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Bava Metzia 5:19:1"
+   ],
+   "quote_he": "ואין יכול לבטל המקח בשביל שנעשה באיסור",
+   "note": "From his responsum. The Rashba quotes it as well."
+  },
+  {
+   "id": "p_rosh_interest_sale",
+   "authority": "rosh",
+   "case": "sale_with_interest",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 5:19:1"
+   ],
+   "quote_he": "ולא אמרי' כיון דנעשה באיסור נתבטל המקח",
+   "note": "He says this in explaining Rava, and joins Rav Hai's ruling to it."
+  },
+  {
+   "id": "p_rashba_interest_sale",
+   "authority": "rashba",
+   "case": "sale_with_interest",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Metzia 65a:1"
+   ],
+   "quote_he": "אלא אם קנו באחד מדרכי הקניות המקח קיים"
+  },
+  {
+   "id": "p_tur_interest_sale",
+   "authority": "tur",
+   "case": "sale_with_interest",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 208:1"
+   ],
+   "quote_he": "דאין אחד מהן יכול לומר המקח בטל כיון שנעשה באיסור"
+  },
+  {
+   "id": "p_rambam_interest_sale",
+   "authority": "rambam",
+   "case": "sale_with_interest",
+   "stance": "ein",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "דהא מקח שנעשה באיסור לא נתבטל המקח לגמרי",
+   "note": "Of the Rambam's words 'or he takes back what he sold' (Creditor and Debtor 8:1): that is the seller's choice, and not because the sale is void."
+  },
+  {
+   "id": "p_sa_interest_sale",
+   "authority": "shulchan_arukh",
+   "case": "sale_with_interest",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 208:1",
+    "Shulchan Arukh, Yoreh De'ah 175:8"
+   ],
+   "quote_he": "ואין אחד מהם יכול לבטל המקח",
+   "note": "At the permitted price. The buyer may withdraw and not pay the higher market price. He says the same in Yoreh De'ah."
+  },
+  {
+   "id": "p_mlm_interest_sale",
+   "authority": "mishneh_lamelech",
+   "case": "sale_with_interest",
+   "stance": "ein",
+   "conditions": "Because the interest is returned, nothing forbidden remains in the sale.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "ליכא איסורא בקיום המקח שהמקח אינו אסור מצד עצמו"
+  },
+  {
+   "id": "p_taz_interest_sale",
+   "authority": "turei_zahav",
+   "case": "sale_with_interest",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "where": [
+      "term"
+     ]
+    },
+    "text": "Where only the added money is forbidden, and not the sale itself."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1"
+   ],
+   "quote_he": "אין האיסור בעיקר מכירה רק בתוס' דמים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rosh_hai",
+   "type": "follows_from",
+   "from": "p_hai_interest_sale",
+   "to": "p_rava_cloak",
+   "refs": [
+    "Rosh on Bava Metzia 5:19:1"
+   ],
+   "quote_he": "מכאן פסק רב האי גאון",
+   "evidence": "commentator",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_taz_kashya",
+   "type": "contradicts",
+   "from": "p_taz_interest_sale",
+   "to": "p_taz_rule",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1"
+   ],
+   "quote_he": "דהמקח קיים ולא אמרינן אי עביד לא מהני",
+   "evidence": "commentator",
+   "raised_by": "turei_zahav",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1"
+    ],
+    "quote_he": "דדוקא ביש ריעותא בעיקר המעשה הוי כאלו לא נעשה",
+    "evidence": "commentator",
+    "according_to": "turei_zahav",
+    "note": "The rule is only for a flaw in the act itself."
+   },
+   "note": "He asks it from a sale on Shabbat, and answers for that case, a sale against an oath and a sale with interest together."
+  },
+  {
+   "id": "l_mlm_kashya",
+   "type": "contradicts",
+   "from": "p_mlm_interest_sale",
+   "to": "p_mishneh_lamelech_rule",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "היכי אמרינן הכא שמקח שנעשה באיסור המקח קיים",
+   "evidence": "commentator",
+   "raised_by": "mishneh_lamelech",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+    ],
+    "quote_he": "דהתם שאני שקיום הדבר הוא האיסור",
+    "evidence": "commentator",
+    "according_to": "mishneh_lamelech",
+    "note": "In Temurah the standing of the thing is itself the prohibition. Here he returns the interest, and nothing forbidden is left in the sale."
+   }
+  }
+ ]
+}

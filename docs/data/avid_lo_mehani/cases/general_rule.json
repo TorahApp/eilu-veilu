@@ -1,0 +1,335 @@
+{
+ "case": {
+  "id": "general_rule",
+  "title": "The rule itself",
+  "summary": "The Torah says not to do something, and he did it. Abaye: his act takes effect, for otherwise why is he lashed? Rava: it takes no effect at all, and he is lashed for having gone against what the Torah said.",
+  "refs": [
+   "Temurah 4b:14",
+   "Temurah 6a:14",
+   "Temurah 6b:6"
+  ],
+  "features": {
+   "level": "torah",
+   "verse": "none"
+  },
+  "features_note": "'Whatever the Torah said not to do' (Temurah 4b:14): a Torah prohibition, stated with no verse of its own. Where the prohibition lies and what kind of act it is are left out: the rule is stated for all of them."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_rule",
+   "authority": "abaye",
+   "case": "general_rule",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works",
+      "none"
+     ]
+    },
+    "text": "Except where a verse undoes the act, as Rashi puts it."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Temurah 4b:14",
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "כל מילתא דאמר רחמנא לא תעביד, אם עביד — מהני",
+   "note": "His proof: if it took no effect, why would he be lashed? The exception is seen from the Gemara's answers for him, and Rashi (6b:6:1) states it: 'בר מהיכא דכתיבי קראי'."
+  },
+  {
+   "id": "p_rava_rule",
+   "authority": "rava",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "undone",
+      "none"
+     ]
+    },
+    "text": "Except where a verse makes the act work, as Rashi puts it."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Temurah 4b:14",
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "לא מהני מידי, והאי דלקי — משום דעבר אמימרא דרחמנא הוא",
+   "note": "Rashi (6b:6:1) states the exception: 'ולרבא לא קני אלא היכא דכתיבי קראי'."
+  },
+  {
+   "id": "p_rosh_rule",
+   "authority": "rosh",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": "Of commandments, which no one can annul. An enactment or a ban, which can be released, is different.",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 230:4:1",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 228:44",
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "היינו במצות שאי אפשר לבטלן",
+   "note": "From his responsa, as the Shakh and the Taz quote them. The Mishneh LaMelech proves from another responsum that he rules like Rava."
+  },
+  {
+   "id": "p_mishneh_lamelech_rule",
+   "authority": "mishneh_lamelech",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": "Where the thing can stand only through the prohibition, as with temura.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "ופשיטא דהלכה כרבא לגבי אביי",
+   "note": "'שקיום הדבר הוא האיסור ואי אפשר להתקיים הדבר אלא בעבור האיסור'."
+  },
+  {
+   "id": "p_shaar_rule",
+   "authority": "shaar_hamelech",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "where": [
+      "act"
+     ]
+    },
+    "text": "Where the act itself is what is forbidden, as in robbery and temura, and not where the day causes it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "דאביי ורבא הלכה כרבא כדקי\"ל בעלמא",
+   "note": "'דע\"כ לא קאמר רבא דלא מהני אלא היכא דהמעשה עצמו הוא האיסור'."
+  },
+  {
+   "id": "p_rambam_rule_shaar",
+   "authority": "rambam",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "where": [
+      "act"
+     ]
+    },
+    "text": "Where the act itself is what is forbidden: so he limits Rava's rule, and by this he explains the Rambam's law of the get."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "shaar_hamelech",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "דרבינו פסק כרבא דאביי ורבא הלכה כרבא",
+   "note": "The Rambam does not state the rule as such; see his law of land sold forever. The Sha'ar HaMelekh finds the same view in the Maggid Mishneh (Robbery 1:9)."
+  },
+  {
+   "id": "p_rambam_rule_yafeh",
+   "authority": "rambam",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "maharsham_yafeh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1",
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "דפסק כאביי דאמר מהני",
+   "note": "Known here only from the two works that quote his manuscript responsum. He has two proofs, as the Mishneh LaMelech reports: the Rambam's law of a get written on a holy day, and Rashi on the words 'whether a change acquires' (Temurah 6b:6:1)."
+  },
+  {
+   "id": "p_rambam_rule_lechem",
+   "authority": "rambam",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "lechem_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Lechem Mishneh on Mishneh Torah, Firstlings 6:5:1"
+   ],
+   "quote_he": "הכא פסק רבינו ז\"ל כאביי",
+   "note": "Because the Gemara ends by placing the dispute in whether a change acquires, and the law is that it does."
+  },
+  {
+   "id": "p_taz_rule",
+   "authority": "turei_zahav",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "where": [
+      "act"
+     ]
+    },
+    "text": "Where the thing is forbidden in itself. Where something else forbids it, such as the day or an oath, it takes effect."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1"
+   ],
+   "quote_he": "דכל שיש איסור בענין מצד עצמו אומרים אי עביד לא מהני",
+   "note": "'Only where the flaw is in the act itself is it as though it had not been done.' He applies it to what the Sages forbade too: his example is Rav Yosef's ruling on the yavam's sale."
+  },
+  {
+   "id": "p_rashba_rule",
+   "authority": "rashba",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Kiddushin 67b:4",
+    "Tosafot HaRosh on Kiddushin 67b:1"
+   ],
+   "quote_he": "והא קיימא לן כרבא דאמר פרק קמא דתמורה",
+   "note": "Said within a question: if the law is like Rava, why is a verse needed to say that betrothal does not take hold in a father's wife? He gives the answer of Tosafot: once a verse showed that betrothal holds with a High Priest's widow, one might have learned from her to the father's wife. Tosafot HaRosh ask and answer the same."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rashba_like_rava",
+   "type": "follows_from",
+   "from": "p_rashba_rule",
+   "to": "p_rava_rule",
+   "refs": [
+    "Rashba on Kiddushin 67b:4"
+   ],
+   "quote_he": "קיימא לן כרבא",
+   "evidence": "explicit",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_rule_dispute",
+   "type": "opposes",
+   "from": "p_rava_rule",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 4b:14"
+   ],
+   "quote_he": "רבא אמר: לא מהני מידי",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_shaar_like",
+   "type": "rules_like",
+   "from": "p_rambam_rule_shaar",
+   "to": "p_rava_rule",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "דרבינו פסק כרבא",
+   "evidence": "commentator",
+   "according_to": "shaar_hamelech"
+  },
+  {
+   "id": "l_rambam_yafeh_like",
+   "type": "rules_like",
+   "from": "p_rambam_rule_yafeh",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "דפסק כאביי דאמר מהני",
+   "evidence": "commentator",
+   "according_to": "maharsham_yafeh"
+  },
+  {
+   "id": "l_rambam_lechem_like",
+   "type": "rules_like",
+   "from": "p_rambam_rule_lechem",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Lechem Mishneh on Mishneh Torah, Firstlings 6:5:1"
+   ],
+   "quote_he": "הכא פסק רבינו ז\"ל כאביי",
+   "evidence": "commentator",
+   "according_to": "lechem_mishneh"
+  },
+  {
+   "id": "l_rambam_yafeh_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_rule_yafeh",
+   "to": "p_rambam_rule_shaar",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "ומעתה נתיישב הכל ואין הכרע דרבינו פוסק כאביי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_lechem_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_rule_lechem",
+   "to": "p_rambam_rule_shaar",
+   "refs": [
+    "Lechem Mishneh on Mishneh Torah, Firstlings 6:5:1"
+   ],
+   "quote_he": "לא קי\"ל כרבא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_mlm_like_rava",
+   "type": "follows_from",
+   "from": "p_mishneh_lamelech_rule",
+   "to": "p_rava_rule",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "ופשיטא דהלכה כרבא לגבי אביי",
+   "evidence": "commentator",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_shaar_like_rava",
+   "type": "follows_from",
+   "from": "p_shaar_rule",
+   "to": "p_rava_rule",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "דאביי ורבא הלכה כרבא",
+   "evidence": "commentator",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_yafeh_rule_from_get",
+   "type": "follows_from",
+   "from": "p_rambam_rule_yafeh",
+   "to": "p_rambam_get_day_yafeh",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "הנה מכאן הוכיח מוהר\"ש יפה",
+   "evidence": "commentator",
+   "basis": "derivation"
+  }
+ ]
+}

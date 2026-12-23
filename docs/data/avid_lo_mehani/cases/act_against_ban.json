@@ -1,0 +1,79 @@
+{
+ "case": {
+  "id": "act_against_ban",
+  "title": "Act against communal ban",
+  "summary": "A community made an enactment under a ban, and then acted against it without releasing it: a court sold seats in the synagogue, and deeds were written in a new way. Do the sale and the deeds stand?",
+  "refs": [
+   "Turei Zahav on Shulchan Arukh, Yoreh De'ah 228:44"
+  ],
+  "features": {
+   "level": "ban",
+   "verse": "none"
+  },
+  "features_note": "'An enactment under a ban' (Taz, Yoreh De'ah 228:44). Where the prohibition lies is not said, and the acts are of two kinds, so those are left blank."
+ },
+ "positions": [
+  {
+   "id": "p_rosh_ban_early",
+   "authority": "rosh",
+   "case": "act_against_ban",
+   "stance": "yesh",
+   "according_to": "turei_zahav",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 228:44"
+   ],
+   "quote_he": "ואם לא בטלו החרם הראשון אין המכירה מכירה",
+   "note": "Of seats in the synagogue, sold by the court under a second enactment, when a first ban against selling them had not been released (responsa 5:4). The Taz: at that time he thought the sale void because of Temurah, and later he changed his mind ('הדר ביה')."
+  },
+  {
+   "id": "p_rosh_ban",
+   "authority": "rosh",
+   "case": "act_against_ban",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "level": [
+      "ban"
+     ]
+    },
+    "text": "Because an enactment or a ban can be released."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 228:44",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 230:4:1"
+   ],
+   "quote_he": "משא\"כ כאן שאפשר לבטלה מודה רבא דמהני מה דעביד",
+   "note": "Of deeds written under a second enactment while the first ban still stood (responsa 9:4). The Shakh carries the distinction over to one who swore not to sell and sold. The Taz only compares the two; his own ground for the oath is that it, and not the sale, is what forbids."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rosh_two_bans",
+   "type": "contradicts",
+   "from": "p_rosh_ban_early",
+   "to": "p_rosh_ban",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 228:44"
+   ],
+   "quote_he": "אלא אי קשיא הא קשיא מתשובת הרא\"ש",
+   "evidence": "commentator",
+   "raised_by": "turei_zahav",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Yoreh De'ah 228:44"
+    ],
+    "quote_he": "אבל בכלל ט' הדר ביה",
+    "evidence": "commentator",
+    "according_to": "turei_zahav",
+    "note": "The Rosh changed his mind."
+   }
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "case": {
+  "id": "teruma_other_kind",
+  "title": "Teruma from another kind",
+  "summary": "He set aside teruma from one kind for another. The Mishna: his teruma is not teruma.",
+  "refs": [
+   "Temurah 5a:11",
+   "Temurah 5a:12",
+   "Temurah 5a:13",
+   "Temurah 5a:14",
+   "Temurah 5a:15"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "undone"
+  },
+  "features_note": "'ליתן חלב לזה וחלב לזה' (5a:11). The verse 'their first' (5a:12) voids it, on the answer given for Abaye."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_teruma_kind",
+   "authority": "mishna_terumot_2",
+   "case": "teruma_other_kind",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:11"
+   ],
+   "quote_he": "אין תורמין ממין על שאינו מינו, ואם תרם — אין תרומתו תרומה"
+  },
+  {
+   "id": "p_abaye_teruma_kind",
+   "authority": "abaye",
+   "case": "teruma_other_kind",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "undone"
+     ]
+    },
+    "text": "Here a verse undoes the act."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:12"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״ראשיתם״ — ראשית לזה וראשית לזה"
+  },
+  {
+   "id": "p_ilaa_teruma_kind",
+   "authority": "r_ilaa",
+   "case": "teruma_other_kind",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:12"
+   ],
+   "quote_he": "וכן אמר רבי אילעא: ״ראשית״",
+   "note": "The Gemara notes that he learns it from the same word."
+  },
+  {
+   "id": "p_rava_teruma_kind",
+   "authority": "rava",
+   "case": "teruma_other_kind",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:13",
+    "Temurah 5a:14"
+   ],
+   "quote_he": "כי תרים מהאי אהאי — לא לקי. כתב רחמנא ״ראשית״",
+   "note": "It is void by his rule. The verse is needed for wine and grain, or grain and grain, where 'best' is written only once: without it he would not be lashed. In the other version (5a:15) one would think that he may set aside from one for the other."
+  },
+  {
+   "id": "p_rambam_teruma_kind",
+   "authority": "rambam",
+   "case": "teruma_other_kind",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 5:2"
+   ],
+   "quote_he": "אין תורמין ממין על שאינו מינו",
+   "note": "'And if he set it aside, it is not teruma.' He cites a verse, 'as the grain from the threshing floor'. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  },
+  {
+   "id": "p_sa_teruma_kind",
+   "authority": "shulchan_arukh",
+   "case": "teruma_other_kind",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:53"
+   ],
+   "quote_he": "אין תורמין ממין על שאינו מינו ואם תרם אין תרומתו תרומה",
+   "note": "Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_teruma_kind_answer",
+   "type": "defeats_inference",
+   "from": "p_abaye_teruma_kind",
+   "to": "p_tanna_teruma_kind",
+   "refs": [
+    "Temurah 5a:12"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״ראשיתם״ — ראשית לזה וראשית לזה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_teruma_kind_kashya",
+   "type": "contradicts",
+   "from": "p_abaye_teruma_kind",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5a:11"
+   ],
+   "quote_he": "אלמא לא מהני, תיובתא דאביי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5a:12"
+    ],
+    "quote_he": "שאני התם, דאמר קרא ״ראשיתם״ — ראשית לזה וראשית לזה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Abaye, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_abaye_ilaa_kind",
+   "type": "follows_from",
+   "from": "p_abaye_teruma_kind",
+   "to": "p_ilaa_teruma_kind",
+   "refs": [
+    "Temurah 5a:12"
+   ],
+   "quote_he": "וכן אמר רבי אילעא",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_teruma_kind_rule",
+   "type": "follows_from",
+   "from": "p_rava_teruma_kind",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 5a:13",
+    "Temurah 5a:14"
+   ],
+   "quote_he": "כי תרים מהאי אהאי — לא לקי. כתב רחמנא ״ראשית״",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

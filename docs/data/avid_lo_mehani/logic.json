@@ -1,0 +1,5151 @@
+{
+ "principle": "avid_lo_mehani",
+ "schema": {
+  "level": [
+   "torah",
+   "rabbinic",
+   "oath",
+   "ban"
+  ],
+  "where": [
+   "act",
+   "outside",
+   "term"
+  ],
+  "kind": [
+   "marriage",
+   "sacred",
+   "money",
+   "slaughter"
+  ],
+  "verse": [
+   "works",
+   "undone",
+   "none"
+  ]
+ },
+ "feature_labels": {
+  "level": {
+   "label": "who forbade it",
+   "values": {
+    "torah": "the Torah",
+    "rabbinic": "the Sages",
+    "oath": "his own oath",
+    "ban": "a communal ban or enactment"
+   }
+  },
+  "where": {
+   "label": "where the prohibition lies",
+   "values": {
+    "act": "in the act itself",
+    "outside": "outside the act, such as the day",
+    "term": "in an added term, such as interest"
+   }
+  },
+  "kind": {
+   "label": "kind of act",
+   "values": {
+    "marriage": "betrothal and divorce (קידושין וגירושין)",
+    "sacred": "consecration, teruma, gifts to the poor (קדשים, תרומה, פאה)",
+    "money": "sale, gift, robbery, pledge (ממון)",
+    "slaughter": "slaughter (שחיטה)"
+   }
+  },
+  "verse": {
+   "label": "a verse that makes an exception (the Gemara's answer, not a fact of the case)",
+   "values": {
+    "works": "a verse makes the act work, even for Rava",
+    "undone": "a verse undoes the act, even for Abaye",
+    "none": "no verse is brought"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/AvidLoMehani.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [],
+ "frames": {
+  "abaye/plain": {
+   "authority": "abaye",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_abaye_bikkurim",
+    "p_abaye_blemished",
+    "p_abaye_cherem",
+    "p_abaye_firstborn",
+    "p_abaye_peah",
+    "p_abaye_pledge",
+    "p_abaye_rapist",
+    "p_abaye_robbed",
+    "p_abaye_rule",
+    "p_abaye_temura",
+    "p_abaye_teruma_bad",
+    "p_abaye_teruma_kind",
+    "p_abaye_tithe",
+    "p_abaye_widow",
+    "p_abaye_yavam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_abaye_rule",
+     "p_abaye_rapist"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_teruma_bad"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_bikkurim",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_widow",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_blemished",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_robbed",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_pledge",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_peah",
+     "p_abaye_yavam"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "robbed_changed.verse": "none"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "abaye/raavad": {
+   "authority": "abaye",
+   "reader": "raavad",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_abaye_bikkurim",
+    "p_abaye_blemished",
+    "p_abaye_cherem",
+    "p_abaye_firstborn",
+    "p_abaye_knife_raavad",
+    "p_abaye_peah",
+    "p_abaye_pledge",
+    "p_abaye_rapist",
+    "p_abaye_robbed",
+    "p_abaye_rule",
+    "p_abaye_temura",
+    "p_abaye_teruma_bad",
+    "p_abaye_teruma_kind",
+    "p_abaye_tithe",
+    "p_abaye_widow",
+    "p_abaye_yavam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_abaye_knife_raavad",
+     "p_abaye_rapist"
+    ],
+    [
+     "p_abaye_knife_raavad",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_knife_raavad",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_knife_raavad",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_knife_raavad",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_knife_raavad",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_rapist"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_teruma_bad"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_bikkurim",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_widow",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_blemished",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_robbed",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_pledge",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_peah",
+     "p_abaye_yavam"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "food_tool_pledge.verse": "none",
+      "robbed_changed.verse": "none"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "abaye/rashba": {
+   "authority": "abaye",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_abaye_bikkurim",
+    "p_abaye_blemished",
+    "p_abaye_cherem",
+    "p_abaye_cloak",
+    "p_abaye_firstborn",
+    "p_abaye_peah",
+    "p_abaye_pledge",
+    "p_abaye_rapist",
+    "p_abaye_robbed",
+    "p_abaye_rule",
+    "p_abaye_temura",
+    "p_abaye_teruma_bad",
+    "p_abaye_teruma_kind",
+    "p_abaye_tithe",
+    "p_abaye_widow",
+    "p_abaye_yavam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_abaye_cloak",
+     "p_abaye_rapist"
+    ],
+    [
+     "p_abaye_cloak",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_cloak",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_cloak",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_cloak",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_cloak",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_rapist"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_teruma_bad"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_bikkurim",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_widow",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_blemished",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_robbed",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_pledge",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_peah",
+     "p_abaye_yavam"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "robbed_changed.verse": "none"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "abaye/tosafot": {
+   "authority": "abaye",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_abaye_bikkurim",
+    "p_abaye_blemished",
+    "p_abaye_cherem",
+    "p_abaye_firstborn",
+    "p_abaye_oath_get",
+    "p_abaye_peah",
+    "p_abaye_pledge",
+    "p_abaye_rapist",
+    "p_abaye_robbed",
+    "p_abaye_rule",
+    "p_abaye_temura",
+    "p_abaye_teruma_bad",
+    "p_abaye_teruma_kind",
+    "p_abaye_tithe",
+    "p_abaye_widow",
+    "p_abaye_yavam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_abaye_oath_get",
+     "p_abaye_rapist"
+    ],
+    [
+     "p_abaye_oath_get",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_oath_get",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_oath_get",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_oath_get",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_oath_get",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_rapist"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_rule",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_teruma_bad"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_rapist",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_teruma_kind"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_cherem"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_teruma_bad",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_teruma_kind",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_temura"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_cherem",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_firstborn"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_tithe"
+    ],
+    [
+     "p_abaye_temura",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_firstborn",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_bikkurim"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_widow"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_blemished"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_robbed"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_pledge"
+    ],
+    [
+     "p_abaye_tithe",
+     "p_abaye_yavam"
+    ],
+    [
+     "p_abaye_bikkurim",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_widow",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_blemished",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_robbed",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_pledge",
+     "p_abaye_peah"
+    ],
+    [
+     "p_abaye_peah",
+     "p_abaye_yavam"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "robbed_changed.verse": "none"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "bach/siftei_kohen": {
+   "authority": "bach",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bach_oath_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_yosef/plain": {
+   "authority": "beit_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_beit_yosef_oath_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "hagahot_mordechai/beit_yosef": {
+   "authority": "hagahot_mordechai",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_hagahot_oath_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ketzot_hachoshen/plain": {
+   "authority": "ketzot_hachoshen",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ketzot_oath_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_chullin_14a/shaar_hamelech": {
+   "authority": "mishna_chullin_14a",
+   "reader": "shaar_hamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_shabbat_slaughter"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishneh_lamelech/plain": {
+   "authority": "mishneh_lamelech",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_mishneh_lamelech_rule",
+    "p_mlm_interest_sale",
+    "p_mlm_oath_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_mishneh_lamelech_rule",
+     "p_mlm_interest_sale"
+    ],
+    [
+     "p_mlm_interest_sale",
+     "p_mlm_oath_sale"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "level"
+     ],
+     "fill": {
+      "sale_with_interest.level": "ban"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "where"
+     ],
+     "fill": {
+      "general_rule.where": "act",
+      "sale_against_oath.where": "act"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "nimukei_yosef/plain": {
+   "authority": "nimukei_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nimukei_cloak"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chanina_b_papi/plain": {
+   "authority": "r_chanina_b_papi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chanina_yavam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_shabbat_sale",
+    "p_rambam_shabbat_slaughter",
+    "p_rambam_teruma_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/lechem_mishneh": {
+   "authority": "rambam",
+   "reader": "lechem_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_rule_lechem",
+    "p_rambam_shabbat_sale",
+    "p_rambam_shabbat_slaughter",
+    "p_rambam_teruma_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_coveted",
+    "p_rambam_shabbat_sale",
+    "p_rambam_shabbat_slaughter",
+    "p_rambam_teruma_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maharsham_yafeh": {
+   "authority": "rambam",
+   "reader": "maharsham_yafeh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_get_day_yafeh",
+    "p_rambam_rule_yafeh",
+    "p_rambam_shabbat_sale",
+    "p_rambam_shabbat_slaughter",
+    "p_rambam_teruma_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/mishneh_lamelech": {
+   "authority": "rambam",
+   "reader": "mishneh_lamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_cloak",
+    "p_rambam_interest_sale",
+    "p_rambam_shabbat_sale",
+    "p_rambam_shabbat_slaughter",
+    "p_rambam_teruma_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/ramban": {
+   "authority": "rambam",
+   "reader": "ramban",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_rambam_land",
+    "p_rambam_shabbat_sale",
+    "p_rambam_shabbat_slaughter",
+    "p_rambam_teruma_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_land",
+     "p_rambam_shabbat_sale"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_shabbat_slaughter"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_teruma_shabbat"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "level",
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "where"
+     ],
+     "fill": {
+      "land_sold_forever.where": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "land_sold_forever.verse": "none",
+      "sale_on_shabbat.verse": "undone",
+      "slaughter_on_shabbat.verse": "undone",
+      "teruma_on_shabbat.verse": "undone"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/shaar_hamelech": {
+   "authority": "rambam",
+   "reader": "shaar_hamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "where"
+   ],
+   "rows": [
+    "p_rambam_get_day_shaar",
+    "p_rambam_rule_shaar",
+    "p_rambam_shabbat_sale",
+    "p_rambam_shabbat_slaughter",
+    "p_rambam_teruma_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_rule_shaar",
+     "p_rambam_get_day_shaar"
+    ],
+    [
+     "p_rambam_rule_shaar",
+     "p_rambam_shabbat_sale"
+    ],
+    [
+     "p_rambam_rule_shaar",
+     "p_rambam_shabbat_slaughter"
+    ],
+    [
+     "p_rambam_rule_shaar",
+     "p_rambam_teruma_shabbat"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "where"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "level",
+      "kind"
+     ],
+     "fill": {
+      "general_rule.kind": "money"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "get_on_holy_day.verse": "undone",
+      "sale_on_shabbat.verse": "undone",
+      "slaughter_on_shabbat.verse": "undone",
+      "teruma_on_shabbat.verse": "undone"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/maggid_mishneh": {
+   "authority": "ramban",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ramban_cloak"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/plain": {
+   "authority": "rashba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_rashba_interest_sale",
+    "p_rashba_rule"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rashba_rule",
+     "p_rashba_interest_sale"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "level"
+     ],
+     "fill": {
+      "sale_with_interest.level": "ban"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "where"
+     ],
+     "fill": {
+      "general_rule.where": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "general_rule.kind": "marriage"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashi/plain": {
+   "authority": "rashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashi_yavam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_hai/rosh": {
+   "authority": "rav_hai",
+   "reader": "rosh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_hai_interest_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_minyumi/plain": {
+   "authority": "rav_minyumi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_minyumi_yavam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_papa/turei_zahav": {
+   "authority": "rav_papa",
+   "reader": "turei_zahav",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "where"
+   ],
+   "rows": [
+    "p_papa_stolen_taz"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/plain": {
+   "authority": "rav_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yosef_yavam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_rava_bikkurim",
+    "p_rava_blemished",
+    "p_rava_cherem",
+    "p_rava_firstborn",
+    "p_rava_peah",
+    "p_rava_pledge",
+    "p_rava_rapist",
+    "p_rava_robbed",
+    "p_rava_rule",
+    "p_rava_temura",
+    "p_rava_teruma_bad",
+    "p_rava_teruma_kind",
+    "p_rava_unblemished",
+    "p_rava_widow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_rule",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_bikkurim",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_widow",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_blemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_unblemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_robbed",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_pledge",
+     "p_rava_peah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/ketzot_hachoshen": {
+   "authority": "rava",
+   "reader": "ketzot_hachoshen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_rava_bikkurim",
+    "p_rava_blemished",
+    "p_rava_cherem",
+    "p_rava_firstborn",
+    "p_rava_oath_get_ketzot",
+    "p_rava_peah",
+    "p_rava_pledge",
+    "p_rava_rapist",
+    "p_rava_robbed",
+    "p_rava_rule",
+    "p_rava_temura",
+    "p_rava_teruma_bad",
+    "p_rava_teruma_kind",
+    "p_rava_unblemished",
+    "p_rava_widow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_oath_get_ketzot",
+     "p_rava_rule"
+    ],
+    [
+     "p_rava_oath_get_ketzot",
+     "p_rava_rapist"
+    ],
+    [
+     "p_rava_oath_get_ketzot",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_oath_get_ketzot",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_oath_get_ketzot",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_oath_get_ketzot",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_bikkurim",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_widow",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_blemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_unblemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_robbed",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_pledge",
+     "p_rava_peah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "level",
+      "verse"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "verse"
+     ],
+     "fill": {
+      "general_rule.kind": "money"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "where",
+      "verse"
+     ],
+     "fill": {
+      "divorce_against_oath.where": "act",
+      "general_rule.where": "outside"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/rashi #p_rava_robbed": {
+   "authority": "rava",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [
+    "p_rava_robbed"
+   ],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_rava_bikkurim",
+    "p_rava_blemished",
+    "p_rava_cherem",
+    "p_rava_firstborn",
+    "p_rava_peah",
+    "p_rava_pledge",
+    "p_rava_rapist",
+    "p_rava_robbed",
+    "p_rava_rule",
+    "p_rava_temura",
+    "p_rava_teruma_bad",
+    "p_rava_teruma_kind",
+    "p_rava_unblemished",
+    "p_rava_widow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_rule",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_bikkurim",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_widow",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_blemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_unblemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_robbed",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_pledge",
+     "p_rava_peah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/rashi #p_rava_robbed_rashi": {
+   "authority": "rava",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [
+    "p_rava_robbed_rashi"
+   ],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_rava_bikkurim",
+    "p_rava_blemished",
+    "p_rava_cherem",
+    "p_rava_firstborn",
+    "p_rava_peah",
+    "p_rava_pledge",
+    "p_rava_rapist",
+    "p_rava_robbed_rashi",
+    "p_rava_rule",
+    "p_rava_temura",
+    "p_rava_teruma_bad",
+    "p_rava_teruma_kind",
+    "p_rava_unblemished",
+    "p_rava_widow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_robbed_rashi",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_robbed_rashi",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_robbed_rashi",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_robbed_rashi",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_robbed_rashi",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_robbed_rashi",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_robbed_rashi",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_bikkurim",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_widow",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_blemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_unblemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_pledge",
+     "p_rava_peah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/rosh": {
+   "authority": "rava",
+   "reader": "rosh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_rava_bikkurim",
+    "p_rava_blemished",
+    "p_rava_cherem",
+    "p_rava_cloak",
+    "p_rava_firstborn",
+    "p_rava_peah",
+    "p_rava_pledge",
+    "p_rava_rapist",
+    "p_rava_robbed",
+    "p_rava_rule",
+    "p_rava_temura",
+    "p_rava_teruma_bad",
+    "p_rava_teruma_kind",
+    "p_rava_unblemished",
+    "p_rava_widow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_cloak",
+     "p_rava_rule"
+    ],
+    [
+     "p_rava_cloak",
+     "p_rava_rapist"
+    ],
+    [
+     "p_rava_cloak",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_cloak",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_cloak",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_cloak",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_bikkurim",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_widow",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_blemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_unblemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_robbed",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_pledge",
+     "p_rava_peah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind",
+      "verse"
+     ],
+     "fill": {
+      "general_rule.kind": "marriage"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "where",
+      "verse"
+     ],
+     "fill": {
+      "cloak_for_interest.where": "act",
+      "general_rule.where": "outside"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/shaar_hamelech": {
+   "authority": "rava",
+   "reader": "shaar_hamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "where",
+    "verse"
+   ],
+   "rows": [
+    "p_rava_bikkurim",
+    "p_rava_blemished",
+    "p_rava_cherem",
+    "p_rava_firstborn",
+    "p_rava_peah",
+    "p_rava_pledge",
+    "p_rava_rapist",
+    "p_rava_robbed",
+    "p_rava_rule",
+    "p_rava_shabbat_slaughter",
+    "p_rava_shabbat_slaughter_verse",
+    "p_rava_temura",
+    "p_rava_teruma_bad",
+    "p_rava_teruma_kind",
+    "p_rava_unblemished",
+    "p_rava_widow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_shabbat_slaughter",
+     "p_rava_rule"
+    ],
+    [
+     "p_rava_shabbat_slaughter",
+     "p_rava_rapist"
+    ],
+    [
+     "p_rava_shabbat_slaughter",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_shabbat_slaughter",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_shabbat_slaughter",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_shabbat_slaughter",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_shabbat_slaughter_verse",
+     "p_rava_rule"
+    ],
+    [
+     "p_rava_shabbat_slaughter_verse",
+     "p_rava_rapist"
+    ],
+    [
+     "p_rava_shabbat_slaughter_verse",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_shabbat_slaughter_verse",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_shabbat_slaughter_verse",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_shabbat_slaughter_verse",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_bikkurim",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_widow",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_blemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_unblemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_robbed",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_pledge",
+     "p_rava_peah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/siftei_kohen": {
+   "authority": "rava",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "verse"
+   ],
+   "rows": [
+    "p_rava_bikkurim",
+    "p_rava_blemished",
+    "p_rava_cherem",
+    "p_rava_firstborn",
+    "p_rava_peah",
+    "p_rava_pledge",
+    "p_rava_rapist",
+    "p_rava_robbed",
+    "p_rava_rule",
+    "p_rava_stolen_shabbat",
+    "p_rava_temura",
+    "p_rava_teruma_bad",
+    "p_rava_teruma_kind",
+    "p_rava_unblemished",
+    "p_rava_widow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_stolen_shabbat",
+     "p_rava_rule"
+    ],
+    [
+     "p_rava_stolen_shabbat",
+     "p_rava_rapist"
+    ],
+    [
+     "p_rava_stolen_shabbat",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_stolen_shabbat",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_stolen_shabbat",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_stolen_shabbat",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rapist",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_bikkurim",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_widow",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_blemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_unblemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_robbed",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_pledge",
+     "p_rava_peah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "stolen_sold_shabbat.verse": "works"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/tosafot": {
+   "authority": "rava",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "level",
+    "verse"
+   ],
+   "rows": [
+    "p_rava_bikkurim",
+    "p_rava_blemished",
+    "p_rava_cherem",
+    "p_rava_firstborn",
+    "p_rava_oath_get",
+    "p_rava_passover",
+    "p_rava_peah",
+    "p_rava_pledge",
+    "p_rava_rapist_tosafot",
+    "p_rava_robbed",
+    "p_rava_rule",
+    "p_rava_temura",
+    "p_rava_teruma_bad",
+    "p_rava_teruma_kind",
+    "p_rava_unblemished",
+    "p_rava_widow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_oath_get"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_passover"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rapist_tosafot",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_oath_get",
+     "p_rava_rule"
+    ],
+    [
+     "p_rava_oath_get",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_oath_get",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_oath_get",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_oath_get",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_passover",
+     "p_rava_rule"
+    ],
+    [
+     "p_rava_passover",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_passover",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_passover",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_passover",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_teruma_bad"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_rule",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_teruma_kind"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_cherem"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_teruma_bad",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_teruma_kind",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_temura"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_cherem",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_firstborn"
+    ],
+    [
+     "p_rava_temura",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_bikkurim"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_widow"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_blemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_unblemished"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_robbed"
+    ],
+    [
+     "p_rava_firstborn",
+     "p_rava_pledge"
+    ],
+    [
+     "p_rava_bikkurim",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_widow",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_blemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_unblemished",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_robbed",
+     "p_rava_peah"
+    ],
+    [
+     "p_rava_pledge",
+     "p_rava_peah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "level",
+      "verse"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind",
+      "verse"
+     ],
+     "fill": {
+      "general_rule.kind": "money"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "where",
+      "verse"
+     ],
+     "fill": {
+      "divorce_against_oath.where": "act",
+      "general_rule.where": "outside"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "no_fit",
+   "declared": [],
+   "rows": [
+    "p_rema_oath_sale",
+    "p_rema_oath_sale_yd"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_oath_sale",
+     "p_rema_oath_sale_yd"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_rema_oath_sale",
+     "p_rema_oath_sale_yd"
+    ]
+   ]
+  },
+  "rif/plain": {
+   "authority": "rif",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rif_shabbat_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "riva/shaar_hamelech": {
+   "authority": "riva",
+   "reader": "shaar_hamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_riva_passover_shaar"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/plain": {
+   "authority": "rosh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rosh_interest_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/siftei_kohen": {
+   "authority": "rosh",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_rosh_interest_sale",
+    "p_rosh_rule"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rosh_rule",
+     "p_rosh_interest_sale"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "level"
+     ],
+     "fill": {
+      "sale_with_interest.level": "ban"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "where"
+     ],
+     "fill": {
+      "general_rule.where": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "general_rule.kind": "marriage"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/turei_zahav": {
+   "authority": "rosh",
+   "reader": "turei_zahav",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "level"
+   ],
+   "rows": [
+    "p_rosh_ban",
+    "p_rosh_interest_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shaar_hamelech/plain": {
+   "authority": "shaar_hamelech",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "where"
+   ],
+   "rows": [
+    "p_shaar_rule"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shiltei_hagiborim/plain": {
+   "authority": "shiltei_hagiborim",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "level"
+   ],
+   "rows": [
+    "p_shiltei_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sa_cloak",
+    "p_sa_interest_sale",
+    "p_sa_shabbat_sale",
+    "p_sa_shabbat_slaughter",
+    "p_sa_teruma_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "siftei_kohen/plain": {
+   "authority": "siftei_kohen",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_shach_oath_sale",
+    "p_shach_shabbat_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shach_shabbat_sale",
+     "p_shach_oath_sale"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "level"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "where"
+     ],
+     "fill": {
+      "sale_against_oath.where": "act"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "verse"
+     ],
+     "fill": {
+      "sale_on_shabbat.verse": "undone"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sma/plain": {
+   "authority": "sma",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sma_oath_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tur/plain": {
+   "authority": "tur",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tur_interest_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "turei_zahav/plain": {
+   "authority": "turei_zahav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "where"
+   ],
+   "rows": [
+    "p_taz_interest_sale",
+    "p_taz_oath_sale",
+    "p_taz_rule",
+    "p_taz_shabbat_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_taz_rule",
+     "p_taz_interest_sale"
+    ],
+    [
+     "p_taz_rule",
+     "p_taz_shabbat_sale"
+    ],
+    [
+     "p_taz_rule",
+     "p_taz_oath_sale"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "where"
+     ],
+     "fill": {
+      "sale_against_oath.where": "outside"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "level"
+     ],
+     "fill": {
+      "sale_with_interest.level": "ban"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "general_rule.kind": "marriage"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_bikkurim_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_bikkurim": "fits",
+    "p_rava_rule": "fits"
+   }
+  },
+  "l_blemished_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_blemished": "fits",
+    "p_rava_rule": "fits"
+   }
+  },
+  "l_cherem_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_abaye_cherem": "fits_if_filled",
+    "p_abaye_rule": "fits_if_filled"
+   }
+  },
+  "l_cloak_kashya": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "general_rule.kind": "marriage"
+   }
+  },
+  "l_firstborn_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_abaye_firstborn": "fits_if_filled",
+    "p_abaye_rule": "fits_if_filled"
+   }
+  },
+  "l_interest_kashya": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_knife_kashya": {
+   "kind": "dropped_end",
+   "row": "p_abaye_knife",
+   "separation": "if_filled",
+   "fills": {
+    "general_rule.where": "outside"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "food_tool_pledge.verse",
+     "robbed_changed.verse"
+    ]
+   }
+  },
+  "l_maggid_coveted_kashya": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "coveted_purchase.where": "outside"
+   }
+  },
+  "l_mlm_kashya": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "sale_with_interest.level": "ban"
+   }
+  },
+  "l_passover_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values_and_conditions",
+   "frames": {
+    "p_rava_passover": "no_fit",
+    "p_rava_rule": "fits"
+   }
+  },
+  "l_peah_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_abaye_peah": "fits_if_filled",
+    "p_abaye_rule": "fits_if_filled"
+   }
+  },
+  "l_pledge_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_pledge": "fits",
+    "p_rava_rule": "fits"
+   }
+  },
+  "l_rambam_coveted_kashya": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_rapist_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_abaye_rapist": "fits_if_filled",
+    "p_abaye_rule": "fits_if_filled"
+   }
+  },
+  "l_rema_two_glosses": {
+   "kind": "answered",
+   "separation": "outside_schema"
+  },
+  "l_robbed_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values_and_conditions",
+   "frames": {
+    "p_rava_robbed": "fits",
+    "p_rava_rule": "fits"
+   }
+  },
+  "l_rosh_two_bans": {
+   "kind": "dropped_end",
+   "row": "p_rosh_ban_early",
+   "separation": "outside_schema",
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "sale_with_interest.level"
+    ]
+   }
+  },
+  "l_shaar_peah": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_slaughter_kashya": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "general_rule.where": "act"
+   }
+  },
+  "l_stolen_shabbat_kashya": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "general_rule.where": "act"
+   }
+  },
+  "l_taz_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "where"
+   ],
+   "by": "values_and_conditions",
+   "frames": {
+    "p_taz_interest_sale": "fits_if_filled",
+    "p_taz_rule": "fits_if_filled"
+   }
+  },
+  "l_temura_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_temura": "fits",
+    "p_rava_rule": "fits"
+   }
+  },
+  "l_teruma_bad_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_teruma_bad": "fits",
+    "p_rava_rule": "fits"
+   }
+  },
+  "l_teruma_kind_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_abaye_teruma_kind": "fits_if_filled",
+    "p_abaye_rule": "fits_if_filled"
+   }
+  },
+  "l_tithe_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_abaye_tithe": "fits_if_filled",
+    "p_abaye_rule": "fits_if_filled"
+   }
+  },
+  "l_unblemished_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_unblemished": "fits",
+    "p_rava_rule": "fits"
+   }
+  },
+  "l_widow_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "verse"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_widow": "fits",
+    "p_rava_rule": "fits"
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_abaye_interest_offer",
+   "frame": "abaye/plain",
+   "reading": {
+    "authority": "abaye",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "verse"
+   ],
+   "on": "named",
+   "fill": {
+    "fixed_interest.verse": "none"
+   },
+   "core": []
+  },
+  {
+   "row": "p_abaye_knife",
+   "frame": "abaye/tosafot",
+   "reading": {
+    "authority": "abaye",
+    "reader": "tosafot",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "verse"
+   ],
+   "on": "named",
+   "fill": {
+    "food_tool_pledge.verse": "undone",
+    "robbed_changed.verse": "none"
+   },
+   "core": []
+  },
+  {
+   "row": "p_baraita_yavam_yosef",
+   "frame": "baraita_ketubot_81b/rav_yosef",
+   "reading": {
+    "authority": "baraita_ketubot_81b",
+    "reader": "rav_yosef",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rava_interest_offer",
+   "frame": "rava/plain",
+   "reading": {
+    "authority": "rava",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "verse"
+   ],
+   "on": "named",
+   "fill": {
+    "fixed_interest.verse": "none"
+   },
+   "core": []
+  },
+  {
+   "row": "p_rava_oath_get_ask",
+   "frame": "rava/tosafot",
+   "reading": {
+    "authority": "rava",
+    "reader": "tosafot",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "verse"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rosh_ban_early",
+   "frame": "rosh/turei_zahav",
+   "reading": {
+    "authority": "rosh",
+    "reader": "turei_zahav",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {
+    "sale_with_interest.level": "oath"
+   },
+   "core": []
+  },
+  {
+   "row": "p_tanna_bikkurim",
+   "frame": "mishna_terumot_3/plain",
+   "reading": {
+    "authority": "mishna_terumot_3",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_blemished",
+   "frame": "mishna_temurah_5b_blemished/plain",
+   "reading": {
+    "authority": "mishna_temurah_5b_blemished",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_cherem",
+   "frame": "mishna_temurah_5a_cherem/plain",
+   "reading": {
+    "authority": "mishna_temurah_5a_cherem",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_firstborn",
+   "frame": "mishna_temurah_21a/plain",
+   "reading": {
+    "authority": "mishna_temurah_21a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_peah",
+   "frame": "tanna_kamma_bk_94a/plain",
+   "reading": {
+    "authority": "tanna_kamma_bk_94a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_pledge",
+   "frame": "mishna_bm_113a/plain",
+   "reading": {
+    "authority": "mishna_bm_113a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_rapist",
+   "frame": "baraita_temurah_5a/plain",
+   "reading": {
+    "authority": "baraita_temurah_5a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_robbed",
+   "frame": "mishna_bk_93b/plain",
+   "reading": {
+    "authority": "mishna_bk_93b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_temura",
+   "frame": "mishna_temurah_2a/plain",
+   "reading": {
+    "authority": "mishna_temurah_2a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_teruma_bad",
+   "frame": "mishna_terumot_2/plain",
+   "reading": {
+    "authority": "mishna_terumot_2",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_teruma_kind",
+   "frame": "mishna_terumot_2/plain",
+   "reading": {
+    "authority": "mishna_terumot_2",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_tithe",
+   "frame": "mishna_temurah_21a/plain",
+   "reading": {
+    "authority": "mishna_temurah_21a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_unblemished",
+   "frame": "mishna_temurah_6a_unblemished/plain",
+   "reading": {
+    "authority": "mishna_temurah_6a_unblemished",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tanna_widow",
+   "frame": "mishna_kiddushin_66b/plain",
+   "reading": {
+    "authority": "mishna_kiddushin_66b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "level",
+    "where",
+    "kind",
+    "verse"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "robbed_changed.verse",
+   "value": "none",
+   "needed_by": [
+    "abaye/plain",
+    "abaye/raavad",
+    "abaye/rashba",
+    "abaye/tosafot"
+   ]
+  },
+  {
+   "slot": "sale_with_interest.level",
+   "value": "ban",
+   "needed_by": [
+    "mishneh_lamelech/plain",
+    "rashba/plain",
+    "rosh/siftei_kohen",
+    "l_mlm_kashya"
+   ]
+  },
+  {
+   "slot": "general_rule.kind",
+   "value": "marriage",
+   "needed_by": [
+    "rava/rosh",
+    "l_cloak_kashya"
+   ]
+  },
+  {
+   "slot": "general_rule.where",
+   "value": "act",
+   "needed_by": [
+    "l_slaughter_kashya",
+    "l_stolen_shabbat_kashya"
+   ]
+  },
+  {
+   "slot": "coveted_purchase.where",
+   "value": "outside",
+   "needed_by": [
+    "l_maggid_coveted_kashya"
+   ]
+  },
+  {
+   "slot": "food_tool_pledge.verse",
+   "value": "none",
+   "needed_by": [
+    "abaye/raavad"
+   ]
+  },
+  {
+   "slot": "sale_against_oath.where",
+   "value": "outside",
+   "needed_by": [
+    "turei_zahav/plain"
+   ]
+  },
+  {
+   "slot": "stolen_sold_shabbat.verse",
+   "value": "works",
+   "needed_by": [
+    "rava/siftei_kohen"
+   ]
+  }
+ ]
+}

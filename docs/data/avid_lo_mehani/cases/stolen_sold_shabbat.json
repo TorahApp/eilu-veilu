@@ -1,0 +1,89 @@
+{
+ "case": {
+  "id": "stolen_sold_shabbat",
+  "title": "Theft sold through Shabbat labour",
+  "summary": "A thief told the buyer: pick a fig from my tree and let my stolen goods be yours for it. The picking is forbidden labour, and it is also the kinyan. Rava: it is a sale, even though a court would not order him to pay where he is liable for his life.",
+  "refs": [
+   "Bava Kamma 70b:11",
+   "Bava Kamma 70b:17",
+   "Bava Kamma 70b:18",
+   "Bava Kamma 71a:1"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "outside",
+   "kind": "money"
+  },
+  "features_note": "'He is liable for his life' (70b:12), so the labour is a Torah prohibition. The day causes it, as the Taz (Choshen Mishpat 208:1) says of this case too. Whether a verse decides it is left blank: the Sha'ar HaMelekh's second answer learns from 'it is holy, and what is made on it is not holy' that every act forbidden on Shabbat takes effect, and his first needs no verse."
+ },
+ "positions": [
+  {
+   "id": "p_rava_stolen_shabbat",
+   "authority": "rava",
+   "case": "stolen_sold_shabbat",
+   "stance": "ein",
+   "conditions": "Because it could have been done in a permitted way.",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 208:2:1",
+    "Bava Kamma 70b:17",
+    "Bava Kamma 71a:1"
+   ],
+   "quote_he": "דהוי מכירה אפי' נעשה המכירה באיסור דאורייתא",
+   "note": "Rava's words are 'since he conveys it to him by this, it is a sale' (70b:17 to 71a:1). That this touches his rule is the later reading. Rav Papa explains the baraita by goods thrown into a courtyard (70b:13)."
+  },
+  {
+   "id": "p_papa_stolen_taz",
+   "authority": "rav_papa",
+   "case": "stolen_sold_shabbat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "where": [
+      "outside"
+     ]
+    },
+    "text": "Because the day causes the prohibition."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1",
+    "Bava Kamma 70b:13"
+   ],
+   "quote_he": "דקני אע\"ג שהוא חייב מיתה",
+   "note": "Rav Papa's form of the case: 'Throw your stolen goods into my yard, and let them be mine' (70b:13), said on Shabbat. Rav Papa says it to explain the baraita, and does not mention our rule. The Taz names no one."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_stolen_shabbat_kashya",
+   "type": "contradicts",
+   "from": "p_rava_stolen_shabbat",
+   "to": "p_rava_rule",
+   "refs": [
+    "Shiltei HaGiborim on Beitzah 20b:4",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 208:2:1"
+   ],
+   "quote_he": "מיהו קשה בעיני דברי רבא",
+   "evidence": "commentator",
+   "raised_by": "shiltei_hagiborim",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 208:2:1"
+    ],
+    "quote_he": "כיון דאפשר לעשות בהיתר",
+    "evidence": "commentator",
+    "according_to": "siftei_kohen",
+    "note": "In Temurah's cases the act cannot be done at all without the sin; a sale could wait for a weekday."
+   },
+   "note": "The Shiltei HaGiborim left it as a question. The Shakh reports it and answers. The Sha'ar HaMelekh (Divorce 3:19:1) brings three more answers: the day causes the prohibition; voiding the sale would not undo the sin (the Maharitatz and the Maharit); and a verse, 'it is holy, and what is made on it is not holy'."
+  }
+ ]
+}

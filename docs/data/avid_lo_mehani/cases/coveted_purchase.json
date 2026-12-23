@@ -1,0 +1,94 @@
+{
+ "case": {
+  "id": "coveted_purchase",
+  "title": "Coveted thing, bought by pressure",
+  "summary": "He coveted what another owned and pressed him until he sold it, and paid well. He has transgressed 'you shall not covet'. Does the sale stand?",
+  "refs": [
+   "Mishneh Torah, Robbery and Lost Property 1:9"
+  ],
+  "features": {
+   "level": "torah",
+   "kind": "money"
+  },
+  "features_note": "'Though he paid him much money, he has transgressed' (1:9). Where the prohibition lies is disputed: for the Raavad there is none if the owner said 'I am willing', and for the Rambam, as the Maggid reads him, the pressing is the prohibition even so. No verse is brought about the sale."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_coveted",
+   "authority": "rambam",
+   "case": "coveted_purchase",
+   "stance": "ein",
+   "conditions": "He acquires it by the money, as one who robbed wool acquires it by making a garment.",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 1:9:1"
+   ],
+   "quote_he": "מקחו קיים אע״פ שעבר",
+   "note": "The Rambam himself says only that he has transgressed."
+  },
+  {
+   "id": "p_raavad_coveted",
+   "authority": "raavad",
+   "case": "coveted_purchase",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Hasagot HaRaavad on Mishneh Torah, Robbery and Lost Property 1:9:2"
+   ],
+   "quote_he": "שהרי הוא כגזלן שחייב להשיב את הגזלה",
+   "note": "He must return it, being like a robber. That is because the owner did not say 'I am willing', and not because a forbidden sale is void."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_maggid_coveted_kashya",
+   "type": "contradicts",
+   "from": "p_rambam_coveted",
+   "to": "p_rambam_rule_shaar",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 1:9:1"
+   ],
+   "quote_he": "ואע״ג דאמר רבא בתמורה",
+   "evidence": "commentator",
+   "raised_by": "maggid_mishneh",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 1:9:1"
+    ],
+    "quote_he": "הרי הוא כעין גוזל צמר ועשה ממנו בגד",
+    "evidence": "commentator",
+    "according_to": "maggid_mishneh",
+    "note": "One who robbed wool and made a garment acquires it by the change. Here he acquires it by the money."
+   },
+   "note": "His question takes for granted that the Rambam rules like Rava. The Lechem Mishneh and the Sha'ar HaMelekh read him so."
+  },
+  {
+   "id": "l_rambam_coveted_kashya",
+   "type": "contradicts",
+   "from": "p_rambam_coveted",
+   "to": "p_rambam_tithe",
+   "refs": [
+    "Lechem Mishneh on Mishneh Torah, Firstlings 6:5:1"
+   ],
+   "quote_he": "אבל מ\"מ נתקשו אצלי דברי ה\"ה",
+   "evidence": "commentator",
+   "raised_by": "lechem_mishneh",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Lechem Mishneh on Mishneh Torah, Firstlings 6:5:1"
+    ],
+    "quote_he": "אין מקום למה שכתב רבינו ז\"ל כאן וצ\"ע",
+    "evidence": "commentator",
+    "according_to": "lechem_mishneh",
+    "note": "Left open. If the Rambam rules like Rava, as the Maggid's words suppose, his freeing the seller of the tithe from lashes has no ground."
+   }
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "id": "avid_lo_mehani",
+ "he": "אי עביד לא מהני",
+ "en": "If he did it, it takes no effect (iy avid lo mehani): whatever the Torah said not to do, if a person did it anyway, does his act take legal effect? Yes: the principle holds, as Rava says. Because the act is forbidden, it does nothing: the sale, the divorce, the consecration or the taking counts as if it had not been done, or must be undone. No: the act takes effect although it was forbidden, as Abaye says, or because this kind of prohibition does not void an act. Where a row says no for a particular reason (the day forbids it and not the act; it could have been done in a permitted way; he made up the prohibition himself; only an added sum is forbidden), its condition names the reason. A verse can make an exception for either side: it can make an act work even for Rava, or undo it even for Abaye. This is how the Gemara answers nearly every objection to the two, and there the row gives the result with the verse as its condition. Not this principle: the result rests on something else, such as a lien or a disqualified witness. A code that rules on a case which the Gemara settles by a verse, or gives with no ground of its own, proves neither side and is filed here too; but where a source says that a forbidden act stands because this kind of prohibition does not void it, as on Shabbat or with interest, that is a no, even if Rava agrees. A forbidden act may take effect and still be punished; whether he is lashed is a separate question, noted where the texts tie it to this one. The map covers the sugya in Temurah 4b-6b and its later uses: a sale with interest in it, acts done on Shabbat, an act against one's own oath or a communal ban, land sold forever, and an act that only the Sages forbade. Left out: whether a commandment done through a sin counts (mitzvah haba'ah ba'aveirah, its own principle); whether a robber owns by change or by the owner's despair (shinui koneh, ye'ush) and agency for a sin (shlichut), except where a source makes the answer depend on this dispute; and acts that fail because the person lacks the power to do them, not because they are forbidden.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "level": [
+   "torah",
+   "rabbinic",
+   "oath",
+   "ban"
+  ],
+  "where": [
+   "act",
+   "outside",
+   "term"
+  ],
+  "kind": [
+   "marriage",
+   "sacred",
+   "money",
+   "slaughter"
+  ],
+  "verse": [
+   "works",
+   "undone",
+   "none"
+  ]
+ },
+ "feature_labels": {
+  "level": {
+   "label": "who forbade it",
+   "values": {
+    "torah": "the Torah",
+    "rabbinic": "the Sages",
+    "oath": "his own oath",
+    "ban": "a communal ban or enactment"
+   }
+  },
+  "where": {
+   "label": "where the prohibition lies",
+   "values": {
+    "act": "in the act itself",
+    "outside": "outside the act, such as the day",
+    "term": "in an added term, such as interest"
+   }
+  },
+  "kind": {
+   "label": "kind of act",
+   "values": {
+    "marriage": "betrothal and divorce (קידושין וגירושין)",
+    "sacred": "consecration, teruma, gifts to the poor (קדשים, תרומה, פאה)",
+    "money": "sale, gift, robbery, pledge (ממון)",
+    "slaughter": "slaughter (שחיטה)"
+   }
+  },
+  "verse": {
+   "label": "a verse that makes an exception (the Gemara's answer, not a fact of the case)",
+   "values": {
+    "works": "a verse makes the act work, even for Rava",
+    "undone": "a verse undoes the act, even for Abaye",
+    "none": "no verse is brought"
+   }
+  }
+ },
+ "search_terms": [
+  "(?:אי|אם) (?:עביד|עבד) (?:לא )?מהני",
+  "לא ?תעביד",
+  "מה שעש[הוא]+ה? עשוי",
+  "מה שעשוי עשוי",
+  "מקח שנעשה באיסור",
+  "מעשיו קי?ימי[ןם]",
+  "אע\"?פ שעשו עבירה",
+  "אין ב(?:מעשיו|מכירתו) כלום",
+  "ו?אם תרם,? (?:אין )?תרומתו תרומה",
+  "אף על פי שעבר על (?:לא תעשה|עשה)",
+  "המקח קי?ים אע\"?פ"
+ ],
+ "cases": [
+  "general_rule",
+  "rapist_divorced",
+  "teruma_bad_for_good",
+  "teruma_other_kind",
+  "priestly_cherem",
+  "temura_exchange",
+  "firstborn_redeemed",
+  "animal_tithe",
+  "teruma_before_bikkurim",
+  "widow_high_priest",
+  "blemished_to_altar",
+  "unblemished_to_upkeep",
+  "robbed_changed",
+  "pledge_taken",
+  "food_tool_pledge",
+  "peah_not_left",
+  "fixed_interest",
+  "cloak_for_interest",
+  "sale_with_interest",
+  "sale_on_shabbat",
+  "stolen_sold_shabbat",
+  "slaughter_on_shabbat",
+  "teruma_on_shabbat",
+  "get_on_holy_day",
+  "sale_against_oath",
+  "act_against_ban",
+  "divorce_against_oath",
+  "yavam_sale",
+  "passover_over_chametz",
+  "coveted_purchase",
+  "land_sold_forever"
+ ],
+ "open_questions": [
+  {
+   "q": "What is the practical difference between Abaye and Rava? The Gemara says 'whether a change acquires'. Rashi's first explanation: nothing in practice, only the reasons they give for the same rulings. His second: robbed wood made into vessels, which Rava makes him give back. The Ketzot objects that Rava himself holds that a change acquires, and reports a view that the second is not Rashi's.",
+   "refs": [
+    "Temurah 6b:6",
+    "Rashi on Temurah 6b:6:1",
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 360:2:2"
+   ]
+  },
+  {
+   "q": "Why does the Gemara not say that they differ over lashes, where both hold that the act has no effect, as when he redeemed a firstborn? For Abaye he would not be lashed and for Rava he would. Rabbeinu Baruch's question; Tosafot leave it as needing study.",
+   "refs": [
+    "Tosafot on Temurah 6a:14:1",
+    "Lechem Mishneh on Mishneh Torah, Firstlings 6:5:1",
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ]
+  },
+  {
+   "q": "Whom does the Rambam follow? The Sha'ar HaMelekh, and the Maggid Mishneh as he and the Lechem Mishneh read him: Rava. The Lechem Mishneh, on the sale of tithe, and R. Shmuel Yafeh, from the get written on a holy day: Abaye. The Rambam never states the rule in general. Of land sold forever he writes that 'their act does not avail', and the Ramban explains this by Rava's words, though he finds that it does not sit well with the sugya in Temurah.",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1",
+    "Lechem Mishneh on Mishneh Torah, Firstlings 6:5:1",
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 1:9:1",
+    "Mishneh Torah, Sabbatical Year and the Jubilee 11:1",
+    "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1"
+   ]
+  },
+  {
+   "q": "If the Rambam rules like Rava, how do two other laws of his fit? He mixes the blood of the bull and the goat on Yom Kippur, though in Temurah it is Abaye who holds so; and he does not lash one who plucked one white hair of three from his leprous mark, since he stays impure in any case, though for Rava one is lashed even where the act does nothing. The Sha'ar HaMelekh answers the first: for Rava too the blood is mixed, once the word 'they' has taught that offerings do not cancel one another. The second he answers 'with difficulty': Rava lashes only where the prohibition is the reason that the act fails, and here he would be impure even if the hair fell out by itself. His question on the corner of the field is a link in the map.",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1",
+    "Temurah 5b:10",
+    "Temurah 5b:11",
+    "Mishneh Torah, Service on the Day of Atonement 3:5",
+    "Mishneh Torah, Defilement by Leprosy 10:1"
+   ]
+  },
+  {
+   "q": "Three rulings stand beside Rava's rule with no answer that names them. The Rambam: land sold forever does not avail, yet what is sold on Shabbat is sold. No one we read sets the two against each other; the Sha'ar HaMelekh's distinction, that on Shabbat only the day forbids, would part them, but he does not speak of the land. The Rashba: 'the law is like Rava', yet a sale with interest stands. He does not raise it there; he cites Rav Hai, that what is permitted is not penalized because of what is forbidden, and the Nimukei Yosef adds in his name that the prohibition itself is removed. The Rosh: he limits Rava only by what can be released, yet proves from Rava himself that such a sale stands. The Mishneh LaMelech asks this of the Rosh's proof, as Rava against Rava, and answers that once the interest is returned nothing forbidden is left in the sale; the Rosh himself does not say so.",
+   "refs": [
+    "Mishneh Torah, Sabbatical Year and the Jubilee 11:1",
+    "Mishneh Torah, Sales 30:7",
+    "Rashba on Kiddushin 67b:4",
+    "Rashba on Bava Metzia 65a:1",
+    "Nimukei Yosef on Bava Metzia 36a:5",
+    "Rosh on Bava Metzia 5:19:1",
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ]
+  },
+  {
+   "q": "Who needs the extra word 'you shall leave'? In Temurah Abaye needs it to undo the reaping, and Rava does not. In Bava Kamma 94a it is the reverse: Abaye proves from R. Yishmael that a change does not acquire, and Rava answers by the extra word. Tosafot: Temurah speaks of the first Tanna, for whom dough is exempt because it was changed. R. Yishmael obliges even dough, by Abaye because a change does not acquire, and by Rava because of the extra word. The rows are in the principle shinui koneh, case peah_dough: p_yishmael_abaye, p_yishmael_rava, p_yishmael_temurah and p_tk_peah_tosafot.",
+   "refs": [
+    "Tosafot on Temurah 6a:11:1",
+    "Tosafot on Bava Kamma 94a:9:1"
+   ]
+  },
+  {
+   "q": "What limits Rava's rule, so that a sale on Shabbat stands? Four lines are drawn. The Taz and the Sha'ar HaMelekh: the day causes the prohibition, not the act. The Shakh: it could have been done in a permitted way; the Ketzot answers that so could teruma before the first fruits. The Maharitatz and the Maharit, as the Sha'ar HaMelekh quotes them: voiding the act would not undo the sin; he asks from the High Priest's widow. His own last answer: a verse about Shabbat.",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 208:2:1",
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 208:1:1",
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ]
+  },
+  {
+   "q": "One who slits the ear of a firstborn animal, to give it a blemish, has transgressed, and only a fine forbids it to him. Should the blemish not count at all, for Rava? Tosafot: it is no worse than a blemish that came by itself. They end by saying that it needs study. In Bekhorot they say that even for Rava the Torah permits this firstborn, since it does have a blemish.",
+   "refs": [
+    "Tosafot on Temurah 4b:14:1",
+    "Tosafot on Bekhorot 34a:11:1"
+   ]
+  },
+  {
+   "q": "A kohen who only betrothed a forbidden woman is not lashed, says Rava. The Ritva explains that his act 'did not accomplish anything' until he comes to her. Does that mean that the betrothal itself has no effect until then? In Temurah the Gemara takes it as given, for Rava too, that the betrothal holds. We have not made this a row.",
+   "refs": [
+    "Ritva on Kiddushin 78a:4",
+    "Kiddushin 78a:7",
+    "Temurah 5b:20"
+   ]
+  },
+  {
+   "q": "Does the rule reach what the Sages forbade? Rav Yosef voids the yavam's sale because the Sages said not to sell, and the Sma, the Taz and the Gra join this to Rava's rule. Tosafot Rid, the Meiri and the Rambam's own words give another reason: the property is held for her ketuba. Rashi takes the Gemara's last word as a ruling like Rav Yosef.",
+   "refs": [
+    "Ketubot 81b:6",
+    "Rashi on Ketubot 82a:6:2",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 208:3",
+    "Tosafot Rid on Ketubot 81b:1",
+    "Meiri on Ketubot 81b:1",
+    "Mishneh Torah, Marriage 22:11"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Mishneh Torah, Tithes 13:19",
+   "reason": "Tithes set aside from produce that did not need it, or doubtful produce treated as certain: the question is what the setting aside covers. No forbidden act is judged."
+  },
+  {
+   "ref": "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 6:7",
+   "reason": "Challa and teruma set aside in either order: the text names no prohibition."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 3:21",
+   "reason": "A Levite sets aside the tithe he holds, its own teruma not yet taken, as teruma of the tithe for other produce. The act is allowed, and a verse says so; nothing forbidden is judged."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:54",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:55",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:56",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:63",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:7",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:10",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:14",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:18",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:19",
+   "reason": "Another improper way of setting aside teruma or tithe, valid or void as the Mishna rules. No source we read ties it to the dispute of Abaye and Rava."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:72",
+   "reason": "Carries the rules of teruma over to tithes in general; no forbidden act is judged here."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:129",
+   "reason": "Carries the rules of teruma over to tithes in general; no forbidden act is judged here."
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 1:7",
+   "reason": "Carries the rules of teruma over to tithes in general; no forbidden act is judged here."
+  },
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 1:12",
+   "reason": "Carries the rules of teruma over to tithes in general; no forbidden act is judged here."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:33",
+   "reason": "Whether a minor, a deaf-mute or one who is at times insane has the capacity to act: a question of power, not of a forbidden act."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 4:5",
+   "reason": "Whether a minor, a deaf-mute or one who is at times insane has the capacity to act: a question of power, not of a forbidden act."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 235:8",
+   "reason": "Whether a minor, a deaf-mute or one who is at times insane has the capacity to act: a question of power, not of a forbidden act."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 235:21",
+   "reason": "Whether a minor, a deaf-mute or one who is at times insane has the capacity to act: a question of power, not of a forbidden act."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 29:1",
+   "reason": "Whether a minor, a deaf-mute or one who is at times insane has the capacity to act: a question of power, not of a forbidden act."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 29:5",
+   "reason": "Whether a minor, a deaf-mute or one who is at times insane has the capacity to act: a question of power, not of a forbidden act."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 29:12",
+   "reason": "Whether a minor, a deaf-mute or one who is at times insane has the capacity to act: a question of power, not of a forbidden act."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 182:1",
+   "reason": "What an agent or an appointed officer does stands because he was given the authority; nothing forbidden is involved."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 1:1",
+   "reason": "What an agent or an appointed officer does stands because he was given the authority; nothing forbidden is involved."
+  },
+  {
+   "ref": "Mishneh Torah, Prayer and the Priestly Blessing 11:19",
+   "reason": "What an agent or an appointed officer does stands because he was given the authority; nothing forbidden is involved."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 35:9",
+   "reason": "An agent who dealt for himself with another's errand or money is called a deceiver, and what he did stands. The ground is who acquired, and not whether a forbidden act has effect."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 183:2",
+   "reason": "An agent who dealt for himself with another's errand or money is called a deceiver, and what he did stands. The ground is who acquired, and not whether a forbidden act has effect."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 7:10",
+   "reason": "An agent who dealt for himself with another's errand or money is called a deceiver, and what he did stands. The ground is who acquired, and not whether a forbidden act has effect."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 90:14",
+   "reason": "Whether an owner's or heir's act holds against someone with a claim on the property: a question of liens and rights."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 248:3",
+   "reason": "Whether an owner's or heir's act holds against someone with a claim on the property: a question of liens and rights."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 12:9",
+   "reason": "Whether an owner's or heir's act holds against someone with a claim on the property: a question of liens and rights."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 407:2",
+   "reason": "Whether an owner's or heir's act holds against someone with a claim on the property: a question of liens and rights."
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 8:7",
+   "reason": "Whether an owner's or heir's act holds against someone with a claim on the property: a question of liens and rights."
+  },
+  {
+   "ref": "Mishneh Torah, Damages to Property 8:9",
+   "reason": "Whether an owner's or heir's act holds against someone with a claim on the property: a question of liens and rights."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 25:3",
+   "reason": "Whether a court's judgment, sale or taking of testimony stands after an error or a departure from procedure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 28:26",
+   "reason": "Whether a court's judgment, sale or taking of testimony stands after an error or a departure from procedure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 108:11",
+   "reason": "Whether a court's judgment, sale or taking of testimony stands after an error or a departure from procedure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 109:3",
+   "reason": "Whether a court's judgment, sale or taking of testimony stands after an error or a departure from procedure."
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 6:3",
+   "reason": "Whether a court's judgment, sale or taking of testimony stands after an error or a departure from procedure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 4:1",
+   "reason": "Taking the law into one's own hands, here through gentile officers: a rule about recovering one's own."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 242:14",
+   "reason": "A get or chalitza arranged by one who was not authorized: a question of his standing."
+  }
+ ],
+ "external_propositions": [
+  {
+   "id": "x_rava_change",
+   "principle": "shinui_koneh",
+   "claim": "As Rashi's second explanation reads Rava, a change does not make a robbed thing the robber's.",
+   "authority": "rava",
+   "refs": [
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "אנא דאמרי כמאן דאמר שינוי לא קני",
+   "stance": "ein"
+  }
+ ]
+}

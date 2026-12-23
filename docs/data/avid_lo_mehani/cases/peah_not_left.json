@@ -1,0 +1,160 @@
+{
+ "case": {
+  "id": "peah_not_left",
+  "title": "Corner of field reaped",
+  "summary": "He reaped his whole field and left no corner for the poor. The baraita: he sets it aside from the sheaves, and if not, from the stack; R. Yishmael: even from the dough.",
+  "refs": [
+   "Temurah 6a:9",
+   "Temurah 6a:10",
+   "Temurah 6a:11",
+   "Temurah 6a:12",
+   "Temurah 6a:13"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "undone"
+  },
+  "features_note": "'לא תכלה פאת שדך בקוצרך' (6a:9) forbids the reaping. The extra 'you shall leave' (6a:11) keeps the duty on him, on the answer given for Abaye."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_peah",
+   "authority": "tanna_kamma_bk_94a",
+   "case": "peah_not_left",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:9"
+   ],
+   "quote_he": "לא הפריש מן הקמה — יפריש מן העמרים",
+   "note": "His full reaping did not free him of the gift."
+  },
+  {
+   "id": "p_abaye_peah",
+   "authority": "abaye",
+   "case": "peah_not_left",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "undone"
+     ]
+    },
+    "text": "Here a verse undoes the act."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:11"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״תעזוב״, ״תעזוב״ יתירא",
+   "note": "Tosafot (Bava Kamma 94a:9:1): without the extra word, the reaping would have worked and he would be free. Tosafot (Temurah 6a:11:1) take this as said of the first Tanna, whose view is that dough is exempt because it was changed."
+  },
+  {
+   "id": "p_rava_peah",
+   "authority": "rava",
+   "case": "peah_not_left",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:12",
+    "Temurah 6a:13"
+   ],
+   "quote_he": "יש לך עזיבה אחרת שכזו, ואיזו? זה המפקיר כרמו",
+   "note": "He is still bound by his rule. The extra word teaches of one who gave up his vineyard and then picked it himself: he owes the gifts to the poor and is free of tithe."
+  },
+  {
+   "id": "p_rambam_peah",
+   "authority": "rambam",
+   "case": "peah_not_left",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Gifts to the Poor 1:2"
+   ],
+   "quote_he": "שנתינתו מצות עשה שנאמר",
+   "note": "He gives even from the bread. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_peah_answer",
+   "type": "defeats_inference",
+   "from": "p_abaye_peah",
+   "to": "p_tanna_peah",
+   "refs": [
+    "Temurah 6a:11"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״תעזוב״, ״תעזוב״ יתירא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_peah_kashya",
+   "type": "contradicts",
+   "from": "p_abaye_peah",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 6a:10"
+   ],
+   "quote_he": "תיובתא דאביי!",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 6a:11"
+    ],
+    "quote_he": "שאני התם, דאמר קרא ״תעזוב״, ״תעזוב״ יתירא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Abaye, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_peah_rule",
+   "type": "follows_from",
+   "from": "p_rava_peah",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 6a:12",
+    "Temurah 6a:13"
+   ],
+   "quote_he": "יש לך עזיבה אחרת שכזו, ואיזו? זה המפקיר כרמו",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_shaar_peah",
+   "type": "contradicts",
+   "from": "p_rambam_peah",
+   "to": "p_rambam_rule_shaar",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "ורבינו דפסק כרבא אמאי כתב דלא לקי",
+   "evidence": "commentator",
+   "raised_by": "shaar_hamelech",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+    ],
+    "quote_he": "דכיון דרבינו ז\"ל פסק שם כר\"י",
+    "evidence": "commentator",
+    "according_to": "shaar_hamelech",
+    "note": "The Rambam rules there like R. Yishmael, and for him Rava too needs the extra 'you shall leave'. So the prohibition is mended by a positive command, and there are no lashes."
+   },
+   "note": "About the lashes: if the Rambam rules like Rava, one who reaped it all should be lashed. The Sha'ar HaMelekh then asks how the Gemara's question to Rava stands, and gives a second answer: 'you shall leave' speaks of the time after the sin."
+  }
+ ]
+}

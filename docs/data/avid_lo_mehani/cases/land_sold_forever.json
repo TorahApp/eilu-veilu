@@ -1,0 +1,91 @@
+{
+ "case": {
+  "id": "land_sold_forever",
+  "title": "Land sold forever",
+  "summary": "He sold land in Israel for good, though the Torah says 'the land shall not be sold forever' (Leviticus 25:23). The Rambam: both of them transgress, their act does not avail, and the field goes back to its owner in the jubilee.",
+  "refs": [
+   "Mishneh Torah, Sabbatical Year and the Jubilee 11:1",
+   "Ramban on Leviticus 25:23:1",
+   "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1"
+  ],
+  "features": {
+   "level": "torah",
+   "kind": "money"
+  },
+  "features_note": "'Both transgress a prohibition' (Jubilee 11:1). Where it lies is left blank: a plain sale is allowed, and what is forbidden, as the Ramban explains the Rambam, is to say outright that it is forever. Whether a verse undoes the sale is left blank too: the jubilee returns every field, whatever they said."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_land",
+   "authority": "rambam",
+   "case": "land_sold_forever",
+   "stance": "yesh",
+   "according_to": "ramban",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1",
+    "Ramban on Leviticus 25:23:1",
+    "Mishneh Torah, Sabbatical Year and the Jubilee 11:1",
+    "Sefer HaChinukh 339:1"
+   ],
+   "quote_he": "דקי\"ל כל מילתא דאמר רחמנא לא תעביד אי עביד לא מהני",
+   "note": "The Rambam's own words: 'both transgress, and their act does not avail; the field returns to its owner in the jubilee'. He gives no reason. The Ramban explains them by Rava's words, in both of his works, and Sefer HaChinukh reports it in his name. In his glosses the Ramban adds that this does not sit well with Temurah, where the case is not mentioned."
+  },
+  {
+   "id": "p_ramban_land",
+   "authority": "ramban",
+   "case": "land_sold_forever",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ramban on Leviticus 25:23:1",
+    "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1"
+   ],
+   "quote_he": "והנכון בעיני שאין זה לאו ללקות עליו, אבל הוא טעם",
+   "note": "On his own view the words are the reason for the jubilee, 'for the land is Mine', and forbid nothing to those who sell. In his glosses he reads them as forbidding to leave the land for good in the hands of gentiles."
+  },
+  {
+   "id": "p_chinukh_land",
+   "authority": "sefer_hachinukh",
+   "case": "land_sold_forever",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer HaChinukh 339:3",
+    "Sefer HaChinukh 339:1"
+   ],
+   "quote_he": "ולא הועילו מעשיהם, שאין מתנין לעבר על דברי תורה",
+   "note": "Another reason that the sale fails: no one can make terms that go against the Torah."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_land_rava",
+   "type": "follows_from",
+   "from": "p_rambam_land",
+   "to": "p_rava_rule",
+   "refs": [
+    "Ramban on Leviticus 25:23:1"
+   ],
+   "quote_he": "אי עבד לא מהני, ולקי משום דעבר אהרמנא דמלכא",
+   "evidence": "commentator",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_ramban_vs_rambam_land",
+   "type": "opposes",
+   "from": "p_ramban_land",
+   "to": "p_rambam_land",
+   "refs": [
+    "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1"
+   ],
+   "quote_he": "אבל אין זה מתנהג יפה בסוגיא ההיא",
+   "evidence": "explicit"
+  }
+ ]
+}

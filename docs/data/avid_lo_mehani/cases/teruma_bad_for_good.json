@@ -1,0 +1,175 @@
+{
+ "case": {
+  "id": "teruma_bad_for_good",
+  "title": "Teruma, bad for good",
+  "summary": "He set aside teruma from the bad for the good, though the Torah says 'from all its best'. The Mishna: his teruma is teruma.",
+  "refs": [
+   "Temurah 5a:7",
+   "Temurah 5a:8",
+   "Temurah 5a:9",
+   "Temurah 5a:10"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "works"
+  },
+  "features_note": "'דרחמנא אמר מכל חלבו' (5a:7). The verse 'you shall bear no sin over it' (5a:9) is what makes it valid, on the answer given for Rava."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_teruma_bad",
+   "authority": "mishna_terumot_2",
+   "case": "teruma_bad_for_good",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:8"
+   ],
+   "quote_he": "אין תורמין מן הרעה על היפה, ואם תרם — תרומתו תרומה",
+   "note": "Rashi (5a:8:2): 'its best, and not the worse' is not a full prohibition, but one derived from a positive command."
+  },
+  {
+   "id": "p_rava_teruma_bad",
+   "authority": "rava",
+   "case": "teruma_bad_for_good",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:9"
+   ],
+   "quote_he": "אם אינו קדוש, נשיאות חטא למה?",
+   "note": "He answers with R. Ila'a's derivation: if it were not holy, why would he bear a sin?"
+  },
+  {
+   "id": "p_ilaa_teruma_bad",
+   "authority": "r_ilaa",
+   "case": "teruma_bad_for_good",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Temurah 5a:9",
+    "Kiddushin 46b:13"
+   ],
+   "quote_he": "מנין לתורם מן הרעה על היפה שתרומתו תרומה",
+   "note": "He needs a verse to know that it is valid. Rava's answer rests on him. Tosafot (Kiddushin 46b:13:1) ask: by Rava, one can bear a sin only for having gone against the Torah's word, with nothing holy. They answer that this is known from 'its best' alone, so the verse must add a second sin, that his bad produce became teruma. Tosafot HaRosh (Kiddushin 46b:7): if it were not holy he would only have moved his grain from place to place, which is no sin."
+  },
+  {
+   "id": "p_abaye_teruma_bad",
+   "authority": "abaye",
+   "case": "teruma_bad_for_good",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:10"
+   ],
+   "quote_he": "ואי לא עביד — ״חוטא״ לא מיקרי, קא משמע לן",
+   "note": "It is valid by his rule. The verse teaches that he is called a sinner, and has not merely missed the better way."
+  },
+  {
+   "id": "p_rambam_teruma_bad",
+   "authority": "rambam",
+   "case": "teruma_bad_for_good",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 5:3"
+   ],
+   "quote_he": "אבל לא מן הרע על היפה. ואם תרם תרומתו תרומה",
+   "note": "Except darnel for wheat, which is not human food. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  },
+  {
+   "id": "p_sa_teruma_bad",
+   "authority": "shulchan_arukh",
+   "case": "teruma_bad_for_good",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:53"
+   ],
+   "quote_he": "אבל לא מן הרע על היפה ואם תרם תרומתו תרומה",
+   "note": "Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_teruma_bad_answer",
+   "type": "defeats_inference",
+   "from": "p_rava_teruma_bad",
+   "to": "p_tanna_teruma_bad",
+   "refs": [
+    "Temurah 5a:9"
+   ],
+   "quote_he": "אם אינו קדוש, נשיאות חטא למה?",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_teruma_bad_kashya",
+   "type": "contradicts",
+   "from": "p_rava_teruma_bad",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 5a:8"
+   ],
+   "quote_he": "אלמא מהני, תיובתא דרבא",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5a:9"
+    ],
+    "quote_he": "אם אינו קדוש, נשיאות חטא למה?",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Rava, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_rava_from_ilaa",
+   "type": "follows_from",
+   "from": "p_rava_teruma_bad",
+   "to": "p_ilaa_teruma_bad",
+   "refs": [
+    "Temurah 5a:9"
+   ],
+   "quote_he": "שאני התם, כרבי אילעא",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_teruma_bad_rule",
+   "type": "follows_from",
+   "from": "p_abaye_teruma_bad",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5a:10"
+   ],
+   "quote_he": "ואי לא עביד — ״חוטא״ לא מיקרי, קא משמע לן",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

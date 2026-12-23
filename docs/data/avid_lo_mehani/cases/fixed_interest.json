@@ -1,0 +1,175 @@
+{
+ "case": {
+  "id": "fixed_interest",
+  "title": "Fixed interest already paid",
+  "summary": "A lender took interest fixed in advance. Can the court take it from him? The Gemara twice offers this as the case where Abaye and Rava differ, and twice gives it up.",
+  "refs": [
+   "Temurah 6a:15",
+   "Temurah 6b:1",
+   "Temurah 6b:2",
+   "Temurah 6b:4",
+   "Temurah 6b:5",
+   "Temurah 6b:7",
+   "Temurah 6b:8"
+  ],
+  "features": {
+   "level": "torah",
+   "kind": "money"
+  },
+  "features_note": "Interest that is fixed, which the Gemara sets against 'the dust of interest' (6a:15-6b:1). Whether a verse returns it is the dispute of R. Elazar and R. Yochanan (6b:2-5), so that value is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_interest_offer",
+   "authority": "abaye",
+   "case": "fixed_interest",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6b:7",
+    "Temurah 6a:15",
+    "Rashi on Temurah 6b:1:1"
+   ],
+   "quote_he": "לאביי לא מהדר רבית",
+   "note": "An offer of the Gemara. Rashi (6b:1:1): Abaye would then hold like R. Yochanan. The first time, it is turned down at once: 'Do they differ there by reasoning? They differ there over verses!' (6b:2)"
+  },
+  {
+   "id": "p_rava_interest_offer",
+   "authority": "rava",
+   "case": "fixed_interest",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6b:7",
+    "Temurah 6a:15",
+    "Rashi on Temurah 6b:1:1"
+   ],
+   "quote_he": "לרבא מהדר רבית",
+   "note": "An offer of the Gemara. Rashi (6b:1:1): Rava would then hold like R. Elazar. The first time, it is turned down at once: 'They differ there over verses!' (6b:2)"
+  },
+  {
+   "id": "p_abaye_interest_court",
+   "authority": "abaye",
+   "case": "fixed_interest",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6b:8"
+   ],
+   "quote_he": "והא אביי נמי סבר מפקינן ריבית קצוצה בדיינין!",
+   "note": "The Gemara proves it from what he says of a cloak given for interest. It does not say on what ground he takes the interest back, and cites no verse in his name, so we do not count this among the exceptions that a verse makes for him."
+  },
+  {
+   "id": "p_yochanan_interest",
+   "authority": "r_yochanan",
+   "case": "fixed_interest",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Temurah 6b:1",
+    "Temurah 6b:4"
+   ],
+   "quote_he": "מה שופכי דמים לא ניתנו להישבון, אף מלוי רבית לא ניתנו להישבון",
+   "note": "Rava gives his reason; R. Yitzchak and Rav Acha b. Ada give other verses (6b:2-3). He holds that even fixed interest is not taken back in court, against R. Elazar."
+  },
+  {
+   "id": "p_elazar_interest",
+   "authority": "r_elazar",
+   "case": "fixed_interest",
+   "stance": "not_this_principle",
+   "according_to": "rav_nachman_b_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Temurah 6a:15",
+    "Temurah 6b:5"
+   ],
+   "quote_he": "אהדר ליה, כי היכי דניחי עמך",
+   "note": "The verse is 'let your brother live with you'."
+  },
+  {
+   "id": "p_rambam_interest",
+   "authority": "rambam",
+   "case": "fixed_interest",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 4:3"
+   ],
+   "quote_he": "הרי זו יוצאה בדינין ומוציאין אותה מן המלוה ומחזירין ללוה",
+   "note": "He says that it was 'given to be returned', and this is why there are no lashes. The Maggid Mishneh (4:3:2): like R. Elazar."
+  },
+  {
+   "id": "p_sa_interest",
+   "authority": "shulchan_arukh",
+   "case": "fixed_interest",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 161:5"
+   ],
+   "quote_he": "רבית דאורייתא שהוא בדרך הלואה בדבר קצוב יוצאה בדיינים",
+   "note": "The ruling proves no side of Abaye and Rava, since the Gemara hangs it on verses."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_interest_kashya",
+   "type": "contradicts",
+   "from": "p_abaye_interest_offer",
+   "to": "p_abaye_interest_court",
+   "refs": [
+    "Temurah 6b:8"
+   ],
+   "quote_he": "והא אביי נמי סבר מפקינן ריבית קצוצה בדיינין!",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "teyuvta",
+    "refs": [
+     "Temurah 6b:9"
+    ],
+    "quote_he": "אלא, כי קא מיפלגי אביי ורבא בשינוי קונה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The offer is given up; they differ in whether a change acquires."
+   }
+  },
+  {
+   "id": "l_interest_offer_dispute",
+   "type": "opposes",
+   "from": "p_rava_interest_offer",
+   "to": "p_abaye_interest_offer",
+   "refs": [
+    "Temurah 6b:7"
+   ],
+   "quote_he": "לאביי לא מהדר רבית, לרבא מהדר רבית",
+   "evidence": "stam_attributes",
+   "status": "deflected"
+  },
+  {
+   "id": "l_rambam_interest_elazar",
+   "type": "rules_like",
+   "from": "p_rambam_interest",
+   "to": "p_elazar_interest",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 4:3:2"
+   ],
+   "quote_he": "ופסק כרבי אלעזר",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

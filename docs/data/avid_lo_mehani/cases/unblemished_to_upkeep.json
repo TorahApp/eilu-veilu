@@ -1,0 +1,106 @@
+{
+ "case": {
+  "id": "unblemished_to_upkeep",
+  "title": "Unblemished animal for upkeep",
+  "summary": "He consecrated an unblemished animal for the upkeep of the Temple, and not for the altar. The Mishna: he transgressed, and what he did is done.",
+  "refs": [
+   "Temurah 5b:25",
+   "Temurah 6a:1",
+   "Temurah 6a:2"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "works"
+  },
+  "features_note": "'נדבה תעשה אתו' (6a:1), which the Rambam counts as a positive command (Appraisals 5:5-6). It is included from the same place as the blemished animal (6a:2), on the answer given for Rava."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_unblemished",
+   "authority": "mishna_temurah_6a_unblemished",
+   "case": "unblemished_to_upkeep",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:1"
+   ],
+   "quote_he": "אף על פי שהוא בלא תעשה — מה שעשה עשוי"
+  },
+  {
+   "id": "p_rava_unblemished",
+   "authority": "rava",
+   "case": "unblemished_to_upkeep",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:2"
+   ],
+   "quote_he": "ממקום שנתרבו בעלי מומין לגבי מזבח, נתרבו תמימין לבדק הבית",
+   "note": "The Gemara does not go on to ask what Abaye learns from this."
+  },
+  {
+   "id": "p_rambam_unblemished",
+   "authority": "rambam",
+   "case": "unblemished_to_upkeep",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Appraisals and Devoted Property 5:5"
+   ],
+   "quote_he": "אף על פי שעבר על עשה מה שעשה עשוי וחלה קדשה עליה",
+   "note": "Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_unblemished_answer",
+   "type": "defeats_inference",
+   "from": "p_rava_unblemished",
+   "to": "p_tanna_unblemished",
+   "refs": [
+    "Temurah 6a:2"
+   ],
+   "quote_he": "ממקום שנתרבו בעלי מומין לגבי מזבח, נתרבו תמימין לבדק הבית",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_unblemished_kashya",
+   "type": "contradicts",
+   "from": "p_rava_unblemished",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 6a:1"
+   ],
+   "quote_he": "תיובתא דרבא!",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 6a:2"
+    ],
+    "quote_he": "ממקום שנתרבו בעלי מומין לגבי מזבח, נתרבו תמימין לבדק הבית",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Rava, this case has a verse of its own, so it does not test his rule."
+   }
+  }
+ ]
+}

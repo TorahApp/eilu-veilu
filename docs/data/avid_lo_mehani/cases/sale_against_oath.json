@@ -1,0 +1,345 @@
+{
+ "case": {
+  "id": "sale_against_oath",
+  "title": "Sale against his oath",
+  "summary": "He swore or vowed not to sell something, or took a ban on himself not to sell, give or forgive it. He broke his word and sold it.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 208:1",
+   "Shulchan Arukh, Yoreh De'ah 230:1",
+   "Beit Yosef, Choshen Mishpat 208:1:1"
+  ],
+  "features": {
+   "level": "oath",
+   "kind": "money",
+   "verse": "none"
+  },
+  "features_note": "'If he swore or vowed not to sell' (Choshen Mishpat 208:1): the prohibition comes from his own oath. The Hagahot Mordechai adds one who accepted it under a ban. Where it lies is disputed: for the Taz (Choshen Mishpat 208:1) it is the oath and not the sale; for the Sma (208:3) there can be no sale except by breaking the oath. So that value is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_hagahot_oath_sale",
+   "authority": "hagahot_mordechai",
+   "case": "sale_against_oath",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 208:1:1"
+   ],
+   "quote_he": "ועבר שבועה ומכר או נתן אין במעשיו כלום"
+  },
+  {
+   "id": "p_beit_yosef_oath_sale",
+   "authority": "beit_yosef",
+   "case": "sale_against_oath",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 208:1:1"
+   ],
+   "quote_he": "וממה שנתבאר בסמוך נדחו הדברים הללו",
+   "note": "From the sale with interest added, which stands though it was made in prohibition."
+  },
+  {
+   "id": "p_rema_oath_sale",
+   "authority": "rema",
+   "case": "sale_against_oath",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 208:1"
+   ],
+   "quote_he": "וכן אם נשבע או נדר שלא למכור ועבר ומכר",
+   "note": "His gloss joins it to the Shulchan Arukh's ruling that a sale made in prohibition stands."
+  },
+  {
+   "id": "p_rema_oath_sale_yd",
+   "authority": "rema",
+   "case": "sale_against_oath",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 230:1"
+   ],
+   "quote_he": "אין במכירתו כלום הואיל ועבר על שבועתו",
+   "note": "He writes it as 'some say', with no other view beside it. The Gra (Yoreh De'ah 230:5) gives its source: Temurah, Rav Yosef in Ketubot, 'and all the more so an oath, which is of the Torah'."
+  },
+  {
+   "id": "p_sma_oath_sale",
+   "authority": "sma",
+   "case": "sale_against_oath",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 208:3"
+   ],
+   "quote_he": "דברי המרדכי נראין לי שרירין וקיימין לדינא",
+   "note": "A sale with interest can be freed of its sin by returning the interest. This one cannot stand except by breaking the oath. He takes Tosafot's distinction as only one answer, which the law does not follow."
+  },
+  {
+   "id": "p_bach_oath_sale",
+   "authority": "bach",
+   "case": "sale_against_oath",
+   "stance": "safek",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 230:4:1"
+   ],
+   "quote_he": "שם פסק דספיקא דדינא הוי והמע\"ה"
+  },
+  {
+   "id": "p_shach_oath_sale",
+   "authority": "siftei_kohen",
+   "case": "sale_against_oath",
+   "stance": "safek",
+   "conditions": "Because an oath too may be a prohibition that can be released, which on the Rosh's distinction Rava does not void.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 230:4:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 208:2:1"
+   ],
+   "quote_he": "דספיקא דדינא הוי והמע\"ה וכן עיקר",
+   "note": "The one who holds the thing keeps it. He leans on the Rosh's responsum against the first view: the Rosh spoke of an enactment and a ban, which can be released. That the Shakh means the same of an oath is implied by his using it here; he does not say it outright."
+  },
+  {
+   "id": "p_shiltei_oath",
+   "authority": "shiltei_hagiborim",
+   "case": "sale_against_oath",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "level": [
+      "oath"
+     ]
+    },
+    "text": "Because he made up the prohibition himself, by his oath."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shiltei HaGiborim on Beitzah 20b:4",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 208:2:1"
+   ],
+   "quote_he": "כיון דאיהו הוא שבדא את האיסור הזה והביאו עליו מחמת שבועתו ליכא מאן דאמר דלא מהני",
+   "note": "He takes it from Tosafot on the oath not to divorce, and says the same of any oath not to do a thing. His example is one who swore not to gamble and gambled: he keeps what he won. The Shakh quotes him. He then cites the Hagahot Mordechai, who voids a sale against an oath, without deciding between them."
+  },
+  {
+   "id": "p_mlm_oath_sale",
+   "authority": "mishneh_lamelech",
+   "case": "sale_against_oath",
+   "stance": "yesh",
+   "conditions": "Because here the thing can stand only through the prohibition.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "דנדון המרדכי הוי דומיא דההיא דתמורה דאי אפשר בקיום הדבר אם לא בעבור האיסור",
+   "note": "He says it to defend the Hagahot Mordechai against the Beit Yosef's proof from a sale with interest. If the Beit Yosef does not accept this distinction, he adds, the question of Rava against Rava falls on the Beit Yosef, and it needs study."
+  },
+  {
+   "id": "p_taz_oath_sale",
+   "authority": "turei_zahav",
+   "case": "sale_against_oath",
+   "stance": "ein",
+   "conditions": "Because the oath is what forbids it, and not the sale itself.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 230:1"
+   ],
+   "quote_he": "הוה האיסור מצד השבועה ולא מצד המכירה עצמה הויא מכירה בדיעבד",
+   "note": "In Yoreh De'ah 228:44 he compares this to deeds written against a communal ban, which the Rosh upholds."
+  },
+  {
+   "id": "p_ketzot_oath_sale",
+   "authority": "ketzot_hachoshen",
+   "case": "sale_against_oath",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 208:1:1"
+   ],
+   "quote_he": "דהמעשה בטל גם באיסור שבדה",
+   "note": "'The Torah said not to do it, and it takes no effect.' He reads Tosafot's distinction as being only about the duty to take back a wife."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_by_vs_hagahot",
+   "type": "opposes",
+   "from": "p_beit_yosef_oath_sale",
+   "to": "p_hagahot_oath_sale",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 208:1:1"
+   ],
+   "quote_he": "נדחו הדברים הללו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sma_vs_by",
+   "type": "opposes",
+   "from": "p_sma_oath_sale",
+   "to": "p_beit_yosef_oath_sale",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 208:3"
+   ],
+   "quote_he": "איך דחו דברי המרדכי",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sma_hagahot",
+   "type": "follows_from",
+   "from": "p_sma_oath_sale",
+   "to": "p_hagahot_oath_sale",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 208:3"
+   ],
+   "quote_he": "דברי המרדכי נראין לי שרירין וקיימין לדינא",
+   "evidence": "commentator",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_rema_yd_rava",
+   "type": "follows_from",
+   "from": "p_rema_oath_sale_yd",
+   "to": "p_rava_rule",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 230:1",
+    "Be'ur HaGra on Shulchan Arukh, Yoreh De'ah 230:5"
+   ],
+   "quote_he": "כההיא דפ\"ק דתמורה",
+   "evidence": "commentator",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_rema_yd_hagahot",
+   "type": "follows_from",
+   "from": "p_rema_oath_sale_yd",
+   "to": "p_hagahot_oath_sale",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 230:1"
+   ],
+   "quote_he": "(במרדכי הגהות דשבועות)",
+   "evidence": "commentator",
+   "basis": "agreement",
+   "note": "The source note printed with his gloss names them."
+  },
+  {
+   "id": "l_shiltei_tosafot",
+   "type": "follows_from",
+   "from": "p_shiltei_oath",
+   "to": "p_rava_oath_get",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 208:2:1"
+   ],
+   "quote_he": "לפי מ\"ש התוס' פ\"ק דתמורה",
+   "evidence": "commentator",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_mlm_vs_by",
+   "type": "opposes",
+   "from": "p_mlm_oath_sale",
+   "to": "p_beit_yosef_oath_sale",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "יש לתמוה על מה שכתב מרן",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_mlm_hagahot",
+   "type": "follows_from",
+   "from": "p_mlm_oath_sale",
+   "to": "p_hagahot_oath_sale",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Creditor and Debtor 8:1:1"
+   ],
+   "quote_he": "דנדון המרדכי הוי דומיא דההיא דתמורה",
+   "evidence": "commentator",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_shach_bach",
+   "type": "follows_from",
+   "from": "p_shach_oath_sale",
+   "to": "p_bach_oath_sale",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 230:4:1"
+   ],
+   "quote_he": "וכן עיקר",
+   "evidence": "commentator",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_taz_vs_sma",
+   "type": "opposes",
+   "from": "p_taz_oath_sale",
+   "to": "p_sma_oath_sale",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1"
+   ],
+   "quote_he": "לפי מסקנת הסמ\"ע",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rema_two_glosses",
+   "type": "contradicts",
+   "from": "p_rema_oath_sale_yd",
+   "to": "p_rema_oath_sale",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 208:3"
+   ],
+   "quote_he": "ויש לתמוה שכאן דחה מור\"ם דברי הגמ\"ר ובי\"ד סי' ר\"ל פסק בהג\"ה כדבריו",
+   "evidence": "commentator",
+   "raised_by": "sma",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Choshen Mishpat 208:1"
+    ],
+    "quote_he": "ופסק רמ\"א כאן הוא עיקר",
+    "evidence": "commentator",
+    "according_to": "turei_zahav",
+    "note": "The Taz: here he deals with the laws of sale themselves, and in Yoreh De'ah he brings it only in passing. The Sma holds the reverse, and the Shakh rules that it is a doubt."
+   }
+  },
+  {
+   "id": "l_sma_from_yosef",
+   "type": "follows_from",
+   "from": "p_sma_oath_sale",
+   "to": "p_yosef_yavam",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 208:3"
+   ],
+   "quote_he": "כיון דבכתובות פסקינן סתם כרב יוסף",
+   "evidence": "commentator",
+   "basis": "derivation",
+   "note": "He does not say where the Gemara rules so. Rashi (Ketubot 82a:6:2) finds it in the closing words of the sugya."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "temura_exchange",
+  "title": "Exchanging an offering",
+  "summary": "He said that another animal should take the place of his offering, though the Torah says 'he shall not exchange it'. The Mishna: what he exchanged is exchanged, and he is lashed.",
+  "refs": [
+   "Temurah 5b:2",
+   "Temurah 5b:3",
+   "Temurah 5b:4",
+   "Temurah 2a:1"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "works"
+  },
+  "features_note": "'לא יחליפנו ולא ימיר אותו' (5b:2). 'It and its exchange shall be holy' (5b:3) makes it holy, on the answer given for Rava. The Sha'ar HaMelekh (Divorce 3:19:1): 'the exchange itself is the prohibition'."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_temura",
+   "authority": "mishna_temurah_2a",
+   "case": "temura_exchange",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:2",
+    "Temurah 2a:1"
+   ],
+   "quote_he": "לא שאדם רשאי להמיר, אלא שאם המיר — מומר"
+  },
+  {
+   "id": "p_rava_temura",
+   "authority": "rava",
+   "case": "temura_exchange",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:3"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״והיה הוא ותמורתו יהיה קדש״"
+  },
+  {
+   "id": "p_abaye_temura",
+   "authority": "abaye",
+   "case": "temura_exchange",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:4"
+   ],
+   "quote_he": "הוה אמינא תצא זו ותכנס זו, קמשמע לן",
+   "note": "It takes effect by his rule. The verse teaches that the first animal stays holy too."
+  },
+  {
+   "id": "p_rambam_temura",
+   "authority": "rambam",
+   "case": "temura_exchange",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Substitution 1:1"
+   ],
+   "quote_he": "נמצאת אומר שהיחיד שהמיר הרי התמורה קדש",
+   "note": "He cites the verse 'it and its exchange shall be holy'. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_temura_answer",
+   "type": "defeats_inference",
+   "from": "p_rava_temura",
+   "to": "p_tanna_temura",
+   "refs": [
+    "Temurah 5b:3"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״והיה הוא ותמורתו יהיה קדש״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_temura_kashya",
+   "type": "contradicts",
+   "from": "p_rava_temura",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 5b:2"
+   ],
+   "quote_he": "אלמא מהני, תיובתא דרבא!",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5b:3"
+    ],
+    "quote_he": "שאני התם, דאמר קרא ״והיה הוא ותמורתו יהיה קדש״",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Rava, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_temura_rule",
+   "type": "follows_from",
+   "from": "p_abaye_temura",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5b:4"
+   ],
+   "quote_he": "הוה אמינא תצא זו ותכנס זו, קמשמע לן",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

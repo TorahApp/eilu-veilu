@@ -1,0 +1,131 @@
+{
+ "case": {
+  "id": "blemished_to_altar",
+  "title": "Blemished animal for altar",
+  "summary": "He consecrated a blemished animal for the altar, though the Torah says 'whatever has a blemish you shall not bring'. The Mishna: he transgressed, and what he did is done.",
+  "refs": [
+   "Temurah 5b:22",
+   "Temurah 5b:23",
+   "Temurah 5b:24"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "works"
+  },
+  "features_note": "The consecrating itself is forbidden (6b:10). 'For a vow it will not be accepted' (5b:23): not accepted, but holy, on the answer given for Rava."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_blemished",
+   "authority": "mishna_temurah_5b_blemished",
+   "case": "blemished_to_altar",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:22"
+   ],
+   "quote_he": "אף על פי שהוא בלא תעשה — מה שעשה עשוי"
+  },
+  {
+   "id": "p_rava_blemished",
+   "authority": "rava",
+   "case": "blemished_to_altar",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:23"
+   ],
+   "quote_he": "רצוי הוא דלא מרצה, הא מיקדש קדשי"
+  },
+  {
+   "id": "p_abaye_blemished",
+   "authority": "abaye",
+   "case": "blemished_to_altar",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:24"
+   ],
+   "quote_he": "הוה אמינא: כעובר מצוה וכשר, קמשמע לן",
+   "note": "It is holy by his rule. The verse teaches that it is not accepted on the altar."
+  },
+  {
+   "id": "p_rambam_blemished",
+   "authority": "rambam",
+   "case": "blemished_to_altar",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Things Forbidden on the Altar 1:10"
+   ],
+   "quote_he": "אף על פי שלוקה הרי זו נתקדשה",
+   "note": "Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_blemished_answer",
+   "type": "defeats_inference",
+   "from": "p_rava_blemished",
+   "to": "p_tanna_blemished",
+   "refs": [
+    "Temurah 5b:23"
+   ],
+   "quote_he": "רצוי הוא דלא מרצה, הא מיקדש קדשי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_blemished_kashya",
+   "type": "contradicts",
+   "from": "p_rava_blemished",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 5b:22"
+   ],
+   "quote_he": "תיובתא דרבא!",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5b:23"
+    ],
+    "quote_he": "רצוי הוא דלא מרצה, הא מיקדש קדשי",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Rava, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_blemished_rule",
+   "type": "follows_from",
+   "from": "p_abaye_blemished",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5b:24"
+   ],
+   "quote_he": "הוה אמינא: כעובר מצוה וכשר, קמשמע לן",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

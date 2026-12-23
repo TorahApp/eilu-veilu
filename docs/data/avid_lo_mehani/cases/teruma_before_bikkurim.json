@@ -1,0 +1,147 @@
+{
+ "case": {
+  "id": "teruma_before_bikkurim",
+  "title": "Teruma before first fruits",
+  "summary": "He set aside teruma before the first fruits, though the Torah says not to delay them. The Mishna: he transgressed, and what he did is done.",
+  "refs": [
+   "Temurah 5b:14",
+   "Temurah 5b:15",
+   "Temurah 5b:16",
+   "Temurah 5b:17"
+  ],
+  "features": {
+   "level": "torah",
+   "kind": "sacred",
+   "verse": "works"
+  },
+  "features_note": "'מלאתך ודמעך לא תאחר' (5b:14). 'From all your tithes you shall set aside' (5b:15) makes it valid, on the answer given for Rava. Where the prohibition lies is left blank: the Ketzot (Choshen Mishpat 208:1:1) counts it with the Gemara's other cases though it could have been done in the right order."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_bikkurim",
+   "authority": "mishna_terumot_3",
+   "case": "teruma_before_bikkurim",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:14"
+   ],
+   "quote_he": "המקדים, אף על פי שהוא בלא תעשה — מה שעשה עשוי!"
+  },
+  {
+   "id": "p_rava_bikkurim",
+   "authority": "rava",
+   "case": "teruma_before_bikkurim",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:15"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״מכל מעשרותיכם תרימו תרומה״"
+  },
+  {
+   "id": "p_abaye_bikkurim",
+   "authority": "abaye",
+   "case": "teruma_before_bikkurim",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:16",
+    "Temurah 5b:17"
+   ],
+   "quote_he": "ולאביי מיבעיא ליה, כדאמר רב פפא לאביי",
+   "note": "It is valid by his rule. He uses the verse to answer Rav Papa: a tithe taken early is free of the great teruma in the ear, but not once the grain is in the stack."
+  },
+  {
+   "id": "p_rambam_bikkurim",
+   "authority": "rambam",
+   "case": "teruma_before_bikkurim",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 3:23"
+   ],
+   "quote_he": "אף על פי שעבר על לא תעשה מה שעשה עשוי",
+   "note": "He adds that there are no lashes. The Kessef Mishneh (3:23:2): on that point he takes the lenient side of a dispute of Amoraim. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  },
+  {
+   "id": "p_sa_bikkurim",
+   "authority": "shulchan_arukh",
+   "case": "teruma_before_bikkurim",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:27"
+   ],
+   "quote_he": "אע\"פ שעבר בלא תעשה מה שעשה עשוי",
+   "note": "Of second tithe set aside before first tithe, or first tithe before teruma, which break the same prohibition. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bikkurim_answer",
+   "type": "defeats_inference",
+   "from": "p_rava_bikkurim",
+   "to": "p_tanna_bikkurim",
+   "refs": [
+    "Temurah 5b:15"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״מכל מעשרותיכם תרימו תרומה״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_bikkurim_kashya",
+   "type": "contradicts",
+   "from": "p_rava_bikkurim",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 5b:14"
+   ],
+   "quote_he": "מה שעשה עשוי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5b:15"
+    ],
+    "quote_he": "שאני התם, דאמר קרא ״מכל מעשרותיכם תרימו תרומה״",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Rava, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_bikkurim_rule",
+   "type": "follows_from",
+   "from": "p_abaye_bikkurim",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5b:16",
+    "Temurah 5b:17"
+   ],
+   "quote_he": "ולאביי מיבעיא ליה, כדאמר רב פפא לאביי",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

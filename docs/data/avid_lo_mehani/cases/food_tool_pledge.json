@@ -1,0 +1,137 @@
+{
+ "case": {
+  "id": "food_tool_pledge",
+  "title": "Slaughter knife as pledge",
+  "summary": "A man took a slaughtering knife as a pledge, though the Torah forbids taking what is used to prepare food. He came before Abaye, who told him: go and return it.",
+  "refs": [
+   "Bava Metzia 116a:5"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "money"
+  },
+  "features_note": "'It is a vessel used to prepare food' (116a:5), whose taking the Torah forbids. No verse is discussed there about whether the taking has effect, so that value is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_abaye_knife",
+   "authority": "abaye",
+   "case": "food_tool_pledge",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "deflected",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Temurah 6a:7:1",
+    "Bava Metzia 116a:5"
+   ],
+   "quote_he": "וכיון דאית ליה לאביי דאי עבד מהני אמאי קא\"ל זיל אהדר",
+   "note": "What Tosafot's question supposes: he must return it, so the taking had no effect."
+  },
+  {
+   "id": "p_abaye_knife_tosafot",
+   "authority": "abaye",
+   "case": "food_tool_pledge",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Temurah 6a:7:1",
+    "Tosafot on Bava Metzia 115a:15:1"
+   ],
+   "quote_he": "דמיירי שלא נתכוין ההוא גברא לעבור",
+   "note": "That man did not mean to transgress. Where one did mean to, the taking has effect and he is lashed. Tosafot on Bava Metzia 115a:15:1 give the reason: had he known that it was forbidden he would not have taken it, so his taking was a mistake, and is returned."
+  },
+  {
+   "id": "p_abaye_knife_raavad",
+   "authority": "abaye",
+   "case": "food_tool_pledge",
+   "stance": "ein",
+   "according_to": "raavad",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Bava Metzia 113a:4"
+   ],
+   "quote_he": "לא להחזירו לו לעולם קאמר אלא להחזירו לשעה בימים ולא בלילות",
+   "note": "Abaye meant returning it while it is needed, and not for good. The Rashba writes it after the Raavad's words on the pledge with 'and by this', so it may be the Rashba's own inference."
+  },
+  {
+   "id": "p_rambam_knife",
+   "authority": "rambam",
+   "case": "food_tool_pledge",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 3:2"
+   ],
+   "quote_he": "ואם חבל מחזיר בעל כרחו",
+   "note": "He must return it, and is lashed only if it was lost or burned first. The Rambam does not say that the taking had no effect; the duty to return may stand by itself. That this leaves the rule aside is our reading. The Sma (Choshen Mishpat 97:15) does tie it to the rule: the Rambam writes that he must return it because the law is like Rava, though only for the hours when it is needed."
+  },
+  {
+   "id": "p_sa_knife",
+   "authority": "shulchan_arukh",
+   "case": "food_tool_pledge",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 97:8",
+    "Shulchan Arukh, Choshen Mishpat 97:12"
+   ],
+   "quote_he": "ואם חבל מחזיר על כרחו",
+   "note": "So too where the lender took it himself (97:12). The Rema there limits this to what is used to prepare food; of other things 'what he did is done'. The reason is not given, and that this leaves the rule aside is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_knife_answer",
+   "type": "defeats_inference",
+   "from": "p_abaye_knife_tosafot",
+   "to": "p_abaye_knife",
+   "refs": [
+    "Tosafot on Temurah 6a:7:1"
+   ],
+   "quote_he": "וי\"ל דמיירי שלא נתכוין ההוא גברא לעבור",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_knife_kashya",
+   "type": "contradicts",
+   "from": "p_abaye_knife",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Tosafot on Temurah 6a:7:1"
+   ],
+   "quote_he": "וכיון דאית ליה לאביי דאי עבד מהני אמאי קא\"ל זיל אהדר",
+   "evidence": "commentator",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Temurah 6a:7:1"
+    ],
+    "quote_he": "וי\"ל דמיירי שלא נתכוין ההוא גברא לעבור",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "He did not mean to transgress."
+   }
+  },
+  {
+   "id": "l_knife_alt",
+   "type": "alternative_reading",
+   "from": "p_abaye_knife_raavad",
+   "to": "p_abaye_knife_tosafot",
+   "refs": [
+    "Rashba on Bava Metzia 113a:4"
+   ],
+   "quote_he": "זיל אהדר ליה",
+   "evidence": "commentator"
+  }
+ ]
+}

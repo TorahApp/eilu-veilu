@@ -1,0 +1,136 @@
+{
+ "case": {
+  "id": "firstborn_redeemed",
+  "title": "Redeeming a firstborn",
+  "summary": "He redeemed a firstborn animal, though the Torah says 'you shall not redeem'. The Mishna: other offerings can be redeemed, but not the firstborn or the tithe.",
+  "refs": [
+   "Temurah 5b:5",
+   "Temurah 5b:6",
+   "Temurah 5b:7",
+   "Temurah 5b:9",
+   "Temurah 21a:4"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "undone"
+  },
+  "features_note": "'לא תפדה' (5b:5) forbids the redeeming itself. The word 'they' (5b:6) keeps them as they are, on the answer given for Abaye."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_firstborn",
+   "authority": "mishna_temurah_21a",
+   "case": "firstborn_redeemed",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:5",
+    "Temurah 21a:4"
+   ],
+   "quote_he": "חוץ מן הבכור ומן המעשר"
+  },
+  {
+   "id": "p_abaye_firstborn",
+   "authority": "abaye",
+   "case": "firstborn_redeemed",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "undone"
+     ]
+    },
+    "text": "Here a verse undoes the act."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:6"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״הם״, בהווייתן יהו"
+  },
+  {
+   "id": "p_rava_firstborn",
+   "authority": "rava",
+   "case": "firstborn_redeemed",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:7",
+    "Temurah 5b:9"
+   ],
+   "quote_he": "ולרבא, האי ״הם״ למה ליה?",
+   "note": "He needs no verse for this. 'They' first teaches that they are offered and their exchanges are not; in the end (5b:9), that if their blood was mixed with the blood of other offerings it is still offered on the altar."
+  },
+  {
+   "id": "p_rambam_firstborn",
+   "authority": "rambam",
+   "case": "firstborn_redeemed",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Firstlings 1:17"
+   ],
+   "quote_he": "הבכור אין פודין אותו",
+   "note": "Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_firstborn_answer",
+   "type": "defeats_inference",
+   "from": "p_abaye_firstborn",
+   "to": "p_tanna_firstborn",
+   "refs": [
+    "Temurah 5b:6"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״הם״, בהווייתן יהו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_firstborn_kashya",
+   "type": "contradicts",
+   "from": "p_abaye_firstborn",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5b:5"
+   ],
+   "quote_he": "אלמא לא מהני, תיובתא דאביי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5b:6"
+    ],
+    "quote_he": "שאני התם, דאמר קרא ״הם״, בהווייתן יהו",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Abaye, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_firstborn_rule",
+   "type": "follows_from",
+   "from": "p_rava_firstborn",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 5b:7",
+    "Temurah 5b:9"
+   ],
+   "quote_he": "ולרבא, האי ״הם״ למה ליה?",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

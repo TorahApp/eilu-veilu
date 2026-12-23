@@ -1,0 +1,193 @@
+{
+ "case": {
+  "id": "robbed_changed",
+  "title": "Robbed wood made vessels",
+  "summary": "He robbed wood and made it into vessels, or wool and made it into clothes. The Mishna: he pays its worth at the time of the robbery. The Gemara ends by placing the whole dispute of Abaye and Rava here, in whether a change acquires.",
+  "refs": [
+   "Temurah 6a:3",
+   "Temurah 6a:4",
+   "Temurah 6a:5",
+   "Temurah 6b:6",
+   "Temurah 6b:9"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "money"
+  },
+  "features_note": "'לא תגזול' (6a:3). The Sha'ar HaMelekh (Divorce 3:19:1) gives robbery as an act that is itself forbidden. 'What he robbed' (6a:4) makes the change acquire, on the answer given for Rava. On Rashi's second explanation (6b:6:1) Rava does not use that verse here, so whether a verse makes the act work is disputed, and that value is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_robbed",
+   "authority": "mishna_bk_93b",
+   "case": "robbed_changed",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:3",
+    "Rashi on Temurah 6a:3:1"
+   ],
+   "quote_he": "משלם כשעת הגזילה",
+   "note": "He pays for wood and wool, and keeps the vessels and clothes."
+  },
+  {
+   "id": "p_rava_robbed",
+   "authority": "rava",
+   "case": "robbed_changed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:4"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״אשר גזל״ — כמה שגזל",
+   "note": "A change acquires because a verse says so."
+  },
+  {
+   "id": "p_abaye_robbed",
+   "authority": "abaye",
+   "case": "robbed_changed",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:5"
+   ],
+   "quote_he": "על גזילו שלו מוסיף חומש, על גזילו של אביו אינו מוסיף חומש",
+   "note": "It becomes his by his rule. The verse teaches that he adds a fifth for what he robbed himself, and not for what his father robbed."
+  },
+  {
+   "id": "p_rava_robbed_rashi",
+   "authority": "rava",
+   "case": "robbed_changed",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "none"
+     ]
+    },
+    "text": "Rashi: for Rava it does not acquire, except where verses are written. On this explanation 'what he robbed' is not such a verse: it only frees him of the added fifth for what his father robbed."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "ולרבא לא קנה ומשלם הבגדים והכלים",
+   "note": "Rashi's second explanation of 'they differ in whether a change acquires': Rava no longer answers from the verse, but follows the one who says that a change does not acquire. On the first explanation nothing separates them in practice, only their reasons. The Ketzot (Choshen Mishpat 360:2:2) finds the second very hard, since Rava himself holds that a change acquires, and cites a responsum that it is not Rashi's but a note from the margin."
+  },
+  {
+   "id": "p_rambam_robbed",
+   "authority": "rambam",
+   "case": "robbed_changed",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 2:2"
+   ],
+   "quote_he": "ואם נשתנית בידו משלם דמיה",
+   "note": "He cites the verse 'what he robbed'. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_robbed_answer",
+   "type": "defeats_inference",
+   "from": "p_rava_robbed",
+   "to": "p_tanna_robbed",
+   "refs": [
+    "Temurah 6a:4"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״אשר גזל״ — כמה שגזל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_robbed_kashya",
+   "type": "contradicts",
+   "from": "p_rava_robbed",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 6a:3"
+   ],
+   "quote_he": "תיובתא דרבא!",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 6a:4"
+    ],
+    "quote_he": "שאני התם, דאמר קרא ״אשר גזל״ — כמה שגזל",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Rava, this case has a verse of its own, so it does not test his rule."
+   }
+  },
+  {
+   "id": "l_robbed_rule",
+   "type": "follows_from",
+   "from": "p_abaye_robbed",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 6a:5"
+   ],
+   "quote_he": "על גזילו שלו מוסיף חומש, על גזילו של אביו אינו מוסיף חומש",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_robbed_alt",
+   "type": "alternative_reading",
+   "from": "p_rava_robbed_rashi",
+   "to": "p_rava_robbed",
+   "refs": [
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "לא תימא שאני התם דכתיב אשר גזל אלא הכי תימא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_robbed_dispute",
+   "type": "opposes",
+   "from": "p_rava_robbed_rashi",
+   "to": "p_abaye_robbed",
+   "refs": [
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "דלאביי קנה ואינו משלם אלא עצים וצמר ולרבא לא קנה ומשלם הבגדים והכלים",
+   "evidence": "commentator",
+   "status": "contested",
+   "note": "The Gemara says only that they differ in whether a change acquires (6b:9). That they differ over the vessels themselves is Rashi's second explanation."
+  },
+  {
+   "id": "l_robbed_external",
+   "type": "depends_on",
+   "from": "p_rava_robbed_rashi",
+   "to": "x_rava_change",
+   "refs": [
+    "Rashi on Temurah 6b:6:1"
+   ],
+   "quote_he": "אנא דאמרי כמאן דאמר שינוי לא קני",
+   "evidence": "commentator"
+  }
+ ]
+}

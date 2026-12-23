@@ -1,0 +1,180 @@
+{
+ "case": {
+  "id": "pledge_taken",
+  "title": "Pledge taken by force",
+  "summary": "A creditor went into the debtor's house and took a pledge, which the Torah forbids. The Mishna: he returns the pillow by night and the plow by day, so between those times he holds it.",
+  "refs": [
+   "Temurah 6a:6",
+   "Temurah 6a:7",
+   "Temurah 6a:8",
+   "Bava Metzia 113a:6"
+  ],
+  "features": {
+   "level": "torah",
+   "kind": "money",
+   "verse": "works"
+  },
+  "features_note": "'לא תבא אל ביתו לעבוט עבוטו' (6a:6). 'You shall surely return' (6a:7) is what gives him a hold, on the answer given for Rava. Where the prohibition lies is left blank: the texts do not say whether it is the entering or the taking."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_pledge",
+   "authority": "mishna_bm_113a",
+   "case": "pledge_taken",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:6",
+    "Tosafot on Temurah 6a:6:1"
+   ],
+   "quote_he": "מחזיר את הכר בלילה ואת המחרישה ביום",
+   "note": "Tosafot: if his taking had no effect, he would have to give the things back for good."
+  },
+  {
+   "id": "p_rava_pledge",
+   "authority": "rava",
+   "case": "pledge_taken",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:7"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״השב תשיב״",
+   "note": "Tosafot (6a:7:1): the verse teaches that he returns it and then takes it again, so his taking has effect. The Ran, in the Shita Mekubetzet (Bava Metzia 113a:7): the Torah gave one kind of return to a pledge taken lawfully and to one taken unlawfully. So too the Nimukei Yosef (Bava Metzia 69a:4): if the taking had no effect, he would have to return all of it at once."
+  },
+  {
+   "id": "p_abaye_pledge",
+   "authority": "abaye",
+   "case": "pledge_taken",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 6a:8"
+   ],
+   "quote_he": "הוה אמינא איסורא עבד, אי בעי ניהדר ואי בעי לא נהדר, קא משמע לן",
+   "note": "His taking has effect by his rule. The verse teaches that he must return the thing when it is needed."
+  },
+  {
+   "id": "p_raavad_pledge",
+   "authority": "raavad",
+   "case": "pledge_taken",
+   "stance": "not_this_principle",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Bava Metzia 113a:4"
+   ],
+   "quote_he": "דאע\"ג דאמר רחמנא לא תעביד אי עביד מהני בהא לכולי עלמא",
+   "note": "Here all agree that the taking has effect, 'as it is in the first chapter of Temurah'. So he explains how the plow could be held at all."
+  },
+  {
+   "id": "p_rambam_pledge",
+   "authority": "rambam",
+   "case": "pledge_taken",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 3:5"
+   ],
+   "quote_he": "מחזיר לו את הכר בלילה כדי לישן עליו ואת המחרשה ביום",
+   "note": "He says it alike of a pledge taken in court, seized by the lender himself, or given with consent, and cites the verse. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  },
+  {
+   "id": "p_sa_pledge",
+   "authority": "shulchan_arukh",
+   "case": "pledge_taken",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 97:16"
+   ],
+   "quote_he": "מחזיר לו את הכר בלילה כדי לישן עליו ואת המחרישה ביום",
+   "note": "Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  },
+  {
+   "id": "p_rema_pledge",
+   "authority": "rema",
+   "case": "pledge_taken",
+   "stance": "not_this_principle",
+   "conditions": "Of things that are not used to prepare food: he need not return them until he is paid.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 97:12",
+    "Beit Yosef, Choshen Mishpat 97:10:1"
+   ],
+   "quote_he": "אע\"ג דעובר בלאו מ\"מ מה שעשה עשוי",
+   "note": "His gloss: 'though he transgresses, what he did is done'. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading. The printed source note cites the Beit Yosef in the Rashba's name, and so it is: the Beit Yosef (97:10:1) quotes a responsum of the Rashba, that by Abaye and by Rava alike such a taking has effect, as in Temurah."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_pledge_answer",
+   "type": "defeats_inference",
+   "from": "p_rava_pledge",
+   "to": "p_tanna_pledge",
+   "refs": [
+    "Temurah 6a:7"
+   ],
+   "quote_he": "שאני התם, דאמר קרא ״השב תשיב״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_pledge_kashya",
+   "type": "contradicts",
+   "from": "p_rava_pledge",
+   "to": "p_rava_rule",
+   "refs": [
+    "Temurah 6a:6"
+   ],
+   "quote_he": "תיובתא דרבא!",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 6a:7"
+    ],
+    "quote_he": "שאני התם, דאמר קרא ״השב תשיב״",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Rava, this case has a verse of its own, so it does not test his rule."
+   },
+   "note": "Tosafot (Bava Metzia 113a:6:1) ask how the Gemara knew that this Mishna speaks of a pledge taken unlawfully. They answer: from what is done every day, or from the baraita that Rav Sheshet explains (114b)."
+  },
+  {
+   "id": "l_pledge_rule",
+   "type": "follows_from",
+   "from": "p_abaye_pledge",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 6a:8"
+   ],
+   "quote_he": "הוה אמינא איסורא עבד, אי בעי ניהדר ואי בעי לא נהדר, קא משמע לן",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

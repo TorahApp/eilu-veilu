@@ -1,0 +1,176 @@
+{
+ "case": {
+  "id": "rapist_divorced",
+  "title": "Rapist who divorced her",
+  "summary": "A man who raped a girl must marry her and 'may not send her away all his days'. He divorced her. The baraita: an Israelite takes her back and is not lashed; a kohen is lashed and does not take her back.",
+  "refs": [
+   "Temurah 5a:1",
+   "Temurah 5a:4",
+   "Temurah 5a:6"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "marriage",
+   "verse": "undone"
+  },
+  "features_note": "'לא יוכל לשלחה' (5a:6) forbids the divorce itself. The verse 'all his days' (5a:5) is what sends him back to her, on the answer given for Abaye."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_rapist",
+   "authority": "baraita_temurah_5a",
+   "case": "rapist_divorced",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:4"
+   ],
+   "quote_he": "קתני: ״אם ישראל הוא מחזיר״ — תיובתא דאביי!",
+   "note": "The second version of the sugya. He takes her back, so his divorce did not take effect."
+  },
+  {
+   "id": "p_abaye_rapist",
+   "authority": "abaye",
+   "case": "rapist_divorced",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "undone"
+     ]
+    },
+    "text": "Here a verse undoes the act."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:5"
+   ],
+   "quote_he": "כל ימיו ב״עמוד והחזיר״",
+   "note": "In this case alone the verse puts him under a duty to take her back."
+  },
+  {
+   "id": "p_rava_rapist",
+   "authority": "rava",
+   "case": "rapist_divorced",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5a:6",
+    "Rashi on Temurah 5a:6:1"
+   ],
+   "quote_he": "אי לא כתב רחמנא ״כל ימיו״, הוה אמינא: לילקי וליהדר",
+   "note": "Even without the verse he would have to take her back. The verse only spares him the lashes, by turning the prohibition into one mended by a positive command."
+  },
+  {
+   "id": "p_rava_rapist_tosafot",
+   "authority": "rava",
+   "case": "rapist_divorced",
+   "stance": "yesh",
+   "conditions": "The divorce does take her out of his domain. What fails is that it is not for good, since he must take her back.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Temurah 5a:1:1"
+   ],
+   "quote_he": "ומיהו להכי לא מהני שאין שילוח זה לכל ימיו שהרי הוא צריך להחזירה",
+   "note": "Otherwise one who came to her before he took her back would be liable for a married woman. Divorce is compared to death, which takes her out of the husband's domain. Tosafot say this of what the Gemara supposed when it asked."
+  },
+  {
+   "id": "p_rambam_rapist",
+   "authority": "rambam",
+   "case": "rapist_divorced",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Virgin Maiden 1:7"
+   ],
+   "quote_he": "לפיכך האונס שעבר וגרש כופין אותו להחזיר ואינו לוקה",
+   "note": "He rests it on the positive command 'she shall be his wife', to which the prohibition is tied. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  },
+  {
+   "id": "p_sa_rapist",
+   "authority": "shulchan_arukh",
+   "case": "rapist_divorced",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 177:3"
+   ],
+   "quote_he": "ואם עבר והוציאה כופין אותו להחזירה",
+   "note": "He gives no reason. Abaye and Rava agree on this result, one by his rule and one by a verse, so the ruling proves neither. Filing it outside the rule is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rapist_answer",
+   "type": "defeats_inference",
+   "from": "p_abaye_rapist",
+   "to": "p_tanna_rapist",
+   "refs": [
+    "Temurah 5a:5"
+   ],
+   "quote_he": "שאני התם, דרחמנא אמר: ״כל ימיו״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rapist_kashya",
+   "type": "contradicts",
+   "from": "p_abaye_rapist",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5a:4"
+   ],
+   "quote_he": "תיובתא דאביי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5a:5"
+    ],
+    "quote_he": "שאני התם, דרחמנא אמר: ״כל ימיו״",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The verse 'all his days' singles out this case."
+   },
+   "note": "In the first version (5a:1-3) the same baraita is raised against Rava, about the lashes: if one is lashed for going against the Torah's word, this man should be lashed too. The answer is the same verse. That objection concerns lashes, not whether the act takes effect, so it has no link of its own."
+  },
+  {
+   "id": "l_rapist_rule",
+   "type": "follows_from",
+   "from": "p_rava_rapist",
+   "to": "p_rava_rule",
+   "refs": [
+    "Rashi on Temurah 5a:6:1"
+   ],
+   "quote_he": "פשיטא דבכל דוכתא נמי שהוא לא תעשה לא מהני",
+   "evidence": "commentator",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_rapist_tosafot",
+   "type": "alternative_reading",
+   "from": "p_rava_rapist_tosafot",
+   "to": "p_rava_rapist",
+   "refs": [
+    "Tosafot on Temurah 5a:1:1"
+   ],
+   "quote_he": "ה\"נ איתקש גירושין למיתה מה מיתה מוציאה מרשות הבעל אף גירושין",
+   "evidence": "commentator"
+  }
+ ]
+}

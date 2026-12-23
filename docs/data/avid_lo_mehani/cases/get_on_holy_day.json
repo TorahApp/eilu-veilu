@@ -1,0 +1,96 @@
+{
+ "case": {
+  "id": "get_on_holy_day",
+  "title": "Get written on holy day",
+  "summary": "A husband wrote a get on Shabbat, Yom Kippur or Yom Tov on purpose, and gave it to her.",
+  "refs": [
+   "Mishneh Torah, Divorce 3:19",
+   "Shulchan Arukh, Even HaEzer 123:5"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "outside",
+   "kind": "marriage"
+  },
+  "features_note": "Writing on those days is forbidden by the Torah. The Sha'ar HaMelekh (Divorce 3:19:1): the writing itself is not forbidden, 'the day causes it'. Whether a verse decides it is left blank: the Sha'ar HaMelekh's second answer learns from 'it is holy, and what is made on it is not holy' that every act forbidden on Shabbat takes effect, and his first needs no verse."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_get_day",
+   "authority": "rambam",
+   "case": "get_on_holy_day",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Divorce 3:19"
+   ],
+   "quote_he": "אינה מגרשת שהרי העדים פסולין מן התורה",
+   "note": "Written and signed on Shabbat on purpose: void, because the witnesses are disqualified. Written on Yom Tov and delivered before valid witnesses: 'a disqualified get'."
+  },
+  {
+   "id": "p_rambam_get_day_yafeh",
+   "authority": "rambam",
+   "case": "get_on_holy_day",
+   "stance": "ein",
+   "according_to": "maharsham_yafeh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "אלא ודאי דרבינו פסק כאביי ז\"ת כונתו",
+   "note": "As the Sha'ar HaMelekh spells out his proof: if the Rambam ruled like Rava, he would not need the witnesses to void the get, and the one written on Yom Tov would be void by the Torah and not only disqualified."
+  },
+  {
+   "id": "p_rambam_get_day_shaar",
+   "authority": "rambam",
+   "case": "get_on_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "where": [
+      "outside"
+     ]
+    },
+    "text": "Because the day causes the prohibition; here even Rava agrees."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "shaar_hamelech",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "וכל הני דהמעשה עצמו אינו אסור ויומא הוא דקא גרים אז כ\"ע מודו דמהני"
+  },
+  {
+   "id": "p_sa_get_day",
+   "authority": "shulchan_arukh",
+   "case": "get_on_holy_day",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 123:5"
+   ],
+   "quote_he": "אינה מגורשת שהרי העדים פסולים מן התורה",
+   "note": "The Rema adds that a get written on purpose on Shabbat or Yom Kippur is void by the Torah."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_get_day_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_get_day_shaar",
+   "to": "p_rambam_get_day_yafeh",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "ואין הכרע דרבינו פוסק כאביי",
+   "evidence": "commentator"
+  }
+ ]
+}

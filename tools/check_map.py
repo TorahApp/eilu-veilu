@@ -79,12 +79,14 @@ REF = re.compile("^(" + "|".join([
     rf"{TRACTATE} \d+[ab]:\d+",
     # Commentary printed on the Talmud page (Ran on Nedarim): daf, Gemara segment, comment.
     rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
-    # Ran on the Rif (e.g. Gittin) and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
-    rf"(Ran|Tosafot Rid|Rabbeinu Yonah|Rashba|Ritva|Meiri) on {TRACTATE} \d+[ab]:\d+",
+    # Ran (e.g. Gittin), Nimukei Yosef, Shiltei HaGiborim and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
+    rf"(Ran|Nimukei Yosef|Shiltei HaGiborim|Tosafot Rid|Tosafot HaRosh|Shita Mekubetzet|Rabbeinu Yonah|Rashba|Ritva|Meiri) on {TRACTATE} \d+[ab]:\d+",
     # The Ba'al HaMaor and the Ramban's answers to him: folio of the Rif, then paragraph
     rf"(HaMaor HaKatan|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",
     rf"Rambam on Mishnah {TRACTATE} \d+:\d+:\d+",  # chapter, mishna, comment
     rf"Jerusalem Talmud {TRACTATE} \d+:\d+:\d+",  # chapter, halakha, segment
+    r"Ramban on (Genesis|Exodus|Leviticus|Numbers|Deuteronomy) \d+:\d+:\d+",  # chapter, verse, comment
+    r"(Sefer HaChinukh|Hasagot HaRamban on Sefer HaMitzvot, (Positive|Negative) Commandments) \d+:\d+",  # mitzvah, paragraph
     rf"Rif {TRACTATE} \d+[ab]:\d+",  # folio of the Rif, then paragraph
     rf"Rosh on {TRACTATE} \d+:\d+:\d+",  # chapter, siman, paragraph
     rf"Tur, ({SA_SECTION}|Yoreh Deah) \d+:\d+",  # the API spells the Tur's section without the apostrophe

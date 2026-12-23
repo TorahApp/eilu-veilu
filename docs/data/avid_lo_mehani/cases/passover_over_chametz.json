@@ -1,0 +1,145 @@
+{
+ "case": {
+  "id": "passover_over_chametz",
+  "title": "Passover slaughtered over chametz",
+  "summary": "He slaughtered the Passover offering while he still had chametz, which the Torah forbids. The Mishna says only that he transgressed. The offering is valid.",
+  "refs": [
+   "Pesachim 63a:7",
+   "Mishneh Torah, Paschal Offering 1:5"
+  ],
+  "features": {
+   "level": "torah",
+   "kind": "slaughter"
+  },
+  "features_note": "'עובר בלא תעשה' (63a:7). Tosafot in Temurah bring a verse that makes it valid, and the Riva needs none, so that value is left blank. The Sha'ar HaMelekh (Divorce 3:19:1) offers that the chametz causes it and not the act, and says that Tosafot in Temurah do not agree, so 'where' is blank too."
+ },
+ "positions": [
+  {
+   "id": "p_rava_passover",
+   "authority": "rava",
+   "case": "passover_over_chametz",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "verse": [
+      "works"
+     ]
+    },
+    "text": "Here a verse makes the act work."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Temurah 4b:14:1"
+   ],
+   "quote_he": "ויש לומר דבירושלמי יש קרא להכשיר"
+  },
+  {
+   "id": "p_chizkiyah_passover",
+   "authority": "chizkiyah",
+   "case": "passover_over_chametz",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Pesachim 5:4:3"
+   ],
+   "quote_he": "לא תשחט על חמץ דם זבחי. התורה קראת אותו זבחי",
+   "note": "The Torah still calls it 'My offering', so it is valid. We take this to be the verse that Tosafot mean."
+  },
+  {
+   "id": "p_riva_passover",
+   "authority": "riva",
+   "case": "passover_over_chametz",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 63a:7:1"
+   ],
+   "quote_he": "דהפסח כשר דהא לא שנה עליו הכתוב לעכב",
+   "note": "His ground is a rule about offerings: a flaw voids them only where the verse repeats it."
+  },
+  {
+   "id": "p_riva_passover_shaar",
+   "authority": "riva",
+   "case": "passover_over_chametz",
+   "stance": "ein",
+   "conditions": "For one of the reasons that limit Rava's rule: the act itself is not forbidden, it could have been done in a permitted way, or voiding it would not undo the sin.",
+   "conditions_evidence": "commentator",
+   "according_to": "shaar_hamelech",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "דריב\"א יסבור כחד מהני תי' שכתבנו",
+   "note": "The Pri Chadash, as he reports, asked: the law is like Rava, so why does the Riva not need a verse to make it valid?"
+  },
+  {
+   "id": "p_rambam_passover",
+   "authority": "rambam",
+   "case": "passover_over_chametz",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Paschal Offering 1:5"
+   ],
+   "quote_he": "הרי זה לוקה והפסח כשר",
+   "note": "He gives no reason for its being valid. Tosafot in Temurah bring a verse for it, so his ruling proves neither side."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_riva_shaar_alt",
+   "type": "alternative_reading",
+   "from": "p_riva_passover_shaar",
+   "to": "p_riva_passover",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Divorce 3:19:1"
+   ],
+   "quote_he": "דלא בעינן קרא להכשירו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_passover_kashya",
+   "type": "contradicts",
+   "from": "p_rava_passover",
+   "to": "p_rava_rule",
+   "refs": [
+    "Tosafot on Temurah 4b:14:1"
+   ],
+   "quote_he": "קשה אם כן שוחט פסח על החמץ לפסול",
+   "evidence": "commentator",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Temurah 4b:14:1"
+    ],
+    "quote_he": "דבירושלמי יש קרא להכשיר",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "The Yerushalmi has a verse that makes it valid."
+   }
+  },
+  {
+   "id": "l_passover_chizkiyah",
+   "type": "follows_from",
+   "from": "p_rava_passover",
+   "to": "p_chizkiyah_passover",
+   "refs": [
+    "Tosafot on Temurah 4b:14:1"
+   ],
+   "quote_he": "דבירושלמי יש קרא להכשיר",
+   "evidence": "llm_inferred",
+   "basis": "agreement"
+  }
+ ]
+}

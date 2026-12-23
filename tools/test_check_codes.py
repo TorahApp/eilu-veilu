@@ -30,7 +30,10 @@ class RefPattern(unittest.TestCase):
                     "Hasagot HaRaavad on Mishneh Torah, Robbery and Lost Property 2:7:1",
                     "Jerusalem Talmud Gittin 7:6:3", "Ritva on Ketubot 3a:4", "Beit Shmuel 145:10",
                     "Chelkat Mechokek 144:1", "HaMaor HaKatan on Sukkah 14b:1", "Milchemet Hashem on Sukkah 14b:1",
-                    "Rambam on Mishnah Sukkah 3:1:1"]:
+                    "Rambam on Mishnah Sukkah 3:1:1", "Tosafot HaRosh on Kiddushin 46b:7", "Shita Mekubetzet on Bava Metzia 113a:7", "Nimukei Yosef on Bava Metzia 36a:5",
+                    "Shiltei HaGiborim on Beitzah 20b:4",
+                    "Ramban on Leviticus 25:23:1", "Sefer HaChinukh 339:1",
+                    "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1"]:
             self.assertRegex(ref, REF)
 
     def test_rejects_malformed(self):
@@ -41,7 +44,9 @@ class RefPattern(unittest.TestCase):
                     "Rashba on Bava Kamma 66b", "Meiri on Bava Kamma 93b:5:1", "Hasagot HaRaavad on Mishneh Torah, Theft 1:11",
                     "Jerusalem Talmud Gittin 7:6", "Jerusalem Talmud Gittin 45b:3", "Beit Shmuel 145",
                     "Jerusalem Talmud Demai 1:1:1", "HaMaor HaKatan on Sukkah 14b", "Milchemet Hashem on Sukkah 14:1",
-                    "Rambam on Mishnah Sukkah 3:1", "Rambam on Sukkah 3:1:1"]:
+                    "Rambam on Mishnah Sukkah 3:1", "Rambam on Sukkah 3:1:1",
+                    "Tosafot HaRosh on Kiddushin 46b", "Ramban on Leviticus 25:23", "Ramban on Kiddushin 46b:7", "Sefer HaChinukh 339",
+                    "Hasagot HaRamban on Sefer HaMitzvot 227:1"]:
             self.assertNotRegex(ref, REF)
 
 

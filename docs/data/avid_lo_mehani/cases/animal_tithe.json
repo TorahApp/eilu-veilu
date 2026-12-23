@@ -1,0 +1,109 @@
+{
+ "case": {
+  "id": "animal_tithe",
+  "title": "Redeeming or selling tithe",
+  "summary": "He redeemed the tithe of his animals, or sold it whole, though the Torah says 'it shall not be redeemed', which the Gemara and the Rambam read as forbidding sale too.",
+  "refs": [
+   "Temurah 5b:12",
+   "Temurah 5b:13",
+   "Temurah 5b:1",
+   "Mishneh Torah, Firstlings 6:5"
+  ],
+  "features": {
+   "level": "torah",
+   "where": "act",
+   "kind": "sacred",
+   "verse": "undone"
+  },
+  "features_note": "'לא יגאל' (5b:12), read of sale as well (5b:1). A shared word, 'passing', carries the firstborn's law over to it (5b:13), on the answer given for Abaye."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_tithe",
+   "authority": "mishna_temurah_21a",
+   "case": "animal_tithe",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:12",
+    "Temurah 21a:4"
+   ],
+   "quote_he": "חוץ מן הבכור ומן המעשר"
+  },
+  {
+   "id": "p_abaye_tithe",
+   "authority": "abaye",
+   "case": "animal_tithe",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "verse": [
+      "undone"
+     ]
+    },
+    "text": "Here a verse undoes the act."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Temurah 5b:13"
+   ],
+   "quote_he": "שאני התם, דיליף ״עברה״ ״עברה״ מבכור",
+   "note": "The Gemara does not go on to ask what Rava does with this comparison."
+  },
+  {
+   "id": "p_rambam_tithe",
+   "authority": "rambam",
+   "case": "animal_tithe",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Firstlings 6:5",
+    "Lechem Mishneh on Mishneh Torah, Firstlings 6:5:1"
+   ],
+   "quote_he": "שהמוכר מעשר לא עשה כלום ולא קנה לוקח. ולפיכך אינו לוקה",
+   "note": "His own conclusion ('it seems to me'), of a sale. That the sale is void suits both Abaye and Rava. That there are therefore no lashes suits only Abaye, and the Lechem Mishneh finds this hard; see his row under the rule itself."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tithe_answer",
+   "type": "defeats_inference",
+   "from": "p_abaye_tithe",
+   "to": "p_tanna_tithe",
+   "refs": [
+    "Temurah 5b:13"
+   ],
+   "quote_he": "שאני התם, דיליף ״עברה״ ״עברה״ מבכור",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_tithe_kashya",
+   "type": "contradicts",
+   "from": "p_abaye_tithe",
+   "to": "p_abaye_rule",
+   "refs": [
+    "Temurah 5b:12"
+   ],
+   "quote_he": "אלמא לא מהני, תיובתא דאביי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Temurah 5b:13"
+    ],
+    "quote_he": "שאני התם, דיליף ״עברה״ ״עברה״ מבכור",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "For Abaye, this case has a verse of its own, so it does not test his rule."
+   }
+  }
+ ]
+}
