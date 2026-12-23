@@ -1,0 +1,98 @@
+{
+ "case": {
+  "id": "lulav_changed_blessing",
+  "title": "Blessing on acquired lulav",
+  "summary": "He acquired the stolen lulav by trimming it, and it is valid. May he say the blessing over it?",
+  "refs": [
+   "Shulchan Arukh, Orach Chayim 649:1",
+   "Beur HaGra on Shulchan Arukh, Orach Chayim 649:1:2"
+  ],
+  "features": {
+   "question": "blessing",
+   "sin": "theft",
+   "where": "body",
+   "acquired": "before",
+   "robber": "himself"
+  },
+  "features_note": "'ומיהו לא יברך עליו' (Orach Chayim 649:1). The level is blank: the source does not say what kind of day or blessing it weighs."
+ },
+ "positions": [
+  {
+   "id": "p_sa_blessing_changed",
+   "authority": "shulchan_arukh",
+   "case": "lulav_changed_blessing",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "blessing"
+     ]
+    },
+    "text": "for a blessing"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "gra",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 649:1:2",
+    "Shulchan Arukh, Orach Chayim 649:1"
+   ],
+   "quote_he": "וע\"כ לא קאמר ראב\"י התם אלא לענין ברכה",
+   "note": "Valid, 'but he should not bless over it'. The Gra takes this from Rava's words on R. Eliezer b. Yaakov."
+  },
+  {
+   "id": "p_ma_blessing_changed",
+   "authority": "magen_avraham",
+   "case": "lulav_changed_blessing",
+   "stance": "split",
+   "conditions": "No where a gentile cut it, so that he himself did not rob; no, perhaps, where there was a change of name together with despair; for any other change he leaves the ruling that one does not bless.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 649:2"
+   ],
+   "quote_he": "ואפשר דהתם בשינוי השם ויאוש עדיף טפי וצ\"ע",
+   "note": "His own words: when a gentile cut it one may bless, 'since he did not rob it'; he asks why the Gemara would let the myrtle merchants acquire by a change of name, if they still could not bless; and he answers 'perhaps a change of name with despair is better', and leaves it as needing study. The Mishnah Berurah (649:6) reports him more broadly: with despair, any change, of the thing, of its name or of hands, lets him bless."
+  },
+  {
+   "id": "p_mb_blessing_changed",
+   "authority": "mishnah_berurah",
+   "case": "lulav_changed_blessing",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "blessing"
+     ]
+    },
+    "text": "for a blessing, which mentions the Name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 649:6"
+   ],
+   "quote_he": "כיון שמתחלה בגזל בא לידו מחמרינן לענין ברכה דאית בה הזכרת שם שמים",
+   "note": "He explains the Shulchan Arukh so, and reports that the Magen Avraham allows a blessing where there was despair too, while the Taz and the Gra do not."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_blessing_from_challah",
+   "type": "follows_from",
+   "from": "p_sa_blessing_changed",
+   "to": "p_reby_challah_rava",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 649:1:2"
+   ],
+   "quote_he": "אלא לענין ברכה",
+   "evidence": "commentator"
+  }
+ ]
+}

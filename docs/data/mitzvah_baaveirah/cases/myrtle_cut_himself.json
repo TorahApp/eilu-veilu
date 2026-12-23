@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "myrtle_cut_himself",
+  "title": "Myrtle he cut himself",
+  "summary": "A Jew cuts myrtle from a field that the gentile seller may have robbed, and uses it himself. Land cannot be robbed, so the robbery happens as he cuts.",
+  "refs": [
+   "Sukkah 30a:8",
+   "Sukkah 30b:2",
+   "Rashi on Sukkah 30b:1:1"
+  ],
+  "features": {
+   "question": "fulfil",
+   "sin": "theft",
+   "where": "body",
+   "robber": "himself"
+  },
+  "features_note": "'acquired' is blank because it is disputed. The Ritva (30b:2): there was no despair and change of hands before the commandment ('דליכ׳‎ ברשותייהו יאוש ושינוי רשות מקמי מצוה'). Rashi (30b:1:1): despair alone does not make it his, and even if it did, the principle would hold for the one who cut it. The level is blank: Rav Huna does not say which day he means."
+ },
+ "positions": [
+  {
+   "id": "p_huna_cut_rashi",
+   "authority": "rav_huna",
+   "case": "myrtle_cut_himself",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "robber": [
+      "himself"
+     ]
+    },
+    "text": "for the one who cut it, and so robbed it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Sukkah 30b:1:1"
+   ],
+   "quote_he": "ואי נמי קני מצוה הבאה בעבירה הוי אם אתם תחתכוה",
+   "note": "He first explains that despair alone does not make it theirs, and adds this: even if it did, it would be a commandment through a transgression. So he divides by who did the robbing, not by when it was acquired."
+  },
+  {
+   "id": "p_huna_cut_ritva",
+   "authority": "rav_huna",
+   "case": "myrtle_cut_himself",
+   "stance": "yesh",
+   "according_to": "ritva",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Sukkah 30b:2"
+   ],
+   "quote_he": "והויא לה מצוה הבאה בעבירה"
+  },
+  {
+   "id": "p_huna_cut_ramban",
+   "authority": "rav_huna",
+   "case": "myrtle_cut_himself",
+   "stance": "not_this_principle",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Milchemet Hashem on Sukkah 14b:1"
+   ],
+   "quote_he": "ומשום לכם איתמר",
+   "note": "The field was robbed from gentiles, since robbery from Jews is not common. The worry is only whether the myrtle is 'yours'. So he answers the Ba'al HaMaor, who argued from this passage that nobody heeds the rule."
+  },
+  {
+   "id": "p_rema_cut",
+   "authority": "rema",
+   "case": "myrtle_cut_himself",
+   "stance": "ein",
+   "conditions": "valid once done; at the outset he should not cut it himself",
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishnah Berurah 649:10",
+    "Mishnah Berurah 649:9",
+    "Shulchan Arukh, Orach Chayim 649:1"
+   ],
+   "quote_he": "וכ\"ז לכתחלה אבל בדיעבד כשר",
+   "note": "The Rema (649:1): since the robber himself is ruled out, a Jew should take care not to cut any of the four kinds himself, for the gentile's field may be robbed. The Mishnah Berurah: only at the outset; once done it is valid, for out of doubt we do not fear that it was robbed. So this is no ruling on what was certainly robbed."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_huna_cut_alt",
+   "type": "alternative_reading",
+   "from": "p_huna_cut_ramban",
+   "to": "p_huna_cut_ritva",
+   "refs": [
+    "Milchemet Hashem on Sukkah 14b:1"
+   ],
+   "quote_he": "ומיהו מצוה הבאה בעבירה ליכא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_huna_cut_alt2",
+   "type": "alternative_reading",
+   "from": "p_huna_cut_ramban",
+   "to": "p_huna_cut_rashi",
+   "refs": [
+    "Milchemet Hashem on Sukkah 14b:1"
+   ],
+   "quote_he": "ומיהו מצוה הבאה בעבירה ליכא",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "case": {
+  "id": "challah_blessing",
+  "title": "Blessing on stolen challah",
+  "summary": "He robbed a measure of wheat, ground it, kneaded it, baked it and set aside challah. How can he bless?",
+  "refs": [
+   "Bava Kamma 94a:5",
+   "Bava Kamma 94a:14"
+  ],
+  "features": {
+   "question": "blessing",
+   "sin": "theft",
+   "where": "body",
+   "acquired": "before",
+   "robber": "himself"
+  },
+  "features_note": "'טחנה, לשה ואפאה, והפריש ממנה חלה, כיצד מברך' (Bava Kamma 94a:5). 'before' follows Rava and those for whom such a change acquires; for Abaye the Tanna holds that it does not. The level is blank."
+ },
+ "positions": [
+  {
+   "id": "p_reby_challah_rava",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "challah_blessing",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 94a:14",
+    "Bava Kamma 94a:5"
+   ],
+   "quote_he": "אלא לענין ברכה – משום דהוה ליה מצוה הבאה בעבירה",
+   "note": "'אין זה מברך אלא מנאץ': this is no blessing but blasphemy. Rava says that perhaps he meant only the blessing. Sanhedrin 6b:4 has the saying in the name of R. Eliezer."
+  },
+  {
+   "id": "p_reby_challah_abaye",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "challah_blessing",
+   "stance": "not_this_principle",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 93b:17",
+    "Bava Kamma 94a:5"
+   ],
+   "quote_he": "כולהו סבירא להו: שינוי במקומו עומד",
+   "note": "The change does not make it his, so the bread is still stolen. He lists him with four others who hold so."
+  },
+  {
+   "id": "p_chachamim_challah",
+   "authority": "chachamim_bk_94a",
+   "case": "challah_blessing",
+   "stance": "ein",
+   "according_to": "ramban",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Milchemet Hashem on Sukkah 14b:1"
+   ],
+   "quote_he": "דמר סבר כיון שעיקרו גזל מנאץ הוא ומ\"ס לאו מנאץ הוא",
+   "note": "The Ramban: the Sages who differ from R. Eliezer b. Yaakov differ on this very point. Once the change has made it his, he does not blaspheme."
+  },
+  {
+   "id": "p_tosafot_challah",
+   "authority": "tosafot",
+   "case": "challah_blessing",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "blessing"
+     ]
+    },
+    "text": "for a blessing, which mentions the Name"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Gittin 55a:16:1"
+   ],
+   "quote_he": "לענין ברכה ראוי להחמיר יותר וחשיב מצוה הבאה בעבירה אע\"ג דכבר קנה",
+   "note": "On Sukkah (30a:2:2) they give this as a second answer; the first is that Rava was only putting off a proof ('דיחויא בעלמא')."
+  },
+  {
+   "id": "p_rosh_challah",
+   "authority": "rosh",
+   "case": "challah_blessing",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "blessing"
+     ]
+    },
+    "text": "for a blessing"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 9:1:1"
+   ],
+   "quote_he": "אע\"ג דשינוי קונה. ברכה שאני"
+  },
+  {
+   "id": "p_meiri_challah_blessing",
+   "authority": "meiri",
+   "case": "challah_blessing",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "blessing"
+     ]
+    },
+    "text": "for a blessing over a commandment, not one over enjoyment"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 94a:1"
+   ],
+   "quote_he": "ואין ברכה לעשיית מצוה בעבירה",
+   "note": "He sets this blessing, said over a commandment, against a blessing for enjoyment. The words come after the case of bread that was not changed, and it is not certain that he means changed bread too."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_challah_rava_abaye",
+   "type": "defeats_inference",
+   "from": "p_reby_challah_rava",
+   "to": "p_reby_challah_abaye",
+   "refs": [
+    "Bava Kamma 94a:14"
+   ],
+   "quote_he": "ועד כאן לא קאמר רבי אליעזר בן יעקב התם, אלא לענין ברכה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_challah_alt",
+   "type": "alternative_reading",
+   "from": "p_reby_challah_rava",
+   "to": "p_reby_challah_abaye",
+   "refs": [
+    "Bava Kamma 94a:14"
+   ],
+   "quote_he": "אלא לענין ברכה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_challah_chachamim",
+   "type": "opposes",
+   "from": "p_chachamim_challah",
+   "to": "p_reby_challah_rava",
+   "refs": [
+    "Milchemet Hashem on Sukkah 14b:1"
+   ],
+   "quote_he": "פליגי רבנן דפליגי עליה דר\"א",
+   "evidence": "commentator"
+  }
+ ]
+}

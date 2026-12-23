@@ -1,0 +1,355 @@
+{
+ "id": "mitzvah_baaveirah",
+ "he": "מצוה הבאה בעבירה",
+ "en": "A commandment that comes about through a transgression (mitzvah haba'ah ba'aveirah). When the thing by which a commandment is done, or the act itself, came through a sin, does the commandment count? The principle is drawn from 'you brought the robbed, the lame and the sick' (Malachi 1:13) and from 'who hates robbery in a burnt offering' (Isaiah 61:8). Each case says what is asked: has he fulfilled a commandment, is an offering accepted, or does the sin taint a blessing. Yes: the principle holds in that case, so that because of the sin the commandment does not count, the offering is not accepted, or the blessing is tainted ('no blessing but blasphemy'). No: the sin does not spoil it. On a blessing, whether he may or must still say it is told in the condition or the note, and a yes there does not mean that the commandment itself fails. Where the thing is valid once done and only at the outset forbidden, the row is a no, and its condition says so. Where a thing is ruled out, or valid, for another reason (it must be 'yours', it counts as crushed because it must be burned, a verse of its own, no robbery in land or in a sound), the row is marked as not this principle. Left out: whether a robber owns the thing after a change or after despair, which are the maps of shinui and yeush, except where a source makes the answer here depend on it; a positive commandment that sets aside a prohibition (עשה דוחה לא תעשה); and whether a forbidden transaction takes effect (אי עביד לא מהני).",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "fulfil",
+   "offering",
+   "blessing"
+  ],
+  "level": [
+   "torah",
+   "rabbinic"
+  ],
+  "sin": [
+   "theft",
+   "forbidden_food",
+   "idolatry",
+   "other"
+  ],
+  "where": [
+   "body",
+   "sound",
+   "act"
+  ],
+  "acquired": [
+   "never",
+   "not_yet",
+   "by_commandment",
+   "before"
+  ],
+  "robber": [
+   "himself",
+   "another"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "fulfil": "has he fulfilled the commandment?",
+    "offering": "is the offering accepted?",
+    "blessing": "does the sin taint the blessing?"
+   }
+  },
+  "level": {
+   "label": "level of the commandment",
+   "values": {
+    "torah": "Torah law (דאורייתא)",
+    "rabbinic": "rabbinic (דרבנן)"
+   }
+  },
+  "sin": {
+   "label": "the transgression",
+   "values": {
+    "theft": "theft or robbery (גזל)",
+    "forbidden_food": "food he may not eat (מאכלות אסורות)",
+    "idolatry": "idolatry (עבודה זרה)",
+    "other": "another transgression"
+   }
+  },
+  "where": {
+   "label": "where the transgression lies",
+   "values": {
+    "body": "in the thing he uses (גופה עבירה)",
+    "sound": "in a thing of which only the sound is used (בקולו הוא יוצא)",
+    "act": "only in what the man did (הוא עבר עבירה)"
+   }
+  },
+  "acquired": {
+   "label": "when a stolen thing becomes his",
+   "values": {
+    "never": "it cannot become his (לא קני לה כלל)",
+    "not_yet": "it is not his yet (לא קניא עדיין)",
+    "by_commandment": "the commandment completes it (המצוה מסייעתו בקנין)",
+    "before": "before the commandment (קנאו קודם המצוה)"
+   }
+  },
+  "robber": {
+   "label": "who robbed it",
+   "values": {
+    "himself": "the one who does the commandment (לגזלן עצמו)",
+    "another": "someone else (לאחרים)"
+   }
+  }
+ },
+ "search_terms": [
+  "הבאה? (?:לו )?ב?עבי?רה",
+  "מה\"ב(?!\\w)",
+  "מהב\"ע",
+  "מצוה ה\"ב",
+  "מצוה הבב\"ע",
+  "מצו?וה.{0,12}בעבי?רה",
+  "ש[ו]?נא גזל",
+  "בו?צע ברך",
+  "(?:אי?נו|אינם) מברך אלא מנאץ",
+  "מנאץ",
+  "סיוע המצוה",
+  "(?<!פרק )(?<!פ' )(?<!ס\"פ )(?<!פ\"ק )(?:לולב|אתרוג|סוכה|שופר|מצה|ציצית|צמר|תפילין|טלית|הדס|ערבה|קרבן|חטאת|עולה)(?: ה)?.{0,3}(?:ה?גזולה?|ה?גנובה?|גזולין)",
+  "גזול או גנוב",
+  "(?:הגונב|הגוזל|גזל).{0,14}(?:והקריב|שופר|לולב|סוכה|ציצית)",
+  "(?:אכל|האוכל) (?:דבר|מאכל).{0,14}(?:ה?אסור|איסור)",
+  "מן הטבל ולא",
+  "ולא על גזולין",
+  "(?:לשחררו|שחררו|משחרר עבדו).{0,30}מצוה"
+ ],
+ "cases": [
+  "general_rule",
+  "lulav_first_day",
+  "lulav_other_days",
+  "lulav_after_despair",
+  "lulav_changed_before",
+  "lulav_changed_blessing",
+  "lulav_by_another",
+  "lulav_bought",
+  "myrtle_cut_himself",
+  "ashera_lulav",
+  "offering_after_despair",
+  "tevel_offering",
+  "challah_blessing",
+  "stolen_bread_grace",
+  "sukkah_land",
+  "sukkah_wood",
+  "sukkah_wagon",
+  "stolen_shofar",
+  "stolen_shofar_blessing",
+  "peace_offering_shofar",
+  "stolen_matza",
+  "stolen_matza_blessing",
+  "tevel_matza",
+  "tearing_shabbat",
+  "slave_minyan",
+  "forbidden_food_blessing",
+  "forbidden_food_danger",
+  "fringes_wool",
+  "stolen_tefillin"
+ ],
+ "external_propositions": [
+  {
+   "id": "x_ulla_yeush",
+   "principle": "yeush",
+   "authority": "ulla",
+   "claim": "Despair alone does not make a stolen thing the robber's.",
+   "stance": "ein",
+   "refs": [
+    "Gittin 55a:14",
+    "Bava Kamma 67a:13",
+    "Bava Kamma 67b:1"
+   ],
+   "quote_he": "יאוש כדי לא קני"
+  },
+  {
+   "id": "x_yehuda_yeush",
+   "principle": "yeush",
+   "authority": "rav_yehuda",
+   "claim": "Despair alone makes a stolen thing the robber's.",
+   "stance": "yesh",
+   "refs": [
+    "Gittin 55a:16"
+   ],
+   "quote_he": "יאוש כדי קני"
+  },
+  {
+   "id": "x_yochanan_yeush",
+   "principle": "yeush",
+   "authority": "r_yochanan",
+   "claim": "Despair alone does not make a stolen thing the robber's.",
+   "stance": "ein",
+   "refs": [
+    "Bava Kamma 68b:9",
+    "Bava Kamma 68b:11"
+   ],
+   "quote_he": "ואי סלקא דעתך יאוש קונה, אמאי משלם? שלו הוא טובח, שלו הוא מוכר"
+  },
+  {
+   "id": "x_sa_change",
+   "principle": "shinui_koneh",
+   "authority": "shulchan_arukh",
+   "claim": "Trimming the lulav is a change that makes it the robber's.",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 649:1"
+   ],
+   "quote_he": "דקנייה בשינוי מעשה"
+  }
+ ],
+ "open_questions": [
+  {
+   "q": "Does the principle hold for what was robbed from a gentile? The Magen Avraham (637:3) infers from Rashi (Sukkah 30b) that only what was robbed from a Jew is ruled out, and reports others who say that robbing a gentile is forbidden and still is not called a commandment through a transgression. Against this he cites the Rashba's responsum, that Rashi's words are not exact and that what was robbed from a gentile is invalid too. The Ritva (30b:1) speaks of such robbery as permitted, and the Ramban answers from it for the myrtle merchants.",
+   "refs": [
+    "Magen Avraham 637:3",
+    "Rashi on Sukkah 30b:1:1",
+    "Ritva on Sukkah 30b:1",
+    "Milchemet Hashem on Sukkah 14b:1"
+   ]
+  },
+  {
+   "q": "Does R. Yochanan hold that despair alone acquires? The Gemara on his words in Sukkah 30a says that after despair the thing is his ('הא קנייה ביאוש'), and in Bava Kamma 68b he argues that despair does not acquire. Tosafot and the Ritva answer that Sukkah means despair together with a change of name or of hands, through the consecration, and the Ramban answers the same. The Ba'al HaMaor answers that he spoke in the name of R. Shimon b. Yochai and does not hold it himself.",
+   "refs": [
+    "Sukkah 30a:2",
+    "Bava Kamma 68b:9",
+    "Bava Kamma 68b:11",
+    "Tosafot on Sukkah 30a:2:2",
+    "Ritva on Sukkah 30a:1",
+    "HaMaor HaKatan on Sukkah 14b:1",
+    "Milchemet Hashem on Sukkah 14b:1"
+   ]
+  },
+  {
+   "q": "Does the Shulchan Arukh let the robber himself use a stolen lulav after the first day? Orach Chayim 649:5 says that theft rules it out on the first day only. In 649:1 he quotes one who allows it on the other days for others but not for the robber. The Magen Avraham raises this, and suggests that the robber is kept from it only at the outset.",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 649:1",
+    "Shulchan Arukh, Orach Chayim 649:5",
+    "Magen Avraham 649:15"
+   ]
+  },
+  {
+   "q": "Is the rule Torah law or rabbinic? Tosafot on Sukkah 9a answer that it is rabbinic, and end by explaining Ulla without it. Tosafot on 30a say that it holds 'in all commandments, that it is of Torah law' ('בכל מצות דהוי דאוריית׳'), which can limit it to commandments of Torah law or can say that the rule itself is Torah law. The Ritva says that the Yerushalmi somewhat shows it to be a Torah prohibition.",
+   "refs": [
+    "Tosafot on Sukkah 9a:12:1",
+    "Tosafot on Sukkah 30a:1:1",
+    "Ritva on Sukkah 9a:3"
+   ]
+  },
+  {
+   "q": "If the rule holds for every commandment, why does the Gemara need a verse against a stolen sukkah? Tosafot answer that the rule is only rabbinic. The Ritva answers that the passage follows Shmuel, or that the verse itself teaches that the rule reaches a sukkah.",
+   "refs": [
+    "Sukkah 9a:12",
+    "Tosafot on Sukkah 9a:12:1",
+    "Ritva on Sukkah 9a:3",
+    "Ritva on Sukkah 31a:2"
+   ]
+  },
+  {
+   "q": "Why does the baraita need a verse against matza of untithed grain? Tosafot ask this and leave it as a wonder.",
+   "refs": [
+    "Tosafot on Sukkah 30a:1:1",
+    "Pesachim 35b:19"
+   ]
+  },
+  {
+   "q": "Does the Rambam hold this principle for theft? His Commentary gives it as the reason for the stolen lulav, and the Mishneh Torah allows a stolen lulav after the first day (Lulav 8:9). The Magen Avraham and the Mishnah Berurah answer: he rules like Shmuel, and only because the later days are rabbinic. That also fits the offering (Things Forbidden on the Altar 5:9). For the Kesef Mishneh he rules like one who does not hold the principle at all, and by that reading the question stands. We found no source among those read that sets the Commentary against the later ruling.",
+   "refs": [
+    "Rambam on Mishnah Sukkah 3:1:1",
+    "Mishneh Torah, Shofar, Sukkah and Lulav 8:9",
+    "Mishneh Torah, Things Forbidden on the Altar 5:9",
+    "Magen Avraham 649:15",
+    "Mishnah Berurah 649:30",
+    "Kessef Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 8:1:2"
+   ]
+  },
+  {
+   "q": "Why does the Rambam rule out the lulav of an ashera whose worship was annulled? The Maggid Mishneh suggests that his text of the Gemara gave this principle, and leaves it as needing study. The Kesef Mishneh rejects that and says that it is repulsive for a commandment.",
+   "refs": [
+    "Mishneh Torah, Shofar, Sukkah and Lulav 8:1",
+    "Maggid Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 8:1:1",
+    "Kessef Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 8:1:2"
+   ]
+  },
+  {
+   "q": "How can the Rambam accept a stolen offering after despair, when he rules that despair alone does not acquire? The Kesef Mishneh asks this, and answers that for consecrated things the Rabbis put it in the robber's possession.",
+   "refs": [
+    "Mishneh Torah, Things Forbidden on the Altar 5:7",
+    "Kessef Mishneh on Mishneh Torah, Things Forbidden on the Altar 5:7:2"
+   ]
+  },
+  {
+   "q": "Does the Yerushalmi rule that one who ate stolen matza has fulfilled his duty? The Rosh first infers from 'in the end he owes him money' that he has, and then says that the later Amoraim may differ. The Maggid Mishneh reads its end as saying that he has not. The names also differ: the Yerushalmi as we have it gives 'a transgression is no commandment' to R. Yona and 'a commandment is no transgression' to R. Yose, and the Beit Yosef (196:2:1) has the first in the name of R. Yose. We did not find the second saying explained, so it has no row.",
+   "refs": [
+    "Jerusalem Talmud Shabbat 13:3:4",
+    "Rosh on Pesachim 2:18:1",
+    "Maggid Mishneh on Mishneh Torah, Leavened and Unleavened Bread 6:7:1",
+    "Beit Yosef, Orach Chayim 196:2:1",
+    "Beit Yosef, Orach Chayim 454:5:1"
+   ]
+  },
+  {
+   "q": "Who said 'this is no blessing but blasphemy'? Bava Kamma 94a has R. Eliezer b. Yaakov, and Sanhedrin 6b has R. Eliezer. The rows follow Bava Kamma, where Rava names the principle.",
+   "refs": [
+    "Bava Kamma 94a:5",
+    "Sanhedrin 6b:4"
+   ]
+  },
+  {
+   "q": "Who answers for Shmuel that the Mishna speaks of the first day? Our text has 'Rava said' in brackets. The Ran and the Ba'al HaMaor have Rav Ashi, and the Ba'al HaMaor and the Kesef Mishneh rest a ruling on his being the later one.",
+   "refs": [
+    "Sukkah 30a:7",
+    "Ran on Sukkah 13b:7",
+    "HaMaor HaKatan on Sukkah 14b:1",
+    "Kessef Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 8:1:1"
+   ]
+  },
+  {
+   "q": "Does the Meiri forbid the blessing on challah even when the wheat was changed, and so acquired? His words come right after the case of bread that was not changed.",
+   "refs": [
+    "Meiri on Bava Kamma 94a:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 248:4",
+   "reason": "What charity collectors may take from wives, slaves and children, since a large gift is presumed stolen: not whether the giver's commandment counts."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 37:17",
+   "reason": "Whether an interested man may testify about a stolen cloak."
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 16:2",
+   "reason": "Testimony about a stolen cloak, as in Choshen Mishpat 37:17."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 360:10",
+   "reason": "Whether a robber acquires a lulav by parting its leaves: the map of shinui."
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 2:14",
+   "reason": "Whether a robber acquires a lulav by parting its leaves, as in Choshen Mishpat 360:10."
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 5:8",
+   "reason": "One who stole another's offering and brought it: it atones for its first owners. Whom the offering counts for, not whether the sin spoils it."
+  },
+  {
+   "ref": "Mishneh Torah, Repentance 2:9",
+   "reason": "Forbidden food is only an example of a sin against God."
+  },
+  {
+   "ref": "Mishneh Torah, Rest on the Tenth of Tishrei 2:2",
+   "reason": "Punishment for eating forbidden food on Yom Kippur."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 14:12",
+   "reason": "Punishment for eating forbidden food without intent."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 14:13",
+   "reason": "Punishment for eating forbidden food out of hunger."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 5:5",
+   "reason": "What counts as eating for one who swore not to eat."
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 11:1",
+   "reason": "Sending doubtfully tithed food to one who may eat it: helping another to sin."
+  }
+ ]
+}

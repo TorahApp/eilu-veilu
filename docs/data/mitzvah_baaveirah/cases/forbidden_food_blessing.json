@@ -1,0 +1,256 @@
+{
+ "case": {
+  "id": "forbidden_food_blessing",
+  "title": "Blessing over forbidden food",
+  "summary": "He eats food that is forbidden to him. Does he bless before it and after it?",
+  "refs": [
+   "Berakhot 45a:5",
+   "Mishneh Torah, Blessings 1:19",
+   "Shulchan Arukh, Orach Chayim 196:1"
+  ],
+  "features": {
+   "question": "blessing",
+   "sin": "forbidden_food",
+   "where": "body"
+  },
+  "features_note": "'שיש עבירה באכילתו' (Ritva on Berakhot 45a:3). The level is blank: the ruling covers all the blessings. 'acquired' does not apply."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_food_ritva",
+   "authority": "mishna_berakhot_45a",
+   "case": "forbidden_food_blessing",
+   "stance": "yesh",
+   "according_to": "ritva",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Berakhot 45a:3"
+   ],
+   "quote_he": "דבכל מאכל שיש עבירה באכילתו לא מברכינן עליה כלל",
+   "note": "The Mishna says only that they do not join in a zimun over untithed food. He reads it as no blessing at all. Rashi's words 'אין כאן ברכה בעבירה' (45a:4:4) are said of the permitted foods in the Mishna, which only resemble forbidden ones; the Kesef Mishneh (Blessings 1:19:1) infers from him that one does not bless over what is forbidden."
+  },
+  {
+   "id": "p_mishna_food_raavad",
+   "authority": "mishna_berakhot_45a",
+   "case": "forbidden_food_blessing",
+   "stance": "ein",
+   "according_to": "raavad",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Hasagot HaRaavad on Mishneh Torah, Blessings 1:19:1"
+   ],
+   "quote_he": "שלא אמרו שאין מברכין אלא שאין מזמנין עליהם",
+   "note": "Only the zimun is ruled out: a meal of forbidden food is no fixed company."
+  },
+  {
+   "id": "p_ritva_food",
+   "authority": "ritva",
+   "case": "forbidden_food_blessing",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Berakhot 45a:3"
+   ],
+   "quote_he": "דמכיון שיש עבירה באכילתו אין זה מברך אלא מנאץ",
+   "note": "He says the same of food forbidden only by the Sages, when it is eaten unlawfully ('וכן הדין אף באיסורין דרבנן באוכלן באיסור')."
+  },
+  {
+   "id": "p_rambam_food",
+   "authority": "rambam",
+   "case": "forbidden_food_blessing",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Blessings 1:19"
+   ],
+   "quote_he": "כל האוכל דבר האסור בין בזדון בין בשגגה אינו מברך עליו לא בתחלה ולא בסוף",
+   "note": "He gives no reason. The Ritva cites him for his own, that such a blessing is blasphemy."
+  },
+  {
+   "id": "p_rambam_food_taz",
+   "authority": "rambam",
+   "case": "forbidden_food_blessing",
+   "stance": "not_this_principle",
+   "conditions": "for one who ate without knowing, and for one in danger",
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1",
+    "Mishneh Torah, Blessings 1:19"
+   ],
+   "quote_he": "וס\"ל להרמב\"ם דאין אכילתו נחשבת אכילה כלל",
+   "note": "The Taz: eating what is forbidden does not count as eating at all, as if he had not eaten. That is why the Rambam rules out a blessing even for one who did not know."
+  },
+  {
+   "id": "p_raavad_food",
+   "authority": "raavad",
+   "case": "forbidden_food_blessing",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Hasagot HaRaavad on Mishneh Torah, Blessings 1:19:1"
+   ],
+   "quote_he": "אבל ברכה תחלה וסוף למה לא יברכו הואיל ונהנו",
+   "note": "He must bless, since he had the enjoyment. He says nothing of a blemish in the blessing."
+  },
+  {
+   "id": "p_raavad_food_taz",
+   "authority": "raavad",
+   "case": "forbidden_food_blessing",
+   "stance": "split",
+   "conditions": "Yes for one who ate knowing that it is forbidden; no for one who ate without knowing.",
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "אלא נראה דגם הראב\"ד אינו חולק על אוכל איסור במזיד אלא על האוכל בשוגג",
+   "note": "The Raavad differs from the Rambam only over one who ate without knowing."
+  },
+  {
+   "id": "p_rosh_food",
+   "authority": "rosh",
+   "case": "forbidden_food_blessing",
+   "stance": "yesh",
+   "conditions": "the blessing is tainted, and still he must say it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Berakhot 7:2:1"
+   ],
+   "quote_he": "משמע שחייב לברך אלא שברכתו היא ניאוץ",
+   "note": "He sides with the Raavad that one must bless. His proof is what is said of the stolen challah: the robber must bless, though his blessing is blasphemy."
+  },
+  {
+   "id": "p_rosh_food_taz",
+   "authority": "rosh",
+   "case": "forbidden_food_blessing",
+   "stance": "split",
+   "conditions": "Yes for one who ate knowing that it is forbidden; no for one who ate without knowing.",
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "ש\"מ ששייך ברכה אלא שהוא מנאץ והיינו במזיד",
+   "note": "The Taz does not believe that the Rosh brought his proof to teach that a man should bless and blaspheme: 'silence is better for him'. He proves only that a blessing belongs here. It is blasphemy for one who ate knowingly; one who ate without knowing has no blasphemy, and owes it."
+  },
+  {
+   "id": "p_rashba_food",
+   "authority": "rashba",
+   "case": "forbidden_food_blessing",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Rashba on Berakhot 45a:3"
+   ],
+   "quote_he": "ולי נראה כדברי הרמב\"ם ז\"ל",
+   "note": "No blessing. His proof is from the Mishna on doubtfully tithed food. He does not mention the sin or blasphemy, so the tie to this principle is ours."
+  },
+  {
+   "id": "p_sa_food",
+   "authority": "shulchan_arukh",
+   "case": "forbidden_food_blessing",
+   "stance": "yesh",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishnah Berurah 196:3",
+    "Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "הואיל ודבר איסור הוא ויש עבירה באכילתו מנאץ את ה' בברכתו"
+  },
+  {
+   "id": "p_taz_food",
+   "authority": "turei_zahav",
+   "case": "forbidden_food_blessing",
+   "stance": "split",
+   "conditions": "Yes for one who ate knowing that it is forbidden; no for one who ate without knowing.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "והיינו במזיד אבל אם עשה כן בשוגג אין כאן ניאוץ",
+   "note": "He rules that one who ate without knowing blesses afterwards."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mishna_food_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_food_raavad",
+   "to": "p_mishna_food_ritva",
+   "refs": [
+    "Hasagot HaRaavad on Mishneh Torah, Blessings 1:19:1"
+   ],
+   "quote_he": "לומר שאין להם חשיבות קביעות",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_food_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_food_taz",
+   "to": "p_rambam_food",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "דאין אכילתו נחשבת אכילה כלל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rosh_food_alt",
+   "type": "alternative_reading",
+   "from": "p_rosh_food_taz",
+   "to": "p_rosh_food",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "אבל אם עשה כן בשוגג אין כאן ניאוץ",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_raavad_food_alt",
+   "type": "alternative_reading",
+   "from": "p_raavad_food_taz",
+   "to": "p_raavad_food",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "והיינו במזיד אבל אם עשה כן בשוגג אין כאן ניאוץ",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_raavad_rambam_food",
+   "type": "opposes",
+   "from": "p_raavad_food",
+   "to": "p_rambam_food",
+   "refs": [
+    "Hasagot HaRaavad on Mishneh Torah, Blessings 1:19:1"
+   ],
+   "quote_he": "טעה בזה טעות גדולה",
+   "evidence": "explicit"
+  }
+ ]
+}

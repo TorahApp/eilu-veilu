@@ -1,0 +1,138 @@
+{
+ "case": {
+  "id": "stolen_bread_grace",
+  "title": "Grace after stolen bread",
+  "summary": "He robbed wheat and made bread of it, which is now his, though he owes its value. May he bless when he eats it?",
+  "refs": [
+   "Magen Avraham 196:1",
+   "Mishnah Berurah 196:4",
+   "Meiri on Bava Kamma 94a:1"
+  ],
+  "features": {
+   "question": "blessing",
+   "sin": "theft",
+   "where": "body",
+   "acquired": "before",
+   "robber": "himself"
+  },
+  "features_note": "'בגזל חטים וטחנן ואפאן אף על פי שקנאן בשינוי' (Magen Avraham 196:1). The level is blank: the ruling covers the first blessing, which is rabbinic, and grace after a full meal, which is Torah law."
+ },
+ "positions": [
+  {
+   "id": "p_by_bread",
+   "authority": "beit_yosef",
+   "case": "stolen_bread_grace",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beit Yosef, Orach Chayim 196:2:1",
+    "Magen Avraham 196:1"
+   ],
+   "quote_he": "כיצד אפשר שיברך והלא אם היה מברך אינו אלא מנאץ הלכך לא יברך",
+   "note": "He says this of R. Eliezer b. Yaakov's robber, who ground and baked stolen wheat. The Magen Avraham reports that for him one does not bless over such bread, before or after, though it became his by a change, and infers the same from the Rema's references (454:4 and 11:6)."
+  },
+  {
+   "id": "p_rambam_bread",
+   "authority": "rambam",
+   "case": "stolen_bread_grace",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "acquired": [
+      "before"
+     ]
+    },
+    "text": "once it is his by a change"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "magen_avraham",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 196:1"
+   ],
+   "quote_he": "א\"כ מוכח דמברכין עליו ב\"ה",
+   "note": "From Leavened Bread 6:7: whatever one says grace over, one can fulfil the duty of matza with. Bread of stolen wheat fulfils it (Maggid Mishneh), so one says grace over it."
+  },
+  {
+   "id": "p_rambam_bread_by",
+   "authority": "rambam",
+   "case": "stolen_bread_grace",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 196:2:1",
+    "Mishneh Torah, Blessings 1:19"
+   ],
+   "quote_he": "דהרי שגזל חטים וכו' נמי כדברי הרמב\"ם דייקא",
+   "note": "He takes the baraita on the robber who ground and baked the wheat as support for the Rambam (Blessings 1:19), that one does not bless over what is forbidden: 'so he should not bless'."
+  },
+  {
+   "id": "p_ma_bread",
+   "authority": "magen_avraham",
+   "case": "stolen_bread_grace",
+   "stance": "ein",
+   "conditions": "grace after a meal, which is Torah law; the blessing before it is not included",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 196:1"
+   ],
+   "quote_he": "וכן יש להורות דהא ב\"ה דאורייתא היא ולחומרא אזלי'",
+   "note": "His reason reaches only the grace that is Torah law. He left the blessing over what was acquired by a change in doubt (649:2), and here the doubt is over a Torah duty, so one says it. On the blessing before the meal, which is rabbinic, he does not rule. He adds that even one who robbed a loaf may have to say grace, for by eating it he has acquired it."
+  },
+  {
+   "id": "p_meiri_bread",
+   "authority": "meiri",
+   "case": "stolen_bread_grace",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "acquired": [
+      "before"
+     ]
+    },
+    "text": "once it was his before the commandment"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 94a:1"
+   ],
+   "quote_he": "מאחר שהשינוי קונה הרי שגזל סאה של חטה וטחנה ולשה ואפאה רשאי לאכלה ולברך עליה",
+   "note": "If it was not changed, his blessing is 'a curse, an abomination and blasphemy', and still he must say it, since one may not enjoy anything without a blessing. By this map that would be a yes."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_bread_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_bread_by",
+   "to": "p_rambam_bread",
+   "refs": [
+    "Beit Yosef, Orach Chayim 196:2:1"
+   ],
+   "quote_he": "נמי כדברי הרמב\"ם דייקא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ma_by_bread",
+   "type": "opposes",
+   "from": "p_rambam_bread",
+   "to": "p_by_bread",
+   "refs": [
+    "Magen Avraham 196:1"
+   ],
+   "quote_he": "ומיהו ברמב\"ם הלכות מצה",
+   "evidence": "commentator"
+  }
+ ]
+}

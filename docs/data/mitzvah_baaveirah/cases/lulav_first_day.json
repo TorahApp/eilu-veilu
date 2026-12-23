@@ -1,0 +1,115 @@
+{
+ "case": {
+  "id": "lulav_first_day",
+  "title": "Stolen lulav, first day",
+  "summary": "He takes a stolen lulav on the first day of Sukkot, when it must be his own.",
+  "refs": [
+   "Sukkah 29b:4",
+   "Sukkah 29b:6",
+   "Sukkah 30a:7"
+  ],
+  "features": {
+   "question": "fulfil",
+   "level": "torah",
+   "sin": "theft",
+   "where": "body"
+  },
+  "features_note": "'בשלמא יום טוב ראשון, דכתיב: ״לכם״ — משלכם' (Sukkah 29b:6). Whether he has acquired it is left blank: the next cases divide by that. Whether he robbed it himself is not said either."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_first_stam",
+   "authority": "mishna_sukkah_29b",
+   "case": "lulav_first_day",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sukkah 29b:6"
+   ],
+   "quote_he": "בשלמא יום טוב ראשון, דכתיב: ״לכם״ — משלכם",
+   "note": "On the first day it fails because it is not his: 'for yourselves' means your own."
+  },
+  {
+   "id": "p_mishna_first_rava",
+   "authority": "mishna_sukkah_29b",
+   "case": "lulav_first_day",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sukkah 30a:7"
+   ],
+   "quote_he": "לעולם ביום טוב ראשון, ולא מיבעיא קאמר",
+   "note": "He keeps the whole Mishna to the first day, so that it says nothing against Shmuel. The Ran and the Ba'al HaMaor have Rav Ashi here in place of Rava."
+  },
+  {
+   "id": "p_chiya_first",
+   "authority": "r_chiya",
+   "case": "lulav_first_day",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Sukkah 3:1:2"
+   ],
+   "quote_he": "ולקחתם לכם. משלכם. ולא הגזול"
+  },
+  {
+   "id": "p_tosafot_first",
+   "authority": "tosafot",
+   "case": "lulav_first_day",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "acquired": [
+      "not_yet",
+      "by_commandment"
+     ]
+    },
+    "text": "as long as it did not become his before the commandment"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sukkah 30a:1:1",
+    "Tosafot on Sukkah 30a:2:2"
+   ],
+   "quote_he": "דבלאו לכם נפקא לן גזול משום מצוה הבאה בעבירה",
+   "note": "Even without 'for yourselves' a stolen lulav would fail; the word is needed for a borrowed one."
+  },
+  {
+   "id": "p_meiri_first",
+   "authority": "meiri",
+   "case": "lulav_first_day",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sukkah 29b:3"
+   ],
+   "quote_he": "שביום טוב ראשון פסול מן התורה מדכתיב לכם משלכם",
+   "note": "He means a lulav that the robber has not acquired. Once he has, only this principle is left (29b:4)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_answers_rnby",
+   "type": "defeats_inference",
+   "from": "p_mishna_first_rava",
+   "to": "p_mishna_days_rnby",
+   "refs": [
+    "Sukkah 30a:7"
+   ],
+   "quote_he": "לא מיבעיא שאול דלאו דידיה הוא",
+   "evidence": "amora_attributes",
+   "note": "The Mishna means the first day, and names the stolen lulav because one might think that despair makes it his."
+  }
+ ]
+}

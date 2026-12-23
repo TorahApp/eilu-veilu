@@ -1,0 +1,69 @@
+{
+ "case": {
+  "id": "tearing_shabbat",
+  "title": "Mourner tearing on Shabbat",
+  "summary": "He tore his garment for his dead on Shabbat. The tearing is a transgression. Has he done his duty to tear?",
+  "refs": [
+   "Jerusalem Talmud Shabbat 13:3:2",
+   "Jerusalem Talmud Shabbat 13:3:3"
+  ],
+  "features": {
+   "question": "fulfil",
+   "sin": "other",
+   "where": "act"
+  },
+  "features_note": "'הוא עבר עבירה' (Yerushalmi Shabbat 13:3:3). The level of the duty to tear is not stated there, so it is blank."
+ },
+ "positions": [
+  {
+   "id": "p_yehotzadak_tearing",
+   "authority": "r_shimon_b_yehotzadak",
+   "case": "tearing_shabbat",
+   "stance": "yesh",
+   "according_to": "chavraya",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Shabbat 13:3:3"
+   ],
+   "quote_he": "לא כן אמר רבי יוחנן בשם רבי שמעון בן יוצדק",
+   "note": "The colleagues argue before R. Yose: if stolen matza does not count, the forbidden tearing should not count either."
+  },
+  {
+   "id": "p_yose_tearing",
+   "authority": "r_yose_amora",
+   "case": "tearing_shabbat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "where": [
+      "act"
+     ]
+    },
+    "text": "the transgression is only in what he did"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Shabbat 13:3:3"
+   ],
+   "quote_he": "ברם הכא הוא עבר עבירה",
+   "note": "With stolen matza the thing itself is the transgression; here the man transgressed. 'Would we say that one who carried matza out to the public domain does not fulfil his duty with it?' The Bavli (Shabbat 105b) deals with the same law and does not raise the principle."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_chavraya",
+   "type": "defeats_inference",
+   "from": "p_yose_tearing",
+   "to": "p_yehotzadak_tearing",
+   "refs": [
+    "Jerusalem Talmud Shabbat 13:3:3"
+   ],
+   "quote_he": "תמן גופה עבירה. ברם הכא הוא עבר עבירה",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

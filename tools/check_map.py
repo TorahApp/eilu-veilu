@@ -81,6 +81,9 @@ REF = re.compile("^(" + "|".join([
     rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
     # Ran on the Rif (e.g. Gittin) and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
     rf"(Ran|Tosafot Rid|Rabbeinu Yonah|Rashba|Ritva|Meiri) on {TRACTATE} \d+[ab]:\d+",
+    # The Ba'al HaMaor and the Ramban's answers to him: folio of the Rif, then paragraph
+    rf"(HaMaor HaKatan|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",
+    rf"Rambam on Mishnah {TRACTATE} \d+:\d+:\d+",  # chapter, mishna, comment
     rf"Jerusalem Talmud {TRACTATE} \d+:\d+:\d+",  # chapter, halakha, segment
     rf"Rif {TRACTATE} \d+[ab]:\d+",  # folio of the Rif, then paragraph
     rf"Rosh on {TRACTATE} \d+:\d+:\d+",  # chapter, siman, paragraph

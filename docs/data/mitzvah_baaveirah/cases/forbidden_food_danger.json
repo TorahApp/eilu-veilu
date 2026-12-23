@@ -1,0 +1,110 @@
+{
+ "case": {
+  "id": "forbidden_food_danger",
+  "title": "Forbidden food in danger",
+  "summary": "He eats forbidden food because his life is in danger, so that eating it is permitted. Does he bless?",
+  "refs": [
+   "Shulchan Arukh, Orach Chayim 196:2",
+   "Shulchan Arukh, Orach Chayim 204:9",
+   "Beit Yosef, Orach Chayim 204:13:1"
+  ],
+  "features": {
+   "question": "blessing",
+   "sin": "forbidden_food"
+  },
+  "features_note": "'אם אכל דבר איסור במקום סכנה' (Orach Chayim 196:2). The food is forbidden but the eating is not, so where the transgression lies is blank."
+ },
+ "positions": [
+  {
+   "id": "p_sa_danger",
+   "authority": "shulchan_arukh",
+   "case": "forbidden_food_danger",
+   "stance": "not_this_principle",
+   "conditions": "where his life is in danger",
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishnah Berurah 196:5",
+    "Shulchan Arukh, Orach Chayim 196:2",
+    "Shulchan Arukh, Orach Chayim 204:9"
+   ],
+   "quote_he": "דכיון דסכנה הוא התירא קאכיל ואדרבה מצוה קעביד",
+   "note": "One blesses, for there is no sin here at all: he eats what is permitted, and saving his life is a commandment. So too the Gra (196:2:1): the words 'he blasphemes' do not apply."
+  },
+  {
+   "id": "p_rambam_danger_by",
+   "authority": "rambam",
+   "case": "forbidden_food_danger",
+   "stance": "not_this_principle",
+   "conditions": "for healing the sick",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 204:13:1"
+   ],
+   "quote_he": "ומיהו היכא שאוכל דבר איסור לרפואת חולה נראה דלהרמב\"ם נמי מברך עליו",
+   "note": "He blesses, since for the sick man the eating is permitted and there is no sin in it. That reason is ours: the Beit Yosef gives only the ruling."
+  },
+  {
+   "id": "p_rambam_danger_taz",
+   "authority": "rambam",
+   "case": "forbidden_food_danger",
+   "stance": "not_this_principle",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "דאפי' בשעת הסכנה לא יברך להרמב\"ם",
+   "note": "No blessing even in danger, and for the same reason as for one who did not know: for the Rambam such eating is not counted as eating ('דאין אכילתו נחשבת אכילה כלל'). The Taz finds the Beit Yosef's reading 'very puzzling'."
+  },
+  {
+   "id": "p_ritva_danger",
+   "authority": "ritva",
+   "case": "forbidden_food_danger",
+   "stance": "yesh",
+   "conditions": "for food that is itself forbidden, even when he is permitted to eat it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Berakhot 45a:3"
+   ],
+   "quote_he": "ואפילו בהיתר כגון מסוכן שצריך להם התאמר שיברך זה בודאי אין ראוי",
+   "note": "So of pork or carrion, even when one in danger may eat it. What a gentile cooked on the Sabbath for one who is ill is different: it was never forbidden to him, and he must bless. Food forbidden only by the Sages gets no blessing when it is eaten unlawfully; eaten lawfully, he is not so strict. One who must eat on Yom Kippur does not bless either, but because the eating is pain to him, not enjoyment."
+  },
+  {
+   "id": "p_ramah_danger",
+   "authority": "ramah",
+   "case": "forbidden_food_danger",
+   "stance": "not_this_principle",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 204:13:1"
+   ],
+   "quote_he": "וזה הכלל כל מידי דלרפואה לא יברך עליו",
+   "note": "Rabbeinu Yerucham quotes him: no blessing even in danger, since one does not bless over what is taken as a cure. The Beit Yosef disagrees."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_danger_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_danger_taz",
+   "to": "p_rambam_danger_by",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 196:1"
+   ],
+   "quote_he": "תמוה מאוד",
+   "evidence": "commentator"
+  }
+ ]
+}

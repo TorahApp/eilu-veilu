@@ -1,0 +1,114 @@
+{
+ "case": {
+  "id": "fringes_wool",
+  "title": "Fringes of stolen wool",
+  "summary": "He robbed wool, spun it into threads and made fringes of them. If spinning makes it his, may he use them?",
+  "refs": [
+   "Mishneh Torah, Fringes 1:11",
+   "Beit Yosef, Orach Chayim 11:8:1",
+   "Shulchan Arukh, Orach Chayim 11:6"
+  ],
+  "features": {
+   "question": "fulfil",
+   "level": "torah",
+   "sin": "theft",
+   "where": "body",
+   "acquired": "before",
+   "robber": "himself"
+  },
+  "features_note": "'דקניא ביאוש ושינוי הגוף' (Beit Yosef, Orach Chayim 11:8:1). The Kesef Mishneh says that for the Rambam spinning may not make it his."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_fringes",
+   "authority": "rambam",
+   "case": "fringes_wool",
+   "stance": "not_this_principle",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Fringes 1:11:3",
+    "Mishneh Torah, Fringes 1:11"
+   ],
+   "quote_he": "ממעט גזול מדכתיב ועשו להם משלהם",
+   "note": "Fringes of stolen wool are invalid, for they must be his own."
+  },
+  {
+   "id": "p_nimukei_fringes",
+   "authority": "nimukei_yosef",
+   "case": "fringes_wool",
+   "stance": "ein",
+   "conditions": "valid once made; at the outset forbidden, because he 'hates robbery in a burnt offering'",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 11:8:1"
+   ],
+   "quote_he": "כשירה דקניא ביאוש ושינוי הגוף אבל לכתחלה אסור משום שונא גזל בעולה",
+   "note": "Once spun they are his, and the fringes are valid. The verse 'who hates robbery in a burnt offering' only forbids making them so."
+  },
+  {
+   "id": "p_sa_fringes",
+   "authority": "shulchan_arukh",
+   "case": "fringes_wool",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 11:6"
+   ],
+   "quote_he": "אם עשאם מצמר גזול פסולים דכתיב ועשו להם"
+  },
+  {
+   "id": "p_rema_fringes",
+   "authority": "rema",
+   "case": "fringes_wool",
+   "stance": "ein",
+   "conditions": "valid once made; at the outset forbidden, by this principle",
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishnah Berurah 11:31",
+    "Shulchan Arukh, Orach Chayim 11:6"
+   ],
+   "quote_he": "משום מצוה הבאה בעבירה",
+   "note": "The Rema's gloss: if he robbed wool and made threads of it they are valid, 'but at the outset it is forbidden to make them'. The Mishnah Berurah gives this principle as the reason for the last words."
+  },
+  {
+   "id": "p_gra_fringes",
+   "authority": "gra",
+   "case": "fringes_wool",
+   "stance": "ein",
+   "conditions": "even at the outset, once it is his; but not for the blessing",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 11:6:2"
+   ],
+   "quote_he": "משמע דליכא מצוה הבאה בעבירה כה\"ג אף לכתחלה",
+   "note": "He objects from the myrtle merchants (Sukkah 30b): the Gemara would let them acquire it by a change of name, so once it is his he may use it even at the outset. Only the blessing is barred."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_gra_rema_fringes",
+   "type": "defeats_inference",
+   "from": "p_gra_fringes",
+   "to": "p_rema_fringes",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 11:6:2"
+   ],
+   "quote_he": "אלמא אף לכתחילה מותר",
+   "evidence": "explicit",
+   "note": "Both hold the fringes valid. The dispute is only whether one may make them at the outset."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "case": {
+  "id": "tevel_offering",
+  "title": "Libations from forbidden produce",
+  "summary": "He brings a meal offering or libations from produce that may not be eaten: untithed, new grain before the omer, or orla.",
+  "refs": [
+   "Pesachim 48a:2",
+   "Mishneh Torah, Things Forbidden on the Altar 5:9"
+  ],
+  "features": {
+   "question": "offering",
+   "sin": "forbidden_food",
+   "where": "body"
+  },
+  "features_note": "'לא מן הטבל ולא מן החדש קדם לעמר' (Things Forbidden on the Altar 5:9). 'acquired' does not apply."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_tevel_offering",
+   "authority": "baraita_pesachim_48a",
+   "case": "tevel_offering",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 48a:2"
+   ],
+   "quote_he": "״ממשקה ישראל״ — מן המותר לישראל",
+   "note": "From a verse: only what a Jew may consume."
+  },
+  {
+   "id": "p_rambam_tevel_offering",
+   "authority": "rambam",
+   "case": "tevel_offering",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Things Forbidden on the Altar 5:9"
+   ],
+   "quote_he": "מפני שהיא מצוה הבאה בעברה שהקדוש ברוך הוא שונאה",
+   "note": "The one place in the Mishneh Torah that names the principle."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_tevel_offering",
+   "type": "rules_like",
+   "from": "p_rambam_tevel_offering",
+   "to": "p_baraita_tevel_offering",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Things Forbidden on the Altar 5:9:1"
+   ],
+   "quote_he": "מכאן אמרו אין מביאין נסכים מן הטבל",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh",
+   "stance_note": "The baraita learns the law from a verse; the Rambam gives this principle as the reason."
+  }
+ ]
+}

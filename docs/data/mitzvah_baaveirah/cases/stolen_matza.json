@@ -1,0 +1,171 @@
+{
+ "case": {
+  "id": "stolen_matza",
+  "title": "Eating stolen matza",
+  "summary": "He eats stolen matza on the night of Passover.",
+  "refs": [
+   "Jerusalem Talmud Shabbat 13:3:3",
+   "Mishneh Torah, Leavened and Unleavened Bread 6:7",
+   "Shulchan Arukh, Orach Chayim 454:4"
+  ],
+  "features": {
+   "question": "fulfil",
+   "level": "torah",
+   "sin": "theft",
+   "where": "body"
+  },
+  "features_note": "'תמן גופה עבירה' (Yerushalmi Shabbat 13:3:3). Whether he acquires it first is left blank: the Ritva says that chewing makes it his, and others do not raise it."
+ },
+ "positions": [
+  {
+   "id": "p_yehotzadak_matza",
+   "authority": "r_shimon_b_yehotzadak",
+   "case": "stolen_matza",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "where": [
+      "body"
+     ]
+    },
+    "text": "the thing itself is the transgression"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yose_amora",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Shabbat 13:3:3"
+   ],
+   "quote_he": "תמן גופה עבירה",
+   "note": "R. Yochanan reports in his name that one does not fulfil his duty with stolen matza. R. Yose explains: there the thing itself is the transgression."
+  },
+  {
+   "id": "p_yona_matza",
+   "authority": "r_yona",
+   "case": "stolen_matza",
+   "stance": "yesh",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Leavened and Unleavened Bread 6:7:1",
+    "Jerusalem Talmud Shabbat 13:3:4"
+   ],
+   "quote_he": "אין עבירה מצוה",
+   "note": "'A transgression is no commandment.' The Maggid Mishneh reads the end of the Yerushalmi as ruling that one has not fulfilled his duty."
+  },
+  {
+   "id": "p_ila_matza",
+   "authority": "r_ilaa",
+   "case": "stolen_matza",
+   "stance": "yesh",
+   "according_to": "rosh",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Pesachim 2:18:1",
+    "Jerusalem Talmud Shabbat 13:3:4"
+   ],
+   "quote_he": "ואפשר דהני אמוראי פליגי ואית להו כיון דלא עשאן כמצותן אינה מצוה",
+   "note": "R. Ila: 'if you did them as commanded they are commandments, and if not they are not'."
+  },
+  {
+   "id": "p_rosh_matza",
+   "authority": "rosh",
+   "case": "stolen_matza",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Pesachim 2:18:1"
+   ],
+   "quote_he": "אבל גזולה דלאו לכם היא לא נפיק בה",
+   "note": "Matza must be one's own, by the comparison of the word 'bread' in matza and in challah."
+  },
+  {
+   "id": "p_ritva_matza",
+   "authority": "ritva",
+   "case": "stolen_matza",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "acquired": [
+      "before"
+     ]
+    },
+    "text": "he has chewed it, and so acquired it, before he swallows"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Sukkah 35a:7"
+   ],
+   "quote_he": "דעביד מצוה לא משום לכם ולא משום מצוה הבאה בעבירה",
+   "note": "So he explains why the Bavli does not mention it. He reads the Yerushalmi as ruling it out by this principle."
+  },
+  {
+   "id": "p_rambam_matza",
+   "authority": "rambam",
+   "case": "stolen_matza",
+   "stance": "yesh",
+   "according_to": "maggid_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Leavened and Unleavened Bread 6:7:1",
+    "Mishneh Torah, Leavened and Unleavened Bread 6:7"
+   ],
+   "quote_he": "וסוף הירושלמי אינו נראה כן אלא לא יצא והוא שגזל מצה",
+   "note": "The Rambam: 'one does not fulfil his duty by eating matza that is forbidden to him, such as ... or that he robbed'. The Maggid Mishneh gives the Yerushalmi as his source, with its verse on a robber's blessing and 'a transgression is no commandment', and reads its end as saying that he has not fulfilled it."
+  },
+  {
+   "id": "p_rambam_matza_rosh",
+   "authority": "rambam",
+   "case": "stolen_matza",
+   "stance": "not_this_principle",
+   "according_to": "rosh",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Pesachim 2:18:1",
+    "Mishneh Torah, Leavened and Unleavened Bread 6:7"
+   ],
+   "quote_he": "וכן כתב הרמב\"ם ז\"ל פ\"ו מהל' מצה דאין אדם יוצא במצה גזולה",
+   "note": "The Rosh cites the Rambam in support, right after learning from the comparison 'bread', 'bread' that matza must be one's own. He does not say outright that this is the Rambam's reason."
+  },
+  {
+   "id": "p_sa_matza",
+   "authority": "shulchan_arukh",
+   "case": "stolen_matza",
+   "stance": "not_this_principle",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishnah Berurah 454:15",
+    "Shulchan Arukh, Orach Chayim 454:4"
+   ],
+   "quote_he": "הטעם דילפינן מחלה בגז\"ש דלחם לחם",
+   "note": "It must be his own. If he robbed wheat or flour and made matza of it, it is his by the change, and he fulfils his duty."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_matza_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_matza_rosh",
+   "to": "p_rambam_matza",
+   "refs": [
+    "Rosh on Pesachim 2:18:1"
+   ],
+   "quote_he": "וכן כתב הרמב\"ם",
+   "evidence": "llm_inferred"
+  }
+ ]
+}
