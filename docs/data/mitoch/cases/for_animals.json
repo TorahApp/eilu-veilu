@@ -1,0 +1,164 @@
+{
+ "case": {
+  "id": "for_animals",
+  "title": "Carrying out food for animals",
+  "summary": "Cooking for dogs is forbidden on a festival, but a man may move food and set it before them. May he carry it for them from his house to the street?",
+  "refs": [
+   "Shulchan Arukh, Orach Chayim 512:3",
+   "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:13:1",
+   "Sefer Yereim 304:2",
+   "Beur HaGra on Shulchan Arukh, Orach Chayim 512:3:1"
+  ],
+  "features": {
+   "question": "outright",
+   "work": "carrying",
+   "for_whom": "animal"
+  },
+  "features_note": "'אבל אסור להוציא בשבילו מרשות לרשות' (Rema on Orach Chayim 512:3). The need of the day is the point at issue, so that is blank."
+ },
+ "positions": [
+  {
+   "id": "p_rema_animals",
+   "authority": "rema",
+   "case": "for_animals",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "for_whom": [
+      "animal"
+     ]
+    },
+    "text": "for an animal"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "gra",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 512:3"
+   ],
+   "quote_he": "אבל אסור להוציא בשבילו מרשות לרשות",
+   "note": "The Gra: 'וזהו לשיטתו גרסי' תקי\"ח', by his own view in 518, where he asks for some need. The Rema points to the Hagahot Maimoniyot and the Maggid, who brings the Rashba."
+  },
+  {
+   "id": "p_rambam_animals",
+   "authority": "rambam",
+   "case": "for_animals",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "work": [
+      "carrying"
+     ]
+    },
+    "text": "for carrying, but not for baking and cooking for them"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:13:1"
+   ],
+   "quote_he": "אבל לדעת רבינו בדין ההוצאה מותר גמור הוא אבל אפיה ובישול לצורך בהמה אסור",
+   "note": "The Gra repeats it (512:3:1)."
+  },
+  {
+   "id": "p_rashba_animals",
+   "authority": "rashba",
+   "case": "for_animals",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "for_whom": [
+      "animal"
+     ]
+    },
+    "text": "for an animal"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:13:1"
+   ],
+   "quote_he": "שההוצאה מלאכה גמורה היא ולא התירו אצל בהמה אלא טלטול לבד שהוא מדברי סופרים",
+   "note": "'לכם ולא לכלבים'. The Maggid adds: 'וזה כפי שיטתו שכתבתי למעלה בדין ההוצאה'."
+  },
+  {
+   "id": "p_yereim_animals",
+   "authority": "r_eliezer_metz",
+   "case": "for_animals",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer Yereim 304:2"
+   ],
+   "quote_he": "הלכך אסור להביא דרך רשות הרבים ביו\"ט כל מאכל בהמה",
+   "note": "He rests it on the verse, 'לכם ולא לכלבים': he rules like R. Yose the Galilean. He says it before he comes to this rule."
+  },
+  {
+   "id": "p_sa_animals",
+   "authority": "shulchan_arukh",
+   "case": "for_animals",
+   "stance": "yesh",
+   "according_to": "gra",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 512:3:1"
+   ],
+   "quote_he": "אבל לפ\"ד הרמב\"ם וש\"ע שם מותר ועמ\"מ פ\"א ע\"ש ולכן השמיעו בש\"ע",
+   "note": "So the Gra explains why the Shulchan Arukh leaves this ban out."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_animals_rashba",
+   "type": "opposes",
+   "from": "p_rashba_animals",
+   "to": "p_rambam_animals",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:13:1"
+   ],
+   "quote_he": "אבל לדעת רבינו בדין ההוצאה מותר גמור הוא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_animals",
+   "type": "opposes",
+   "from": "p_rema_animals",
+   "to": "p_sa_animals",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 512:3:1"
+   ],
+   "quote_he": "וזהו לשיטתו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_animals_sa_gentile",
+   "type": "contradicts",
+   "from": "p_sa_animals",
+   "to": "p_sa_gentile",
+   "raised_by": "mishnah_berurah",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Biur Halacha 512:1:1"
+    ],
+    "quote_he": "ואפשר דלענין בהמה דנמצאו ראשונים שפסקו כר\"ע דמותר מלאכה לצורך בהמה לכן לא רצה המחבר להחמיר לענין הוצאה",
+    "evidence": "commentator",
+    "according_to": "mishnah_berurah",
+    "note": "Perhaps for animals he relied on the Rishonim who rule like R. Akiva, that work may be done for them."
+   },
+   "refs": [
+    "Biur Halacha 512:1:1"
+   ],
+   "quote_he": "אבל קשה הלא לקמן בסימן תקי\"ח ס\"ב סתם המחבר לאיסור הוצאה לצורך עו\"ג",
+   "evidence": "commentator"
+  }
+ ]
+}

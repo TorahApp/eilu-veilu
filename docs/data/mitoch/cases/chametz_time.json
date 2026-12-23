@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "chametz_time",
+  "title": "Burning chametz",
+  "summary": "The Torah says: on the first day you shall remove leaven. R. Akiva proves that this means the day before the festival. Removing it means burning it, and kindling is a full forbidden work, so it cannot be meant for the festival itself. Rava draws three conclusions, and the third is that one does not say: fire was permitted for a need, so it is permitted without one.",
+  "refs": [
+   "Pesachim 5a:19",
+   "Pesachim 5b:1",
+   "Tosafot on Pesachim 5b:1:2",
+   "Sha'ar HaMelekh on Mishneh Torah, Rest on a Holiday 1:4:1",
+   "Penei Yehoshua on Beitzah 12a:2",
+   "Rashba on Beitzah 12a:3"
+  ],
+  "features": {
+   "question": "torah",
+   "work": "kindling",
+   "need": "mitzvah"
+  },
+  "features_note": "Torah law, since the question is what the verse can mean: 'ומצינו להבערה שהיא אב מלאכה' (Pesachim 5a:19). A mitzvah: burning it that day is what the verse would command, 'הכא מה שמבער הוי צורך' (Tosafot on Pesachim 5b:1:2)."
+ },
+ "positions": [
+  {
+   "id": "p_akiva_chametz",
+   "authority": "r_akiva",
+   "case": "chametz_time",
+   "stance": "ein",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 5b:1"
+   ],
+   "quote_he": "לא אמרינן הואיל והותרה הבערה לצורך — הותרה נמי שלא לצורך",
+   "note": "Rava speaks: 'אמר רבא: שמע מינה מדרבי עקיבא תלת'. The text says 'הואיל' where other passages say 'מתוך'. Rabbeinu Chananel has 'מתוך' here too."
+  },
+  {
+   "id": "p_akiva_chametz_tosafot",
+   "authority": "r_akiva",
+   "case": "chametz_time",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 5b:1:2"
+   ],
+   "quote_he": "דאי אמרינן מתוך שרי אע\"ג דבעינן צורך היום קצת הכא מה שמבער הוי צורך",
+   "note": "So the inference holds for those too who ask for some need of the day."
+  },
+  {
+   "id": "p_akiva_chametz_sh",
+   "authority": "r_akiva",
+   "case": "chametz_time",
+   "stance": "ein",
+   "conditions": "for what the Torah requires to be burned",
+   "conditions_evidence": "commentator",
+   "according_to": "shaar_hamelech",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Rest on a Holiday 1:4:1"
+   ],
+   "quote_he": "דבמידי דטעון שריפה לא אמרינן מתוך",
+   "note": "Offered for Rashi and the Rambam, who ask for no need at all: 'ושמא י\"ל'. He calls it forced."
+  },
+  {
+   "id": "p_akiva_chametz_py",
+   "authority": "r_akiva",
+   "case": "chametz_time",
+   "stance": "ein",
+   "conditions": "where the day has no need of it at all",
+   "conditions_evidence": "commentator",
+   "according_to": "penei_yehoshua",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Penei Yehoshua on Beitzah 12a:2"
+   ],
+   "quote_he": "היינו בדבר שאינו לצורך כלל כמו חמץ שיכול לעשותו מעי\"ט",
+   "note": "It could have been burned before the festival, so it counts as no need of the day at all. He raises this against Tosafot, who take it that R. Akiva does not say the rule, and himself finds a difficulty in it."
+  },
+  {
+   "id": "p_tam_chametz",
+   "authority": "rabbeinu_tam",
+   "case": "chametz_time",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "need": [
+      "mitzvah"
+     ]
+    },
+    "text": "where there is some mitzvah in it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Beitzah 12a:3"
+   ],
+   "quote_he": "היינו נמי דאיכא צורך מצות היום כדי שלא יהא חמץ ברשותו בפסח",
+   "note": "The Rashba writes it inside the answer that he gives for Rabbeinu Tam and R. Chananel, and does not mark where their words stop. He takes Pesachim 5b as if it permitted the burning, 'דמותר לשרוף חמץ ביום טוב של פסח', on the view that the rule holds."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_chametz_sh",
+   "type": "alternative_reading",
+   "from": "p_akiva_chametz_sh",
+   "to": "p_akiva_chametz",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Rest on a Holiday 1:4:1"
+   ],
+   "quote_he": "ושמא י\"ל דרבא ה\"ק דש\"מ מדר\"ע דבמידי דטעון שריפה לא אמרינן מתוך",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_chametz_py",
+   "type": "alternative_reading",
+   "from": "p_akiva_chametz_py",
+   "to": "p_akiva_chametz_tosafot",
+   "refs": [
+    "Penei Yehoshua on Beitzah 12a:2"
+   ],
+   "quote_he": "שיש לדקדק להיפך",
+   "evidence": "commentator"
+  }
+ ]
+}

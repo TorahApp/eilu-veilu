@@ -873,6 +873,51 @@
       ]
      }
     },
+    "308": {
+     "4": {
+      "ref": "Shulchan Arukh, Orach Chayim 308:4",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/308/4",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "role": "excluded_hit",
+        "reason": "Moving a tool on Shabbat 'with no need at all'. About handling, not a festival."
+       }
+      ]
+     },
+     "45": {
+      "ref": "Shulchan Arukh, Orach Chayim 308:45",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/308/45",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "stroll_ball",
+        "case_title": "Strolls and ball games",
+        "role": "position",
+        "position": "p_rema_ball",
+        "authority": "rema",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "stroll_ball",
+        "case_title": "Strolls and ball games",
+        "role": "position",
+        "position": "p_sa_ball",
+        "authority": "shulchan_arukh",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "stroll_ball",
+        "case_title": "Strolls and ball games",
+        "role": "case"
+       }
+      ]
+     }
+    },
     "310": {
      "7": {
       "ref": "Shulchan Arukh, Orach Chayim 310:7",
@@ -1115,6 +1160,19 @@
         "role": "open_question",
         "index": 5,
         "text": "Rulings in the codes that apply the principle to cases the map does not yet cover, found by searching the codes for its terms: removing a pot without stirring the coals (Shulchan Arukh, Orach Chayim 253:1, a gloss), wiping with a clod that has grass on it (312:3), breaking a barrel without intending a neat opening and pulling a knife out of a barrel, which a gloss limits where it is a certain result (314:1), closing a box with flies inside (316:3, a gloss), spreading a mat over a beehive without intending to trap (316:4), washing hands over grass (336:3), tilting a heavy barrel on an earth floor, a certain result (337:4), seeing an idol's beauty without intent (Yoreh De'ah 142:15, a gloss) and speaking loudly to a non-Jew driving mixed-species animals (297:51, a gloss); in the Mishneh Torah, breaking a barrel without intending to make a vessel (Sabbath 23:2), covering a beehive without intending to trap (Sabbath 25:25) and letting a firstling's blood without intending a blemish (Firstlings 2:13)."
+       }
+      ]
+     }
+    },
+    "338": {
+     "5": {
+      "ref": "Shulchan Arukh, Orach Chayim 338:5",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/338/5",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "role": "excluded_hit",
+        "reason": "Games on Shabbat. For a ball it only points to 308:45, which is on the map."
        }
       ]
      }
@@ -1730,6 +1788,53 @@
         "case": "leaven_holy_day",
         "case_title": "Leaven found, holy day",
         "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "found_chametz",
+        "case_title": "Chametz found that day",
+        "role": "position",
+        "position": "p_sa_found",
+        "authority": "shulchan_arukh",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "found_chametz",
+        "case_title": "Chametz found that day",
+        "role": "position",
+        "position": "p_rema_found",
+        "authority": "rema",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "found_chametz",
+        "case_title": "Chametz found that day",
+        "role": "follows_from",
+        "link": "l_found_rema_ran",
+        "position": "p_rema_found",
+        "from": "p_rema_found",
+        "to": "p_ran_found"
+       },
+       {
+        "principle": "mitoch",
+        "case": "found_chametz",
+        "case_title": "Chametz found that day",
+        "role": "case"
+       }
+      ]
+     },
+     "3": {
+      "ref": "Shulchan Arukh, Orach Chayim 446:3",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/446/3",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "role": "excluded_hit",
+        "reason": "Chametz that rolls from a gentile's roof is covered on a festival, since it may not be handled. About handling, not this rule."
        }
       ]
      }
@@ -2035,6 +2140,30 @@
       ]
      }
     },
+    "495": {
+     "1": {
+      "ref": "Shulchan Arukh, Orach Chayim 495:1",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/495/1",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "position",
+        "position": "p_sa_child",
+        "authority": "shulchan_arukh",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "case"
+       }
+      ]
+     }
+    },
     "497": {
      "4": {
       "ref": "Shulchan Arukh, Orach Chayim 497:4",
@@ -2135,6 +2264,20 @@
       ]
      }
     },
+    "501": {
+     "1": {
+      "ref": "Shulchan Arukh, Orach Chayim 501:1",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/501/1",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "split_wood",
+        "case_title": "Splitting firewood",
+        "role": "case"
+       }
+      ]
+     }
+    },
     "503": {
      "1": {
       "ref": "Shulchan Arukh, Orach Chayim 503:1",
@@ -2163,6 +2306,134 @@
         "authority": "shulchan_arukh",
         "stance": "ein",
         "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "burning_sacred",
+        "case_title": "Burning impure offerings",
+        "role": "position",
+        "position": "p_sa_sacred",
+        "authority": "shulchan_arukh",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "burning_sacred",
+        "case_title": "Burning impure offerings",
+        "role": "case"
+       }
+      ]
+     }
+    },
+    "510": {
+     "8": {
+      "ref": "Shulchan Arukh, Orach Chayim 510:8",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/510/8",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "position",
+        "position": "p_sa_child",
+        "authority": "shulchan_arukh",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "case"
+       }
+      ]
+     }
+    },
+    "511": {
+     "1": {
+      "ref": "Shulchan Arukh, Orach Chayim 511:1",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/511/1",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "winter_house",
+        "case_title": "Heating a winter house",
+        "role": "position",
+        "position": "p_maharil_winter",
+        "authority": "maharil",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "winter_house",
+        "case_title": "Heating a winter house",
+        "role": "position",
+        "position": "p_rema_winter",
+        "authority": "rema",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "winter_house",
+        "case_title": "Heating a winter house",
+        "role": "opposes",
+        "link": "l_winter_rema_maharil",
+        "position": "p_rema_winter",
+        "from": "p_rema_winter",
+        "to": "p_maharil_winter"
+       },
+       {
+        "principle": "mitoch",
+        "case": "winter_house",
+        "case_title": "Heating a winter house",
+        "role": "case"
+       }
+      ]
+     },
+     "2": {
+      "ref": "Shulchan Arukh, Orach Chayim 511:2",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/511/2",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "water_for_feet",
+        "case_title": "Hot water for the feet",
+        "role": "position",
+        "position": "p_sa_feet",
+        "authority": "shulchan_arukh",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "water_for_feet",
+        "case_title": "Hot water for the feet",
+        "role": "case"
+       }
+      ]
+     },
+     "4": {
+      "ref": "Shulchan Arukh, Orach Chayim 511:4",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/511/4",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "scent_fruit",
+        "case_title": "Scenting fruit with spices",
+        "role": "position",
+        "position": "p_sa_fruit",
+        "authority": "shulchan_arukh",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "scent_fruit",
+        "case_title": "Scenting fruit with spices",
+        "role": "case"
        }
       ]
      }
@@ -2186,6 +2457,28 @@
         "principle": "hoil",
         "case": "troops_flour",
         "case_title": "The troops' flour",
+        "role": "case"
+       }
+      ]
+     },
+     "3": {
+      "ref": "Shulchan Arukh, Orach Chayim 512:3",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/512/3",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "for_animals",
+        "case_title": "Carrying out food for animals",
+        "role": "position",
+        "position": "p_rema_animals",
+        "authority": "rema",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "for_animals",
+        "case_title": "Carrying out food for animals",
         "role": "case"
        }
       ]
@@ -2215,7 +2508,233 @@
       ]
      }
     },
+    "514": {
+     "1": {
+      "ref": "Shulchan Arukh, Orach Chayim 514:1",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/514/1",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "extinguish_lamp",
+        "case_title": "Putting out a lamp",
+        "role": "position",
+        "position": "p_sa_extinguish",
+        "authority": "shulchan_arukh",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "extinguish_lamp",
+        "case_title": "Putting out a lamp",
+        "role": "position",
+        "position": "p_rema_extinguish",
+        "authority": "rema",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "extinguish_lamp",
+        "case_title": "Putting out a lamp",
+        "role": "case"
+       }
+      ]
+     },
+     "5": {
+      "ref": "Shulchan Arukh, Orach Chayim 514:5",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/514/5",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "idle_lamp",
+        "case_title": "An idle lamp",
+        "role": "position",
+        "position": "p_sa_lamp",
+        "authority": "shulchan_arukh",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "synagogue_lamp",
+        "case_title": "Lamps in the synagogue",
+        "role": "position",
+        "position": "p_sa_synagogue",
+        "authority": "shulchan_arukh",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "idle_lamp",
+        "case_title": "An idle lamp",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "synagogue_lamp",
+        "case_title": "Lamps in the synagogue",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "role": "open_question",
+        "index": 6,
+        "text": "How does the Shulchan Arukh's bare word 'vessels' fit his own ruling? The ban itself stands. In the Beit Yosef he writes that by all views one may not carry out what serves no need, and he rules with the Rambam that this is a ban of the Sages. (He adds one exception: by the Ran's wording, Rashi would not forbid it even by the Sages.) Yet in the Shulchan Arukh he lists vessels with no limit and shuts out only stones. The Biur Halacha first takes this as full leave, and says that the Gra leans that way. In the end he reads the ban into it: he asks from the ban on carrying for a gentile, he cites the Beit Yosef's conclusion, and he answers that vessels mostly have some use. Only on the Gra's reading does the ban on an idle lamp clash with the leave for vessels. We found no one who asks that."
+       }
+      ]
+     }
+    },
+    "518": {
+     "1": {
+      "ref": "Shulchan Arukh, Orach Chayim 518:1",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/518/1",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "position",
+        "position": "p_sa_child",
+        "authority": "shulchan_arukh",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "stroll_ball",
+        "case_title": "Strolls and ball games",
+        "role": "position",
+        "position": "p_rema_ball",
+        "authority": "rema",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "vessels",
+        "case_title": "Vessels with no use today",
+        "role": "position",
+        "position": "p_rema_vessels",
+        "authority": "rema",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "vessels",
+        "case_title": "Vessels with no use today",
+        "role": "position",
+        "position": "p_rema_vessels_eruv",
+        "authority": "rema",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "money_key",
+        "case_title": "Key to a money chest",
+        "role": "position",
+        "position": "p_rema_key",
+        "authority": "rema",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "stroll_ball",
+        "case_title": "Strolls and ball games",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "vessels",
+        "case_title": "Vessels with no use today",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "money_key",
+        "case_title": "Key to a money chest",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "role": "open_question",
+        "index": 6,
+        "text": "How does the Shulchan Arukh's bare word 'vessels' fit his own ruling? The ban itself stands. In the Beit Yosef he writes that by all views one may not carry out what serves no need, and he rules with the Rambam that this is a ban of the Sages. (He adds one exception: by the Ran's wording, Rashi would not forbid it even by the Sages.) Yet in the Shulchan Arukh he lists vessels with no limit and shuts out only stones. The Biur Halacha first takes this as full leave, and says that the Gra leans that way. In the end he reads the ban into it: he asks from the ban on carrying for a gentile, he cites the Beit Yosef's conclusion, and he answers that vessels mostly have some use. Only on the Gra's reading does the ban on an idle lamp clash with the leave for vessels. We found no one who asks that."
+       }
+      ]
+     },
+     "2": {
+      "ref": "Shulchan Arukh, Orach Chayim 518:2",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/518/2",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "for_gentile",
+        "case_title": "Carrying out for a gentile",
+        "role": "position",
+        "position": "p_sa_gentile",
+        "authority": "shulchan_arukh",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "for_gentile",
+        "case_title": "Carrying out for a gentile",
+        "role": "position",
+        "position": "p_rema_gentile",
+        "authority": "rema",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "for_gentile",
+        "case_title": "Carrying out for a gentile",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "role": "open_question",
+        "index": 6,
+        "text": "How does the Shulchan Arukh's bare word 'vessels' fit his own ruling? The ban itself stands. In the Beit Yosef he writes that by all views one may not carry out what serves no need, and he rules with the Rambam that this is a ban of the Sages. (He adds one exception: by the Ran's wording, Rashi would not forbid it even by the Sages.) Yet in the Shulchan Arukh he lists vessels with no limit and shuts out only stones. The Biur Halacha first takes this as full leave, and says that the Gra leans that way. In the end he reads the ban into it: he asks from the ban on carrying for a gentile, he cites the Beit Yosef's conclusion, and he answers that vessels mostly have some use. Only on the Gra's reading does the ban on an idle lamp clash with the leave for vessels. We found no one who asks that."
+       }
+      ]
+     }
+    },
     "526": {
+     "1": {
+      "ref": "Shulchan Arukh, Orach Chayim 526:1",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/526/1",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "the_dead",
+        "case_title": "Carrying out the dead",
+        "role": "position",
+        "position": "p_sa_dead",
+        "authority": "shulchan_arukh",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "the_dead",
+        "case_title": "Carrying out the dead",
+        "role": "case"
+       }
+      ]
+     },
      "5": {
       "ref": "Shulchan Arukh, Orach Chayim 526:5",
       "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/526/5",
@@ -6359,6 +6878,17 @@
         "role": "open_question",
         "index": 8,
         "text": "Selling three years of future orlah fruit to a gentile (YD 294:15): a code applies the principle with no sugya of its own; not mapped."
+       }
+      ]
+     },
+     "23": {
+      "ref": "Shulchan Arukh, Yoreh De'ah 294:23",
+      "lab_url": "https://matanpaul.github.io/lean-shulchan-aruch/#en/read/yd/294/23",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "role": "excluded_hit",
+        "reason": "A tree planted 'not for food', and the ban on its first fruit."
        }
       ]
      }
@@ -19331,6 +19861,118 @@
    },
    "Rest on a Holiday": {
     "1": {
+     "4": {
+      "ref": "Mishneh Torah, Rest on a Holiday 1:4",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "position",
+        "position": "p_rambam_child",
+        "authority": "rambam",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "money_key",
+        "case_title": "Key to a money chest",
+        "role": "position",
+        "position": "p_rambam_key",
+        "authority": "rambam",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "food_works",
+        "case_title": "Food works beyond food",
+        "role": "position",
+        "position": "p_rambam_works",
+        "authority": "rambam",
+        "stance": "ein",
+        "status": "contested"
+       },
+       {
+        "principle": "mitoch",
+        "case": "bonfire",
+        "case_title": "A bonfire to warm oneself",
+        "role": "position",
+        "position": "p_rambam_kindling",
+        "authority": "rambam",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "fallen_house",
+        "case_title": "Rebuilding a house that fell",
+        "role": "position",
+        "position": "p_rambam_house",
+        "authority": "rambam",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "money_key",
+        "case_title": "Key to a money chest",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "food_works",
+        "case_title": "Food works beyond food",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "bonfire",
+        "case_title": "A bonfire to warm oneself",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "fallen_house",
+        "case_title": "Rebuilding a house that fell",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "role": "open_question",
+        "index": 1,
+        "text": "Why does the Rambam name only carrying and kindling? The Gemara ties the rule to cooking, slaughter and a wound as well. The Maggid Mishneh reads him so that the works of food are free too. The Peri Chadash, as the Sha'ar HaMelekh brings him, reads him so that they are not; the Sha'ar HaMelekh sides with the Maggid. The Lechem Mishneh asks more on the Maggid than he answers. The Magen Avraham asks too. The Maggid's ground for kindling is the verse that bans it on Shabbat alone. But R. Akiva calls kindling a full forbidden work, and from him the Gemara learns that chametz may not be burned on a festival (Pesachim 5a-b). Why then is the rule said of kindling? He rejects the answer that this turns on the dispute over why the Torah singles kindling out, and leaves the question open."
+       }
+      ]
+     },
+     "6": {
+      "ref": "Mishneh Torah, Rest on a Holiday 1:6",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "position",
+        "position": "p_rambam_child",
+        "authority": "rambam",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "case"
+       }
+      ]
+     },
      "9": {
       "ref": "Mishneh Torah, Rest on a Holiday 1:9",
       "entries": [
@@ -19444,6 +20086,86 @@
         "role": "open_question",
         "index": 4,
         "text": "Does the Rambam need 'since' to explain cooking on a festival for Shabbat? He frees one who cooks for a weekday by it, and calls the ban on cooking for Shabbat a law of the Sages. The Magen Avraham: that is so because of 'since'. The Beit Yosef and the Biur Halacha: no, he holds that Shabbat's needs may be made on a festival. For the Beit Yosef even Rabba grants that. It decides whether one may cook just before dark."
+       },
+       {
+        "principle": "mitoch",
+        "case": "weekday_baking",
+        "case_title": "Baking for a weekday",
+        "role": "position",
+        "position": "p_rambam_weekday",
+        "authority": "rambam",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "weekday_baking",
+        "case_title": "Baking for a weekday",
+        "role": "case"
+       }
+      ]
+     },
+     "16": {
+      "ref": "Mishneh Torah, Rest on a Holiday 1:16",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "water_for_feet",
+        "case_title": "Hot water for the feet",
+        "role": "position",
+        "position": "p_rambam_feet",
+        "authority": "rambam",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "water_for_body",
+        "case_title": "Hot water for bathing",
+        "role": "position",
+        "position": "p_rambam_body",
+        "authority": "rambam",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "water_for_feet",
+        "case_title": "Hot water for the feet",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "case": "water_for_body",
+        "case_title": "Hot water for bathing",
+        "role": "case"
+       },
+       {
+        "principle": "mitoch",
+        "role": "open_question",
+        "index": 3,
+        "text": "Is what 'every soul enjoys' a limit of this rule, or a rule of its own about food? Rav Papa takes it from the verse on food, to answer Rav Papi, who asked about incense from 'mitoch'. The Rambam learns hot water for the feet from the same verse, 'for whatever the body needs', and does not mention 'mitoch' there."
+       }
+      ]
+     },
+     "17": {
+      "ref": "Mishneh Torah, Rest on a Holiday 1:17",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "stones",
+        "case_title": "Stones for building",
+        "role": "position",
+        "position": "p_rambam_stones",
+        "authority": "rambam",
+        "stance": "yesh",
+        "status": "contested"
+       },
+       {
+        "principle": "mitoch",
+        "case": "stones",
+        "case_title": "Stones for building",
+        "role": "case"
        }
       ]
      },
@@ -19469,6 +20191,18 @@
       ]
      }
     },
+    "2": {
+     "12": {
+      "ref": "Mishneh Torah, Rest on a Holiday 2:12",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "role": "excluded_hit",
+        "reason": "Wood that may not be split because it was set aside for building. About what is set aside, not this rule."
+       }
+      ]
+     }
+    },
     "3": {
      "1": {
       "ref": "Mishneh Torah, Rest on a Holiday 3:1",
@@ -19482,6 +20216,16 @@
         "authority": "rambam",
         "stance": "ein",
         "status": "maskana"
+       }
+      ]
+     },
+     "4": {
+      "ref": "Mishneh Torah, Rest on a Holiday 3:4",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "role": "excluded_hit",
+        "reason": "Salting a hide on a festival: that is tanning, a work not for food. He may lay it where people tread, so that he will not hold back from slaughtering. A leave given for the festival's joy, not by this rule."
        }
       ]
      },
@@ -19507,6 +20251,22 @@
         "position": "p_rambam_burning",
         "from": "p_rambam_burning",
         "to": "p_burn_ashi"
+       },
+       {
+        "principle": "mitoch",
+        "case": "burning_sacred",
+        "case_title": "Burning impure offerings",
+        "role": "position",
+        "position": "p_rambam_sacred",
+        "authority": "rambam",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "burning_sacred",
+        "case_title": "Burning impure offerings",
+        "role": "case"
        }
       ]
      },
@@ -19532,7 +20292,93 @@
       ]
      }
     },
+    "4": {
+     "2": {
+      "ref": "Mishneh Torah, Rest on a Holiday 4:2",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "extinguish_lamp",
+        "case_title": "Putting out a lamp",
+        "role": "position",
+        "position": "p_rambam_extinguish",
+        "authority": "rambam",
+        "stance": "ein",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "extinguish_lamp",
+        "case_title": "Putting out a lamp",
+        "role": "case"
+       }
+      ]
+     },
+     "6": {
+      "ref": "Mishneh Torah, Rest on a Holiday 4:6",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "incense",
+        "case_title": "Scenting with incense",
+        "role": "position",
+        "position": "p_rambam_incense",
+        "authority": "rambam",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "incense",
+        "case_title": "Scenting with incense",
+        "role": "case"
+       }
+      ]
+     },
+     "10": {
+      "ref": "Mishneh Torah, Rest on a Holiday 4:10",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "split_wood",
+        "case_title": "Splitting firewood",
+        "role": "position",
+        "position": "p_rambam_wood",
+        "authority": "rambam",
+        "stance": "not_this_principle",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "split_wood",
+        "case_title": "Splitting firewood",
+        "role": "case"
+       }
+      ]
+     }
+    },
     "5": {
+     "1": {
+      "ref": "Mishneh Torah, Rest on a Holiday 5:1",
+      "entries": [
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "position",
+        "position": "p_rambam_child",
+        "authority": "rambam",
+        "stance": "yesh",
+        "status": "maskana"
+       },
+       {
+        "principle": "mitoch",
+        "case": "carry_child",
+        "case_title": "Child, lulav and Torah scroll",
+        "role": "case"
+       }
+      ]
+     },
      "20": {
       "ref": "Mishneh Torah, Rest on a Holiday 5:20",
       "entries": [

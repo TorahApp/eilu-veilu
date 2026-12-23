@@ -1,0 +1,235 @@
+{
+ "id": "mitoch",
+ "he": "מתוך שהותרה לצורך",
+ "en": "\"Since it was permitted for a need, it was permitted also without one\" (mitoch). On a festival the Torah permits work for food. Does the permission cover only food, or was the whole kind of work permitted, so that it reaches this act too? Yes: the leave given for food reaches this act, and that is a stated part of the reason, in the words of the authority or of the reader the row follows. Where we supply the reason, the row is marked as our inference. A bare yes means that the text sets no limit. Any other yes names its limit, in the same words wherever they fit (a limit of his own keeps his terms): where the day has some need of it, or some mitzvah in it; for what everyone needs or enjoys; he is not lashed, though it is still forbidden (by the Sages, where the text says so); for carrying and kindling alone; for works of food too. No: the leave does not reach this act. A bare no means that he refuses the rule altogether: only food was permitted. Any other no names what stands in the way: the day has no need of it at all; not everyone enjoys it; it is for a gentile, or for an animal; it is a work that never serves food; its time came before the festival. So a no for one of these reasons does not deny the rule elsewhere. Doubt: the authority asks and does not decide. Split: yes in one setting and no in another, as the condition says. Not this principle: the ruling rests on something else. The act is itself a need of food, or carrying is no work on a festival, or a verse or a decree settles it, or it only prepares for food. Two neighbours are left out: \"since guests could still come\" (hoil), which has its own map, and \"since he was permitted, he was permitted\" (the leper, Yevamot 7b), about a ban lifted from a person, not a kind of work. Coverage: see the map page.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "torah",
+   "outright"
+  ],
+  "work": [
+   "carrying",
+   "kindling",
+   "cooking",
+   "slaughter",
+   "extinguishing",
+   "building"
+  ],
+  "need": [
+   "some",
+   "mitzvah",
+   "heaven",
+   "forbidden",
+   "later",
+   "none"
+  ],
+  "common": [
+   "everyone",
+   "not_everyone"
+  ],
+  "for_whom": [
+   "jew",
+   "gentile",
+   "animal"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what is asked?",
+   "values": {
+    "torah": "does Torah law forbid it: is he lashed? (לוקה)",
+    "outright": "may he do it to begin with? (לכתחלה)"
+   }
+  },
+  "work": {
+   "label": "which work is it?",
+   "values": {
+    "carrying": "carrying out (הוצאה)",
+    "kindling": "kindling (הבערה)",
+    "cooking": "cooking or baking (בישול, אפייה)",
+    "slaughter": "slaughter, or a wound (שחיטה, חבורה)",
+    "extinguishing": "putting out a fire (כיבוי)",
+    "building": "building (בנין)"
+   }
+  },
+  "need": {
+   "label": "what need is there, other than food? (blank where disputed)",
+   "values": {
+    "some": "some need or enjoyment of the day (צורך היום קצת)",
+    "mitzvah": "a mitzvah of the day (לצורך מצוה)",
+    "heaven": "an offering for Heaven (צורך גבוה)",
+    "forbidden": "to eat what is forbidden to him",
+    "later": "for after the festival (לצורך חול)",
+    "none": "none (שלא לצורך כלל)"
+   }
+  },
+  "common": {
+   "label": "who enjoys such a thing? (blank where disputed)",
+   "values": {
+    "everyone": "everyone (שוה לכל נפש)",
+    "not_everyone": "not everyone (אינו שוה לכל נפש)"
+   }
+  },
+  "for_whom": {
+   "label": "whom is it done for?",
+   "values": {
+    "jew": "a Jew",
+    "gentile": "a gentile",
+    "animal": "an animal"
+   }
+  }
+ },
+ "search_terms": [
+  "מתוך ש(?:הותר|התר|הותרו)(?:ה|ו)?",
+  "(?:הותר|התר)(?:ה|ו)? (?:נמי |ג\"כ |גם )?שלא לצו?רך",
+  "(?:א(?:מרינן|מרי'|ומרי(?:ן|ם)|מרו)|לומר|שייך|משום|ע\"י|על ידי|מטעם|טעמא ד|בי?ה) מתוך(?! (?:כך|דברי|ש(?:הוא|היא|אינו|לא)))",
+  "שוה (?:ל|ב)כל (?:ה)?נפש",
+  "צו?רך (?:היום|יום טוב|יו\"ט|י\"ט) (?:קצת|כלל)|(?:קצת|קצת מ)צו?רך (?:היום|יום טוב|יו\"ט|י\"ט)",
+  "(?:נר|נרות) של ב(?:טלה|טילה)",
+  "שלא לצו?רך (?:כלל|אכילה|אוכל)|שאינו לצו?רך אכילה|שאינו לצרך אכילה",
+  "(?:הוצאה|הבערה).{0,12}שלא לצו?רך",
+  "וחוץ מהוצאה|חוץ מן ההוצאה מרשות",
+  "הוצאה (?:ביום טוב|בי\"ט)",
+  "מפונקי[םן]|מוגמר דהיינו|מדורה להתחמם|מעשנין בקטרת",
+  "להוציא שום דבר בי\"ט|להוציא בשבילו|ולהוציאו ולשומו בקבר",
+  "לטלטלו (?:ביום טוב|בי\"ט)",
+  "להחם בי\"ט|לכל שצריך הגוף",
+  "(?:לשחוק|לשחק).{0,20}כדור",
+  "אין מבקעין עצים",
+  "לכבות (?:דליקה בי\"ט|את האש)",
+  "לכותים או לבהמה",
+  "שאין שורפין קדשים"
+ ],
+ "cases": [
+  "carry_child",
+  "stroll_ball",
+  "stones",
+  "vessels",
+  "money_key",
+  "freewill_offering",
+  "nerve_milk",
+  "carcass_meat",
+  "weekday_baking",
+  "food_works",
+  "intercourse",
+  "incense",
+  "scent_fruit",
+  "water_for_feet",
+  "water_for_body",
+  "bonfire",
+  "winter_house",
+  "chametz_time",
+  "found_chametz",
+  "burning_sacred",
+  "late_circumcision",
+  "idle_lamp",
+  "synagogue_lamp",
+  "extinguish_lamp",
+  "for_gentile",
+  "for_animals",
+  "the_dead",
+  "fallen_house",
+  "tobacco",
+  "split_wood"
+ ],
+ "open_questions": [
+  {
+   "q": "Is any need wanted at all? Rashi, on stones carried out for no use, says that by Torah law the leave is whole and only the Sages forbid it. Rabbeinu Tam and most Rishonim ask for some need of the day. The Rif gives the rule with no limit and forbids stones. The Maggid Mishneh reads him with Rashi. The Ran first gives the later Rishonim's reading, with Tosafot, and then writes that the Rif's words lean to Rashi. The Rosh, as the Biur Halacha and the Beit Yosef report him, reads him the other way. We found nothing in the Rif's own words that settles it.",
+   "refs": [
+    "Rashi on Beitzah 12a:8:4",
+    "Tosafot on Beitzah 12a:8:1",
+    "Rif Beitzah 5b:8",
+    "Ran on Beitzah 5b:15",
+    "Beit Yosef, Orach Chayim 518:3:1",
+    "Biur Halacha 518:1:1"
+   ]
+  },
+  {
+   "q": "Why does the Rambam name only carrying and kindling? The Gemara ties the rule to cooking, slaughter and a wound as well. The Maggid Mishneh reads him so that the works of food are free too. The Peri Chadash, as the Sha'ar HaMelekh brings him, reads him so that they are not; the Sha'ar HaMelekh sides with the Maggid. The Lechem Mishneh asks more on the Maggid than he answers. The Magen Avraham asks too. The Maggid's ground for kindling is the verse that bans it on Shabbat alone. But R. Akiva calls kindling a full forbidden work, and from him the Gemara learns that chametz may not be burned on a festival (Pesachim 5a-b). Why then is the rule said of kindling? He rejects the answer that this turns on the dispute over why the Torah singles kindling out, and leaves the question open.",
+   "refs": [
+    "Mishneh Torah, Rest on a Holiday 1:4",
+    "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:4:1",
+    "Lechem Mishneh on Mishneh Torah, Rest on a Holiday 1:4:1",
+    "Magen Avraham 518:1"
+   ]
+  },
+  {
+   "q": "If the leave needs no need, why may what is consecrated and impure not be burned on a festival? The Rosh and the Rashba bring this against Rashi. For the Rambam the Lechem Mishneh offers a verse, or that the Torah itself gave this burning the weight of a work. For Rashi the Penei Yehoshua offers that not everyone enjoys it. All three are later answers. The Sefer Yere'im is early: for Beit Hillel the rule would have permitted it, and the verses of Shabbat 24b shut it out; Rav Ashi, who brings no such verse, speaks for Beit Shammai.",
+   "refs": [
+    "Shabbat 24b:6",
+    "Sefer Yereim 304:2",
+    "Rosh on Beitzah 1:18:2",
+    "Lechem Mishneh on Mishneh Torah, Rest on a Holiday 3:7:1",
+    "Penei Yehoshua on Beitzah 12a:12"
+   ]
+  },
+  {
+   "q": "Is what 'every soul enjoys' a limit of this rule, or a rule of its own about food? Rav Papa takes it from the verse on food, to answer Rav Papi, who asked about incense from 'mitoch'. The Rambam learns hot water for the feet from the same verse, 'for whatever the body needs', and does not mention 'mitoch' there.",
+   "refs": [
+    "Ketubot 7a:6",
+    "Ketubot 7a:7",
+    "Mishneh Torah, Rest on a Holiday 1:16"
+   ]
+  },
+  {
+   "q": "Is a mitzvah enough of a need when no one alive enjoys it? The Rosh lets Jews carry out the dead by this rule. The Ramban compares it to stones for a building. The Gra writes that many disagree with the lenient ruling, the Rashba among them.",
+   "refs": [
+    "Rosh on Beitzah 1:5:1",
+    "Ran on Beitzah 3b:1",
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 526:1:4"
+   ]
+  },
+  {
+   "q": "What did R. Yochanan hold of an idle lamp? In the Bavli he extends the rule from carrying to kindling. In the Yerushalmi he will neither forbid the lamp nor permit it. The Maggid Mishneh says that the Rambam follows the Bavli. The Penei Yehoshua thinks the doubt is whether everyone enjoys such a lamp. The Sha'ar HaMelekh adds that in the Yerushalmi itself he says the rule of cooking (1:3), and leaves it unanswered.",
+   "refs": [
+    "Beitzah 12b:3",
+    "Jerusalem Talmud Beitzah 5:2:16",
+    "Penei Yehoshua on Beitzah 23a:3"
+   ]
+  },
+  {
+   "q": "How does the Shulchan Arukh's bare word 'vessels' fit his own ruling? The ban itself stands. In the Beit Yosef he writes that by all views one may not carry out what serves no need, and he rules with the Rambam that this is a ban of the Sages. (He adds one exception: by the Ran's wording, Rashi would not forbid it even by the Sages.) Yet in the Shulchan Arukh he lists vessels with no limit and shuts out only stones. The Biur Halacha first takes this as full leave, and says that the Gra leans that way. In the end he reads the ban into it: he asks from the ban on carrying for a gentile, he cites the Beit Yosef's conclusion, and he answers that vessels mostly have some use. Only on the Gra's reading does the ban on an idle lamp clash with the leave for vessels. We found no one who asks that.",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 518:1",
+    "Shulchan Arukh, Orach Chayim 518:2",
+    "Shulchan Arukh, Orach Chayim 514:5",
+    "Beit Yosef, Orach Chayim 518:3:1",
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 518:1:2",
+    "Biur Halacha 518:1:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 308:4",
+   "reason": "Moving a tool on Shabbat 'with no need at all'. About handling, not a festival."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 294:23",
+   "reason": "A tree planted 'not for food', and the ban on its first fruit."
+  },
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 3:4",
+   "reason": "Salting a hide on a festival: that is tanning, a work not for food. He may lay it where people tread, so that he will not hold back from slaughtering. A leave given for the festival's joy, not by this rule."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 446:3",
+   "reason": "Chametz that rolls from a gentile's roof is covered on a festival, since it may not be handled. About handling, not this rule."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 338:5",
+   "reason": "Games on Shabbat. For a ball it only points to 308:45, which is on the map."
+  },
+  {
+   "ref": "Mishneh Torah, Rest on a Holiday 2:12",
+   "reason": "Wood that may not be split because it was set aside for building. About what is set aside, not this rule."
+  }
+ ],
+ "external_propositions": []
+}

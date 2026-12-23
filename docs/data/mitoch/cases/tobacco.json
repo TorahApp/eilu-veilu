@@ -1,0 +1,139 @@
+{
+ "case": {
+  "id": "tobacco",
+  "title": "Smoking on a festival",
+  "summary": "The later authorities ask about tobacco. Lighting it is a fire that is not for food. For some it is a pleasure like incense, and many cannot bear it. Others say that it helps digestion, or that nearly everyone has taken it up.",
+  "refs": [
+   "Magen Avraham 514:4",
+   "Penei Yehoshua on Shabbat 39b:18",
+   "Penei Yehoshua on Shabbat 39b:17",
+   "Biur Halacha 511:4:1"
+  ],
+  "features": {
+   "question": "outright",
+   "work": "kindling",
+   "need": "some",
+   "for_whom": "jew"
+  },
+  "features_note": "Whether everyone enjoys it is the dispute, so that is blank. 'דעישון הטובא\"ק נמי הוי לבריאת הגוף לעכל המזון' (Penei Yehoshua on Shabbat 39b:18)."
+ },
+ "positions": [
+  {
+   "id": "p_ma_tobacco",
+   "authority": "magen_avraham",
+   "case": "tobacco",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "common": [
+      "not_everyone"
+     ]
+    },
+    "text": "for what not everyone enjoys"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Magen Avraham 514:4"
+   ],
+   "quote_he": "דאסור משום מוגמר ואינו שוה לכל נפש",
+   "note": "He sends to siman 511, on incense, and does not name the rule. The tie is our reading."
+  },
+  {
+   "id": "p_kg_tobacco",
+   "authority": "knesset_hagedolah",
+   "case": "tobacco",
+   "stance": "not_this_principle",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 514:4"
+   ],
+   "quote_he": "אסור לשתות הטוטין (שקורין טבק) משום מכבה",
+   "note": "It puts out the coal."
+  },
+  {
+   "id": "p_py_tobacco",
+   "authority": "penei_yehoshua",
+   "case": "tobacco",
+   "stance": "yesh",
+   "conditions": "since it is for health, as a sweat bath is",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Penei Yehoshua on Shabbat 39b:18"
+   ],
+   "quote_he": "ואי משום שיש שאין רגילין בו אפ\"ה לא גרע מזיעה דודאי כמה וכמה ב\"א אין רגילין בכך אפ\"ה שרי",
+   "note": "He used to forbid it, since many keep away from it (39b:17). The question is whether it counts as something for every soul; he does not name 'mitoch' here. That the answer turns on this rule is our reading."
+  },
+  {
+   "id": "p_py_tobacco_first",
+   "authority": "penei_yehoshua",
+   "case": "tobacco",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "common": [
+      "not_everyone"
+     ]
+    },
+    "text": "for what not everyone enjoys"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Penei Yehoshua on Shabbat 39b:17"
+   ],
+   "quote_he": "וא\"כ לא הוי דבר השוה לכל נפש",
+   "note": "He takes the limit from Tosafot on bathing, and does not name the rule. The tie is our reading."
+  },
+  {
+   "id": "p_mb_tobacco",
+   "authority": "mishnah_berurah",
+   "case": "tobacco",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "common": [
+      "everyone"
+     ]
+    },
+    "ein": {
+     "common": [
+      "not_everyone"
+     ]
+    },
+    "text": "yes where everyone there smokes; no where they do not"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Biur Halacha 511:4:1"
+   ],
+   "quote_he": "באותן מקומות שהעולם רגילין בזה והוא דבר השוה בכל נפש דאל\"ה מדינא אסור",
+   "note": "He does not name the rule; that the answer turns on it is our reading. He warns against putting it out, and records a custom to be strict on the first day."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tobacco_py",
+   "type": "alternative_reading",
+   "from": "p_py_tobacco",
+   "to": "p_py_tobacco_first",
+   "refs": [
+    "Penei Yehoshua on Shabbat 39b:18"
+   ],
+   "quote_he": "אמנם מתוך דברי התוס'",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "case": {
+  "id": "synagogue_lamp",
+  "title": "Lamps in the synagogue",
+  "summary": "People light lamps in the synagogue on a festival, by day too, when no one needs the light. They are lit in honour of the place and for the festival's joy. Is that an idle lamp, or a need of the day like the Torah scroll?",
+  "refs": [
+   "Rosh on Beitzah 2:22:1",
+   "Beit Yosef, Orach Chayim 514:7:1",
+   "Shibbolei HaLeket 242:4",
+   "Shulchan Arukh, Orach Chayim 514:5",
+   "Magen Avraham 514:13",
+   "Meiri on Beitzah 12a:7"
+  ],
+  "features": {
+   "question": "outright",
+   "work": "kindling",
+   "need": "mitzvah"
+  },
+  "features_note": "'דלשם מצוה ולשמחת יו\"ט מדליקין אותו' (Rosh on Beitzah 2:22:1). Whether it is something that everyone enjoys is the Rashba's doubt, so that is blank."
+ },
+ "positions": [
+  {
+   "id": "p_rosh_synagogue",
+   "authority": "rosh",
+   "case": "synagogue_lamp",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "need": [
+      "some",
+      "mitzvah"
+     ]
+    },
+    "text": "where the day has some need of it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Beitzah 2:22:1"
+   ],
+   "quote_he": "דלשם מצוה ולשמחת יו\"ט מדליקין אותו () ושרי על ידי מתוך כמו הוצאת קטן ולולב וס\"ת"
+  },
+  {
+   "id": "p_rashba_synagogue",
+   "authority": "rashba",
+   "case": "synagogue_lamp",
+   "stance": "safek",
+   "conditions": "for honour alone, which is neither food nor what everyone needs or enjoys",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 514:7:1"
+   ],
+   "quote_he": "מפני שלא התירה תורה אלא אוכל נפש א\"נ דבר השוה לכל נפש אבל כאן שאינו אלא לכבוד בעלמא לא",
+   "note": "From a responsum that we could not reach: 'והרשב\"א בתשובה נסתפק בדבר'. He notes that vowed offerings too are not brought on a festival, for all the honour in them."
+  },
+  {
+   "id": "p_rid_synagogue",
+   "authority": "tosafot_rid",
+   "case": "synagogue_lamp",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "common": [
+      "everyone"
+     ]
+    },
+    "text": "for what everyone needs or enjoys"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "shibbolei_haleket",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shibbolei HaLeket 242:4"
+   ],
+   "quote_he": "ולא דמי למוגמר ומוגמר אינו איסור אלא מפני שאינו שוה לכל ובעינן דבר השוה לכל נפש אבל נר דבר השוה לכל הוא",
+   "note": "In the same responsum: 'אבל נר ביו\"ט צורך וצורך הוא אע\"פ שאינו צריך לאורו'. The lamps honour people and add to their joy, as at weddings and circumcisions."
+  },
+  {
+   "id": "p_shl_synagogue",
+   "authority": "shibbolei_haleket",
+   "case": "synagogue_lamp",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shibbolei HaLeket 242:4"
+   ],
+   "quote_he": "מתוך שהתירו להשתמש באש לצורך אוכל נפש הותרו נמי שלא לצורך"
+  },
+  {
+   "id": "p_sa_synagogue",
+   "authority": "shulchan_arukh",
+   "case": "synagogue_lamp",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "need": [
+      "some",
+      "mitzvah"
+     ]
+    },
+    "text": "where the day has some need of it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 514:7:1",
+    "Shulchan Arukh, Orach Chayim 514:5"
+   ],
+   "quote_he": "וטעמא משום דלשם מצוה ושמחת י\"ט מדליקין אותו ושרי על ידי מתוך",
+   "note": "The Shulchan Arukh: 'אבל של בית הכנסת לא חשיב של בטלה ומותר להדליקו' (514:5), since there is a mitzvah in lighting it at that hour."
+  },
+  {
+   "id": "p_ma_synagogue",
+   "authority": "magen_avraham",
+   "case": "synagogue_lamp",
+   "stance": "yesh",
+   "conditions": "but not to fireworks on Simchat Torah, which not everyone enjoys",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 514:13"
+   ],
+   "quote_he": "ואף דקי\"ל דשרי מ\"מ מה שנהגו חדשים מקרוב להדליק בש\"ת מיני נפט",
+   "note": "'מ\"מ אינו שוה לכל נפש, ולא עדיף ממוגמר שאסור', although they are lit for joy."
+  },
+  {
+   "id": "p_meiri_synagogue",
+   "authority": "meiri",
+   "case": "synagogue_lamp",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Beitzah 12a:7"
+   ],
+   "quote_he": "ומכאן אנו מתירין להדליק נר בבית הכנסת אפילו בימים",
+   "note": "'From here': from the idle lamp, which he permits. Some forbid it by day, he adds, and even they grant it at night."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_synagogue_sa",
+   "type": "rules_like",
+   "from": "p_sa_synagogue",
+   "to": "p_rosh_synagogue",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Orach Chayim 514:7:1"
+   ],
+   "quote_he": "כ\"כ הרא\"ש בפ\"ב דביצה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_synagogue_shl_rid",
+   "type": "follows_from",
+   "from": "p_shl_synagogue",
+   "to": "p_rid_synagogue",
+   "basis": "agreement",
+   "refs": [
+    "Shibbolei HaLeket 242:4"
+   ],
+   "quote_he": "וכן השיב רבינו ישעיה זצ\"ל",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_synagogue_meiri",
+   "type": "follows_from",
+   "from": "p_meiri_synagogue",
+   "to": "p_meiri_lamp",
+   "refs": [
+    "Meiri on Beitzah 12a:7"
+   ],
+   "quote_he": "ומכאן אנו מתירין",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "case": {
+  "id": "winter_house",
+  "title": "Heating a winter house",
+  "summary": "On Passover, or in any season when the cold is slight, people heat the winter house on the festival. A bonfire for warmth is permitted. But when it is not cold, is a heated house something that everyone wants, or a luxury like incense?",
+  "refs": [
+   "Beit Yosef, Orach Chayim 511:4:1",
+   "Shulchan Arukh, Orach Chayim 511:1",
+   "Mishnah Berurah 511:7"
+  ],
+  "features": {
+   "question": "outright",
+   "work": "kindling",
+   "need": "some"
+  },
+  "features_note": "'דלפעמים אין הקור גדול ואינו אלא למפונקים' (Rema on Orach Chayim 511:1). Whether it is a luxury is the point at issue, so that is blank."
+ },
+ "positions": [
+  {
+   "id": "p_maharil_winter",
+   "authority": "maharil",
+   "case": "winter_house",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "common": [
+      "not_everyone"
+     ]
+    },
+    "text": "for what not everyone enjoys"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 511:4:1",
+    "Shulchan Arukh, Orach Chayim 511:1"
+   ],
+   "quote_he": "דהוי איסור דאורייתא דאינו שוה לכל נפש אלא למעונגים",
+   "note": "From an Ashkenazi responsum. The Beit Yosef only thinks that it is the Maharil's: 'כמדומה לי שהיא של מהרי\"ל מולן'. It is also the source of the view that the Rema brings as 'some say' and marks 'ב\"י בשם תשובה אשכנזית' (511:1)."
+  },
+  {
+   "id": "p_rema_winter",
+   "authority": "rema",
+   "case": "winter_house",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "common": [
+      "everyone"
+     ]
+    },
+    "text": "for what everyone needs or enjoys"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Mishnah Berurah 511:7",
+    "Shulchan Arukh, Orach Chayim 511:1"
+   ],
+   "quote_he": "כיון דעיקר מלאכת ההבערה בשביל קור הוא מלאכה המותרת דהוא שוה בכל נפש לא קפדינן אם הקור גדול או קטן",
+   "note": "The Rema records the lenient custom, 'ונהגו להקל' (511:1), and gives no reason. The Mishnah Berurah gives this one, and does not name the rule here; he names it, with the same limit, of the bonfire (511:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_winter_rema_maharil",
+   "type": "opposes",
+   "from": "p_rema_winter",
+   "to": "p_maharil_winter",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 511:1"
+   ],
+   "quote_he": "ונהגו להקל",
+   "evidence": "explicit"
+  }
+ ]
+}

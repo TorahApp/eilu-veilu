@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "fallen_house",
+  "title": "Rebuilding a house that fell",
+  "summary": "Making cheese counts as building, and on a festival it is permitted by Torah law, since it is food. So if a man's house falls on the festival, may he build it up again, to eat inside out of the sun? The Ri asks this, and the answer in Tosafot is that the Sages forbade it.",
+  "refs": [
+   "Tosafot on Shabbat 95a:2:2",
+   "Mishneh Torah, Rest on a Holiday 1:4",
+   "Penei Yehoshua on Beitzah 12a:7",
+   "Meiri on Beitzah 12a:8"
+  ],
+  "features": {
+   "question": "torah",
+   "work": "building",
+   "need": "some",
+   "for_whom": "jew"
+  },
+  "features_note": "'ובלבד שיהא צורך היום לאכול בתוכו שלא יכנו שרב ושמש' (Tosafot on Shabbat 95a:2:2)."
+ },
+ "positions": [
+  {
+   "id": "p_tosafot_house",
+   "authority": "tosafot",
+   "case": "fallen_house",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "need": [
+      "some",
+      "mitzvah"
+     ]
+    },
+    "text": "where the day has some need of it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Shabbat 95a:2:2"
+   ],
+   "quote_he": "דמתוך שהותר בנין לצורך דמגבן הוי משום בונה כדאמר בסמוך הותר נמי שלא לצורך",
+   "note": "'וי\"ל דאסור מדרבנן דהוי עובדא דחול': by Torah law the rule stands, and the Sages forbid it."
+  },
+  {
+   "id": "p_rambam_house",
+   "authority": "rambam",
+   "case": "fallen_house",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "cooking",
+      "slaughter",
+      "extinguishing",
+      "building"
+     ]
+    },
+    "text": "for every work but carrying and kindling"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Rest on a Holiday 1:4"
+   ],
+   "quote_he": "וכל שאין בהן צרך אכילה אסור כגון כתיבה ואריגה ובנין"
+  },
+  {
+   "id": "p_rambam_house_py",
+   "authority": "rambam",
+   "case": "fallen_house",
+   "stance": "ein",
+   "conditions": "for building: it was never permitted for food",
+   "conditions_evidence": "commentator",
+   "according_to": "penei_yehoshua",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Penei Yehoshua on Beitzah 12a:7"
+   ],
+   "quote_he": "לא מצינו שהותר בנין לצורך",
+   "note": "Cheese that is eaten at once is no building. Only cheese made to last is. He has found no one who says so: 'ועדיין צריך לי עיון'."
+  },
+  {
+   "id": "p_meiri_house",
+   "authority": "meiri",
+   "case": "fallen_house",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "building"
+     ]
+    },
+    "text": "for a work that is not a work of food"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Meiri on Beitzah 12a:8"
+   ],
+   "quote_he": "שאר מלאכות אין אומרים עליהם מתוך",
+   "note": "His general rule. That building falls under it is our reading."
+  }
+ ],
+ "links": []
+}

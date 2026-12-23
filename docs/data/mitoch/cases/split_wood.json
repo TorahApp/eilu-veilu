@@ -1,0 +1,139 @@
+{
+ "case": {
+  "id": "split_wood",
+  "title": "Splitting firewood",
+  "summary": "One may split wood on a festival, but only in an unusual way. The wood could have been split the day before, so why is it permitted at all? The Ran: a man warms himself at the wood itself, so splitting it for a bonfire is permitted; and by this rule he may then split it to cook with as well.",
+  "refs": [
+   "Shulchan Arukh, Orach Chayim 501:1",
+   "Beit Yosef, Orach Chayim 501:8:1",
+   "Magen Avraham 501:3",
+   "Mishneh Torah, Rest on a Holiday 4:10"
+  ],
+  "features": {
+   "question": "outright"
+  },
+  "features_note": "'למה התירו לבקע ע\"י שינוי והא מכשירין שאפשר לעשותן מעי\"ט נינהו' (the Ran, in the Beit Yosef, Orach Chayim 501:8:1). Splitting is none of the works on our list, so the work is blank. The need is cooking, or warmth, so that too is blank. The Shulchan Arukh permits it with a cleaver and gives no reason (501:1)."
+ },
+ "positions": [
+  {
+   "id": "p_ran_wood",
+   "authority": "ran",
+   "case": "split_wood",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 501:8:1"
+   ],
+   "quote_he": "וכיון שלבקען לעשות מדורה שרי אף ע\"ג דאפשר מאתמול אף לבשל בהם שרי משום מתוך",
+   "note": "Here the permission spreads from a fire for warmth to a fire for cooking, and not the other way. An unusual way is still needed, since people split wood to make vessels too."
+  },
+  {
+   "id": "p_raavad_wood",
+   "authority": "raavad",
+   "case": "split_wood",
+   "stance": "not_this_principle",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 501:8:1"
+   ],
+   "quote_he": "דא\"א לבשל ולאפות בלא עצים עשו אותו כדיכת מלח שהתירו אותה ע\"י שינוי",
+   "note": "No cooking without wood, so they treated it like the pounding of salt."
+  },
+  {
+   "id": "p_abuhav_wood",
+   "authority": "mahari_abuhav",
+   "case": "split_wood",
+   "stance": "ein",
+   "conditions": "from a leave that itself came only by this rule",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 501:8:1"
+   ],
+   "quote_he": "נתיר אותם ג\"כ לבשל מאחר שהמדורה לחמם לא הותר אלא ממה שהותר בבישול",
+   "note": "He says 'אני מגמגם', he is uneasy with the Ran's reason: the bonfire was itself permitted only because of cooking."
+  },
+  {
+   "id": "p_ma_wood",
+   "authority": "magen_avraham",
+   "case": "split_wood",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 501:3"
+   ],
+   "quote_he": "וכיון שהותרה בקיעה לצורך חימום מותר נמי לצורך בישול",
+   "note": "He defends the Ran's reason. For the ruling itself he first gives another account: splitting large pieces is no forbidden work at all."
+  },
+  {
+   "id": "p_rambam_wood",
+   "authority": "rambam",
+   "case": "split_wood",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Rest on a Holiday 4:10"
+   ],
+   "quote_he": "לפיכך התירו לבקע בשנוי",
+   "note": "So that he should not be kept from cooking by a log too thick to burn."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wood_abuhav_ran",
+   "type": "opposes",
+   "from": "p_abuhav_wood",
+   "to": "p_ran_wood",
+   "refs": [
+    "Beit Yosef, Orach Chayim 501:8:1"
+   ],
+   "quote_he": "אני מגמגם בטעם זה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_wood_ma_abuhav",
+   "type": "opposes",
+   "from": "p_ma_wood",
+   "to": "p_abuhav_wood",
+   "refs": [
+    "Magen Avraham 501:3"
+   ],
+   "quote_he": "ולא ידעתי מאי קא קשיא ליה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_wood_ma_ran",
+   "type": "follows_from",
+   "from": "p_ma_wood",
+   "to": "p_ran_wood",
+   "refs": [
+    "Magen Avraham 501:3"
+   ],
+   "quote_he": "כ\"כ הר\"ן בהדיא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_wood_ran_bonfire",
+   "type": "follows_from",
+   "from": "p_ran_wood",
+   "to": "p_ran_bonfire",
+   "refs": [
+    "Magen Avraham 501:3"
+   ],
+   "quote_he": "דבאמת מדורה להתחמם לאו אוכל נפש הוא אלא שהותרה משום מתוך",
+   "evidence": "commentator"
+  }
+ ]
+}

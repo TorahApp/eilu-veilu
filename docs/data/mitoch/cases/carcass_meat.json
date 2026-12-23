@@ -1,0 +1,134 @@
+{
+ "case": {
+  "id": "carcass_meat",
+  "title": "Cooking carcass meat",
+  "summary": "The Yerushalmi has the dispute in the names of two Amoraim. A man cooks the meat of a carcass on a festival, and it may not be eaten. R. Yochanan: he is not lashed, since cooking has been taken out of the ban on a festival. Resh Lakish: he is lashed, since it was taken out for eating alone. R. Ba bar Mamal asks R. Yochanan about plowing.",
+  "refs": [
+   "Jerusalem Talmud Shabbat 7:2:20",
+   "Jerusalem Talmud Beitzah 1:3:2",
+   "Sha'ar HaMelekh on Mishneh Torah, Rest on a Holiday 1:4:1"
+  ],
+  "features": {
+   "question": "torah",
+   "work": "cooking",
+   "need": "forbidden"
+  },
+  "features_note": "'המבשל נבילה ביום טוב אינו לוקה' (Jerusalem Talmud Beitzah 1:3:2). That the meat is forbidden to him is the plain case of a carcass. The sugya does not say whether he ate it. The passage stands in tractate Shabbat too (7:2)."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_carcass",
+   "authority": "r_yochanan",
+   "case": "carcass_meat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Beitzah 1:3:2",
+    "Sha'ar HaMelekh on Mishneh Torah, Rest on a Holiday 1:4:1"
+   ],
+   "quote_he": "אינו לוקה. שהותר מכלל בישול ביום טוב",
+   "note": "The Yerushalmi does not use the word 'mitoch' here. The Sha'ar HaMelekh says that it is this rule: 'הרי דס\"ל לר\"י בירושלמי דאמרינן מתוך בהבערה ובישול'."
+  },
+  {
+   "id": "p_lakish_carcass",
+   "authority": "reish_lakish",
+   "case": "carcass_meat",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Beitzah 1:3:2"
+   ],
+   "quote_he": "לוקה. שלא הותר מכלל בישול אלא לאכילה בלבד",
+   "note": "Cooking was permitted for eating alone. He speaks of cooking; he does not say what he holds of carrying."
+  },
+  {
+   "id": "p_yochanan_plow",
+   "authority": "r_yochanan",
+   "case": "carcass_meat",
+   "stance": "ein",
+   "conditions": "for a work that was never permitted in its usual way, such as plowing",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_ilaa",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Beitzah 1:3:2"
+   ],
+   "quote_he": "לא הותרה חרישה כדרכה",
+   "note": "The answer that R. Yose brings from R. Ila to R. Ba bar Mamal's question. R. Acha, also in R. Ila's name, gives another: it follows R. Shimon, for whom a man must need the act for itself."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_carcass",
+   "type": "opposes",
+   "from": "p_yochanan_carcass",
+   "to": "p_lakish_carcass",
+   "refs": [
+    "Jerusalem Talmud Beitzah 1:3:2"
+   ],
+   "quote_he": "רבי שמעון בן לקיש אמר. לוקה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_carcass_plow",
+   "type": "contradicts",
+   "from": "p_yochanan_carcass",
+   "to": "p_yochanan_plow",
+   "raised_by": "r_ba_bar_mamal",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Jerusalem Talmud Beitzah 1:3:2"
+    ],
+    "quote_he": "לא הותרה חרישה כדרכה",
+    "evidence": "amora_attributes",
+    "according_to": "r_ilaa",
+    "note": "The plowing that a festival allows is not done in the usual way, so nothing is carried over from it."
+   },
+   "refs": [
+    "Jerusalem Talmud Beitzah 1:3:2"
+   ],
+   "quote_he": "מעתה החורש ביום טוב אינו לוקה. שהותר מכלל חרישה ביום טוב",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_carcass_nerve",
+   "type": "follows_from",
+   "from": "p_yochanan_carcass",
+   "to": "p_yochanan_nerve",
+   "basis": "agreement",
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Rest on a Holiday 1:4:1"
+   ],
+   "quote_he": "הרי דס\"ל לר\"י בירושלמי דאמרינן מתוך בהבערה ובישול",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_carcass_lamp",
+   "type": "contradicts",
+   "from": "p_yochanan_carcass",
+   "to": "p_yochanan_lamp",
+   "raised_by": "shaar_hamelech",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Sha'ar HaMelekh on Mishneh Torah, Rest on a Holiday 1:4:1"
+    ],
+    "quote_he": "נמצא הירושלמי סותר את עצמו ויש ליישב בדוחק וצ\"ע",
+    "evidence": "commentator",
+    "according_to": "shaar_hamelech",
+    "note": "In the Yerushalmi itself R. Yochanan says the rule of cooking and will not permit the idle lamp. He asks it against the Maggid Mishneh, who sets the Bavli against the Yerushalmi, and leaves it: it can be settled only with strain."
+   },
+   "refs": [
+    "Sha'ar HaMelekh on Mishneh Torah, Rest on a Holiday 1:4:1"
+   ],
+   "quote_he": "ק' שהרי בירושלמי גופיה בפ\"ק די\"ט קאמר ר\"ח בשם ר' יוחנן דהמבשל נבילה בי\"ט אינו לוקה",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -82,14 +82,15 @@ REF = re.compile("^(" + "|".join([
     rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
     # Ran (e.g. Gittin), Nimukei Yosef, Shiltei HaGiborim and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
     rf"(Ran|Nimukei Yosef|Shiltei HaGiborim|Tosafot Rid|Tosafot HaRosh|Tosafot Yeshanim|Shita Mekubetzet|Rabbeinu Yonah|Rabbeinu Chananel|Rashba|Ritva|Meiri|Rav Nissim Gaon) on {TRACTATE} \d+[ab]:\d+",
-    rf"Chiddushei Ramban on {TRACTATE} \d+[ab]:\d+",  # daf, comment
+    rf"(Chiddushei Ramban|Penei Yehoshua) on {TRACTATE} \d+[ab]:\d+",  # daf, comment
     # The Ba'al HaMaor and the Ramban's answers to him: folio of the Rif, then paragraph
     rf"(HaMaor HaKatan|HaMaor HaGadol|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",
     rf"Rambam on Mishnah {TRACTATE} \d+:\d+:\d+",  # chapter, mishna, comment
     rf"{YERUSHALMI} \d+:\d+:\d+",  # chapter, halakha, segment
     rf"Penei Moshe on {YERUSHALMI} \d+:\d+:\d+:\d+",  # and his comment
     r"Ramban on (Genesis|Exodus|Leviticus|Numbers|Deuteronomy) \d+:\d+:\d+",  # chapter, verse, comment
-    r"(Sefer HaChinukh|Hasagot HaRamban on Sefer HaMitzvot, (Positive|Negative) Commandments) \d+:\d+",  # mitzvah, paragraph
+    r"(Sefer HaChinukh|Sefer Yereim|Hasagot HaRamban on Sefer HaMitzvot, (Positive|Negative) Commandments) \d+:\d+",  # mitzvah, paragraph
+    r"Sefer Mitzvot Gadol, (Positive|Negative) Commandments \d+:\d+",  # mitzvah, paragraph
     r"(Shibbolei HaLeket|Chakham Tzvi|Teshuvot HaRan|Terumat HaDeshen, Part II?) \d+:\d+",  # siman, paragraph
     rf"Rif {TRACTATE} \d+[ab]:\d+",  # folio of the Rif, then paragraph
     rf"Rosh on {TRACTATE} \d+:\d+:\d+",  # chapter, siman, paragraph
