@@ -1,0 +1,127 @@
+{
+ "case": {
+  "id": "stadium_ox",
+  "title": "Ox goaded to gore",
+  "summary": "An ox of the stadium, goaded into goring, killed a man. It is not stoned; may it be brought on the altar?",
+  "refs": [
+   "Bava Kamma 39a:6",
+   "Bava Kamma 40b:14",
+   "Bava Kamma 40b:15"
+  ],
+  "features": {
+   "question": "effect",
+   "field": "prohibition"
+  },
+  "features_note": "The Mishna exempts it from death: 'כי יגח – ולא שיגיחוהו' (Bava Kamma 39a:6). The rows answer the Gemara's question about the altar."
+ },
+ "positions": [
+  {
+   "id": "p_rav_ox",
+   "authority": "rav",
+   "case": "stadium_ox",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 40b:15"
+   ],
+   "quote_he": "רב אמר כשר – אנוס הוא"
+  },
+  {
+   "id": "p_shmuel_ox",
+   "authority": "shmuel",
+   "case": "stadium_ox",
+   "stance": "ein",
+   "conditions": "Because a sin was done with it.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 40b:15"
+   ],
+   "quote_he": "ושמואל אמר פסול – הרי נעבד[ה] בו עבירה",
+   "note": "Compulsion does not help here because a sin was done with the animal, whoever is to blame."
+  },
+  {
+   "id": "p_shimon_ox",
+   "authority": "r_shimon",
+   "case": "stadium_ox",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 40b:19",
+    "Bava Kamma 40b:20"
+   ],
+   "quote_he": "נוגח – לא עשה בו אונס כרצון",
+   "note": "The proof tried for Rav: in one that gored, compulsion is not treated as will, and surely this is about an offering."
+  },
+  {
+   "id": "p_shimon_ox_death",
+   "authority": "r_shimon",
+   "case": "stadium_ox",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 40b:21",
+    "Bava Kamma 40b:22"
+   ],
+   "quote_he": "לא, לקטלא",
+   "note": "The answer: he speaks of the death of the animal, which the Mishna exempts (39a:6), so nothing follows for the altar."
+  },
+  {
+   "id": "p_rambam_ox",
+   "authority": "rambam",
+   "case": "stadium_ox",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Things Forbidden on the Altar 4:3"
+   ],
+   "quote_he": "הרי זו כשרה למזבח מפני שהיא כאנוסה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ox_opposes",
+   "type": "opposes",
+   "from": "p_rav_ox",
+   "to": "p_shmuel_ox",
+   "refs": [
+    "Bava Kamma 40b:15"
+   ],
+   "quote_he": "רב אמר: כשר, ושמואל אמר: פסול",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_def_ox",
+   "type": "defeats_inference",
+   "from": "p_shimon_ox_death",
+   "to": "p_shimon_ox",
+   "refs": [
+    "Bava Kamma 40b:21"
+   ],
+   "quote_he": "לא, לקטלא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_ox",
+   "type": "rules_like",
+   "from": "p_rambam_ox",
+   "to": "p_rav_ox",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Things Forbidden on the Altar 4:3:1"
+   ],
+   "quote_he": "פלוגתא דרב ושמואל ופסק כרב דהלכה כוותיה באיסורי",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  }
+ ]
+}

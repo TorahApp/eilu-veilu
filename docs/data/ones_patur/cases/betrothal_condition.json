@@ -1,0 +1,207 @@
+{
+ "case": {
+  "id": "betrothal_condition",
+  "title": "Betrothal by a date",
+  "summary": "He betrothed her and wrote: 'if the day comes and I have not brought you in, I shall have no claim on you'. Compulsion kept him from it.",
+  "refs": [
+   "Jerusalem Talmud Gittin 7:6:3",
+   "Jerusalem Talmud Kiddushin 3:2:3"
+  ],
+  "features": {
+   "question": "condition",
+   "field": "marriage"
+  },
+  "features_note": "The Yerushalmi says only 'אירע לו אונס', without the kind."
+ },
+ "positions": [
+  {
+   "id": "p_ry_betrothal",
+   "authority": "r_yochanan",
+   "case": "betrothal_condition",
+   "stance": "ein",
+   "conditions": "Because she agreed to be betrothed only if he kept his condition, and did not agree otherwise even if he was compelled.",
+   "conditions_evidence": "commentator",
+   "according_to": "ran",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Kiddushin 25a:8",
+    "Jerusalem Talmud Gittin 7:6:3",
+    "Jerusalem Talmud Kiddushin 3:2:3"
+   ],
+   "quote_he": "אבל כל שלא נתקיים אע\"פ שנאנס אינה מתרצה בקדושיו",
+   "note": "R. Yochanan: the compulsion is as if he had not done it (אונסא כמאן דלא עבד). Before his death he told his daughters to act as Reish Lakish says, for fear that another court would follow him."
+  },
+  {
+   "id": "p_ry_betrothal_smag",
+   "authority": "r_yochanan",
+   "case": "betrothal_condition",
+   "stance": "yesh",
+   "according_to": "smag",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 21:1:1"
+   ],
+   "quote_he": "רבי יוחנן אמר אונסא במה דלא עבר",
+   "note": "The Smag, as the Beit Yosef quotes him, brings R. Yochanan in support of the Geonim who free the compelled man. The Beit Yosef's text reads 'as if he had not transgressed' (עבר, with resh). The Gra says that this must have been his reading (Beur HaGra on Shulchan Arukh, Choshen Mishpat 21:1); the Siftei Kohen rejects it (21:3:1)."
+  },
+  {
+   "id": "p_rl_betrothal",
+   "authority": "reish_lakish",
+   "case": "betrothal_condition",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Gittin 7:6:3",
+    "Jerusalem Talmud Kiddushin 3:2:3"
+   ],
+   "quote_he": "ריש לקיש אמר. אונסא כמאן דעבד",
+   "note": "The compulsion is as if he had done it, and the betrothal stands. The Ran: he likens it to one who divorces on condition."
+  },
+  {
+   "id": "p_ran_betrothal",
+   "authority": "ran",
+   "case": "betrothal_condition",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "marriage"
+     ]
+    },
+    "text": "Said of a betrothal: it needs her consent, and she agreed only if he kept his condition. A get depends on the husband alone."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Kiddushin 25a:8"
+   ],
+   "quote_he": "ומשמע דקי\"ל כר' יוחנן",
+   "note": "A get depends on the husband alone, and he means to divorce only if he breaks the condition willingly. A betrothal needs her consent."
+  },
+  {
+   "id": "p_itur_betrothal",
+   "authority": "itur",
+   "case": "betrothal_condition",
+   "stance": "safek",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Gittin 15b:4",
+    "Maggid Mishneh on Mishneh Torah, Divorce 9:8:2"
+   ],
+   "quote_he": "דאיתשיל קמיה אם יש אונס בקידושין אי לא ולא איפשיטא",
+   "note": "The question was asked and not resolved. In the Maggid Mishneh's quotation it was asked before the head of the assembly (ריש כלה)."
+  },
+  {
+   "id": "p_shach_betrothal",
+   "authority": "siftei_kohen",
+   "case": "betrothal_condition",
+   "stance": "ein",
+   "conditions": "When the other side bound himself (or herself) on condition that this one would do something. Where a man bound himself and was compelled, he is exempt.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 21:3:1"
+   ],
+   "quote_he": "אבל אונס רחמנא חייביה לא אמרינן",
+   "note": "The Torah exempts one who is compelled; it does not bind another person on account of his compulsion."
+  },
+  {
+   "id": "p_rl_betrothal_smag",
+   "authority": "reish_lakish",
+   "case": "betrothal_condition",
+   "stance": "ein",
+   "according_to": "smag",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 21:1:1"
+   ],
+   "quote_he": "ר\"ל אמר אונסא במה דעבר",
+   "note": "In the text of the Smag that the Beit Yosef quotes: as if he had transgressed."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ry_rl",
+   "type": "opposes",
+   "from": "p_rl_betrothal",
+   "to": "p_ry_betrothal",
+   "refs": [
+    "Jerusalem Talmud Gittin 7:6:3"
+   ],
+   "quote_he": "רבי יוחנן אמר. אונסא כמאן דלא עבד. ריש לקיש אמר. אונסא כמאן דעבד",
+   "evidence": "stam_attributes",
+   "note": "The Yerushalmi sets the two side by side."
+  },
+  {
+   "id": "l_ry_readings",
+   "type": "alternative_reading",
+   "from": "p_ry_betrothal",
+   "to": "p_ry_betrothal_smag",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 21:3:1"
+   ],
+   "quote_he": "ויש שהיו רוצים להגיה בירושלמי אונסא כמאן דלא עב\"ר",
+   "evidence": "commentator",
+   "note": "One letter divides the readings. The Siftei Kohen keeps the dalet, from the Ran, the Rashba and the end of the passage."
+  },
+  {
+   "id": "l_ran_ry",
+   "type": "follows_from",
+   "from": "p_ran_betrothal",
+   "to": "p_ry_betrothal",
+   "basis": "agreement",
+   "refs": [
+    "Ran on Kiddushin 25a:8"
+   ],
+   "quote_he": "ומשמע דקי\"ל כר' יוחנן",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rl_rashbag",
+   "type": "follows_from",
+   "from": "p_rl_betrothal",
+   "to": "p_rashbag_father",
+   "basis": "agreement",
+   "refs": [
+    "Rashba on Gittin 76a:1"
+   ],
+   "quote_he": "דהא ריש לקיש ורב נחמן יש טענת אונס סבירא להו כרבן שמעון בן גמליאל",
+   "evidence": "commentator",
+   "note": "By the Rashba's corrected text of the Yerushalmi."
+  },
+  {
+   "id": "l_rl_ry_smag",
+   "type": "opposes",
+   "from": "p_rl_betrothal_smag",
+   "to": "p_ry_betrothal_smag",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 21:1:1"
+   ],
+   "quote_he": "ר\"ל אמר אונסא במה דעבר והלכה כר' יוחנן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rl_readings",
+   "type": "alternative_reading",
+   "from": "p_rl_betrothal",
+   "to": "p_rl_betrothal_smag",
+   "refs": [
+    "Jerusalem Talmud Gittin 7:6:3",
+    "Beit Yosef, Choshen Mishpat 21:1:1"
+   ],
+   "quote_he": "ר\"ל אמר אונסא במה דעבר",
+   "evidence": "llm_inferred"
+  }
+ ]
+}

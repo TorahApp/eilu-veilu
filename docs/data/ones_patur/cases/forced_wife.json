@@ -1,0 +1,187 @@
+{
+ "case": {
+  "id": "forced_wife",
+  "title": "Began under compulsion",
+  "summary": "An Israelite's wife was forced; it began under compulsion and perhaps, or by her own words, ended willingly. Is she permitted to her husband?",
+  "refs": [
+   "Ketubot 51b:8",
+   "Ketubot 51b:12",
+   "Ketubot 51b:13"
+  ],
+  "features": {
+   "question": "effect",
+   "field": "prohibition",
+   "husband": "israelite"
+  },
+  "features_note": "'אשת ישראל שנאנסה' (Ketubot 51b:8)."
+ },
+ "positions": [
+  {
+   "id": "p_father_wife",
+   "authority": "shmuels_father",
+   "case": "forced_wife",
+   "stance": "ein",
+   "conditions": "Unless witnesses say that she cried out from beginning to end: that is the compulsion the Torah permits (51b:11).",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 51b:8",
+    "Ketubot 51b:11"
+   ],
+   "quote_he": "אשת ישראל שנאנסה — אסורה לבעלה. חיישינן שמא תחלתה באונס וסופה ברצון"
+  },
+  {
+   "id": "p_rava_wife",
+   "authority": "rava",
+   "case": "forced_wife",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 51b:12"
+   ],
+   "quote_he": "מותרת. מאי טעמא — יצר אלבשה",
+   "note": "Even if she says 'leave him, for had he not forced me I would have hired him'."
+  },
+  {
+   "id": "p_baraita_wife",
+   "authority": "baraita_ketubot_51b",
+   "case": "forced_wife",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 51b:13"
+   ],
+   "quote_he": "ואיזו — זו כל שתחלתה באונס וסופה ברצון",
+   "note": "Brought in support of Rava."
+  },
+  {
+   "id": "p_rif_wife",
+   "authority": "rif",
+   "case": "forced_wife",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Ketubot 18b:8"
+   ],
+   "quote_he": "ופליגא דרבא דאמר רבא תחלתה באונס",
+   "note": "He quotes Shmuel's father, then Rava against him with the baraita that supports Rava, and leaves it there."
+  },
+  {
+   "id": "p_rambam_wife",
+   "authority": "rambam",
+   "case": "forced_wife",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "husband": [
+      "israelite"
+     ]
+    },
+    "text": "'When does this apply? When her husband is an Israelite' (Marriage 24:21)."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Marriage 24:19",
+    "Mishneh Torah, Forbidden Intercourse 1:9",
+    "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 20:3"
+   ],
+   "quote_he": "הרי זו מתרת. שהיצר לבשה ומתחלה [היתה] באנס",
+   "note": "He also exempts her from punishment. The Kesef Mishneh: he learned it from this passage, which speaks of her husband (20:3:2)."
+  },
+  {
+   "id": "p_sa_wife",
+   "authority": "shulchan_arukh",
+   "case": "forced_wife",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "husband": [
+      "israelite"
+     ]
+    },
+    "text": "Of an Israelite's wife; a priest's wife is forbidden (6:10)."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 6:11"
+   ],
+   "quote_he": "אשת ישראל שנאנסה אע\"פ שמותרת לבעלה אסורה לכהונה",
+   "note": "He says it in passing, and does not speak here of one that ended willingly."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_father_rava",
+   "type": "opposes",
+   "from": "p_rava_wife",
+   "to": "p_father_wife",
+   "refs": [
+    "Ketubot 51b:12"
+   ],
+   "quote_he": "ופליגא דרבא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rava_baraita_wife",
+   "type": "follows_from",
+   "from": "p_rava_wife",
+   "to": "p_baraita_wife",
+   "basis": "agreement",
+   "refs": [
+    "Ketubot 51b:13"
+   ],
+   "quote_he": "תניא כוותיה דרבא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_wife",
+   "type": "rules_like",
+   "from": "p_rambam_wife",
+   "to": "p_rava_wife",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Marriage 24:19:2"
+   ],
+   "quote_he": "מימרא דרבא שם קרוב ללשון רבינו",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  },
+  {
+   "id": "l_father_kashya",
+   "type": "contradicts",
+   "from": "p_father_wife",
+   "to": "p_father_captive",
+   "raised_by": "rav",
+   "refs": [
+    "Ketubot 51b:9",
+    "Ketubot 51b:10"
+   ],
+   "quote_he": "איתיביה רב לאבוה דשמואל: ״אם תשתבאי, אפרקינך ואותבינך לי לאינתו״",
+   "evidence": "amora_attributes",
+   "note": "Rav objects from the marriage clause that brings a captive back to her husband. Shmuel's father was silent.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 51b:10"
+    ],
+    "quote_he": "בשבויה הקילו",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "With a captive they were lenient. The Gemara says it for him."
+   }
+  }
+ ]
+}

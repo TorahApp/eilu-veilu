@@ -1,0 +1,163 @@
+{
+ "case": {
+  "id": "get_appease",
+  "title": "Could not appease her",
+  "summary": "'If I do not appease her within thirty days, let it be a get.' He went and tried to appease her, and she was not appeased.",
+  "refs": [
+   "Gittin 30a:3",
+   "Gittin 30a:4",
+   "Gittin 30a:5"
+  ],
+  "features": {
+   "question": "condition",
+   "field": "get"
+  },
+  "features_note": "No source read gives how common this is. Where there is no claim in a get, the Gemara's reason is the enactment for modest and loose women (Ketubot 2b:14)."
+ },
+ "positions": [
+  {
+   "id": "p_yosef_appease_get",
+   "authority": "rav_yosef",
+   "case": "get_appease",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "The Gemara ties it to the claim of compulsion in a get (בגיטין)."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 30a:3",
+    "Gittin 30a:5"
+   ],
+   "quote_he": "מי יהב לה תרקבא דדינרי ולא איפייסא",
+   "note": "First version: did he give her a basketful of dinars? He did not, so it is a get. The Gemara: this is as the one who says there is no compulsion in a get. Rashi: he cannot plead that he has no money (30a:3:3)."
+  },
+  {
+   "id": "p_yosef_appease_not",
+   "authority": "rav_yosef",
+   "case": "get_appease",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "The Gemara ties it to the claim of compulsion in a get (בגיטין)."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 30a:4",
+    "Gittin 30a:5"
+   ],
+   "quote_he": "מידי תרקבא דדינרי בעי למיתב לה?! הא פייסה, ולא איפייסא",
+   "note": "Second version: must he give her a basketful of dinars? He did what he could, so it is not a get. Rashi: he has no such sum and is compelled (30a:4:1)."
+  },
+  {
+   "id": "p_rif_appease",
+   "authority": "rif",
+   "case": "get_appease",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "Said of a get: 'אין אונס בגיטין'."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Gittin 15a:5"
+   ],
+   "quote_he": "אלמא אין אונס בגיטין וכן הלכה"
+  },
+  {
+   "id": "p_ran_appease",
+   "authority": "ran",
+   "case": "get_appease",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "Said of a condition in a get."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Gittin 15a:24"
+   ],
+   "quote_he": "דאין אדם יכול לטעון אונס בתנאי של גט",
+   "note": "In a money matter ('my field is yours if I do not appease so-and-so') he is exempt when he did all he could."
+  },
+  {
+   "id": "p_tur_appease",
+   "authority": "tur",
+   "case": "get_appease",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ],
+     "how_common": [
+      "common",
+      "middling"
+     ]
+    },
+    "text": "In a get, and only where the compulsion is somewhat common, like illness or a river; not where it is not common at all."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Even HaEzer 144:1"
+   ],
+   "quote_he": "והוא אנוס שאין לו אפי' הכי אין אונס בגיטין"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yosef_versions",
+   "type": "alternative_reading",
+   "from": "p_yosef_appease_get",
+   "to": "p_yosef_appease_not",
+   "refs": [
+    "Gittin 30a:4"
+   ],
+   "quote_he": "איכא דאמרי, אמר רב יוסף",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_appease_ill",
+   "type": "same_dispute_as",
+   "from": "get_appease",
+   "to": "get_fell_ill",
+   "refs": [
+    "Gittin 30a:5"
+   ],
+   "quote_he": "הא – כמאן דאמר יש אונס בגיטין, הא – כמאן דאמר אין אונס בגיטין",
+   "evidence": "stam_attributes",
+   "note": "Rashi: this is the dispute of the two versions of Rava at the start of Ketubot (30a:5:1)."
+  }
+ ]
+}

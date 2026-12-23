@@ -1,0 +1,115 @@
+{
+ "case": {
+  "id": "get_captive",
+  "title": "Captured before the date",
+  "summary": "He gave a get that takes effect if he does not come by a set date, and he was taken captive.",
+  "refs": [
+   "Shulchan Arukh, Even HaEzer 144:1"
+  ],
+  "features": {
+   "question": "condition",
+   "field": "get"
+  },
+  "features_note": "How common captivity is, is itself what they dispute: the Rema says 'דשכיח', the Taz 'דלא שכיח', and the Chelkat Mechokek 'somewhat common' (שכיח קצת)."
+ },
+ "positions": [
+  {
+   "id": "p_rema_captive",
+   "authority": "rema",
+   "case": "get_captive",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "In a get, since captivity is common and he should have stipulated for it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 144:1"
+   ],
+   "quote_he": "ושביה הוי אונס דשכיח ואינו מבטל הגט מדלא התנה",
+   "note": "A gloss credited to the Mordechai; the Taz calls it 'this gloss' (144:5). The Beit Shmuel explains 'common' as neither common nor rare, so that in money captivity is a claim (144:3)."
+  },
+  {
+   "id": "p_taz_captive",
+   "authority": "turei_zahav",
+   "case": "get_captive",
+   "stance": "yesh",
+   "conditions": "Because captivity is not common.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Even HaEzer 144:5"
+   ],
+   "quote_he": "דאונס דלא שכיח הוא ומבטל הגט",
+   "note": "He rejects the gloss. It clashes with the Rema in Choshen Mishpat 176:48, and with the Mordechai it comes from, who calls captivity something a man does not think to stipulate for, from Bava Metzia, 'one who borrows'."
+  },
+  {
+   "id": "p_chelkat_captive",
+   "authority": "chelkat_mechokek",
+   "case": "get_captive",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "In a get, because of the enactment for modest and loose women. In money it is a claim."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chelkat Mechokek 144:1"
+   ],
+   "quote_he": "אף שאינו שכיח מ\"מ שכיח קצת ואיכא למיחש ביה משום צניעות ופריצות",
+   "note": "From a responsum printed there. Captivity is not common, but it is not as rare as being eaten by a lion."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_taz_rema",
+   "type": "opposes",
+   "from": "p_taz_captive",
+   "to": "p_rema_captive",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Even HaEzer 144:5"
+   ],
+   "quote_he": "הג\"ה זו אין מקום לישבה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_captive_clash",
+   "type": "contradicts",
+   "from": "p_rema_captive",
+   "to": "p_rema_seized",
+   "raised_by": "turei_zahav",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Even HaEzer 144:5"
+   ],
+   "quote_he": "חדא מצד רמ\"א עצמו שכתב בח\"ה סי' קע\"ו",
+   "evidence": "commentator",
+   "note": "In a get he calls captivity common, and in money he calls being seized on the road not common.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Chelkat Mechokek 144:1"
+    ],
+    "quote_he": "אבל בגיטין אין אונס אף דלא שכיח כל זמן שאינו דומה לאכלו ארי",
+    "evidence": "commentator",
+    "according_to": "chelkat_mechokek",
+    "note": "Captivity is not common, and so is a claim in money; but it is somewhat common, and in a get the enactment reaches everything short of a lion. The Taz himself gives no answer and rejects the gloss."
+   }
+  }
+ ]
+}

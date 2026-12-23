@@ -1,0 +1,537 @@
+{
+ "case": {
+  "id": "get_fell_ill",
+  "title": "Fell ill before the date",
+  "summary": "He gave a get that takes effect if he does not come within a set time. He fell ill, or something else that is neither common nor rare held him up, and he did not come.",
+  "refs": [
+   "Ketubot 2b:5",
+   "Ketubot 2b:6",
+   "Ketubot 2b:14",
+   "Ketubot 3a:5"
+  ],
+  "features": {
+   "question": "condition",
+   "field": "get",
+   "how_common": "middling"
+  },
+  "features_note": "Illness is the middling kind, neither common nor rare: 'ובאונסא דשכיח ולא שכיח כמו חלה בהא פליגי הני תרי לישני' (Rosh on Ketubot 1:2:1). Where there is no claim in a get, the Gemara's reason is the enactment for modest and loose women (Ketubot 2b:14)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_ill",
+   "authority": "rava",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "In a get (ולענין גיטין), because of the enactment for modest and loose women; by Torah law compulsion would void it."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 2b:5",
+    "Ketubot 2b:14",
+    "Ketubot 3a:1",
+    "Ketubot 3a:3"
+   ],
+   "quote_he": "אמר רבא: ולענין גיטין אינו כן. אלמא קסבר רבא אין אונס בגיטין",
+   "note": "First version. After three proofs are turned aside, the Gemara says that it is his own reasoning: for the sake of modest women, who would wait for ever, and of loose ones, who would remarry too soon. By Torah law it would not be a get, and the Rabbis cancelled the betrothal. Rashi: we find the claim of compulsion in the Torah, 'ולנערה לא תעשה דבר' (3a:2:1)."
+  },
+  {
+   "id": "p_rava_ill_second",
+   "authority": "rava",
+   "case": "get_fell_ill",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "Said of a get (ולענין גיטין, לענין גיטין)."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 3a:5"
+   ],
+   "quote_he": "אמר רבא, וכן לענין גיטין. אלמא קסבר רבא יש אונס בגיטין",
+   "note": "Second version (איכא דאמרי). The three proofs of the first version become objections here, and each is answered."
+  },
+  {
+   "id": "p_mishna_ill_not_get",
+   "authority": "mishna_gittin_76b",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 2b:6",
+    "Ketubot 3a:6"
+   ],
+   "quote_he": "מת הוא דאינו גט, הא חלה — הרי זה גט",
+   "note": "First proof: only if he died is it not a get; if he fell ill it is one."
+  },
+  {
+   "id": "p_mishna_ill_teaches",
+   "authority": "mishna_gittin_76b",
+   "case": "get_fell_ill",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 2b:7",
+    "Ketubot 3a:7"
+   ],
+   "quote_he": "חלה נמי אינו גט, והיא גופא קא משמע לן, דאין גט לאחר מיתה",
+   "note": "The answer: perhaps if he fell ill it is also not a get, and the Mishna spoke of death to teach that there is no get after death, against 'our Rabbis' who allowed it (2b:8-9)."
+  },
+  {
+   "id": "p_mishna_ill_from_now",
+   "authority": "mishna_gittin_76b",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 2b:10",
+    "Ketubot 3a:9"
+   ],
+   "quote_he": "מת, והוא הדין לחלה",
+   "note": "Second proof, from the clause 'from now': if he died it is a get, and so too if he fell ill."
+  },
+  {
+   "id": "p_shmuel_ill",
+   "authority": "shmuel",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 2b:12",
+    "Ketubot 3a:10"
+   ],
+   "quote_he": "אמר שמואל: לאו שמיה מתיא",
+   "note": "Third proof: from Shmuel's ruling on one held up by the ferry, to every compulsion."
+  },
+  {
+   "id": "p_chananel_ill",
+   "authority": "r_chananel",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "Said of a get: 'אין אונס בגיטין'."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 3a:5:1"
+   ],
+   "quote_he": "פסק ר\"ח כלישנא קמא דאין אונס בגיטין",
+   "note": "His proof is the Gemara's plain ruling in Gittin 34a. The Rosh reports the same (Rosh on Ketubot 1:2:1)."
+  },
+  {
+   "id": "p_tosafot_ill",
+   "authority": "tosafot",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ],
+     "how_common": [
+      "common",
+      "middling"
+     ]
+    },
+    "text": "In a get, by the enactment. Common compulsion never voids it, and in the middling kind the law follows the first version. One that is not common at all does void it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Ketubot 3a:5:1"
+   ],
+   "quote_he": "והלכתא כלישנא קמא דרבא כדפירשנו"
+  },
+  {
+   "id": "p_rosh_ill",
+   "authority": "rosh",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ],
+     "how_common": [
+      "common",
+      "middling"
+     ]
+    },
+    "text": "In a get, by the enactment, in what is common, or neither common nor rare; not in what is not common at all."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Ketubot 1:2:1"
+   ],
+   "quote_he": "ובאונסא דשכיח ולא שכיח כמו חלה בהא פליגי הני תרי לישני והלכתא כלישנא קמא"
+  },
+  {
+   "id": "p_rashba_ill",
+   "authority": "rashba",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ],
+     "how_common": [
+      "common",
+      "middling"
+     ]
+    },
+    "text": "In a get, when he was held up and said nothing (2b:7). Only what is not common at all is excepted (3a:2)."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Ketubot 3a:2",
+    "Rashba on Ketubot 2b:7"
+   ],
+   "quote_he": "וקיימא לן כלישנא קמא דרבא דאין טענת אונס",
+   "note": "If he says 'I am held up by my compulsion', the get is void according to Rava: not because of the compulsion, but because he has shown that he does not want the get (Rashba on Ketubot 2b:7)."
+  },
+  {
+   "id": "p_ritva_ill",
+   "authority": "ritva",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ],
+     "how_common": [
+      "common",
+      "middling"
+     ]
+    },
+    "text": "In a get, by the enactment; for a very rare compulsion the Rabbis made none: 'דבמלתא דלא שכיח לא עבדי רבנן תקנתא'."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Ketubot 3a:4"
+   ],
+   "quote_he": "דהלכתא כלישנא קמא דרבא דלענין גיטין אין אונס",
+   "note": "He says that most of our Rabbis agreed on this. For a very rare compulsion the Rabbis made no enactment."
+  },
+  {
+   "id": "p_ran_ill",
+   "authority": "ran",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ],
+     "how_common": [
+      "common",
+      "middling"
+     ]
+    },
+    "text": "Common compulsion is no claim even in money. One that is not common at all is a claim even in a get."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Gittin 15b:4",
+    "Ran on Gittin 35a:5"
+   ],
+   "quote_he": "בממון טוענין בו טענת אונס אבל בגיטין לא",
+   "note": "In the middling kind he may claim compulsion in money matters but not in a get."
+  },
+  {
+   "id": "p_miktzoot_ill",
+   "authority": "sefer_hamiktzoot",
+   "case": "get_fell_ill",
+   "stance": "yesh",
+   "conditions": "Because illness is a compulsion by Heaven (בידי שמים). By men (בידי אדם) there is no claim.",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Even HaEzer 144:2:1"
+   ],
+   "quote_he": "בידי אדם אין אונס אבל בידי שמים יש אונס",
+   "note": "The Beit Yosef takes illness as Heaven's, so that he must follow the second version of Rava. He quotes 'and so it seems to the Geonim' and that the Mordechai wrote the same, and says that the Mordechai's words need study. The Beit Yosef has it through the Hagahot Maimoniyot."
+  },
+  {
+   "id": "p_gaon_ill",
+   "authority": "gaon_mordechai_get",
+   "case": "get_fell_ill",
+   "stance": "yesh",
+   "conditions": "To be strict (לחומרא).",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Even HaEzer 144:2:1"
+   ],
+   "quote_he": "בתשובת הגאון ראיתי לחומרא דיש אונס כלישנא בתרא",
+   "note": "The Beit Yosef quotes the Mordechai: he saw in a Gaon's responsum that, to be strict, there is compulsion in a get, as in the second version."
+  },
+  {
+   "id": "p_tur_ill",
+   "authority": "tur",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ],
+     "how_common": [
+      "common",
+      "middling"
+     ]
+    },
+    "text": "In a get, in illness or an uncrossed river, which are somewhat common (דשכיח קצת), and when he did not stipulate otherwise."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Even HaEzer 144:1"
+   ],
+   "quote_he": "אע\"פ שנאנס ולא יכול לבא כגון שחלה או שעכבו נהר אין שומעין לטענת אונס שלו"
+  },
+  {
+   "id": "p_rambam_ill",
+   "authority": "rambam",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "Said of a get: 'אין אונס בגיטין'."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Divorce 9:8"
+   ],
+   "quote_he": "הרי זה גט. אפלו עומד וצווח הרי אני אנוס שאין אנס בגטין",
+   "note": "He gives no limit for a very rare compulsion; the Maggid Mishneh says that this is not made clear in his words (9:8:2)."
+  },
+  {
+   "id": "p_sa_ill",
+   "authority": "shulchan_arukh",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ],
+     "how_common": [
+      "common",
+      "middling"
+     ]
+    },
+    "text": "In a get, and only where the compulsion is not one that is 'not common at all', which the same se'if excepts. Otherwise he should have said 'unless I am compelled'."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 144:1"
+   ],
+   "quote_he": "הרי זה גט אפי' עומד וצווח הריני אנוס שאין אונס בגיטין",
+   "note": "He names illness and a river together."
+  },
+  {
+   "id": "p_hagahot_ill",
+   "authority": "hagahot_maimoniyot",
+   "case": "get_fell_ill",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "In a get, even where the compulsion is by Heaven."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Even HaEzer 144:2:1"
+   ],
+   "quote_he": "דאפילו בידי שמים אין אונס בגיטין",
+   "note": "As the Beit Yosef quotes them."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_versions",
+   "type": "alternative_reading",
+   "from": "p_rava_ill",
+   "to": "p_rava_ill_second",
+   "refs": [
+    "Ketubot 3a:5"
+   ],
+   "quote_he": "איכא דאמרי: אמר רבא, וכן לענין גיטין",
+   "evidence": "stam_attributes",
+   "note": "Two versions of one saying of Rava."
+  },
+  {
+   "id": "l_def_mishna_ill",
+   "type": "defeats_inference",
+   "from": "p_mishna_ill_teaches",
+   "to": "p_mishna_ill_not_get",
+   "refs": [
+    "Ketubot 2b:7",
+    "Ketubot 3a:7"
+   ],
+   "quote_he": "והיא גופא קא משמע לן, דאין גט לאחר מיתה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_ill",
+   "type": "rules_like",
+   "from": "p_rambam_ill",
+   "to": "p_rava_ill",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Divorce 9:8:2"
+   ],
+   "quote_he": "בההוא לישנא דאמר רבא אין [טענת] אונס בגיטין",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  },
+  {
+   "id": "l_ri_rare",
+   "type": "contradicts",
+   "from": "p_rava_ill",
+   "to": "p_rava_lion",
+   "raised_by": "ri",
+   "refs": [
+    "Tosafot on Ketubot 3a:5:1"
+   ],
+   "quote_he": "וקשה לר\"י דמסיק בפרק מי שאחזו",
+   "evidence": "commentator",
+   "note": "The Ri: here Rava, in the version that is the main one, says that compulsion does not help in a get, even one that is not common; in Gittin 73a he himself brings the ruling on the lion as proof that it does.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Ketubot 3a:5:1"
+    ],
+    "quote_he": "ואור\"י דג' ענייני אונס הן",
+    "evidence": "commentator",
+    "according_to": "ri",
+    "note": "Three kinds: what is not common at all voids the get in both versions, since it gives no cause for the enactment; what is common never does; the versions differ only on what lies between."
+   }
+  },
+  {
+   "id": "l_second_ferry",
+   "type": "contradicts",
+   "from": "p_rava_ill_second",
+   "to": "p_rava_ferry",
+   "refs": [
+    "Ketubot 3a:10"
+   ],
+   "quote_he": "ואמר שמואל: לא שמיה מתיא",
+   "evidence": "stam_attributes",
+   "note": "The objection to the second version: one held up by the ferry is not counted as having come.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 3a:11"
+    ],
+    "quote_he": "אונסא דשכיח — שאני",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "A common compulsion is different: he should have stipulated for it, and it is he who caused his own loss."
+   }
+  },
+  {
+   "id": "l_second_died",
+   "type": "contradicts",
+   "from": "p_rava_ill_second",
+   "to": "p_rava_died",
+   "refs": [
+    "Ketubot 3a:9"
+   ],
+   "quote_he": "מאי לאו, הוא הדין לחלה",
+   "evidence": "stam_attributes",
+   "note": "The objection to the second version: 'from now, if I do not come', and he died: it is a get.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 3a:9"
+    ],
+    "quote_he": "לא, מת דוקא, דלא ניחא ליה דתפול קמי יבם",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Only death: he does not want her to fall to a yavam."
+   }
+  },
+  {
+   "id": "l_sa_ill",
+   "type": "rules_like",
+   "from": "p_sa_ill",
+   "to": "p_rava_ill",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Even HaEzer 144:2"
+   ],
+   "quote_he": "כלישנא קמא דרבא דאין אונס בגיטין",
+   "evidence": "commentator",
+   "according_to": "be_er_hagolah"
+  }
+ ]
+}

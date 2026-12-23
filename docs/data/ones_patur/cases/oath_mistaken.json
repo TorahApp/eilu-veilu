@@ -1,0 +1,120 @@
+{
+ "case": {
+  "id": "oath_mistaken",
+  "title": "Sure of what he swore",
+  "summary": "Two students each swore to what Rav had said, and Rav agreed with one of them. 'Did I swear falsely?' asked the other.",
+  "refs": [
+   "Shevuot 26a:14",
+   "Shevuot 26a:17",
+   "Shevuot 26a:18"
+  ],
+  "features": {
+   "question": "punish",
+   "field": "vow"
+  },
+  "features_note": "Tosafot: Rav exempts him from an offering and from punishment (26a:18:1)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_oath",
+   "authority": "baraita_shevuot_26a",
+   "case": "oath_mistaken",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shevuot 26a:14"
+   ],
+   "quote_he": "״האדם בשבועה״ – פרט לאנוס",
+   "note": "From the verse, one who is compelled is outside the offering for an oath."
+  },
+  {
+   "id": "p_rav_oath",
+   "authority": "rav",
+   "case": "oath_mistaken",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shevuot 26a:18"
+   ],
+   "quote_he": "לבך אנסך",
+   "note": "'Your heart compelled you.' Rashi: you thought that you were swearing to the truth (26a:18:1)."
+  },
+  {
+   "id": "p_tosafot_oath",
+   "authority": "tosafot",
+   "case": "oath_mistaken",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Shevuot 26a:18:1"
+   ],
+   "quote_he": "אלא אפילו עונש נמי ליכא",
+   "note": "Not only from the offering."
+  },
+  {
+   "id": "p_rambam_oath",
+   "authority": "rambam",
+   "case": "oath_mistaken",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Oaths 1:10"
+   ],
+   "quote_he": "ואחר כך ידע הרי זה אנוס ופטור מכלום",
+   "note": "Of one who denied a deposit because he had forgotten it: he calls this compulsion."
+  },
+  {
+   "id": "p_rambam_oath_testimony",
+   "authority": "rambam",
+   "case": "oath_mistaken",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Oaths 1:13"
+   ],
+   "quote_he": "הרי אלו אנוסין ופטורין אף מן הקרבן",
+   "note": "Of witnesses who swore that they knew no testimony because they had forgotten it, or did not know that the oath was forbidden."
+  },
+  {
+   "id": "p_rambam_oath_bread",
+   "authority": "rambam",
+   "case": "oath_mistaken",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Oaths 3:9",
+    "Mishneh Torah, Oaths 3:10"
+   ],
+   "quote_he": "הרי זה אנוס ופטור",
+   "note": "Of one who swore not to eat wheat bread and ate it, thinking that it was barley: he remembered the oath, and was mistaken only about the thing. If he also forgot what he had sworn he is 'like one compelled' (3:10)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_baraita",
+   "type": "follows_from",
+   "from": "p_rav_oath",
+   "to": "p_baraita_oath",
+   "basis": "agreement",
+   "refs": [
+    "Shevuot 26a:16",
+    "Shevuot 26a:17"
+   ],
+   "quote_he": "כדרב כהנא ורב אסי",
+   "evidence": "stam_attributes",
+   "note": "The Gemara explains the baraita by this incident."
+  }
+ ]
+}

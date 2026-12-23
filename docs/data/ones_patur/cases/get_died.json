@@ -1,0 +1,138 @@
+{
+ "case": {
+  "id": "get_died",
+  "title": "Died before the date",
+  "summary": "'This is your get if I do not come within twelve months', and he died within the twelve months: with 'from now' or without it.",
+  "refs": [
+   "Gittin 76b:12",
+   "Gittin 76b:13",
+   "Ketubot 2b:11",
+   "Nedarim 27a:9"
+  ],
+  "features": {
+   "question": "condition",
+   "field": "get",
+   "how_common": "middling"
+  },
+  "features_note": "Death in the ordinary way is neither common nor rare: 'כגון שכיח ולא שכיח כגון חולי או מיתה כדרך הארץ' (Maggid Mishneh on Mishneh Torah, Divorce 9:8:2)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_died_plain",
+   "authority": "mishna_gittin_76b",
+   "case": "get_died",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 76b:12",
+    "Ketubot 2b:7",
+    "Ketubot 3a:7"
+   ],
+   "quote_he": "דאין גט לאחר מיתה",
+   "note": "Without 'from now' it is not a get, because there is no get after death, not because he was compelled."
+  },
+  {
+   "id": "p_mishna_died_yavam",
+   "authority": "mishna_gittin_76b",
+   "case": "get_died",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 2b:11",
+    "Ketubot 3a:9"
+   ],
+   "quote_he": "דלמא מת דוקא, דלא ניחא ליה דתפול קמי יבם",
+   "note": "With 'from now' (76b:13) the get stands because he wants it: he does not want her to fall to a yavam. Nothing follows for one who fell ill. The Mishna itself does not mention compulsion."
+  },
+  {
+   "id": "p_rava_died",
+   "authority": "rava",
+   "case": "get_died",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 27a:9",
+    "Ketubot 3a:9"
+   ],
+   "quote_he": "ומת בתוך שנים עשר חדש — הרי זה גט. אמאי? והא מינס איתניס",
+   "note": "The challenge to Rava: the Mishna's 'from now' get stands though death kept him from coming."
+  },
+  {
+   "id": "p_rava_died_wanted",
+   "authority": "rava",
+   "case": "get_died",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 27b:1",
+    "Ketubot 3a:9"
+   ],
+   "quote_he": "דאי הוה ידע דמית, מן לאלתר הוה גמר ויהיב גיטא",
+   "note": "The answer on his behalf: had he known that he would die, he would have given the get at once. In Ketubot the answer is that he does not want her to fall to a yavam. By both, it stands because he wanted it."
+  },
+  {
+   "id": "p_rambam_died",
+   "authority": "rambam",
+   "case": "get_died",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Divorce 9:11"
+   ],
+   "quote_he": "מת בתוך י״‎ב חדש אף על פי שאי אפשר שיבוא והרי היא מגרשת",
+   "note": "Our placing. With 'from now' she is divorced; he does not mention compulsion."
+  },
+  {
+   "id": "p_sa_died",
+   "authority": "shulchan_arukh",
+   "case": "get_died",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 144:3"
+   ],
+   "quote_he": "ומת בתוך י\"ב חדש הרי זו מגורשת",
+   "note": "Our placing. With 'from now' she is divorced; he does not mention compulsion."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_def_mishna_now",
+   "type": "defeats_inference",
+   "from": "p_mishna_died_yavam",
+   "to": "p_mishna_ill_from_now",
+   "refs": [
+    "Ketubot 2b:11",
+    "Ketubot 3a:9"
+   ],
+   "quote_he": "דלמא מת דוקא, דלא ניחא ליה דתפול קמי יבם",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_def_rava_died",
+   "type": "defeats_inference",
+   "from": "p_rava_died_wanted",
+   "to": "p_rava_died",
+   "refs": [
+    "Nedarim 27a:9"
+   ],
+   "quote_he": "דלמא שאני התם",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "id": "ones_patur",
+ "he": "אונס רחמנא פטריה",
+ "en": "One who was compelled is exempt (ones Rachmana patrei): the Torah exempts one who acted, or failed to act, under compulsion, from 'and to the girl you shall do nothing' (Deuteronomy 22:26). How far does this go? Each case says which question it answers: is he punished; is a condition he set held against him; does his vow or oath bind; must he pay; and does the deed still take its effect. Yes: in that case the compulsion counts, and he is not held to what he did or failed to do. No: it does not help him, and the act or the failure stands as if he had been willing. Where a row gives no reason, 'no' means only that compulsion does not help him here. Where compulsion does not count for a stated reason (he should have stipulated for it, the act needs his will, or the Rabbis enacted so for a get), the row gives the reason; where a text decides from something else and does not weigh compulsion, the row is marked as not this principle. A yes to one question is not a yes to another: a man may be exempt from punishment while his deed still forbids, and in a get the Rabbis may have set the claim aside. Left out: a sale or a get made under duress (תליוהו וזבין, גט מעושה); a person's liability for damage he does by accident (אדם מועד לעולם), except where the Gemara brings this principle; the liability of bailees; and an ordinary mistake (שוגג) that is not compulsion, except where a source calls it so.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "punish",
+   "condition",
+   "vow",
+   "pay",
+   "effect"
+  ],
+  "field": [
+   "get",
+   "marriage",
+   "money",
+   "vow",
+   "prohibition"
+  ],
+  "how_common": [
+   "common",
+   "middling",
+   "rare"
+  ],
+  "husband": [
+   "israelite",
+   "priest"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "punish": "is he punished, or must he bring an offering?",
+    "condition": "is a condition or undertaking of his held against him?",
+    "vow": "does his vow or oath bind him?",
+    "pay": "must he pay?",
+    "effect": "does the deed take its effect (forbid, acquire, disqualify)?"
+   }
+  },
+  "field": {
+   "label": "area of law",
+   "values": {
+    "get": "a get (גיטין)",
+    "marriage": "betrothal or yibum (קידושין, יבום)",
+    "money": "money (ממון)",
+    "vow": "vows and oaths (נדרים, שבועות)",
+    "prohibition": "prohibitions (איסורים)"
+   }
+  },
+  "how_common": {
+   "label": "how common the compulsion is",
+   "values": {
+    "common": "common (שכיח)",
+    "middling": "neither common nor rare (שכיח ולא שכיח)",
+    "rare": "not common at all (לא שכיח כלל)"
+   }
+  },
+  "husband": {
+   "label": "whose wife was forced",
+   "values": {
+    "israelite": "an Israelite's wife (אשת ישראל)",
+    "priest": "a priest's wife (אשת כהן)"
+   }
+  }
+ },
+ "search_terms": [
+  "(?:אין|יש) (?:טענת )?או?נס ב",
+  "או?נס רחמנא",
+  "שאי?ן קי?שוי אלא לדעת",
+  "ולנערה לא תעשה דבר",
+  "נדרי או?נסין",
+  "או?נס (?:דלא שכיח|שאינו מצוי)",
+  "עכבו (?:נהר|אונס)",
+  "(?:בין|אפי?לו|אפי') בא(?:ו)?נס",
+  "אנוסי?[ןם]? ו?פטור",
+  "נאנסה (?:לא הפסידה )?כתו?בתה",
+  "אנסוהו.{0,30}להראות"
+ ],
+ "cases": [
+  "get_fell_ill",
+  "get_ferry",
+  "get_captive",
+  "get_serve_father",
+  "get_died",
+  "get_appease",
+  "get_marry_by_date",
+  "get_if_die_of_illness",
+  "get_if_not_rise",
+  "get_rare_by_date",
+  "betrothal_condition",
+  "groom_maintenance",
+  "court_rights",
+  "vow_meal",
+  "vow_extorted",
+  "oath_prevented",
+  "oath_mistaken",
+  "forced_sin",
+  "forced_man",
+  "worshipped_animal",
+  "pitcher_melted",
+  "jugs_in_wind",
+  "pitcher_fall",
+  "stadium_ox",
+  "forced_wife",
+  "captive_wife",
+  "priests_wife",
+  "yibum_forced",
+  "land_river"
+ ],
+ "open_questions": [
+  {
+   "q": "Does a very rare compulsion void a get in the Shulchan Arukh, or leave a doubt? Even HaEzer 144:1 voids it, and 145:6 calls the woman doubtfully divorced when a lion ate a man who had said 'if I do not rise from this illness'. The Beit Shmuel asks this and leaves it as needing study.",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 144:1",
+    "Shulchan Arukh, Even HaEzer 145:6",
+    "Beit Shmuel 145:10",
+    "Be'er HaGolah on Shulchan Arukh, Even HaEzer 144:3"
+   ]
+  },
+  {
+   "q": "Does the Rambam except a very rare compulsion in a get? He writes without limit that there is no compulsion in a get (Divorce 9:8). The Maggid Mishneh says that the exception 'is not made clear in the Halachot or in our master's words'.",
+   "refs": [
+    "Mishneh Torah, Divorce 9:8",
+    "Maggid Mishneh on Mishneh Torah, Divorce 9:8:2"
+   ]
+  },
+  {
+   "q": "R. Yochanan in the Yerushalmi: 'as if he had not done' (עבד) or 'as if he had not transgressed' (עבר)? The Ran and the Siftei Kohen read the first, and the Beit Yosef's text of the Smag has the second. The two give opposite rulings. So does the next passage: as printed it puts R. Yochanan with Rabban Shimon b. Gamliel, by whom a hindrance that is not her doing leaves the get standing, and the Rashba corrects it to say that he does not hold so.",
+   "refs": [
+    "Jerusalem Talmud Gittin 7:6:3",
+    "Ran on Kiddushin 25a:8",
+    "Beit Yosef, Choshen Mishpat 21:1:1",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 21:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 21:3:1",
+    "Jerusalem Talmud Gittin 7:6:4",
+    "Rashba on Gittin 76a:1"
+   ]
+  },
+  {
+   "q": "Is one who puts off his oath to the last day, and then forgets or is prevented, called compelled? The Rema quotes two opinions, the Ran and the Agudah. Neither was read in his own words, so they have no rows.",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 232:12"
+   ]
+  },
+  {
+   "q": "What does the Ritva rule for one who swore to pay a lender from another town and then fell ill or was stopped by a river? He writes 'הקולר תלוי בצוארו' (the collar hangs on his neck), which sounds as if the oath still holds him, though the same passage exempts one who is prevented by illness or a river. We did not find the phrase explained, so no row is drawn from it.",
+   "refs": [
+    "Ritva on Nedarim 27a:2"
+   ]
+  },
+  {
+   "q": "Why does the Rambam punish a dangerously ill man who healed himself by idolatry, forbidden unions or bloodshed (Foundations 5:6), when he exempts one who did the same under threat of death (5:4)? He says that the two follow one rule about when to give up one's life. The Kesef Mishneh on this halacha does not ask it, and we found no answer in what was read.",
+   "refs": [
+    "Mishneh Torah, Foundations of the Torah 5:4",
+    "Mishneh Torah, Foundations of the Torah 5:6"
+   ]
+  },
+  {
+   "q": "Why does the Rambam explain 'vows of compulsion' only as vows made to extortioners (Vows 4:1), and leave out the Mishna's own case of a man kept from the meal by illness or a river? He does exempt one prevented from keeping an oath (Oaths 3:1).",
+   "refs": [
+    "Mishneh Torah, Vows 4:1",
+    "Mishneh Torah, Oaths 3:1",
+    "Nedarim 27a:5"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 23:2",
+   "reason": "A pause in slaughter disqualifies, whatever caused it: a rule of what valid slaughter is, not of what is held against the person."
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 3:2",
+   "reason": "A pause in slaughter, as in Yoreh De'ah 23:2."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 183:1",
+   "reason": "Bleeding makes her niddah whether it came by force or not: a state of the body."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 8:12",
+   "reason": "An examination not made in its time: a presumption about her state, not this principle."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 232:1",
+   "reason": "Only the heading of the siman; the ruling is cited from 232:12."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 6:12",
+   "reason": "Whether a wife, or one witness, is believed that she was unfaithful."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 18:8",
+   "reason": "Whether a wife, or one witness, is believed, as in Even HaEzer 6:12."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 7:12",
+   "reason": "A priest's union that makes a chalala, whatever the intent: the status of the woman, not mapped here."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 15:1",
+   "reason": "The child of a forbidden union is a mamzer whether or not there was compulsion: the status of the child."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 15:3",
+   "reason": "The status of a child, as in 15:1."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 131:7",
+   "reason": "What a debtor must make good to his guarantor when he took on every mishap: the liability of one who undertook it, in the class of bailees and guarantors."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 177:3",
+   "reason": "Which partner pays for a partner's healing."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 198:15",
+   "reason": "Liability for goods until they reach the buyer."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 205:12",
+   "reason": "A sale under duress, left out of this map."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 341:3",
+   "reason": "Bailees and borrowers, left out of this map."
+  },
+  {
+   "ref": "Mishneh Torah, Borrowing and Deposit 1:5",
+   "reason": "Bailees and borrowers, left out of this map."
+  },
+  {
+   "ref": "Mishneh Torah, Prayer and the Priestly Blessing 15:3",
+   "reason": "A priest who worshipped idols, even under compulsion, never lifts his hands again: a disqualification from service that no source read here ties to this principle."
+  },
+  {
+   "ref": "Mishneh Torah, Virgin Maiden 3:5",
+   "reason": "Here ones is the rapist's duty to marry, not compulsion as a claim."
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 12:2",
+   "reason": "Who may testify: the compulsion is only a detail of the testimony."
+  },
+  {
+   "ref": "Mishneh Torah, Things Forbidden on the Altar 4:5",
+   "reason": "An animal used for a forbidden union is unfit for the altar even under compulsion. It is the baraita's contrast to the goring ox (Bava Kamma 40b:19), where the Gemara takes it as about death."
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 24:22",
+   "reason": "A wife who was forced keeps her ketubah. What a wife forfeits for being unfaithful is a law of the ketubah with no case here, and the Maggid Mishneh cites Nedarim for it, not this principle (24:22:1)."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 115:6",
+   "reason": "A wife who was forced keeps her ketubah, as in Marriage 24:22."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 388:2",
+   "reason": "An informer who was forced to show another's property: the laws of informers, not mapped here."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 388:8",
+   "reason": "An informer who was forced to show another's property: the laws of informers, not mapped here."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 8:2",
+   "reason": "An informer who was forced to show another's property: the laws of informers, not mapped here."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 8:8",
+   "reason": "An informer who was forced to show another's property: the laws of informers, not mapped here."
+  },
+  {
+   "ref": "Mishneh Torah, Theft 4:4",
+   "reason": "What a finder claimed when he swore falsely: bailees, left out of this map."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 385:1",
+   "reason": "Damage that cannot be seen is a fine, and only one who did it on purpose was fined."
+  }
+ ]
+}

@@ -1,0 +1,805 @@
+{
+ "candidates": {
+  "answered": [
+   "p_rava_animal vs p_rava_died (same_authority)",
+   "p_rava_died vs p_rava_lion (same_authority)",
+   "p_rava_died vs p_rava_maintenance (same_authority)",
+   "p_rava_died vs p_rava_river (same_authority)",
+   "p_rava_died vs p_rava_wife (same_authority)",
+   "p_rava_died vs p_rava_wife<=p_baraita_wife (inherited)"
+  ],
+  "explained": [
+   "p_rambam_animal vs p_rambam_captive (same_authority)",
+   "p_rambam_animal vs p_rambam_river (same_authority)",
+   "p_rambam_animal vs p_rambam_sin (same_authority)",
+   "p_rambam_animal vs p_rambam_wife (same_authority)",
+   "p_rambam_captive vs p_rambam_ferry (same_authority)",
+   "p_rambam_captive vs p_rambam_ill (same_authority)",
+   "p_rambam_captive vs p_rambam_man (same_authority)",
+   "p_rambam_captive vs p_rambam_priest (same_authority)",
+   "p_rambam_court vs p_rambam_ferry (same_authority)",
+   "p_rambam_court vs p_rambam_ill (same_authority)",
+   "p_rambam_extorted vs p_rambam_ferry (same_authority)",
+   "p_rambam_extorted vs p_rambam_ill (same_authority)",
+   "p_rambam_fall vs p_rambam_ferry (same_authority)",
+   "p_rambam_fall vs p_rambam_ill (same_authority)",
+   "p_rambam_ferry vs p_rambam_maintenance (same_authority)",
+   "p_rambam_ferry vs p_rambam_oath (same_authority)",
+   "p_rambam_ferry vs p_rambam_oath_bread (same_authority)",
+   "p_rambam_ferry vs p_rambam_oath_testimony (same_authority)",
+   "p_rambam_ferry vs p_rambam_offering (same_authority)",
+   "p_rambam_ferry vs p_rambam_ox (same_authority)",
+   "p_rambam_ferry vs p_rambam_prevented (same_authority)",
+   "p_rambam_ferry vs p_rambam_river (same_authority)",
+   "p_rambam_ferry vs p_rambam_sin (same_authority)",
+   "p_rambam_ferry vs p_rambam_wife (same_authority)",
+   "p_rambam_ill vs p_rambam_maintenance (same_authority)",
+   "p_rambam_ill vs p_rambam_oath (same_authority)",
+   "p_rambam_ill vs p_rambam_oath_bread (same_authority)",
+   "p_rambam_ill vs p_rambam_oath_testimony (same_authority)",
+   "p_rambam_ill vs p_rambam_offering (same_authority)",
+   "p_rambam_ill vs p_rambam_ox (same_authority)",
+   "p_rambam_ill vs p_rambam_prevented (same_authority)",
+   "p_rambam_ill vs p_rambam_river (same_authority)",
+   "p_rambam_ill vs p_rambam_sin (same_authority)",
+   "p_rambam_ill vs p_rambam_wife (same_authority)",
+   "p_rambam_lion vs p_rambam_sin (same_authority)",
+   "p_rambam_man vs p_rambam_river (same_authority)",
+   "p_rambam_man vs p_rambam_wife (same_authority)",
+   "p_rambam_priest vs p_rambam_sin (same_authority)",
+   "p_rambam_priest vs p_rambam_wife (same_authority)",
+   "p_ran_appease vs p_ran_court (same_authority)",
+   "p_ran_appease vs p_ran_river (same_authority)",
+   "p_ran_appease vs p_ran_vow (same_authority)",
+   "p_ran_betrothal vs p_ran_court (same_authority)",
+   "p_ran_betrothal vs p_ran_rare (same_authority)",
+   "p_ran_betrothal vs p_ran_river (same_authority)",
+   "p_ran_betrothal vs p_ran_vow (same_authority)",
+   "p_ran_betrothal<=p_ry_betrothal vs p_ran_rare (inherited)",
+   "p_ran_betrothal<=p_ry_betrothal vs p_ran_river (inherited)",
+   "p_ran_court vs p_ran_ill (same_authority)",
+   "p_ran_ferry vs p_ran_rare (same_authority)",
+   "p_ran_ferry vs p_ran_river (same_authority)",
+   "p_ran_ill vs p_ran_rare (same_authority)",
+   "p_ran_ill vs p_ran_river (same_authority)",
+   "p_ran_ill vs p_ran_vow (same_authority)",
+   "p_rashba_ill vs p_rashba_maintenance (same_authority)",
+   "p_rashba_ill vs p_rashba_rare (same_authority)",
+   "p_rava_court vs p_rava_ill (same_authority)",
+   "p_rava_court<=p_mishna_vow vs p_rava_ill (inherited)",
+   "p_rava_ferry vs p_rava_lion (same_authority)",
+   "p_rava_ferry vs p_rava_maintenance (same_authority)",
+   "p_rava_ferry vs p_rava_river (same_authority)",
+   "p_rava_ferry_open vs p_rava_ill_second (same_authority)",
+   "p_rava_ferry_open vs p_rava_lion (same_authority)",
+   "p_rava_ferry_open vs p_rava_river (same_authority)",
+   "p_rava_ill vs p_rava_maintenance (same_authority)",
+   "p_rava_ill vs p_rava_river (same_authority)",
+   "p_rava_ill vs p_rava_wife (same_authority)",
+   "p_rava_ill vs p_rava_wife<=p_baraita_wife (inherited)",
+   "p_rava_ill_second vs p_rava_man (same_authority)",
+   "p_rava_ill_second vs p_rava_priest (same_authority)",
+   "p_rava_lion vs p_rava_man (same_authority)",
+   "p_rava_man vs p_rava_river (same_authority)",
+   "p_rava_priest vs p_rava_wife (same_authority)",
+   "p_rava_priest vs p_rava_wife<=p_baraita_wife (inherited)",
+   "p_rema_captive vs p_rema_extorted (same_authority)",
+   "p_rema_captive vs p_rema_prevented (same_authority)",
+   "p_rema_captive vs p_rema_sin (same_authority)",
+   "p_rema_captive vs p_rema_worker (same_authority)",
+   "p_rif_appease vs p_rif_maintenance (same_authority)",
+   "p_rif_appease vs p_rif_river (same_authority)",
+   "p_rif_appease vs p_rif_wife (same_authority)",
+   "p_rif_ferry vs p_rif_maintenance (same_authority)",
+   "p_rif_ferry vs p_rif_river (same_authority)",
+   "p_rif_ferry vs p_rif_wife (same_authority)",
+   "p_ritva_ferry vs p_ritva_maintenance (same_authority)",
+   "p_ritva_ferry vs p_ritva_maintenance<=p_yosef_maintenance (inherited)",
+   "p_ritva_ferry vs p_ritva_prevented (same_authority)",
+   "p_ritva_ferry vs p_ritva_rare (same_authority)",
+   "p_ritva_ill vs p_ritva_maintenance (same_authority)",
+   "p_ritva_ill vs p_ritva_maintenance<=p_yosef_maintenance (inherited)",
+   "p_ritva_ill vs p_ritva_prevented (same_authority)",
+   "p_ritva_ill vs p_ritva_rare (same_authority)",
+   "p_ritva_ill vs p_ritva_vow (same_authority)",
+   "p_rosh_ferry vs p_rosh_lion (same_authority)",
+   "p_rosh_ferry vs p_rosh_vow (same_authority)",
+   "p_rosh_ill vs p_rosh_lion (same_authority)",
+   "p_rosh_ill vs p_rosh_vow (same_authority)",
+   "p_sa_court vs p_sa_ferry (same_authority)",
+   "p_sa_court vs p_sa_ill (same_authority)",
+   "p_sa_extorted vs p_sa_ferry (same_authority)",
+   "p_sa_extorted vs p_sa_ill (same_authority)",
+   "p_sa_fall vs p_sa_ferry (same_authority)",
+   "p_sa_fall vs p_sa_ill (same_authority)",
+   "p_sa_ferry vs p_sa_lion (same_authority)",
+   "p_sa_ferry vs p_sa_maintenance (same_authority)",
+   "p_sa_ferry vs p_sa_prevented (same_authority)",
+   "p_sa_ferry vs p_sa_rare (same_authority)",
+   "p_sa_ferry vs p_sa_vow (same_authority)",
+   "p_sa_ferry vs p_sa_wife (same_authority)",
+   "p_sa_ill vs p_sa_lion (same_authority)",
+   "p_sa_ill vs p_sa_maintenance (same_authority)",
+   "p_sa_ill vs p_sa_prevented (same_authority)",
+   "p_sa_ill vs p_sa_rare (same_authority)",
+   "p_sa_ill vs p_sa_river (same_authority)",
+   "p_sa_ill vs p_sa_vow (same_authority)",
+   "p_sa_ill vs p_sa_wife (same_authority)",
+   "p_sa_priest vs p_sa_wife (same_authority)",
+   "p_shach_betrothal vs p_shach_court (same_authority)",
+   "p_tosafot_court vs p_tosafot_ferry (same_authority)",
+   "p_tosafot_court vs p_tosafot_ill (same_authority)",
+   "p_tosafot_court vs p_tosafot_rare_second (same_authority)",
+   "p_tosafot_court<=p_rava_court vs p_tosafot_ill (inherited)",
+   "p_tosafot_ferry vs p_tosafot_lion (same_authority)",
+   "p_tosafot_ferry vs p_tosafot_rare (same_authority)",
+   "p_tosafot_ill vs p_tosafot_lion (same_authority)",
+   "p_tosafot_ill vs p_tosafot_oath (same_authority)",
+   "p_tosafot_ill vs p_tosafot_rare (same_authority)",
+   "p_tosafot_ill vs p_tosafot_sin (same_authority)",
+   "p_tur_appease vs p_tur_rare (same_authority)",
+   "p_tur_ferry vs p_tur_rare (same_authority)",
+   "p_tur_ill vs p_tur_rare (same_authority)",
+   "p_yosef_appease_get vs p_yosef_maintenance (same_authority)"
+  ],
+  "false_positive": [],
+  "unanswered": [
+   "p_baraita_not_rise vs p_ravina_river (link_structure)",
+   "p_rambam_animal vs p_rambam_court (same_authority)",
+   "p_rambam_animal vs p_rambam_extorted (same_authority)",
+   "p_rambam_animal vs p_rambam_fall (same_authority)",
+   "p_rambam_animal vs p_rambam_lion (same_authority)",
+   "p_rambam_animal vs p_rambam_maintenance (same_authority)",
+   "p_rambam_animal vs p_rambam_oath (same_authority)",
+   "p_rambam_animal vs p_rambam_oath_bread (same_authority)",
+   "p_rambam_animal vs p_rambam_oath_testimony (same_authority)",
+   "p_rambam_animal vs p_rambam_offering (same_authority)",
+   "p_rambam_animal vs p_rambam_ox (same_authority)",
+   "p_rambam_animal vs p_rambam_prevented (same_authority)",
+   "p_rambam_captive vs p_rambam_lion (same_authority)",
+   "p_rambam_court vs p_rambam_lion (same_authority)",
+   "p_rambam_court vs p_rambam_man (same_authority)",
+   "p_rambam_extorted vs p_rambam_lion (same_authority)",
+   "p_rambam_extorted vs p_rambam_man (same_authority)",
+   "p_rambam_fall vs p_rambam_lion (same_authority)",
+   "p_rambam_fall vs p_rambam_man (same_authority)",
+   "p_rambam_ferry vs p_rambam_lion (same_authority)",
+   "p_rambam_ill vs p_rambam_lion (same_authority)",
+   "p_rambam_lion vs p_rambam_man (same_authority)",
+   "p_rambam_lion vs p_rambam_oath (same_authority)",
+   "p_rambam_lion vs p_rambam_oath_bread (same_authority)",
+   "p_rambam_lion vs p_rambam_oath_testimony (same_authority)",
+   "p_rambam_lion vs p_rambam_offering (same_authority)",
+   "p_rambam_lion vs p_rambam_ox (same_authority)",
+   "p_rambam_lion vs p_rambam_prevented (same_authority)",
+   "p_rambam_lion vs p_rambam_river (same_authority)",
+   "p_rambam_maintenance vs p_rambam_man (same_authority)",
+   "p_rambam_man vs p_rambam_oath (same_authority)",
+   "p_rambam_man vs p_rambam_oath_bread (same_authority)",
+   "p_rambam_man vs p_rambam_oath_testimony (same_authority)",
+   "p_rambam_man vs p_rambam_offering (same_authority)",
+   "p_rambam_man vs p_rambam_ox (same_authority)",
+   "p_rambam_man vs p_rambam_prevented (same_authority)",
+   "p_ran_betrothal<=p_ry_betrothal vs p_ran_court (inherited)",
+   "p_ran_betrothal<=p_ry_betrothal vs p_ran_vow (inherited)",
+   "p_rava_court vs p_rava_man (same_authority)",
+   "p_rava_court<=p_mishna_vow vs p_rava_man (inherited)",
+   "p_rava_ferry_open vs p_rava_maintenance (same_authority)",
+   "p_rava_ferry_open vs p_rava_wife (same_authority)",
+   "p_rava_ferry_open vs p_rava_wife<=p_baraita_wife (inherited)",
+   "p_rava_maintenance vs p_rava_man (same_authority)",
+   "p_rava_man vs p_rava_wife (same_authority)",
+   "p_rava_man vs p_rava_wife<=p_baraita_wife (inherited)",
+   "p_rl_betrothal<=p_rashbag_father vs p_rl_betrothal_smag (inherited)",
+   "p_sa_court vs p_sa_lion (same_authority)",
+   "p_sa_extorted vs p_sa_lion (same_authority)",
+   "p_sa_fall vs p_sa_lion (same_authority)",
+   "p_sa_lion vs p_sa_maintenance (same_authority)",
+   "p_sa_lion vs p_sa_prevented (same_authority)",
+   "p_sa_lion vs p_sa_river (same_authority)",
+   "p_sa_lion vs p_sa_vow (same_authority)",
+   "p_tosafot_court<=p_rava_court vs p_tosafot_rare_second (inherited)",
+   "p_tosafot_lion vs p_tosafot_rare_second (same_authority)",
+   "p_tosafot_oath vs p_tosafot_rare_second (same_authority)",
+   "p_tosafot_rare_second vs p_tosafot_sin (same_authority)"
+  ],
+  "unchecked": [
+   "p_rambam_court vs p_rambam_priest (same_authority)",
+   "p_rambam_extorted vs p_rambam_priest (same_authority)",
+   "p_rambam_fall vs p_rambam_priest (same_authority)",
+   "p_rambam_lion vs p_rambam_priest (same_authority)",
+   "p_rambam_lion vs p_rambam_wife (same_authority)",
+   "p_rambam_maintenance vs p_rambam_priest (same_authority)",
+   "p_rambam_oath vs p_rambam_priest (same_authority)",
+   "p_rambam_oath_bread vs p_rambam_priest (same_authority)",
+   "p_rambam_oath_testimony vs p_rambam_priest (same_authority)",
+   "p_rambam_offering vs p_rambam_priest (same_authority)",
+   "p_rambam_ox vs p_rambam_priest (same_authority)",
+   "p_rambam_prevented vs p_rambam_priest (same_authority)",
+   "p_rambam_priest vs p_rambam_river (same_authority)",
+   "p_ran_appease vs p_ran_rare (same_authority)",
+   "p_ran_court vs p_ran_ferry (same_authority)",
+   "p_ran_ferry vs p_ran_vow (same_authority)",
+   "p_rava_animal vs p_rava_court (same_authority)",
+   "p_rava_animal vs p_rava_court<=p_mishna_vow (inherited)",
+   "p_rava_animal vs p_rava_ferry (same_authority)",
+   "p_rava_animal vs p_rava_ferry_open (same_authority)",
+   "p_rava_animal vs p_rava_ill (same_authority)",
+   "p_rava_animal vs p_rava_ill_second (same_authority)",
+   "p_rava_animal vs p_rava_lion (same_authority)",
+   "p_rava_animal vs p_rava_maintenance (same_authority)",
+   "p_rava_animal vs p_rava_man (same_authority)",
+   "p_rava_animal vs p_rava_priest (same_authority)",
+   "p_rava_animal vs p_rava_river (same_authority)",
+   "p_rava_animal vs p_rava_wife (same_authority)",
+   "p_rava_animal vs p_rava_wife<=p_baraita_wife (inherited)",
+   "p_rava_court vs p_rava_ferry (same_authority)",
+   "p_rava_court vs p_rava_priest (same_authority)",
+   "p_rava_court<=p_mishna_vow vs p_rava_ferry (inherited)",
+   "p_rava_court<=p_mishna_vow vs p_rava_priest (inherited)",
+   "p_rava_ferry vs p_rava_wife (same_authority)",
+   "p_rava_ferry vs p_rava_wife<=p_baraita_wife (inherited)",
+   "p_rava_lion vs p_rava_priest (same_authority)",
+   "p_rava_maintenance vs p_rava_priest (same_authority)",
+   "p_rava_priest vs p_rava_river (same_authority)",
+   "p_rema_captive vs p_rema_maintenance (same_authority)",
+   "p_rema_extorted vs p_rema_maintenance (same_authority)",
+   "p_rema_maintenance vs p_rema_prevented (same_authority)",
+   "p_rema_maintenance vs p_rema_seized (same_authority)",
+   "p_rema_maintenance vs p_rema_sin (same_authority)",
+   "p_rema_maintenance vs p_rema_worker (same_authority)",
+   "p_ritva_extorted vs p_ritva_ferry (same_authority)",
+   "p_ritva_extorted vs p_ritva_ill (same_authority)",
+   "p_ritva_extorted vs p_ritva_maintenance (same_authority)",
+   "p_ritva_extorted vs p_ritva_maintenance<=p_yosef_maintenance (inherited)",
+   "p_ritva_extorted vs p_ritva_prevented (same_authority)",
+   "p_ritva_extorted vs p_ritva_rare (same_authority)",
+   "p_ritva_extorted vs p_ritva_vow (same_authority)",
+   "p_ritva_ferry vs p_ritva_vow (same_authority)",
+   "p_sa_court vs p_sa_priest (same_authority)",
+   "p_sa_extorted vs p_sa_priest (same_authority)",
+   "p_sa_fall vs p_sa_priest (same_authority)",
+   "p_sa_lion vs p_sa_priest (same_authority)",
+   "p_sa_lion vs p_sa_wife (same_authority)",
+   "p_sa_maintenance vs p_sa_priest (same_authority)",
+   "p_sa_prevented vs p_sa_priest (same_authority)",
+   "p_sa_priest vs p_sa_rare (same_authority)",
+   "p_sa_priest vs p_sa_river (same_authority)",
+   "p_sa_priest vs p_sa_vow (same_authority)",
+   "p_sages_fall vs p_sages_wind (same_authority)",
+   "p_tosafot_court<=p_rava_court vs p_tosafot_ferry (inherited)",
+   "p_tosafot_ferry vs p_tosafot_oath (same_authority)",
+   "p_tosafot_ferry vs p_tosafot_sin (same_authority)"
+  ]
+ },
+ "contradicts": {
+  "l_baraita_clauses": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "stam",
+   "rule": null
+  },
+  "l_captive_clash": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "turei_zahav",
+   "rule": "same_authority"
+  },
+  "l_father_kashya": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_meir_kashya": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_rambam_man_sin": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "kesef_mishneh",
+   "rule": "same_authority"
+  },
+  "l_rava_court_died": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_rava_court_ferry": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_ri_rare": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "ri",
+   "rule": "same_authority"
+  },
+  "l_sa_rare": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "beit_shmuel",
+   "rule": "same_authority"
+  },
+  "l_sa_river_taz": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "turei_zahav",
+   "rule": "same_authority"
+  },
+  "l_second_died": {
+   "cited": false,
+   "found": true,
+   "kind": "answered",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_second_ferry": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "beit_hillel",
+   "beit_shammai",
+   "gemara_nedarim_27b",
+   "r_chananel",
+   "r_chiya",
+   "r_meir",
+   "r_shimon",
+   "r_yehuda",
+   "r_yochanan",
+   "r_zeira",
+   "raavad",
+   "rambam",
+   "ramban",
+   "ran",
+   "rashba",
+   "rashbag",
+   "rav",
+   "rav_ashi",
+   "rav_huna",
+   "rav_papa",
+   "rav_yehuda",
+   "rav_yosef",
+   "rava",
+   "ravina",
+   "reish_lakish",
+   "rema",
+   "rif",
+   "rosh",
+   "shmuel",
+   "shulchan_arukh",
+   "siftei_kohen",
+   "tosafot",
+   "tur",
+   "turei_zahav"
+  ]
+ },
+ "logic": {
+  "beyond_schema": [],
+  "contradicts": {
+   "l_baraita_clauses": {
+    "kind": "dropped_end",
+    "row": "p_baraita_not_rise",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "no_conflict",
+     "on": "schema",
+     "against": []
+    },
+    "fills": [
+     "get_if_die_of_illness.husband",
+     "get_if_not_rise.husband"
+    ]
+   },
+   "l_captive_clash": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "field"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rema_captive": "fits",
+     "p_rema_seized": "fits"
+    }
+   },
+   "l_father_kashya": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "possible": true,
+    "fills": [
+     "captive_wife.how_common",
+     "forced_wife.how_common"
+    ]
+   },
+   "l_meir_kashya": {
+    "kind": "dropped_end",
+    "row": "p_meir_melted",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "named",
+     "against": [],
+     "fills": [
+      "pitcher_melted.how_common"
+     ]
+    },
+    "fills": [
+     "pitcher_melted.how_common"
+    ]
+   },
+   "l_rambam_man_sin": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "forced_man.how_common",
+     "forced_sin.how_common"
+    ]
+   },
+   "l_rava_court_died": {
+    "kind": "dropped_end",
+    "row": "p_rava_died",
+    "separation": "named",
+    "features": [
+     "field"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rava_court": "no_fit",
+     "p_rava_died": "no_fit"
+    },
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "named",
+     "against": [],
+     "fills": [
+      "get_died.husband",
+      "get_fell_ill.husband"
+     ]
+    }
+   },
+   "l_rava_court_ferry": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "field"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rava_court": "no_fit",
+     "p_rava_ferry_open": "no_fit"
+    },
+    "possible": true
+   },
+   "l_ri_rare": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "how_common"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rava_ill": "fits_if_filled",
+     "p_rava_lion": "fits_if_filled"
+    }
+   },
+   "l_sa_rare": {
+    "kind": "unresolved",
+    "separation": "if_filled",
+    "fills": [
+     "get_if_not_rise.husband",
+     "get_rare_by_date.husband"
+    ]
+   },
+   "l_sa_river_taz": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "field",
+     "how_common"
+    ],
+    "by": "values",
+    "frames": {
+     "p_sa_ferry": "fits_if_filled",
+     "p_sa_river": "fits_if_filled"
+    }
+   },
+   "l_second_died": {
+    "kind": "dropped_end",
+    "row": "p_rava_died",
+    "separation": "if_filled",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "named",
+     "against": [],
+     "fills": [
+      "get_died.husband",
+      "get_fell_ill.husband"
+     ]
+    },
+    "fills": [
+     "get_died.husband",
+     "get_fell_ill.husband"
+    ]
+   },
+   "l_second_ferry": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "how_common"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rava_ill_second": "fits_if_filled",
+     "p_rava_ferry": "fits_if_filled"
+    }
+   }
+  },
+  "drops": {
+   "p_meir_melted": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "pitcher_melted.how_common"
+    ]
+   },
+   "p_rava_died": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "get_died.husband",
+     "get_fell_ill.husband"
+    ]
+   }
+  },
+  "fill_queue_top": [
+   "forced_man.how_common",
+   "priests_wife.how_common",
+   "court_rights.how_common",
+   "forced_wife.how_common",
+   "captive_wife.how_common",
+   "forced_sin.how_common",
+   "get_if_not_rise.husband",
+   "get_rare_by_date.husband",
+   "oath_mistaken.how_common",
+   "stadium_ox.how_common"
+  ],
+  "frames": {
+   "chachamim_bk_29a/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{how_common}: 0 fills"
+    ]
+   },
+   "chachamim_bk_29a/r_yochanan": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 1 fills"
+    ]
+   },
+   "r_meir/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{how_common}: 0 fills"
+    ]
+   },
+   "r_meir/abaye": {
+    "verdict": "fits",
+    "sets": [
+     "{how_common}: 0 fills"
+    ]
+   },
+   "rambam/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 12 fills",
+     "{husband}: 12 fills"
+    ]
+   },
+   "rambam/maggid_mishneh": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{field, how_common}: 7 fills",
+     "{question, how_common}: 9 fills",
+     "{husband}: 13 fills"
+    ]
+   },
+   "rambam/ran": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{field, how_common}: 7 fills",
+     "{field, husband}: 7 fills",
+     "{how_common, husband}: 16 fills"
+    ]
+   },
+   "ran/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 4 fills",
+     "{husband}: 8 fills"
+    ]
+   },
+   "rashba/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{field, how_common}: 0 fills (degenerate)",
+     "{question, how_common}: 0 fills (degenerate)",
+     "{husband}: 3 fills"
+    ]
+   },
+   "rav_yosef/rashi #p_yosef_appease_get": {
+    "verdict": "fits",
+    "sets": [
+     "{field}: 0 fills",
+     "{question}: 0 fills",
+     "{how_common}: 1 fills",
+     "{husband}: 2 fills"
+    ]
+   },
+   "rava/plain #p_rava_ill": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 4 fills",
+     "{husband}: 5 fills"
+    ]
+   },
+   "rava/plain #p_rava_ill_second": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 4 fills",
+     "{husband}: 5 fills"
+    ]
+   },
+   "rava/rashba #p_rava_ill": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 4 fills",
+     "{husband}: 5 fills"
+    ]
+   },
+   "rava/rashba #p_rava_ill_second": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 4 fills",
+     "{husband}: 5 fills"
+    ]
+   },
+   "rava/ritva #p_rava_ill": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{field, how_common}: 3 fills",
+     "{husband}: 6 fills",
+     "{question, how_common}: 3 fills"
+    ]
+   },
+   "rava/ritva #p_rava_ill_second": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 4 fills",
+     "{husband}: 6 fills"
+    ]
+   },
+   "rava/tosafot #p_rava_ill": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 4 fills",
+     "{husband}: 6 fills"
+    ]
+   },
+   "rava/tosafot #p_rava_ill_second": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 4 fills",
+     "{husband}: 6 fills"
+    ]
+   },
+   "rema/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{field}: 0 fills",
+     "{how_common}: 4 fills",
+     "{husband}: 5 fills"
+    ]
+   },
+   "rif/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{field}: 0 fills",
+     "{how_common}: 2 fills",
+     "{husband}: 3 fills"
+    ]
+   },
+   "rif/rashi": {
+    "verdict": "fits",
+    "sets": [
+     "{field}: 0 fills",
+     "{how_common}: 2 fills",
+     "{husband}: 4 fills"
+    ]
+   },
+   "ritva/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{field, how_common}: 0 fills",
+     "{question, how_common}: 0 fills",
+     "{husband}: 6 fills"
+    ]
+   },
+   "rosh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 1 fills",
+     "{husband}: 4 fills"
+    ]
+   },
+   "shulchan_arukh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{field, how_common}: 2 fills",
+     "{husband}: 10 fills",
+     "{question, how_common}: 3 fills"
+    ]
+   },
+   "shulchan_arukh/beit_shmuel": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common, husband}: 12 fills"
+    ]
+   },
+   "siftei_kohen/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{field}: 0 fills",
+     "{how_common}: 2 fills",
+     "{husband}: 2 fills"
+    ]
+   },
+   "tosafot/plain #p_tosafot_rare": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{how_common}: 2 fills",
+     "{husband}: 7 fills"
+    ]
+   },
+   "tosafot/plain #p_tosafot_rare_second": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{husband}: 7 fills"
+    ]
+   },
+   "tur/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{how_common}: 0 fills",
+     "{husband}: 4 fills"
+    ]
+   }
+  }
+ }
+}

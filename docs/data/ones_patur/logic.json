@@ -1,0 +1,5448 @@
+{
+ "principle": "ones_patur",
+ "schema": {
+  "question": [
+   "punish",
+   "condition",
+   "vow",
+   "pay",
+   "effect"
+  ],
+  "field": [
+   "get",
+   "marriage",
+   "money",
+   "vow",
+   "prohibition"
+  ],
+  "how_common": [
+   "common",
+   "middling",
+   "rare"
+  ],
+  "husband": [
+   "israelite",
+   "priest"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "punish": "is he punished, or must he bring an offering?",
+    "condition": "is a condition or undertaking of his held against him?",
+    "vow": "does his vow or oath bind him?",
+    "pay": "must he pay?",
+    "effect": "does the deed take its effect (forbid, acquire, disqualify)?"
+   }
+  },
+  "field": {
+   "label": "area of law",
+   "values": {
+    "get": "a get (גיטין)",
+    "marriage": "betrothal or yibum (קידושין, יבום)",
+    "money": "money (ממון)",
+    "vow": "vows and oaths (נדרים, שבועות)",
+    "prohibition": "prohibitions (איסורים)"
+   }
+  },
+  "how_common": {
+   "label": "how common the compulsion is",
+   "values": {
+    "common": "common (שכיח)",
+    "middling": "neither common nor rare (שכיח ולא שכיח)",
+    "rare": "not common at all (לא שכיח כלל)"
+   }
+  },
+  "husband": {
+   "label": "whose wife was forced",
+   "values": {
+    "israelite": "an Israelite's wife (אשת ישראל)",
+    "priest": "a priest's wife (אשת כהן)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/OnesPatur.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [
+  "p_mishna_ill_teaches",
+  "p_shmuel_ferry",
+  "p_rava_ferry_open",
+  "p_mishna_died_plain",
+  "p_mishna_died_yavam",
+  "p_rava_died_wanted",
+  "p_rambam_die",
+  "p_sa_die",
+  "p_mishna_maintenance_ashi",
+  "p_altars_perhaps",
+  "p_father_captive"
+ ],
+ "frames": {
+  "baraita_gittin_73a/rashi": {
+   "authority": "baraita_gittin_73a",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "how_common"
+   ],
+   "rows": [
+    "p_baraita_die"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_ketubot_51b/plain": {
+   "authority": "baraita_ketubot_51b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_ketubot_51b_priest/plain": {
+   "authority": "baraita_ketubot_51b_priest",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "husband"
+   ],
+   "rows": [
+    "p_baraita_priest"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_shevuot_26a/plain": {
+   "authority": "baraita_shevuot_26a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_hillel/plain": {
+   "authority": "beit_hillel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_hillel_extorted"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_shmuel/plain": {
+   "authority": "beit_shmuel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_beit_shmuel_father"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_bk_29a/plain": {
+   "authority": "chachamim_bk_29a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "how_common"
+   ],
+   "rows": [
+    "p_sages_wind"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sages_wind",
+     "p_sages_wind"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_bk_29a/r_yochanan": {
+   "authority": "chachamim_bk_29a",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "how_common"
+   ],
+   "rows": [
+    "p_sages_fall",
+    "p_sages_wind"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sages_fall",
+     "p_sages_wind"
+    ],
+    [
+     "p_sages_wind",
+     "p_sages_wind"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "pitcher_fall.how_common": "middling"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chelkat_mechokek/plain": {
+   "authority": "chelkat_mechokek",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_chelkat_captive"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gaon_mordechai_get/beit_yosef": {
+   "authority": "gaon_mordechai_get",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gaon_ill"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gemara_gittin_34a/plain": {
+   "authority": "gemara_gittin_34a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_gemara_marry"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gemara_nedarim_27b/plain": {
+   "authority": "gemara_nedarim_27b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gemara_court"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "geonim_smag/beit_yosef": {
+   "authority": "geonim_smag",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_geonim_court"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "hagahot_maimoniyot/beit_yosef": {
+   "authority": "hagahot_maimoniyot",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_hagahot_ill"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ibaya_ketubot_2a/plain": {
+   "authority": "ibaya_ketubot_2a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ibaya_maintenance"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "itur/ran": {
+   "authority": "itur",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_itur_betrothal"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_gittin_75b/rashba": {
+   "authority": "mishna_gittin_75b",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_father"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_nedarim_27a/plain": {
+   "authority": "mishna_nedarim_27a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_vow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chananel/tosafot": {
+   "authority": "r_chananel",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_chananel_ill"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "how_common"
+   ],
+   "rows": [
+    "p_meir_wind"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_wind",
+     "p_meir_wind"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/abaye": {
+   "authority": "r_meir",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "how_common"
+   ],
+   "rows": [
+    "p_meir_wind"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_wind",
+     "p_meir_wind"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rashi": {
+   "authority": "r_yehuda",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_fall"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/ran": {
+   "authority": "r_yochanan",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ry_betrothal"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/smag": {
+   "authority": "r_yochanan",
+   "reader": "smag",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ry_betrothal_smag"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_zeira/plain": {
+   "authority": "r_zeira",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_zeira_animal"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raavad/maggid_mishneh": {
+   "authority": "raavad",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_raavad_man"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rambam_animal",
+    "p_rambam_captive",
+    "p_rambam_court",
+    "p_rambam_extorted",
+    "p_rambam_fall",
+    "p_rambam_ferry",
+    "p_rambam_ill",
+    "p_rambam_man",
+    "p_rambam_oath",
+    "p_rambam_oath_bread",
+    "p_rambam_oath_testimony",
+    "p_rambam_offering",
+    "p_rambam_ox",
+    "p_rambam_prevented",
+    "p_rambam_priest",
+    "p_rambam_river",
+    "p_rambam_sin",
+    "p_rambam_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_ill",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_prevented"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath_testimony"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath_bread"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_sin"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_offering"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_prevented"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath_testimony"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath_bread"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_sin"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_offering"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_fall",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_ox",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_wife",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_captive",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_priest",
+     "p_rambam_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "captive_wife.how_common": "rare",
+      "court_rights.how_common": "rare",
+      "forced_man.how_common": "common",
+      "forced_sin.how_common": "rare",
+      "forced_wife.how_common": "rare",
+      "oath_mistaken.how_common": "rare",
+      "oath_prevented.how_common": "rare",
+      "pitcher_fall.how_common": "rare",
+      "priests_wife.how_common": "common",
+      "stadium_ox.how_common": "rare",
+      "vow_extorted.how_common": "rare",
+      "worshipped_animal.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "forced_sin.husband": "israelite",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "land_river.husband": "israelite",
+      "oath_mistaken.husband": "israelite",
+      "oath_prevented.husband": "israelite",
+      "pitcher_fall.husband": "israelite",
+      "stadium_ox.husband": "israelite",
+      "vow_extorted.husband": "israelite",
+      "worshipped_animal.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rambam_animal",
+    "p_rambam_captive",
+    "p_rambam_court",
+    "p_rambam_extorted",
+    "p_rambam_fall",
+    "p_rambam_ferry",
+    "p_rambam_ill",
+    "p_rambam_maintenance",
+    "p_rambam_man",
+    "p_rambam_oath",
+    "p_rambam_oath_bread",
+    "p_rambam_oath_testimony",
+    "p_rambam_offering",
+    "p_rambam_ox",
+    "p_rambam_prevented",
+    "p_rambam_priest",
+    "p_rambam_river",
+    "p_rambam_sin",
+    "p_rambam_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_maintenance",
+     "p_rambam_ill"
+    ],
+    [
+     "p_rambam_maintenance",
+     "p_rambam_ferry"
+    ],
+    [
+     "p_rambam_maintenance",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_maintenance",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_maintenance",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_prevented"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath_testimony"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath_bread"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_sin"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_offering"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_prevented"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath_testimony"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath_bread"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_sin"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_offering"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_fall",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_ox",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_wife",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_captive",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_priest",
+     "p_rambam_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field",
+      "how_common"
+     ],
+     "fill": {
+      "captive_wife.how_common": "common",
+      "forced_man.how_common": "middling",
+      "forced_sin.how_common": "common",
+      "forced_wife.how_common": "common",
+      "priests_wife.how_common": "middling",
+      "stadium_ox.how_common": "common",
+      "worshipped_animal.how_common": "middling"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "how_common"
+     ],
+     "fill": {
+      "captive_wife.how_common": "middling",
+      "court_rights.how_common": "rare",
+      "forced_man.how_common": "middling",
+      "forced_sin.how_common": "common",
+      "forced_wife.how_common": "middling",
+      "oath_mistaken.how_common": "common",
+      "priests_wife.how_common": "common",
+      "stadium_ox.how_common": "middling",
+      "worshipped_animal.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "forced_sin.husband": "israelite",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "groom_maintenance.husband": "israelite",
+      "land_river.husband": "israelite",
+      "oath_mistaken.husband": "israelite",
+      "oath_prevented.husband": "israelite",
+      "pitcher_fall.husband": "israelite",
+      "stadium_ox.husband": "israelite",
+      "vow_extorted.husband": "israelite",
+      "worshipped_animal.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/ran": {
+   "authority": "rambam",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rambam_animal",
+    "p_rambam_captive",
+    "p_rambam_court",
+    "p_rambam_extorted",
+    "p_rambam_fall",
+    "p_rambam_ferry",
+    "p_rambam_ill",
+    "p_rambam_lion",
+    "p_rambam_man",
+    "p_rambam_oath",
+    "p_rambam_oath_bread",
+    "p_rambam_oath_testimony",
+    "p_rambam_offering",
+    "p_rambam_ox",
+    "p_rambam_prevented",
+    "p_rambam_priest",
+    "p_rambam_river",
+    "p_rambam_sin",
+    "p_rambam_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_lion",
+     "p_rambam_ill"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_ferry"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_prevented"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_oath_testimony"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_oath_bread"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_sin"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_offering"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_lion",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_prevented"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath_testimony"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_oath_bread"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_sin"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_offering"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_ill",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_prevented"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath_testimony"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_oath_bread"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_sin"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_offering"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_ferry",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_prevented",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath_testimony",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_oath_bread",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_sin",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_man"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_animal"
+    ],
+    [
+     "p_rambam_offering",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_man",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_fall"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_ox"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_animal",
+     "p_rambam_river"
+    ],
+    [
+     "p_rambam_fall",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_ox",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_wife",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_captive",
+     "p_rambam_priest"
+    ],
+    [
+     "p_rambam_priest",
+     "p_rambam_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field",
+      "how_common"
+     ],
+     "fill": {
+      "captive_wife.how_common": "common",
+      "forced_man.how_common": "middling",
+      "forced_sin.how_common": "common",
+      "forced_wife.how_common": "common",
+      "priests_wife.how_common": "middling",
+      "stadium_ox.how_common": "common",
+      "worshipped_animal.how_common": "middling"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field",
+      "husband"
+     ],
+     "fill": {
+      "forced_man.husband": "priest",
+      "forced_sin.husband": "israelite",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "get_if_not_rise.husband": "israelite",
+      "stadium_ox.husband": "israelite",
+      "worshipped_animal.husband": "priest"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "how_common",
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.how_common": "common",
+      "forced_man.husband": "priest",
+      "forced_sin.husband": "israelite",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "get_if_not_rise.husband": "priest",
+      "land_river.husband": "israelite",
+      "oath_mistaken.husband": "israelite",
+      "oath_prevented.husband": "israelite",
+      "pitcher_fall.husband": "israelite",
+      "priests_wife.how_common": "common",
+      "stadium_ox.husband": "israelite",
+      "vow_extorted.husband": "israelite",
+      "worshipped_animal.how_common": "common",
+      "worshipped_animal.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/maggid_mishneh": {
+   "authority": "ramban",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ramban_rare"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ran/plain": {
+   "authority": "ran",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common"
+   ],
+   "rows": [
+    "p_ran_appease",
+    "p_ran_betrothal",
+    "p_ran_court",
+    "p_ran_ferry",
+    "p_ran_ill",
+    "p_ran_rare",
+    "p_ran_river",
+    "p_ran_vow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ran_ill",
+     "p_ran_rare"
+    ],
+    [
+     "p_ran_ill",
+     "p_ran_court"
+    ],
+    [
+     "p_ran_ill",
+     "p_ran_vow"
+    ],
+    [
+     "p_ran_ill",
+     "p_ran_river"
+    ],
+    [
+     "p_ran_ferry",
+     "p_ran_rare"
+    ],
+    [
+     "p_ran_ferry",
+     "p_ran_court"
+    ],
+    [
+     "p_ran_ferry",
+     "p_ran_vow"
+    ],
+    [
+     "p_ran_ferry",
+     "p_ran_river"
+    ],
+    [
+     "p_ran_appease",
+     "p_ran_rare"
+    ],
+    [
+     "p_ran_appease",
+     "p_ran_court"
+    ],
+    [
+     "p_ran_appease",
+     "p_ran_vow"
+    ],
+    [
+     "p_ran_appease",
+     "p_ran_river"
+    ],
+    [
+     "p_ran_rare",
+     "p_ran_betrothal"
+    ],
+    [
+     "p_ran_betrothal",
+     "p_ran_court"
+    ],
+    [
+     "p_ran_betrothal",
+     "p_ran_vow"
+    ],
+    [
+     "p_ran_betrothal",
+     "p_ran_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "betrothal_condition.how_common": "common",
+      "court_rights.how_common": "rare",
+      "get_appease.how_common": "common",
+      "vow_meal.how_common": "rare"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "betrothal_condition.husband": "israelite",
+      "court_rights.husband": "priest",
+      "get_appease.husband": "israelite",
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "israelite",
+      "get_rare_by_date.husband": "priest",
+      "land_river.husband": "priest",
+      "vow_meal.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/plain": {
+   "authority": "rashba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "field",
+    "how_common"
+   ],
+   "rows": [
+    "p_rashba_ill",
+    "p_rashba_maintenance",
+    "p_rashba_rare"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rashba_ill",
+     "p_rashba_rare"
+    ],
+    [
+     "p_rashba_ill",
+     "p_rashba_maintenance"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field",
+      "how_common"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "question",
+      "how_common"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "get_fell_ill.husband": "israelite",
+      "get_rare_by_date.husband": "priest",
+      "groom_maintenance.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashbag/rashba": {
+   "authority": "rashbag",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashbag_father"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/plain": {
+   "authority": "rav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_oath",
+    "p_rav_ox"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_acha_bar_tachlifa/plain": {
+   "authority": "rav_acha_bar_tachlifa",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "how_common"
+   ],
+   "rows": [
+    "p_acha_river"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_achai/plain": {
+   "authority": "rav_achai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_achai_maintenance"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/ritva": {
+   "authority": "rav_ashi",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ashi_maintenance"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/plain": {
+   "authority": "rav_huna",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_huna_court"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/ran": {
+   "authority": "rav_huna",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_huna_court_ran"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yehuda/plain": {
+   "authority": "rav_yehuda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_captive"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/plain #p_yosef_appease_get": {
+   "authority": "rav_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_yosef_appease_get"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_yosef_appease_get"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/plain #p_yosef_appease_not": {
+   "authority": "rav_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_yosef_appease_not"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_yosef_appease_not"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/rashi #p_yosef_appease_get": {
+   "authority": "rav_yosef",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [
+    "p_yosef_appease_get"
+   ],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_yosef_appease_get",
+    "p_yosef_maintenance"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yosef_maintenance",
+     "p_yosef_appease_get"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "get_appease.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "get_appease.husband": "priest",
+      "groom_maintenance.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/rashi #p_yosef_appease_not": {
+   "authority": "rav_yosef",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [
+    "p_yosef_appease_not"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_yosef_appease_not",
+    "p_yosef_maintenance"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain #p_rava_ill": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_rava_ill"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rava_court",
+    "p_rava_ferry",
+    "p_rava_ill",
+    "p_rava_man",
+    "p_rava_priest",
+    "p_rava_river",
+    "p_rava_wife"
+   ],
+   "unplaced": [
+    "p_rava_animal"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_ill",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_wife",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_priest",
+     "p_rava_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "rare",
+      "forced_man.how_common": "common",
+      "forced_wife.how_common": "rare",
+      "priests_wife.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain #p_rava_ill_second": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_rava_ill_second"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rava_court",
+    "p_rava_ferry",
+    "p_rava_ill_second",
+    "p_rava_man",
+    "p_rava_priest",
+    "p_rava_river",
+    "p_rava_wife"
+   ],
+   "unplaced": [
+    "p_rava_animal"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_ill_second",
+     "p_rava_ferry"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_wife",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_priest",
+     "p_rava_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "middling",
+      "forced_man.how_common": "common",
+      "forced_wife.how_common": "middling",
+      "priests_wife.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "priest",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/rashba #p_rava_ill": {
+   "authority": "rava",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [
+    "p_rava_ill"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rava_court",
+    "p_rava_ferry",
+    "p_rava_ill",
+    "p_rava_man",
+    "p_rava_priest",
+    "p_rava_river",
+    "p_rava_wife"
+   ],
+   "unplaced": [
+    "p_rava_animal"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_ill",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_wife",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_priest",
+     "p_rava_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "rare",
+      "forced_man.how_common": "common",
+      "forced_wife.how_common": "rare",
+      "priests_wife.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/rashba #p_rava_ill_second": {
+   "authority": "rava",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [
+    "p_rava_ill_second"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rava_court",
+    "p_rava_ferry",
+    "p_rava_ill_second",
+    "p_rava_man",
+    "p_rava_priest",
+    "p_rava_river",
+    "p_rava_wife"
+   ],
+   "unplaced": [
+    "p_rava_animal"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_ill_second",
+     "p_rava_ferry"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_wife",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_priest",
+     "p_rava_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "middling",
+      "forced_man.how_common": "common",
+      "forced_wife.how_common": "middling",
+      "priests_wife.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "priest",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/ritva #p_rava_ill": {
+   "authority": "rava",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [
+    "p_rava_ill"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rava_court",
+    "p_rava_ferry",
+    "p_rava_ill",
+    "p_rava_maintenance",
+    "p_rava_man",
+    "p_rava_priest",
+    "p_rava_river",
+    "p_rava_wife"
+   ],
+   "unplaced": [
+    "p_rava_animal"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_maintenance",
+     "p_rava_ill"
+    ],
+    [
+     "p_rava_maintenance",
+     "p_rava_ferry"
+    ],
+    [
+     "p_rava_maintenance",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_maintenance",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_wife",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_priest",
+     "p_rava_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field",
+      "how_common"
+     ],
+     "fill": {
+      "forced_man.how_common": "common",
+      "forced_wife.how_common": "middling",
+      "priests_wife.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "groom_maintenance.husband": "israelite",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "rare",
+      "forced_wife.how_common": "common",
+      "priests_wife.how_common": "middling"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/ritva #p_rava_ill_second": {
+   "authority": "rava",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [
+    "p_rava_ill_second"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rava_court",
+    "p_rava_ferry",
+    "p_rava_ill_second",
+    "p_rava_maintenance",
+    "p_rava_man",
+    "p_rava_priest",
+    "p_rava_river",
+    "p_rava_wife"
+   ],
+   "unplaced": [
+    "p_rava_animal"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_maintenance",
+     "p_rava_ferry"
+    ],
+    [
+     "p_rava_maintenance",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_maintenance",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_ferry"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_wife",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_priest",
+     "p_rava_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "middling",
+      "forced_man.how_common": "common",
+      "forced_wife.how_common": "middling",
+      "priests_wife.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "priest",
+      "groom_maintenance.husband": "israelite",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/tosafot #p_rava_ill": {
+   "authority": "rava",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_rava_ill"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rava_court",
+    "p_rava_ferry",
+    "p_rava_ill",
+    "p_rava_lion",
+    "p_rava_man",
+    "p_rava_priest",
+    "p_rava_river",
+    "p_rava_wife"
+   ],
+   "unplaced": [
+    "p_rava_animal"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_lion",
+     "p_rava_ill"
+    ],
+    [
+     "p_rava_lion",
+     "p_rava_ferry"
+    ],
+    [
+     "p_rava_lion",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_lion",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ill",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_wife",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_priest",
+     "p_rava_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "rare",
+      "forced_man.how_common": "common",
+      "forced_wife.how_common": "rare",
+      "priests_wife.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "get_if_not_rise.husband": "israelite",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/tosafot #p_rava_ill_second": {
+   "authority": "rava",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_rava_ill_second"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_rava_court",
+    "p_rava_ferry",
+    "p_rava_ill_second",
+    "p_rava_lion",
+    "p_rava_man",
+    "p_rava_priest",
+    "p_rava_river",
+    "p_rava_wife"
+   ],
+   "unplaced": [
+    "p_rava_animal"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rava_lion",
+     "p_rava_ferry"
+    ],
+    [
+     "p_rava_lion",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_lion",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_ferry"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_ill_second",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_court"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_ferry",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_man"
+    ],
+    [
+     "p_rava_court",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_wife"
+    ],
+    [
+     "p_rava_man",
+     "p_rava_river"
+    ],
+    [
+     "p_rava_wife",
+     "p_rava_priest"
+    ],
+    [
+     "p_rava_priest",
+     "p_rava_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "middling",
+      "forced_man.how_common": "common",
+      "forced_wife.how_common": "middling",
+      "priests_wife.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "forced_man.husband": "priest",
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "priest",
+      "get_if_not_rise.husband": "israelite",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/plain": {
+   "authority": "reish_lakish",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rl_betrothal"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/smag": {
+   "authority": "reish_lakish",
+   "reader": "smag",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rl_betrothal_smag"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "field",
+    "how_common"
+   ],
+   "rows": [
+    "p_rema_captive",
+    "p_rema_extorted",
+    "p_rema_prevented",
+    "p_rema_seized",
+    "p_rema_sin",
+    "p_rema_worker"
+   ],
+   "unplaced": [
+    "p_rema_maintenance"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rema_captive",
+     "p_rema_extorted"
+    ],
+    [
+     "p_rema_captive",
+     "p_rema_prevented"
+    ],
+    [
+     "p_rema_captive",
+     "p_rema_sin"
+    ],
+    [
+     "p_rema_captive",
+     "p_rema_worker"
+    ],
+    [
+     "p_rema_captive",
+     "p_rema_seized"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "forced_sin.how_common": "middling",
+      "get_captive.how_common": "common",
+      "oath_prevented.how_common": "middling",
+      "vow_extorted.how_common": "middling"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "forced_sin.husband": "priest",
+      "get_captive.husband": "israelite",
+      "land_river.husband": "priest",
+      "oath_prevented.husband": "priest",
+      "vow_extorted.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/plain": {
+   "authority": "rif",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_rif_appease",
+    "p_rif_ferry",
+    "p_rif_river",
+    "p_rif_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rif_ferry",
+     "p_rif_wife"
+    ],
+    [
+     "p_rif_ferry",
+     "p_rif_river"
+    ],
+    [
+     "p_rif_appease",
+     "p_rif_wife"
+    ],
+    [
+     "p_rif_appease",
+     "p_rif_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "forced_wife.how_common": "middling",
+      "get_appease.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "get_appease.husband": "priest",
+      "get_ferry.husband": "priest",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/rashi": {
+   "authority": "rif",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_rif_appease",
+    "p_rif_ferry",
+    "p_rif_maintenance",
+    "p_rif_river",
+    "p_rif_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rif_maintenance",
+     "p_rif_ferry"
+    ],
+    [
+     "p_rif_maintenance",
+     "p_rif_appease"
+    ],
+    [
+     "p_rif_ferry",
+     "p_rif_wife"
+    ],
+    [
+     "p_rif_ferry",
+     "p_rif_river"
+    ],
+    [
+     "p_rif_appease",
+     "p_rif_wife"
+    ],
+    [
+     "p_rif_appease",
+     "p_rif_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "forced_wife.how_common": "middling",
+      "get_appease.how_common": "common"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "get_appease.husband": "priest",
+      "get_ferry.husband": "priest",
+      "groom_maintenance.husband": "israelite",
+      "land_river.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ritva/plain": {
+   "authority": "ritva",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "field",
+    "how_common"
+   ],
+   "rows": [
+    "p_ritva_ferry",
+    "p_ritva_ill",
+    "p_ritva_maintenance",
+    "p_ritva_prevented",
+    "p_ritva_rare",
+    "p_ritva_vow"
+   ],
+   "unplaced": [
+    "p_ritva_extorted"
+   ],
+   "clashing_pairs": [
+    [
+     "p_ritva_ill",
+     "p_ritva_rare"
+    ],
+    [
+     "p_ritva_ill",
+     "p_ritva_maintenance"
+    ],
+    [
+     "p_ritva_ill",
+     "p_ritva_vow"
+    ],
+    [
+     "p_ritva_ill",
+     "p_ritva_prevented"
+    ],
+    [
+     "p_ritva_ferry",
+     "p_ritva_rare"
+    ],
+    [
+     "p_ritva_ferry",
+     "p_ritva_maintenance"
+    ],
+    [
+     "p_ritva_ferry",
+     "p_ritva_vow"
+    ],
+    [
+     "p_ritva_ferry",
+     "p_ritva_prevented"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field",
+      "how_common"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "how_common"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "israelite",
+      "get_rare_by_date.husband": "priest",
+      "groom_maintenance.husband": "priest",
+      "oath_prevented.husband": "priest",
+      "vow_meal.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/plain": {
+   "authority": "rosh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common"
+   ],
+   "rows": [
+    "p_rosh_ferry",
+    "p_rosh_ill",
+    "p_rosh_lion",
+    "p_rosh_vow"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rosh_ill",
+     "p_rosh_lion"
+    ],
+    [
+     "p_rosh_ill",
+     "p_rosh_vow"
+    ],
+    [
+     "p_rosh_ferry",
+     "p_rosh_lion"
+    ],
+    [
+     "p_rosh_ferry",
+     "p_rosh_vow"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "vow_meal.how_common": "rare"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "israelite",
+      "get_if_not_rise.husband": "priest",
+      "vow_meal.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sefer_hamiktzoot/beit_yosef": {
+   "authority": "sefer_hamiktzoot",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_miktzoot_ill"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sent_from_there/ran": {
+   "authority": "sent_from_there",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sent_lion_rambam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sent_from_there/rashi": {
+   "authority": "sent_from_there",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "how_common"
+   ],
+   "rows": [
+    "p_sent_lion"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shmuel_ox"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuels_father/plain": {
+   "authority": "shmuels_father",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_father_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_sa_court",
+    "p_sa_extorted",
+    "p_sa_fall",
+    "p_sa_ferry",
+    "p_sa_ill",
+    "p_sa_maintenance",
+    "p_sa_prevented",
+    "p_sa_priest",
+    "p_sa_rare",
+    "p_sa_river",
+    "p_sa_vow",
+    "p_sa_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_ill",
+     "p_sa_rare"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_maintenance"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_vow"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_prevented"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_fall"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_wife"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_river"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_rare"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_maintenance"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_vow"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_prevented"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_fall"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_wife"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_river"
+    ],
+    [
+     "p_sa_rare",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_maintenance",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_court",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_vow",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_extorted",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_prevented",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_fall",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_wife",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_priest",
+     "p_sa_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field",
+      "how_common"
+     ],
+     "fill": {
+      "forced_wife.how_common": "common",
+      "priests_wife.how_common": "middling"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "get_rare_by_date.husband": "israelite",
+      "groom_maintenance.husband": "israelite",
+      "land_river.husband": "israelite",
+      "oath_prevented.husband": "israelite",
+      "pitcher_fall.husband": "israelite",
+      "vow_extorted.husband": "israelite",
+      "vow_meal.husband": "israelite"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "how_common"
+     ],
+     "fill": {
+      "court_rights.how_common": "rare",
+      "forced_wife.how_common": "common",
+      "priests_wife.how_common": "middling"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/beit_shmuel": {
+   "authority": "shulchan_arukh",
+   "reader": "beit_shmuel",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "rows": [
+    "p_sa_court",
+    "p_sa_extorted",
+    "p_sa_fall",
+    "p_sa_ferry",
+    "p_sa_ill",
+    "p_sa_lion",
+    "p_sa_maintenance",
+    "p_sa_prevented",
+    "p_sa_priest",
+    "p_sa_rare",
+    "p_sa_river",
+    "p_sa_vow",
+    "p_sa_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_lion",
+     "p_sa_ill"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_ferry"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_rare"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_maintenance"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_vow"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_prevented"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_fall"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_wife"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_lion",
+     "p_sa_river"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_rare"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_maintenance"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_vow"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_prevented"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_fall"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_wife"
+    ],
+    [
+     "p_sa_ill",
+     "p_sa_river"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_rare"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_maintenance"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_vow"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_prevented"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_fall"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_wife"
+    ],
+    [
+     "p_sa_ferry",
+     "p_sa_river"
+    ],
+    [
+     "p_sa_rare",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_maintenance",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_court",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_vow",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_extorted",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_prevented",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_fall",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_wife",
+     "p_sa_priest"
+    ],
+    [
+     "p_sa_priest",
+     "p_sa_river"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common",
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "israelite",
+      "get_fell_ill.husband": "priest",
+      "get_ferry.husband": "priest",
+      "get_if_not_rise.husband": "priest",
+      "get_rare_by_date.husband": "israelite",
+      "groom_maintenance.husband": "israelite",
+      "land_river.husband": "israelite",
+      "oath_prevented.husband": "israelite",
+      "pitcher_fall.husband": "israelite",
+      "priests_wife.how_common": "common",
+      "vow_extorted.husband": "israelite",
+      "vow_meal.husband": "israelite"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sifrei/maggid_mishneh": {
+   "authority": "sifrei",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sifrei_sin"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "siftei_kohen/plain": {
+   "authority": "siftei_kohen",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_shach_betrothal",
+    "p_shach_court"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shach_betrothal",
+     "p_shach_court"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "betrothal_condition.how_common": "common",
+      "court_rights.how_common": "middling"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "betrothal_condition.husband": "israelite",
+      "court_rights.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain #p_tosafot_rare": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_tosafot_rare"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common"
+   ],
+   "rows": [
+    "p_tosafot_court",
+    "p_tosafot_ferry",
+    "p_tosafot_ill",
+    "p_tosafot_lion",
+    "p_tosafot_oath",
+    "p_tosafot_rare",
+    "p_tosafot_sin"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_ill",
+     "p_tosafot_lion"
+    ],
+    [
+     "p_tosafot_ill",
+     "p_tosafot_rare"
+    ],
+    [
+     "p_tosafot_ill",
+     "p_tosafot_court"
+    ],
+    [
+     "p_tosafot_ill",
+     "p_tosafot_oath"
+    ],
+    [
+     "p_tosafot_ill",
+     "p_tosafot_sin"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_lion"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_rare"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_court"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_oath"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_sin"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {
+      "forced_sin.how_common": "rare",
+      "oath_mistaken.how_common": "rare"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "priest",
+      "forced_sin.husband": "priest",
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "israelite",
+      "get_if_not_rise.husband": "priest",
+      "get_rare_by_date.husband": "priest",
+      "oath_mistaken.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain #p_tosafot_rare_second": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_tosafot_rare_second"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "field",
+    "how_common"
+   ],
+   "rows": [
+    "p_tosafot_court",
+    "p_tosafot_ferry",
+    "p_tosafot_ill",
+    "p_tosafot_lion",
+    "p_tosafot_oath",
+    "p_tosafot_rare_second",
+    "p_tosafot_sin"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_ill",
+     "p_tosafot_lion"
+    ],
+    [
+     "p_tosafot_ill",
+     "p_tosafot_court"
+    ],
+    [
+     "p_tosafot_ill",
+     "p_tosafot_oath"
+    ],
+    [
+     "p_tosafot_ill",
+     "p_tosafot_sin"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_lion"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_court"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_oath"
+    ],
+    [
+     "p_tosafot_ferry",
+     "p_tosafot_sin"
+    ],
+    [
+     "p_tosafot_lion",
+     "p_tosafot_rare_second"
+    ],
+    [
+     "p_tosafot_rare_second",
+     "p_tosafot_court"
+    ],
+    [
+     "p_tosafot_rare_second",
+     "p_tosafot_oath"
+    ],
+    [
+     "p_tosafot_rare_second",
+     "p_tosafot_sin"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "court_rights.husband": "priest",
+      "forced_sin.husband": "priest",
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "israelite",
+      "get_if_not_rise.husband": "priest",
+      "get_rare_by_date.husband": "israelite",
+      "oath_mistaken.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tur/plain": {
+   "authority": "tur",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "field",
+    "how_common"
+   ],
+   "rows": [
+    "p_tur_appease",
+    "p_tur_ferry",
+    "p_tur_ill",
+    "p_tur_rare"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tur_ill",
+     "p_tur_rare"
+    ],
+    [
+     "p_tur_ferry",
+     "p_tur_rare"
+    ],
+    [
+     "p_tur_appease",
+     "p_tur_rare"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "how_common"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "husband"
+     ],
+     "fill": {
+      "get_appease.husband": "israelite",
+      "get_fell_ill.husband": "israelite",
+      "get_ferry.husband": "israelite",
+      "get_rare_by_date.husband": "priest"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "turei_zahav/plain": {
+   "authority": "turei_zahav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_taz_captive"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "yesh_omrim_maggid/maggid_mishneh": {
+   "authority": "yesh_omrim_maggid",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yesh_omrim_man"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_baraita_clauses": {
+   "kind": "dropped_end",
+   "row": "p_baraita_not_rise",
+   "separation": "if_filled",
+   "fills": {
+    "get_if_die_of_illness.husband": "priest",
+    "get_if_not_rise.husband": "israelite"
+   },
+   "reinstated": {
+    "kind": "no_conflict",
+    "on": "schema",
+    "against": []
+   }
+  },
+  "l_captive_clash": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rema_captive": "fits",
+    "p_rema_seized": "fits"
+   }
+  },
+  "l_father_kashya": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "captive_wife.how_common": "middling",
+    "forced_wife.how_common": "common"
+   },
+   "possible": true
+  },
+  "l_meir_kashya": {
+   "kind": "dropped_end",
+   "row": "p_meir_melted",
+   "separation": "if_filled",
+   "fills": {
+    "pitcher_melted.how_common": "common"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "pitcher_melted.how_common"
+    ]
+   }
+  },
+  "l_rambam_man_sin": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "forced_man.how_common": "common",
+    "forced_sin.how_common": "middling"
+   }
+  },
+  "l_rava_court_died": {
+   "kind": "dropped_end",
+   "row": "p_rava_died",
+   "separation": "named",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_court": "no_fit",
+    "p_rava_died": "no_fit"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "get_died.husband",
+     "get_fell_ill.husband"
+    ]
+   }
+  },
+  "l_rava_court_ferry": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_court": "no_fit",
+    "p_rava_ferry_open": "no_fit"
+   },
+   "possible": true
+  },
+  "l_ri_rare": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "how_common"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_ill": "fits_if_filled",
+    "p_rava_lion": "fits_if_filled"
+   }
+  },
+  "l_sa_rare": {
+   "kind": "unresolved",
+   "separation": "if_filled",
+   "fills": {
+    "get_if_not_rise.husband": "israelite",
+    "get_rare_by_date.husband": "priest"
+   }
+  },
+  "l_sa_river_taz": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "field",
+    "how_common"
+   ],
+   "by": "values",
+   "frames": {
+    "p_sa_ferry": "fits_if_filled",
+    "p_sa_river": "fits_if_filled"
+   }
+  },
+  "l_second_died": {
+   "kind": "dropped_end",
+   "row": "p_rava_died",
+   "separation": "if_filled",
+   "fills": {
+    "get_died.husband": "priest",
+    "get_fell_ill.husband": "israelite"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "get_died.husband",
+     "get_fell_ill.husband"
+    ]
+   }
+  },
+  "l_second_ferry": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "how_common"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_ill_second": "fits_if_filled",
+    "p_rava_ferry": "fits_if_filled"
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_altars_animal",
+   "frame": "baraita_az_54a_altars/rabbanan_az_54a",
+   "reading": {
+    "authority": "baraita_az_54a_altars",
+    "reader": "rabbanan_az_54a",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_baraita_animal",
+   "frame": "baraita_az_54a/rami_bar_chama",
+   "reading": {
+    "authority": "baraita_az_54a",
+    "reader": "rami_bar_chama",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_baraita_not_rise",
+   "frame": "baraita_gittin_73a/ravina",
+   "reading": {
+    "authority": "baraita_gittin_73a",
+    "reader": "ravina",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_huna_b_yehoshua_river",
+   "frame": "rav_huna_b_r_yehoshua/plain",
+   "reading": {
+    "authority": "rav_huna_b_r_yehoshua",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_meir_melted",
+   "frame": "r_meir/rabba",
+   "reading": {
+    "authority": "r_meir",
+    "reader": "rabba",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "how_common"
+   ],
+   "on": "named",
+   "fill": {
+    "pitcher_melted.how_common": "common"
+   },
+   "core": []
+  },
+  {
+   "row": "p_mishna_ill_from_now",
+   "frame": "mishna_gittin_76b/plain",
+   "reading": {
+    "authority": "mishna_gittin_76b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_ill_not_get",
+   "frame": "mishna_gittin_76b/plain",
+   "reading": {
+    "authority": "mishna_gittin_76b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_maintenance_achai",
+   "frame": "mishna_ketubot_57a/rav_achai",
+   "reading": {
+    "authority": "mishna_ketubot_57a",
+    "reader": "rav_achai",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_papa_river",
+   "frame": "rav_papa/plain",
+   "reading": {
+    "authority": "rav_papa",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rava_died",
+   "frame": "rava/plain #p_rava_ill_second",
+   "reading": {
+    "authority": "rava",
+    "reader": "plain",
+    "branch": null,
+    "kept": [
+     "p_rava_ill_second"
+    ],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "named",
+   "fill": {
+    "get_died.husband": "israelite",
+    "get_fell_ill.husband": "priest"
+   },
+   "core": []
+  },
+  {
+   "row": "p_ravina_river",
+   "frame": "ravina/plain",
+   "reading": {
+    "authority": "ravina",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_shimon_ox",
+   "frame": "r_shimon/plain",
+   "reading": {
+    "authority": "r_shimon",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_shmuel_ill",
+   "frame": "shmuel/plain",
+   "reading": {
+    "authority": "shmuel",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "field",
+    "how_common",
+    "husband"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "forced_man.how_common",
+   "value": "common",
+   "needed_by": [
+    "rambam/plain",
+    "rava/plain #p_rava_ill",
+    "rava/plain #p_rava_ill_second",
+    "rava/rashba #p_rava_ill",
+    "rava/rashba #p_rava_ill_second",
+    "rava/ritva #p_rava_ill",
+    "rava/ritva #p_rava_ill_second",
+    "rava/tosafot #p_rava_ill",
+    "rava/tosafot #p_rava_ill_second",
+    "l_rambam_man_sin"
+   ]
+  },
+  {
+   "slot": "priests_wife.how_common",
+   "value": "common",
+   "needed_by": [
+    "rambam/plain",
+    "rava/plain #p_rava_ill",
+    "rava/plain #p_rava_ill_second",
+    "rava/rashba #p_rava_ill",
+    "rava/rashba #p_rava_ill_second",
+    "rava/ritva #p_rava_ill",
+    "rava/ritva #p_rava_ill_second",
+    "rava/tosafot #p_rava_ill",
+    "rava/tosafot #p_rava_ill_second",
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "court_rights.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain",
+    "ran/plain",
+    "rava/plain #p_rava_ill",
+    "rava/rashba #p_rava_ill",
+    "rava/tosafot #p_rava_ill"
+   ]
+  },
+  {
+   "slot": "forced_wife.how_common",
+   "value": "middling",
+   "needed_by": [
+    "rava/plain #p_rava_ill_second",
+    "rava/rashba #p_rava_ill_second",
+    "rava/ritva #p_rava_ill",
+    "rava/ritva #p_rava_ill_second",
+    "rava/tosafot #p_rava_ill_second"
+   ]
+  },
+  {
+   "slot": "court_rights.how_common",
+   "value": "middling",
+   "needed_by": [
+    "rava/plain #p_rava_ill_second",
+    "rava/rashba #p_rava_ill_second",
+    "rava/ritva #p_rava_ill_second",
+    "rava/tosafot #p_rava_ill_second"
+   ]
+  },
+  {
+   "slot": "forced_wife.how_common",
+   "value": "common",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "rambam/ran",
+    "shulchan_arukh/plain",
+    "l_father_kashya"
+   ]
+  },
+  {
+   "slot": "forced_wife.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain",
+    "rava/plain #p_rava_ill",
+    "rava/rashba #p_rava_ill",
+    "rava/tosafot #p_rava_ill"
+   ]
+  },
+  {
+   "slot": "priests_wife.how_common",
+   "value": "middling",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "rambam/ran",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "captive_wife.how_common",
+   "value": "common",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "rambam/ran"
+   ]
+  },
+  {
+   "slot": "forced_man.how_common",
+   "value": "middling",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "rambam/ran"
+   ]
+  },
+  {
+   "slot": "forced_sin.how_common",
+   "value": "common",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "rambam/ran"
+   ]
+  },
+  {
+   "slot": "forced_sin.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain",
+    "tosafot/plain #p_tosafot_rare"
+   ]
+  },
+  {
+   "slot": "get_if_not_rise.husband",
+   "value": "priest",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel",
+    "tosafot/plain #p_tosafot_rare_second"
+   ]
+  },
+  {
+   "slot": "get_rare_by_date.husband",
+   "value": "israelite",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel",
+    "tosafot/plain #p_tosafot_rare_second"
+   ]
+  },
+  {
+   "slot": "oath_mistaken.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain",
+    "tosafot/plain #p_tosafot_rare"
+   ]
+  },
+  {
+   "slot": "stadium_ox.how_common",
+   "value": "common",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "rambam/ran"
+   ]
+  },
+  {
+   "slot": "vow_meal.how_common",
+   "value": "rare",
+   "needed_by": [
+    "ran/plain",
+    "rosh/plain"
+   ]
+  },
+  {
+   "slot": "worshipped_animal.how_common",
+   "value": "middling",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "rambam/ran"
+   ]
+  },
+  {
+   "slot": "betrothal_condition.how_common",
+   "value": "common",
+   "needed_by": [
+    "ran/plain"
+   ]
+  },
+  {
+   "slot": "captive_wife.how_common",
+   "value": "middling",
+   "needed_by": [
+    "l_father_kashya"
+   ]
+  },
+  {
+   "slot": "captive_wife.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "court_rights.husband",
+   "value": "israelite",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "court_rights.husband",
+   "value": "priest",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_rare_second"
+   ]
+  },
+  {
+   "slot": "forced_sin.how_common",
+   "value": "middling",
+   "needed_by": [
+    "l_rambam_man_sin"
+   ]
+  },
+  {
+   "slot": "forced_sin.husband",
+   "value": "priest",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_rare_second"
+   ]
+  },
+  {
+   "slot": "get_appease.how_common",
+   "value": "common",
+   "needed_by": [
+    "ran/plain"
+   ]
+  },
+  {
+   "slot": "get_fell_ill.husband",
+   "value": "israelite",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_rare_second"
+   ]
+  },
+  {
+   "slot": "get_fell_ill.husband",
+   "value": "priest",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "get_ferry.husband",
+   "value": "israelite",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_rare_second"
+   ]
+  },
+  {
+   "slot": "get_ferry.husband",
+   "value": "priest",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "get_if_not_rise.husband",
+   "value": "israelite",
+   "needed_by": [
+    "l_sa_rare"
+   ]
+  },
+  {
+   "slot": "get_rare_by_date.husband",
+   "value": "priest",
+   "needed_by": [
+    "l_sa_rare"
+   ]
+  },
+  {
+   "slot": "groom_maintenance.husband",
+   "value": "israelite",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "land_river.husband",
+   "value": "israelite",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "oath_mistaken.husband",
+   "value": "priest",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_rare_second"
+   ]
+  },
+  {
+   "slot": "oath_prevented.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "oath_prevented.husband",
+   "value": "israelite",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "pitcher_fall.how_common",
+   "value": "middling",
+   "needed_by": [
+    "chachamim_bk_29a/r_yochanan"
+   ]
+  },
+  {
+   "slot": "pitcher_fall.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "pitcher_fall.husband",
+   "value": "israelite",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "stadium_ox.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "vow_extorted.how_common",
+   "value": "rare",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "vow_extorted.husband",
+   "value": "israelite",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "vow_meal.husband",
+   "value": "israelite",
+   "needed_by": [
+    "shulchan_arukh/beit_shmuel"
+   ]
+  },
+  {
+   "slot": "worshipped_animal.how_common",
+   "value": "common",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  }
+ ]
+}

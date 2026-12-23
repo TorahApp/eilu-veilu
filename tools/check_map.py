@@ -79,8 +79,9 @@ REF = re.compile("^(" + "|".join([
     rf"{TRACTATE} \d+[ab]:\d+",
     # Commentary printed on the Talmud page (Ran on Nedarim): daf, Gemara segment, comment.
     rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
-    # Ran on the Rif (e.g. Gittin) and Rabbeinu Yonah on the Rif: folio, then comment. Tosafot Rid, Rashba, Meiri: daf, comment
-    rf"(Ran|Tosafot Rid|Rabbeinu Yonah|Rashba|Meiri) on {TRACTATE} \d+[ab]:\d+",
+    # Ran on the Rif (e.g. Gittin) and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
+    rf"(Ran|Tosafot Rid|Rabbeinu Yonah|Rashba|Ritva|Meiri) on {TRACTATE} \d+[ab]:\d+",
+    rf"Jerusalem Talmud {TRACTATE} \d+:\d+:\d+",  # chapter, halakha, segment
     rf"Rif {TRACTATE} \d+[ab]:\d+",  # folio of the Rif, then paragraph
     rf"Rosh on {TRACTATE} \d+:\d+:\d+",  # chapter, siman, paragraph
     rf"Tur, ({SA_SECTION}|Yoreh Deah) \d+:\d+",  # the API spells the Tur's section without the apostrophe
@@ -89,7 +90,7 @@ REF = re.compile("^(" + "|".join([
     rf"{SHULCHAN_ARUKH} \d+:\d+",
     rf"Beit Yosef, {SA_SECTION} \d+:\d+:\d+",
     rf"{SA_COMMENTARIES} on {SHULCHAN_ARUKH} {LOC}",
-    rf"(Magen Avraham|Mishnah Berurah) \d+:\d+",
+    rf"(Magen Avraham|Mishnah Berurah|Beit Shmuel|Chelkat Mechokek) \d+:\d+",
 ]) + ")$")
 
 

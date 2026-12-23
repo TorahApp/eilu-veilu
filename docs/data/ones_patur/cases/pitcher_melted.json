@@ -1,0 +1,57 @@
+{
+ "case": {
+  "id": "pitcher_melted",
+  "title": "Pitcher melted by itself",
+  "summary": "A pitcher melted on his shoulder, with no fall and no stumble, and did damage.",
+  "refs": [
+   "Bava Kamma 28b:17",
+   "Bava Kamma 28b:18"
+  ],
+  "features": {
+   "question": "pay",
+   "field": "money"
+  },
+  "features_note": "Rashi calls the melted pitcher compulsion: 'נימוחה הכד מעצמה על כתיפו דהוי אונס' (28b:17:3)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_melted",
+   "authority": "r_meir",
+   "case": "pitcher_melted",
+   "stance": "ein",
+   "according_to": "rabba",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 28b:17"
+   ],
+   "quote_he": "אין, מחייב היה רבי מאיר אפילו אזנה בידו",
+   "note": "R. Yehuda makes him liable only if he means to lower it from his shoulder. Rabba agrees with Abaye that then R. Meir makes him liable even if it melted by itself."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_kashya",
+   "type": "contradicts",
+   "from": "p_meir_melted",
+   "to": "p_meir_wind",
+   "refs": [
+    "Bava Kamma 28b:18",
+    "Bava Kamma 28b:19"
+   ],
+   "quote_he": "אמאי? אנוס הוא, ואונס רחמנא פטריה",
+   "evidence": "stam_attributes",
+   "note": "Why should he be liable? And you cannot say that the exemption is only from death: in the baraita R. Meir himself exempts an unusual wind.",
+   "resolution": {
+    "outcome": "teyuvta",
+    "refs": [
+     "Bava Kamma 29a:3"
+    ],
+    "quote_he": "אלא אמר אביי: בתרתי פליגי",
+    "evidence": "amora_attributes",
+    "according_to": "abaye",
+    "note": "Rabba's reading is dropped. Abaye explains the dispute another way: whether one who stumbles is negligent."
+   }
+  }
+ ]
+}

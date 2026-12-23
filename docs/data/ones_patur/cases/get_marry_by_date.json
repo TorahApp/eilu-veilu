@@ -1,0 +1,58 @@
+{
+ "case": {
+  "id": "get_marry_by_date",
+  "title": "Not married by the date",
+  "summary": "'If I do not marry within thirty days, let it be a get.' When the thirty days came he said: but I am working at it.",
+  "refs": [
+   "Gittin 34a:12",
+   "Gittin 34a:13",
+   "Gittin 34a:14"
+  ],
+  "features": {
+   "question": "condition",
+   "field": "get"
+  },
+  "features_note": "No source read gives how common this is. Where there is no claim in a get, the Gemara's reason is the enactment for modest and loose women (Ketubot 2b:14)."
+ },
+ "positions": [
+  {
+   "id": "p_gemara_marry",
+   "authority": "gemara_gittin_34a",
+   "case": "get_marry_by_date",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "get"
+     ]
+    },
+    "text": "Said of a get: 'אין אונס בגיטין'."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 34a:13",
+    "Gittin 34a:14"
+   ],
+   "quote_he": "אי משום אונסא – אין אונס בגיטין",
+   "note": "Said without a name. Rabbeinu Chananel proves from it that the first version of Rava is the law (Tosafot on Ketubot 3a:5:1). Whether his words show that he does not want the get is another question, the dispute of Abaye and Rava."
+  },
+  {
+   "id": "p_rava_marry_mind",
+   "authority": "rava",
+   "case": "get_marry_by_date",
+   "stance": "not_this_principle",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Ketubot 2b:7"
+   ],
+   "quote_he": "דאלמא כל מאן דאמר נאנסתי גלויי דעתא הוא וגטו בטל לרבא",
+   "note": "According to Rava the get is void because he has shown his mind, not because of the compulsion."
+  }
+ ],
+ "links": []
+}

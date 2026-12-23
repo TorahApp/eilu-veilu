@@ -1,0 +1,135 @@
+{
+ "case": {
+  "id": "vow_extorted",
+  "title": "Vow made to extortioners",
+  "summary": "Extortioners or lawless tax collectors make him vow or swear.",
+  "refs": [
+   "Nedarim 27b:9",
+   "Nedarim 28a:1",
+   "Nedarim 28a:2",
+   "Nedarim 28a:3",
+   "Nedarim 28a:8",
+   "Mishneh Torah, Vows 4:1",
+   "Mishneh Torah, Oaths 3:1",
+   "Shulchan Arukh, Yoreh De'ah 232:14"
+  ],
+  "features": {
+   "question": "vow",
+   "field": "vow"
+  },
+  "features_note": "The compulsion is in the making of the vow, not in the keeping of it. The Mishna (Nedarim 27b:9) gives no reason; the Gemara rests it on compulsion: 'לגבי אונסין שאני' (28a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_extorted",
+   "authority": "rambam",
+   "case": "vow_extorted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Oaths 3:1",
+    "Mishneh Torah, Vows 4:1",
+    "Mishneh Torah, Vows 4:2"
+   ],
+   "quote_he": "ואחד הנשבע מתחלתו באנס",
+   "note": "In vows this is how he explains 'vows of compulsion', and he requires him to have a permitted meaning in his heart (Vows 4:2)."
+  },
+  {
+   "id": "p_sa_extorted",
+   "authority": "shulchan_arukh",
+   "case": "vow_extorted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 232:14",
+    "Shulchan Arukh, Yoreh De'ah 232:15"
+   ],
+   "quote_he": "הנודר או הנשבע לאנס לא הוי נדר ולא שבועה",
+   "note": "He too has him think of a permitted meaning. One tortured until he swore to pay is not bound at all (232:15)."
+  },
+  {
+   "id": "p_rema_extorted",
+   "authority": "rema",
+   "case": "vow_extorted",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 232:14"
+   ],
+   "quote_he": "אין באותו חרם כלום ואפי' בטול בלב אינו צריך",
+   "note": "When they order a ban over something unlawful he need not even cancel it in his heart. If they would find out that he broke it, it is forbidden because of the desecration of the Name."
+  },
+  {
+   "id": "p_ritva_extorted",
+   "authority": "ritva",
+   "case": "vow_extorted",
+   "stance": "split",
+   "conditions": "If the matter is money, as when they forced him to swear to pay them, the oath binds him. If it is not about money and his life was threatened, he is exempt.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Nedarim 27a:2"
+   ],
+   "quote_he": "אם על דבר של ממון הוא כגון שאנסוהו ונשבע לתת להם כך וכך הרי הוא חייב בשבועתו",
+   "note": "He is stricter with one who swore under compulsion over money than with one who swore freely and was then prevented, since the second never had such a thing in mind. The Shulchan Arukh rules otherwise for one tortured until he swore to pay (Yoreh De'ah 232:15)."
+  },
+  {
+   "id": "p_hillel_extorted",
+   "authority": "beit_hillel",
+   "case": "vow_extorted",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 28a:8",
+    "Nedarim 28a:1",
+    "Nedarim 28a:2",
+    "Nedarim 28a:3"
+   ],
+   "quote_he": "ואף על גב דסבירא לן דברים שבלב אינן דברים — לגבי אונסין שאני",
+   "note": "By an oath too, even if he offers it himself, and even what he adds to what they asked. The Gemara: he thinks 'today' in his heart, and under compulsion that counts."
+  },
+  {
+   "id": "p_shammai_extorted",
+   "authority": "beit_shammai",
+   "case": "vow_extorted",
+   "stance": "split",
+   "conditions": "A vow they made him take does not bind. An oath does, and so does what he adds of himself.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 28a:1",
+    "Nedarim 27b:9",
+    "Nedarim 28a:2",
+    "Nedarim 28a:3",
+    "Nedarim 28a:8"
+   ],
+   "quote_he": "חוץ מבשבועה",
+   "note": "The Ran: an oath is graver, since the Torah says of it 'he shall not be cleared' (28a:1:1); and what he adds he vowed of himself (28a:3:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_hillel_shammai",
+   "type": "opposes",
+   "from": "p_hillel_extorted",
+   "to": "p_shammai_extorted",
+   "refs": [
+    "Nedarim 28a:1"
+   ],
+   "quote_he": "ובית הלל אומרים: אף בשבועה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

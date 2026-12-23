@@ -292,7 +292,12 @@ before taking it as Karo's. A gloss worth recording goes in its own `rema` row.
 Refs: `Mishneh Torah, Sales 22:1` (chapter, halakha), `Shulchan Arukh, Choshen
 Mishpat 209:4` (siman, se'if), and commentaries in their Sefaria form, e.g.
 `Maggid Mishneh on Mishneh Torah, Sales 22:1:1`, `Beit Yosef, Orach Chayim
-397:10:1`, `Siftei Kohen on Shulchan Arukh, Choshen Mishpat 209:4:1`. Direct
+397:10:1`, `Siftei Kohen on Shulchan Arukh, Choshen Mishpat 209:4:1`, `Beit Shmuel
+145:10` and `Chelkat Mechokek 144:1` (siman, comment, on Even HaEzer). The
+Yerushalmi is cited by chapter, halakha and segment (`Jerusalem Talmud Gittin
+7:6:3`), so far only in tractates that also have a Bavli (not Zeraim), and the
+novellae of the Rashba and the Ritva by daf and comment (`Rashba on Ketubot
+2b:7`). Direct
 Shulchan Arukh and Mishneh Torah refs must cite a single segment
 (`<work>, <part/book> <siman>:<seif>` or `<chapter>:<halakha>`): ranges
 (`209:4-5`), siman- or chapter-only refs (`209`), and multi-segment refs

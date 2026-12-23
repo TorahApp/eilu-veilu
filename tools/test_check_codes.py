@@ -27,7 +27,9 @@ class RefPattern(unittest.TestCase):
                     "Rabbeinu Yonah on Berakhot 6a:4", "Rif Rosh Hashanah 7b:2",
                     "Rosh on Rosh Hashanah 3:11:2", "Tur, Orach Chayim 589:1", "Tur, Yoreh Deah 333:1",
                     "Rashba on Bava Kamma 66b:5", "Meiri on Bava Kamma 93b:5",
-                    "Hasagot HaRaavad on Mishneh Torah, Robbery and Lost Property 2:7:1"]:
+                    "Hasagot HaRaavad on Mishneh Torah, Robbery and Lost Property 2:7:1",
+                    "Jerusalem Talmud Gittin 7:6:3", "Ritva on Ketubot 3a:4", "Beit Shmuel 145:10",
+                    "Chelkat Mechokek 144:1"]:
             self.assertRegex(ref, REF)
 
     def test_rejects_malformed(self):
@@ -35,7 +37,9 @@ class RefPattern(unittest.TestCase):
                     "Shulchan Arukh, Choshen Mishpat 209:4:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1",
                     "Rashi on Mishneh Torah, Sales 22:1:1", "Tosafot on Eruvin 37b:14",
                     "Tosafot Rid on Pesachim 53a", "Rabbeinu Yonah on Berakhot 6a", "Rif Rosh Hashanah 7b", "Rosh on Rosh Hashanah 3:11", "Tur, Orach Chayim 589",
-                    "Rashba on Bava Kamma 66b", "Meiri on Bava Kamma 93b:5:1", "Hasagot HaRaavad on Mishneh Torah, Theft 1:11"]:
+                    "Rashba on Bava Kamma 66b", "Meiri on Bava Kamma 93b:5:1", "Hasagot HaRaavad on Mishneh Torah, Theft 1:11",
+                    "Jerusalem Talmud Gittin 7:6", "Jerusalem Talmud Gittin 45b:3", "Beit Shmuel 145",
+                    "Jerusalem Talmud Demai 1:1:1"]:
             self.assertNotRegex(ref, REF)
 
 

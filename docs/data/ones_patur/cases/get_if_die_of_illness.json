@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "get_if_die_of_illness",
+  "title": "House fell on him",
+  "summary": "'This is your get from today if I die of this illness', and a house fell on him or a snake bit him.",
+  "refs": [
+   "Gittin 73a:7",
+   "Gittin 73a:8"
+  ],
+  "features": {
+   "question": "condition",
+   "field": "get",
+   "how_common": "rare"
+  },
+  "features_note": "Rashi: 'דאונסא דלא שכיח הוא' (73a:7:1)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_die",
+   "authority": "baraita_gittin_73a",
+   "case": "get_if_die_of_illness",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "how_common": [
+      "rare"
+     ]
+    },
+    "text": "Rashi: because it is not common (דאונסא דלא שכיח)."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Gittin 73a:7:1",
+    "Gittin 73a:7"
+   ],
+   "quote_he": "דאונסא דלא שכיח הוא ולא מסיק אדעתיה",
+   "note": "The baraita: not a get. Rashi: so rare a thing did not cross his mind, and he meant only death through the illness."
+  },
+  {
+   "id": "p_baraita_die_ramban",
+   "authority": "baraita_gittin_73a",
+   "case": "get_if_die_of_illness",
+   "stance": "not_this_principle",
+   "according_to": "ran",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Gittin 35a:5"
+   ],
+   "quote_he": "דבהדיא אמר מחולי זה וכיון שנשכו נחש הרי לא מת מאותו חולי",
+   "note": "The Ramban, as the Ran gives him: even if a man does think of rare things, he said 'of this illness', and he did not die of it."
+  },
+  {
+   "id": "p_rambam_die",
+   "authority": "rambam",
+   "case": "get_if_die_of_illness",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Divorce 9:17"
+   ],
+   "quote_he": "אם מתי מחלי זה ונפל עליו בית או נשכו נחש או טרפו ארי וכיוצא בזה ומת אינו גט",
+   "note": "Our placing: he rules that it is not a get and gives no reason. The Maggid Mishneh (9:17:1) explains the passage as the Ramban and the Rashba do, that the condition was not met, but does not say that this is the Rambam's reason."
+  },
+  {
+   "id": "p_sa_die",
+   "authority": "shulchan_arukh",
+   "case": "get_if_die_of_illness",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 145:6"
+   ],
+   "quote_he": "ונפל עליו בית או נשכו נחש או טרפו ארי וכיוצא בזה ומת אינו גט",
+   "note": "Our placing: he copies the Rambam's words and gives no reason."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_baraita_die_readings",
+   "type": "alternative_reading",
+   "from": "p_baraita_die",
+   "to": "p_baraita_die_ramban",
+   "refs": [
+    "Ran on Gittin 35a:5"
+   ],
+   "quote_he": "והשתא קשיא טובא לרש\"י ז\"ל",
+   "evidence": "commentator",
+   "note": "The Ran objects to Rashi and prefers the Ramban's reading."
+  }
+ ]
+}

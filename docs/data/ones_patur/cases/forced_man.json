@@ -1,0 +1,149 @@
+{
+ "case": {
+  "id": "forced_man",
+  "title": "A man forced",
+  "summary": "A man was forced into a forbidden union. Is his compulsion a claim?",
+  "refs": [
+   "Yevamot 53b:12",
+   "Mishneh Torah, Forbidden Intercourse 1:9"
+  ],
+  "features": {
+   "question": "punish",
+   "field": "prohibition"
+  }
+ },
+ "positions": [
+  {
+   "id": "p_rava_man",
+   "authority": "rava",
+   "case": "forced_man",
+   "stance": "ein",
+   "conditions": "For the man in a forbidden union, since the act needs his will.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 53b:12"
+   ],
+   "quote_he": "אין אונס לערוה! לפי שאין קישוי אלא לדעת",
+   "note": "Tosafot: gentiles press him to the woman and he does nothing of himself; since arousal is with his mind, he is as one who does an act and must give up his life (53b:12:2)."
+  },
+  {
+   "id": "p_rambam_man",
+   "authority": "rambam",
+   "case": "forced_man",
+   "stance": "ein",
+   "conditions": "For the man in a forbidden union, since the act needs his will.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 20:3",
+    "Mishneh Torah, Forbidden Intercourse 1:9"
+   ],
+   "quote_he": "איש שאנסוהו עד שבא על הערוה חיב מיתת בית דין שאין קשוי אלא לדעת",
+   "note": "The Kesef Mishneh: he has the standing of one who did it willingly, though without warning the court does not put him to death (20:3:1)."
+  },
+  {
+   "id": "p_yesh_omrim_man",
+   "authority": "yesh_omrim_maggid",
+   "case": "forced_man",
+   "stance": "yesh",
+   "conditions": "When he was threatened with death.",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 1:9:2"
+   ],
+   "quote_he": "דכיון שמחמת האונס יהב אדעתיה ונתקשה אף הוא פטור בדיני אדם",
+   "note": "They place Rava's saying where he was seized without fear of death."
+  },
+  {
+   "id": "p_raavad_man",
+   "authority": "raavad",
+   "case": "forced_man",
+   "stance": "yesh",
+   "conditions": "Where the arousal was permitted and the compulsion came afterwards.",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 1:9:2"
+   ],
+   "quote_he": "יש אונס שהוא פטור",
+   "note": "The Maggid Mishneh quotes only the opening words of his note, and explains: he was aroused in a permitted way and was then compelled. He thinks that the Rambam agrees."
+  },
+  {
+   "id": "p_rema_man",
+   "authority": "rema",
+   "case": "forced_man",
+   "stance": "not_this_principle",
+   "conditions": "When he was already aroused.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 157:1"
+   ],
+   "quote_he": "או שהוא כבר מוקשה ורוצים לאנס אותו לערוה אין צריך ליהרג",
+   "note": "Whether he must give up his life, not whether he is punished afterwards. His source is Tosafot and the Ran, through the Beit Yosef."
+  },
+  {
+   "id": "p_tosafot_man",
+   "authority": "tosafot",
+   "case": "forced_man",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Yevamot 53b:12:2"
+   ],
+   "quote_he": "או שהיה כבר מקושה או שיודע שלא יתקשה אין חייב למסור עצמו כיון שהוא אינו עושה שום מעשה",
+   "note": "Whether he must give up his life: he need not, because he does no act, like the ground (קרקע עולם). That is another ground than compulsion."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_man",
+   "type": "rules_like",
+   "from": "p_rambam_man",
+   "to": "p_rava_man",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 20:3:1"
+   ],
+   "quote_he": "אמר רבא אין אונס לערוה לפי שאין קישוי אלא לדעת והוצרך רבינו",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  },
+  {
+   "id": "l_rambam_man_sin",
+   "type": "contradicts",
+   "from": "p_rambam_man",
+   "to": "p_rambam_sin",
+   "raised_by": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 20:3:1"
+   ],
+   "quote_he": "וק״ל שאע״פ שהוא עושה מעשה כיון שהוא אנוס דין הוא שיפטר",
+   "evidence": "commentator",
+   "note": "The Kesef Mishneh asks: one who does an act with his hands under compulsion is exempt, even where he should have given up his life. Why is this worse?",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kessef Mishneh on Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 20:3:1"
+    ],
+    "quote_he": "וכיון שנתקשה ודאי מרוצה הוא ולפיכך חייב",
+    "evidence": "commentator",
+    "according_to": "kesef_mishneh",
+    "note": "He offers the answer as possible ('ואפשר לומר'): an act of the hands can be done against one's will, but arousal cannot, so Rava says that compulsion does not apply to it at all. He then draws a consequence and leaves that needing study ('וצ\"ע'): a man already aroused for his wife who was forced to come upon a forbidden woman is exempt, and one who was forced to become aroused is liable."
+   }
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "pitcher_fall",
+  "title": "He stumbled and it broke",
+  "summary": "His pitcher broke in the street, or his camel fell, because he stumbled, and someone was hurt.",
+  "refs": [
+   "Bava Kamma 28b:19",
+   "Bava Kamma 29a:3",
+   "Bava Kamma 29a:4",
+   "Bava Kamma 29a:5"
+  ],
+  "features": {
+   "question": "pay",
+   "field": "money"
+  }
+ },
+ "positions": [
+  {
+   "id": "p_meir_fall",
+   "authority": "r_meir",
+   "case": "pitcher_fall",
+   "stance": "not_this_principle",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 29a:4"
+   ],
+   "quote_he": "מר סבר: נתקל פושע הוא",
+   "note": "He makes him liable because one who stumbles is negligent, not because compulsion does not exempt. After the fall he is liable for a hazard that he abandoned (29a:5)."
+  },
+  {
+   "id": "p_sages_fall",
+   "authority": "chachamim_bk_29a",
+   "case": "pitcher_fall",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 31a:5",
+    "Bava Kamma 29a:4"
+   ],
+   "quote_he": "לרבנן, דאמרי אנוס הוא, ופטור",
+   "note": "R. Yochanan says it of the Sages who dispute with R. Meir. Abaye puts it so: one who stumbles is not negligent (29a:4). They exempt him in human law and hold him liable in the law of Heaven (29a:1)."
+  },
+  {
+   "id": "p_yehuda_fall",
+   "authority": "r_yehuda",
+   "case": "pitcher_fall",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Bava Kamma 29a:5:1"
+   ],
+   "quote_he": "ונתקל ונשברה פטור דנתקל לאו פושע הוא",
+   "note": "Liable only if he means it."
+  },
+  {
+   "id": "p_rambam_fall",
+   "authority": "rambam",
+   "case": "pitcher_fall",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Damages to Property 13:7"
+   ],
+   "quote_he": "פטור מדיני אדם לפי שאנוס הוא"
+  },
+  {
+   "id": "p_sa_fall",
+   "authority": "shulchan_arukh",
+   "case": "pitcher_fall",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 412:4"
+   ],
+   "quote_he": "פטור מדיני אדם דה\"ל מפקיר נזקיו לאחר נפילת אונס"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_fall",
+   "type": "rules_like",
+   "from": "p_rambam_fall",
+   "to": "p_sages_fall",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Damages to Property 13:7:1"
+   ],
+   "quote_he": "כר\"י דמתניתין וכחכמים דברייתא",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}
