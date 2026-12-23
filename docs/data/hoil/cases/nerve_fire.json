@@ -1,0 +1,80 @@
+{
+ "case": {
+  "id": "nerve_fire",
+  "title": "The nerve cooked in milk",
+  "summary": "A man cooks the sciatic nerve in milk on a festival and eats it. The baraita gives him five sets of lashes, one of them for lighting the fire. Abaye asks Rabba: since the fire could serve his own needs, he should be free of that one. Rabba takes the fire off the list and puts another lashing in its place. The one that stands at the end is for burning wood of the Temple, and the Gemara gives it with no name.",
+  "refs": [
+   "Pesachim 47b:9",
+   "Pesachim 48a:5",
+   "Pesachim 47b:6",
+   "Pesachim 48a:7",
+   "Tosafot on Pesachim 47b:6:2",
+   "Tosafot on Pesachim 47b:6:1"
+  ],
+  "features": {
+   "question": "liability",
+   "result": "lenient",
+   "act": "none",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "'הואיל דחזי ליה לצרכו' (Pesachim 47b:6)."
+ },
+ "positions": [
+  {
+   "id": "p_nerve_no",
+   "authority": "baraita_nerve_milk",
+   "case": "nerve_fire",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 47b:6"
+   ],
+   "quote_he": "ואי אמרינן ״הואיל״ — אהבערה לא ליחייב, הואיל דחזי ליה לצרכו"
+  },
+  {
+   "id": "p_nerve_hekdesh",
+   "authority": "baraita_nerve_milk",
+   "case": "nerve_fire",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 48a:7"
+   ],
+   "quote_he": "אפיק הבערה, ועייל עצי הקדש",
+   "note": "The fifth is not for the fire at all but for burning wood of the Temple. The nerve of a carcass, set-aside wood and wood of an asherah were tried first."
+  },
+  {
+   "id": "p_rabba_nerve",
+   "authority": "rabba",
+   "case": "nerve_fire",
+   "stance": "yesh",
+   "according_to": "riva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 47b:6:2",
+    "Tosafot on Pesachim 47b:6:1"
+   ],
+   "quote_he": "מכאן מוכיח ריב\"א דרבה דאמר הואיל היינו אפילו לבית שמאי אמר",
+   "note": "The baraita follows Beit Shammai, who do not say that fire permitted for food is permitted for other needs (mitoch): so Tosafot just before (47b:6:1). Abaye's question assumes that 'since' would help even for them."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_nerve",
+   "type": "defeats_inference",
+   "from": "p_nerve_hekdesh",
+   "to": "p_nerve_no",
+   "refs": [
+    "Pesachim 48a:7"
+   ],
+   "quote_he": "אלא: אפיק הבערה, ועייל עצי הקדש",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

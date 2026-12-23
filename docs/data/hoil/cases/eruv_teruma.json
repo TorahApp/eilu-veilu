@@ -1,0 +1,93 @@
+{
+ "case": {
+  "id": "eruv_teruma",
+  "title": "An Israelite's eruv of teruma",
+  "summary": "Then why does Sumchus not let an Israelite use teruma? He too could ask a sage. If he did, the food would go back to being untithed. He could separate teruma again, from elsewhere or from within it; the Gemara weighs this, and ends that Sumchus holds with those who keep the Sages' bans in force at twilight, when the eruv takes hold.",
+  "refs": [
+   "Eruvin 30b:9",
+   "Eruvin 30b:10",
+   "Eruvin 30b:8",
+   "Eruvin 30b:11"
+  ],
+  "features": {
+   "question": "status",
+   "result": "lenient",
+   "act": "needed",
+   "whose": "his"
+  },
+  "features_note": "Rashi: 'והגבהת תרומה שבות היא' (Eruvin 30b:11:3): he would still have to separate teruma. The Gemara does not count the steps, so whether it is one 'since' or two is blank."
+ },
+ "positions": [
+  {
+   "id": "p_sumchus_teruma_first",
+   "authority": "sumchus",
+   "case": "eruv_teruma",
+   "stance": "ein",
+   "conditions": "since even after he asked it would be untithed",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 30b:8"
+   ],
+   "quote_he": "אי מתשיל עלה — הדרא לטיבלא"
+  },
+  {
+   "id": "p_sumchus_teruma",
+   "authority": "sumchus",
+   "case": "eruv_teruma",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "act": [
+      "needed"
+     ]
+    },
+    "text": "where he would first have to separate teruma, which is forbidden at twilight"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 30b:11"
+   ],
+   "quote_he": "כל דבר שהוא משום שבות גזרו עליו בין השמשות"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_teruma_final",
+   "type": "alternative_reading",
+   "from": "p_sumchus_teruma",
+   "to": "p_sumchus_teruma_first",
+   "refs": [
+    "Eruvin 30b:11"
+   ],
+   "quote_he": "ומאי פסקא? אלא, סומכוס סבר לה כרבנן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_teruma_nazir",
+   "type": "contradicts",
+   "from": "p_sumchus_teruma",
+   "to": "p_sumchus_nazir",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Eruvin 30b:11"
+    ],
+    "quote_he": "כל דבר שהוא משום שבות גזרו עליו בין השמשות",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Released wine can be drunk at once. From released produce he would have to separate teruma anew, and that is forbidden at twilight."
+   },
+   "refs": [
+    "Eruvin 30b:8"
+   ],
+   "quote_he": "אי הכי, תרומה נמי אפשר דמיתשיל עילויה?",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

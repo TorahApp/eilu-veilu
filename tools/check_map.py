@@ -81,7 +81,7 @@ REF = re.compile("^(" + "|".join([
     # Commentary printed on the Talmud page (Ran on Nedarim): daf, Gemara segment, comment.
     rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
     # Ran (e.g. Gittin), Nimukei Yosef, Shiltei HaGiborim and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
-    rf"(Ran|Nimukei Yosef|Shiltei HaGiborim|Tosafot Rid|Tosafot HaRosh|Tosafot Yeshanim|Shita Mekubetzet|Rabbeinu Yonah|Rashba|Ritva|Meiri|Rav Nissim Gaon) on {TRACTATE} \d+[ab]:\d+",
+    rf"(Ran|Nimukei Yosef|Shiltei HaGiborim|Tosafot Rid|Tosafot HaRosh|Tosafot Yeshanim|Shita Mekubetzet|Rabbeinu Yonah|Rabbeinu Chananel|Rashba|Ritva|Meiri|Rav Nissim Gaon) on {TRACTATE} \d+[ab]:\d+",
     rf"Chiddushei Ramban on {TRACTATE} \d+[ab]:\d+",  # daf, comment
     # The Ba'al HaMaor and the Ramban's answers to him: folio of the Rif, then paragraph
     rf"(HaMaor HaKatan|HaMaor HaGadol|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",

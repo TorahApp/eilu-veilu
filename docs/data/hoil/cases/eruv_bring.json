@@ -1,0 +1,63 @@
+{
+ "case": {
+  "id": "eruv_bring",
+  "title": "An eruv left at home",
+  "summary": "Why must a man carry his eruv out to its place, and wait there until dark? He could bring it there if he wished, so let it count as brought.",
+  "refs": [
+   "Eruvin 33b:9",
+   "Eruvin 34a:1",
+   "Eruvin 34a:2"
+  ],
+  "features": {
+   "question": "status",
+   "result": "lenient",
+   "act": "needed",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "'אף על גב דלא אמטייה — כמאן דאמטייה דמי' (Eruvin 34a:1): the act not done is the carrying."
+ },
+ "positions": [
+  {
+   "id": "p_bring_no",
+   "authority": "mishna_eruvin_38a",
+   "case": "eruv_bring",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 34a:1"
+   ],
+   "quote_he": "נימא: כיון דאי בעי אמטויי מצי ממטי ליה, אף על גב דלא אמטייה — כמאן דאמטייה דמי",
+   "note": "Asked by Rav bar Shabba of Rav Papa, against R. Yirmeya."
+  },
+  {
+   "id": "p_bring_decree",
+   "authority": "mishna_eruvin_38a",
+   "case": "eruv_bring",
+   "stance": "not_this_principle",
+   "according_to": "r_zeira",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 34a:2"
+   ],
+   "quote_he": "גזירה משום יום טוב שחל להיות אחר שבת",
+   "note": "A decree, for the year when the festival falls after Shabbat and he could not bring it. So the Mishna does not show that 'since' is refused."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bring",
+   "type": "defeats_inference",
+   "from": "p_bring_decree",
+   "to": "p_bring_no",
+   "refs": [
+    "Eruvin 34a:2"
+   ],
+   "quote_he": "אמר רבי זירא: גזירה משום יום טוב שחל להיות אחר שבת",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

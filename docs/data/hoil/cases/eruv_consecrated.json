@@ -1,0 +1,60 @@
+{
+ "case": {
+  "id": "eruv_consecrated",
+  "title": "An eruv of consecrated bread",
+  "summary": "A man vowed not to eat a loaf: he may use it for an eruv, since someone else could eat it. If he consecrated it, he may not, since neither he nor anyone else may eat it. R. Acha asks: but cannot a man have his consecration released by a sage? The Yerushalmi records no answer. R. Maisha then asks something else, from a post made of an idol's wood, and R. Elazar answers only that. We found no text that ties this to Rabba and Rav Chisda. Placing it on this map is our own reading.",
+  "refs": [
+   "Jerusalem Talmud Eruvin 3:1:9"
+  ],
+  "features": {
+   "question": "status",
+   "result": "lenient",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "He is the one who could ask: 'ואין אדם נשאל על הקדישו' (Jerusalem Talmud Eruvin 3:1:9). The Penei Moshe compares the wine of a nazir. Whether asking a sage is an act that is lacking is disputed elsewhere, so that is blank."
+ },
+ "positions": [
+  {
+   "id": "p_consecrated_unfit",
+   "authority": "yerushalmi_eruvin_3_1",
+   "case": "eruv_consecrated",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Eruvin 3:1:9"
+   ],
+   "quote_he": "הקדישו אין מערבין בו. שלא הוא ולא אחר ראויין לאוכלו",
+   "note": "The reason given is what the bread is now: no one may eat it. It says nothing of what could be."
+  },
+  {
+   "id": "p_consecrated_acha",
+   "authority": "yerushalmi_eruvin_3_1",
+   "case": "eruv_consecrated",
+   "stance": "ein",
+   "according_to": "r_acha_yerushalmi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Eruvin 3:1:9"
+   ],
+   "quote_he": "רבי אחא בעי. ואין אדם נשאל על הקדישו",
+   "note": "R. Acha's question: the ruling does not reckon with it that he could have a sage release it. No answer is given."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_consecrated",
+   "type": "alternative_reading",
+   "from": "p_consecrated_acha",
+   "to": "p_consecrated_unfit",
+   "refs": [
+    "Jerusalem Talmud Eruvin 3:1:9"
+   ],
+   "quote_he": "רבי אחא בעי",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

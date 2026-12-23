@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "troops_calf",
+  "title": "A calf for the raiders",
+  "summary": "A troop came to plunder the town on a festival. Shimon HaTimni and the townsmen slaughtered a calf, fed the raiders and sent them off in peace. R. Yehuda b. Bava tells him that their gain is lost in their punishment, for the Torah says 'for you', and not for gentiles. The Gemara asks this against Rav Huna: they too could have eaten some of the calf. Rav Yosef: it was an animal that they could not eat.",
+  "refs": [
+   "Beitzah 21a:12",
+   "Beitzah 21a:13",
+   "Beitzah 21a:14",
+   "Turei Zahav on Shulchan Arukh, Orach Chayim 512:6"
+  ],
+  "features": {
+   "question": "permitted",
+   "result": "lenient",
+   "whose": "his",
+   "need": "pressing"
+  },
+  "features_note": "'הא חזי למיכל מיניה' (Beitzah 21a:13): the townsmen could eat of it. The need: 'ובקשה לחטוף את כל העיר' (21a:12)."
+ },
+ "positions": [
+  {
+   "id": "p_bava_calf_verse",
+   "authority": "r_yehuda_b_bava",
+   "case": "troops_calf",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 21a:13"
+   ],
+   "quote_he": "שהרי אמרה תורה: ״לכם״ — ולא לגוים",
+   "note": "His own words name only the verse."
+  },
+  {
+   "id": "p_bava_calf_no",
+   "authority": "r_yehuda_b_bava",
+   "case": "troops_calf",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 21a:13"
+   ],
+   "quote_he": "ואמאי? הא חזי למיכל מיניה",
+   "note": "The Gemara's question: he does not reckon with it that they could have eaten of it themselves."
+  },
+  {
+   "id": "p_bava_calf_terefah",
+   "authority": "r_yehuda_b_bava",
+   "case": "troops_calf",
+   "stance": "not_this_principle",
+   "according_to": "rav_yosef",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Beitzah 21a:14"
+   ],
+   "quote_he": "עגל טרפה הואי",
+   "note": "So no one there could eat it, and there is no 'since' to speak of. The Gemara asks further that it was fit for dogs, and answers that whether one may cook for them is a dispute of Tannaim (21a:14-15)."
+  },
+  {
+   "id": "p_timni_calf_taz",
+   "authority": "shimon_hatimni",
+   "case": "troops_calf",
+   "stance": "not_this_principle",
+   "according_to": "turei_zahav",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 512:6"
+   ],
+   "quote_he": "אלא ודאי דמצד אונס עשה כן",
+   "note": "He acted under duress. Everyone agrees that 'for you' excludes gentiles."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_calf",
+   "type": "defeats_inference",
+   "from": "p_bava_calf_terefah",
+   "to": "p_bava_calf_no",
+   "refs": [
+    "Beitzah 21a:14"
+   ],
+   "quote_he": "אמר רב יוסף: עגל טרפה הואי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_calf_verse",
+   "type": "alternative_reading",
+   "from": "p_bava_calf_no",
+   "to": "p_bava_calf_verse",
+   "refs": [
+    "Beitzah 21a:13"
+   ],
+   "quote_he": "ואמאי? הא חזי למיכל מיניה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

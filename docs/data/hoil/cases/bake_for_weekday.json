@@ -1,0 +1,498 @@
+{
+ "case": {
+  "id": "bake_for_weekday",
+  "title": "Baking for a weekday",
+  "summary": "A man has eaten his festival meal and bakes for the next day, a weekday. Is he lashed? Guests might still come today, and then the bread would be food for the day. Rav Chisda: he is lashed. Rabba: he is not.",
+  "refs": [
+   "Pesachim 46b:4",
+   "Beitzah 21a:9",
+   "Pesachim 46b:5",
+   "Pesachim 62a:5",
+   "Pesachim 62a:4",
+   "Pesachim 48a:9",
+   "Pesachim 48a:10",
+   "Milchemet Hashem on Pesachim 14b:1",
+   "HaMaor HaKatan on Pesachim 14b:1",
+   "Beitzah 15b:6",
+   "Rif Pesachim 15a:1",
+   "Rosh on Pesachim 3:6:2",
+   "Ran on Pesachim 14b:2",
+   "Meiri on Pesachim 46b:4",
+   "Meiri on Pesachim 46b:8",
+   "Mishneh Torah, Rest on a Holiday 1:15",
+   "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:9:1",
+   "Beur HaGra on Shulchan Arukh, Orach Chayim 503:1:11"
+  ],
+  "features": {
+   "question": "liability",
+   "result": "lenient",
+   "act": "none",
+   "chance": "likely",
+   "whose": "others",
+   "count": "one"
+  },
+  "features_note": "He has already eaten (Rashi on Pesachim 46b:4:1). 'התם דלא מחוסר מעשה' (62a:5). 'ואורחין שכיחי' (Rashi on Pesachim 48a:10:2). 'לאורחין הוא דחזי לדידיה לא חזי' (48a:9)."
+ },
+ "positions": [
+  {
+   "id": "p_chisda_weekday",
+   "authority": "rav_chisda",
+   "case": "bake_for_weekday",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "result": [
+      "lenient"
+     ]
+    },
+    "text": "for leniency"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 46b:5",
+    "Pesachim 62a:5"
+   ],
+   "quote_he": "לא אמרינן ״הואיל ומיקלעי ליה אורחים — חזי ליה״",
+   "note": "The limit is the Gemara's on 62a: 'לקולא, לחומרא — אית ליה'."
+  },
+  {
+   "id": "p_rabba_weekday",
+   "authority": "rabba",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "none"
+     ]
+    },
+    "text": "where no act is lacking"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 46b:5",
+    "Pesachim 62a:4",
+    "Pesachim 62a:5"
+   ],
+   "quote_he": "אינו לוקה: אמרינן ״הואיל״",
+   "note": "The limit is the Gemara's on 62a: 'הכא מחוסר מעשה, התם דלא מחוסר מעשה'. The Riva shows from 47b that a small act is no bar: see the case of the furrow."
+  },
+  {
+   "id": "p_eliezer_weekday_papa",
+   "authority": "r_eliezer",
+   "case": "bake_for_weekday",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "whose": [
+      "others"
+     ]
+    },
+    "text": "where it is fit for guests and not for him"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 48a:9"
+   ],
+   "quote_he": "אבל הכא, דלאורחין הוא דחזי לדידיה לא חזי — אימא הכי נמי דלא אמרינן ״הואיל״"
+  },
+  {
+   "id": "p_yehoshua_weekday_shisha",
+   "authority": "r_yehoshua",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "whose": [
+      "others"
+     ]
+    },
+    "text": "since all of it is fit at least for guests"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_shisha_b_rav_idi",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 48a:10"
+   ],
+   "quote_he": "אבל הכא, דחזי מיהת לאורחין — אימא הכי נמי אמרינן ״הואיל״"
+  },
+  {
+   "id": "p_eliezer_weekday_ramban",
+   "authority": "r_eliezer",
+   "case": "bake_for_weekday",
+   "stance": "ein",
+   "conditions": "for what he does not have in mind",
+   "conditions_evidence": "commentator",
+   "according_to": "ramban",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "אבל לאורחים כלומר שאין דעתו עליהן ולא כוונתו לאכול הוא עצמו אימא לא אמרינן הואיל",
+   "note": "The Ramban on Rav Papa: what matters is not for whom the bread is fit, but what the man has in mind. Of his own loaves: 'ודעתו עליהן'."
+  },
+  {
+   "id": "p_ashi_weekday_maor",
+   "authority": "rav_ashi",
+   "case": "bake_for_weekday",
+   "stance": "ein",
+   "according_to": "baal_hamaor",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1",
+    "Beitzah 15b:6"
+   ],
+   "quote_he": "והא אתיא כטעמיה דרב חסדא דהכא",
+   "note": "Rav Ashi says that the eruv is there so that people should say: one does not bake from a festival for Shabbat, and all the more not for a weekday. For the Ba'al HaMaor this means that baking for a weekday is a Torah ban, as Rav Chisda holds."
+  },
+  {
+   "id": "p_ashi_weekday_ramban",
+   "authority": "rav_ashi",
+   "case": "bake_for_weekday",
+   "stance": "not_this_principle",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1",
+    "Beitzah 15b:6"
+   ],
+   "quote_he": "משום איסור דבריהם הוא שדברי סופרים צריכין חזוק",
+   "note": "Rav Ashi may speak of a ban of the Sages, which they wished to strengthen. Then his words prove nothing against Rabba. So too the Meiri: 'אף רב אשי אינו חולק בטעם הואיל' (Meiri on Pesachim 46b:5)."
+  },
+  {
+   "id": "p_rif_weekday",
+   "authority": "rif",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Pesachim 15a:1"
+   ],
+   "quote_he": "הלכתא כרבה דקאי כרבי אליעזר",
+   "note": "He gives Rabba's reason above: 'אמרינן הואיל'."
+  },
+  {
+   "id": "p_rosh_weekday",
+   "authority": "rosh",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Pesachim 3:6:2"
+   ],
+   "quote_he": "הלכתא כרבה דקאי בר' אליעזר דהלכתא כוותיה"
+  },
+  {
+   "id": "p_maor_weekday",
+   "authority": "baal_hamaor",
+   "case": "bake_for_weekday",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "whose": [
+      "others"
+     ]
+    },
+    "text": "for guests who are not there"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "ולאורחים דליתנהו קמן לא חיישינן וכמאן דליתנהו בעולם דמו",
+   "note": "'נראה לנו שאין לנו לפסוק הלכה כרבה'. He holds that even R. Eliezer agrees here, by Rav Papa's reason."
+  },
+  {
+   "id": "p_ramban_weekday",
+   "authority": "ramban",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "אלא מסקנא דריש שמעתין הוא דקם ליה רבה כר\"א והלכתא כותיה",
+   "note": "His proof is from Rav Huna, who lets one bake the troops' flour because each loaf is fit for a child, and from the law that a festival does not prepare for Shabbat."
+  },
+  {
+   "id": "p_ran_weekday",
+   "authority": "ran",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Pesachim 14b:2"
+   ],
+   "quote_he": "וכיון דקי\"ל כרבה ממילא קי\"ל כר\"א",
+   "note": "He is not lashed: 'אינו לוקה אבל איסורא מיהא איכא'. Another ruling, on baking outright, is in its own case."
+  },
+  {
+   "id": "p_meiri_weekday",
+   "authority": "meiri",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "none"
+     ]
+    },
+    "text": "where no act is lacking, and unless he said outright that he bakes for the weekday"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Pesachim 46b:4",
+    "Meiri on Pesachim 46b:8"
+   ],
+   "quote_he": "הא כל שלא אמרה בפירוש אלא שכבר סעד והרואים מכירים שלצורך מחר הוא עושה והתרו בו הלכה כרבה",
+   "note": "If he said so and took the warning on that ground, the Meiri rules like Rav Chisda."
+  },
+  {
+   "id": "p_rambam_weekday",
+   "authority": "rambam",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Rest on a Holiday 1:15"
+   ],
+   "quote_he": "אינו לוקה שאלו באו לו אורחים היה אותו תבשיל ראוי להן",
+   "note": "He says the same of one who cooks for gentiles or for an animal."
+  },
+  {
+   "id": "p_maggid_weekday",
+   "authority": "maggid_mishneh",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liability"
+     ]
+    },
+    "text": "only to free him from lashes"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:9:1"
+   ],
+   "quote_he": "וקיי\"ל כרבה ומלקות הוא דליכא הא איסורא איכא"
+  },
+  {
+   "id": "p_gra_weekday",
+   "authority": "gra",
+   "case": "bake_for_weekday",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 503:1:11"
+   ],
+   "quote_he": "דמדאורייתא קי\"ל דאמרי' הואיל כרבה",
+   "note": "On the Rema's gloss that food cooked against the rule may be eaten: the doubt is only about a law of the Sages."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_weekday",
+   "type": "opposes",
+   "from": "p_rabba_weekday",
+   "to": "p_chisda_weekday",
+   "refs": [
+    "Pesachim 46b:4"
+   ],
+   "quote_he": "רב חסדא אמר: לוקה, רבה אמר: אינו לוקה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_weekday_rabba_eliezer",
+   "type": "follows_from",
+   "from": "p_rabba_weekday",
+   "to": "p_eliezer_bake",
+   "basis": "agreement",
+   "status": "contested",
+   "note": "Rav Papa and Rav Shisha push this comparison off (48a:9-10).",
+   "refs": [
+    "Pesachim 48a:8"
+   ],
+   "quote_he": "הא דרב חסדא ורבה — מחלוקת דרבי אליעזר ורבי יהושע היא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_weekday_chisda_yehoshua",
+   "type": "follows_from",
+   "from": "p_chisda_weekday",
+   "to": "p_yehoshua_bake",
+   "basis": "agreement",
+   "status": "contested",
+   "note": "Rav Papa and Rav Shisha push this comparison off (48a:9-10).",
+   "refs": [
+    "Pesachim 48a:8"
+   ],
+   "quote_he": "הא דרב חסדא ורבה — מחלוקת דרבי אליעזר ורבי יהושע היא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_weekday_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_weekday",
+   "to": "p_rabba_weekday",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:15:1"
+   ],
+   "quote_he": "דטעמיה דרבה דאמר אינו לוקה משום דאי מקלעי ליה אורחים חזי להו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_weekday_rif",
+   "type": "follows_from",
+   "from": "p_rif_weekday",
+   "to": "p_rabba_weekday",
+   "basis": "agreement",
+   "refs": [
+    "Rif Pesachim 15a:1"
+   ],
+   "quote_he": "הלכתא כרבה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_weekday_rosh",
+   "type": "follows_from",
+   "from": "p_rosh_weekday",
+   "to": "p_rabba_weekday",
+   "basis": "agreement",
+   "refs": [
+    "Rosh on Pesachim 3:6:2"
+   ],
+   "quote_he": "הלכתא כרבה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_weekday_maor",
+   "type": "opposes",
+   "from": "p_maor_weekday",
+   "to": "p_rif_weekday",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "והרי\"ף לא חשש לדחיות הללו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_weekday_maor_papa",
+   "type": "follows_from",
+   "from": "p_maor_weekday",
+   "to": "p_eliezer_weekday_papa",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "ואפי' ר' אליעזר מודה בהא וכטעמיה דרב פפא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_weekday_papa_ramban",
+   "type": "alternative_reading",
+   "from": "p_eliezer_weekday_ramban",
+   "to": "p_eliezer_weekday_papa",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "כלומר ודעתו עליהן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_weekday_ashi",
+   "type": "alternative_reading",
+   "from": "p_ashi_weekday_ramban",
+   "to": "p_ashi_weekday_maor",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "ודרב אשי דאמר כדי שיאמרו אין אופין מיו\"ט לשבת כ\"ש מיו\"ט לחול משום איסור דבריהם הוא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_weekday_maor_ashi",
+   "type": "follows_from",
+   "from": "p_maor_weekday",
+   "to": "p_ashi_weekday_maor",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "ומכרעא נמי דרב חסדא מדקאי רב אשי דהוא בתרא כטעמיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_weekday_ramban",
+   "type": "follows_from",
+   "from": "p_ramban_weekday",
+   "to": "p_rabba_weekday",
+   "basis": "agreement",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "דצרכי שבת הנעשים ביו\"ט משום הואיל הוא כדאמר רבה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_outright_rabba",
+   "type": "contradicts",
+   "from": "p_rabba_weekday",
+   "to": "p_rabba_outright",
+   "raised_by": "baal_hamaor",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "HaMaor HaKatan on Pesachim 14b:1"
+    ],
+    "quote_he": "אלא ודאי דלא פליג רבה אלא לענין מלקות",
+    "evidence": "commentator",
+    "according_to": "baal_hamaor",
+    "note": "A baraita forbids baking from a festival for Shabbat, and all the more for a weekday. No one asks from it against Rabba, so he speaks only of lashes."
+   },
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "ואי הות ברייתא פליגא עליה דרבה הוה מותבינן לה מיניה",
+   "evidence": "commentator"
+  }
+ ]
+}

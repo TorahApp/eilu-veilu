@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "adar_30",
+  "title": "The thirtieth of Adar",
+  "summary": "A leap month may be added only in Adar. On the thirtieth day of Adar the court has not yet fixed the new month, but it could, and then the day would be the first of Nisan. Shmuel: one may no longer add a month, since the day is fit to be set as Nisan. King Hezekiah did it, thinking that one does not say 'since it is fit'. The Gemara calls this his mistake. We found no text that ties this to Rabba and Rav Chisda. Placing it on this map is our own reading.",
+  "refs": [
+   "Berakhot 10b:10",
+   "Sanhedrin 12b:8",
+   "Sanhedrin 12b:9",
+   "Mishneh Torah, Sanctification of the New Month 4:14"
+  ],
+  "features": {
+   "question": "permitted",
+   "result": "strict",
+   "count": "one"
+  },
+  "features_note": "'הואיל וראוי לקובעו ניסן' (Sanhedrin 12b:8). The court must still act, but no text here says whether that counts as an act that is lacking."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_adar",
+   "authority": "shmuel",
+   "case": "adar_30",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 12b:8"
+   ],
+   "quote_he": "אין מעברין את השנה ביום שלשים של אדר, הואיל וראוי לקובעו ניסן"
+  },
+  {
+   "id": "p_baraita_adar",
+   "authority": "baraita_adar_30",
+   "case": "adar_30",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 12b:9"
+   ],
+   "quote_he": "תניא נמי הכי: אין מעברין את השנה ביום שלשים של אדר, הואיל וראוי לקובעו ניסן"
+  },
+  {
+   "id": "p_chizkiyahu_adar",
+   "authority": "chizkiyahu_king",
+   "case": "adar_30",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sanhedrin 12b:9",
+    "Berakhot 10b:10"
+   ],
+   "quote_he": "ואיהו סבר: ״הואיל וראוי״ לא אמרינן",
+   "note": "Rashi: 'ולבסוף הודה לשמואל' (on Sanhedrin 12b:9:1). He was a king of Judah, long before the Tannaim. The site has no earlier era, so he is listed with them."
+  },
+  {
+   "id": "p_rambam_adar",
+   "authority": "rambam",
+   "case": "adar_30",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sanctification of the New Month 4:14"
+   ],
+   "quote_he": "שאותו היום ראוי להיות ראש חדש ניסן",
+   "note": "If they added it all the same, it stands: 'הרי זו מעברת'. In the Gemara, if they added it, Ulla says that they do not sanctify that day as the new month. If they sanctified it too, Rava says that the added month is void, and Rav Nachman that both stand (Sanhedrin 12b:12)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_adar",
+   "type": "opposes",
+   "from": "p_shmuel_adar",
+   "to": "p_chizkiyahu_adar",
+   "refs": [
+    "Sanhedrin 12b:8"
+   ],
+   "quote_he": "טעה בדשמואל, דאמר שמואל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_adar_baraita",
+   "type": "follows_from",
+   "from": "p_shmuel_adar",
+   "to": "p_baraita_adar",
+   "basis": "agreement",
+   "refs": [
+    "Sanhedrin 12b:9"
+   ],
+   "quote_he": "תניא נמי הכי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

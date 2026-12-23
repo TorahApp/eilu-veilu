@@ -1,0 +1,106 @@
+{
+ "case": {
+  "id": "matzah_challah",
+  "title": "Matzah from tithe challah",
+  "summary": "On Passover night in Jerusalem, a man eats matzah that is challah taken from second-tithe dough. Matzah must be something that may be eaten 'in all your dwellings'. Second tithe passes, since if it became impure it could be redeemed and eaten anywhere. Challah that became impure is burned. Reish Lakish asks: since, had he not named it challah, it could have been eaten anywhere, does it still count?",
+  "refs": [
+   "Pesachim 38a:8",
+   "Pesachim 38a:9",
+   "Pesachim 38a:10",
+   "Pesachim 38a:11",
+   "Tosafot on Pesachim 38a:10:1",
+   "Milchemet Hashem on Pesachim 14b:1"
+  ],
+  "features": {
+   "question": "status",
+   "result": "lenient",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "'חד ״הואיל״' (Pesachim 38a:15, as Rashi there explains). It looks to what would have been had he not named it, and not only to what could still be, so the act and the chance are blank."
+ },
+ "positions": [
+  {
+   "id": "p_lakish_challah_doubt",
+   "authority": "reish_lakish",
+   "case": "matzah_challah",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 38a:10"
+   ],
+   "quote_he": "או דילמא: אמרינן הואיל ואילו לא קרא עליה שם ואיטמי — אית לה היתר במושבות",
+   "note": "He asks for the view of R. Akiva."
+  },
+  {
+   "id": "p_lakish_challah_sure",
+   "authority": "reish_lakish",
+   "case": "matzah_challah",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 38a:11"
+   ],
+   "quote_he": "הא ודאי לא תיבעי לך, דודאי אמרינן ״הואיל״",
+   "note": "The second version of his question."
+  },
+  {
+   "id": "p_tosafot_first_fruits",
+   "authority": "tosafot",
+   "case": "matzah_challah",
+   "stance": "yesh",
+   "conditions": "where the name itself may be eaten anywhere; not for first fruits",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Pesachim 38a:10:1"
+   ],
+   "quote_he": "דלא דמי דשם בכורים אינו נאכל בכל מושבותיכם אבל הכא שם חלה נאכל בכל מושבותיכם",
+   "note": "The Ri asks why one does not say of first fruits: since he could have left them unnamed. The answer is given with no name. A second question and answer, on second tithe that was not brought to Jerusalem, follow in the same way."
+  },
+  {
+   "id": "p_lakish_challah_ramban",
+   "authority": "reish_lakish",
+   "case": "matzah_challah",
+   "stance": "not_this_principle",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "ובכה\"ג אתמר הואיל בפרק כל שעה בחלה של מעשר שני",
+   "note": "The Ramban counts this with the 'since' of offerings: what matters is the name that the thing bears, and not what may yet come about."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_challah_ramban",
+   "type": "alternative_reading",
+   "from": "p_lakish_challah_ramban",
+   "to": "p_lakish_challah_sure",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "והוא כענין שפירשנו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_challah_versions",
+   "type": "alternative_reading",
+   "from": "p_lakish_challah_sure",
+   "to": "p_lakish_challah_doubt",
+   "refs": [
+    "Pesachim 38a:11"
+   ],
+   "quote_he": "איכא דאמרי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

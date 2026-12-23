@@ -1,0 +1,97 @@
+{
+ "case": {
+  "id": "plow_birds_blood",
+  "title": "Plowing and a bird's blood",
+  "summary": "The Mishna counts eight bans that a man breaks by plowing one furrow, and one of them is the festival. Rav Chisda asks Rabba: since the loose earth could cover the blood of a bird, he should be free of that one. The Gemara looks for ground that could not serve, and ends with wet clay.",
+  "refs": [
+   "Pesachim 47b:1",
+   "Pesachim 47b:5",
+   "Meiri on Pesachim 47a:3",
+   "Tosafot on Pesachim 62a:5:1",
+   "Pesachim 47b:3"
+  ],
+  "features": {
+   "question": "liability",
+   "result": "lenient",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "'הואיל וחזי לכיסוי דם ציפור' (Pesachim 47b:1). The answer is that this ground could not serve, so how likely it is stays blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_plow_no",
+   "authority": "mishna_makkot_21b",
+   "case": "plow_birds_blood",
+   "stance": "ein",
+   "according_to": "rav_chisda",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 47b:1"
+   ],
+   "quote_he": "ואי אמרינן ״הואיל״ — אחרישה לא ליחייב, הואיל וחזי לכיסוי דם ציפור",
+   "note": "Rav Chisda's proof that one does not say 'since'."
+  },
+  {
+   "id": "p_mishna_plow_clay",
+   "authority": "mishna_makkot_21b",
+   "case": "plow_birds_blood",
+   "stance": "not_this_principle",
+   "according_to": "mar_bar_rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 47b:5"
+   ],
+   "quote_he": "אלא אמר מר בר רב אשי: בטינא",
+   "note": "Wet clay can be sown and cannot be used to cover blood, so there is no 'since' to speak of. Earlier answers, hard stones and rock, were set aside."
+  },
+  {
+   "id": "p_meiri_plow",
+   "authority": "meiri",
+   "case": "plow_birds_blood",
+   "stance": "ein",
+   "conditions": "since covering the blood is not a need of food, and he may cover it after the festival",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Pesachim 47a:3"
+   ],
+   "quote_he": "שהכסוי אינו צורך אכילה ורשאי הוא לכסות במוצאי יום טוב",
+   "note": "Even had he slaughtered a bird, he could not have dug to cover its blood. So the Gemara's question on Rabba, he says, is not exact."
+  },
+  {
+   "id": "p_rabba_crush",
+   "authority": "rabba",
+   "case": "plow_birds_blood",
+   "stance": "yesh",
+   "conditions": "even where a small act is lacking, such as crushing the stones, if it is one he may do on the festival",
+   "conditions_evidence": "commentator",
+   "according_to": "riva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 62a:5:1",
+    "Pesachim 47b:3"
+   ],
+   "quote_he": "משמע אי הוה שרי אמרינן הואיל אע\"ג דמחוסר מעשה",
+   "note": "The Gemara rejects hard stones as an answer, since they could be crushed, and asks only whether crushing is allowed."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_plow",
+   "type": "defeats_inference",
+   "from": "p_mishna_plow_clay",
+   "to": "p_mishna_plow_no",
+   "refs": [
+    "Pesachim 47b:5"
+   ],
+   "quote_he": "וטינא בר זריעה הוא?! במתונתא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

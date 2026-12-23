@@ -1,0 +1,420 @@
+{
+ "case": {
+  "id": "challah_impure",
+  "title": "Challah that turns impure",
+  "summary": "On a Passover festival day the dough is impure, so its challah can be neither eaten, baked nor burned that day. If it is separated and left to rise, does the owner transgress by keeping chametz? It belongs to the priests now, but he could have a sage release his word, and then it would be his. The Gemara reads the dispute of R. Eliezer and R. Yehoshua so, though Rashi doubts the text. It first tried another reading: is the right to choose the priest worth money? Rebbi rules like R. Eliezer, and R. Yitzchak like Ben Beteira, who has the dough put in cold water.",
+  "refs": [
+   "Pesachim 46a:13",
+   "Pesachim 46a:14",
+   "Pesachim 46b:1",
+   "Pesachim 48a:14",
+   "Pesachim 46b:3",
+   "Pesachim 46b:2",
+   "Ran on Pesachim 14b:2",
+   "HaMaor HaKatan on Pesachim 14b:1",
+   "Milchemet Hashem on Pesachim 14b:1",
+   "Rashi on Pesachim 48a:13:1",
+   "Rashi on Pesachim 48a:10:2",
+   "Rabbeinu Chananel on Pesachim 46b:1",
+   "Rif Pesachim 15a:1",
+   "Rosh on Pesachim 3:6:2",
+   "Magen Avraham 457:5",
+   "Shulchan Arukh, Orach Chayim 457:2",
+   "Mishnah Berurah 457:16"
+  ],
+  "features": {
+   "question": "status",
+   "result": "strict",
+   "chance": "unlikely",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "He transgresses by keeping it if it counts as his: 'ואי בעי איתשיל עלה — ממוניה הוא' (Pesachim 46b:3). Unlikely: 'הואיל ואי בעי מיתשיל עלה לא שכיח' (Tosafot on Pesachim 46b:3:1). Whether asking a sage is an act that is still lacking is disputed (the Ba'al HaMaor and the Ramban), so that is blank."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_ask",
+   "authority": "r_eliezer",
+   "case": "challah_impure",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 46b:3"
+   ],
+   "quote_he": "דרבי אליעזר סבר: אמרינן ״הואיל״, ואי בעי איתשיל עלה — ממוניה הוא",
+   "note": "So he has it baked before it is named. The Mishna gives no reason."
+  },
+  {
+   "id": "p_yehoshua_ask",
+   "authority": "r_yehoshua",
+   "case": "challah_impure",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 46b:3"
+   ],
+   "quote_he": "ורבי יהושע סבר: לא אמרינן ״הואיל״",
+   "note": "In the Mishna: 'לא זה הוא חמץ שמוזהרין עליו בבל יראה ובבל ימצא' (46b:1)."
+  },
+  {
+   "id": "p_eliezer_benefit",
+   "authority": "r_eliezer",
+   "case": "challah_impure",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 46b:2"
+   ],
+   "quote_he": "דרבי אליעזר סבר: טובת הנאה ממון",
+   "note": "The Gemara's first suggestion: the right to give it to the priest of one's choice is itself property."
+  },
+  {
+   "id": "p_yehoshua_benefit",
+   "authority": "r_yehoshua",
+   "case": "challah_impure",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 46b:2"
+   ],
+   "quote_he": "ורבי יהושע סבר: טובת הנאה אינה ממון"
+  },
+  {
+   "id": "p_eliezer_benefit_ran",
+   "authority": "r_eliezer",
+   "case": "challah_impure",
+   "stance": "not_this_principle",
+   "according_to": "ran",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Pesachim 14b:2"
+   ],
+   "quote_he": "אפשר דר' אליעזר דאמר שמוזהרין על חמץ של חלה טעמיה משום דטובת הנאה ממון ולאו משום הואיל ואי בעי מיתשיל עליה",
+   "note": "The Ran objects to the Rif, since the law is that the right to choose is money. He would tie Rabba to R. Eliezer through the baking and not through this."
+  },
+  {
+   "id": "p_eliezer_ask_maor",
+   "authority": "r_eliezer",
+   "case": "challah_impure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "result": [
+      "strict"
+     ]
+    },
+    "text": "where the result is strict"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "baal_hamaor",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "ואע\"ג דסבירא ליה דאמרינן הואיל ואי מיתשיל עליה ממוניה הוא ההוא הואיל דלחומרא הוא ולא דמי להואיל דהכא דלקולא",
+   "note": "So nothing follows from it for one who bakes for a weekday."
+  },
+  {
+   "id": "p_yehoshua_ask_maor",
+   "authority": "r_yehoshua",
+   "case": "challah_impure",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "act": [
+      "needed"
+     ]
+    },
+    "text": "since an act is still lacking: he must first ask a sage"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "baal_hamaor",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "מחוסר שאלה לרבי יהושע כמחוסר עקירה הוא והכל מודים במחוסר עקירה שהוא כמחוסר מעשה",
+   "note": "Offered as something that can be said: 'איכא למימר'."
+  },
+  {
+   "id": "p_eliezer_ask_ramban",
+   "authority": "r_eliezer",
+   "case": "challah_impure",
+   "stance": "yesh",
+   "conditions": "even where he needs others and it is not common, for leniency and for stringency alike",
+   "conditions_evidence": "commentator",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "ואילו לר\"א אפי' בשאלה דצריכה נמי אחרים ג' שיודעין לפתוח בפתחי נדרים ולא שכיחא אית ליה ול\"ש קולא ול\"ש חומרא",
+   "note": "Against the Ba'al HaMaor, whose words he ascribes to R. Efraim."
+  },
+  {
+   "id": "p_eliezer_ask_rashi",
+   "authority": "r_eliezer",
+   "case": "challah_impure",
+   "stance": "not_this_principle",
+   "according_to": "rashi",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Pesachim 48a:13:1"
+   ],
+   "quote_he": "ר' אליעזר סבר טובת הנאה ממון הלכך אי מחמצה גביה עבר עלה",
+   "note": "Rashi's account of what R. Eliezer answered in another baraita: he transgresses since the right to choose the priest is worth money, and 'since' is only his reason for the baking. The Gemara had said that for all of them that right is not money. Rashi: that was before it had heard this answer."
+  },
+  {
+   "id": "p_yehoshua_ask_rashi",
+   "authority": "r_yehoshua",
+   "case": "challah_impure",
+   "stance": "not_this_principle",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Pesachim 48a:10:2"
+   ],
+   "quote_he": "הלכך כיון דטובת הנאה אינה ממון ולא עבר עלה מנחתה עד הערב",
+   "note": "In the text as Rashi would have it, the two dispute 'since' only about the baking. Here R. Yehoshua's reason is that the right to choose the priest is not money."
+  },
+  {
+   "id": "p_yehoshua_ask_chananel",
+   "authority": "r_yehoshua",
+   "case": "challah_impure",
+   "stance": "ein",
+   "conditions": "he has not asked yet, and who says that he will?",
+   "conditions_evidence": "commentator",
+   "according_to": "r_chananel",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rabbeinu Chananel on Pesachim 46b:1"
+   ],
+   "quote_he": "השתא מיהא לא איתשל עלה מי יימר דמיתשיל עלה"
+  },
+  {
+   "id": "p_rashi_ask",
+   "authority": "rashi",
+   "case": "challah_impure",
+   "stance": "ein",
+   "conditions": "for a thing that is not his now, that he could bring back into his possession",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Pesachim 48a:10:2"
+   ],
+   "quote_he": "ונראה בעיני דאין הואיל בזה בדבר שאינו שלו דנימא הואיל ואי בעי מייתי ליה ברשותיה",
+   "note": "His proof: consecrated chametz could be redeemed, yet no one says that its owner transgresses. He first gives an explanation he had heard, of why R. Yehoshua does not say it here, and doubts it: 'וכך שמעתי ומגמגם לבי עלה'. He then suspects that the words 'since he could ask' do not belong in the text on 46b. So on 46b he explains them in R. Eliezer's name, and here he speaks for himself."
+  },
+  {
+   "id": "p_rif_ask",
+   "authority": "rif",
+   "case": "challah_impure",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Pesachim 15a:1"
+   ],
+   "quote_he": "דאמרינן הואיל ואי בעי מיתשיל עלה ומשוי לה חול וחזיא ליה",
+   "note": "He rules like R. Eliezer: 'ואיפסיקא הלכתא כר' אליעזר'."
+  },
+  {
+   "id": "p_rosh_ask",
+   "authority": "rosh",
+   "case": "challah_impure",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Pesachim 3:6:2"
+   ],
+   "quote_he": "מאי טעמא דאמרי' הואיל ואי בעי מיתשיל עלה ומשוי לה חול וחזיא ליה"
+  },
+  {
+   "id": "p_sa_ask",
+   "authority": "shulchan_arukh",
+   "case": "challah_impure",
+   "stance": "yesh",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 457:5",
+    "Shulchan Arukh, Orach Chayim 457:2"
+   ],
+   "quote_he": "עובר בבל יראה הואיל ואי בעי מיתשיל עליה והוי חולין",
+   "note": "The Shulchan Arukh forbids leaving it to rise and gives no reason: 'ואם יניחנה כך תחמיץ'. The reason is the Magen Avraham's comment on that word."
+  },
+  {
+   "id": "p_mb_ask",
+   "authority": "mishnah_berurah",
+   "case": "challah_impure",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 457:16"
+   ],
+   "quote_he": "מ\"מ עובר בבל יראה הואיל ואי בעי מתשיל עליה והוי חולין"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ask",
+   "type": "opposes",
+   "from": "p_eliezer_ask",
+   "to": "p_yehoshua_ask",
+   "refs": [
+    "Pesachim 46b:3"
+   ],
+   "quote_he": "והכא ב״הואיל״ קמיפלגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_ask_benefit",
+   "type": "alternative_reading",
+   "from": "p_eliezer_benefit",
+   "to": "p_eliezer_ask",
+   "refs": [
+    "Pesachim 46b:2"
+   ],
+   "quote_he": "לימא בטובת הנאה קמיפלגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_ask_benefit_yehoshua",
+   "type": "alternative_reading",
+   "from": "p_yehoshua_benefit",
+   "to": "p_yehoshua_ask",
+   "refs": [
+    "Pesachim 46b:3"
+   ],
+   "quote_he": "לא, דכולי עלמא סברי טובת הנאה אינה ממון",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_ask_benefit_ran",
+   "type": "alternative_reading",
+   "from": "p_eliezer_benefit_ran",
+   "to": "p_eliezer_ask",
+   "refs": [
+    "Ran on Pesachim 14b:2"
+   ],
+   "quote_he": "אפשר דר' אליעזר דאמר שמוזהרין על חמץ של חלה טעמיה משום דטובת הנאה ממון",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ask_maor",
+   "type": "alternative_reading",
+   "from": "p_eliezer_ask_maor",
+   "to": "p_eliezer_ask",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "ההוא הואיל דלחומרא הוא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ask_yehoshua_maor",
+   "type": "alternative_reading",
+   "from": "p_yehoshua_ask_maor",
+   "to": "p_yehoshua_ask",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "מחוסר שאלה לרבי יהושע כמחוסר עקירה הוא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ask_ramban_maor",
+   "type": "alternative_reading",
+   "from": "p_eliezer_ask_ramban",
+   "to": "p_eliezer_ask_maor",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "הא כל בדאורייתא ל\"ש לקולא ול\"ש לחומרא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ask_rashi",
+   "type": "alternative_reading",
+   "from": "p_eliezer_ask_rashi",
+   "to": "p_eliezer_ask",
+   "refs": [
+    "Rashi on Pesachim 48a:10:2"
+   ],
+   "quote_he": "וכמדומה דפירוש הכתוב ברישא דשמעתא הואיל ואי בעי מיתשיל עליה לא גר'",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ask_rashi_yehoshua",
+   "type": "alternative_reading",
+   "from": "p_yehoshua_ask_rashi",
+   "to": "p_yehoshua_ask",
+   "refs": [
+    "Rashi on Pesachim 48a:10:2"
+   ],
+   "quote_he": "וכמדומה דפירוש הכתוב ברישא דשמעתא הואיל ואי בעי מיתשיל עליה לא גר'",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ask_chananel_yehoshua",
+   "type": "alternative_reading",
+   "from": "p_yehoshua_ask_chananel",
+   "to": "p_yehoshua_ask",
+   "refs": [
+    "Rabbeinu Chananel on Pesachim 46b:1"
+   ],
+   "quote_he": "ור' יהושע סבר לא אמרי' הואיל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rif_eliezer",
+   "type": "follows_from",
+   "from": "p_rif_ask",
+   "to": "p_eliezer_ask",
+   "basis": "agreement",
+   "refs": [
+    "Rif Pesachim 15a:1"
+   ],
+   "quote_he": "ואיפסיקא הלכתא כר' אליעזר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rosh_eliezer",
+   "type": "follows_from",
+   "from": "p_rosh_ask",
+   "to": "p_eliezer_ask",
+   "basis": "agreement",
+   "refs": [
+    "Rosh on Pesachim 3:6:2"
+   ],
+   "quote_he": "ורבי פסק בהדיא כר' אליעזר",
+   "evidence": "explicit"
+  }
+ ]
+}

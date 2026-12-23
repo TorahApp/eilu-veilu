@@ -1,0 +1,72 @@
+{
+ "case": {
+  "id": "teruma_mixed",
+  "title": "Teruma in a mixture",
+  "summary": "Impure teruma that falls into a hundred parts of plain produce is nullified. Teruma too can be released by a sage, so why is it not like a vow? The Gemara first says that it is in a priest's hands, who cannot ask. The next line of the Mishna shows that it is not. So: what mitzvah is there to ask about teruma?",
+  "refs": [
+   "Nedarim 59a:5",
+   "Nedarim 59a:6",
+   "Nedarim 59a:4",
+   "Nedarim 59a:7"
+  ],
+  "features": {
+   "question": "status",
+   "result": "strict",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "'והרי תרומה, דאי בעי מיתשיל עלה, ובטלי ברוב' (Nedarim 59a:4)."
+ },
+ "positions": [
+  {
+   "id": "p_teruma_priest",
+   "authority": "mishna_terumot_5_1",
+   "case": "teruma_mixed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "chance": [
+      "gone"
+     ]
+    },
+    "text": "in a priest's hands, where no one can ask any more"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 59a:4"
+   ],
+   "quote_he": "בתרומה ביד כהן עסקינן, דלא מצי מיתשיל עלה"
+  },
+  {
+   "id": "p_teruma_no_mitzvah",
+   "authority": "mishna_terumot_5_1",
+   "case": "teruma_mixed",
+   "stance": "ein",
+   "conditions": "since there is no mitzvah to have it released",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 59a:7"
+   ],
+   "quote_he": "תרומה מאי מצוה לאיתשולי עלה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_teruma_final2",
+   "type": "alternative_reading",
+   "from": "p_teruma_no_mitzvah",
+   "to": "p_teruma_priest",
+   "refs": [
+    "Nedarim 59a:5"
+   ],
+   "quote_he": "אי הכי, אימא סיפא: אם היתה טהורה תמכר לכהן",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

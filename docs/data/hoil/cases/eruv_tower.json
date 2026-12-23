@@ -1,0 +1,119 @@
+{
+ "case": {
+  "id": "eruv_tower",
+  "title": "An eruv below a tower",
+  "summary": "He means to rest at the top of a dovecote or a tower, and his eruv lies below ten handbreadths. The baraita: it is no eruv. Let us say that he could tilt the tower and bring it down?",
+  "refs": [
+   "Eruvin 34a:3",
+   "Eruvin 34a:4",
+   "Eruvin 34a:5",
+   "Tosafot on Eruvin 34a:6:1"
+  ],
+  "features": {
+   "question": "status",
+   "result": "lenient",
+   "chance": "gone",
+   "whose": "his"
+  },
+  "features_note": "It cannot be tilted usefully: 'הכא במגדל מסומר עסקינן' (Eruvin 34a:4), or it is too long (34a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_tower_no",
+   "authority": "baraita_eruv_tower",
+   "case": "eruv_tower",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 34a:4"
+   ],
+   "quote_he": "ואמאי? הכי נמי נימא: הואיל ויכול לנטותו ולהביאו לתוך עשרה"
+  },
+  {
+   "id": "p_tower_nailed",
+   "authority": "baraita_eruv_tower",
+   "case": "eruv_tower",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "chance": [
+      "gone"
+     ]
+    },
+    "text": "where he cannot tilt it, since it is nailed down"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yirmeya",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 34a:4"
+   ],
+   "quote_he": "הכא במגדל מסומר עסקינן"
+  },
+  {
+   "id": "p_tower_long",
+   "authority": "baraita_eruv_tower",
+   "case": "eruv_tower",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "chance": [
+      "gone"
+     ]
+    },
+    "text": "where tilting it would take it more than four cubits away"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Eruvin 34a:5"
+   ],
+   "quote_he": "והכא במגדל ארוך עסקינן, דאי ממטי ליה פורתא, אזיל חוץ לארבע אמות"
+  },
+  {
+   "id": "p_tosafot_rope",
+   "authority": "tosafot",
+   "case": "eruv_tower",
+   "stance": "ein",
+   "conditions": "for a rope that one would first have to have with him",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Eruvin 34a:6:1"
+   ],
+   "quote_he": "דכולי האי ודאי לא אמרינן הואיל",
+   "note": "Said of the basket on a tree: why does no one suggest a rope? Tosafot themselves say that one surely does not go so far with 'since', and look for another answer."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tower",
+   "type": "defeats_inference",
+   "from": "p_tower_nailed",
+   "to": "p_tower_no",
+   "refs": [
+    "Eruvin 34a:4"
+   ],
+   "quote_he": "הכא במגדל מסומר עסקינן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_tower_rava",
+   "type": "alternative_reading",
+   "from": "p_tower_long",
+   "to": "p_tower_nailed",
+   "refs": [
+    "Eruvin 34a:5"
+   ],
+   "quote_he": "אפילו תימא במגדל שאינו מסומר",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

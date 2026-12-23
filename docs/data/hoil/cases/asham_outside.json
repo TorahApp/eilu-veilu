@@ -1,0 +1,81 @@
+{
+ "case": {
+  "id": "asham_outside",
+  "title": "Guilt offering slaughtered outside",
+  "summary": "A leper's guilt offering is slaughtered outside the Temple before its time. Rav Chilkiya of the school of Rav Tovi: if as a guilt offering he is exempt; if as something else he is liable, since inside it would be valid as that. Then let him be liable in the first case too? It must first be uprooted from its name.",
+  "refs": [
+   "Zevachim 114b:11",
+   "Zevachim 114b:12",
+   "Yoma 63a:15",
+   "Yoma 63a:13",
+   "Mishneh Torah, Sacrificial Procedure 18:10"
+  ],
+  "features": {
+   "question": "liability",
+   "result": "strict",
+   "count": "one"
+  },
+  "features_note": "The two halves differ in what is lacking: 'בעי עקירה' (Zevachim 114b:12) is said only where it was slaughtered under its own name, so that is blank. The Gemara compares this with the lamb slaughtered outside (Yoma 63a:14-16)."
+ },
+ "positions": [
+  {
+   "id": "p_chilkiya_asham",
+   "authority": "rav_chilkiya",
+   "case": "asham_outside",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "act": [
+      "none"
+     ]
+    },
+    "ein": {
+     "act": [
+      "needed"
+     ]
+    },
+    "text": "yes if he slaughtered it as another offering; no if as a guilt offering, which must first be uprooted from its name"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 114b:11",
+    "Zevachim 114b:12"
+   ],
+   "quote_he": "חייב, הואיל וראוי לשלא לשמו בפנים"
+  },
+  {
+   "id": "p_asham_mishna",
+   "authority": "mishna_zevachim_112b",
+   "case": "asham_outside",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 63a:15",
+    "Yoma 63a:13"
+   ],
+   "quote_he": "לשמו מיהא פטור, אמאי? נימא: הואיל וראוין שלא לשמו בפנים",
+   "note": "The Mishna exempts a leper whose guilt offering is slaughtered outside before its time. The Gemara asks why one does not say 'since' there, and answers that its name must first be uprooted."
+  },
+  {
+   "id": "p_rambam_asham",
+   "authority": "rambam",
+   "case": "asham_outside",
+   "stance": "yesh",
+   "conditions": "where he slaughtered it as another offering",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrificial Procedure 18:10"
+   ],
+   "quote_he": "חיב הואיל ושלא לשמו ראוי בפנים וכשר"
+  }
+ ],
+ "links": []
+}

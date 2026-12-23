@@ -1,0 +1,416 @@
+{
+ "id": "hoil",
+ "he": "הואיל",
+ "en": "\"Since\" (hoil). A thing could still happen, or a man could still do it: guests may come, he may have a sage undo his word. Do we treat the case now as if it were so? Yes: in this case what could be counts as if it were, and that is a stated part of the reason, in the words of the authority or of the reader the row follows. Where we supply the reason, the row is marked as our inference. The result may be lenient (no lashes, fit for use) or strict (the chametz counts as his); a feature records which. A bare yes means that the text sets no limit. Any other yes names what it depends on. The limits are always called the same: no act is lacking; it is likely; it can still happen; the thing is fit for the man himself, or for others; one \"since\" and not two; for leniency, or for stringency; only to free from punishment, or to allow the act outright; in a pressing need. No: what could be does not count here. A bare no means that he refuses \"since\" and names no limit. Any other no names what stands in the way: an act is still lacking, it is not common, it can no longer happen, it takes two, the Torah's words exclude it. So a no for one of these reasons does not deny the rule elsewhere. Doubt: the authority asks and does not decide. Split: yes in one setting and no in another, as the condition says. Not this principle: the ruling rests on something else, such as what is already so, a verse, or a man's real intent. Three neighbours are left out: a claim believed because he could have made a better one (migo), a doubt that a later event settles (bereira), and \"since\" in the plain sense of \"because\". What the map covers is listed on the map page.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "liability",
+   "permitted",
+   "status"
+  ],
+  "result": [
+   "lenient",
+   "strict"
+  ],
+  "act": [
+   "none",
+   "needed"
+  ],
+  "chance": [
+   "likely",
+   "unlikely",
+   "gone"
+  ],
+  "whose": [
+   "his",
+   "others"
+  ],
+  "count": [
+   "one",
+   "two"
+  ],
+  "need": [
+   "pressing",
+   "none"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what is asked?",
+   "values": {
+    "liability": "is one who did it punished?",
+    "permitted": "may he do it to begin with (לכתחלה)?",
+    "status": "what is the thing, or the man, now?"
+   }
+  },
+  "result": {
+   "label": "what does a yes lead to?",
+   "values": {
+    "lenient": "leniency (לקולא)",
+    "strict": "stringency (לחומרא)"
+   }
+  },
+  "act": {
+   "label": "is an act still lacking? (blank where disputed)",
+   "values": {
+    "none": "no act is lacking (לא מחוסר מעשה)",
+    "needed": "an act is still lacking (מחוסר מעשה)"
+   }
+  },
+  "chance": {
+   "label": "how likely is it?",
+   "values": {
+    "likely": "likely (שכיח)",
+    "unlikely": "not common (לא שכיח)",
+    "gone": "it cannot happen (any more)"
+   }
+  },
+  "whose": {
+   "label": "whom would the possibility concern?",
+   "values": {
+    "his": "the man himself (לדידיה)",
+    "others": "others, such as guests, a priest or a child (לאורחין)"
+   }
+  },
+  "need": {
+   "label": "is there a pressing need? (given only where a text raises it)",
+   "values": {
+    "pressing": "Shabbat's needs, a loss, duress or ill will (שעת הדחק, פסידא, אונס, איבה)",
+    "none": "none"
+   }
+  },
+  "count": {
+   "label": "how many \"sinces\" does it take?",
+   "values": {
+    "one": "one (חד הואיל)",
+    "two": "two (תרי הואיל)"
+   }
+  }
+ },
+ "search_terms": [
+  "(?:א(?:מרינן|מרי'|ומרי(?:ן|ם))|לית ליה|אית ליה|מטעם|טעמא ד|משום|טעם|ע\"י) ה[״\"]?ואיל",
+  "הואיל ו(?:אי|אם|אלו|אילו) (?:בעי|מ?י?קלעי|מקלע|רצה|ירצה|לא קרא)",
+  "הואיל ו(?:יכול|ראוי ל|אפשר (?:ש|ל)|בידו ל)",
+  "(?:שאלו|שאילו|דאלו|דאילו|אי|שאם) (?:באו|יבואו|מ?י?קלעי|(?:היו )?מ(?:י)?זדמני)(?: לו| ליה)? אורח",
+  "אי בעי (?:מי?תשיל|מפקר|אמטויי|למיכל|מתקן)",
+  "(?:יכול|שאפשר|בידו).{0,12}(?:להפקיר|שיפקיר|להפקירן)",
+  "(?:יכול|אפשר|ראוי).{0,15}(?:להישאל|לישאל|לשאול|שישאל).{0,12}(?:נדר|נזיר|שבוע|הקדש|תרומ|חלה)",
+  "שאותו היום ראוי"
+ ],
+ "cases": [
+  "challah_impure",
+  "hekdesh_chametz",
+  "challah_baking",
+  "challah_named",
+  "bake_for_weekday",
+  "bake_outright",
+  "bake_for_shabbat",
+  "bake_near_dark",
+  "shabbat_sick",
+  "endangered_animal",
+  "showbread",
+  "two_loaves",
+  "plow_birds_blood",
+  "nerve_fire",
+  "uncircumcised",
+  "pesach_past_year",
+  "goat_outside",
+  "pesach_outside",
+  "asham_outside",
+  "matzah_challah",
+  "matzah_bought",
+  "dogs_dough",
+  "troops_flour",
+  "troops_calf",
+  "demai",
+  "eruv_nazir",
+  "eruv_teruma",
+  "eruv_consecrated",
+  "eruv_basket",
+  "eruv_bring",
+  "eruv_tower",
+  "tenant_hold",
+  "adar_30",
+  "tzitzit_disown",
+  "konam",
+  "teruma_mixed",
+  "fasting_cook"
+ ],
+ "open_questions": [
+  {
+   "q": "What did R. Eliezer say 'since' about: that he could ask a sage about the challah, or that each loaf could be the one he eats? The Gemara on 46b has the first in its text, and Rami bar Chama on 48a the second. Rashi doubts that the first belongs in the text at all, and would read there that they dispute only the baking. The Rif builds his ruling on it. The Meiri wonders at the Rif and explains him; the Ran objects to him and would tie Rabba to the baking alone.",
+   "refs": [
+    "Pesachim 46b:3",
+    "Pesachim 48a:8",
+    "Rashi on Pesachim 48a:10:2",
+    "Rif Pesachim 15a:1",
+    "Meiri on Pesachim 46b:2",
+    "Ran on Pesachim 14b:2"
+   ]
+  },
+  {
+   "q": "Rav Chisda says 'since' for stringency and not for leniency. How can that be, if it is a rule of Torah law? Tosafot: he means only a law of the Sages. The Ramban: his rule about offerings is another thing, a name that once disqualifies always does. And if it were about stringency, he adds, freeing a man from lashes is a stringency too. The Ba'al HaMaor takes the Gemara as it stands, even where the owner still lacks an act. R. Elchanan: the man can put himself right at any hour, so no act counts as lacking.",
+   "refs": [
+    "Pesachim 62a:5",
+    "Tosafot on Pesachim 62a:5:2",
+    "Milchemet Hashem on Pesachim 14b:1",
+    "HaMaor HaKatan on Pesachim 14b:1",
+    "Tosafot Yeshanim on Yoma 63a:1"
+   ]
+  },
+  {
+   "q": "What does the Meiri hold of 'since' for stringency, where an act is still lacking? On 46b he writes that one says it, and that here the law follows neither Rabba nor Rav Chisda. On 62a he writes that one does not say it even for stringency, and points to Yoma. There he frees a man where the offering itself still needs an act. We found no one who asks about this.",
+   "refs": [
+    "Meiri on Pesachim 46b:8",
+    "Meiri on Pesachim 62a:1",
+    "Meiri on Yoma 62b:3"
+   ]
+  },
+  {
+   "q": "Is asking a sage an act that is still lacking? The Ba'al HaMaor explains R. Yehoshua so. The Ramban agrees that it is like one, and proves from it that R. Eliezer goes further than Rav Chisda. For Rabba, who does not say 'since' where an act is lacking, what of the impure challah? We found no one here who asks.",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1",
+    "Milchemet Hashem on Pesachim 14b:1",
+    "Pesachim 62a:5"
+   ]
+  },
+  {
+   "q": "Does the Rambam need 'since' to explain cooking on a festival for Shabbat? He frees one who cooks for a weekday by it, and calls the ban on cooking for Shabbat a law of the Sages. The Magen Avraham: that is so because of 'since'. The Beit Yosef and the Biur Halacha: no, he holds that Shabbat's needs may be made on a festival. For the Beit Yosef even Rabba grants that. It decides whether one may cook just before dark.",
+   "refs": [
+    "Mishneh Torah, Rest on a Holiday 1:15",
+    "Mishneh Torah, Rest on a Holiday 6:1",
+    "Magen Avraham 527:1",
+    "Biur Halacha 527:1:1",
+    "Beit Yosef, Orach Chayim 527:4:1"
+   ]
+  },
+  {
+   "q": "If 'since' only frees from lashes, how does it let one bake outright for shepherds' dogs, or for the troops? The Ritva: so that there be no ill will. The Meiri: since there is some pressure and a real use. The Lechem Mishneh: a mixed dough is easier, so 'since' lifts it one step further. The Taz: only together with duress. For the dogs the Ran and the Beit Yosef do not rely on 'since' at all: the shepherd must have a carcass at hand.",
+   "refs": [
+    "Shita Mekubetzet on Beitzah 21a:7",
+    "Meiri on Beitzah 21a:6",
+    "Lechem Mishneh on Mishneh Torah, Rest on a Holiday 1:14:2",
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 512:6",
+    "Ran on Beitzah 10b:1",
+    "Beit Yosef, Orach Chayim 512:6:1"
+   ]
+  },
+  {
+   "q": "Reish Lakish looks to what would have been had he not named the challah. That is not what could still be. Why then not say the same of first fruits, or of second tithe that was never brought to Jerusalem? The Ri asks both, and Tosafot answer: there the name itself may not be eaten everywhere. Elsewhere Tosafot leave these 'sinces' as needing study.",
+   "refs": [
+    "Pesachim 38a:10",
+    "Tosafot on Pesachim 38a:10:1",
+    "Tosafot on Pesachim 46b:3:2"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Pesachim 5b:1",
+   "reason": "R. Akiva: 'one does not say, since fire was permitted for a need it is permitted without one'. This is mitoch: work permitted for food is permitted for other needs. The permission has already been given; nothing hangs on what may yet happen."
+  },
+  {
+   "ref": "Beitzah 12a:4",
+   "reason": "The same rule of mitoch, by its usual name. Tosafot (Beitzah 12a:8:1) and the Meiri (Pesachim 46b:1) keep it apart from Rabba's 'since'."
+  },
+  {
+   "ref": "Yevamot 7b:5",
+   "reason": "'Since it was permitted, it is permitted': a leper let in for one impurity is let in for another. A permission already given, not one that could be."
+  },
+  {
+   "ref": "Beitzah 18b:7",
+   "reason": "Rava: since washing is permitted on Shabbat it is permitted on Yom Kippur. An existing permission is carried over."
+  },
+  {
+   "ref": "Shabbat 111a:6",
+   "reason": "The same rule of Rava's."
+  },
+  {
+   "ref": "Bekhorot 42b:11",
+   "reason": "'Since he has changed, he has changed': about a change that has happened."
+  },
+  {
+   "ref": "Bava Batra 134b:6",
+   "reason": "A husband is believed that he divorced his wife, since he could divorce her now. This is belief, on the map `migo`."
+  },
+  {
+   "ref": "Arakhin 4a:6",
+   "reason": "'Since' in the plain sense of 'because'."
+  },
+  {
+   "ref": "Bava Kamma 106a:11",
+   "reason": "R. Shimon: each false oath counts on its own, since after each he could still have admitted. It says why each oath is a new denial. The Gemara even says of another case, 'now, at any rate, he has not admitted' (106b:2)."
+  },
+  {
+   "ref": "Nedarim 84b:3",
+   "reason": "Abaye on R. Eliezer: an ignorant man loses nothing by the poor tithe, since he could disown his goods and take it himself. This says what he is suspected of, not what the produce is."
+  },
+  {
+   "ref": "Gittin 12a:1",
+   "reason": "R. Eliezer: a man may gather the corner of the field for a poor man, since he could disown his goods and be poor. This is on the map `zechin`."
+  },
+  {
+   "ref": "Beitzah 21a:5",
+   "reason": "Rav Chisda forbids baking a gentile's half of a dough, since it could be split off. A way out that is open to him now, so that the work is needless."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 46:1",
+   "reason": "He is believed, since had he wished he could have made a better claim. This is belief, on the map `migo`."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 146:25",
+   "reason": "He is believed, since had he wished he could have made a better claim. This is belief, on the map `migo`."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 149:21",
+   "reason": "He is believed, since had he wished he could have made a better claim. This is belief, on the map `migo`."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 14:5",
+   "reason": "He is believed, since had he wished he could have made a better claim. This is belief, on the map `migo`."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 14:8",
+   "reason": "He is believed, since had he wished he could have made a better claim. This is belief, on the map `migo`."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 15:9",
+   "reason": "He is believed, since had he wished he could have made a better claim. This is belief, on the map `migo`."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 46:10",
+   "reason": "Other proof can be had, so it must be brought, or the man's own word is not needed. 'Since' means 'because'."
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 8:4",
+   "reason": "Other proof can be had, so it must be brought, or the man's own word is not needed. 'Since' means 'because'."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 187:2",
+   "reason": "Other proof can be had, so it must be brought, or the man's own word is not needed. 'Since' means 'because'."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 2:9",
+   "reason": "Other proof can be had, so it must be brought, or the man's own word is not needed. 'Since' means 'because'."
+  },
+  {
+   "ref": "Mishneh Torah, Circumcision 2:6",
+   "reason": "It could have been done before the holy day, so it does not override it. This is about what could have been prepared, and the case is not treated as if it had been."
+  },
+  {
+   "ref": "Mishneh Torah, Circumcision 2:10",
+   "reason": "It could have been done before the holy day, so it does not override it. This is about what could have been prepared, and the case is not treated as if it had been."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 246:3",
+   "reason": "How to disown an animal before Shabbat. He really disowns it."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 321:19",
+   "reason": "A gloss: smoothing food on Shabbat is not the forbidden work, since it can be eaten without it. About what the act does to the food."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 325:10",
+   "reason": "Water that a gentile brought through the street may be drunk after the fact, since one could go there and drink. It asks whether the Jew gained anything by the work."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 120:7",
+   "reason": "A wooden vessel with a little iron needs no immersion, since it can be used without the iron. About the vessel as it is."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:30",
+   "reason": "Whether each man may have his part of a public oath released. How release works, not what its possibility does."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 258:5",
+   "reason": "The poor's money has no single claimant, since it may be given to any of them. A fact about it now."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 128:1",
+   "reason": "A man gave his own pledge for his fellow. He is repaid, since he could have given the fellow's. About a benefit already conferred."
+  },
+  {
+   "ref": "Mishneh Torah, Foreign Worship and Customs of the Nations 11:4",
+   "reason": "Omens: 'since my bread fell from my mouth'. Plain 'because'."
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 14:9",
+   "reason": "A post with a peg counts as used for hanging. About what it is fit for now."
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 25:19",
+   "reason": "Demai may be moved, since it is fit for the poor. The Rambam's reason is what it is fit for now, for others. The Gemara's reason is in the case of demai."
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 27:5",
+   "reason": "His two thousand cubits end inside an enclosure. 'One does not say, since' he ended there the whole of it is his. Nothing here is only possible."
+  },
+  {
+   "ref": "Kiddushin 62a:12",
+   "reason": "R. Yochanan: 'whatever is in his hand is not as one lacking an act'. A near neighbour: it too asks what counts as an act still lacking. But it is about teruma that is to take effect later, once the crop is picked. Nothing is treated as so before it happens. It is on the map `davar_shelo_ba`."
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 6:21",
+   "reason": "'One does not say, since' she was once forbidden. About what was, not what could be."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 11:2",
+   "reason": "A minor's vow must be examined each time. 'One does not say, since' she was found to understand once."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:9",
+   "reason": "Teruma set to take effect when the crop is picked: since picking is in his hand, no act counts as lacking. This is on the map `davar_shelo_ba`."
+  },
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 7:9",
+   "reason": "Spices are not bought with tithe money, 'since' they are for taste. Plain 'because'."
+  },
+  {
+   "ref": "Mishneh Torah, Sabbatical Year and the Jubilee 8:18",
+   "reason": "Why priests are suspected about the seventh year. Plain 'because'."
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 3:2",
+   "reason": "The blood taken by an impure priest, since he is fit for public offerings. He is fit for those now."
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 3:6",
+   "reason": "Two sin offerings slaughtered together: either blood could be sprinkled, so the flesh of both leaves the ban of misuse. This is a true neighbour, with a sugya of its own about an offering that had its hour of being fit. We left it for later, and the map's head says so."
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:3",
+   "reason": "A further ban falls on a woman only if there are other men whom she becomes forbidden to: 'one does not say, since if he had sons she would be forbidden to them'. A use of our wording for one ban falling on another. It belongs to the map `issur_al_issur`, and the Gemara there (Keritot 14b) says 'migo'."
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 17:1",
+   "reason": "Water might spill and the creature be caught in it. A real doubt about impurity."
+  },
+  {
+   "ref": "Mishneh Torah, Defilement of Foods 14:3",
+   "reason": "He took garlic up to the roof. 'One does not say, since' all know that dew falls, he wants it. About what he wants."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 8:16",
+   "reason": "What we take a dying man to have meant. Plain 'because'."
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 1:12",
+   "reason": "'One does not say, since had he been alive he would come first': a dead heir passes nothing on. What can never be again, and a rule of the order of heirs."
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 1:13",
+   "reason": "'One does not say, since had he been alive he would come first': a dead heir passes nothing on. What can never be again, and a rule of the order of heirs."
+  },
+  {
+   "ref": "Mishneh Torah, Kings and Wars 7:5",
+   "reason": "A barn counts as a house, since one can live in it. About what it is fit for now."
+  }
+ ],
+ "external_propositions": []
+}

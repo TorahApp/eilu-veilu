@@ -1,0 +1,136 @@
+{
+ "case": {
+  "id": "goat_outside",
+  "title": "Goats slaughtered outside",
+  "summary": "The two goats of Yom Kippur were slaughtered outside the Temple before the lot was cast. The baraita: he is liable for both. But a man is liable only for an offering that is fit to come to the Tent of Meeting, and before the lot neither goat is fit for the inner service. Rav Chisda: each is fit to be the goat offered on the outer altar.",
+  "refs": [
+   "Yoma 62b:16",
+   "Yoma 62b:18",
+   "Yoma 62b:17",
+   "Yoma 63a:6",
+   "Milchemet Hashem on Pesachim 14b:1",
+   "Meiri on Yoma 62b:4",
+   "Mishneh Torah, Sacrificial Procedure 18:11"
+  ],
+  "features": {
+   "question": "liability",
+   "result": "strict",
+   "act": "none",
+   "count": "one"
+  },
+  "features_note": "The lot counts as an act still lacking, and the time of day does not: 'דמחוסר הגרלה' (Yoma 62b:18) is said of the inner goat. Rashi: 'אין כאן חסרון מעשה בגופו אלא חסרון זמן' (on Yoma 62b:19:1)."
+ },
+ "positions": [
+  {
+   "id": "p_chisda_goat",
+   "authority": "rav_chisda",
+   "case": "goat_outside",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "none"
+     ]
+    },
+    "text": "where no act is lacking; not for the inner goat, which still lacks the lot"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yoma 62b:17",
+    "Yoma 62b:18"
+   ],
+   "quote_he": "הואיל וראוי לשעיר הנעשה בחוץ",
+   "note": "Rabba bar Shimi taught it in Rabba's name."
+  },
+  {
+   "id": "p_rabba_goat_shimi",
+   "authority": "rabba",
+   "case": "goat_outside",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "none"
+     ]
+    },
+    "text": "where no act is lacking"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rabba_bar_shimi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yoma 63a:6",
+    "Yoma 62b:17"
+   ],
+   "quote_he": "רבה בר שימי מתני להו בדרבה",
+   "note": "Rashi: he taught both rulings, on the goats and on the lamb, in Rabba's name (on Yoma 63a:6:1)."
+  },
+  {
+   "id": "p_chisda_goat_ramban",
+   "authority": "rav_chisda",
+   "case": "goat_outside",
+   "stance": "not_this_principle",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "אלא שחוטי חוץ מילתא אחריתי היא דרחמנא אמר כל הראוי לבא אל פתח אהל מועד חייבין עליו בחוץ",
+   "note": "The Torah itself asks only whether the animal is fit, and it is fit today."
+  },
+  {
+   "id": "p_meiri_goat",
+   "authority": "meiri",
+   "case": "goat_outside",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "none"
+     ]
+    },
+    "text": "where no act is lacking"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Yoma 62b:4"
+   ],
+   "quote_he": "אלא שכל אחד מהם ראוי היום לשעיר מוסף הנעשה בחוץ בלא חסרון מעשה"
+  },
+  {
+   "id": "p_rambam_goat",
+   "authority": "rambam",
+   "case": "goat_outside",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrificial Procedure 18:11"
+   ],
+   "quote_he": "הואיל וראויין לבוא לפני השם לודוי",
+   "note": "Another reason: until he confesses over them, both are fit to come before God for the confession. The Raavad objects from the baraita, which speaks of the lot (Kessef Mishneh 18:11:2)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_goat_ramban",
+   "type": "alternative_reading",
+   "from": "p_chisda_goat_ramban",
+   "to": "p_chisda_goat",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "לאו למימרא דבעלמא אית ליה הואיל",
+   "evidence": "commentator"
+  }
+ ]
+}

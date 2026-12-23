@@ -1,0 +1,335 @@
+{
+ "case": {
+  "id": "pesach_outside",
+  "title": "Passover lamb slaughtered outside",
+  "summary": "A lamb set aside for Passover is slaughtered outside the Temple at some other time of year. Inside, it would be valid only as a peace offering. Rav Chisda: slaughtered as a Passover offering he is exempt, and as something else he is liable. The Gemara asks why he does not say 'since' in the first case, as he does of the goats. R. Yochanan's ruling is reported in two ways, exempt in both cases or liable in both.",
+  "refs": [
+   "Yoma 63a:3",
+   "Yoma 63a:4",
+   "Yoma 63a:5",
+   "Yoma 63a:7",
+   "Yoma 63a:9",
+   "Rashi on Yoma 63a:10:1",
+   "Yoma 63a:10",
+   "Yoma 63a:15",
+   "Yoma 63a:16",
+   "Yoma 63a:6",
+   "Meiri on Yoma 63a:2",
+   "Mishneh Torah, Sacrificial Procedure 18:12"
+  ],
+  "features": {
+   "question": "liability",
+   "result": "strict",
+   "count": "one"
+  },
+  "features_note": "Whether an act is lacking is the very dispute, so it is blank. 'התם בעי עקירה' (Yoma 63a:5): its name must first be uprooted. 'פסח בשאר ימות השנה — שלמים נינהו' (63a:15): it need not. The Ba'al HaMaor counts such uprooting as an act: 'מחוסר עקירה כמחוסר מעשה דמיא'."
+ },
+ "positions": [
+  {
+   "id": "p_chisda_pesach",
+   "authority": "rav_chisda",
+   "case": "pesach_outside",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "act": [
+      "needed"
+     ]
+    },
+    "text": "where it must first be uprooted from its name"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 63a:5"
+   ],
+   "quote_he": "התם בעי עקירה, האי לא בעי עקירה"
+  },
+  {
+   "id": "p_yochanan_pesach_dimi",
+   "authority": "r_yochanan",
+   "case": "pesach_outside",
+   "stance": "ein",
+   "conditions": "since uprooting its name outside is no uprooting",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_dimi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yoma 63a:7",
+    "Yoma 63a:9"
+   ],
+   "quote_he": "עקירת חוץ לאו שמה עקירה",
+   "note": "He is exempt either way. The reason is what Rav Dimi heard from R. Yirmeya."
+  },
+  {
+   "id": "p_yochanan_pesach_ravin",
+   "authority": "r_yochanan",
+   "case": "pesach_outside",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Yoma 63a:10:1",
+    "Yoma 63a:10"
+   ],
+   "quote_he": "משום הואיל וראוי שלא לשמו בפנים",
+   "note": "In Ravin's report he is liable either way. The reason is Rashi's."
+  },
+  {
+   "id": "p_yochanan_pesach_stam",
+   "authority": "r_yochanan",
+   "case": "pesach_outside",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 63a:15",
+    "Yoma 63a:10"
+   ],
+   "quote_he": "הכא פסח בשאר ימות השנה — שלמים נינהו",
+   "note": "The Gemara asks on Ravin's report: a leper's guilt offering, slaughtered as itself before its time, is exempt, and no one says 'since' of it. It answers that there a name must be uprooted, and here the lamb simply is a peace offering. Rashi and the Meiri take it that for this very reason one does say 'since' here."
+  },
+  {
+   "id": "p_yochanan_pesach_ashi",
+   "authority": "r_yochanan",
+   "case": "pesach_outside",
+   "stance": "not_this_principle",
+   "according_to": "rav_ashi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yoma 63a:16"
+   ],
+   "quote_he": "רב אשי מתני: חייב, כדאמרינן",
+   "note": "He teaches Ravin's report (Rashi), 'as we said': it is a peace offering."
+  },
+  {
+   "id": "p_yochanan_pesach_difti",
+   "authority": "r_yochanan",
+   "case": "pesach_outside",
+   "stance": "ein",
+   "conditions": "since its name must be uprooted, and uprooting it outside is no uprooting",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yirmeya_difti",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yoma 63a:16"
+   ],
+   "quote_he": "פסח בשאר ימות השנה בעי עקירה, ועקירת חוץ לאו שמה עקירה",
+   "note": "The Gemara adds that this disputes Rav Chilkiya on the guilt offering. Rashi: for him uprooting outside does count."
+  },
+  {
+   "id": "p_rabba_pesach_shimi",
+   "authority": "rabba",
+   "case": "pesach_outside",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "act": [
+      "needed"
+     ]
+    },
+    "text": "where it must first be uprooted from its name"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rabba_bar_shimi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yoma 63a:6",
+    "Yoma 63a:5"
+   ],
+   "quote_he": "וקשיא ליה דרבה אדרבה. ומשני כדשנינן"
+  },
+  {
+   "id": "p_meiri_pesach",
+   "authority": "meiri",
+   "case": "pesach_outside",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "act": [
+      "none"
+     ]
+    },
+    "text": "since its name need not be uprooted, and so no act is lacking"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Yoma 63a:2"
+   ],
+   "quote_he": "הואיל וראוי מעכשיו בפנים לשלא לשמו בלא צורך עקירת השם"
+  },
+  {
+   "id": "p_rambam_pesach",
+   "authority": "rambam",
+   "case": "pesach_outside",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrificial Procedure 18:12"
+   ],
+   "quote_he": "שהפסח בשאר ימות השנה שלמים הוא",
+   "note": "Always liable, in the Gemara's words on Ravin's report."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_pesach_uncirc",
+   "type": "contradicts",
+   "from": "p_chisda_pesach",
+   "to": "p_chisda_uncirc",
+   "raised_by": "baal_hamaor",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "HaMaor HaKatan on Pesachim 14b:1"
+    ],
+    "quote_he": "אבל במחוסר מעשה בגוף הזבח כגון הגרלה אפילו רב חסדא מודה דלא אמרינן בה הואיל",
+    "evidence": "commentator",
+    "according_to": "baal_hamaor",
+    "note": "An act lacking in the owner does not stop Rav Chisda. An act lacking in the offering itself does."
+   },
+   "note": "He asks it from the lot (Yoma 62b), and then says the same of a name that must be uprooted: 'מחוסר עקירה כמחוסר מעשה דמיא'.",
+   "refs": [
+    "HaMaor HaKatan on Pesachim 14b:1"
+   ],
+   "quote_he": "אלמא מודה רב חסדא במחוסר מעשה דלא אמרינן הואיל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_pesach_goat",
+   "type": "contradicts",
+   "from": "p_chisda_pesach",
+   "to": "p_chisda_goat",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Yoma 63a:5"
+    ],
+    "quote_he": "התם בעי עקירה, האי לא בעי עקירה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The lamb must first lose its name. The goat need not: both goats are sin offerings (Rashi)."
+   },
+   "refs": [
+    "Yoma 63a:2"
+   ],
+   "quote_he": "ומי אית ליה לרב חסדא ״הואיל״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_pesach_yochanan",
+   "type": "alternative_reading",
+   "from": "p_yochanan_pesach_stam",
+   "to": "p_yochanan_pesach_dimi",
+   "refs": [
+    "Yoma 63a:10"
+   ],
+   "quote_he": "בין לשמו בין שלא לשמו — חייב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_pesach_rashi",
+   "type": "alternative_reading",
+   "from": "p_yochanan_pesach_ravin",
+   "to": "p_yochanan_pesach_stam",
+   "refs": [
+    "Rashi on Yoma 63a:10:1"
+   ],
+   "quote_he": "משום הואיל וראוי שלא לשמו בפנים",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_pesach_ashi",
+   "type": "follows_from",
+   "from": "p_yochanan_pesach_ashi",
+   "to": "p_yochanan_pesach_stam",
+   "basis": "agreement",
+   "refs": [
+    "Yoma 63a:16"
+   ],
+   "quote_he": "רב אשי מתני: חייב, כדאמרינן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_pesach_difti",
+   "type": "alternative_reading",
+   "from": "p_yochanan_pesach_difti",
+   "to": "p_yochanan_pesach_ashi",
+   "refs": [
+    "Yoma 63a:16"
+   ],
+   "quote_he": "רב ירמיה מדפתי מתני: פטור",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_pesach_difti_dimi",
+   "type": "follows_from",
+   "from": "p_yochanan_pesach_difti",
+   "to": "p_yochanan_pesach_dimi",
+   "basis": "agreement",
+   "refs": [
+    "Rashi on Yoma 63a:16:2"
+   ],
+   "quote_he": "בין לשמו בין שלא לשמו כרב דימי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_pesach_rabba",
+   "type": "contradicts",
+   "from": "p_rabba_pesach_shimi",
+   "to": "p_rabba_goat_shimi",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Yoma 63a:6"
+    ],
+    "quote_he": "ומשני כדשנינן",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The same answer as for Rav Chisda: the lamb must first lose its name, and the goat need not."
+   },
+   "refs": [
+    "Yoma 63a:6"
+   ],
+   "quote_he": "וקשיא ליה דרבה אדרבה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_pesach_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_pesach",
+   "to": "p_yochanan_pesach_ashi",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sacrificial Procedure 18:12:2"
+   ],
+   "quote_he": "ופסק כרבין משום דרב אשי דבתרא הוא מתני הכי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_pesach_asham",
+   "type": "defeats_inference",
+   "from": "p_yochanan_pesach_stam",
+   "to": "p_asham_mishna",
+   "note": "This joins the two cases. The Mishna's exemption was brought against R. Yochanan on the lamb, as if it showed that one does not say 'since' of an offering slaughtered as itself. The Gemara: there the name must be uprooted, and the lamb needs no uprooting.",
+   "refs": [
+    "Yoma 63a:15"
+   ],
+   "quote_he": "הכי השתא?! התם בעי עקירה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "pesach_past_year",
+  "title": "Offered as a Passover offering",
+  "summary": "Other offerings slaughtered as a Passover offering on the afternoon of Passover eve are invalid for R. Eliezer; at any other time they are valid. Rav Huna son of R. Yehoshua asks: if one says 'since' for stringency, they should be invalid at other times too, since at its time it would be invalid. Rav Papa answers from a verse.",
+  "refs": [
+   "Pesachim 62b:4",
+   "Pesachim 62b:5",
+   "Pesachim 62b:6"
+  ],
+  "features": {
+   "question": "status",
+   "result": "strict",
+   "count": "one"
+  },
+  "features_note": "'הואיל ובזמנו פוסל, שלא בזמנו נמי פוסל' (Pesachim 62b:5). Tosafot say that he asks about the morning of the same day; Rashi does not say so. What is lacking is therefore blank."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_year_no",
+   "authority": "r_eliezer",
+   "case": "pesach_past_year",
+   "stance": "ein",
+   "according_to": "rav_huna_b_r_yehoshua",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 62b:5"
+   ],
+   "quote_he": "הא שלא בזמנו — כשר. ואמאי? נימא: הואיל ובזמנו פוסל, שלא בזמנו נמי פוסל",
+   "note": "An objection to Rav Chisda from R. Eliezer (Rashi 62b:5:1)."
+  },
+  {
+   "id": "p_eliezer_year_verse",
+   "authority": "r_eliezer",
+   "case": "pesach_past_year",
+   "stance": "not_this_principle",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 62b:6"
+   ],
+   "quote_he": "שאני התם דאמר קרא ״ואמרתם זבח פסח הוא״ — הוא בהוייתו",
+   "note": "The verse decides: 'it' means just as it is. When a Passover offering is valid under another name, other offerings are valid under its name (62b:7). So nothing here shows a stance on 'since'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_year",
+   "type": "defeats_inference",
+   "from": "p_eliezer_year_verse",
+   "to": "p_eliezer_year_no",
+   "refs": [
+    "Pesachim 62b:6"
+   ],
+   "quote_he": "הוא בהוייתו: לא הוא לשום אחרים, ולא אחרים לשמו",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

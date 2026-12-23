@@ -1,0 +1,183 @@
+{
+ "case": {
+  "id": "endangered_animal",
+  "title": "An animal about to die",
+  "summary": "He has eaten, and his animal is dying. He may slaughter it on the festival if there is time to roast and eat an olive's bulk before dark. Must he eat it? 'He can eat' means even if he does not wish to. Rabba: since he could eat if he wished. Rav Chisda: he makes up his mind to eat an olive's bulk, so as not to lose his money.",
+  "refs": [
+   "Mishneh Torah, Rest on a Holiday 1:12",
+   "Pesachim 46b:8",
+   "Pesachim 46b:10",
+   "Meiri on Pesachim 46b:7",
+   "Beit Yosef, Orach Chayim 498:12:1",
+   "Shulchan Arukh, Orach Chayim 498:6",
+   "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:12:1",
+   "Mishnah Berurah 498:34"
+  ],
+  "features": {
+   "question": "permitted",
+   "result": "lenient",
+   "act": "none",
+   "count": "one",
+   "need": "pressing"
+  },
+  "features_note": "'הואיל ואי בעי למיכל מצי אכיל' (Pesachim 46b:8): nothing is lacking but his wish. The Mishnah Berurah explains it by guests, so whose use it is, and how likely, stay blank. The need: 'משום הפסד ממונו' (46b:10)."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_animal",
+   "authority": "rabba",
+   "case": "endangered_animal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 46b:8"
+   ],
+   "quote_he": "״הואיל ואי בעי למיכל מצי אכיל״ — משום הכי ישחוט"
+  },
+  {
+   "id": "p_chisda_animal",
+   "authority": "rav_chisda",
+   "case": "endangered_animal",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 46b:10"
+   ],
+   "quote_he": "משום הפסד ממונו — גמר בלבו לאכול כזית, ואי אפשר לכזית בשר בלא שחיטה",
+   "note": "He really means to eat, so nothing rests on what might be."
+  },
+  {
+   "id": "p_meiri_animal",
+   "authority": "meiri",
+   "case": "endangered_animal",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "need": [
+      "pressing"
+     ]
+    },
+    "text": "outright, since he would suffer a loss; not for a healthy animal"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Pesachim 46b:7"
+   ],
+   "quote_he": "שטעם הואיל עקר משם איסור תורה ולא נשאר שם אלא איסור סופרים במקום פסידא לא גזרו אף לכתחילה"
+  },
+  {
+   "id": "p_sa_animal",
+   "authority": "shulchan_arukh",
+   "case": "endangered_animal",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 498:12:1",
+    "Shulchan Arukh, Orach Chayim 498:6"
+   ],
+   "quote_he": "כמאן דאית ליה הואיל וגם הרמב\"ם פסק כן בפ\"א מהל' י\"ט אפילו גמר בלבו א\"צ",
+   "note": "The Shulchan Arukh asks only that there be time in the day 'כדי לאכול ממנה כזית צלי'. The reason is from his Beit Yosef."
+  },
+  {
+   "id": "p_rambam_animal",
+   "authority": "rambam",
+   "case": "endangered_animal",
+   "stance": "not_this_principle",
+   "according_to": "maggid_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Rest on a Holiday 1:12:1",
+    "Mishneh Torah, Rest on a Holiday 1:12"
+   ],
+   "quote_he": "דמשום הפסד ממונו התירו לו בכך",
+   "note": "It is enough that there is time to eat, even if he does not. The Maggid Mishneh gives the loss as the reason and does not speak of 'since'."
+  },
+  {
+   "id": "p_rambam_animal_by",
+   "authority": "rambam",
+   "case": "endangered_animal",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 498:12:1",
+    "Mishneh Torah, Rest on a Holiday 1:12"
+   ],
+   "quote_he": "וגם הרמב\"ם פסק כן בפ\"א מהל' י\"ט אפילו גמר בלבו א\"צ",
+   "note": "'So' means like the one who says 'since': 'כמאן דאית ליה הואיל'. The Beit Yosef first writes that the Rambam's words seem to require that he really eat, 'כדי שלא ישחט ביום טוב מה שיאכל בחל'."
+  },
+  {
+   "id": "p_mb_animal",
+   "authority": "mishnah_berurah",
+   "case": "endangered_animal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 498:34"
+   ],
+   "quote_he": "דאלו היו מזדמני ליה אורחים שלא אכלו עדיין ורוצים עתה לאכול מבהמה זו היתה השחיטה מתרת להם",
+   "note": "The Sages forbade it all the same, but not where there is a loss."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_animal",
+   "type": "opposes",
+   "from": "p_rabba_animal",
+   "to": "p_chisda_animal",
+   "refs": [
+    "Pesachim 46b:8"
+   ],
+   "quote_he": "אלא לדידך, דאמרת לא אמרינן ״הואיל״, אמאי ישחוט",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_animal_sa",
+   "type": "rules_like",
+   "from": "p_sa_animal",
+   "to": "p_rabba_animal",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Orach Chayim 498:12:1"
+   ],
+   "quote_he": "ולמאן דאית ליה הואיל אפילו גמר בלבו א\"צ כדמוכח בפרק אלו עוברין",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_animal_rambam_by",
+   "type": "alternative_reading",
+   "from": "p_rambam_animal_by",
+   "to": "p_rambam_animal",
+   "refs": [
+    "Beit Yosef, Orach Chayim 498:12:1"
+   ],
+   "quote_he": "ופשטא דסוגיין ר\"פ אלו עוברין משמע כדברי ר\"י",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_animal_meiri",
+   "type": "follows_from",
+   "from": "p_meiri_animal",
+   "to": "p_rabba_animal",
+   "basis": "agreement",
+   "refs": [
+    "Meiri on Pesachim 46b:7"
+   ],
+   "quote_he": "מאחר שפסקנו כרבה",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "case": {
+  "id": "matzah_bought",
+  "title": "Matzah that needs two \"sinces\"",
+  "summary": "The challah was taken from food bought with second-tithe money, which for R. Yehuda is buried, not redeemed, if it becomes impure. To count this as matzah one must say: since it might not have been bought so, and since he might not have named it. Reish Lakish: does one say two? Rava: the name of tithe is one.",
+  "refs": [
+   "Pesachim 38a:12",
+   "Pesachim 38a:13",
+   "Pesachim 38a:14",
+   "Pesachim 38a:15",
+   "Milchemet Hashem on Pesachim 14b:1"
+  ],
+  "features": {
+   "question": "status",
+   "result": "lenient",
+   "whose": "his"
+  },
+  "features_note": "Whether this is one 'since' or two is what Reish Lakish and Rava speak of, so that is blank."
+ },
+ "positions": [
+  {
+   "id": "p_lakish_bought",
+   "authority": "reish_lakish",
+   "case": "matzah_bought",
+   "stance": "safek",
+   "conditions": {
+    "when": {
+     "count": [
+      "two"
+     ]
+    },
+    "text": "where it needs two"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 38a:15"
+   ],
+   "quote_he": "חד ״הואיל״ אמרינן, תרי ״הואיל״ לא אמרינן"
+  },
+  {
+   "id": "p_rava_bought",
+   "authority": "rava",
+   "case": "matzah_bought",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "count": [
+      "one"
+     ]
+    },
+    "text": "since the name of tithe is one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 38a:15"
+   ],
+   "quote_he": "מסתברא שם מעשר חד הוא",
+   "note": "Rashi: just as he fulfils his duty with the tithe itself, so he does with challah bought by it."
+  },
+  {
+   "id": "p_rava_bought_ramban",
+   "authority": "rava",
+   "case": "matzah_bought",
+   "stance": "not_this_principle",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "ואמרינן עלה מסתברא שם מעשר והוא כענין שפירשנו",
+   "note": "For the Ramban Rava's words 'the name of tithe' show that it is the name that counts."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bought_ramban",
+   "type": "alternative_reading",
+   "from": "p_rava_bought_ramban",
+   "to": "p_rava_bought",
+   "refs": [
+    "Milchemet Hashem on Pesachim 14b:1"
+   ],
+   "quote_he": "והוא כענין שפירשנו",
+   "evidence": "commentator"
+  }
+ ]
+}

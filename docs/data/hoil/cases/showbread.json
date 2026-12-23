@@ -1,0 +1,101 @@
+{
+ "case": {
+  "id": "showbread",
+  "title": "The showbread on a festival",
+  "summary": "The showbread is not baked on a festival, though it will be eaten on Shabbat. The Gemara asks from this against Rav Chisda, who says that Shabbat's needs may be made on a festival. Tosafot ask about 'since': he could redeem the bread, and then it would be plain food for today.",
+  "refs": [
+   "Pesachim 46b:11",
+   "Pesachim 47a:1",
+   "Pesachim 47a:3",
+   "Tosafot on Pesachim 46b:3:1",
+   "Tosafot on Pesachim 47a:3:1"
+  ],
+  "features": {
+   "question": "permitted",
+   "result": "lenient",
+   "chance": "unlikely",
+   "count": "one"
+  },
+  "features_note": "Tosafot raise the 'since', not the Gemara: 'הואיל ואי בעי פריק ליה' (Tosafot on Pesachim 46b:3:1). Unlikely: 'דלא שכיח' (47a:3:1)."
+ },
+ "positions": [
+  {
+   "id": "p_tosafot_showbread",
+   "authority": "tosafot",
+   "case": "showbread",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "chance": [
+      "unlikely"
+     ],
+     "result": [
+      "lenient"
+     ]
+    },
+    "text": "to permit, where it is not common"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Pesachim 46b:3:1"
+   ],
+   "quote_he": "לא שכיח לא אמר להתיר כדמוכח לקמן גבי לחם הפנים ושתי הלחם",
+   "note": "Even for R. Eliezer."
+  },
+  {
+   "id": "p_tk_showbread",
+   "authority": "first_tanna_showbread",
+   "case": "showbread",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "chance": [
+      "unlikely"
+     ]
+    },
+    "text": "where it is not common"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba_tosafist",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 47a:3:1"
+   ],
+   "quote_he": "ומר סבר לא אמרי' הואיל דלא שכיח",
+   "note": "This is how Rabba could explain the dispute. The Gemara speaks of a ban of the Sages, near or distant (47a:4)."
+  },
+  {
+   "id": "p_rashbag_showbread",
+   "authority": "rashbag",
+   "case": "showbread",
+   "stance": "yesh",
+   "according_to": "rashba_tosafist",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 47a:3:1"
+   ],
+   "quote_he": "דמר סבר אמרי' הואיל ויכול לפדותו",
+   "note": "He says in the name of R. Shimon son of the deputy that the baking overrides a festival (47a:3)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_showbread",
+   "type": "opposes",
+   "from": "p_rashbag_showbread",
+   "to": "p_tk_showbread",
+   "refs": [
+    "Tosafot on Pesachim 47a:3:1"
+   ],
+   "quote_he": "אי נמי אומר רשב\"א דאיכא למימר דפליגי",
+   "evidence": "commentator"
+  }
+ ]
+}

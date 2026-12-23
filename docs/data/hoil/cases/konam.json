@@ -1,0 +1,94 @@
+{
+ "case": {
+  "id": "konam",
+  "title": "Vowed food in a mixture",
+  "summary": "A thing forbidden by a vow is mixed with others like it. R. Abba: it is not nullified in a majority, since he could have the vow released if he wished, so it is like a thing that can become permitted. The Gemara asks from teruma, and settles that vows are different because it is a mitzvah to have them released. We found no text that ties this to Rabba and Rav Chisda. Placing it on this map is our own reading.",
+  "refs": [
+   "Nedarim 59a:3",
+   "Nedarim 59a:7",
+   "Mishneh Torah, Vows 5:12",
+   "Shulchan Arukh, Yoreh De'ah 216:10",
+   "Shulchan Arukh, Yoreh De'ah 102:4"
+  ],
+  "features": {
+   "question": "status",
+   "result": "strict",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "'הואיל ואי בעי מתשיל עלייהו — הוו להו כדבר שיש לו מתירין' (Nedarim 59a:3). The map of nullification (`bittul`) has the same case with its own limits."
+ },
+ "positions": [
+  {
+   "id": "p_abba_konam",
+   "authority": "r_abba",
+   "case": "konam",
+   "stance": "yesh",
+   "conditions": "for vows, since it is a mitzvah to have them released",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 59a:3",
+    "Nedarim 59a:7"
+   ],
+   "quote_he": "הואיל ואי בעי מתשיל עלייהו — הוו להו כדבר שיש לו מתירין, ואין בטיל ברוב",
+   "note": "'בשלמא קונמות — מצוה לאיתשולי עליהן, משום דרבי נתן' (59a:7)."
+  },
+  {
+   "id": "p_rambam_konam",
+   "authority": "rambam",
+   "case": "konam",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Vows 5:12"
+   ],
+   "quote_he": "מפני שיש לו להשאל על נדרו נעשה כדבר שיש לו מתירין שאינו בטל במינו"
+  },
+  {
+   "id": "p_sa_konam",
+   "authority": "shulchan_arukh",
+   "case": "konam",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 216:10"
+   ],
+   "quote_he": "מפני שיש לו להשאיל על נדרו נעשה כדבר שיש לו מתירין שאינו בטל במינו"
+  },
+  {
+   "id": "p_rema_konam",
+   "authority": "rema",
+   "case": "konam",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 102:4"
+   ],
+   "quote_he": "לדידיה מקרי דבר שיש לו מתירין",
+   "note": "His reason follows the sources he lists: 'דהא אפשר לשאול על נדרו'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_konam_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_konam",
+   "to": "p_abba_konam",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Vows 5:12:1"
+   ],
+   "quote_he": "בס״פ הנודר מן הירק",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "case": {
+  "id": "tenant_hold",
+  "title": "The landlord's goods",
+  "summary": "A man lets out rooms in his courtyard and keeps some of his own goods in each. While he has such a hold on a room, its tenant is like his guest, and does not bar him from carrying in the courtyard. If the goods may be moved on Shabbat, they give him no hold. The Rambam: since he could take them out today, and then he would have none.",
+  "refs": [
+   "Eruvin 85b:18",
+   "Eruvin 86a:5",
+   "Rashi on Eruvin 86a:4:1",
+   "Eruvin 86a:4",
+   "Mishneh Torah, Eruvin 4:14"
+  ],
+  "features": {
+   "question": "status",
+   "result": "strict",
+   "whose": "his",
+   "count": "one"
+  },
+  "features_note": "The tenants bar him from carrying: 'הרי אלו אוסרין עליו' (Mishneh Torah, Eruvin 4:14). 'אי בעי שקיל ושדי ליה לבראי' (Rashi on Eruvin 86a:4:1): his own act. Whether moving goods counts as an act that is lacking no one here says. We found no text that ties this to Rabba and Rav Chisda. Placing it on this map is our own reading."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_hold",
+   "authority": "devei_shmuel_eruvin",
+   "case": "tenant_hold",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Eruvin 86a:4:1",
+    "Eruvin 86a:4"
+   ],
+   "quote_he": "אינו תפיסת יד ואוסר דאי בעי שקיל ושדי ליה לבראי",
+   "note": "The Gemara has only the ruling, which Rav Nachman reports: 'דבר הניטל בשבת — אוסר. דבר שאינו ניטל בשבת — אינו אוסר'. The reason is Rashi's."
+  },
+  {
+   "id": "p_rambam_hold",
+   "authority": "rambam",
+   "case": "tenant_hold",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Eruvin 4:14"
+   ],
+   "quote_he": "הואיל ואפשר שיוציאם היום ולא ישאר לו שם תפיסת יד"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_hold_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_hold",
+   "to": "p_shmuel_hold",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Eruvin 4:14:1"
+   ],
+   "quote_he": "דבר שניטל בשבת אוסר שאינו ניטל בשבת אינו אוסר",
+   "evidence": "commentator"
+  }
+ ]
+}
