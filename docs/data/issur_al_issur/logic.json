@@ -1,0 +1,8813 @@
+{
+ "principle": "issur_al_issur",
+ "schema": {
+  "kind": [
+   "plain",
+   "kolel",
+   "mosif",
+   "together"
+  ],
+  "weight": [
+   "graver",
+   "lighter",
+   "same"
+  ],
+  "source": [
+   "of_itself",
+   "by_word"
+  ],
+  "field": [
+   "holy",
+   "other"
+  ]
+ },
+ "feature_labels": {
+  "kind": {
+   "label": "what kind of ban is the second?",
+   "values": {
+    "plain": "none of the three: later, no wider, adding nothing (איסור גרידא)",
+    "kolel": "wider: it takes in something that was permitted (איסור כולל)",
+    "mosif": "adding: it forbids the same thing in more ways or to more people (איסור מוסיף)",
+    "together": "it comes at the same moment as the first (איסור בת אחת)"
+   }
+  },
+  "weight": {
+   "label": "the second ban against the first",
+   "values": {
+    "graver": "graver than the first (חמור על קל)",
+    "lighter": "lighter than the first (קל על חמור)",
+    "same": "no graver than the first"
+   }
+  },
+  "source": {
+   "label": "where the second ban comes from",
+   "values": {
+    "of_itself": "it comes of itself (איסור הבא מאליו)",
+    "by_word": "from his own word, such as an oath (איסור הבא על ידי עצמו)"
+   }
+  },
+  "field": {
+   "label": "holy things or not",
+   "values": {
+    "holy": "an offering (קדשים)",
+    "other": "nothing of an offering is in the case"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/IssurAlIssur.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [],
+ "frames": {
+  "ami_asi_exempt/plain": {
+   "authority": "ami_asi_exempt",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_exempt_1",
+    "p_exempt_2"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ami_asi_lashes/plain #p_lashes_1": {
+   "authority": "ami_asi_lashes",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_lashes_1"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_lashes_1"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ami_asi_lashes/plain #p_lashes_2": {
+   "authority": "ami_asi_lashes",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_lashes_2"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_lashes_2"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "bar_kappara/plain": {
+   "authority": "bar_kappara",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_kappara_service"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_chullin_114a/plain": {
+   "authority": "baraita_chullin_114a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_milk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_kiddushin_77a/rava": {
+   "authority": "baraita_kiddushin_77a",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_baraita_order",
+    "p_baraita_reversed"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_baraita_order",
+     "p_baraita_reversed"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "widow_in_order.weight": "graver",
+      "widow_reversed.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_meilah_16a/rav_assi": {
+   "authority": "baraita_meilah_16a",
+   "reader": "rav_assi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_meilah_plain"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_shammai/rava": {
+   "authority": "beit_shammai",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shammai_dead_first",
+    "p_shammai_living_first"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_chullin_101a/plain": {
+   "authority": "chachamim_chullin_101a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "weight"
+   ],
+   "rows": [
+    "p_sages_olah",
+    "p_sages_sinew"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sages_sinew",
+     "p_sages_olah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {
+      "sinew_olah.field": "holy"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "levi/rashi": {
+   "authority": "levi",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_levi_plain"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "maggid_mishneh/plain": {
+   "authority": "maggid_mishneh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_maggid_fat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "meiri/plain": {
+   "authority": "meiri",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_meiri_loaf",
+    "p_meiri_married_first",
+    "p_meiri_matza",
+    "p_meiri_mil",
+    "p_meiri_milk",
+    "p_meiri_nazirite",
+    "p_meiri_oath",
+    "p_meiri_olah",
+    "p_meiri_plain",
+    "p_meiri_reversed",
+    "p_meiri_service",
+    "p_meiri_shabbat",
+    "p_meiri_sister",
+    "p_meiri_specific",
+    "p_meiri_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meiri_plain",
+     "p_meiri_mil"
+    ],
+    [
+     "p_meiri_plain",
+     "p_meiri_married_first"
+    ],
+    [
+     "p_meiri_plain",
+     "p_meiri_service"
+    ],
+    [
+     "p_meiri_plain",
+     "p_meiri_yk"
+    ],
+    [
+     "p_meiri_plain",
+     "p_meiri_olah"
+    ],
+    [
+     "p_meiri_plain",
+     "p_meiri_shabbat"
+    ],
+    [
+     "p_meiri_plain",
+     "p_meiri_oath"
+    ],
+    [
+     "p_meiri_plain",
+     "p_meiri_nazirite"
+    ],
+    [
+     "p_meiri_plain",
+     "p_meiri_matza"
+    ],
+    [
+     "p_meiri_mil",
+     "p_meiri_reversed"
+    ],
+    [
+     "p_meiri_mil",
+     "p_meiri_sister"
+    ],
+    [
+     "p_meiri_mil",
+     "p_meiri_milk"
+    ],
+    [
+     "p_meiri_mil",
+     "p_meiri_specific"
+    ],
+    [
+     "p_meiri_mil",
+     "p_meiri_loaf"
+    ],
+    [
+     "p_meiri_married_first",
+     "p_meiri_reversed"
+    ],
+    [
+     "p_meiri_married_first",
+     "p_meiri_sister"
+    ],
+    [
+     "p_meiri_married_first",
+     "p_meiri_milk"
+    ],
+    [
+     "p_meiri_married_first",
+     "p_meiri_specific"
+    ],
+    [
+     "p_meiri_married_first",
+     "p_meiri_loaf"
+    ],
+    [
+     "p_meiri_service",
+     "p_meiri_reversed"
+    ],
+    [
+     "p_meiri_service",
+     "p_meiri_sister"
+    ],
+    [
+     "p_meiri_service",
+     "p_meiri_milk"
+    ],
+    [
+     "p_meiri_service",
+     "p_meiri_specific"
+    ],
+    [
+     "p_meiri_service",
+     "p_meiri_loaf"
+    ],
+    [
+     "p_meiri_reversed",
+     "p_meiri_yk"
+    ],
+    [
+     "p_meiri_reversed",
+     "p_meiri_olah"
+    ],
+    [
+     "p_meiri_reversed",
+     "p_meiri_shabbat"
+    ],
+    [
+     "p_meiri_reversed",
+     "p_meiri_oath"
+    ],
+    [
+     "p_meiri_reversed",
+     "p_meiri_nazirite"
+    ],
+    [
+     "p_meiri_reversed",
+     "p_meiri_matza"
+    ],
+    [
+     "p_meiri_sister",
+     "p_meiri_yk"
+    ],
+    [
+     "p_meiri_sister",
+     "p_meiri_olah"
+    ],
+    [
+     "p_meiri_sister",
+     "p_meiri_shabbat"
+    ],
+    [
+     "p_meiri_sister",
+     "p_meiri_oath"
+    ],
+    [
+     "p_meiri_sister",
+     "p_meiri_nazirite"
+    ],
+    [
+     "p_meiri_sister",
+     "p_meiri_matza"
+    ],
+    [
+     "p_meiri_yk",
+     "p_meiri_milk"
+    ],
+    [
+     "p_meiri_yk",
+     "p_meiri_specific"
+    ],
+    [
+     "p_meiri_yk",
+     "p_meiri_loaf"
+    ],
+    [
+     "p_meiri_olah",
+     "p_meiri_milk"
+    ],
+    [
+     "p_meiri_olah",
+     "p_meiri_specific"
+    ],
+    [
+     "p_meiri_olah",
+     "p_meiri_loaf"
+    ],
+    [
+     "p_meiri_shabbat",
+     "p_meiri_milk"
+    ],
+    [
+     "p_meiri_shabbat",
+     "p_meiri_specific"
+    ],
+    [
+     "p_meiri_shabbat",
+     "p_meiri_loaf"
+    ],
+    [
+     "p_meiri_milk",
+     "p_meiri_oath"
+    ],
+    [
+     "p_meiri_milk",
+     "p_meiri_nazirite"
+    ],
+    [
+     "p_meiri_milk",
+     "p_meiri_matza"
+    ],
+    [
+     "p_meiri_oath",
+     "p_meiri_specific"
+    ],
+    [
+     "p_meiri_oath",
+     "p_meiri_loaf"
+    ],
+    [
+     "p_meiri_specific",
+     "p_meiri_nazirite"
+    ],
+    [
+     "p_meiri_specific",
+     "p_meiri_matza"
+    ],
+    [
+     "p_meiri_loaf",
+     "p_meiri_nazirite"
+    ],
+    [
+     "p_meiri_loaf",
+     "p_meiri_matza"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_meiri_mil",
+     "p_meiri_sister"
+    ]
+   ]
+  },
+  "mishna_chullin_89b/plain": {
+   "authority": "mishna_chullin_89b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_mishna_sinew"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_keritot_14a/plain": {
+   "authority": "mishna_keritot_14a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_daughter"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_makkot_21b/plain": {
+   "authority": "mishna_makkot_21b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_makkot_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_shevuot_22b/r_yochanan": {
+   "authority": "mishna_shevuot_22b",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_mishna_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_shevuot_22b/rav": {
+   "authority": "mishna_shevuot_22b",
+   "reader": "rav",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_mishna_oath_rav"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_shevuot_22b/shmuel": {
+   "authority": "mishna_shevuot_22b",
+   "reader": "shmuel",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_mishna_oath_shmuel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_shevuot_27b/plain": {
+   "authority": "mishna_shevuot_27b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_loaf"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_yevamot_33b/plain": {
+   "authority": "mishna_yevamot_33b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_mishna_brides",
+    "p_mishna_brides_once"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishnah_berurah/plain": {
+   "authority": "mishnah_berurah",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mb_fast"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "nimukei_yosef/plain": {
+   "authority": "nimukei_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_nimukei_brides"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_akiva/plain": {
+   "authority": "r_akiva",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_akiva_milk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_akiva/r_yose_b_r_chanina": {
+   "authority": "r_akiva",
+   "reader": "r_yose_b_r_chanina",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_akiva_milk",
+    "p_akiva_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_ami/plain": {
+   "authority": "r_ami",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ami_fat_three"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chiya/plain": {
+   "authority": "r_chiya",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_chiya_melika",
+    "p_chiya_service"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_elazar_chullin_113b/shmuel": {
+   "authority": "r_elazar_chullin_113b",
+   "reader": "shmuel",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_elazar_teruma"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_meir_daughter",
+    "p_meir_eating",
+    "p_meir_plain"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_plain",
+     "p_meir_daughter"
+    ],
+    [
+     "p_meir_plain",
+     "p_meir_eating"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "daughter_and_sister.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "daughter_and_sister.weight": "lighter",
+      "four_offerings.weight": "lighter",
+      "plain_ban.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/rav": {
+   "authority": "r_meir",
+   "reader": "rav",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_meir_brides",
+    "p_meir_daughter",
+    "p_meir_eating",
+    "p_meir_olah",
+    "p_meir_plain",
+    "p_meir_sinew"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meir_brides",
+     "p_meir_plain"
+    ],
+    [
+     "p_meir_sinew",
+     "p_meir_plain"
+    ],
+    [
+     "p_meir_olah",
+     "p_meir_plain"
+    ],
+    [
+     "p_meir_plain",
+     "p_meir_daughter"
+    ],
+    [
+     "p_meir_plain",
+     "p_meir_eating"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "daughter_and_sister.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "daughter_and_sister.weight": "graver",
+      "exchanged_brides.weight": "graver",
+      "four_offerings.weight": "graver",
+      "plain_ban.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/ritva": {
+   "authority": "r_meir",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_meir_daughter",
+    "p_meir_eating",
+    "p_meir_plain",
+    "p_ritva_eating"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ritva_eating",
+     "p_meir_plain"
+    ],
+    [
+     "p_meir_plain",
+     "p_meir_daughter"
+    ],
+    [
+     "p_meir_plain",
+     "p_meir_eating"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "daughter_and_sister.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "daughter_and_sister.weight": "graver",
+      "four_offerings.weight": "graver",
+      "plain_ban.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/plain #p_shimon_fat_holy": {
+   "authority": "r_shimon",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_holy"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "field"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_holy",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_holy",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "together",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "lighter",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/plain #p_shimon_fat_not": {
+   "authority": "r_shimon",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_not"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_not",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_not",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "kolel",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "graver",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/r_zeira #p_shimon_fat_holy": {
+   "authority": "r_shimon",
+   "reader": "r_zeira",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_holy"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "field"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_holy",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_fat_holy",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "together",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "lighter",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/r_zeira #p_shimon_fat_not": {
+   "authority": "r_shimon",
+   "reader": "r_zeira",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_not"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_not",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_fat_not",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "kolel",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "graver",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_ashi #p_shimon_fat_holy": {
+   "authority": "r_shimon",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_holy"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "field"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_dead_first",
+    "p_shimon_fat_holy",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_dead_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_dead_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_dead_first",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_dead_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_holy",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "together",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "brothers_wife_then_sister.weight": "graver",
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "lighter",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_ashi #p_shimon_fat_not": {
+   "authority": "r_shimon",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_not"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_dead_first",
+    "p_shimon_fat_not",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_dead_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_dead_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_dead_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_not",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "kolel",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "brothers_wife_then_sister.weight": "graver",
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "graver",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_sheshet #p_shimon_fat_holy": {
+   "authority": "r_shimon",
+   "reader": "rav_sheshet",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_holy"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "field"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_holy",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_sister",
+    "p_shimon_tevel",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_sister",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_sister",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_sister",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_sister",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_tevel",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_tevel",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_tevel",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_tevel",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_holy",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "together",
+      "oath_then_nazirite.kind": "together",
+      "tevel_leaven.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "same",
+      "fat_of_offering.weight": "same",
+      "melika.weight": "same",
+      "oath_then_nazirite.weight": "same",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_sheshet #p_shimon_fat_not": {
+   "authority": "r_shimon",
+   "reader": "rav_sheshet",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_not"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_not",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_sister",
+    "p_shimon_tevel",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_sister",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_sister",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_sister",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_tevel",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_tevel",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_tevel",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_not",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "kolel",
+      "oath_then_nazirite.kind": "together",
+      "tevel_leaven.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "same",
+      "fat_of_offering.weight": "graver",
+      "melika.weight": "same",
+      "oath_then_nazirite.weight": "same",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rava #p_shimon_fat_holy": {
+   "authority": "r_shimon",
+   "reader": "rava",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_holy"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "field"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_holy",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_holy",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "together",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "lighter",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rava #p_shimon_fat_not": {
+   "authority": "r_shimon",
+   "reader": "rava",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_not"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_not",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_not",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "kolel",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "graver",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/reish_lakish #p_shimon_fat_holy": {
+   "authority": "r_shimon",
+   "reader": "reish_lakish",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_holy"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "field"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_holy",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_service",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "together",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "lighter",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/reish_lakish #p_shimon_fat_not": {
+   "authority": "r_shimon",
+   "reader": "reish_lakish",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_not"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_not",
+    "p_shimon_living_first",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_service",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_not",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "kolel",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "lighter",
+      "fat_of_offering.weight": "graver",
+      "melika.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/tosafot #p_shimon_fat_holy": {
+   "authority": "r_shimon",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_holy"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "field"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_holy",
+    "p_shimon_living_first_tos",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_sister_tos",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first_tos",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first_tos",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first_tos",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_living_first_tos",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_sister_tos",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_sister_tos",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_sister_tos",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_sister_tos",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_fat_holy"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_holy",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "together",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "same",
+      "fat_of_offering.weight": "same",
+      "melika.weight": "same",
+      "oath_then_nazirite.weight": "same",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/tosafot #p_shimon_fat_not": {
+   "authority": "r_shimon",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_shimon_fat_not"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_shimon_brides",
+    "p_shimon_fat_not",
+    "p_shimon_living_first_tos",
+    "p_shimon_melika",
+    "p_shimon_nazirite",
+    "p_shimon_oath",
+    "p_shimon_service",
+    "p_shimon_sister_tos",
+    "p_shimon_yk",
+    "p_shimon_yk_grave"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimon_living_first_tos",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_living_first_tos",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_living_first_tos",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_sister_tos",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_sister_tos",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_sister_tos",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_melika"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_brides"
+    ],
+    [
+     "p_shimon_service",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_melika",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_yk_grave"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_fat_not"
+    ],
+    [
+     "p_shimon_brides",
+     "p_shimon_oath"
+    ],
+    [
+     "p_shimon_yk",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_yk_grave",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_fat_not",
+     "p_shimon_nazirite"
+    ],
+    [
+     "p_shimon_oath",
+     "p_shimon_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_offering.kind": "kolel",
+      "oath_then_nazirite.kind": "together"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "exchanged_brides.weight": "same",
+      "fat_of_offering.weight": "graver",
+      "melika.weight": "same",
+      "oath_then_nazirite.weight": "same",
+      "oath_wider.weight": "graver",
+      "unfit_service.weight": "graver",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/plain": {
+   "authority": "r_yehuda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "weight"
+   ],
+   "rows": [
+    "p_yehuda_plain",
+    "p_yehuda_sinew"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_plain",
+     "p_yehuda_sinew"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "plain_ban.weight": "lighter"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "sinew_impure.kind": "kolel"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain [First account (Chullin 103a:12-13)] #p_fat_three_1": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_three_1"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_1",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_fat_three_1",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain [First account (Chullin 103a:12-13)] #p_fat_two_1": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_two_1"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_1",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "lighter",
+      "oath_on_carcass.weight": "graver",
+      "oath_wider.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain [Second account (Chullin 103a:14)] #p_fat_three_2": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_three_2"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_2",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_fat_three_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain [Second account (Chullin 103a:14)] #p_fat_two_2": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_two_2"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_2",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "lighter",
+      "oath_on_carcass.weight": "graver",
+      "oath_wider.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_three_3"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_3",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_fat_three_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_two_3"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_3",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "lighter",
+      "oath_on_carcass.weight": "graver",
+      "oath_wider.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/abaye [First account (Chullin 103a:12-13)] #p_fat_three_1": {
+   "authority": "r_yochanan",
+   "reader": "abaye",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_three_1"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_1",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_abaye",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_abaye",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_1",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/abaye [First account (Chullin 103a:12-13)] #p_fat_two_1": {
+   "authority": "r_yochanan",
+   "reader": "abaye",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_two_1"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_1",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_abaye",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_abaye",
+     "p_fat_two_1"
+    ],
+    [
+     "p_yochanan_limb_abaye",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "lighter",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/abaye [Second account (Chullin 103a:14)] #p_fat_three_2": {
+   "authority": "r_yochanan",
+   "reader": "abaye",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_three_2"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_2",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_abaye",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_abaye",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/abaye [Second account (Chullin 103a:14)] #p_fat_two_2": {
+   "authority": "r_yochanan",
+   "reader": "abaye",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_two_2"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_2",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_abaye",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_abaye",
+     "p_fat_two_2"
+    ],
+    [
+     "p_yochanan_limb_abaye",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "lighter",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/abaye [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3": {
+   "authority": "r_yochanan",
+   "reader": "abaye",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_three_3"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_3",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_abaye",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_abaye",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/abaye [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3": {
+   "authority": "r_yochanan",
+   "reader": "abaye",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_two_3"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_3",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_abaye",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_abaye",
+     "p_fat_two_3"
+    ],
+    [
+     "p_yochanan_limb_abaye",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "lighter",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_abahu [First account (Chullin 103a:12-13)] #p_fat_three_1": {
+   "authority": "r_yochanan",
+   "reader": "r_abahu",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_three_1"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_1",
+    "p_yochanan_fat_three",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_three",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_1",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_abahu [First account (Chullin 103a:12-13)] #p_fat_two_1": {
+   "authority": "r_yochanan",
+   "reader": "r_abahu",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_two_1"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_1",
+    "p_yochanan_fat_three",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_three",
+     "p_fat_two_1"
+    ],
+    [
+     "p_yochanan_fat_three",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_fat_three",
+     "p_fat_two_1"
+    ]
+   ]
+  },
+  "r_yochanan/r_abahu [Second account (Chullin 103a:14)] #p_fat_three_2": {
+   "authority": "r_yochanan",
+   "reader": "r_abahu",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_three_2"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_2",
+    "p_yochanan_fat_three",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_three",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_abahu [Second account (Chullin 103a:14)] #p_fat_two_2": {
+   "authority": "r_yochanan",
+   "reader": "r_abahu",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_two_2"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_2",
+    "p_yochanan_fat_three",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_three",
+     "p_fat_two_2"
+    ],
+    [
+     "p_yochanan_fat_three",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_fat_three",
+     "p_fat_two_2"
+    ]
+   ]
+  },
+  "r_yochanan/r_abahu [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3": {
+   "authority": "r_yochanan",
+   "reader": "r_abahu",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_three_3"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_3",
+    "p_yochanan_fat_three",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_three",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_abahu [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3": {
+   "authority": "r_yochanan",
+   "reader": "r_abahu",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_two_3"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_3",
+    "p_yochanan_fat_three",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_three",
+     "p_fat_two_3"
+    ],
+    [
+     "p_yochanan_fat_three",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_fat_three",
+     "p_fat_two_3"
+    ]
+   ]
+  },
+  "r_yochanan/r_chiya_b_abba [First account (Chullin 103a:12-13)] #p_fat_three_1": {
+   "authority": "r_yochanan",
+   "reader": "r_chiya_b_abba",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_three_1"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_1",
+    "p_yochanan_fat_two",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_two",
+     "p_fat_three_1"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_three_1",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_fat_two",
+     "p_fat_three_1"
+    ]
+   ]
+  },
+  "r_yochanan/r_chiya_b_abba [First account (Chullin 103a:12-13)] #p_fat_two_1": {
+   "authority": "r_yochanan",
+   "reader": "r_chiya_b_abba",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_two_1"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_1",
+    "p_yochanan_fat_two",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "lighter",
+      "oath_on_carcass.weight": "graver",
+      "oath_wider.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_chiya_b_abba [Second account (Chullin 103a:14)] #p_fat_three_2": {
+   "authority": "r_yochanan",
+   "reader": "r_chiya_b_abba",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_three_2"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_2",
+    "p_yochanan_fat_two",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_two",
+     "p_fat_three_2"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_three_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_fat_two",
+     "p_fat_three_2"
+    ]
+   ]
+  },
+  "r_yochanan/r_chiya_b_abba [Second account (Chullin 103a:14)] #p_fat_two_2": {
+   "authority": "r_yochanan",
+   "reader": "r_chiya_b_abba",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_two_2"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_2",
+    "p_yochanan_fat_two",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "lighter",
+      "oath_on_carcass.weight": "graver",
+      "oath_wider.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_chiya_b_abba [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3": {
+   "authority": "r_yochanan",
+   "reader": "r_chiya_b_abba",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_three_3"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_3",
+    "p_yochanan_fat_two",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_two",
+     "p_fat_three_3"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_three_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_fat_two",
+     "p_fat_three_3"
+    ]
+   ]
+  },
+  "r_yochanan/r_chiya_b_abba [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3": {
+   "authority": "r_yochanan",
+   "reader": "r_chiya_b_abba",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_two_3"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_3",
+    "p_yochanan_fat_two",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_fat_two",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "lighter",
+      "oath_on_carcass.weight": "graver",
+      "oath_wider.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rava [First account (Chullin 103a:12-13)] #p_fat_three_1": {
+   "authority": "r_yochanan",
+   "reader": "rava",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_three_1"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_1",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_rava",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_rava",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_1",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rava [First account (Chullin 103a:12-13)] #p_fat_two_1": {
+   "authority": "r_yochanan",
+   "reader": "rava",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_two_1"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_1",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_rava",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_rava",
+     "p_fat_two_1"
+    ],
+    [
+     "p_yochanan_limb_rava",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "lighter",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rava [Second account (Chullin 103a:14)] #p_fat_three_2": {
+   "authority": "r_yochanan",
+   "reader": "rava",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_three_2"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_2",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_rava",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_rava",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rava [Second account (Chullin 103a:14)] #p_fat_two_2": {
+   "authority": "r_yochanan",
+   "reader": "rava",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_two_2"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_2",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_rava",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_rava",
+     "p_fat_two_2"
+    ],
+    [
+     "p_yochanan_limb_rava",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "lighter",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rava [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3": {
+   "authority": "r_yochanan",
+   "reader": "rava",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_three_3"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_3",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_rava",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_rava",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_three_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rava [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3": {
+   "authority": "r_yochanan",
+   "reader": "rava",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_two_3"
+   ],
+   "paired": true,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_3",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_rava",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_rava",
+     "p_fat_two_3"
+    ],
+    [
+     "p_yochanan_limb_rava",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_living_terefa.kind": "mosif",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_living_terefa.weight": "lighter",
+      "limb_of_terefa.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_wider.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/tosafot [First account (Chullin 103a:12-13)] #p_fat_three_1": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_three_1"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_1",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_tos",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_tos",
+     "p_fat_three_1"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_three_1",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ]
+   ]
+  },
+  "r_yochanan/tosafot [First account (Chullin 103a:12-13)] #p_fat_two_1": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": "First account (Chullin 103a:12-13)",
+   "kept": [
+    "p_fat_two_1"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_1",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_tos",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_1",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ]
+   ]
+  },
+  "r_yochanan/tosafot [Second account (Chullin 103a:14)] #p_fat_three_2": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_three_2"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_2",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_tos",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_tos",
+     "p_fat_three_2"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_three_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ]
+   ]
+  },
+  "r_yochanan/tosafot [Second account (Chullin 103a:14)] #p_fat_two_2": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": "Second account (Chullin 103a:14)",
+   "kept": [
+    "p_fat_two_2"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_2",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_tos",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_2",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ]
+   ]
+  },
+  "r_yochanan/tosafot [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_three_3"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_three_3",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_tos",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_tos",
+     "p_fat_three_3"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_three_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ]
+   ]
+  },
+  "r_yochanan/tosafot [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": "Third account (Chullin 103a:15-103b:1)",
+   "kept": [
+    "p_fat_two_3"
+   ],
+   "paired": true,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_fat_two_3",
+    "p_yochanan_limb_2",
+    "p_yochanan_limb_3",
+    "p_yochanan_limb_tos",
+    "p_yochanan_oath",
+    "p_yochanan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_2"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_limb_3"
+    ],
+    [
+     "p_fat_two_3",
+     "p_yochanan_oath"
+    ],
+    [
+     "p_yochanan_limb_2",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_limb_3",
+     "p_yochanan_specific"
+    ],
+    [
+     "p_yochanan_oath",
+     "p_yochanan_specific"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yochanan_limb_tos",
+     "p_yochanan_limb_2"
+    ]
+   ]
+  },
+  "r_yose/plain": {
+   "authority": "r_yose",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_yose_married_first",
+    "p_yose_melika",
+    "p_yose_service",
+    "p_yose_service_once"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yose_married_first",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_melika"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "married_then_mother_in_law.kind": "mosif"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {
+      "unfit_service.field": "holy"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "melika.weight": "lighter",
+      "unfit_service.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/r_abahu": {
+   "authority": "r_yose",
+   "reader": "r_abahu",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_yose_fathers_wife",
+    "p_yose_living_first_abbahu",
+    "p_yose_married_first",
+    "p_yose_melika",
+    "p_yose_mil_abbahu",
+    "p_yose_service",
+    "p_yose_service_once"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yose_living_first_abbahu",
+     "p_yose_married_first"
+    ],
+    [
+     "p_yose_mil_abbahu",
+     "p_yose_married_first"
+    ],
+    [
+     "p_yose_fathers_wife",
+     "p_yose_married_first"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_melika"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "married_then_mother_in_law.kind": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fathers_wife.weight": "lighter",
+      "melika.weight": "lighter",
+      "unfit_service.weight": "lighter",
+      "wifes_sister_then_brother.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/rashi": {
+   "authority": "r_yose",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_yose_fathers_wife_rashi",
+    "p_yose_living_first_rava",
+    "p_yose_married_first_rashi",
+    "p_yose_married_first_rashi_kind",
+    "p_yose_melika",
+    "p_yose_mil_rashi",
+    "p_yose_service",
+    "p_yose_service_once"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yose_living_first_rava",
+     "p_yose_mil_rashi"
+    ],
+    [
+     "p_yose_living_first_rava",
+     "p_yose_fathers_wife_rashi"
+    ],
+    [
+     "p_yose_living_first_rava",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_living_first_rava",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_living_first_rava",
+     "p_yose_melika"
+    ],
+    [
+     "p_yose_mil_rashi",
+     "p_yose_married_first_rashi"
+    ],
+    [
+     "p_yose_mil_rashi",
+     "p_yose_married_first_rashi_kind"
+    ],
+    [
+     "p_yose_married_first_rashi",
+     "p_yose_fathers_wife_rashi"
+    ],
+    [
+     "p_yose_married_first_rashi",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_married_first_rashi",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_married_first_rashi",
+     "p_yose_melika"
+    ],
+    [
+     "p_yose_married_first_rashi_kind",
+     "p_yose_fathers_wife_rashi"
+    ],
+    [
+     "p_yose_married_first_rashi_kind",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_married_first_rashi_kind",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_married_first_rashi_kind",
+     "p_yose_melika"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fathers_wife.weight": "lighter",
+      "melika.weight": "lighter",
+      "unfit_service.weight": "lighter",
+      "wifes_sister_then_brother.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/rav_ashi #p_yose_service": {
+   "authority": "r_yose",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [
+    "p_yose_service"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_yose_married_first",
+    "p_yose_melika",
+    "p_yose_service",
+    "p_yose_service_once"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yose_married_first",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_melika"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "married_then_mother_in_law.kind": "mosif"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {
+      "unfit_service.field": "holy"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "melika.weight": "lighter",
+      "unfit_service.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/rav_ashi #p_yose_service_ashi": {
+   "authority": "r_yose",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [
+    "p_yose_service_ashi"
+   ],
+   "paired": false,
+   "verdict": "no_fit",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_yose_married_first",
+    "p_yose_melika",
+    "p_yose_service_ashi",
+    "p_yose_service_once"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yose_service_ashi",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_service_ashi",
+     "p_yose_melika"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_melika"
+    ]
+   ],
+   "minimal": [],
+   "core": [
+    [
+     "p_yose_service_ashi",
+     "p_yose_service_once"
+    ]
+   ]
+  },
+  "r_yose/rava": {
+   "authority": "r_yose",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_yose_dead_first_rava",
+    "p_yose_married_first",
+    "p_yose_melika",
+    "p_yose_service",
+    "p_yose_service_once"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yose_dead_first_rava",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_dead_first_rava",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_dead_first_rava",
+     "p_yose_melika"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_married_first",
+     "p_yose_melika"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {
+      "unfit_service.field": "holy"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "brothers_wife_then_sister.weight": "graver",
+      "melika.weight": "lighter",
+      "unfit_service.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/ritva": {
+   "authority": "r_yose",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_ritva_dead_first",
+    "p_yose_married_first_ritva",
+    "p_yose_melika",
+    "p_yose_service",
+    "p_yose_service_once"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ritva_dead_first",
+     "p_yose_service"
+    ],
+    [
+     "p_ritva_dead_first",
+     "p_yose_service_once"
+    ],
+    [
+     "p_ritva_dead_first",
+     "p_yose_melika"
+    ],
+    [
+     "p_yose_married_first_ritva",
+     "p_yose_service"
+    ],
+    [
+     "p_yose_married_first_ritva",
+     "p_yose_service_once"
+    ],
+    [
+     "p_yose_married_first_ritva",
+     "p_yose_melika"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {
+      "unfit_service.field": "holy"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "brothers_wife_then_sister.weight": "graver",
+      "melika.weight": "lighter",
+      "unfit_service.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose_haglili/r_yose_b_r_chanina": {
+   "authority": "r_yose_haglili",
+   "reader": "r_yose_b_r_chanina",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_galili_shabbat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose_haglili/rava": {
+   "authority": "r_yose_haglili",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind",
+    "weight"
+   ],
+   "rows": [
+    "p_galili_impure",
+    "p_galili_olah",
+    "p_galili_sinew"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_galili_impure",
+     "p_galili_olah"
+    ],
+    [
+     "p_galili_sinew",
+     "p_galili_olah"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "impure_ate_impure.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yudan/plain": {
+   "authority": "r_yudan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yudan_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_zeira/plain": {
+   "authority": "r_zeira",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_zeira_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raavad/plain": {
+   "authority": "raavad",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_raavad_service"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/plain": {
+   "authority": "rabba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rabba_figs"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_carcass_yk/plain": {
+   "authority": "rabbanan_carcass_yk",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "weight"
+   ],
+   "rows": [
+    "p_rabbanan_sister",
+    "p_rabbanan_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rabbanan_sister",
+     "p_rabbanan_yk"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_carcass_yk/rashi": {
+   "authority": "rabbanan_carcass_yk",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "weight"
+   ],
+   "rows": [
+    "p_rabbanan_sister",
+    "p_rabbanan_yk",
+    "p_rabbanan_yk_rashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rabbanan_yk_rashi",
+     "p_rabbanan_sister"
+    ],
+    [
+     "p_rabbanan_sister",
+     "p_rabbanan_yk"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_carcass_yk/ritva": {
+   "authority": "rabbanan_carcass_yk",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind",
+    "weight",
+    "field"
+   ],
+   "rows": [
+    "p_rabbanan_sister",
+    "p_rabbanan_yk",
+    "p_ritva_sister",
+    "p_ritva_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ritva_sister",
+     "p_ritva_yk"
+    ],
+    [
+     "p_ritva_sister",
+     "p_rabbanan_yk"
+    ],
+    [
+     "p_ritva_yk",
+     "p_rabbanan_sister"
+    ],
+    [
+     "p_rabbanan_sister",
+     "p_rabbanan_yk"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_nazir_3b/plain": {
+   "authority": "rabbanan_nazir_3b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rabbanan_nazirite"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_zevachim_106a/rava": {
+   "authority": "rabbanan_zevachim_106a",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_rabbanan_impure"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_rambam_brides",
+    "p_rambam_brides_code",
+    "p_rambam_commandment",
+    "p_rambam_eating",
+    "p_rambam_fat",
+    "p_rambam_fat_three",
+    "p_rambam_fathers_wife",
+    "p_rambam_figs",
+    "p_rambam_limb",
+    "p_rambam_loaf",
+    "p_rambam_matza",
+    "p_rambam_melika",
+    "p_rambam_milk",
+    "p_rambam_oath",
+    "p_rambam_olah",
+    "p_rambam_order",
+    "p_rambam_plain",
+    "p_rambam_reversed",
+    "p_rambam_shabbat",
+    "p_rambam_sinew",
+    "p_rambam_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_plain",
+     "p_rambam_fathers_wife"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_melika"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_brides"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_brides_code"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_order"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_eating"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_sinew"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_olah"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_shabbat"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_limb"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_fat_three"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_eating"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_sinew"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_olah"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_shabbat"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_limb"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_fat_three"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_eating",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_eating",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_eating",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_eating",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_sinew",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_sinew",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_sinew",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_sinew",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_olah",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_olah",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_olah",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_olah",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_shabbat",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_shabbat",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_shabbat",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_shabbat",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_limb",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_limb",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_limb",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_limb",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_fat_three",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_fat_three",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_fat_three",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_fat_three",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_fat",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_fat",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_fat",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_fat",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_milk",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_milk",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_milk",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_specific",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_specific",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_loaf",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_loaf",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_commandment",
+     "p_rambam_matza"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_carcass.kind": "kolel",
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "dead_meat_in_milk.weight": "lighter",
+      "exchanged_brides.weight": "graver",
+      "fat_of_carcass.weight": "graver",
+      "fat_of_living_terefa.weight": "graver",
+      "fathers_wife.weight": "graver",
+      "figs_and_grapes.weight": "graver",
+      "four_offerings.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "melika.weight": "graver",
+      "oath_against_commandment.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_to_break_commandment.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "plain_ban.weight": "lighter",
+      "same_loaf.weight": "lighter",
+      "shabbat_yom_kippur.weight": "graver",
+      "widow_in_order.weight": "graver",
+      "widow_reversed.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/kesef_mishneh": {
+   "authority": "rambam",
+   "reader": "kesef_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_rambam_brides",
+    "p_rambam_brides_code",
+    "p_rambam_commandment",
+    "p_rambam_eating",
+    "p_rambam_fat",
+    "p_rambam_fat_three",
+    "p_rambam_fathers_wife",
+    "p_rambam_figs",
+    "p_rambam_limb",
+    "p_rambam_loaf",
+    "p_rambam_matza",
+    "p_rambam_melika",
+    "p_rambam_milk",
+    "p_rambam_oath",
+    "p_rambam_olah",
+    "p_rambam_order",
+    "p_rambam_plain",
+    "p_rambam_reversed",
+    "p_rambam_service",
+    "p_rambam_shabbat",
+    "p_rambam_sinew",
+    "p_rambam_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_service",
+     "p_rambam_plain"
+    ],
+    [
+     "p_rambam_service",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_service",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_service",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_service",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_service",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_fathers_wife"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_melika"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_brides"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_brides_code"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_order"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_eating"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_sinew"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_olah"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_shabbat"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_limb"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_fat_three"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_plain",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_fathers_wife",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_melika",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_brides",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_brides_code",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_reversed"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_order",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_eating"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_sinew"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_olah"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_shabbat"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_limb"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_fat_three"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_reversed",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_eating",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_eating",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_eating",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_eating",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_sinew",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_sinew",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_sinew",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_sinew",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_olah",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_olah",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_olah",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_olah",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_shabbat",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_shabbat",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_shabbat",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_shabbat",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_limb",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_limb",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_limb",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_limb",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_fat_three",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_fat_three",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_fat_three",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_fat_three",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_fat",
+     "p_rambam_milk"
+    ],
+    [
+     "p_rambam_fat",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_fat",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_fat",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_milk",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_milk",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_milk",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_specific"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_loaf"
+    ],
+    [
+     "p_rambam_oath",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_specific",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_specific",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_loaf",
+     "p_rambam_figs"
+    ],
+    [
+     "p_rambam_loaf",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_figs",
+     "p_rambam_commandment"
+    ],
+    [
+     "p_rambam_commandment",
+     "p_rambam_matza"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_carcass.kind": "kolel",
+      "fat_of_living_terefa.kind": "kolel",
+      "limb_of_terefa.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "dead_meat_in_milk.weight": "lighter",
+      "exchanged_brides.weight": "graver",
+      "fat_of_carcass.weight": "graver",
+      "fat_of_living_terefa.weight": "graver",
+      "fathers_wife.weight": "graver",
+      "figs_and_grapes.weight": "graver",
+      "four_offerings.weight": "graver",
+      "limb_of_terefa.weight": "graver",
+      "melika.weight": "graver",
+      "oath_against_commandment.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_to_break_commandment.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "plain_ban.weight": "lighter",
+      "same_loaf.weight": "lighter",
+      "shabbat_yom_kippur.weight": "graver",
+      "unfit_service.weight": "graver",
+      "widow_in_order.weight": "graver",
+      "widow_reversed.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/plain": {
+   "authority": "rashba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_matza"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/rashi": {
+   "authority": "rav",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_plain"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_assi/rashi": {
+   "authority": "rav_assi",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_asi_plain"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/plain": {
+   "authority": "rav_huna",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_huna_figs"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_rava_fat",
+    "p_rava_figs",
+    "p_rava_loaf",
+    "p_rava_nazirite"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_fat",
+     "p_rava_loaf"
+    ],
+    [
+     "p_rava_loaf",
+     "p_rava_figs"
+    ],
+    [
+     "p_rava_loaf",
+     "p_rava_nazirite"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "fat_of_carcass.kind": "kolel",
+      "oath_then_nazirite.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "fat_of_carcass.weight": "graver",
+      "figs_and_grapes.weight": "graver",
+      "oath_then_nazirite.weight": "graver",
+      "same_loaf.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rebbi/plain": {
+   "authority": "rebbi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rebbi_fat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/plain": {
+   "authority": "reish_lakish",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "source"
+   ],
+   "rows": [
+    "p_lakish_limb_2",
+    "p_lakish_limb_3",
+    "p_lakish_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/abaye": {
+   "authority": "reish_lakish",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "source"
+   ],
+   "rows": [
+    "p_lakish_limb_2",
+    "p_lakish_limb_abaye",
+    "p_lakish_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/rava": {
+   "authority": "reish_lakish",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "source"
+   ],
+   "rows": [
+    "p_lakish_limb_2",
+    "p_lakish_limb_rava",
+    "p_lakish_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_rema_matza",
+    "p_rema_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/tosafot": {
+   "authority": "ri",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ri_matza"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ritva/plain": {
+   "authority": "ritva",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_ritva_loaf",
+    "p_ritva_matza",
+    "p_ritva_mil",
+    "p_ritva_tevel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ritva_mil",
+     "p_ritva_loaf"
+    ],
+    [
+     "p_ritva_tevel",
+     "p_ritva_loaf"
+    ],
+    [
+     "p_ritva_loaf",
+     "p_ritva_matza"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "tevel_leaven.kind": "kolel"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "oath_against_commandment.weight": "graver",
+      "same_loaf.weight": "same"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ritzba/tosafot": {
+   "authority": "ritzba",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ritzba_matza"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/plain": {
+   "authority": "rosh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_rosh_figs"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sefer_hachinukh/plain": {
+   "authority": "sefer_hachinukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_chinukh_order",
+    "p_chinukh_plain",
+    "p_chinukh_reversed"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_chinukh_plain",
+     "p_chinukh_order"
+    ],
+    [
+     "p_chinukh_order",
+     "p_chinukh_reversed"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "plain_ban.weight": "graver",
+      "widow_in_order.weight": "lighter",
+      "widow_reversed.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain [First answer (Chullin 113b:10)]": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": "First answer (Chullin 113b:10)",
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_shmuel_milk",
+    "p_shmuel_teruma_verse"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_teruma_verse",
+     "p_shmuel_milk"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "dead_meat_in_milk.weight": "lighter"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {
+      "impure_teruma.field": "holy"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain [Second answer (Chullin 113b:10)]": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": "Second answer (Chullin 113b:10)",
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_shmuel_milk_verse",
+    "p_shmuel_teruma_rule"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shmuel_teruma_rule",
+     "p_shmuel_milk_verse"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "dead_meat_in_milk.weight": "lighter"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {
+      "impure_teruma.field": "holy"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_sa_fast",
+    "p_sa_loaf",
+    "p_sa_loaf_vow",
+    "p_sa_nazirite",
+    "p_sa_specific",
+    "p_sa_vow_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_specific",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_vow_specific",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_loaf",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_loaf_vow",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_nazirite",
+     "p_sa_fast"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "oath_then_nazirite.kind": "mosif"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "oath_against_commandment.weight": "lighter",
+      "oath_on_carcass.weight": "graver",
+      "oath_then_nazirite.weight": "graver",
+      "same_loaf.weight": "graver"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/beit_yosef": {
+   "authority": "shulchan_arukh",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "kind"
+   ],
+   "rows": [
+    "p_sa_fast",
+    "p_sa_figs",
+    "p_sa_loaf",
+    "p_sa_loaf_vow",
+    "p_sa_nazirite",
+    "p_sa_oath",
+    "p_sa_specific",
+    "p_sa_vow_specific"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_oath",
+     "p_sa_specific"
+    ],
+    [
+     "p_sa_oath",
+     "p_sa_vow_specific"
+    ],
+    [
+     "p_sa_oath",
+     "p_sa_loaf"
+    ],
+    [
+     "p_sa_oath",
+     "p_sa_loaf_vow"
+    ],
+    [
+     "p_sa_oath",
+     "p_sa_nazirite"
+    ],
+    [
+     "p_sa_figs",
+     "p_sa_specific"
+    ],
+    [
+     "p_sa_figs",
+     "p_sa_vow_specific"
+    ],
+    [
+     "p_sa_figs",
+     "p_sa_loaf"
+    ],
+    [
+     "p_sa_figs",
+     "p_sa_loaf_vow"
+    ],
+    [
+     "p_sa_figs",
+     "p_sa_nazirite"
+    ],
+    [
+     "p_sa_specific",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_vow_specific",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_loaf",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_loaf_vow",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_nazirite",
+     "p_sa_fast"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "kind"
+     ],
+     "fill": {
+      "oath_then_nazirite.kind": "mosif"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "weight"
+     ],
+     "fill": {
+      "figs_and_grapes.weight": "graver",
+      "oath_against_commandment.weight": "graver",
+      "oath_on_carcass.weight": "lighter",
+      "oath_then_nazirite.weight": "lighter",
+      "oath_wider.weight": "graver",
+      "same_loaf.weight": "lighter"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tosafot_fat",
+    "p_tosafot_nazirite"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "yerushalmi_pesachim_2_3/plain": {
+   "authority": "yerushalmi_pesachim_2_3",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "weight"
+   ],
+   "rows": [
+    "p_yerushalmi_tevel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_galili_galili": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "impure_ate_impure.weight": "lighter"
+   }
+  },
+  "l_rambam_milk_benefit": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "kind"
+   ],
+   "by": "values_and_conditions",
+   "frames": {
+    "p_rambam_milk": "fits_if_filled",
+    "p_rambam_eating": "fits_if_filled"
+   }
+  },
+  "l_shimon_fat_yk": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "field"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shimon_fat_holy": "no_fit",
+    "p_shimon_yk_grave": "no_fit"
+   }
+  },
+  "l_shmuel_rule_verse": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "kind"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shmuel_milk": "fits",
+    "p_shmuel_teruma_verse": "fits"
+   }
+  },
+  "l_shmuel_verse_rule": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "kind"
+   ],
+   "by": "values",
+   "frames": {
+    "p_shmuel_milk_verse": "fits",
+    "p_shmuel_teruma_rule": "fits"
+   }
+  },
+  "l_yehuda_yehuda": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "sinew_impure.kind": "kolel"
+   }
+  },
+  "l_yochanan_limb_oath": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "source"
+   ],
+   "by": "values",
+   "frames": {
+    "p_yochanan_limb_tos": "no_fit",
+    "p_yochanan_oath": "no_fit"
+   }
+  },
+  "l_yose_ada": {
+   "kind": "dropped_end",
+   "row": "p_yose_mil_plain",
+   "separation": "if_filled",
+   "fills": {
+    "wifes_sister_then_brother.weight": "graver"
+   },
+   "reinstated": {
+    "kind": "no_conflict",
+    "on": "named",
+    "against": []
+   }
+  },
+  "l_yose_kolel": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "married_then_mother_in_law.kind": "mosif"
+   }
+  },
+  "l_yose_kolel_ritva": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "married_then_mother_in_law.kind": "mosif"
+   }
+  },
+  "l_yose_yose": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "married_then_mother_in_law.kind": "kolel"
+   }
+  },
+  "l_yose_yose_yevamot": {
+   "kind": "dropped_end",
+   "row": "p_yose_dead_first_plain",
+   "separation": "if_filled",
+   "fills": {
+    "married_then_mother_in_law.kind": "mosif"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "married_then_mother_in_law.kind"
+    ]
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_akiva_shabbat_first",
+   "frame": "r_akiva/plain",
+   "reading": {
+    "authority": "r_akiva",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind",
+    "weight",
+    "source",
+    "field"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_exempt_first",
+   "frame": "ami_asi_exempt/plain",
+   "reading": {
+    "authority": "ami_asi_exempt",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind",
+    "weight",
+    "source",
+    "field"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_galili_shabbat_abaye",
+   "frame": "r_yose_haglili/abaye",
+   "reading": {
+    "authority": "r_yose_haglili",
+    "reader": "abaye",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind",
+    "weight",
+    "source",
+    "field"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_galili_shabbat_first",
+   "frame": "r_yose_haglili/plain",
+   "reading": {
+    "authority": "r_yose_haglili",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind",
+    "weight",
+    "source",
+    "field"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_galili_shabbat_yochanan",
+   "frame": "r_yose_haglili/r_yochanan",
+   "reading": {
+    "authority": "r_yose_haglili",
+    "reader": "r_yochanan",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind",
+    "weight",
+    "source",
+    "field"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_kappara_melika",
+   "frame": "bar_kappara/plain",
+   "reading": {
+    "authority": "bar_kappara",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_lashes_first",
+   "frame": "ami_asi_lashes/plain",
+   "reading": {
+    "authority": "ami_asi_lashes",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind",
+    "weight",
+    "source",
+    "field"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_sinew_grave",
+   "frame": "mishna_chullin_89b/plain",
+   "reading": {
+    "authority": "mishna_chullin_89b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rabbanan_tevel",
+   "frame": "rabbanan_carcass_yk/ravina",
+   "reading": {
+    "authority": "rabbanan_carcass_yk",
+    "reader": "ravina",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "weight"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_shimon_melika_bk",
+   "frame": "r_shimon/plain #p_shimon_melika_bk #p_shimon_fat_not",
+   "reading": {
+    "authority": "r_shimon",
+    "reader": "plain",
+    "branch": null,
+    "kept": [
+     "p_shimon_melika_bk",
+     "p_shimon_fat_not"
+    ],
+    "paired": false
+   },
+   "kind": "conflicts",
+   "S": [
+    "kind"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": [
+    [
+     "p_shimon_melika_bk",
+     "p_shimon_brides"
+    ]
+   ]
+  },
+  {
+   "row": "p_yehuda_sinew_once",
+   "frame": "r_yehuda/plain",
+   "reading": {
+    "authority": "r_yehuda",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "weight"
+   ],
+   "on": "named",
+   "fill": {
+    "plain_ban.weight": "lighter"
+   },
+   "core": []
+  },
+  {
+   "row": "p_yose_dead_first_plain",
+   "frame": "r_yose/plain",
+   "reading": {
+    "authority": "r_yose",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "kind"
+   ],
+   "on": "named",
+   "fill": {
+    "married_then_mother_in_law.kind": "mosif"
+   },
+   "core": []
+  },
+  {
+   "row": "p_yose_mil_plain",
+   "frame": "r_yose/plain",
+   "reading": {
+    "authority": "r_yose",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "kind"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_yose_service_bk",
+   "frame": "r_yose/plain #p_yose_service_bk",
+   "reading": {
+    "authority": "r_yose",
+    "reader": "plain",
+    "branch": null,
+    "kept": [
+     "p_yose_service_bk"
+    ],
+    "paired": false
+   },
+   "kind": "conflicts",
+   "S": [
+    "kind"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": [
+    [
+     "p_yose_service_bk",
+     "p_yose_service_once"
+    ]
+   ]
+  },
+  {
+   "row": "p_yose_service_once_bk",
+   "frame": "r_yose/plain #p_yose_service_once_bk",
+   "reading": {
+    "authority": "r_yose",
+    "reader": "plain",
+    "branch": null,
+    "kept": [
+     "p_yose_service_once_bk"
+    ],
+    "paired": false
+   },
+   "kind": "conflicts",
+   "S": [
+    "kind"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": [
+    [
+     "p_yose_service_once_bk",
+     "p_yose_service"
+    ]
+   ]
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "limb_of_terefa.kind",
+   "value": "kolel",
+   "needed_by": [
+    "r_yochanan/plain [First account (Chullin 103a:12-13)] #p_fat_three_1",
+    "r_yochanan/plain [First account (Chullin 103a:12-13)] #p_fat_two_1",
+    "r_yochanan/plain [Second account (Chullin 103a:14)] #p_fat_three_2",
+    "r_yochanan/plain [Second account (Chullin 103a:14)] #p_fat_two_2",
+    "r_yochanan/plain [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3",
+    "r_yochanan/plain [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3",
+    "r_yochanan/abaye [First account (Chullin 103a:12-13)] #p_fat_three_1",
+    "r_yochanan/abaye [First account (Chullin 103a:12-13)] #p_fat_two_1",
+    "r_yochanan/abaye [Second account (Chullin 103a:14)] #p_fat_three_2",
+    "r_yochanan/abaye [Second account (Chullin 103a:14)] #p_fat_two_2",
+    "r_yochanan/abaye [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3",
+    "r_yochanan/abaye [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3",
+    "r_yochanan/r_abahu [First account (Chullin 103a:12-13)] #p_fat_three_1",
+    "r_yochanan/r_abahu [Second account (Chullin 103a:14)] #p_fat_three_2",
+    "r_yochanan/r_abahu [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3",
+    "r_yochanan/r_chiya_b_abba [First account (Chullin 103a:12-13)] #p_fat_two_1",
+    "r_yochanan/r_chiya_b_abba [Second account (Chullin 103a:14)] #p_fat_two_2",
+    "r_yochanan/r_chiya_b_abba [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3",
+    "r_yochanan/rava [First account (Chullin 103a:12-13)] #p_fat_three_1",
+    "r_yochanan/rava [First account (Chullin 103a:12-13)] #p_fat_two_1",
+    "r_yochanan/rava [Second account (Chullin 103a:14)] #p_fat_three_2",
+    "r_yochanan/rava [Second account (Chullin 103a:14)] #p_fat_two_2",
+    "r_yochanan/rava [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3",
+    "r_yochanan/rava [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3",
+    "rambam/plain",
+    "rambam/kesef_mishneh"
+   ]
+  },
+  {
+   "slot": "fat_of_living_terefa.kind",
+   "value": "kolel",
+   "needed_by": [
+    "r_yochanan/plain [First account (Chullin 103a:12-13)] #p_fat_three_1",
+    "r_yochanan/plain [Second account (Chullin 103a:14)] #p_fat_three_2",
+    "r_yochanan/plain [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3",
+    "r_yochanan/abaye [First account (Chullin 103a:12-13)] #p_fat_three_1",
+    "r_yochanan/abaye [Second account (Chullin 103a:14)] #p_fat_three_2",
+    "r_yochanan/abaye [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3",
+    "r_yochanan/r_abahu [First account (Chullin 103a:12-13)] #p_fat_three_1",
+    "r_yochanan/r_abahu [Second account (Chullin 103a:14)] #p_fat_three_2",
+    "r_yochanan/r_abahu [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3",
+    "r_yochanan/rava [First account (Chullin 103a:12-13)] #p_fat_three_1",
+    "r_yochanan/rava [Second account (Chullin 103a:14)] #p_fat_three_2",
+    "r_yochanan/rava [Third account (Chullin 103a:15-103b:1)] #p_fat_three_3",
+    "rambam/plain",
+    "rambam/kesef_mishneh"
+   ]
+  },
+  {
+   "slot": "oath_then_nazirite.kind",
+   "value": "together",
+   "needed_by": [
+    "r_shimon/plain #p_shimon_fat_holy",
+    "r_shimon/plain #p_shimon_fat_not",
+    "r_shimon/r_zeira #p_shimon_fat_holy",
+    "r_shimon/r_zeira #p_shimon_fat_not",
+    "r_shimon/rav_ashi #p_shimon_fat_holy",
+    "r_shimon/rav_ashi #p_shimon_fat_not",
+    "r_shimon/rav_sheshet #p_shimon_fat_holy",
+    "r_shimon/rav_sheshet #p_shimon_fat_not",
+    "r_shimon/rava #p_shimon_fat_holy",
+    "r_shimon/rava #p_shimon_fat_not",
+    "r_shimon/reish_lakish #p_shimon_fat_holy",
+    "r_shimon/reish_lakish #p_shimon_fat_not",
+    "r_shimon/tosafot #p_shimon_fat_holy",
+    "r_shimon/tosafot #p_shimon_fat_not"
+   ]
+  },
+  {
+   "slot": "fat_of_living_terefa.kind",
+   "value": "mosif",
+   "needed_by": [
+    "r_yochanan/plain [First account (Chullin 103a:12-13)] #p_fat_two_1",
+    "r_yochanan/plain [Second account (Chullin 103a:14)] #p_fat_two_2",
+    "r_yochanan/plain [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3",
+    "r_yochanan/abaye [First account (Chullin 103a:12-13)] #p_fat_two_1",
+    "r_yochanan/abaye [Second account (Chullin 103a:14)] #p_fat_two_2",
+    "r_yochanan/abaye [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3",
+    "r_yochanan/r_chiya_b_abba [First account (Chullin 103a:12-13)] #p_fat_two_1",
+    "r_yochanan/r_chiya_b_abba [Second account (Chullin 103a:14)] #p_fat_two_2",
+    "r_yochanan/r_chiya_b_abba [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3",
+    "r_yochanan/rava [First account (Chullin 103a:12-13)] #p_fat_two_1",
+    "r_yochanan/rava [Second account (Chullin 103a:14)] #p_fat_two_2",
+    "r_yochanan/rava [Third account (Chullin 103a:15-103b:1)] #p_fat_two_3"
+   ]
+  },
+  {
+   "slot": "fat_of_offering.kind",
+   "value": "kolel",
+   "needed_by": [
+    "r_shimon/plain #p_shimon_fat_not",
+    "r_shimon/r_zeira #p_shimon_fat_not",
+    "r_shimon/rav_ashi #p_shimon_fat_not",
+    "r_shimon/rav_sheshet #p_shimon_fat_not",
+    "r_shimon/rava #p_shimon_fat_not",
+    "r_shimon/reish_lakish #p_shimon_fat_not",
+    "r_shimon/tosafot #p_shimon_fat_not"
+   ]
+  },
+  {
+   "slot": "fat_of_offering.kind",
+   "value": "together",
+   "needed_by": [
+    "r_shimon/plain #p_shimon_fat_holy",
+    "r_shimon/r_zeira #p_shimon_fat_holy",
+    "r_shimon/rav_ashi #p_shimon_fat_holy",
+    "r_shimon/rav_sheshet #p_shimon_fat_holy",
+    "r_shimon/rava #p_shimon_fat_holy",
+    "r_shimon/reish_lakish #p_shimon_fat_holy",
+    "r_shimon/tosafot #p_shimon_fat_holy"
+   ]
+  },
+  {
+   "slot": "married_then_mother_in_law.kind",
+   "value": "mosif",
+   "needed_by": [
+    "r_yose/plain",
+    "r_yose/rav_ashi #p_yose_service",
+    "l_yose_kolel",
+    "l_yose_kolel_ritva"
+   ]
+  },
+  {
+   "slot": "daughter_and_sister.kind",
+   "value": "kolel",
+   "needed_by": [
+    "r_meir/plain",
+    "r_meir/rav",
+    "r_meir/ritva"
+   ]
+  },
+  {
+   "slot": "fat_of_carcass.kind",
+   "value": "kolel",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/kesef_mishneh",
+    "rava/plain"
+   ]
+  },
+  {
+   "slot": "tevel_leaven.kind",
+   "value": "kolel",
+   "needed_by": [
+    "r_shimon/rav_sheshet #p_shimon_fat_holy",
+    "r_shimon/rav_sheshet #p_shimon_fat_not",
+    "ritva/plain"
+   ]
+  },
+  {
+   "slot": "impure_ate_impure.weight",
+   "value": "lighter",
+   "needed_by": [
+    "r_yose_haglili/rava",
+    "l_galili_galili"
+   ]
+  },
+  {
+   "slot": "oath_then_nazirite.kind",
+   "value": "mosif",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "shulchan_arukh/beit_yosef"
+   ]
+  },
+  {
+   "slot": "unfit_service.field",
+   "value": "holy",
+   "needed_by": [
+    "r_yose/rava",
+    "r_yose/ritva"
+   ]
+  },
+  {
+   "slot": "fathers_wife.weight",
+   "value": "lighter",
+   "needed_by": [
+    "r_yose/rashi"
+   ]
+  },
+  {
+   "slot": "married_then_mother_in_law.kind",
+   "value": "kolel",
+   "needed_by": [
+    "l_yose_yose"
+   ]
+  },
+  {
+   "slot": "married_then_mother_in_law.kind",
+   "value": "plain",
+   "needed_by": [
+    "r_yose/r_abahu"
+   ]
+  },
+  {
+   "slot": "melika.weight",
+   "value": "lighter",
+   "needed_by": [
+    "r_yose/rashi"
+   ]
+  },
+  {
+   "slot": "oath_then_nazirite.kind",
+   "value": "kolel",
+   "needed_by": [
+    "rava/plain"
+   ]
+  },
+  {
+   "slot": "plain_ban.weight",
+   "value": "lighter",
+   "needed_by": [
+    "r_yehuda/plain"
+   ]
+  },
+  {
+   "slot": "sinew_impure.kind",
+   "value": "kolel",
+   "needed_by": [
+    "l_yehuda_yehuda"
+   ]
+  },
+  {
+   "slot": "unfit_service.weight",
+   "value": "lighter",
+   "needed_by": [
+    "r_yose/rashi"
+   ]
+  },
+  {
+   "slot": "wifes_sister_then_brother.weight",
+   "value": "graver",
+   "needed_by": [
+    "r_yose/rashi"
+   ]
+  }
+ ]
+}

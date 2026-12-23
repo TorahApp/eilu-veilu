@@ -1,0 +1,98 @@
+{
+ "case": {
+  "id": "impure_teruma",
+  "title": "Impure priest, impure teruma",
+  "summary": "Teruma became impure and was forbidden. An impure priest ate it. For pure teruma he would be liable to death by Heaven.",
+  "refs": [
+   "Chullin 113b:9",
+   "Chullin 113b:10",
+   "Chullin 113b:11",
+   "Mishneh Torah, Heave Offerings 7:1"
+  ],
+  "features": {
+   "kind": "kolel",
+   "weight": "graver",
+   "source": "of_itself"
+  },
+  "features_note": "Rashi: impurity of the body, at death by Heaven, on impure teruma, forbidden by a positive command (Rashi on Chullin 113b:9:2). The Ritva: 'already profaned' means that the teruma was impure first, so the man's impurity is a wider ban, for it also forbids him pure pieces (Ritva on Chullin 113b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_elazar_teruma",
+   "authority": "r_elazar_chullin_113b",
+   "case": "impure_teruma",
+   "stance": "ein",
+   "conditions": "A verse excludes it: only for teruma that he profanes, and this was profaned already.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "shmuel",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 113b:9"
+   ],
+   "quote_he": "״ומתו בו כי יחללהו״ – פרט לזו שמחוללת ועומדת",
+   "note": "Shmuel says this in his name. The Gemara's third answer sets it against Shmuel's own view: 'this is his own, that is his teacher's' (Chullin 113b:11). Rashi: he lived at the time of the destruction, among the pupils of R. Yochanan b. Zakkai, and Shmuel never saw him (Rashi on Chullin 113b:11:1). Rashi points to Gittin 56a, where our text has R. Eliezer. We do not decide which of the two names is meant."
+  },
+  {
+   "id": "p_shmuel_teruma_verse",
+   "authority": "shmuel",
+   "case": "impure_teruma",
+   "stance": "ein",
+   "conditions": "A verse excludes it here. Elsewhere one ban does take effect on another.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "branch": "First answer (Chullin 113b:10)",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 113b:10"
+   ],
+   "quote_he": "בעלמא איסור חל על איסור, ושאני התם דמיעט רחמנא",
+   "note": "The first answer."
+  },
+  {
+   "id": "p_shmuel_teruma_rule",
+   "authority": "shmuel",
+   "case": "impure_teruma",
+   "stance": "ein",
+   "conditions": "Unless a verse says so, as it does for meat in milk.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "branch": "Second answer (Chullin 113b:10)",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 113b:10"
+   ],
+   "quote_he": "בעלמא קסבר שמואל אין איסור חל על איסור",
+   "note": "The second answer: this is his general rule, and meat in milk is the exception."
+  },
+  {
+   "id": "p_rambam_teruma",
+   "authority": "rambam",
+   "case": "impure_teruma",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 7:1"
+   ],
+   "quote_he": "אף על פי שהוא בלאו אינו לוקה שהרי אינה קדש",
+   "note": "He gives the exemption another reason: impure teruma is not holy."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shmuel_teruma_alt",
+   "type": "alternative_reading",
+   "from": "p_shmuel_teruma_rule",
+   "to": "p_shmuel_teruma_verse",
+   "refs": [
+    "Chullin 113b:10"
+   ],
+   "quote_he": "איבעית אימא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

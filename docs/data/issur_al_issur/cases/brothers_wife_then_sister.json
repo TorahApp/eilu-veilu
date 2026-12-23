@@ -1,0 +1,171 @@
+{
+ "case": {
+  "id": "brothers_wife_then_sister",
+  "title": "Brother's wife, then wife's sister",
+  "summary": "His brother marries a woman, and then he marries her sister. The brother's wife was forbidden to him already; now she is his wife's sister too. Does the second ban take effect on the first?",
+  "refs": [
+   "Yevamot 32a:8",
+   "Yevamot 32a:9",
+   "Yevamot 32a:10",
+   "Yevamot 32a:11",
+   "Yevamot 32b:3",
+   "Yevamot 32b:4",
+   "Yevamot 32b:5",
+   "Yevamot 13b:10",
+   "Yevamot 13b:11"
+  ],
+  "features": {
+   "kind": "kolel",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "The Gemara: since all her sisters became forbidden to him, 'this is a wider ban' (Yevamot 32b:4). Both bans come from marriages, not from his word."
+ },
+ "positions": [
+  {
+   "id": "p_yose_dead_first_plain",
+   "authority": "r_yose",
+   "case": "brothers_wife_then_sister",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 32a:8",
+    "Yevamot 32a:12"
+   ],
+   "quote_he": "וסבר רבי יוסי איסור חל על איסור",
+   "note": "The baraita has R. Yose make him liable for both. The Gemara at first takes that to mean that one ban takes effect on another, and asks from another baraita."
+  },
+  {
+   "id": "p_yose_dead_first_rava",
+   "authority": "r_yose",
+   "case": "brothers_wife_then_sister",
+   "stance": "ein",
+   "conditions": "He is liable for one only. It is counted as two for one end: to bury him among the utterly wicked.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 32b:5"
+   ],
+   "quote_he": "מעלה אני עליו כאילו עשה שתים, ואינו חייב אלא אחת",
+   "note": "Ravin reports the same in R. Yochanan's name. Rashi: the second counts when he sinned knowingly, not for two offerings (Rashi on Yevamot 32b:5:1)."
+  },
+  {
+   "id": "p_shimon_dead_first",
+   "authority": "r_shimon",
+   "case": "brothers_wife_then_sister",
+   "stance": "ein",
+   "conditions": "The second ban hangs and waits, and takes effect if the first one goes.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 32a:8",
+    "Yevamot 32a:11"
+   ],
+   "quote_he": "איסור אחות אשה מיתלא תלי וקאי, אי פקע איסור אשת אח — אתי איסור אחות אשה וחייל",
+   "note": "R. Shimon makes him liable only for his brother's wife. The Gemara asks why she should not then fall to him in levirate marriage, and Rav Ashi answers."
+  },
+  {
+   "id": "p_shammai_dead_first",
+   "authority": "beit_shammai",
+   "case": "brothers_wife_then_sister",
+   "stance": "ein",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 13b:10",
+    "Yevamot 13b:11"
+   ],
+   "quote_he": "לא אתי איסור אחות אשה וחייל אאיסור אשת אח",
+   "note": "Rava's reason for Beit Shammai, who let the co-wives of forbidden women marry the brothers."
+  },
+  {
+   "id": "p_ritva_dead_first",
+   "authority": "r_yose",
+   "case": "brothers_wife_then_sister",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "plain",
+      "kolel"
+     ]
+    },
+    "text": "Not even in a wider ban (kolel)."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Yevamot 32b:4",
+    "Ritva on Yevamot 32b:2"
+   ],
+   "quote_he": "ור' יוסי לית ליה איסור כולל",
+   "note": "The Ritva proves it from the married woman who became his mother-in-law, which he calls a wider ban. He writes this on the Gemara's objection to R. Abahu. On 33a:3 he prefers a reading of that case that removes the proof."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_shimon_dead",
+   "type": "opposes",
+   "from": "p_yose_dead_first_plain",
+   "to": "p_shimon_dead_first",
+   "refs": [
+    "Yevamot 32a:8"
+   ],
+   "quote_he": "רבי שמעון אומר: אינו חייב אלא משום אשת אח בלבד",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_yose_dead_alt",
+   "type": "alternative_reading",
+   "from": "p_yose_dead_first_rava",
+   "to": "p_yose_dead_first_plain",
+   "refs": [
+    "Yevamot 32b:5"
+   ],
+   "quote_he": "אלא אמר רבא: מעלה אני עליו כאילו עשה שתים",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yose_yose_yevamot",
+   "type": "contradicts",
+   "from": "p_yose_dead_first_plain",
+   "to": "p_yose_married_first",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Yevamot 32b:5"
+    ],
+    "quote_he": "מעלה אני עליו כאילו עשה שתים, ואינו חייב אלא אחת",
+    "evidence": "amora_attributes",
+    "according_to": "rava",
+    "note": "R. Abahu first answered that R. Yose accepts a ban that adds. That does not explain the brother who married first and died, and Rava gives this answer in its place."
+   },
+   "refs": [
+    "Yevamot 32a:12",
+    "Yevamot 32a:13"
+   ],
+   "quote_he": "וסבר רבי יוסי איסור חל על איסור? והא תניא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yose_dead_alt_ritva",
+   "type": "alternative_reading",
+   "from": "p_ritva_dead_first",
+   "to": "p_yose_dead_first_plain",
+   "refs": [
+    "Ritva on Yevamot 32b:2"
+   ],
+   "quote_he": "ור' יוסי לית ליה איסור כולל",
+   "evidence": "commentator"
+  }
+ ]
+}

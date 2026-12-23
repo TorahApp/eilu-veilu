@@ -1,0 +1,94 @@
+{
+ "case": {
+  "id": "widow_in_order",
+  "title": "Widow, divorcee, chalala, zona",
+  "summary": "A High Priest lay with a woman who was first widowed, then divorced, then made a chalala, then a zona. Each name brings a ban of its own.",
+  "refs": [
+   "Kiddushin 77a:17",
+   "Kiddushin 77b:5",
+   "Kiddushin 77b:6",
+   "Kiddushin 77b:7",
+   "Kiddushin 77b:8",
+   "Mishneh Torah, Forbidden Intercourse 17:9",
+   "Mishneh Torah, Forbidden Intercourse 17:10"
+  ],
+  "features": {
+   "kind": "mosif",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "Each step forbids her to someone new or in something new: to a common priest, in teruma, to an Israelite (Kiddushin 77b:7-8)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_order",
+   "authority": "baraita_kiddushin_77a",
+   "case": "widow_in_order",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "mosif"
+     ]
+    },
+    "text": "It adds to the first ban (mosif)."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 77a:17",
+    "Kiddushin 77b:6"
+   ],
+   "quote_he": "האי תנא איסור חל על איסור לית ליה, איסור מוסיף אית ליה",
+   "note": "For the last step Rav Chana bar Rav Ketina answers: the name of zona also disqualifies among Israelites."
+  },
+  {
+   "id": "p_rambam_order",
+   "authority": "rambam",
+   "case": "widow_in_order",
+   "stance": "yesh",
+   "conditions": "It adds to the first ban (mosif).",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 17:9",
+    "Mishneh Torah, Forbidden Intercourse 17:10"
+   ],
+   "quote_he": "לפיכך נוסף בה אסור אחר על אסור האלמנה",
+   "note": "Four lashings. For a common priest: divorcee, chalala and zona, three."
+  },
+  {
+   "id": "p_chinukh_order",
+   "authority": "sefer_hachinukh",
+   "case": "widow_in_order",
+   "stance": "yesh",
+   "conditions": "It adds to the first ban (mosif).",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer HaChinukh 268:4"
+   ],
+   "quote_he": "וכשנתגרשה נתוסף בה אסור שנאסרה להדיוט"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_order_src",
+   "type": "rules_like",
+   "from": "p_rambam_order",
+   "to": "p_baraita_order",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 17:8:1"
+   ],
+   "quote_he": "ודינין אלו של לאוי כהונה הם בגמרא בפרק עשרה יוחסין",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

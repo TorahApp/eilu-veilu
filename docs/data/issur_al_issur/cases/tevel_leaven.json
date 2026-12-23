@@ -1,0 +1,105 @@
+{
+ "case": {
+  "id": "tevel_leaven",
+  "title": "Untithed leaven",
+  "summary": "Dough from untithed grain leavened on Pesach. Does the ban of leaven take effect on what is forbidden as tevel? A baraita learns from this that one cannot do his duty with matza of tevel.",
+  "refs": [
+   "Pesachim 35b:19",
+   "Pesachim 35b:20",
+   "Pesachim 36a:1",
+   "Pesachim 36a:2",
+   "Pesachim 36a:3",
+   "Jerusalem Talmud Pesachim 2:3:3"
+  ],
+  "features": {
+   "weight": "graver",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "The Yerushalmi calls leaven the grave ban and tevel the light one (Jerusalem Talmud Pesachim 2:3:3). The kind is not said."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_tevel",
+   "authority": "r_shimon",
+   "case": "tevel_leaven",
+   "stance": "ein",
+   "according_to": "rav_sheshet",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 35b:20",
+    "Pesachim 36a:3"
+   ],
+   "quote_he": "הא מני, רבי שמעון היא, דאמר: אין איסור חל על איסור",
+   "note": "The baraita: its ban is not that of leaven but that of tevel. 'Rav Sheshet's answer is the clear one.'"
+  },
+  {
+   "id": "p_rabbanan_tevel",
+   "authority": "rabbanan_carcass_yk",
+   "case": "tevel_leaven",
+   "stance": "yesh",
+   "conditions": "It takes effect, but not alone: the ban of tevel is there too.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "ravina",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 36a:2"
+   ],
+   "quote_he": "יצא זה שאין איסורו משום ״בל תאכל חמץ״ בלבד, אלא אף משום ״בל תאכל טבל״",
+   "note": "Ravina would fit the baraita to the Sages too. The Gemara: is 'alone' written there? 'Rav Sheshet's answer is the clear one' (Pesachim 36a:3)."
+  },
+  {
+   "id": "p_yerushalmi_tevel",
+   "authority": "yerushalmi_pesachim_2_3",
+   "case": "tevel_leaven",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "weight": [
+      "graver"
+     ]
+    },
+    "text": "A graver ban on a lighter one."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Pesachim 2:3:3"
+   ],
+   "quote_he": "איסור חמור חל על איסור קל. ואין איסור קל חל על איסור חמור",
+   "note": "It gives both orders. If the dough became tevel first and then leavened, he is lashed for both; if it leavened first, only for the leaven. The same is said of tevel and an object of idolatry (2:3:4)."
+  },
+  {
+   "id": "p_ritva_tevel",
+   "authority": "ritva",
+   "case": "tevel_leaven",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Pesachim 35b:1"
+   ],
+   "quote_he": "לרבנן דסברי דאיסור חל על איסור יוצאין בטבל",
+   "note": "The comment gives it as the words of 'the Rit' (R. Yom Tov), which we take to be the Ritva himself. By law one who ate matza of tevel has done his duty after the fact, he writes, since the law is like the Sages. The Meiri rejects this: the Mishna would then not be like the Sages, and the ruling follows Ravina (Meiri on Pesachim 35b:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_tevel_yk",
+   "type": "follows_from",
+   "from": "p_shimon_tevel",
+   "to": "p_shimon_yk",
+   "basis": "derivation",
+   "refs": [
+    "Pesachim 36a:1"
+   ],
+   "quote_he": "האוכל נבלה ביום הכפורים — פטור",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

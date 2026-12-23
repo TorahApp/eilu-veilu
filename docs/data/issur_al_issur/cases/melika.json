@@ -1,0 +1,163 @@
+{
+ "case": {
+  "id": "melika",
+  "title": "Non-priest who ate melika",
+  "summary": "A bird offering is killed by melika, which makes it carcass to all but priests. A non-priest ate it, and broke two bans: the offering's and the carcass's.",
+  "refs": [
+   "Yevamot 32b:10",
+   "Yevamot 32b:11",
+   "Yevamot 33a:3",
+   "Yevamot 33a:8",
+   "Yevamot 33b:1",
+   "Yevamot 33b:2",
+   "Yevamot 33b:4",
+   "Yevamot 32b:6",
+   "Mishneh Torah, Sacrificial Procedure 11:9"
+  ],
+  "features": {
+   "kind": "together",
+   "source": "of_itself",
+   "field": "holy"
+  },
+  "features_note": "'It is found only at once; as a wider ban it is not found' (Yevamot 33a:3)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_melika",
+   "authority": "r_shimon",
+   "case": "melika",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "together"
+     ]
+    },
+    "text": "Both bans come at once (bat achat)."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 33b:3",
+    "Yevamot 33b:4"
+   ],
+   "quote_he": "אבל באיסור בבת אחת — מיחייב",
+   "note": "The baraita leaves melika out. It must be for R. Shimon: in a wider ban he exempts, but at once he makes him liable."
+  },
+  {
+   "id": "p_shimon_melika_bk",
+   "authority": "r_shimon",
+   "case": "melika",
+   "stance": "ein",
+   "conditions": "Not even when both come at once (bat achat).",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 33a:8",
+    "Yevamot 33b:2"
+   ],
+   "quote_he": "קמיפלגי באיסור בת אחת, ואליבא דרבי שמעון",
+   "note": "Bar Kappara's account of R. Shimon."
+  },
+  {
+   "id": "p_yose_melika",
+   "authority": "r_yose",
+   "case": "melika",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "together"
+     ]
+    },
+    "text": "Both bans come at once (bat achat)."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 33b:4"
+   ],
+   "quote_he": "השתא רבי יוסי באיסור כולל מיחייב שתים — באיסור בת אחת מיבעיא",
+   "note": "Taken for granted: if he makes one liable for both in a wider ban, all the more when both come at once."
+  },
+  {
+   "id": "p_chiya_melika",
+   "authority": "r_chiya",
+   "case": "melika",
+   "stance": "yesh",
+   "conditions": "Both bans come at once (bat achat). In R. Shimon's name.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 32b:10",
+    "Yevamot 33a:8"
+   ],
+   "quote_he": "רבי חייא, קא מישתבע לאפוקי לרבי שמעון מחזקיה",
+   "note": "He swore that Rebbi had taught him 'two'. The Gemara: he swore so that R. Shimon should not be thought to exempt here. In the debate itself he argues otherwise: melika was permitted to priests and not to others (Yevamot 32b:11)."
+  },
+  {
+   "id": "p_kappara_melika",
+   "authority": "bar_kappara",
+   "case": "melika",
+   "stance": "ein",
+   "conditions": "Not even when both come at once (bat achat), in R. Shimon's name.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 32b:10",
+    "Yevamot 33b:2"
+   ],
+   "quote_he": "מדהא בבת אחת, הא נמי בבת אחת. ומדהנך לפטור, הנך נמי לפטור",
+   "note": "He swore that Rebbi had taught him 'one'. R. Chiya's account of the slip: he put melika beside the two other cases, and so exempted here too. 'A refutation of Bar Kappara' (Yevamot 33b:4). In the debate itself he argues otherwise: once carcass was permitted in the Temple, it was permitted for all (Yevamot 32b:11)."
+  },
+  {
+   "id": "p_rambam_melika",
+   "authority": "rambam",
+   "case": "melika",
+   "stance": "yesh",
+   "conditions": "Both bans come at once (bat achat).",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sacrificial Procedure 11:9"
+   ],
+   "quote_he": "והרי הן שני אסורין הבאין כאחד"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_melika_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_melika",
+   "to": "p_shimon_melika_bk",
+   "refs": [
+    "Yevamot 33b:4"
+   ],
+   "quote_he": "תיובתא דבר קפרא תיובתא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_chiya_kappara_melika",
+   "type": "opposes",
+   "from": "p_chiya_melika",
+   "to": "p_kappara_melika",
+   "refs": [
+    "Yevamot 32b:10"
+   ],
+   "quote_he": "בר קפרא אומר: אין חייב אלא אחת",
+   "evidence": "explicit"
+  }
+ ]
+}

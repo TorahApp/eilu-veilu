@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "mother_in_law_then_married",
+  "title": "Mother-in-law who marries",
+  "summary": "His wife's mother was a widow and then married. She was forbidden to him as his mother-in-law; now she is a married woman too.",
+  "refs": [
+   "Yevamot 32a:13",
+   "Yevamot 32b:1",
+   "Sanhedrin 81a:12",
+   "Sanhedrin 81a:13",
+   "Sanhedrin 81a:14",
+   "Sanhedrin 81b:1",
+   "Keritot 14b:10"
+  ],
+  "features": {
+   "kind": "mosif",
+   "weight": "lighter",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "Rashi: her marriage forbade her to the whole world (Rashi on Sanhedrin 81a:14:2). Burning, for a mother-in-law, is graver than strangling, for a married woman (Rashi on Keritot 14b:9:1)."
+ },
+ "positions": [
+  {
+   "id": "p_yose_mil_plain",
+   "authority": "r_yose",
+   "case": "mother_in_law_then_married",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 32a:12",
+    "Yevamot 32a:13"
+   ],
+   "quote_he": "חמותו ונעשית אשת איש — נידון בחמותו",
+   "note": "The Gemara's question takes it so: the second ban did not take effect."
+  },
+  {
+   "id": "p_yose_mil_abbahu",
+   "authority": "r_yose",
+   "case": "mother_in_law_then_married",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "mosif"
+     ]
+    },
+    "text": "It adds to the first ban (mosif)."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_abahu",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 81a:14",
+    "Keritot 14b:12"
+   ],
+   "quote_he": "מודה רבי יוסי באיסור מוסיף",
+   "note": "Rav Ada bar Ahava asks from this why he is not judged for the married woman too. Rava: 'would you kill him twice?' So the baraita does not show that the ban failed to take effect."
+  },
+  {
+   "id": "p_yose_mil_rashi",
+   "authority": "r_yose",
+   "case": "mother_in_law_then_married",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "mosif"
+     ]
+    },
+    "text": "It adds to the first ban (mosif). It matters when he erred: two offerings."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Sanhedrin 81b:1:1",
+    "Rashi on Yevamot 32b:4:3",
+    "Rashi on Keritot 14b:12:1"
+   ],
+   "quote_he": "לענין שוגג הוא ולהתחייב שתי חטאות",
+   "note": "In Yevamot he writes that R. Yose surely accepts a ban that adds, 'such as a married woman on the ban of his mother-in-law', and that he is judged for the mother-in-law only because that is the graver (Rashi on Yevamot 32b:4:3)."
+  },
+  {
+   "id": "p_ritva_mil",
+   "authority": "ritva",
+   "case": "mother_in_law_then_married",
+   "stance": "yesh",
+   "conditions": "It adds to the first ban (mosif).",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Yevamot 32b:3"
+   ],
+   "quote_he": "שאם לא התרו בו משום חמותו והתרו בו משום א\"א נדון כאשת איש",
+   "note": "He explains what the second ban does for one who accepts an adding ban: if he was warned only for the married woman, he is judged for that."
+  },
+  {
+   "id": "p_meiri_mil",
+   "authority": "meiri",
+   "case": "mother_in_law_then_married",
+   "stance": "yesh",
+   "conditions": "It adds to the first ban (mosif). For lashes and offerings; for death he is judged by the graver.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Yevamot 32a:5"
+   ],
+   "quote_he": "הרי חל עליה איסור אשת איש בדין מוסיף"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_mil_alt",
+   "type": "alternative_reading",
+   "from": "p_yose_mil_abbahu",
+   "to": "p_yose_mil_plain",
+   "refs": [
+    "Sanhedrin 81b:1"
+   ],
+   "quote_he": "בתרי קטלי קטלת ליה",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

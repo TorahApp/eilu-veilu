@@ -1,0 +1,107 @@
+{
+ "case": {
+  "id": "four_offerings",
+  "title": "One bite, four offerings",
+  "summary": "An impure man ate fat that was left over from an offering, on Yom Kippur. He brings four sin-offerings and a guilt-offering for one act of eating.",
+  "refs": [
+   "Keritot 13b:21",
+   "Keritot 14a:1",
+   "Keritot 14a:2",
+   "Keritot 14a:3",
+   "Keritot 14a:4",
+   "Yevamot 34a:2",
+   "Shevuot 24b:8",
+   "Mishneh Torah, Forbidden Foods 14:18",
+   "Mishneh Torah, Forbidden Foods 14:19",
+   "Mishneh Torah, Offerings for Unintentional Transgressions 6:4"
+  ],
+  "features": {
+   "source": "of_itself",
+   "field": "holy"
+  },
+  "features_note": "Fat, offering, leftover, impurity and the day come one after the other, some adding and some wider, so the kind is left blank (Keritot 14a:2-4). 'We count only bans that come of themselves' (Shevuot 24b:11)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_eating",
+   "authority": "r_meir",
+   "case": "four_offerings",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "kolel",
+      "mosif"
+     ]
+    },
+    "text": "A wider ban, or one that adds. A plain one does not take effect."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Keritot 14a:1"
+   ],
+   "quote_he": "נהי דאיסור חל על איסור לית ליה, איסור כולל ואיסור מוסיף אית ליה",
+   "note": "The Gemara takes the anonymous Mishna as R. Meir's. Rashi's case of a plain ban: carcass of an impure animal (Rashi on Keritot 14a:1:1)."
+  },
+  {
+   "id": "p_rambam_eating",
+   "authority": "rambam",
+   "case": "four_offerings",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "kolel",
+      "mosif",
+      "together"
+     ]
+    },
+    "text": "A wider ban, one that adds, or both at once."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 14:18",
+    "Mishneh Torah, Forbidden Foods 14:19"
+   ],
+   "quote_he": "שאין אסור חל על אסור אלא אם היו שני האסורין באין כאחת או שהיה אסור מוסיף או אסור כולל",
+   "note": "Five lashings. He goes through the chain step by step. In Offerings for Unintentional Transgressions 6:4 he counts the offerings by the same three kinds."
+  },
+  {
+   "id": "p_ritva_eating",
+   "authority": "r_meir",
+   "case": "four_offerings",
+   "stance": "yesh",
+   "conditions": "A wider ban, or one that adds.",
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Shevuot 24b:3"
+   ],
+   "quote_he": "וכי אקדשיה איכא איסור כולל דמיגו דחל הקדש על הבשר חל על החלב",
+   "note": "He counts consecration as a wider ban, since it falls on the meat and the fat together, and not as one that adds a ban on benefit. Leftover adds, and the impurity and the day are wider. He names no sage; the view is R. Meir's by Keritot 14a:1."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_eating_src",
+   "type": "rules_like",
+   "from": "p_rambam_eating",
+   "to": "p_meir_eating",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 17:8:1"
+   ],
+   "quote_he": "וכן משמע במתני' ובגמרא בכריתות",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "note": "Said on the rule itself, in Forbidden Intercourse 17:8. In Forbidden Foods 14:18 the Kesef Mishneh only refers back there. The Maggid points to the Mishna and Gemara in Keritot and names no sage. That the view there is R. Meir's is by the Gemara (Keritot 14a:1)."
+  }
+ ]
+}

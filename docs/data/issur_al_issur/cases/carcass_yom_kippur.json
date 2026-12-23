@@ -1,0 +1,183 @@
+{
+ "case": {
+  "id": "carcass_yom_kippur",
+  "title": "Carcass on Yom Kippur",
+  "summary": "He ate carcass meat on Yom Kippur. The meat was forbidden before the day came. Does the ban of the day take effect on it, with its karet?",
+  "refs": [
+   "Kiddushin 77b:10",
+   "Shevuot 24a:3",
+   "Nazir 4a:6",
+   "Nazir 4a:7",
+   "Pesachim 36a:1",
+   "Keritot 23a:15",
+   "Jerusalem Talmud Shevuot 3:4:2"
+  ],
+  "features": {
+   "kind": "kolel",
+   "weight": "graver",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "Rashi: the day also forbids kosher meat, which is what a wider ban is, and it 'comes of itself' (Rashi on Shevuot 24a:1:1). Karet on a plain prohibition (Rashi on Kiddushin 77b:11:1)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_yk",
+   "authority": "r_shimon",
+   "case": "carcass_yom_kippur",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "plain",
+      "kolel"
+     ]
+    },
+    "text": "Not even in a wider ban (kolel)."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 24a:3",
+    "Nazir 4a:6"
+   ],
+   "quote_he": "רבי שמעון לטעמיה דלית ליה איסור כולל",
+   "note": "The baraita: 'one who eats carcass on Yom Kippur is exempt.' Rashi: from the sin-offering, whether the animal died before the day or on it (Rashi on Shevuot 24a:3:1)."
+  },
+  {
+   "id": "p_shimon_yk_grave",
+   "authority": "r_shimon",
+   "case": "carcass_yom_kippur",
+   "stance": "ein",
+   "conditions": "Not even a graver ban on a lighter one.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Keritot 23a:17"
+   ],
+   "quote_he": "ולא קאתי איסור יום כיפורים דחמור וחייל על נבלה דקל הוא"
+  },
+  {
+   "id": "p_shimon_yk_zeira",
+   "authority": "r_shimon",
+   "case": "carcass_yom_kippur",
+   "stance": "not_this_principle",
+   "according_to": "r_zeira",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Shevuot 3:4:2"
+   ],
+   "quote_he": "תענו את נפשתיכם. ממותר לכם ולא מאסור לכם",
+   "note": "The Yerushalmi gives a baraita in R. Shimon's name with its own reason, a verse: the fast is from what is permitted to you. R. Zeira builds on it R. Shimon's view of oaths."
+  },
+  {
+   "id": "p_rabbanan_yk",
+   "authority": "rabbanan_carcass_yk",
+   "case": "carcass_yom_kippur",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "weight": [
+      "graver"
+     ]
+    },
+    "text": "A graver ban on a lighter one."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 77b:10",
+    "Kiddushin 77b:11"
+   ],
+   "quote_he": "כי אמרי רבנן איסור חל על איסור – הני מילי איסור חמור על איסור קל"
+  },
+  {
+   "id": "p_rabbanan_yk_rashi",
+   "authority": "rabbanan_carcass_yk",
+   "case": "carcass_yom_kippur",
+   "stance": "yesh",
+   "conditions": "It is a wider ban (kolel).",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Shevuot 24a:1:1"
+   ],
+   "quote_he": "הכא חייל דיום הכפורים איסור כולל הוא"
+  },
+  {
+   "id": "p_meiri_yk",
+   "authority": "meiri",
+   "case": "carcass_yom_kippur",
+   "stance": "yesh",
+   "conditions": "It adds karet (mosif), and it is wider (kolel).",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Kiddushin 77b:4",
+    "Meiri on Pesachim 36a:1"
+   ],
+   "quote_he": "הרי יום הכפורים חל עליו אם במוסיף אם בכולל"
+  },
+  {
+   "id": "p_ritva_yk",
+   "authority": "rabbanan_carcass_yk",
+   "case": "carcass_yom_kippur",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "kolel"
+     ],
+     "weight": [
+      "graver"
+     ]
+    },
+    "text": "A wider ban (kolel) that is also graver."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Kiddushin 77b:4"
+   ],
+   "quote_he": "דאתי איסור יוה\"כ וחייל אאיסור נבלה באיסור כולל",
+   "note": "If the animal died on the day itself the order is reversed, and he says that no carcass ban takes effect on that of the day."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_rabbanan_yk",
+   "type": "opposes",
+   "from": "p_rabbanan_yk",
+   "to": "p_shimon_yk",
+   "refs": [
+    "Kiddushin 77b:10"
+   ],
+   "quote_he": "דאי רבנן, הא אמרי: איסור חל על איסור",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_shimon_yk_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_yk_zeira",
+   "to": "p_shimon_yk",
+   "refs": [
+    "Jerusalem Talmud Shevuot 3:4:2"
+   ],
+   "quote_he": "רבי שמעון כדעתיה",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "case": {
+  "id": "fat_of_offering",
+  "title": "Fat of an offering",
+  "summary": "The fat of an offering is forbidden as fat, on pain of karet. Then comes a ban of holy things: me'ilah, leftover, or impurity.",
+  "refs": [
+   "Keritot 23a:14",
+   "Keritot 23a:15",
+   "Keritot 23a:16",
+   "Keritot 23a:17",
+   "Keritot 23a:18",
+   "Keritot 23b:1",
+   "Keritot 23b:2",
+   "Keritot 23b:3",
+   "Keritot 23b:4",
+   "Keritot 23b:5",
+   "Keritot 23b:6",
+   "Keritot 23b:7",
+   "Keritot 23b:8",
+   "Keritot 23b:9",
+   "Keritot 23b:10"
+  ],
+  "features": {
+   "source": "of_itself",
+   "field": "holy"
+  },
+  "features_note": "'In holy things the Torah revealed it' (Keritot 23a:18). The kind is left blank: the Gemara explains by a verse and by weight and names no kind, and only on one view, of the young of offerings, do both come at once (23b:10). The weight is left blank: me'ilah is lighter than fat (23b:4), while leftover and impurity bring karet too."
+ },
+ "positions": [
+  {
+   "id": "p_rebbi_fat",
+   "authority": "rebbi",
+   "case": "fat_of_offering",
+   "stance": "yesh",
+   "conditions": "In holy things, even a lighter ban on a graver one. Elsewhere only a graver on a lighter.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Keritot 23b:3",
+    "Keritot 23b:5",
+    "Keritot 23b:6"
+   ],
+   "quote_he": "ובקדשים שמעינן ליה דאמר: איסור קל על איסור חמור נמי חייל",
+   "note": "Rebbi derives from 'all fat is the Lord's' that there is me'ilah on the fat of lighter offerings."
+  },
+  {
+   "id": "p_shimon_fat_idi",
+   "authority": "r_shimon",
+   "case": "fat_of_offering",
+   "stance": "not_this_principle",
+   "according_to": "rav_sheshet_b_rav_idi",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Keritot 23a:16"
+   ],
+   "quote_he": "כגון דאכל כוליא בחלבה",
+   "note": "A first answer: he ate a kidney with its fat, so leftover fell on the kidney and not on fat. The Gemara asks: the kidney too stands under the ban of what goes up on the altar."
+  },
+  {
+   "id": "p_shimon_fat_holy",
+   "authority": "r_shimon",
+   "case": "fat_of_offering",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "field": [
+      "holy"
+     ]
+    },
+    "text": "Only in holy things, where a verse says so."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Keritot 23a:18",
+    "Keritot 23b:8"
+   ],
+   "quote_he": "בקדשים גלי רחמנא דאתי איסור חל על איסור"
+  },
+  {
+   "id": "p_shimon_fat_not",
+   "authority": "r_shimon",
+   "case": "fat_of_offering",
+   "stance": "ein",
+   "conditions": "Not even in holy things, unless both come at once (bat achat).",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Keritot 23b:7",
+    "Keritot 23b:8",
+    "Keritot 23b:10"
+   ],
+   "quote_he": "בקדשים נמי אין איסור חל על איסור",
+   "note": "Another baraita has him say that piggul and leftover do not apply to what goes up on the altar. This Tanna explains the verse by the young of offerings, where both bans come at once (Keritot 23b:10)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_fat_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_fat_holy",
+   "to": "p_shimon_fat_not",
+   "refs": [
+    "Keritot 23b:8"
+   ],
+   "quote_he": "אלא תנאי היא, ואליבא דרבי שמעון",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shimon_fat_yk",
+   "type": "contradicts",
+   "from": "p_shimon_fat_holy",
+   "to": "p_shimon_yk_grave",
+   "raised_by": "rava",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Keritot 23a:18"
+    ],
+    "quote_he": "בקדשים גלי רחמנא דאתי איסור חל על איסור",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Holy things are an exception."
+   },
+   "refs": [
+    "Keritot 23a:14",
+    "Keritot 23a:15"
+   ],
+   "quote_he": "ומי אמר רבי שמעון איסור חל איסור",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

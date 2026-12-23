@@ -1,0 +1,98 @@
+{
+ "case": {
+  "id": "impure_ate_impure",
+  "title": "Impure man, impure holy meat",
+  "summary": "Holy meat became impure, and was forbidden to all. Then a man became impure himself, which forbids him all holy meat on pain of karet. He ate the impure meat.",
+  "refs": [
+   "Chullin 101a:7",
+   "Chullin 101a:8",
+   "Chullin 101a:10",
+   "Chullin 101a:11",
+   "Chullin 101a:12",
+   "Chullin 101a:13",
+   "Chullin 101a:14"
+  ],
+  "features": {
+   "kind": "kolel",
+   "source": "of_itself",
+   "field": "holy"
+  },
+  "features_note": "'Since he is liable for pure pieces elsewhere, he is liable for the impure piece' (Chullin 101a:11). The weight is disputed and left blank: impurity of the body brings karet, but impure meat has no cure in a mikveh (101a:13-14)."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_impure",
+   "authority": "rabbanan_zevachim_106a",
+   "case": "impure_ate_impure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "kolel"
+     ]
+    },
+    "text": "It is a wider ban (kolel)."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 101a:7",
+    "Chullin 101a:11"
+   ],
+   "quote_he": "רבנן אית להו איסור כולל",
+   "note": "The Mishna: 'whether the holy meat is impure or pure, he is liable.' If the man became impure first, all agree."
+  },
+  {
+   "id": "p_galili_impure",
+   "authority": "r_yose_haglili",
+   "case": "impure_ate_impure",
+   "stance": "ein",
+   "conditions": "Not in a wider ban (kolel): 'we do not say since'. Whether the man's impurity is the graver ban here is left open (Chullin 101a:13-14).",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 101a:8",
+    "Chullin 101a:12"
+   ],
+   "quote_he": "ורבי יוסי הגלילי לית ליה איסור כולל, דמגו לא אמרינן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rabbanan_galili",
+   "type": "opposes",
+   "from": "p_rabbanan_impure",
+   "to": "p_galili_impure",
+   "refs": [
+    "Chullin 101a:11"
+   ],
+   "quote_he": "כי פליגי בנטמא בשר, ואחר כך נטמא הגוף",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_galili_galili",
+   "type": "contradicts",
+   "from": "p_galili_impure",
+   "to": "p_galili_olah",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Chullin 101a:14"
+    ],
+    "quote_he": "דלמא טומאת בשר חמורה, דלית ליה טהרה במקוה",
+    "evidence": "amora_attributes",
+    "according_to": "rav_ashi",
+    "note": "So the second ban here may not be the graver one."
+   },
+   "refs": [
+    "Chullin 101a:13"
+   ],
+   "quote_he": "יבא איסור חמור יחול על איסור קל",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

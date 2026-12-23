@@ -25,3 +25,4 @@ import EiluVeilu.AsehDocheh
 import EiluVeilu.SfekSfeika
 import EiluVeilu.OsekBemitzvah
 import EiluVeilu.ChatziShiur
+import EiluVeilu.IssurAlIssur

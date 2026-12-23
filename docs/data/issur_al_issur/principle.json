@@ -1,0 +1,256 @@
+{
+ "id": "issur_al_issur",
+ "he": "אין איסור חל על איסור",
+ "en": "One prohibition does not take effect on another (ein issur chal al issur): when a thing or a person is already forbidden, can a second prohibition take effect on it, so that he is liable for both? Yes: in this case the second ban does take effect. A yes needs that as a stated part of the ruling, in the authority's own words or in those of the reader the row is according to; where we supply it ourselves, the row is marked as our inference. A bare yes means that the text sets no limit. Every other yes names in its condition what lets the second ban in: it is wider and takes in something that was permitted (kolel); it adds a further ban or further people (mosif); both come at once (bat achat); it is graver than the first; or a verse says so. No: in this case the second ban does not take effect. A bare no means one thing only, that the text says so flatly and names no exception. Every other no names its limit in its condition: not in a wider ban, not even in one that adds, not even a graver ban on a lighter, not a lighter on a graver, only when it is none of the three kinds, only by his own oath, or because a verse excludes it. Where a reader holds that the second ban counts only for burial among the wicked, that is a no, and the condition says so. Not this principle: he is liable or exempt for another reason, such as a verse about what the ban itself covers, or the leave that the Temple gives. The map covers Yevamot 13b and 32a-34a, Kiddushin 77a-b, Keritot 13b-14b and 23a-b, Chullin 89b-90a, 100b-103b, 113b-114a and 116a, Zevachim 70a, Meilah 16a, Sanhedrin 81a-b, Pesachim 35b-36a, Shevuot 21b-24b and 27b, Makkot 22a, Nedarim 17b-18a, Nazir 4a, the Yerushalmi, and the codes. Left out: how many offerings or lashes one act brings, where no one ties it to this; whether an oath takes effect against a commandment, except where a source answers by this rule; a half measure, except where a source makes the answer here depend on it; nullification; and which of two death penalties is carried out, except where a source ties it.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "kind": [
+   "plain",
+   "kolel",
+   "mosif",
+   "together"
+  ],
+  "weight": [
+   "graver",
+   "lighter",
+   "same"
+  ],
+  "source": [
+   "of_itself",
+   "by_word"
+  ],
+  "field": [
+   "holy",
+   "other"
+  ]
+ },
+ "feature_labels": {
+  "kind": {
+   "label": "what kind of ban is the second?",
+   "values": {
+    "plain": "none of the three: later, no wider, adding nothing (איסור גרידא)",
+    "kolel": "wider: it takes in something that was permitted (איסור כולל)",
+    "mosif": "adding: it forbids the same thing in more ways or to more people (איסור מוסיף)",
+    "together": "it comes at the same moment as the first (איסור בת אחת)"
+   }
+  },
+  "weight": {
+   "label": "the second ban against the first",
+   "values": {
+    "graver": "graver than the first (חמור על קל)",
+    "lighter": "lighter than the first (קל על חמור)",
+    "same": "no graver than the first"
+   }
+  },
+  "source": {
+   "label": "where the second ban comes from",
+   "values": {
+    "of_itself": "it comes of itself (איסור הבא מאליו)",
+    "by_word": "from his own word, such as an oath (איסור הבא על ידי עצמו)"
+   }
+  },
+  "field": {
+   "label": "holy things or not",
+   "values": {
+    "holy": "an offering (קדשים)",
+    "other": "nothing of an offering is in the case"
+   }
+  }
+ },
+ "search_terms": [
+  "א(?:י)?סור.{0,14} חל(?:ה|ין|ים|ות)? על.{0,8} א(?:י)?סור",
+  "א(?:י)?סור (?:כולל|מוסיף|בת אחת)",
+  "(?:שני|שתי).{0,8}א(?:י)?סור(?:ין|ים|י).{0,12}כאח(?:ת|ד)",
+  "מתוך ש(?:נכלל|נוסף|חלה|חל)",
+  "(?:על ידי|ע\"י|מטעם) כולל",
+  "בכולל",
+  "מ(?:ו)?שבע ועומד",
+  "א(?:ו)?מר מהר סיני|ועומד מהר סיני",
+  "שב(?:ו)?ע(?:ה|ות) .{0,8}חל(?:ה|ות) על",
+  "נדר(?:ים)? חל(?:ים|ין)? על",
+  "נוסף (?:ב(?:ה|ו) )?א(?:י)?סור"
+ ],
+ "cases": [
+  "plain_ban",
+  "brothers_wife_then_sister",
+  "wifes_sister_then_brother",
+  "mother_in_law_then_married",
+  "married_then_mother_in_law",
+  "fathers_wife",
+  "daughter_and_sister",
+  "unfit_service",
+  "melika",
+  "exchanged_brides",
+  "widow_in_order",
+  "widow_reversed",
+  "widowed_sister",
+  "carcass_yom_kippur",
+  "four_offerings",
+  "fat_of_offering",
+  "impure_ate_impure",
+  "impure_teruma",
+  "sinew_impure",
+  "sinew_carcass",
+  "sinew_olah",
+  "sinew_firstborn",
+  "shabbat_yom_kippur",
+  "limb_of_terefa",
+  "fat_of_living_terefa",
+  "fat_of_carcass",
+  "dead_meat_in_milk",
+  "tevel_leaven",
+  "oath_wider",
+  "oath_on_carcass",
+  "same_loaf",
+  "figs_and_grapes",
+  "oath_then_nazirite",
+  "oath_to_break_commandment",
+  "oath_against_commandment"
+ ],
+ "open_questions": [
+  {
+   "q": "What did R. Yose hold in the end? R. Abahu says that he accepts a ban that adds, and in Keritot that answer stands. In Yevamot, Rava says that the second ban counts only for burial among the wicked. Rashi takes this to undo R. Abahu's answer. The Ritva and Tosafot do not. Rashi himself writes elsewhere that R. Yose surely accepts a ban that adds, and in Keritot that he accepts all three kinds. The closing baraita in Yevamot has R. Yose accept a wider ban, against his ruling on the married woman who became a mother-in-law. The Ri and the Ritva each answer that. On the Gemara's objection to R. Abahu the Ritva does write that R. Yose rejects a wider ban, and proves it from that same ruling. On the next page he prefers an answer that removes the proof: R. Chiya sets the case where the wife has no other kin. Rav Ashi reads the closing baraita too as a count for burial. So does R. Yose accept a wider ban for offerings and lashes, or not?",
+   "refs": [
+    "Yevamot 32b:5",
+    "Yevamot 33b:4",
+    "Keritot 14b:12",
+    "Rashi on Yevamot 32b:5:1",
+    "Rashi on Yevamot 32b:4:3",
+    "Rashi on Keritot 14b:12:1",
+    "Ritva on Yevamot 32b:4",
+    "Tosafot on Yevamot 32b:4:1",
+    "Ritva on Yevamot 32b:2",
+    "Ritva on Yevamot 33a:3",
+    "Yevamot 33b:8"
+   ]
+  },
+  {
+   "q": "Is a ban on benefit an 'adding' ban? The Gemara on the four offerings says of consecrated fat, 'since a ban on benefit was added'. The Rambam, Rashi and the Nimukei Yosef count that as adding. Tosafot say that it makes the ban graver and is not 'adding'. The Ritva, on Shevuot, counts consecration as a wider ban. On Chullin he asks from meat in milk, gives three answers, and prefers this one: there are two sorts of adding. One brings in more people. The other only makes the ban graver, by a ban on benefit or by karet, and is no stronger than a wider ban.",
+   "refs": [
+    "Keritot 14a:3",
+    "Rashi on Keritot 14a:3:1",
+    "Ritva on Chullin 113b:3",
+    "Nimukei Yosef on Yevamot 9b:12",
+    "Mishneh Torah, Forbidden Foods 14:18",
+    "Rashi on Chullin 101a:6:3",
+    "Tosafot on Chullin 101a:6:2",
+    "Ritva on Shevuot 24b:3"
+   ]
+  },
+  {
+   "q": "Does it matter for the Rishonim which ban is graver? For the Meiri it does not: a wider ban and one that adds work in both directions. For Tosafot it does in a wider ban, where a light ban does not take effect on a grave one; in a ban that adds, R. Yose accepts even that. The Ritva on Kiddushin says that for the Sages a light ban does not take effect on a grave one even when it adds. On Shevuot he gives two answers, and one of them is that a wider ban works even so. By weight alone, with no wider or adding ban, Rashi speaks twice. For R. Yose not even a graver ban takes effect on a lighter one. For R. Yehuda the sinew's ban does take effect on that of an impure animal, since it is 'a grave ban and has the power to take effect on others'. The Rambam names three ways: a ban takes effect on a ban only if it is wider, adds, or comes at once, 'and it is impossible except in these three ways'. Weight is not one of them, and he does not discuss it by name. Yom Kippur on forbidden food, which the Gemara in Kiddushin calls 'a graver ban on a lighter one', he files under the wider ban. We found no one who asks what he does with the Gemara's words.",
+   "refs": [
+    "Meiri on Chullin 101b:1",
+    "Meiri on Kiddushin 77b:3",
+    "Tosafot on Yevamot 33b:6:1",
+    "Tosafot on Shevuot 24b:10:2",
+    "Ritva on Kiddushin 77b:5",
+    "Ritva on Shevuot 24b:4",
+    "Rashi on Sanhedrin 81a:12:1",
+    "Rashi on Chullin 100b:13:1",
+    "Mishneh Torah, Forbidden Intercourse 17:8",
+    "Rambam on Mishnah Keritot 3:4:1",
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 17:8:1",
+    "Kiddushin 77b:11"
+   ]
+  },
+  {
+   "q": "Is the second ban there at all when it does not take effect? Of a second oath on one loaf the Gemara says: there is no liability, but there is an oath, and if the first is released the second takes its place. Of the wife's sister, Rav Ashi says for R. Shimon that her ban 'hangs and waits'. Rashi says the same for Resh Lakish of the ban of a terefa. The Ritva and the Meiri use the very same words of the oath: the second 'hangs and waits'. They do not say that they take them from Yevamot, and name neither R. Shimon nor Rav Ashi. Against this, the Gemara itself asks of the second oath a few lines on, 'is it there at all?' And is it so of every ban, or only of an oath?",
+   "refs": [
+    "Shevuot 27b:14",
+    "Shevuot 27b:15",
+    "Shevuot 27b:17",
+    "Nedarim 18a:7",
+    "Ritva on Shevuot 27b:3",
+    "Meiri on Shevuot 27b:5",
+    "Meiri on Nedarim 18a:2",
+    "Yevamot 32a:11",
+    "Rashi on Chullin 103a:7:2"
+   ]
+  },
+  {
+   "q": "Why does the Meiri exempt a High Priest for the widowhood of his sister? In the same comment he writes that where a ban does take effect, even a light one takes effect on a grave one; in Chullin he writes that weight makes no difference to a ban that adds; and widowhood would seem to add, as Tosafot say. He does not explain.",
+   "refs": [
+    "Meiri on Kiddushin 77b:3",
+    "Meiri on Chullin 101b:1",
+    "Tosafot on Kiddushin 77b:9:1"
+   ]
+  },
+  {
+   "q": "How does the Rambam make one who eats the sinew of a burnt-offering liable for two? A responsum of the Rashba asks: he rules that sinews have no taste, and in Chullin 89b whoever says so holds that the ban of offerings does not apply to them. It ends, 'I do not know his way in this.' The Kesef Mishneh brings the question here and gives no answer.",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 8:6",
+    "Chullin 89b:7",
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 8:6:1"
+   ]
+  },
+  {
+   "q": "Meat in milk is forbidden for benefit too. Why does the Rambam not count that as adding to the ban of carcass, when he counts a ban on benefit as adding in consecrated fat? In his commentary he answers that here the ban on benefit hangs on the ban on eating. The Lechem Mishneh answers that one is not lashed for the benefit, and calls his own answer forced. The two answers are not the same, and the code gives neither.",
+   "refs": [
+    "Rambam on Mishnah Keritot 3:4:1",
+    "Mishneh Torah, Forbidden Foods 9:6",
+    "Lechem Mishneh on Mishneh Torah, Forbidden Foods 9:6:3"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Bekhorot 12a:22",
+   "reason": "May one redeem a firstborn donkey with a disqualified offering? The doubt is asked for R. Yehuda: does no ban take effect on a ban, or is this only a release from a ban? It is settled by a verse, 'like the gazelle and like the deer', and then for R. Shimon too, so the Gemara never rules on it by this principle (Bekhorot 12a:24-12b:1)."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 213:1",
+   "reason": "A vow does not take effect on something with no substance. About what can be vowed, not about a second ban."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 215:1",
+   "reason": "Vows take effect against a commandment, such as sitting in a sukkah. Not answered by this rule."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 229:9",
+   "reason": "The order in which two oaths are released."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 239:3",
+   "reason": "An oath takes effect on something with no substance, such as sleep."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 239:7",
+   "reason": "An oath against a commandment, and one against the public reading of the Torah, which is from the Sages. Not answered by this rule."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 5:17",
+   "reason": "An oath to do himself harm takes effect. About oaths against a commandment."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 3:1",
+   "reason": "A list of the differences between vows and oaths. It says that a vow takes effect on a vow and an oath does not take effect on an oath; the case of the oath is mapped from Oaths 6:17."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 3:9",
+   "reason": "A vow to fast on Shabbat or a festival takes effect. About vows against a commandment."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 3:11",
+   "reason": "How a vow takes hold of speech or work, by naming the mouth or the hands."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 3:12",
+   "reason": "Vows on things with no substance."
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 4:4",
+   "reason": "One old woman who is his mother-in-law in three ways. The three names come at once, and still he brings one offering, because a verse makes them one body. It is about how many offerings, not about whether a ban takes effect."
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 9:13",
+   "reason": "Doubtful pieces of fat. It only refers back to Forbidden Foods for why consecration adds to the ban of fat, and the map cites that."
+  }
+ ],
+ "external_propositions": []
+}

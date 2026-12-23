@@ -1,0 +1,79 @@
+{
+ "case": {
+  "id": "sinew_firstborn",
+  "title": "Sinew of a holy animal",
+  "summary": "The Mishna applies the ban of the sinew to offerings. If the animal was holy first, how does the sinew's ban take effect on it?",
+  "refs": [
+   "Chullin 89b:9",
+   "Chullin 89b:11",
+   "Chullin 89b:12",
+   "Chullin 90a:1",
+   "Chullin 90a:2",
+   "Chullin 90a:3",
+   "Chullin 90a:4",
+   "Chullin 90a:5",
+   "Chullin 90a:6",
+   "Chullin 90a:7"
+  ],
+  "features": {
+   "kind": "together",
+   "source": "of_itself",
+   "field": "holy"
+  },
+  "features_note": "The closing answer is an animal that becomes holy only at its birth (Chullin 90a:6-7), when the sinew's ban comes too."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_sinew_grave",
+   "authority": "mishna_chullin_89b",
+   "case": "sinew_firstborn",
+   "stance": "yesh",
+   "conditions": "A graver ban on a lighter one: the sinew's ban binds the sons of Noah too.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 90a:2"
+   ],
+   "quote_he": "אתי איסור גיד חייל עלייהו, שכן איסורו נוהג בבני נח",
+   "note": "Refuted: that was heard of R. Yehuda only over a plain prohibition, not over holy things, which bring karet (Chullin 90a:5)."
+  },
+  {
+   "id": "p_mishna_sinew",
+   "authority": "mishna_chullin_89b",
+   "case": "sinew_firstborn",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "together"
+     ]
+    },
+    "text": "Both bans come at once (bat achat). A firstborn becomes holy as it leaves the womb."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 90a:6"
+   ],
+   "quote_he": "הכא במבכרת עסקינן, דברחם קדוש",
+   "note": "The second answer: the young of offerings become holy when they are born. Rashi reads that the sinew's ban then comes first, or at least together (Rashi on Chullin 90a:6:1, 90a:7:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mishna_sinew_def",
+   "type": "alternative_reading",
+   "from": "p_mishna_sinew",
+   "to": "p_mishna_sinew_grave",
+   "refs": [
+    "Chullin 90a:5"
+   ],
+   "quote_he": "קדשים דאיסור כרת – מי שמעת ליה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

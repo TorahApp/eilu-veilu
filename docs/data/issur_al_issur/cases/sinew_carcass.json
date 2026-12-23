@@ -1,0 +1,145 @@
+{
+ "case": {
+  "id": "sinew_carcass",
+  "title": "Sinew of a carcass",
+  "summary": "The sinew of a kosher animal is forbidden from birth. Then the animal died, and all its meat became forbidden as carcass. Is one who eats the sinew liable for the carcass too?",
+  "refs": [
+   "Chullin 101a:4",
+   "Chullin 101a:6",
+   "Chullin 101a:7",
+   "Chullin 101a:12",
+   "Mishneh Torah, Forbidden Foods 8:6"
+  ],
+  "features": {
+   "kind": "kolel",
+   "weight": "same",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "Rashi: the carcass takes in the meat with the sinew (Rashi on Chullin 101a:6:2). The Gemara sets it against 'a wider ban in a grave ban' (Chullin 101a:6)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_sinew",
+   "authority": "r_meir",
+   "case": "sinew_carcass",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "kolel",
+      "mosif"
+     ]
+    },
+    "text": "A wider ban, or one that adds. A plain one does not take effect."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "rav",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 101a:4",
+    "Keritot 14a:1"
+   ],
+   "quote_he": "רבי מאיר מחייב שתים",
+   "note": "Rav Yehuda in Rav's name. The limit is the Gemara's in Keritot 14a:1. The Maggid Mishneh explains this ruling by the wider ban (Maggid Mishneh on Forbidden Foods 8:6:1)."
+  },
+  {
+   "id": "p_sages_sinew",
+   "authority": "chachamim_chullin_101a",
+   "case": "sinew_carcass",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "plain",
+      "kolel"
+     ],
+     "weight": [
+      "same",
+      "lighter"
+     ]
+    },
+    "text": "Not even in a wider ban (kolel), if it is no graver than the first."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 101a:4",
+    "Chullin 101a:6"
+   ],
+   "quote_he": "דבאיסור כולל – איסור חל על איסור לית ליה"
+  },
+  {
+   "id": "p_galili_sinew",
+   "authority": "r_yose_haglili",
+   "case": "sinew_carcass",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "plain",
+      "kolel"
+     ],
+     "weight": [
+      "same",
+      "lighter"
+     ]
+    },
+    "text": "Not even in a wider ban (kolel), if it is no graver than the first."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 101a:6",
+    "Chullin 101a:7"
+   ],
+   "quote_he": "רבי יוסי הגלילי היא",
+   "note": "Rava names him as the Tanna who rejects a wider ban, and accepts it in a grave one. Rashi: he rejects it in a light ban, and we have not heard that he disputes a grave one (Rashi on Chullin 101a:7:1)."
+  },
+  {
+   "id": "p_rambam_sinew",
+   "authority": "rambam",
+   "case": "sinew_carcass",
+   "stance": "yesh",
+   "conditions": "It is a wider ban (kolel).",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 8:6"
+   ],
+   "quote_he": "מתוך שנכלל באסור שאר גופה שהיה מתר נכלל גם הגיד"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_sages_sinew",
+   "type": "opposes",
+   "from": "p_meir_sinew",
+   "to": "p_sages_sinew",
+   "refs": [
+    "Chullin 101a:4"
+   ],
+   "quote_he": "וחכמים אומרים: אינו חייב אלא אחת",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_sinew_src",
+   "type": "rules_like",
+   "from": "p_rambam_sinew",
+   "to": "p_meir_sinew",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Foods 8:6:1"
+   ],
+   "quote_he": "ומאן דאית ליה איסור כולל מחייב שתים ודעת רבינו לפסוק כן",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

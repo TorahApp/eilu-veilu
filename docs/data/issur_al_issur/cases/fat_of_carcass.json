@@ -1,0 +1,98 @@
+{
+ "case": {
+  "id": "fat_of_carcass",
+  "title": "Fat of a carcass",
+  "summary": "Fat is forbidden on pain of karet from birth. The animal then died or became terefa. Is one who eats its fat liable for the carcass too?",
+  "refs": [
+   "Zevachim 70a:8",
+   "Zevachim 70a:9",
+   "Chullin 103a:16",
+   "Chullin 103a:17",
+   "Mishneh Torah, Forbidden Foods 7:2"
+  ],
+  "features": {
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "The kind is left blank, since it is described in two ways. The Rambam: the ban was added in the meat, which was permitted, and so it was added on the fat (Forbidden Foods 7:2). That is how a wider ban works, but the Maggid Mishneh calls it one that adds (on Forbidden Foods 7:2:1). The weight is left blank. Fat brings karet and carcass does not, but the ban of fat 'was permitted out of its own rule' (Chullin 103a:17-103b:1), and for that Tosafot call it light (Tosafot on Zevachim 70a:8:1)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_fat",
+   "authority": "rava",
+   "case": "fat_of_carcass",
+   "stance": "yesh",
+   "conditions": "A verse says so.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 70a:8"
+   ],
+   "quote_he": "התורה אמרה: יבא איסור נבילה ויחול על איסור חלב",
+   "note": "From 'the fat of a carcass and the fat of a terefa'. Each had to be written (Zevachim 70a:9)."
+  },
+  {
+   "id": "p_rambam_fat",
+   "authority": "rambam",
+   "case": "fat_of_carcass",
+   "stance": "yesh",
+   "conditions": "It takes in the meat, which was permitted.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 7:2"
+   ],
+   "quote_he": "מתוך שנוסף האסור בבשרה שהיה מתר נוסף על החלב",
+   "note": "The Maggid Mishneh calls this a ban that adds. He holds that even one who rejects that kind agrees here, because of the verse."
+  },
+  {
+   "id": "p_maggid_fat",
+   "authority": "maggid_mishneh",
+   "case": "fat_of_carcass",
+   "stance": "yesh",
+   "conditions": "A verse says so.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Foods 7:2:1"
+   ],
+   "quote_he": "אפילו למאן דלית ליה איסור מוסיף מודה בזה מדכתיב בקרא"
+  },
+  {
+   "id": "p_tosafot_fat",
+   "authority": "tosafot",
+   "case": "fat_of_carcass",
+   "stance": "yesh",
+   "conditions": "A verse says so, and fat is a light ban: it was permitted out of its own rule.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Zevachim 70a:8:1"
+   ],
+   "quote_he": "שאני הכא דאיסור חלב קל הוא דהותר מכללו",
+   "note": "They explain why one cannot learn from here to every other ban."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_fat_src",
+   "type": "rules_like",
+   "from": "p_rambam_fat",
+   "to": "p_rava_fat",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Foods 7:2:1"
+   ],
+   "quote_he": "התורה אמרה יבא איסור נבלה ויחול על איסור חלב",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

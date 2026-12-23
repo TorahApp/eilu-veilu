@@ -1,0 +1,126 @@
+{
+ "case": {
+  "id": "sinew_impure",
+  "title": "Sinew of an impure animal",
+  "summary": "The thigh sinew of an impure animal. The animal was forbidden from the start; does the ban of the sinew take effect on it?",
+  "refs": [
+   "Chullin 100b:3",
+   "Chullin 100b:7",
+   "Chullin 100b:8",
+   "Chullin 100b:12",
+   "Chullin 100b:13",
+   "Chullin 101a:1",
+   "Chullin 101a:3",
+   "Mishneh Torah, Forbidden Foods 8:5"
+  ],
+  "features": {
+   "weight": "graver",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "Rashi: the sinew's ban 'is a grave ban and has the power to take effect on others', since it bound the sons of Noah (Rashi on Chullin 100b:13:1). The kind is left blank: no source read here calls it wider or adding."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_sinew_once",
+   "authority": "r_yehuda",
+   "case": "sinew_impure",
+   "stance": "yesh",
+   "conditions": "Both bans come at once (bat achat).",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 100b:8"
+   ],
+   "quote_he": "דאיסור גיד ואיסור טומאה בהדי הדדי קאתי",
+   "note": "Refuted: an unborn young can have its limbs before its sinews, so the ban of the impure animal comes first (Chullin 100b:12)."
+  },
+  {
+   "id": "p_yehuda_sinew",
+   "authority": "r_yehuda",
+   "case": "sinew_impure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "weight": [
+      "graver"
+     ]
+    },
+    "text": "A graver ban on a lighter one: the sinew's ban binds the sons of Noah too."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 100b:13"
+   ],
+   "quote_he": "אתי איסור גיד חייל עליה, שכן איסורו נוהג בבני נח",
+   "note": "He makes one who eats it liable for two."
+  },
+  {
+   "id": "p_shimon_sinew",
+   "authority": "r_shimon",
+   "case": "sinew_impure",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 101a:3"
+   ],
+   "quote_he": "מי שגידו אסור ובשרו מותר, יצתה זו שגידו אסור ובשרו אסור",
+   "note": "He exempts entirely. Rava: a sinew has no taste, so it is not forbidden as impure meat, and a verse limits its own ban to an animal whose meat is permitted. Rashi: not because one ban does not take effect on another."
+  },
+  {
+   "id": "p_rambam_sinew_impure",
+   "authority": "rambam",
+   "case": "sinew_impure",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 8:5"
+   ],
+   "quote_he": "לפי שאינו נוהג בטמאה אלא בבהמה שכלה מתרת",
+   "note": "The reason that Rava gives for R. Shimon."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehuda_sinew_alt",
+   "type": "alternative_reading",
+   "from": "p_yehuda_sinew",
+   "to": "p_yehuda_sinew_once",
+   "refs": [
+    "Chullin 100b:12"
+   ],
+   "quote_he": "אלמא איסור טומאה קדים",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yehuda_yehuda",
+   "type": "contradicts",
+   "from": "p_yehuda_sinew",
+   "to": "p_yehuda_plain",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Chullin 100b:13"
+    ],
+    "quote_he": "אף על גב דאיסור טומאה קדים, אתי איסור גיד חייל עליה, שכן איסורו נוהג בבני נח",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The sinew is an exception because its ban also bound the sons of Noah."
+   },
+   "refs": [
+    "Chullin 100b:4"
+   ],
+   "quote_he": "וסבר רבי יהודה איסור חל על איסור",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

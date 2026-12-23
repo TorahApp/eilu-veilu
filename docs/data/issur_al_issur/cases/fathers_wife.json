@@ -1,0 +1,120 @@
+{
+ "case": {
+  "id": "fathers_wife",
+  "title": "Granddaughter who married his father",
+  "summary": "A man's daughter's daughter was married, among others, to his own father. By then she was forbidden to him under many names. Is she his father's wife too?",
+  "refs": [
+   "Keritot 14b:4",
+   "Keritot 14b:6",
+   "Keritot 14b:9",
+   "Keritot 14b:12",
+   "Keritot 14b:13",
+   "Mishneh Torah, Offerings for Unintentional Transgressions 4:2",
+   "Mishneh Torah, Offerings for Unintentional Transgressions 4:3"
+  ],
+  "features": {
+   "kind": "mosif",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "'There is a son to the grandfather: since the ban was added as to his son, it was added as to him' (Keritot 14b:13)."
+ },
+ "positions": [
+  {
+   "id": "p_yose_fathers_wife",
+   "authority": "r_yose",
+   "case": "fathers_wife",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "mosif"
+     ]
+    },
+    "text": "It adds to the first ban (mosif): the father has another son."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_abahu",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Keritot 14b:4",
+    "Keritot 14b:12",
+    "Keritot 14b:13"
+   ],
+   "quote_he": "מודה רבי יוסי באיסור מוסיף",
+   "note": "Ravin reports the same in R. Yochanan's name."
+  },
+  {
+   "id": "p_yose_fathers_wife_rashi",
+   "authority": "r_yose",
+   "case": "fathers_wife",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "kolel",
+      "mosif",
+      "together"
+     ]
+    },
+    "text": "A wider ban, one that adds, or both at once."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Keritot 14b:12:1"
+   ],
+   "quote_he": "דאיכא איסור מוסיף ה\"ה לכולל ובת אחת",
+   "note": "Rashi on R. Abahu's words. On Rava's words in Yevamot he writes that R. Yose never accepts one ban on another (Rashi on Yevamot 32b:5:1)."
+  },
+  {
+   "id": "p_rambam_fathers_wife",
+   "authority": "rambam",
+   "case": "fathers_wife",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "kind": [
+      "mosif"
+     ]
+    },
+    "text": "It adds to the first ban (mosif), and only if the others to whom she is now forbidden are alive."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Offerings for Unintentional Transgressions 4:2",
+    "Mishneh Torah, Offerings for Unintentional Transgressions 4:3"
+   ],
+   "quote_he": "צריך שיהו האנשים האחרים מצויין בעולם כדי שתאסר עליהן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yose_yose",
+   "type": "contradicts",
+   "from": "p_yose_fathers_wife",
+   "to": "p_yose_married_first",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Keritot 14b:12"
+    ],
+    "quote_he": "מודה רבי יוסי באיסור מוסיף",
+    "evidence": "amora_attributes",
+    "according_to": "r_abahu",
+    "note": "In that baraita the later ban adds nothing; here it does."
+   },
+   "refs": [
+    "Keritot 14b:9"
+   ],
+   "quote_he": "ומי אית ליה לרבי יוסי איסור חל על איסור",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "case": {
+  "id": "widow_reversed",
+  "title": "The same names in reverse",
+  "summary": "She was a zona first, then a chalala, then divorced, then widowed. Each later name forbids her to no one new.",
+  "refs": [
+   "Kiddushin 77a:17",
+   "Kiddushin 77b:5",
+   "Mishneh Torah, Forbidden Intercourse 17:10"
+  ],
+  "features": {
+   "kind": "plain",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "'There is no ban that adds here' (Sefer HaChinukh 268:4)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_reversed",
+   "authority": "baraita_kiddushin_77a",
+   "case": "widow_reversed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "plain"
+     ]
+    },
+    "text": "The second ban adds nothing to the first."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 77a:17",
+    "Kiddushin 77b:6"
+   ],
+   "quote_he": "האי תנא איסור חל על איסור לית ליה",
+   "note": "The baraita: he is liable for one only."
+  },
+  {
+   "id": "p_rambam_reversed",
+   "authority": "rambam",
+   "case": "widow_reversed",
+   "stance": "ein",
+   "conditions": "The second ban adds nothing to the first.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 17:10"
+   ],
+   "quote_he": "אבל אם נשתנה סדר זה אינו לוקה אלא אחת"
+  },
+  {
+   "id": "p_meiri_reversed",
+   "authority": "meiri",
+   "case": "widow_reversed",
+   "stance": "ein",
+   "conditions": "The second ban adds nothing to the first.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Kiddushin 77b:3"
+   ],
+   "quote_he": "שאף בשלא התרו בו על ראשון והתרו בו על השני אינו לוקה על השני",
+   "note": "So if he was warned only for the later name, he is not lashed at all: the second ban is not there."
+  },
+  {
+   "id": "p_chinukh_reversed",
+   "authority": "sefer_hachinukh",
+   "case": "widow_reversed",
+   "stance": "ein",
+   "conditions": "The second ban adds nothing to the first.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer HaChinukh 268:4"
+   ],
+   "quote_he": "לפי שאין שם אסור מוסיף"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_reversed_src",
+   "type": "rules_like",
+   "from": "p_rambam_reversed",
+   "to": "p_baraita_reversed",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 17:8:1"
+   ],
+   "quote_he": "זינתה ונתחללה ונתגרשה ונתארמלה אינו חייב אלא אחת",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

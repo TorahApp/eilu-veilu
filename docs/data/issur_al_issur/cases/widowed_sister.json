@@ -1,0 +1,126 @@
+{
+ "case": {
+  "id": "widowed_sister",
+  "title": "High Priest's widowed sister",
+  "summary": "A High Priest's sister was widowed. She was forbidden to him as a sister, on pain of karet; a widow is forbidden to him by a plain prohibition.",
+  "refs": [
+   "Kiddushin 77b:9",
+   "Kiddushin 77b:10",
+   "Kiddushin 77b:11",
+   "Kiddushin 77b:12",
+   "Kiddushin 77b:13"
+  ],
+  "features": {
+   "kind": "mosif",
+   "weight": "lighter",
+   "source": "of_itself",
+   "field": "other"
+  },
+  "features_note": "Tosafot: her widowhood adds a ban, for it forbids her to other priests of high rank (Tosafot on Kiddushin 77b:9:1). Rashi: a widow is a light ban on the grave ban of a sister (Rashi on Kiddushin 77b:11:2)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_sister",
+   "authority": "r_shimon",
+   "case": "widowed_sister",
+   "stance": "ein",
+   "according_to": "rav_sheshet",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 77b:10"
+   ],
+   "quote_he": "רבי שמעון היא, דאמר: אין איסור חל על איסור",
+   "note": "First version. Rav Sheshet refers a teaching that exempts him to R. Shimon. In the second version it must be the Sages, since for R. Shimon it would need no saying."
+  },
+  {
+   "id": "p_shimon_sister_tos",
+   "authority": "r_shimon",
+   "case": "widowed_sister",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "kind": [
+      "plain",
+      "mosif"
+     ]
+    },
+    "text": "Not even when it adds to the first ban (mosif)."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Kiddushin 77b:9:1"
+   ],
+   "quote_he": "דרבי שמעון אפילו איסור מוסיף לית ליה",
+   "note": "Tosafot's first answer to why Rav Sheshet cites the carcass on Yom Kippur, a wider ban. The second: from there one learns that R. Shimon would not accept a light ban that adds to a grave one."
+  },
+  {
+   "id": "p_rabbanan_sister",
+   "authority": "rabbanan_carcass_yk",
+   "case": "widowed_sister",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "weight": [
+      "lighter"
+     ]
+    },
+    "text": "Not a lighter ban on a graver one."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 77b:11",
+    "Kiddushin 77b:12"
+   ],
+   "quote_he": "אבל איסור קל על איסור חמור – לא חייל",
+   "note": "Both versions end so. The second adds that a priestly ban is no exception."
+  },
+  {
+   "id": "p_ritva_sister",
+   "authority": "rabbanan_carcass_yk",
+   "case": "widowed_sister",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "weight": [
+      "lighter"
+     ],
+     "field": [
+      "other"
+     ]
+    },
+    "text": "Not a lighter ban on a graver one, even when it adds (mosif). In holy things even that takes effect."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Kiddushin 77b:5"
+   ],
+   "quote_he": "דחייל איסור אלמנה על איסור חמותו באיסור מוסיף אלא דאין איסור קל חל על איסור חמור",
+   "note": "For holy things he points to Keritot."
+  },
+  {
+   "id": "p_meiri_sister",
+   "authority": "meiri",
+   "case": "widowed_sister",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Kiddushin 77b:3"
+   ],
+   "quote_he": "אין צריך לומר בכהן גדול שבא על אחותו אלמנה שאינו חייב בה משום אלמנה",
+   "note": "In the same comment he writes that where a ban does take effect, even a light one takes effect on a grave one. He does not say here why widowhood does not count as adding."
+  }
+ ],
+ "links": []
+}
