@@ -1,0 +1,266 @@
+{
+ "case": {
+  "id": "gored_cow",
+  "title": "The cow that miscarried",
+  "summary": "An ox gored a pregnant cow, and her young is found dead beside her. Her owner is sure that the goring did it. The owner of the ox says: I do not know; perhaps she gave birth before.",
+  "refs": [
+   "Bava Kamma 46a:7",
+   "Bava Kamma 46a:9",
+   "Bava Kamma 46a:10",
+   "Bava Kamma 46a:11",
+   "Bava Kamma 46b:4"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "need_not",
+   "doubt": "owed",
+   "forum": "court",
+   "backing": "part_admitted"
+  },
+  "features_note": "'אפילו ניזק אומר ברי, ומזיק אומר שמא' (Bava Kamma 46a:10). He is not expected to know: 'שהמזיק לא היה שם', 'דלא הוה ליה למידע' (Tosafot on Ketubot 12b:6:2). He admits part: 'שזה מודה במקצת בנזק הפרה ובנזק הולד אומר איני יודע' (Tosafot on Bava Kamma 46a:10:1)."
+ },
+ "positions": [
+  {
+   "id": "p_chachamim_gored",
+   "authority": "chachamim_bk_46b",
+   "case": "gored_cow",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 46a:9",
+    "Bava Kamma 46a:10"
+   ],
+   "quote_he": "דאפילו ניזק אומר ברי, ומזיק אומר שמא – המוציא מחבירו עליו הראיה",
+   "note": "Rav Yehuda in Shmuel's name reports their words, 'this is a great rule in law'. The Gemara asks what 'great rule' adds, and answers with this case. The baraita has their dispute with Sumchus without it (46b:4)."
+  },
+  {
+   "id": "p_chachamim_gored_alt",
+   "authority": "chachamim_bk_46b",
+   "case": "gored_cow",
+   "stance": "not_this_principle",
+   "conditions": "The words 'a great rule' teach instead that in money we do not follow the majority.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 46a:11"
+   ],
+   "quote_he": "אי נמי, לכי הא דאתמר: המוכר שור לחבירו, ונמצא נגחן"
+  },
+  {
+   "id": "p_yehuda_gored",
+   "authority": "rav_yehuda",
+   "case": "gored_cow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "known": [
+      "need_not"
+     ]
+    },
+    "text": "Where the unsure one had no way to know, and the sure one knows that he cannot be contradicted."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 97b:6:3"
+   ],
+   "quote_he": "ולכך מודה רב יהודה התם דלאו ברי עדיף"
+  },
+  {
+   "id": "p_shmuel_gored",
+   "authority": "shmuel",
+   "case": "gored_cow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "known": [
+      "need_not"
+     ]
+    },
+    "text": "Where the sure claim is weak, since he knows that the other cannot contradict him."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 46a:10:1"
+   ],
+   "quote_he": "מודה שמואל דלא אמר ברי עדיף במקום שהברי גרוע"
+  },
+  {
+   "id": "p_rashba_gored_yehuda",
+   "authority": "rav_yehuda",
+   "case": "gored_cow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "known": [
+      "need_not"
+     ]
+    },
+    "text": "Where the other's 'I do not know' is not weak, so the sure claim is not so strong."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Bava Kamma 46a:4"
+   ],
+   "quote_he": "אבל כאן השמא אינו רעוע ולפיכך הברי אינו יפה כל כך"
+  },
+  {
+   "id": "p_meiri_gored",
+   "authority": "meiri",
+   "case": "gored_cow",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 46a:7"
+   ],
+   "quote_he": "זה שאומר איני יודע אין טענתו חלושה ואף כשהניזק טוען בבריא ומזיק שמא פטור לדעת חכמים",
+   "note": "He gives the reason why this is not like one who admits part and cannot swear: he had no way to know."
+  },
+  {
+   "id": "p_tur_gored",
+   "authority": "tur",
+   "case": "gored_cow",
+   "stance": "ein",
+   "conditions": "Even when the goring ox is not in its owner's hands. In the Rosh's name: if the injured one has seized it without witnesses and is sure, he is believed by a migo.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 399:4"
+   ],
+   "quote_he": "ואפי' שהניזק טען ברי והמזיק שמא ואפי' שאין המזיק מוחזק"
+  },
+  {
+   "id": "p_sa_gored",
+   "authority": "shulchan_arukh",
+   "case": "gored_cow",
+   "stance": "ein",
+   "conditions": "Even when the goring ox is not in its owner's hands. He does not even swear.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 399:3"
+   ],
+   "quote_he": "ואפי' שהניזק טוען ברי והמזיק טוען שמא",
+   "note": "The Rema adds, from the Tur in the Rosh's name, that if the injured one seized it he may be believed by a migo."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehuda_gored_maneh",
+   "type": "contradicts",
+   "from": "p_yehuda_gored",
+   "to": "p_yehuda_maneh",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Ketubot 12b:6:2"
+    ],
+    "quote_he": "וי\"ל דהתם ברי גרוע ושמא טוב",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "The ox's owner was not there and need not know, and the cow's owner can claim to be sure without fear. In a loan the other ought to know, and no one dares to claim falsely before him."
+   },
+   "refs": [
+    "Tosafot on Ketubot 12b:6:2"
+   ],
+   "quote_he": "תימה דרב יהודה גופיה אית ליה בריש הפרה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shmuel_gored_maneh",
+   "type": "contradicts",
+   "from": "p_shmuel_gored",
+   "to": "p_shmuel_maneh_abaye",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Bava Kamma 46a:10:1"
+    ],
+    "quote_he": "דהתם ברי שלו טוב שיודע שיכחישנו אם הוא משקר וגם אותו יש לו לידע",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "A loan and a goring differ: in a loan the sure claim is strong and the unsure one weak."
+   },
+   "refs": [
+    "Tosafot on Bava Kamma 46a:10:1"
+   ],
+   "quote_he": "ולפי אותה סברא תקשה דשמואל אדשמואל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shmuel_gored_bride",
+   "type": "contradicts",
+   "from": "p_shmuel_gored",
+   "to": "p_shmuel_bride",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Bava Metzia 97b:6:3"
+    ],
+    "quote_he": "וי\"ל דאביי דאמר הא דרב יהודה דשמואל היא אית ליה דכלל גדול בדין אתא",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "The husband too has no way to know, and yet there Shmuel rules that the sure one wins. Tosafot in Bava Metzia: Abaye, who brings the proof from the bride, takes 'a great rule' in the gored cow to teach something else (Bava Kamma 46a:11), and not that a sure claim fails. Tosafot in Bava Batra say the same (135a:11:1). In Ketubot (12b:6:2) they raise this answer and find it hard, since the Rabbis say outright in Bava Kamma 35b that the sure one fails, and Shmuel holds like them; there they also say that the Gemara could have asked 'and by your own view?'. The Rashba: Shmuel rules so for the better claim or the prior status, not for her certainty (Ketubot 12b:3)."
+   },
+   "refs": [
+    "Tosafot on Ketubot 12b:6:2"
+   ],
+   "quote_he": "ואם כן תיקשי דשמואל אדשמואל דפ' הפרה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gored_alt",
+   "type": "alternative_reading",
+   "from": "p_chachamim_gored_alt",
+   "to": "p_chachamim_gored",
+   "refs": [
+    "Bava Kamma 46a:11"
+   ],
+   "quote_he": "אי נמי, לכי הא דאתמר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rashba_gored",
+   "type": "alternative_reading",
+   "from": "p_rashba_gored_yehuda",
+   "to": "p_yehuda_gored",
+   "refs": [
+    "Rashba on Bava Kamma 46a:4"
+   ],
+   "quote_he": "וי\"ל דרב יהודה נמי לא אמרה אלא כשהברי חזק והשמא חלוש",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_gored_shmuel",
+   "type": "follows_from",
+   "from": "p_shmuel_gored",
+   "to": "p_chachamim_gored",
+   "refs": [
+    "Tosafot on Bava Kamma 46a:10:1"
+   ],
+   "quote_he": "והכא בשמעתין מודה שמואל",
+   "evidence": "commentator"
+  }
+ ]
+}

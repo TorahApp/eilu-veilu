@@ -1,0 +1,714 @@
+{
+ "id": "bari_veshema",
+ "he": "ברי ושמא",
+ "en": "A sure claim against an unsure one (bari ve-shema): one side says 'I am sure' and the other 'I do not know'. Does the certainty win, even to take money from the one who holds it? Every yes or no in this map answers that question, whichever side is the sure one. Yes: the authority, or whoever reports him, makes the claimant's certainty part of the reason, or says that he is paid only if he is sure. The condition gives the limit: that the other ought to have known, that a better claim or a prior status stands behind the claim, or that he owes only to satisfy Heaven. The certainty meant is the claimant's in his claim, not the debtor's own certainty that he once owed. No: certainty does not win there. The money stays with the one who holds it until the other proves his claim. A ruling that a sure claimant does not get the money from an unsure holder is a no even when the text gives no reason; only a yes needs certainty as a stated part of the reason, or payment only to a sure claimant. Not this principle: the text rests the ruling on another ground, or pays the claimant and gives no reason. Such grounds are an oath that he owes and cannot swear, a debt that is certain, a better claim given up (migo), a prior status (chazaka), a fine, or a sure claim made for someone else. A case where both are sure, or neither is, is also not this principle, unless the text itself contrasts it with sure against unsure. The map covers money disputes and the ketuba. Left out: migo and chazaka in themselves, each with its own map, except where a source makes the answer here depend on them; a doubt in which neither side is sure; and the laws of oaths in themselves.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "sure": [
+   "claimant",
+   "holder",
+   "both"
+  ],
+  "known": [
+   "ought",
+   "need_not"
+  ],
+  "doubt": [
+   "owed",
+   "repaid",
+   "to_whom"
+  ],
+  "forum": [
+   "court",
+   "heaven"
+  ],
+  "backing": [
+   "alone",
+   "migo",
+   "status",
+   "part_admitted",
+   "witness"
+  ]
+ },
+ "feature_labels": {
+  "sure": {
+   "label": "who is sure (ברי)",
+   "values": {
+    "claimant": "the one who claims",
+    "holder": "the one who holds the money",
+    "both": "both of them"
+   }
+  },
+  "known": {
+   "label": "should the unsure one have known",
+   "values": {
+    "ought": "he should have known (שמא גרוע)",
+    "need_not": "he had no way to know (שמא טוב)"
+   }
+  },
+  "doubt": {
+   "label": "what the unsure one doubts",
+   "values": {
+    "owed": "whether he ever owed it",
+    "repaid": "whether he gave back what he owed",
+    "to_whom": "to which of several people he owes it"
+   }
+  },
+  "forum": {
+   "label": "what is asked",
+   "values": {
+    "court": "what a court makes him pay",
+    "heaven": "what satisfies Heaven (לצאת ידי שמים)"
+   }
+  },
+  "backing": {
+   "label": "what else supports the claim",
+   "values": {
+    "alone": "nothing but his certainty",
+    "migo": "a better claim that he gave up (מיגו)",
+    "status": "a prior status (חזקה)",
+    "part_admitted": "the other admits part of the claim",
+    "witness": "one witness"
+   }
+  }
+ },
+ "search_terms": [
+  "(?:ברי|בריא) (?:ו|או )(?:ה?שמא|ספק)",
+  "(?:ברי|בריא) עדיף",
+  "(?:טוען|טוענו) (?:טענת )?(?:ברי|בריא|ודאי)",
+  "טענת (?:ודאי|ברי|בריא)",
+  "(?:טוען|טענת|טוענו) (?:טענת )?(?:שמא|ספק)",
+  "איני יודע אם",
+  "אומר איני יודע",
+  "והוא אינו יודע",
+  "תובע(?:ו|ני)? בודאי",
+  "והנתבע אינו יודע",
+  "ואינו יודע (?:לאיזה|למי|ממי|מי)"
+ ],
+ "cases": [
+  "maneh_dont_know",
+  "maneh_heaven",
+  "repaid_dont_know",
+  "repaid_unclaimed",
+  "half_dont_know",
+  "expenses_unknown_sum",
+  "one_witness_dont_know",
+  "heirs_dont_know",
+  "bride_forced",
+  "bride_wood",
+  "married_as_widow",
+  "blemishes_daughter_sure",
+  "blemishes_father_sure",
+  "cow_lender_sure",
+  "cow_renter_sure",
+  "swapped_cow_both_sure",
+  "swapped_cow_buyer_sure",
+  "slave_seller_unsure",
+  "house_stones",
+  "this_is_my_brother",
+  "gored_cow",
+  "ox_owner_unsure",
+  "deposit_two_bundles",
+  "robbed_one_of_five",
+  "bought_one_of_five"
+ ],
+ "open_questions": [
+  {
+   "q": "Does Shmuel hold that a sure claim wins? Abaye says so, from Shmuel's ruling like Rabban Gamliel, which the Gemara explains by 'the sure one is stronger'. But of the gored cow Shmuel reports that the one who takes must bring proof, even when he is sure and the other is not. Tosafot say that Abaye reads that report another way. They also say that one could hold that he exempts. The Rashba and the Ritva keep Abaye's result with another proof, the two Mishnayot that Shmuel cannot explain by an oath. The Rashba also reads his ruling on the bride as resting on her better claim or her prior status.",
+   "refs": [
+    "Ketubot 12b:7",
+    "Ketubot 12b:8",
+    "Bava Kamma 46a:9",
+    "Bava Kamma 46a:10",
+    "Tosafot on Ketubot 12b:6:2",
+    "Tosafot on Bava Metzia 97b:6:3",
+    "Tosafot on Ketubot 12b:10:1",
+    "Rashba on Ketubot 12b:3",
+    "Ritva on Ketubot 12b:1",
+    "Ritva on Ketubot 12b:3"
+   ]
+  },
+  {
+   "q": "What makes the bride believed? The Gemara's answers for Rav Nachman are a better claim given up, or her prior status. The Meiri says that her sure claim is the root and these only support it; the Rashba says that the better claim works only because she is sure and the husband is not, and that the status supports her sure claim. When he writes 'not because of sure and unsure', he is explaining Shmuel's ruling, so that Shmuel does not contradict himself.",
+   "refs": [
+    "Ketubot 12b:10",
+    "Ketubot 12b:11",
+    "Meiri on Ketubot 12b:2",
+    "Rashba on Ketubot 12b:3",
+    "Rashba on Ketubot 12b:4"
+   ]
+  },
+  {
+   "q": "Why does the Rambam not write that one who says 'I do not know whether I borrowed' should pay to satisfy Heaven? R. Yochanan says it, and the Maggid Mishneh finds no good reason for the silence.",
+   "refs": [
+    "Mishneh Torah, Plaintiff and Defendant 1:8",
+    "Maggid Mishneh on Mishneh Torah, Plaintiff and Defendant 1:9:1",
+    "Bava Kamma 118a:10"
+   ]
+  },
+  {
+   "q": "How can the Rambam leave the young of a traded cow with a seller who is unsure when the buyer is sure, and yet divide it when both are unsure? The Maggid Mishneh reads him to mean that they divide in both. The Kesef Mishneh and the Beit Yosef find that forced and leave it as needing study.",
+   "refs": [
+    "Mishneh Torah, Sales 20:10",
+    "Mishneh Torah, Sales 20:11",
+    "Maggid Mishneh on Mishneh Torah, Sales 20:10:2",
+    "Kessef Mishneh on Mishneh Torah, Sales 20:10:1",
+    "Beit Yosef, Choshen Mishpat 223:1:1"
+   ]
+  },
+  {
+   "q": "The Rif and the Rosh say that the young stays with the first owner 'when both are sure, or sure and unsure'. Which side is the sure one? The Kesef Mishneh: the seller. The Meiri explains the view of great codifiers who rule like Sumchus in the same way: the one claimed from is sure and the claimant is not. If the claimant is the sure one, he writes, they surely divide.",
+   "refs": [
+    "Rif Bava Metzia 57b:2",
+    "Rosh on Bava Metzia 8:18:2",
+    "Kessef Mishneh on Mishneh Torah, Sales 20:10:1",
+    "Meiri on Bava Metzia 100a:3"
+   ]
+  },
+  {
+   "q": "Why does R. Akiva make a robber pay each of five men who claim from him? Two passages give two reasons. In Bava Metzia Rava says that each man is sure and the robber is not. In Bava Kamma the Gemara says that R. Akiva fines him. Tosafot give a third: he surely owes one of them. And what of a buyer in the same doubt? R. Shimon b. Elazar reports that R. Akiva lets him lay the price down and go, which fits a fine for robbery better than Rava's reason. But in the story of the pious man, R. Akiva makes a buyer pay each seller. The Rosh rules by the fine and lets the buyer go. Tosafot say that by the first Tanna the buyer pays each man in law, though he did nothing wrong.",
+   "refs": [
+    "Bava Metzia 37b:5",
+    "Bava Kamma 103b:12",
+    "Bava Kamma 103b:10",
+    "Yevamot 118b:5",
+    "Rosh on Bava Metzia 3:8:2",
+    "Tosafot on Bava Metzia 37a:14:1",
+    "Tosafot on Bava Metzia 37b:9:1"
+   ]
+  },
+  {
+   "q": "The Tur writes that one owes to satisfy Heaven only when the claimant is sure. How then does he write that one who says of himself 'I do not know whether I returned it', with no one claiming, should pay to satisfy Heaven? We found no one who asks this; the Beit Yosef and the Shach on the place do not. The two differ in what is doubted: in the first, how much he ever owed; in the second, whether he returned what he surely owed. Rashi may offer a way along that line: he calls the second case 'a partly sure claim', since the man himself knows that he once owed. The Tur's own reason in the first case is that a claimant who forgot cannot blame the other for forgetting.",
+   "refs": [
+    "Tur, Choshen Mishpat 75:25",
+    "Tur, Choshen Mishpat 75:26",
+    "Tur, Choshen Mishpat 75:10",
+    "Rashi on Bava Kamma 118a:10:1"
+   ]
+  },
+  {
+   "q": "A cow was borrowed for half the day and rented for half, and the borrower does not know in which half it died. Is that like 'I do not know whether I returned it', where all agree that he pays, or like 'I do not know whether I ever owed'? The Rashba writes the first and brings the Ramban for the second, and in the end finds the Ramban's ground the main one.",
+   "refs": [
+    "Rashba on Bava Metzia 97b:1"
+   ]
+  },
+  {
+   "q": "Should brothers know whether a man is their brother? Tosafot in Bava Kamma say that they have no way to know. The Ritva says that they should, since people know if they have a brother overseas. The Rashba on Ketubot says so too, and on Bava Kamma gives both that answer and another. Tosafot in Bava Metzia give a third: the claim is a strong one, since the claimant fears that the brothers will ask and learn that he lied. Tosafot in Bava Batra say that Abaye makes no difference between a strong sure claim and a weak one.",
+   "refs": [
+    "Tosafot on Bava Kamma 46a:10:1",
+    "Ritva on Ketubot 12b:1",
+    "Rashba on Ketubot 12b:3",
+    "Rashba on Bava Kamma 46a:5",
+    "Tosafot on Bava Metzia 97b:6:3",
+    "Tosafot on Bava Batra 135a:11:1"
+   ]
+  },
+  {
+   "q": "Does a sure claim also permit a wife to her husband? She admits that she was no longer a virgin and is sure that she was forced, and he does not know. The Rosh found it in Rabbeinu Yonah's name that she is permitted, since a sure claim wins. He doubts that Rabbeinu Yonah said it and argues against it, and then finds a way to uphold it. It is a question of what is forbidden, not of money, so it is not mapped.",
+   "refs": [
+    "Rosh on Ketubot 1:18:1"
+   ]
+  },
+  {
+   "q": "A man says: I sold a field and do not know to whom. The Rema brings a view that the first who comes and says 'I am the buyer' is believed. He gives no reason, and we have not read the Hagahot Maimoniyot that the note names, so it is not mapped.",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 222:4"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 413:1",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 618:5",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 195:4",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 281:1",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Mishneh Torah, Human Dispositions 7:4",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Mishneh Torah, Repentance 4:4",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 1:13",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 3:15",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 4:2",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 2:6",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 8:3",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Mishneh Torah, Other Sources of Defilement 20:9",
+   "reason": "Ritual law or conduct, where someone 'does not know' something. No money is claimed."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 127:1",
+   "reason": "One witness says that his friend's wine became forbidden, and the owner says that he does not know. A question of what is forbidden, not of money."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 37:17",
+   "reason": "A betrothal in doubt, or a man believed that he betrothed a girl when her father does not know. A question of who is married, not of money."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 37:18",
+   "reason": "A betrothal in doubt, or a man believed that he betrothed a girl when her father does not know. A question of who is married, not of money."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 37:21",
+   "reason": "A betrothal in doubt, or a man believed that he betrothed a girl when her father does not know. A question of who is married, not of money."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 85:9",
+   "reason": "The money a wife hid, which her husband says for certain is his. The text names no unsure side."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 13:7",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 18:1",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 18:2",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 18:3",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 8:2",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 9:2",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 2:1",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 2:3",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 8:5",
+   "reason": "Judges or witnesses who say 'I do not know'."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 334:43",
+   "reason": "When people who are usually unfit may testify to a beating or a quarrel, if the one who claims is sure. A rule of testimony and evidence."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 35:14",
+   "reason": "When people who are usually unfit may testify to a beating or a quarrel, if the one who claims is sure. A rule of testimony and evidence."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 97:1",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 54:2",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 56:1",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 66:39",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 72:29",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 75:23",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:8",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:9",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:11",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:16",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:21",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 90:5",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 91:4",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 92:7",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 92:8",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 92:10",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 93:1",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 93:3",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 93:6",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 93:9",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 93:11",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 94:2",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 94:3",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 96:1",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 107:2",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 133:5",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 150:6",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 290:3",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 290:16",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 290:19",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 301:3",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 364:7",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 11:5",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 11:6",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 11:8",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 11:15",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 11:19",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 4:8",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 4:17",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 1:7",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 9:1",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 9:2",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 9:3",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 9:4",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 9:7",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 10:1",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 10:2",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Agents and Partners 10:4",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 23:16",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 1:2",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 1:5",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 2:4",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 2:6",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 3:7",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 5:1",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 5:9",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 9:5",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Mishneh Torah, Inheritances 11:5",
+   "reason": "Which claims, sure or unsure, bring a man to an oath, and how the oath is sworn. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 72:24",
+   "reason": "The one who claims is himself unsure, so he has no sure claim to win by."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 1:7",
+   "reason": "The one who claims is himself unsure, so he has no sure claim to win by."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 59:1",
+   "reason": "The borrower is sure that he repaid a written debt, and the lender or his heir does not know. The question is whether the document still collects, and the text does not give the borrower's certainty as a reason."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 17:1",
+   "reason": "The borrower is sure that he repaid a written debt, and the lender or his heir does not know. The question is whether the document still collects, and the text does not give the borrower's certainty as a reason."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 82:2",
+   "reason": "Whether the borrower can make a lender who holds a document swear that it was not repaid: only if he is sure that he repaid. The laws of oaths in themselves are left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 129:16",
+   "reason": "A guarantor who says that perhaps the borrower paid and the note was torn up. The law is with him, and the text gives no reason."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 69:2",
+   "reason": "When a signer may say that a signature is not his. It turns on the document, not on the other side's doubt."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 74:1",
+   "reason": "Where a lender may demand payment. Lender and borrower are each sure, and the borrower swears."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 72:12",
+   "reason": "The worth of a lost pledge, where the lender or the borrower owes an oath about it. The borrower who does not know its worth is ruled like one who perhaps repaid (72:11, cited there)."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 72:16",
+   "reason": "The worth of a lost pledge, where the lender or the borrower owes an oath about it. The borrower who does not know its worth is ruled like one who perhaps repaid (72:11, cited there)."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 13:4",
+   "reason": "The worth of a lost pledge, where the lender or the borrower owes an oath about it. The borrower who does not know its worth is ruled like one who perhaps repaid (72:11, cited there)."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 75:1",
+   "reason": "The heading of the chapter, which names the topic, and the duty to spell out a claim."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 76:1",
+   "reason": "One who borrowed from two and does not know which lent more. The rule of two deposits in separate bundles, applied to a loan; that case is mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 292:14",
+   "reason": "A careless keeper, or a borrower of several cows, admits part and does not know the rest, and cannot swear. The reason is the oath, as in the mapped case of one who admits half."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 298:1",
+   "reason": "A careless keeper, or a borrower of several cows, admits part and does not know the rest, and cannot swear. The reason is the oath, as in the mapped case of one who admits half."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 345:2",
+   "reason": "A careless keeper, or a borrower of several cows, admits part and does not know the rest, and cannot swear. The reason is the oath, as in the mapped case of one who admits half."
+  },
+  {
+   "ref": "Mishneh Torah, Borrowing and Deposit 3:4",
+   "reason": "A careless keeper, or a borrower of several cows, admits part and does not know the rest, and cannot swear. The reason is the oath, as in the mapped case of one who admits half."
+  },
+  {
+   "ref": "Mishneh Torah, Borrowing and Deposit 5:6",
+   "reason": "A careless keeper, or a borrower of several cows, admits part and does not know the rest, and cannot swear. The reason is the oath, as in the mapped case of one who admits half."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 298:2",
+   "reason": "The depositor and the keeper are both unsure what was in the sack. A doubt in which neither side is sure is left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 90:10",
+   "reason": "A careless keeper, or one who destroyed or informed on another's goods, does not know what was lost. The owner swears to a likely sum and is paid. These are special oath rules for a careless keeper and for damage. The Rema's general rule, 'in any matter', is on 91:3, and is mapped."
+  },
+  {
+   "ref": "Mishneh Torah, Borrowing and Deposit 5:7",
+   "reason": "A careless keeper, or one who destroyed or informed on another's goods, does not know what was lost. The owner swears to a likely sum and is paid. These are special oath rules for a careless keeper and for damage. The Rema's general rule, 'in any matter', is on 91:3, and is mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 388:1",
+   "reason": "A careless keeper, or one who destroyed or informed on another's goods, does not know what was lost. The owner swears to a likely sum and is paid. These are special oath rules for a careless keeper and for damage. The Rema's general rule, 'in any matter', is on 91:3, and is mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 388:7",
+   "reason": "A careless keeper, or one who destroyed or informed on another's goods, does not know what was lost. The owner swears to a likely sum and is paid. These are special oath rules for a careless keeper and for damage. The Rema's general rule, 'in any matter', is on 91:3, and is mapped."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 7:18",
+   "reason": "A careless keeper, or one who destroyed or informed on another's goods, does not know what was lost. The owner swears to a likely sum and is paid. These are special oath rules for a careless keeper and for damage. The Rema's general rule, 'in any matter', is on 91:3, and is mapped."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 222:3",
+   "reason": "He denied the purchase and swore falsely, so he must pay each one for his sin. Mentioned in the case of the purchase from one of five."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 20:3",
+   "reason": "He denied the purchase and swore falsely, so he must pay each one for his sin. Mentioned in the case of the purchase from one of five."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 290:12",
+   "reason": "What the court claims for orphans. Where the heir himself is sure, it judges by his own claim."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 400:3",
+   "reason": "Two oxen chased, one large and one small, and each side is sure which did the damage. The question is what the owner's own admission is worth, like wheat and barley, which is left out."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 16:6",
+   "reason": "A shopkeeper whose ledger says that he is owed. The Rambam applies his rule for 'I do not know' (Plaintiff and Defendant 1:8), which is mapped."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 8:5",
+   "reason": "An article seen in a man's hands, which he says others sold him. It turns on the presumption that what a man holds is his."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 5:7",
+   "reason": "Producing a document that may help the other side, and one who bought from a claimant to be rid of him. Neither is a sure claim against an unsure one."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 16:4",
+   "reason": "Producing a document that may help the other side, and one who bought from a claimant to be rid of him. Neither is a sure claim against an unsure one."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 88:17",
+   "reason": "Wheat owed or barley owed, where he is sure that he owes one of them. The question is what his own admission is worth, which is left out."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 224:1",
+   "reason": "The donkey that died during a trade: a doubt in which neither side is sure, which is left out."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 20:14",
+   "reason": "The donkey that died during a trade: a doubt in which neither side is sure, which is left out."
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 4:10",
+   "reason": "'I robbed one of you', and no one claims it. Neither side is sure."
+  }
+ ]
+}

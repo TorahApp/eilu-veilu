@@ -1,0 +1,255 @@
+{
+ "case": {
+  "id": "half_dont_know",
+  "title": "Admits half, unsure of half",
+  "summary": "A man claims a hundred. The other says: fifty I owe you, and about the other fifty I do not know.",
+  "refs": [
+   "Bava Metzia 97b:7",
+   "Bava Metzia 97b:8",
+   "Bava Metzia 98a:1",
+   "Shevuot 47a:10",
+   "Shevuot 47a:11",
+   "Shevuot 47a:13",
+   "Shevuot 47b:1"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "ought",
+   "doubt": "owed",
+   "forum": "court",
+   "backing": "part_admitted"
+  },
+  "features_note": "He admits part: 'אין לך בידי אלא חמשים, והשאר איני יודע' (Bava Metzia 98a:1). He ought to know whether he owes: 'דהיה לו לידע אם חייב לו מנה אם לאו' (Tosafot on Bava Kamma 46a:10:1)."
+ },
+ "positions": [
+  {
+   "id": "p_abba_half",
+   "authority": "r_abba",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "He pays because the Torah makes him swear and he cannot, not because the other is sure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shevuot 47a:10"
+   ],
+   "quote_he": "וכל המחויב שבועה ואינו יכול לישבע – משלם",
+   "note": "He says it of one who grabbed a bar of silver before a single witness. Rava proves the rule from this case (47a:11-47b:1)."
+  },
+  {
+   "id": "p_rava_half",
+   "authority": "rava",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "He pays because the Torah makes him swear and he cannot, not because the other is sure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 98a:1",
+    "Shevuot 47a:11"
+   ],
+   "quote_he": "מתוך שאינו יכול לישבע – משלם"
+  },
+  {
+   "id": "p_nachman_half",
+   "authority": "rav_nachman",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": {
+    "when": {
+     "backing": [
+      "part_admitted"
+     ]
+    },
+    "text": "Where an oath lies between them, as in the case Rava gives."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 97b:7",
+    "Bava Metzia 97b:8"
+   ],
+   "quote_he": "כדאמר רב נחמן: כגון שיש עסק שבועה ביניהן"
+  },
+  {
+   "id": "p_rav_half",
+   "authority": "rav",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "On the oath alone he does not pay: the oath goes back to Sinai.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 47a:6",
+    "Shevuot 47a:5"
+   ],
+   "quote_he": "רבותינו שבבבל – רב ושמואל"
+  },
+  {
+   "id": "p_shmuel_half",
+   "authority": "shmuel",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "On the oath alone he does not pay: the oath goes back to Sinai.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 47a:6",
+    "Shevuot 47a:5"
+   ],
+   "quote_he": "רבותינו שבבבל – רב ושמואל",
+   "note": "Tosafot use this against Rav Nachman's answer (Ketubot 12b:10:1). By the Rashba, Shmuel would make him pay for the other reason, that the claimant is sure."
+  },
+  {
+   "id": "p_ri_half",
+   "authority": "ri",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "He pays for want of the oath, and only where he ought to have known."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Ketubot 12b:3"
+   ],
+   "quote_he": "דלא אמרינן מחויב שבועה שאינו יכול לישבע משלם אלא היכא דה\"ל למידע",
+   "note": "Tosafot say the same in the Ri's name (Bava Kamma 46a:10:1). The Ritva: some dispute it, but he is worthy to be relied on."
+  },
+  {
+   "id": "p_rashba_half",
+   "authority": "rashba",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "He pays for want of the oath, and only where he ought to have known, so that his 'I do not know' is weak."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Kamma 46a:3"
+   ],
+   "quote_he": "דריע טענתיה דנתבע דהו\"ל לדעת וכשאומר אינו יודע ריע טענתיה"
+  },
+  {
+   "id": "p_rosh_half",
+   "authority": "rosh",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "He pays because the Torah makes him swear and he cannot, not because the other is sure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 8:10:1"
+   ],
+   "quote_he": "כגון חמשין ידענא וחמשין לא ידענא דכיון שהודה במקצת נתחייב שבועה על הכפירה ואינו יכול לישבע",
+   "note": "He limits it to the oath on the claim itself, not one rolled on from another oath."
+  },
+  {
+   "id": "p_rambam_half",
+   "authority": "rambam",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "He pays because the Torah makes him swear and he cannot, not because the other is sure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Plaintiff and Defendant 4:7"
+   ],
+   "quote_he": "ואינו יכול להשבע במקצת שכפר בו שהרי אינו יודע לפיכך משלם המנה בלא שבועה"
+  },
+  {
+   "id": "p_tur_half",
+   "authority": "tur",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "He pays because the Torah makes him swear and he cannot, not because the other is sure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 75:16"
+   ],
+   "quote_he": "אין לך בידי אלא נ' והשאר איני יודע מתוך שאינו יכול לישבע משלם"
+  },
+  {
+   "id": "p_sa_half",
+   "authority": "shulchan_arukh",
+   "case": "half_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "He pays because the Torah makes him swear and he cannot, not because the other is sure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 75:13"
+   ],
+   "quote_he": "אין לך בידי אלא חמשים והשאר איני יודע מתוך שאינו יכול לישבע משלם"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_abba_half",
+   "type": "follows_from",
+   "from": "p_rava_half",
+   "to": "p_abba_half",
+   "refs": [
+    "Shevuot 47a:11"
+   ],
+   "quote_he": "אמר רבא: כוותיה דרבי אבא מסתברא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_shmuel_abba_half",
+   "type": "opposes",
+   "from": "p_shmuel_half",
+   "to": "p_abba_half",
+   "refs": [
+    "Shevuot 47a:6"
+   ],
+   "quote_he": "רבותינו שבבבל – רב ושמואל, רבותינו שבארץ ישראל – רבי אבא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rav_abba_half",
+   "type": "opposes",
+   "from": "p_rav_half",
+   "to": "p_abba_half",
+   "refs": [
+    "Shevuot 47a:6"
+   ],
+   "quote_he": "רבותינו שבבבל – רב ושמואל, רבותינו שבארץ ישראל – רבי אבא",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

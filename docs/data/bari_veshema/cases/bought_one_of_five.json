@@ -1,0 +1,229 @@
+{
+ "case": {
+  "id": "bought_one_of_five",
+  "title": "Bought from one of five",
+  "summary": "A man bought something from one of five people and does not know from which. Each says: it was mine, pay me.",
+  "refs": [
+   "Yevamot 118b:5",
+   "Yevamot 118b:6",
+   "Bava Kamma 103b:8",
+   "Mishneh Torah, Sales 20:2",
+   "Shulchan Arukh, Choshen Mishpat 222:2"
+  ],
+  "features": {
+   "sure": "claimant",
+   "doubt": "to_whom",
+   "forum": "court"
+  },
+  "features_note": "'וכל אחד מהן תובע אותו ואומר אני הוא בעל המקח. והוא אינו יודע ממי מהם לקח' (Mishneh Torah, Sales 20:2). No text we read says whether he should know, or whether anything but certainty stands behind each claim, so both are left blank."
+ },
+ "positions": [
+  {
+   "id": "p_tarfon_bought",
+   "authority": "r_tarfon",
+   "case": "bought_one_of_five",
+   "stance": "ein",
+   "conditions": "He lays the price down among them and goes.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 118b:5",
+    "Bava Kamma 103b:10"
+   ],
+   "quote_he": "לא נחלקו רבי טרפון ורבי עקיבא על שלקח מקח מחמשה בני אדם",
+   "note": "The report is R. Shimon b. Elazar's, in a baraita. The first Tanna holds that they dispute this too (118b:6)."
+  },
+  {
+   "id": "p_akiva_bought",
+   "authority": "r_akiva",
+   "case": "bought_one_of_five",
+   "stance": "ein",
+   "conditions": "He lays the price down among them and goes.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 118b:5"
+   ],
+   "quote_he": "לא נחלקו רבי טרפון ורבי עקיבא על שלקח מקח מחמשה בני אדם",
+   "note": "By R. Shimon b. Elazar. He gives no reason why a purchase differs from robbery; the Rosh says that robbery is a fine for a sin."
+  },
+  {
+   "id": "p_akiva_bought_pious",
+   "authority": "r_akiva",
+   "case": "bought_one_of_five",
+   "stance": "not_this_principle",
+   "conditions": "He pays each of them as a fine, though he did not swear falsely.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Kamma 103b:10",
+    "Bava Kamma 103b:12"
+   ],
+   "quote_he": "אין לך תקנה, עד שתשלם לכל אחד ואחד",
+   "note": "A pious man bought from one of two and asked. R. Tarfon told him to lay the price down between them. The Gemara's 'he fines even one who did not swear' answers the objection from this story; that it covers the purchase too is our reading."
+  },
+  {
+   "id": "p_akiva_bought_law",
+   "authority": "r_akiva",
+   "case": "bought_one_of_five",
+   "stance": "not_this_principle",
+   "conditions": "He pays each of them in law, though he did nothing wrong.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 37b:9:1",
+    "Bava Kamma 103b:10"
+   ],
+   "quote_he": "בלקח מחמשה בני אדם שמשלם לכל אחד ואחד ואע\"ג דלא עבד איסורא ומדינא משלם",
+   "note": "Tosafot argue that R. Akiva cannot mean Heaven only, since there even R. Tarfon agrees. Of the purchase they give no reason. \"Sure against unsure, since he should have been careful\" they say, in the same comment, only of a deposit."
+  },
+  {
+   "id": "p_rosh_bought",
+   "authority": "rosh",
+   "case": "bought_one_of_five",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 3:8:2"
+   ],
+   "quote_he": "אבל במקח מודה ר\"ע שמניח דמי מקח ביניהן ומסתלק"
+  },
+  {
+   "id": "p_rambam_bought",
+   "authority": "rambam",
+   "case": "bought_one_of_five",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "forum": [
+      "court"
+     ]
+    },
+    "text": "In court. A pious man pays each of them, to satisfy Heaven. If he denied it and swore falsely, he must pay each one (20:3)."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 20:2"
+   ],
+   "quote_he": "מניח דמי המקח ביניהם ומסתלק ויהיו הדמים מנחין עד שיודו או עד שיבוא אליהו",
+   "note": "The Maggid Mishneh reports that the Ramban and the Rashba disagree about Heaven: in a purchase he need not pay each of them even then (20:2:2)."
+  },
+  {
+   "id": "p_tur_bought",
+   "authority": "tur",
+   "case": "bought_one_of_five",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "forum": [
+      "court"
+     ]
+    },
+    "text": "In court. A pious man who comes to satisfy Heaven pays each of them."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 222:2"
+   ],
+   "quote_he": "מניח דמי מקח ביניהם ומסתלק ויהא מונח עד שיודו אחד לחבירו"
+  },
+  {
+   "id": "p_sa_bought",
+   "authority": "shulchan_arukh",
+   "case": "bought_one_of_five",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "forum": [
+      "court"
+     ]
+    },
+    "text": "In court. A pious man pays each of them, to satisfy Heaven."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 222:2"
+   ],
+   "quote_he": "מניח דמי המקח ביניהם ומסתלק ויהיו הדמים מונחים בבית דין"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_akiva_bought_alt",
+   "type": "alternative_reading",
+   "from": "p_akiva_bought_pious",
+   "to": "p_akiva_bought",
+   "refs": [
+    "Yevamot 118b:6"
+   ],
+   "quote_he": "מכלל דתנא קמא סבר פליגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_akiva_swore_defeat",
+   "type": "defeats_inference",
+   "from": "p_akiva_bought_pious",
+   "to": "p_akiva_robbed_swore",
+   "refs": [
+    "Bava Kamma 103b:10"
+   ],
+   "quote_he": "ואי סלקא דעתך דמישתבע, חסיד מי מישתבע בשיקרא",
+   "evidence": "amora_attributes",
+   "note": "Rava's objection."
+  },
+  {
+   "id": "l_akiva_bought_alt2",
+   "type": "alternative_reading",
+   "from": "p_akiva_bought_law",
+   "to": "p_akiva_bought_pious",
+   "refs": [
+    "Tosafot on Bava Metzia 37b:9:1"
+   ],
+   "quote_he": "ואע\"ג דלא עבד איסורא ומדינא משלם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_bought",
+   "type": "rules_like",
+   "from": "p_rambam_bought",
+   "to": "p_akiva_bought",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 20:2:1"
+   ],
+   "quote_he": "דלא נחלקו ר״ע ור״ט בלוקח שמניח דמי מקח ביניהם ומסתלק",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_bought",
+   "type": "rules_like",
+   "from": "p_sa_bought",
+   "to": "p_akiva_bought",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 222:2:1"
+   ],
+   "quote_he": "מדמוקי סתם מתניתין דהתם כרשב\"א משמע דהילכתא כוותיה",
+   "evidence": "commentator"
+  }
+ ]
+}

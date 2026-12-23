@@ -1,0 +1,280 @@
+{
+ "case": {
+  "id": "bride_forced",
+  "title": "I was forced after betrothal",
+  "summary": "A husband finds that his wife was not a virgin. She says: I was forced after you betrothed me, and claims the full ketuba. He does not know when it happened, and says that it may have been before.",
+  "refs": [
+   "Ketubot 12b:5",
+   "Ketubot 12b:7",
+   "Ketubot 12b:8",
+   "Ketubot 12b:9",
+   "Ketubot 12b:10",
+   "Ketubot 12b:11",
+   "Ketubot 13a:1"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "need_not",
+   "doubt": "owed",
+   "forum": "court"
+  },
+  "features_note": "She is sure and he is not: 'איהי ברי ואיהו שמא' (Ran on Ketubot 4b:6). 'שהבעל אינו יודע מתי נבעלה' (Tosafot on Ketubot 12b:6:2), so he is not expected to know. The Gemara finds both a better claim that she gave up and a prior status behind her: 'דאיכא מגו' (12b:10), and 'אוקמה אחזקה' (12b:11). A case holds one value, so what backs her is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_gamliel_bride_sure",
+   "authority": "rabban_gamliel",
+   "case": "bride_forced",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 12b:8",
+    "Ketubot 12b:5"
+   ],
+   "quote_he": "אף על גב דאיכא למימר אוקי ממונא בחזקת מריה — אמר רבן גמליאל: ברי עדיף",
+   "note": "The Gemara's explanation (מאי אף בראשונה) of Shmuel's ruling like Rabban Gamliel 'even in the first case'. We take the question and its answer as the Gemara's words, not as Rav Shmuel b. Yehuda's; Rashi does not say whose they are. Rashi reads the Mishna so at first: 'one would think, because a sure claim beats an unsure one' (12b:5:1)."
+  },
+  {
+   "id": "p_gamliel_bride_migo",
+   "authority": "rabban_gamliel",
+   "case": "bride_forced",
+   "stance": "not_this_principle",
+   "conditions": "She is believed because she gave up a better claim.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 12b:10"
+   ],
+   "quote_he": "עד כאן לא קאמר רבן גמליאל התם, אלא דאיכא מגו",
+   "note": "The Gemara says it for Rav Nachman ('he could say to you'). She could have said that a piece of wood injured her, which would not bar her from the priesthood (16a:12). See the migo map."
+  },
+  {
+   "id": "p_gamliel_bride_status",
+   "authority": "rabban_gamliel",
+   "case": "bride_forced",
+   "stance": "not_this_principle",
+   "conditions": "She is believed because of her body's prior status.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 12b:11"
+   ],
+   "quote_he": "עד כאן לא קאמר רבן גמליאל התם אלא דאמרינן אוקמה אחזקה",
+   "note": "The Gemara's second answer for Rav Nachman. See the chazaka map."
+  },
+  {
+   "id": "p_shmuel_bride",
+   "authority": "shmuel",
+   "case": "bride_forced",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 12b:8"
+   ],
+   "quote_he": "הלכה כרבן גמליאל אף בראשונה. מאי אף בראשונה? אף על גב דאיכא למימר אוקי ממונא בחזקת מריה — אמר רבן גמליאל: ברי עדיף",
+   "note": "The chain: Rav Shmuel b. Yehuda tells Rav Yehuda, 'you told us in Shmuel's name'. 'Even in the first case' is the bride's claim of her ketuba (Rashi 12b:8:1). Shmuel's own words are only the ruling. That 'the sure one is stronger' is the reason comes in the explanation that follows, which we take as the Gemara's."
+  },
+  {
+   "id": "p_shmuel_bride_rashba",
+   "authority": "shmuel",
+   "case": "bride_forced",
+   "stance": "not_this_principle",
+   "conditions": "He rules like Rabban Gamliel for the better claim, or for her prior status.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Ketubot 12b:3"
+   ],
+   "quote_he": "לאו משום דבריא ושמא הוא אלא משום מגו אי נמי משום דאיכא חזקה דגופה",
+   "note": "So the Rashba frees Shmuel of a contradiction with the gored cow. Still, he writes that this migo helps only because she is sure and he is not (12b:4)."
+  },
+  {
+   "id": "p_gamliel_bride_meiri",
+   "authority": "rabban_gamliel",
+   "case": "bride_forced",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "backing": [
+      "status"
+     ]
+    },
+    "text": "The sure claim is the root of it. Her status and the better claim only support it, but without a status a sure claim does not take money (12b:11)."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Ketubot 12b:2",
+    "Meiri on Ketubot 12b:11"
+   ],
+   "quote_he": "שעיקר הדברים מכח טענת בריא הוא שאין טענת שמא טענה אצל טענת בריא"
+  },
+  {
+   "id": "p_eliezer_bride",
+   "authority": "r_eliezer",
+   "case": "bride_forced",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ketubot 12b:5"
+   ],
+   "quote_he": "רבן גמליאל ורבי אליעזר אומרים: נאמנת",
+   "note": "The Gemara gives reasons in Rabban Gamliel's name only. Whether R. Eliezer shares them is not said."
+  },
+  {
+   "id": "p_yehoshua_bride",
+   "authority": "r_yehoshua",
+   "case": "bride_forced",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 12b:5",
+    "Ketubot 12b:9"
+   ],
+   "quote_he": "לא מפיה אנו חיין, אלא הרי זו בחזקת בעולה עד שלא תתארס",
+   "note": "The Gemara ties him to our question when it pairs Rav Nachman and R. Yochanan with him: 'דאמרי כרבי יהושע' (12b:9). The Meiri explains his words so: we leave the money with its owner (12b:2). Rava too says that he follows the money's status against the body's (75b:4)."
+  },
+  {
+   "id": "p_rosh_bride",
+   "authority": "rosh",
+   "case": "bride_forced",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Ketubot 1:18:1"
+   ],
+   "quote_he": "וכן בההיא דמשאירסתני נאנסתי אע\"ג דחזקת ממון מסייעא לרוב דרצון אפ\"ה אלים ליה ברי ומהימנא",
+   "note": "He goes in two steps. First, against a ruling written in Rabbeinu Yonah's name, he says that Rabban Gamliel's rule holds only with a better claim given up or a prior status. Then he finds a way to uphold that ruling: here her sure claim is strong enough to be believed, though the money's status and the majority stand against her."
+  },
+  {
+   "id": "p_ritva_bride",
+   "authority": "ritva",
+   "case": "bride_forced",
+   "stance": "not_this_principle",
+   "conditions": "The halacha is like Rabban Gamliel, but for her body's prior status.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Ketubot 12b:3"
+   ],
+   "quote_he": "ולאו מטעמא דשמואל אלא משום דאיכא חזקה דגופא",
+   "note": "On blemishes he writes that the body's status helps against the money's status only when the claimant is sure (Ketubot 76a:2)."
+  },
+  {
+   "id": "p_rambam_bride",
+   "authority": "rambam",
+   "case": "bride_forced",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Marriage 11:11"
+   ],
+   "quote_he": "הרי זו נאמנת וכתבתה מאתים כמו שהיתה",
+   "note": "He gives no reason for believing her. The Maggid Mishneh says only that the halacha is like Rabban Gamliel (11:11:1). The migo and chazaka maps read the same words by their own principles."
+  },
+  {
+   "id": "p_sa_bride",
+   "authority": "shulchan_arukh",
+   "case": "bride_forced",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 68:9"
+   ],
+   "quote_he": "ואם אמרה משארסתני נאנסתי הרי זו נאמנת וכתובתה ר' כמו שהיתה",
+   "note": "He gives no reason for believing her."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehoshua_gamliel",
+   "type": "opposes",
+   "from": "p_yehoshua_bride",
+   "to": "p_gamliel_bride_meiri",
+   "refs": [
+    "Ketubot 12b:5"
+   ],
+   "quote_he": "רבי יהושע אומר: לא מפיה אנו חיין",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gamliel_alt_migo",
+   "type": "alternative_reading",
+   "from": "p_gamliel_bride_migo",
+   "to": "p_gamliel_bride_sure",
+   "refs": [
+    "Ketubot 12b:10"
+   ],
+   "quote_he": "עד כאן לא קאמר רבן גמליאל התם, אלא דאיכא מגו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_gamliel_alt_status",
+   "type": "alternative_reading",
+   "from": "p_gamliel_bride_status",
+   "to": "p_gamliel_bride_migo",
+   "refs": [
+    "Ketubot 12b:11"
+   ],
+   "quote_he": "אי נמי: עד כאן לא קאמר רבן גמליאל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shmuel_bride_alt",
+   "type": "alternative_reading",
+   "from": "p_shmuel_bride_rashba",
+   "to": "p_shmuel_bride",
+   "refs": [
+    "Rashba on Ketubot 12b:3"
+   ],
+   "quote_he": "לאו משום דבריא ושמא הוא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shmuel_bride_gamliel",
+   "type": "follows_from",
+   "from": "p_shmuel_bride",
+   "to": "p_gamliel_bride_sure",
+   "refs": [
+    "Ketubot 12b:8"
+   ],
+   "quote_he": "הלכה כרבן גמליאל אף בראשונה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_gamliel_alt_meiri",
+   "type": "alternative_reading",
+   "from": "p_gamliel_bride_meiri",
+   "to": "p_gamliel_bride_migo",
+   "refs": [
+    "Meiri on Ketubot 12b:2"
+   ],
+   "quote_he": "ומכל מקום אין צורך לאלו אלא לעשותן סעד",
+   "evidence": "commentator"
+  }
+ ]
+}

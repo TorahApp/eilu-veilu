@@ -20,3 +20,4 @@ import EiluVeilu.OnesPatur
 import EiluVeilu.MitzvahBaaveirah
 import EiluVeilu.DevarimShebalev
 import EiluVeilu.AvidLoMehani
+import EiluVeilu.BariVeshema

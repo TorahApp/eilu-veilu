@@ -1,0 +1,72 @@
+{
+ "case": {
+  "id": "cow_renter_sure",
+  "title": "Cow died, renter is sure",
+  "summary": "The same cow. The one who has it says: it died as a rented one. The owner says: I do not know.",
+  "refs": [
+   "Bava Metzia 97b:2"
+  ],
+  "features": {
+   "sure": "holder",
+   "forum": "court"
+  },
+  "features_note": "'השוכר אומר: שכורה מתה ... והלה אומר: איני יודע – פטור' (Bava Metzia 97b:2). The unsure one is the owner; whether he should know is not said of this case."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_renter",
+   "authority": "mishna_bm_97b",
+   "case": "cow_renter_sure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "sure": [
+      "holder"
+     ]
+    },
+    "text": "To keep, not to take."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 97b:5:1",
+    "Bava Metzia 97b:2"
+   ],
+   "quote_he": "דאפילו ברי דשואל דלא חשיב כולי האי עדיפא משמא דמשאיל",
+   "note": "Said for Rav Huna and Rav Yehuda only. If a sure claim takes, it surely keeps, so why is this case needed? One of Tosafot's two answers: the borrower's sure claim is weaker than the owner's, and still beats the owner's 'I do not know'. Their other answer: the case is there only to match the first one."
+  },
+  {
+   "id": "p_rambam_renter",
+   "authority": "rambam",
+   "case": "cow_renter_sure",
+   "stance": "not_this_principle",
+   "conditions": "He who takes must bring proof, and the owner is the one taking.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Borrowing and Deposit 3:3"
+   ],
+   "quote_he": "והמשאיל אומר איני יודע או שאמר זה איני יודע וזה אומר איני יודע. המוציא מחברו עליו הראיה"
+  },
+  {
+   "id": "p_sa_renter",
+   "authority": "shulchan_arukh",
+   "case": "cow_renter_sure",
+   "stance": "not_this_principle",
+   "conditions": "He who takes must bring proof, and the owner is the one taking.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 344:4"
+   ],
+   "quote_he": "ובזמן שהמשאיל אומר איני יודע ישבע השומר שבועת השומרים שמתה כדרכה"
+  }
+ ],
+ "links": []
+}

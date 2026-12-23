@@ -1,0 +1,178 @@
+{
+ "case": {
+  "id": "bride_wood",
+  "title": "Injured by a stick",
+  "summary": "She says that a piece of wood took her virginity. He says: no, a man did.",
+  "refs": [
+   "Ketubot 13a:2",
+   "Ketubot 13a:3",
+   "Ketubot 13a:4",
+   "Ketubot 13a:9",
+   "Ketubot 16a:10"
+  ],
+  "features": {
+   "sure": "claimant",
+   "doubt": "owed",
+   "forum": "court"
+  },
+  "features_note": "She is sure and he is not: 'אף על פי שהוא טוען אומר שמא איש בא עליך' (Mishneh Torah, Marriage 11:10). Whether anything stands behind her is disputed (Ketubot 13a:9, 16a:10), and no text we read says whether he should know, so both are left blank."
+ },
+ "positions": [
+  {
+   "id": "p_gamliel_wood_yochanan",
+   "authority": "rabban_gamliel",
+   "case": "bride_wood",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ketubot 13a:9"
+   ],
+   "quote_he": "להודיעך כחו דרבן גמליאל, דאף על גב דליכא למימר מיגו, מהימנא",
+   "note": "Said for R. Yochanan: she claims two hundred against his hundred, and has no better claim. The text does not say what then makes her believed. The Rashba: her prior status, which helps her sure claim. The Meiri: her certainty."
+  },
+  {
+   "id": "p_gamliel_wood_rashba",
+   "authority": "rabban_gamliel",
+   "case": "bride_wood",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "backing": [
+      "status"
+     ]
+    },
+    "text": "By R. Yochanan: where her body's prior status stands behind her sure claim."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Ketubot 12b:4"
+   ],
+   "quote_he": "טעמיה דרבן גמליאל משום חזקה דגופה דמסייעא לבריא דידה",
+   "note": "Of the better claim too, by R. Elazar, he writes that it helps only 'because of sure and unsure, but where both are sure, no' ('מהימן משום בריא ושמא, אבל במקום בריא ובריא לא')."
+  },
+  {
+   "id": "p_gamliel_wood_elazar",
+   "authority": "rabban_gamliel",
+   "case": "bride_wood",
+   "stance": "not_this_principle",
+   "conditions": "By R. Elazar: she claims a hundred against nothing, and is believed for a better claim that she gave up.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 16a:10"
+   ],
+   "quote_he": "בשלמא לרבי אלעזר, דאמר: במנה ולא כלום — מגו דאי בעיא אמרה"
+  },
+  {
+   "id": "p_gamliel_wood_meiri",
+   "authority": "rabban_gamliel",
+   "case": "bride_wood",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "backing": [
+      "status"
+     ]
+    },
+    "text": "The sure claim is the root of it, but without a status a sure claim does not take money (12b:11)."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Ketubot 12b:3",
+    "Meiri on Ketubot 12b:11"
+   ],
+   "quote_he": "נאמנת מכח בריא ושמא",
+   "note": "'An unsure claim is no claim beside a sure one.' He says that there is a better claim here too, but it is not needed."
+  },
+  {
+   "id": "p_yehoshua_wood",
+   "authority": "r_yehoshua",
+   "case": "bride_wood",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 13a:2",
+    "Ketubot 12b:9"
+   ],
+   "quote_he": "ורבי יהושע אומר: לא מפיה אנו חיין, אלא הרי זו בחזקת דרוסת איש",
+   "note": "The Gemara ties him to our question when it pairs Rav Nachman and R. Yochanan with him: 'דאמרי כרבי יהושע' (12b:9). It says so of the bride who was forced; his words here are the same."
+  },
+  {
+   "id": "p_rambam_wood",
+   "authority": "rambam",
+   "case": "bride_wood",
+   "stance": "not_this_principle",
+   "conditions": "No heed is paid to the husband, though he claims: perhaps a man came to you, and you have nothing.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Marriage 11:10"
+   ],
+   "quote_he": "אף על פי שהוא טוען אומר שמא איש בא עליך ואין לך כלום אין משגיחין בטענתו",
+   "note": "She gets a hundred. He gives no reason: he does not say that the husband is unheeded because he is unsure. The Maggid Mishneh says only that the halacha is like Rabban Gamliel (11:10:1). In the Gemara, one who sets a hundred against nothing gives her a better claim too (16a:10)."
+  },
+  {
+   "id": "p_sa_wood",
+   "authority": "shulchan_arukh",
+   "case": "bride_wood",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 68:9"
+   ],
+   "quote_he": "אם אמרה מוכת עץ אני נאמנת ותחזור כתובתה למנה",
+   "note": "He gives no reason. The Beit Yosef says only that the halacha is like Rabban Gamliel (68:17:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wood_dispute",
+   "type": "opposes",
+   "from": "p_yehoshua_wood",
+   "to": "p_gamliel_wood_meiri",
+   "refs": [
+    "Ketubot 13a:2"
+   ],
+   "quote_he": "רבן גמליאל ורבי אליעזר אומרים: נאמנת. ורבי יהושע אומר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_wood_alt",
+   "type": "alternative_reading",
+   "from": "p_gamliel_wood_rashba",
+   "to": "p_gamliel_wood_yochanan",
+   "refs": [
+    "Rashba on Ketubot 12b:4"
+   ],
+   "quote_he": "דליכא מגו במציעותא, טעמיה דרבן גמליאל משום חזקה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_wood_alt2",
+   "type": "alternative_reading",
+   "from": "p_gamliel_wood_elazar",
+   "to": "p_gamliel_wood_yochanan",
+   "refs": [
+    "Ketubot 16a:10"
+   ],
+   "quote_he": "אלא לרבי יוחנן דאמר: במאתים ומנה. מאי מגו איכא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

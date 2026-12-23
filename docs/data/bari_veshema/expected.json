@@ -1,0 +1,371 @@
+{
+ "candidates": {
+  "answered": [],
+  "explained": [
+   "p_akiva_bought vs p_akiva_deposit (same_authority)",
+   "p_akiva_deposit vs p_akiva_maneh (same_authority)",
+   "p_gamliel_bride_meiri vs p_gamliel_widow (same_authority)",
+   "p_gamliel_widow vs p_gamliel_wood_meiri (same_authority)",
+   "p_gamliel_widow vs p_gamliel_wood_rashba (same_authority)",
+   "p_huna_maneh vs p_huna_robbed (same_authority)",
+   "p_nachman_heaven vs p_nachman_maneh (same_authority)",
+   "p_nachman_heaven vs p_nachman_maneh_limit (same_authority)",
+   "p_nachman_heaven<=p_yochanan_heaven vs p_nachman_maneh (inherited)",
+   "p_nachman_heaven<=p_yochanan_heaven vs p_nachman_maneh_limit (inherited)",
+   "p_rambam_bought vs p_rambam_repaid (same_authority)",
+   "p_rambam_brother vs p_rambam_repaid (same_authority)",
+   "p_rambam_maneh vs p_rambam_repaid (same_authority)",
+   "p_rambam_ox vs p_rambam_repaid (same_authority)",
+   "p_rambam_repaid vs p_rambam_swap_sure (same_authority)",
+   "p_rashba_gored_yehuda vs p_yehuda_maneh (same_authority)",
+   "p_ritva_father vs p_ritva_maneh (same_authority)",
+   "p_rosh_bought vs p_rosh_heaven (same_authority)",
+   "p_rosh_heaven vs p_rosh_maneh (same_authority)",
+   "p_sa_bought vs p_sa_heaven (same_authority)",
+   "p_sa_brother vs p_sa_heaven (same_authority)",
+   "p_sa_cow vs p_sa_deposit (same_authority)",
+   "p_sa_cow vs p_sa_heaven (same_authority)",
+   "p_sa_deposit vs p_sa_gored (same_authority)",
+   "p_sa_deposit vs p_sa_maneh (same_authority)",
+   "p_sa_deposit vs p_sa_ox (same_authority)",
+   "p_sa_deposit vs p_sa_slave (same_authority)",
+   "p_sa_deposit vs p_sa_swap_sure (same_authority)",
+   "p_sa_gored vs p_sa_heaven (same_authority)",
+   "p_sa_heaven vs p_sa_maneh (same_authority)",
+   "p_sa_heaven vs p_sa_ox (same_authority)",
+   "p_sa_heaven vs p_sa_slave (same_authority)",
+   "p_sa_heaven vs p_sa_swap_sure (same_authority)",
+   "p_tarfon_maneh vs p_tarfon_robbed (same_authority)",
+   "p_tarfon_maneh vs p_tarfon_robbed_tosafot (same_authority)",
+   "p_tur_bought vs p_tur_heaven (same_authority)",
+   "p_tur_cow vs p_tur_deposit (same_authority)",
+   "p_tur_cow vs p_tur_heaven (same_authority)",
+   "p_tur_cow vs p_tur_witness (same_authority)",
+   "p_tur_deposit vs p_tur_gored (same_authority)",
+   "p_tur_deposit vs p_tur_ox (same_authority)",
+   "p_tur_deposit vs p_tur_swap_sure (same_authority)",
+   "p_tur_gored vs p_tur_heaven (same_authority)",
+   "p_tur_gored vs p_tur_witness (same_authority)",
+   "p_tur_heaven vs p_tur_maneh (same_authority)",
+   "p_tur_heaven vs p_tur_ox (same_authority)",
+   "p_tur_heaven vs p_tur_slave (same_authority)",
+   "p_tur_heaven vs p_tur_swap_sure (same_authority)",
+   "p_tur_maneh vs p_tur_witness (same_authority)",
+   "p_tur_slave vs p_tur_witness (same_authority)",
+   "p_tur_swap_sure vs p_tur_witness (same_authority)",
+   "p_yehuda_gored vs p_yehuda_maneh_tosafot (same_authority)",
+   "p_yehuda_gored vs p_yehuda_stones (same_authority)",
+   "p_yehuda_maneh vs p_yehuda_robbed (same_authority)",
+   "p_yehuda_maneh_tosafot vs p_yehuda_robbed (same_authority)",
+   "p_yochanan_heaven vs p_yochanan_maneh (same_authority)"
+  ],
+  "false_positive": [],
+  "unanswered": [
+   "p_akiva_bought vs p_akiva_robbed (same_authority)",
+   "p_rosh_bought vs p_rosh_bride (same_authority)",
+   "p_shmuel_bride vs p_shmuel_maneh_tosafot (same_authority)",
+   "p_shmuel_bride<=p_gamliel_bride_sure vs p_shmuel_maneh_tosafot (inherited)",
+   "p_tarfon_bought vs p_tarfon_maneh (same_authority)"
+  ],
+  "unchecked": [
+   "p_rambam_cow vs p_rambam_repaid (same_authority)",
+   "p_rambam_repaid vs p_rambam_slave (same_authority)",
+   "p_rosh_bride vs p_rosh_maneh (same_authority)",
+   "p_sa_bought vs p_sa_deposit (same_authority)",
+   "p_sa_brother vs p_sa_deposit (same_authority)",
+   "p_tur_bought vs p_tur_deposit (same_authority)",
+   "p_tur_bought vs p_tur_witness (same_authority)",
+   "p_tur_deposit vs p_tur_maneh (same_authority)",
+   "p_tur_deposit vs p_tur_slave (same_authority)",
+   "p_tur_ox vs p_tur_witness (same_authority)",
+   "p_yehuda_robbed vs p_yehuda_stones (same_authority)"
+  ]
+ },
+ "contradicts": {
+  "l_gamliel_widow_bride": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_shmuel_gored_bride": {
+   "cited": false,
+   "found": true,
+   "kind": "unanswered",
+   "raised_by": "tosafot",
+   "rule": "same_authority"
+  },
+  "l_shmuel_gored_maneh": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "tosafot",
+   "rule": null
+  },
+  "l_yehuda_gored_maneh": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "tosafot",
+   "rule": "same_authority"
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "abaye",
+   "chachamim_bk_46b",
+   "maggid_mishneh",
+   "meiri",
+   "r_abba",
+   "r_akiva",
+   "r_eliezer",
+   "r_meir",
+   "r_tarfon",
+   "r_yehoshua",
+   "r_yochanan",
+   "rabban_gamliel",
+   "rambam",
+   "ran",
+   "rashba",
+   "rashbam",
+   "rav",
+   "rav_huna",
+   "rav_nachman",
+   "rav_yehuda",
+   "rava",
+   "rema",
+   "ri",
+   "rif",
+   "ritva",
+   "rosh",
+   "shmuel",
+   "shulchan_arukh",
+   "siftei_kohen",
+   "tosafot",
+   "tur"
+  ]
+ },
+ "logic": {
+  "beyond_schema": [],
+  "contradicts": {
+   "l_gamliel_widow_bride": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "sure"
+    ],
+    "by": "values",
+    "frames": {
+     "p_gamliel_widow": "fits",
+     "p_gamliel_bride_sure": "fits"
+    }
+   },
+   "l_shmuel_gored_bride": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "bride_forced.backing"
+    ]
+   },
+   "l_shmuel_gored_maneh": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "known"
+    ],
+    "by": "values",
+    "frames": {
+     "p_shmuel_gored": "no_fit",
+     "p_shmuel_maneh_abaye": "fits"
+    }
+   },
+   "l_yehuda_gored_maneh": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "known"
+    ],
+    "by": "values",
+    "frames": {
+     "p_yehuda_gored": "fits_if_filled",
+     "p_yehuda_maneh": "fits"
+    }
+   }
+  },
+  "drops": {},
+  "fill_queue_top": [
+   "cow_lender_sure.doubt",
+   "bought_one_of_five.known",
+   "bought_one_of_five.backing",
+   "bride_forced.backing",
+   "robbed_one_of_five.known",
+   "slave_seller_unsure.doubt",
+   "slave_seller_unsure.known",
+   "swapped_cow_buyer_sure.doubt",
+   "swapped_cow_buyer_sure.known",
+   "cow_lender_sure.backing"
+  ],
+  "frames": {
+   "r_akiva/rava #p_akiva_bought": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{known}: 2 fills",
+     "{backing}: 2 fills"
+    ]
+   },
+   "r_akiva/tosafot #p_akiva_bought": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{known, doubt}: 1 fills (degenerate)",
+     "{backing}: 2 fills"
+    ]
+   },
+   "r_akiva/tosafot #p_akiva_bought_pious": {
+    "verdict": "fits",
+    "sets": [
+     "{doubt}: 0 fills",
+     "{backing}: 1 fills"
+    ]
+   },
+   "r_tarfon/tosafot": {
+    "verdict": "fits",
+    "sets": [
+     "{doubt}: 0 fills",
+     "{known}: 2 fills",
+     "{backing}: 2 fills"
+    ]
+   },
+   "r_yochanan/rashi": {
+    "verdict": "fits",
+    "sets": [
+     "{forum}: 0 fills"
+    ]
+   },
+   "rabban_gamliel/plain #p_gamliel_bride_sure": {
+    "verdict": "fits",
+    "sets": [
+     "{sure}: 0 fills",
+     "{known}: 1 fills",
+     "{backing}: 1 fills"
+    ]
+   },
+   "rabban_gamliel/meiri #p_gamliel_bride_meiri": {
+    "verdict": "fits",
+    "sets": [
+     "{sure}: 0 fills",
+     "{backing}: 0 fills",
+     "{known}: 2 fills"
+    ]
+   },
+   "rabban_gamliel/meiri #p_gamliel_bride_migo": {
+    "verdict": "fits",
+    "sets": [
+     "{sure}: 0 fills",
+     "{backing}: 0 fills",
+     "{known}: 2 fills"
+    ]
+   },
+   "rabban_gamliel/rashba #p_gamliel_bride_migo": {
+    "verdict": "fits",
+    "sets": [
+     "{sure}: 0 fills",
+     "{backing}: 0 fills",
+     "{known}: 2 fills"
+    ]
+   },
+   "rabban_gamliel/rashba #p_gamliel_bride_sure": {
+    "verdict": "fits",
+    "sets": [
+     "{sure}: 0 fills",
+     "{backing}: 1 fills (degenerate)",
+     "{known}: 2 fills"
+    ]
+   },
+   "rambam/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{doubt}: 3 fills",
+     "{backing}: 3 fills"
+    ]
+   },
+   "rambam/maggid_mishneh": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{doubt}: 3 fills",
+     "{backing}: 3 fills"
+    ]
+   },
+   "rav_huna/tosafot": {
+    "verdict": "fits",
+    "sets": [
+     "{doubt}: 0 fills",
+     "{known}: 1 fills",
+     "{backing}: 1 fills"
+    ]
+   },
+   "rav_nachman/rashi": {
+    "verdict": "fits",
+    "sets": [
+     "{forum}: 0 fills"
+    ]
+   },
+   "rav_yehuda/rashba": {
+    "verdict": "fits",
+    "sets": [
+     "{known}: 0 fills",
+     "{backing}: 0 fills"
+    ]
+   },
+   "rav_yehuda/tosafot": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{known}: 1 fills",
+     "{backing}: 2 fills"
+    ]
+   },
+   "ritva/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{backing}: 0 fills",
+     "{known}: 1 fills"
+    ]
+   },
+   "rosh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{forum, backing}: 2 fills",
+     "{known, forum}: 1 fills"
+    ]
+   },
+   "shmuel/tosafot": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{backing}: 1 fills"
+    ]
+   },
+   "shulchan_arukh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{known, doubt}: 4 fills",
+     "{backing}: 5 fills"
+    ]
+   },
+   "shulchan_arukh/sma": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{known, doubt, forum}: 4 fills",
+     "{forum, backing}: 5 fills"
+    ]
+   },
+   "tur/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{forum, backing}: 4 fills"
+    ]
+   }
+  }
+ }
+}

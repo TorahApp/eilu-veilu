@@ -1,0 +1,111 @@
+{
+ "case": {
+  "id": "blemishes_daughter_sure",
+  "title": "Blemishes: the father's money",
+  "summary": "Blemishes are found in a betrothed girl who is still in her father's house. Her ketuba would go to her father. She is sure that they came after the betrothal; her father is not.",
+  "refs": [
+   "Ketubot 75a:15",
+   "Ketubot 75b:2",
+   "Ketubot 75b:3",
+   "Ketubot 76a:2",
+   "Ketubot 76a:3",
+   "Ketubot 76a:4"
+  ],
+  "features": {
+   "doubt": "owed",
+   "forum": "court"
+  },
+  "features_note": "As the Rashba and the Ritva read Rav Ashi: 'אף על גב דהיא טוענת בריא כיון דכתובתה דאביה' (Rashba on Ketubot 76a:2). The sure one is not the claimant, so 'who is sure' is left blank. The blemishes are hidden ones, of which 'the father does not know when they came' (there)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_blemish_ashi",
+   "authority": "r_meir",
+   "case": "blemishes_daughter_sure",
+   "stance": "not_this_principle",
+   "conditions": "Because the claim is not hers: the money is her father's, and he is not sure.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Ketubot 76a:2",
+    "Ketubot 76a:2"
+   ],
+   "quote_he": "ובריא דידה לא מהני לאב",
+   "note": "The Mishna: 'the father must bring proof', in R. Meir's name (75a:15). Rav Ashi: 'the first case is \"you owe my father\"' (76a:2). In her husband's house the ketuba is hers, and the husband must bring proof."
+  },
+  {
+   "id": "p_meir_blemish_rashi",
+   "authority": "r_meir",
+   "case": "blemishes_daughter_sure",
+   "stance": "not_this_principle",
+   "conditions": "Rav Ashi, by Rashi: it is her body's prior status that does not serve another person.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Ketubot 76a:2:1"
+   ],
+   "quote_he": "לא מהניא חזקה דגופא לפי שאין הטענה שלה אלא של אביה"
+  },
+  {
+   "id": "p_ri_blemish",
+   "authority": "ri",
+   "case": "blemishes_daughter_sure",
+   "stance": "not_this_principle",
+   "conditions": "Because the claim is her father's.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 76a:2:1"
+   ],
+   "quote_he": "דטעמא משום דברי שלה לא מהני לאב דהוי כמנה לאחר בידך",
+   "note": "His first reading of Rav Ashi, which he withdrew for Rashi's. He compared it to 'this is my brother' (Bava Batra 135b). For what he then held of a father who is sure, see that case."
+  },
+  {
+   "id": "p_ritva_blemish",
+   "authority": "ritva",
+   "case": "blemishes_daughter_sure",
+   "stance": "not_this_principle",
+   "conditions": "Because the claim is her father's, and he is unsure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Ketubot 76a:2"
+   ],
+   "quote_he": "ואע\"פ שהיא טוענת ברי אין התביעה שלה ואין טענת ברי שלה מועיל לגבי האב"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_blemish_rashi_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_blemish_rashi",
+   "to": "p_meir_blemish_ashi",
+   "refs": [
+    "Rashba on Ketubot 76a:2"
+   ],
+   "quote_he": "ואינו מחוור, דחזקת הגוף לכולי עלמא מהניא",
+   "evidence": "commentator",
+   "note": "The Rashba quotes Rashi and disagrees."
+  },
+  {
+   "id": "l_blemish_alt",
+   "type": "follows_from",
+   "from": "p_ritva_blemish",
+   "to": "p_meir_blemish_ashi",
+   "basis": "agreement",
+   "refs": [
+    "Ritva on Ketubot 76a:2"
+   ],
+   "quote_he": "רב אשי אמר רישא מנה לאבא בידך וסיפא מנה לי בידך",
+   "evidence": "commentator"
+  }
+ ]
+}

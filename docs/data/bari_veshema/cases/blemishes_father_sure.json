@@ -1,0 +1,179 @@
+{
+ "case": {
+  "id": "blemishes_father_sure",
+  "title": "The father is sure",
+  "summary": "The same girl, still in her father's house, and the father says: I am sure that the blemishes came after the betrothal.",
+  "refs": [
+   "Ketubot 75a:15",
+   "Ketubot 76a:2",
+   "Shulchan Arukh, Even HaEzer 117:8"
+  ],
+  "features": {
+   "sure": "claimant",
+   "doubt": "owed",
+   "forum": "court",
+   "backing": "status"
+  },
+  "features_note": "'שהיה האב טוען ברי שמשנתארסה נולדו' (Maggid Mishneh on Marriage 25:4:2). Her body's prior status stands behind the claim: 'על הבעל להביא ראיה משום חזקה דגופא' (Ritva on Ketubot 76a:2)."
+ },
+ "positions": [
+  {
+   "id": "p_rashba_father",
+   "authority": "rashba",
+   "case": "blemishes_father_sure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "sure": [
+      "claimant"
+     ]
+    },
+    "text": "When the claimant himself is sure, even though the blemishes were found in the father's house."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Ketubot 76a:2"
+   ],
+   "quote_he": "אפילו הכי בריא עדיף לרב אשי, וזה עיקר"
+  },
+  {
+   "id": "p_ritva_father",
+   "authority": "ritva",
+   "case": "blemishes_father_sure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "backing": [
+      "status"
+     ]
+    },
+    "text": "With her body's prior status, which stands against the money's only when the claimant is sure."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Ketubot 76a:2"
+   ],
+   "quote_he": "ולא יועיל חזקת הגוף במקום חזקת ממון אלא כשהתובע טוען ברי",
+   "note": "'If the father were sure, the husband would have to bring proof.'"
+  },
+  {
+   "id": "p_ri_father_first",
+   "authority": "ri",
+   "case": "blemishes_father_sure",
+   "stance": "yesh",
+   "conditions": "If the father were sure, he would not have to bring proof.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 76a:2:1"
+   ],
+   "quote_he": "דאי טוען ברי לא הוה צריך להביא ראיה",
+   "note": "His first view, which he withdrew. Of the daughter's own claim he explains: though a sure claim does not win, here there is a sure claim and a prior status. He does not repeat that ground for the father."
+  },
+  {
+   "id": "p_ri_father",
+   "authority": "ri",
+   "case": "blemishes_father_sure",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 76a:2:1"
+   ],
+   "quote_he": "דהא משמע מדקאמר על האב להביא ראיה שאינו נוטל בלא ראיה אפילו טוען ברי",
+   "note": "The view he came to. His first proof: the Mishna says 'the father must bring proof', and not 'or let him say: I am sure'. His second: by Shmuel, once she is in her husband's house he must bring proof even if father and daughter are unsure, so the ground there is not certainty but where the doubt arose."
+  },
+  {
+   "id": "p_rambam_father",
+   "authority": "rambam",
+   "case": "blemishes_father_sure",
+   "stance": "not_this_principle",
+   "conditions": "Because where a flaw is found, there it is presumed to have been (כאן נמצאו).",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Marriage 25:4",
+    "Maggid Mishneh on Mishneh Torah, Marriage 25:4:2"
+   ],
+   "quote_he": "ואם נמצאו בה והיא בבית אביה על האב להביא ראיה",
+   "note": "He does not speak of a father who is sure. The Maggid Mishneh says that he rules by Rava's reading, and sets against it the Rashba, who follows Rav Ashi."
+  },
+  {
+   "id": "p_sa_father",
+   "authority": "shulchan_arukh",
+   "case": "blemishes_father_sure",
+   "stance": "not_this_principle",
+   "conditions": "The father must bring proof. He does not say whether it matters that he is sure; that he follows the place where the flaw was found is our reading, from his likeness to the Rambam.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 117:8"
+   ],
+   "quote_he": "ואם נמצאו בה והיא בבית אביה על האב להביא ראיה שאחר האירוסין נולדו"
+  },
+  {
+   "id": "p_rema_father",
+   "authority": "rema",
+   "case": "blemishes_father_sure",
+   "stance": "yesh",
+   "conditions": "The view of some, which he brings in the Rashba's name.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 117:8"
+   ],
+   "quote_he": "וי\"א דאם האב טוען ודאי על הבעל להביא ראיה",
+   "note": "The note in our text names the Maggid Mishneh, chapter 25, quoting the Rashba."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_father_dispute",
+   "type": "opposes",
+   "from": "p_ri_father",
+   "to": "p_rashba_father",
+   "refs": [
+    "Tosafot on Ketubot 76a:2:1"
+   ],
+   "quote_he": "שאינו נוטל בלא ראיה אפילו טוען ברי",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_ri_father_alt",
+   "type": "alternative_reading",
+   "from": "p_ri_father",
+   "to": "p_ri_father_first",
+   "refs": [
+    "Tosafot on Ketubot 76a:2:1"
+   ],
+   "quote_he": "וחזר בו רבינו יצחק",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rema_father",
+   "type": "follows_from",
+   "from": "p_rema_father",
+   "to": "p_rashba_father",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 117:8"
+   ],
+   "quote_he": "המ\"מ פכ\"ה בשם הרשב\"א",
+   "evidence": "explicit"
+  }
+ ]
+}

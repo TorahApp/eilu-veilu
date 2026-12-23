@@ -1,0 +1,599 @@
+{
+ "case": {
+  "id": "maneh_dont_know",
+  "title": "You owe me a maneh",
+  "summary": "One man says to another: you owe me a maneh. The other answers: I do not know whether you ever lent it to me. Must he pay?",
+  "refs": [
+   "Ketubot 12b:6",
+   "Bava Kamma 118a:6",
+   "Bava Kamma 118a:7",
+   "Bava Kamma 118a:8",
+   "Bava Kamma 118a:9",
+   "Bava Metzia 97b:5",
+   "Bava Metzia 97b:6"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "ought",
+   "doubt": "owed",
+   "forum": "court",
+   "backing": "alone"
+  },
+  "features_note": "'I do not know' means whether he ever lent it (Tosafot on Ketubot 12b:6:1). He ought to know whether he owes: 'דהוה ליה לידע אם חייב אם לאו' (Tosafot on Ketubot 12b:6:2). Nothing else supports the claim: 'אבל הכא, מאי מגו איכא' and 'מאי חזקה אית ליה להאי' (Ketubot 12b:10-11)."
+ },
+ "positions": [
+  {
+   "id": "p_huna_maneh",
+   "authority": "rav_huna",
+   "case": "maneh_dont_know",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 12b:6"
+   ],
+   "quote_he": "רב הונא ורב יהודה אמרי חייב — ברי ושמא ברי עדיף",
+   "note": "Also Bava Kamma 118a:7."
+  },
+  {
+   "id": "p_yehuda_maneh",
+   "authority": "rav_yehuda",
+   "case": "maneh_dont_know",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 12b:6"
+   ],
+   "quote_he": "רב הונא ורב יהודה אמרי חייב — ברי ושמא ברי עדיף"
+  },
+  {
+   "id": "p_yehuda_maneh_tosafot",
+   "authority": "rav_yehuda",
+   "case": "maneh_dont_know",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "Where the unsure one ought to know, and the sure one would not dare to claim falsely before a man who knows."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 12b:6:2"
+   ],
+   "quote_he": "אבל מנה לי בידך הברי טוב והשמא גרוע דהוה ליה לידע אם חייב אם לאו",
+   "note": "Tosafot say this in answer to a contradiction in Rav Yehuda himself. The same answer is in Tosafot on Bava Metzia 97b:6:3, Bava Kamma 46a:10:1 and Bava Batra 135a:11:1."
+  },
+  {
+   "id": "p_shmuel_maneh_abaye",
+   "authority": "shmuel",
+   "case": "maneh_dont_know",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 12b:7"
+   ],
+   "quote_he": "הא דרב הונא ורב יהודה — דשמואל היא",
+   "note": "Abaye learns it from Shmuel's ruling like Rabban Gamliel."
+  },
+  {
+   "id": "p_shmuel_maneh_rashba",
+   "authority": "shmuel",
+   "case": "maneh_dont_know",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "Where the other's 'I do not know' is weak, since he should have known."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Ketubot 12b:3"
+   ],
+   "quote_he": "דשמואל ודאי אית ליה בריא ושמא בריא עדיף בכל כי הא דשמא דידיה ריע",
+   "note": "His proof is not Rabban Gamliel's bride but the Mishnayot on the cow and the stones. Shmuel cannot explain them by 'he cannot swear, so he pays', since he rejects that rule."
+  },
+  {
+   "id": "p_shmuel_maneh_tosafot",
+   "authority": "shmuel",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 12b:10:1",
+    "Tosafot on Bava Metzia 97b:6:3"
+   ],
+   "quote_he": "דלעולם מנה לי בידך והלה אומר איני יודע לשמואל פטור",
+   "note": "Tosafot answer R. Yaakov of Corbeil: one may say that Shmuel exempts, and reads the Mishna on the cow as another Tanna's. In Bava Metzia they end the same way of Rav and Shmuel together: they can well hold that he is exempt, and explain the Mishna by the oath."
+  },
+  {
+   "id": "p_rav_maneh_tosafot",
+   "authority": "rav",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 97b:6:3"
+   ],
+   "quote_he": "וי\"ל דסברי שפיר פטור ומתני' דאוקמא בשיש עסק שבועה ביניהם",
+   "note": "Said of Rav and Shmuel together. Tosafot answer one who would prove from their view of the oath that they make him pay."
+  },
+  {
+   "id": "p_abaye_maneh",
+   "authority": "abaye",
+   "case": "maneh_dont_know",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 12b:6:2"
+   ],
+   "quote_he": "משמע דאביי אית ליה מנה לי בידך והלה אומר איני יודע חייב",
+   "note": "Learned from Abaye's words on 'this is my brother' (Bava Batra 135b:1)."
+  },
+  {
+   "id": "p_akiva_maneh",
+   "authority": "r_akiva",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 37a:14:1"
+   ],
+   "quote_he": "אבל גבי ברי ושמא יודה דפטור שאינו יודע שהוא חייב כלל",
+   "note": "Tosafot say what he would hold here: he makes a robber pay each of five men only because the robber surely owes one of them."
+  },
+  {
+   "id": "p_tarfon_maneh",
+   "authority": "r_tarfon",
+   "case": "maneh_dont_know",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 37a:14:1"
+   ],
+   "quote_he": "אבל ברי ושמא יודה דברי עדיף",
+   "note": "Tosafot say what he would hold here: he lets the robber of one of five lay the money down only because the robber surely did not rob them all."
+  },
+  {
+   "id": "p_nachman_maneh",
+   "authority": "rav_nachman",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 12b:6"
+   ],
+   "quote_he": "רב נחמן ורבי יוחנן אמרי פטור — אוקי ממונא בחזקת מריה"
+  },
+  {
+   "id": "p_nachman_maneh_limit",
+   "authority": "rav_nachman",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "backing": [
+      "alone"
+     ]
+    },
+    "text": "Where nothing but his certainty stands behind the claim: no better claim that he gave up, and no prior status."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 12b:10",
+    "Ketubot 12b:11"
+   ],
+   "quote_he": "עד כאן לא קאמר רבן גמליאל התם, אלא דאיכא מגו. אבל הכא, מאי מגו איכא",
+   "note": "'Rav Nachman could say to you' (אמר לך רב נחמן): the Gemara speaks for him, so the row is by the Gemara. His view then fits even Rabban Gamliel's."
+  },
+  {
+   "id": "p_yochanan_maneh",
+   "authority": "r_yochanan",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 12b:6"
+   ],
+   "quote_he": "רב נחמן ורבי יוחנן אמרי פטור — אוקי ממונא בחזקת מריה"
+  },
+  {
+   "id": "p_mishna_maneh_inferred",
+   "authority": "mishna_bk_118a",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 118a:8"
+   ],
+   "quote_he": "אלא דקתבע ליה, וקתני סיפא: פטור מלשלם",
+   "note": "The Gemara's proof against Rav Huna and Rav Yehuda: if the Mishna's man was claimed from, it exempts one who does not know whether he borrowed."
+  },
+  {
+   "id": "p_mishna_maneh_rif",
+   "authority": "mishna_bk_118a",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "rif",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rif Bava Kamma 44b:6"
+   ],
+   "quote_he": "אלא אע\"ג דקא תבע ליה פטור דקי\"ל כרב נחמן ורבי יוחנן",
+   "note": "The Rif keeps the plain reading, since the halacha is not like Rav Huna and Rav Yehuda, who read the Mishna of a man from whom no one claimed."
+  },
+  {
+   "id": "p_rif_maneh",
+   "authority": "rif",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "forum": [
+      "court"
+     ]
+    },
+    "text": "In court. He owes nothing in court. He swears that he does not know (heset). To satisfy Heaven he owes it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Bava Kamma 44b:6"
+   ],
+   "quote_he": "דאמרי מנה לי בידך והלה אומר איני יודע פטור מלשלם אבל משתבע דלא ידע"
+  },
+  {
+   "id": "p_rosh_maneh",
+   "authority": "rosh",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "backing": [
+      "alone"
+     ],
+     "forum": [
+      "court"
+     ]
+    },
+    "text": "Even where the sure claim is strong and the unsure one weak, unless a better claim given up or a prior status stands behind it. In court only; to satisfy Heaven he owes it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Ketubot 1:18:1",
+    "Rosh on Bava Kamma 10:31:2"
+   ],
+   "quote_he": "דקי\"ל כר\"נ דלא אמרינן ברי ושמא ברי עדיף אפי' היכא דהברי הוא טוב והשמא הוא גרוע",
+   "note": "On Bava Kamma he rules the case itself: exempt, he swears that he does not know, and to satisfy Heaven he pays."
+  },
+  {
+   "id": "p_tosafot_maneh",
+   "authority": "tosafot",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Kamma 118a:6:2"
+   ],
+   "quote_he": "וקי\"ל כרב נחמן בדיני",
+   "note": "On 'Rav Nachman and R. Yochanan say: exempt'."
+  },
+  {
+   "id": "p_rashbam_maneh",
+   "authority": "rashbam",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashbam on Bava Batra 135a:10:1"
+   ],
+   "quote_he": "וקיימא לן דפטור דהלכתא כרבי יוחנן מחבירו וכרב נחמן בדיני",
+   "note": "He swears heset that he does not know."
+  },
+  {
+   "id": "p_ran_maneh",
+   "authority": "ran",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "forum": [
+      "court"
+     ],
+     "doubt": [
+      "owed"
+     ]
+    },
+    "text": "In court, and only where he does not know whether he ever borrowed."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Ketubot 4b:12"
+   ],
+   "quote_he": "הלכך נקטינן דמנה לי בידך והלה אומר איני יודע פטור"
+  },
+  {
+   "id": "p_ritva_maneh",
+   "authority": "ritva",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Ketubot 12b:3"
+   ],
+   "quote_he": "ישבע שבועת היסת שאינו יודע ופטור ואע\"ג דה\"ל למידע",
+   "note": "Exempt even though he ought to have known."
+  },
+  {
+   "id": "p_meiri_maneh",
+   "authority": "meiri",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "backing": [
+      "alone"
+     ],
+     "doubt": [
+      "owed"
+     ]
+    },
+    "text": "Certainty does not take money, except where a woman's status supports it. And only where he does not know whether there was a loan at all (12b:12)."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 12b:11"
+   ],
+   "quote_he": "לא אמרוה במקום הוצאת ממון אלא במקום שיש חזקת כשרות לאשה"
+  },
+  {
+   "id": "p_rambam_maneh",
+   "authority": "rambam",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "doubt": [
+      "owed"
+     ]
+    },
+    "text": "Since he never admitted for certain that he owed. He swears heset."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Plaintiff and Defendant 1:8"
+   ],
+   "quote_he": "הרי הנתבע ישבע שבועת הסת שאינו יודע ונפטר. לפי שלא חיב עצמו בודאי",
+   "note": "He does not say here that to satisfy Heaven he owes it. The Maggid Mishneh wonders why (1:9:1)."
+  },
+  {
+   "id": "p_tur_maneh",
+   "authority": "tur",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "backing": [
+      "alone"
+     ],
+     "forum": [
+      "court"
+     ]
+    },
+    "text": "Where no oath lies between them. In court; to satisfy Heaven he pays (75:6)."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 223:2",
+    "Tur, Choshen Mishpat 75:6"
+   ],
+   "quote_he": "דלא אמרינן ברי עדיף להוציא ממון",
+   "note": "The reason is quoted from a sale in dispute. In 75:6 he rules the case itself: exempt, with a heset oath."
+  },
+  {
+   "id": "p_sa_maneh",
+   "authority": "shulchan_arukh",
+   "case": "maneh_dont_know",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "forum": [
+      "court"
+     ],
+     "doubt": [
+      "owed"
+     ]
+    },
+    "text": "In court, where he does not know whether he ever owed. He swears heset. To satisfy Heaven he pays."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 75:9",
+    "Shulchan Arukh, Yoreh De'ah 168:25"
+   ],
+   "quote_he": "איני יודע אם הלויתני או אם הפקדת בידי ישבע היסת שאינו יודע ופטור",
+   "note": "So too when a borrower is sure that he paid interest and wants it back, and the lender says 'I do not know if you ever gave me any': he swears that he does not know (Yoreh De'ah 168:25)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_huna_nachman",
+   "type": "opposes",
+   "from": "p_huna_maneh",
+   "to": "p_nachman_maneh",
+   "refs": [
+    "Ketubot 12b:6"
+   ],
+   "quote_he": "חייב, ורב נחמן ורבי יוחנן אמרי: פטור",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_yehuda_yochanan",
+   "type": "opposes",
+   "from": "p_yehuda_maneh",
+   "to": "p_yochanan_maneh",
+   "refs": [
+    "Ketubot 12b:6"
+   ],
+   "quote_he": "חייב, ורב נחמן ורבי יוחנן אמרי: פטור",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_yehuda_maneh_alt",
+   "type": "alternative_reading",
+   "from": "p_yehuda_maneh_tosafot",
+   "to": "p_yehuda_maneh",
+   "refs": [
+    "Tosafot on Ketubot 12b:6:2"
+   ],
+   "quote_he": "הברי טוב והשמא גרוע דהוה ליה לידע",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_nachman_maneh_alt",
+   "type": "alternative_reading",
+   "from": "p_nachman_maneh_limit",
+   "to": "p_nachman_maneh",
+   "refs": [
+    "Ketubot 12b:10"
+   ],
+   "quote_he": "אנא דאמרי, אפילו כרבן גמליאל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shmuel_maneh_alt",
+   "type": "alternative_reading",
+   "from": "p_shmuel_maneh_tosafot",
+   "to": "p_shmuel_maneh_abaye",
+   "refs": [
+    "Tosafot on Ketubot 12b:10:1"
+   ],
+   "quote_he": "הא דרב יהודה דשמואל היא דאי לשמואל פטור תקשי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shmuel_maneh_alt2",
+   "type": "alternative_reading",
+   "from": "p_shmuel_maneh_rashba",
+   "to": "p_shmuel_maneh_abaye",
+   "refs": [
+    "Rashba on Ketubot 12b:3"
+   ],
+   "quote_he": "בכל כי הא דשמא דידיה ריע כמנה לי בידך",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_huna_shmuel",
+   "type": "follows_from",
+   "from": "p_shmuel_maneh_abaye",
+   "to": "p_shmuel_bride",
+   "refs": [
+    "Ketubot 12b:7",
+    "Ketubot 12b:8"
+   ],
+   "quote_he": "ואמר רב יהודה אמר שמואל: הלכה כרבן גמליאל",
+   "evidence": "amora_attributes",
+   "note": "Abaye's proof. He cites the woman found pregnant; the Gemara adds that Shmuel rules like Rabban Gamliel even in the bride's case, which takes money."
+  },
+  {
+   "id": "l_mishna_maneh_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_maneh_rif",
+   "to": "p_mishna_maneh_inferred",
+   "refs": [
+    "Rif Bava Kamma 44b:6"
+   ],
+   "quote_he": "לית הלכתא כוותיהו אלא אע\"ג דקא תבע ליה פטור",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_maneh",
+   "type": "rules_like",
+   "from": "p_rambam_maneh",
+   "to": "p_nachman_maneh",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Plaintiff and Defendant 1:7:2"
+   ],
+   "quote_he": "וק\"ל כרב נחמן ור' יוחנן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_maneh_bride",
+   "type": "same_dispute_as",
+   "from": "maneh_dont_know",
+   "to": "bride_forced",
+   "status": "rejected",
+   "refs": [
+    "Ketubot 12b:9"
+   ],
+   "quote_he": "לימא רב יהודה ורב הונא דאמרי כרבן גמליאל, ורב נחמן ורבי יוחנן דאמרי כרבי יהושע",
+   "evidence": "stam_attributes",
+   "note": "Turned aside: Rav Nachman can hold even like Rabban Gamliel, since the bride has a better claim she gave up, or a prior status (12b:10-11). The Gemara supports the answer: otherwise two accepted rulings would clash, Rav Nachman's in money matters and Rabban Gamliel's on the bride (13a:1)."
+  }
+ ]
+}

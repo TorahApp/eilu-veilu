@@ -1,0 +1,288 @@
+{
+ "case": {
+  "id": "robbed_one_of_five",
+  "title": "Robbed one of five",
+  "summary": "A man robbed one of five people and does not know which. Each says: it was me.",
+  "refs": [
+   "Yevamot 118b:2",
+   "Bava Metzia 37a:14",
+   "Bava Metzia 37b:3",
+   "Bava Metzia 37b:5",
+   "Bava Kamma 103b:3"
+  ],
+  "features": {
+   "sure": "claimant",
+   "doubt": "to_whom",
+   "forum": "court"
+  },
+  "features_note": "'גזל אחד מחמשה – ברי ושמא' (Bava Metzia 37b:5). He surely owes one of them: 'שיודע בודאי שהוא חייב לאחד מהם' (Tosafot on Bava Metzia 37a:14:1). No text we read says that he ought to know."
+ },
+ "positions": [
+  {
+   "id": "p_akiva_robbed",
+   "authority": "r_akiva",
+   "case": "robbed_one_of_five",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 37b:5",
+    "Bava Metzia 37b:3",
+    "Bava Metzia 37b:4"
+   ],
+   "quote_he": "גזל אחד מחמשה – ברי ושמא",
+   "note": "Abaye asked Rava how R. Akiva takes money in a doubt here, and leaves it with its owners when a house fell on a man and his mother. There he says that the property stays in its status (37b:4). Rava: there both sides are unsure ('שמא ושמא'), and in robbery one is sure and one is not. Rashi: here each says for certain 'you robbed me', and sure beats unsure (37b:5:1)."
+  },
+  {
+   "id": "p_akiva_robbed_fine",
+   "authority": "r_akiva",
+   "case": "robbed_one_of_five",
+   "stance": "not_this_principle",
+   "conditions": "He pays each one as a fine, even if he did not swear falsely.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 103b:12"
+   ],
+   "quote_he": "ורבי עקיבא דאמר אף על גב דלא מישתבע – קניס",
+   "note": "This is the Gemara's own reason for him in Bava Kamma. In Bava Metzia it says of robbery against a deposit: 'a robber, who did a forbidden thing, the Rabbis fined' (37a:10). The Rosh and the Rambam rule by it."
+  },
+  {
+   "id": "p_akiva_robbed_swore",
+   "authority": "r_akiva",
+   "case": "robbed_one_of_five",
+   "stance": "not_this_principle",
+   "conditions": "Only where he swore falsely, from the verse \"to him whose it is he shall give it\".",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 103b:5"
+   ],
+   "quote_he": "וכי קאמר רבי עקיבא עד שישלם גזילה לכל אחד ואחד – היכא דאישתבע הוא דקאמר",
+   "note": "An attempt to fit the Mishna with him. It is refuted by R. Shimon b. Elazar's report (103b:8-9) and by the pious buyer, who would not swear falsely (103b:10)."
+  },
+  {
+   "id": "p_huna_robbed",
+   "authority": "rav_huna",
+   "case": "robbed_one_of_five",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "doubt": [
+      "to_whom"
+     ]
+    },
+    "text": "Because he himself is sure that four of them are lying."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 103b:3:2"
+   ],
+   "quote_he": "דהא לדידיה נמי ברי שארבעה משקרין שבודאי לא גזל אלא האחד הלכך ברי דידהו לא חשיב לגבי שמא דידיה",
+   "note": "Tosafot say it of Rav Yehuda too, so that both can hold like R. Tarfon. Rav Nachman, they add, can hold like R. Akiva, since here he admits that he owes one maneh."
+  },
+  {
+   "id": "p_yehuda_robbed",
+   "authority": "rav_yehuda",
+   "case": "robbed_one_of_five",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "doubt": [
+      "to_whom"
+     ]
+    },
+    "text": "Because he himself is sure that four of them are lying."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 103b:3:2"
+   ],
+   "quote_he": "דהא לדידיה נמי ברי שארבעה משקרין שבודאי לא גזל אלא האחד הלכך ברי דידהו לא חשיב לגבי שמא דידיה",
+   "note": "Tosafot say it of Rav Huna and Rav Yehuda together."
+  },
+  {
+   "id": "p_akiva_robbed_tosafot",
+   "authority": "r_akiva",
+   "case": "robbed_one_of_five",
+   "stance": "not_this_principle",
+   "conditions": "Because he knows for certain that he owes one of them. The reason is the certain debt, not that each man is sure.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 37a:14:1"
+   ],
+   "quote_he": "היינו משום שיודע בודאי שהוא חייב לאחד מהם אבל גבי ברי ושמא יודה דפטור",
+   "note": "So this dispute, Tosafot say, is not the dispute of R. Yochanan and Rav Huna: in a bare sure claim against an unsure one R. Akiva would agree that he is exempt (see his row on the claim of a maneh)."
+  },
+  {
+   "id": "p_tarfon_robbed",
+   "authority": "r_tarfon",
+   "case": "robbed_one_of_five",
+   "stance": "ein",
+   "conditions": "He lays the money down among them and goes.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 37a:14"
+   ],
+   "quote_he": "מניח גזילה ביניהם ומסתלק, דברי רבי טרפון. אלמא מספקא לא מפקינן ממונא",
+   "note": "To satisfy Heaven he agrees that each is paid (37a:15-16). He agrees too where the man swore falsely, from the verse 'to the one whose it is he shall give it' (Bava Kamma 103b:12)."
+  },
+  {
+   "id": "p_tarfon_robbed_tosafot",
+   "authority": "r_tarfon",
+   "case": "robbed_one_of_five",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "doubt": [
+      "to_whom"
+     ]
+    },
+    "text": "Because he surely did not rob them all. Against one sure claimant he would agree that a sure claim wins."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 37a:14:1"
+   ],
+   "quote_he": "היינו משום דיודע בודאי שלא גזל לכולם רק לאחד אבל ברי ושמא יודה דברי עדיף"
+  },
+  {
+   "id": "p_rambam_robbed",
+   "authority": "rambam",
+   "case": "robbed_one_of_five",
+   "stance": "not_this_principle",
+   "conditions": "A fine: by Torah law he would not pay in a doubt. Each one swears and is paid.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 4:9"
+   ],
+   "quote_he": "אף דבר זה קנס הוא שקנסוהו חכמים מפני שעבר עברה וגזל"
+  },
+  {
+   "id": "p_rosh_robbed",
+   "authority": "rosh",
+   "case": "robbed_one_of_five",
+   "stance": "not_this_principle",
+   "conditions": "A fine on a sinner.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 3:8:2"
+   ],
+   "quote_he": "קיימא לן הלכה כר\"ע מחבירו דאם גזל אחד מה' בני אדם ואין יודע איזה מהן גזל שישבע כל אחד מהן שגזלו וישלם לכל אחד. דקנסוהו רבנן"
+  },
+  {
+   "id": "p_sa_robbed",
+   "authority": "shulchan_arukh",
+   "case": "robbed_one_of_five",
+   "stance": "not_this_principle",
+   "conditions": "That it is a fine is our reading, from the Rambam, whose words he follows without the reason.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 365:1",
+    "Shulchan Arukh, Choshen Mishpat 365:2"
+   ],
+   "quote_he": "כל אחד מהם נשבע שזה גזלו ומשלם גזילה לכל אחד ואחד",
+   "note": "So too of two who both claim from one who says 'I robbed one of you' (365:2). If they do not claim, he gives one maneh, and they divide it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tarfon_alt",
+   "type": "alternative_reading",
+   "from": "p_tarfon_robbed_tosafot",
+   "to": "p_tarfon_robbed",
+   "refs": [
+    "Tosafot on Bava Metzia 37a:14:1"
+   ],
+   "quote_he": "לא שייך הך פלוגתא לפלוגתא דרבי יוחנן ורב הונא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_akiva_tarfon",
+   "type": "opposes",
+   "from": "p_tarfon_robbed",
+   "to": "p_akiva_robbed",
+   "refs": [
+    "Yevamot 118b:2"
+   ],
+   "quote_he": "מניח גזילה ביניהן ומסתלק, דברי רבי טרפון. רבי עקיבא אומר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_akiva_alt_fine",
+   "type": "alternative_reading",
+   "from": "p_akiva_robbed_fine",
+   "to": "p_akiva_robbed",
+   "refs": [
+    "Bava Kamma 103b:12"
+   ],
+   "quote_he": "אף על גב דלא מישתבע – קניס",
+   "evidence": "stam_attributes",
+   "note": "Two passages, two reasons: here a fine, and in Bava Metzia 37b:5 sure against unsure."
+  },
+  {
+   "id": "l_akiva_swore_alt",
+   "type": "alternative_reading",
+   "from": "p_akiva_robbed_fine",
+   "to": "p_akiva_robbed_swore",
+   "refs": [
+    "Bava Kamma 103b:12"
+   ],
+   "quote_he": "ורבי עקיבא דאמר אף על גב דלא מישתבע",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_akiva_alt_tosafot",
+   "type": "alternative_reading",
+   "from": "p_akiva_robbed_tosafot",
+   "to": "p_akiva_robbed",
+   "refs": [
+    "Tosafot on Bava Metzia 37a:14:1"
+   ],
+   "quote_he": "לא שייך הך פלוגתא לפלוגתא דרבי יוחנן ורב הונא",
+   "evidence": "commentator",
+   "note": "By Tosafot the ground is the certain debt; by Rava, that each man is sure."
+  },
+  {
+   "id": "l_rambam_robbed",
+   "type": "rules_like",
+   "from": "p_rambam_robbed",
+   "to": "p_akiva_robbed_fine",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 4:9:1"
+   ],
+   "quote_he": "ופסק כרבי עקיבא",
+   "evidence": "commentator"
+  }
+ ]
+}

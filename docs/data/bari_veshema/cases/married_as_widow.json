@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "married_as_widow",
+  "title": "You married me a virgin",
+  "summary": "A widow or divorcee says: you married me as a virgin, and I get two hundred. He says: no, I married you as a widow. There are no witnesses.",
+  "refs": [
+   "Ketubot 15b:12",
+   "Ketubot 16a:2",
+   "Ketubot 16a:3",
+   "Ketubot 16a:4",
+   "Ketubot 16a:5",
+   "Mishneh Torah, Marriage 16:25",
+   "Shulchan Arukh, Even HaEzer 96:15"
+  ],
+  "features": {
+   "sure": "both",
+   "doubt": "owed",
+   "forum": "court",
+   "backing": "part_admitted"
+  },
+  "features_note": "'אבל הכא בברי וברי' (Ketubot 16a:3). The majority of women marry as virgins, so it is 'like sure against unsure' (16a:4); that is a majority, not a value of the schema. He admits part: 'שהרי הודה במקצת הטענה' (Marriage 16:25)."
+ },
+ "positions": [
+  {
+   "id": "p_gamliel_widow",
+   "authority": "rabban_gamliel",
+   "case": "married_as_widow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "sure": [
+      "both"
+     ]
+    },
+    "text": "Because he too is sure."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 16a:3"
+   ],
+   "quote_he": "עד כאן לא קאמר רבן גמליאל התם אלא בברי ושמא. אבל הכא בברי וברי — לא אמר"
+  },
+  {
+   "id": "p_rambam_widow",
+   "authority": "rambam",
+   "case": "married_as_widow",
+   "stance": "not_this_principle",
+   "conditions": "Both are sure.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Marriage 16:25"
+   ],
+   "quote_he": "ואם אין לה עדים בזה הרי זו נוטלת מנה",
+   "note": "She has no proof, so she gets a hundred. If the husband is alive he swears a Torah oath, since he admits part."
+  },
+  {
+   "id": "p_sa_widow",
+   "authority": "shulchan_arukh",
+   "case": "married_as_widow",
+   "stance": "not_this_principle",
+   "conditions": "Both are sure.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 96:15"
+   ],
+   "quote_he": "ואם אין עדים לא תיטול אלא מנה והבעל צריך לישבע",
+   "note": "She has no proof, so she gets a hundred, and he swears."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_gamliel_widow_bride",
+   "type": "contradicts",
+   "from": "p_gamliel_widow",
+   "to": "p_gamliel_bride_sure",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 16a:3"
+    ],
+    "quote_he": "אפילו תימא רבן גמליאל, עד כאן לא קאמר רבן גמליאל התם אלא בברי ושמא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "He believes her only against a husband who is unsure. The question had some ground: most women marry as virgins, which makes it like sure against unsure (16a:4). Rashi (16a:4:3): her claim is nearer to the truth than his."
+   },
+   "refs": [
+    "Ketubot 16a:2"
+   ],
+   "quote_he": "לימא תנן סתמא דלא כרבן גמליאל? דאי רבן גמליאל, הא אמר איהי מהימנא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

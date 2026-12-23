@@ -1,0 +1,119 @@
+{
+ "case": {
+  "id": "slave_seller_unsure",
+  "title": "Large slave, seller is unsure",
+  "summary": "A man had a large slave and a small one, or a large field and a small one, and sold one. The buyer says: I bought the large one. The seller says: I do not know.",
+  "refs": [
+   "Bava Metzia 100a:2",
+   "Bava Metzia 100a:3",
+   "Mishneh Torah, Sales 20:13",
+   "Shulchan Arukh, Choshen Mishpat 223:5"
+  ],
+  "features": {
+   "sure": "claimant",
+   "forum": "court"
+  },
+  "features_note": "'הלוקח אומר: גדול לקחתי, והלה אומר: איני יודע' (Bava Metzia 100a:3). Whether an oath lies between them is what divides the Mishna from the codes (Tur 223:2), so that is left blank, as is whether he should know. His doubt is blank too: he surely sold one slave and does not know which, and that is not a doubt whether he owes, whether he repaid, or whom he owes."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_slave",
+   "authority": "mishna_bm_100a",
+   "case": "slave_seller_unsure",
+   "stance": "not_this_principle",
+   "conditions": {
+    "when": {
+     "backing": [
+      "part_admitted"
+     ]
+    },
+    "text": "The buyer wins the large one because the seller owes an oath and cannot swear it: he claims the slave with his clothes."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 20:10:3",
+    "Bava Metzia 100a:3"
+   ],
+   "quote_he": "לפיכך כשאמר מוכר איני יודע ה\"ז מחוייב לישבע שאינו יכול לישבע ומשלם ולוקח נוטל גדול",
+   "note": "The Mishna says only 'he has won the large one'."
+  },
+  {
+   "id": "p_rambam_slave",
+   "authority": "rambam",
+   "case": "slave_seller_unsure",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "backing": [
+      "alone"
+     ]
+    },
+    "text": "Where he claims only the slave or the field, over which there is no Torah oath (the reason is the Maggid Mishneh's, 20:13:2)."
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 20:13"
+   ],
+   "quote_he": "ואם אמר המוכר איני יודע על הלוקח להביא ראיה. או נשבע המוכר הסת שאינו יודע",
+   "note": "If the seller is silent, the buyer wins."
+  },
+  {
+   "id": "p_tur_slave",
+   "authority": "tur",
+   "case": "slave_seller_unsure",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "backing": [
+      "alone"
+     ]
+    },
+    "text": "Where no oath lies between them. If he claims two slaves with their clothes and the seller admits one, the seller pays because he cannot swear."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 223:2"
+   ],
+   "quote_he": "אם אין עסק שבועה ביניהם פטור דלא אמרינן ברי עדיף להוציא ממון"
+  },
+  {
+   "id": "p_sa_slave",
+   "authority": "shulchan_arukh",
+   "case": "slave_seller_unsure",
+   "stance": "ein",
+   "conditions": "The buyer must bring proof, or the seller swears that he does not know.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 223:5"
+   ],
+   "quote_he": "ואם אמר המוכר איני יודע על הלוקח להביא ראיה או ישבע המוכר היסת שאינו יודע"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_slave_mishna",
+   "type": "rules_like",
+   "from": "p_rambam_slave",
+   "to": "p_mishna_slave",
+   "according_to": "maggid_mishneh",
+   "stance_note": "The Mishna speaks where a Torah oath lies between them, the Rambam where none does.",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 20:13:2"
+   ],
+   "quote_he": "כבר ביארתי שאין זה דומה למשנתנו",
+   "evidence": "commentator"
+  }
+ ]
+}

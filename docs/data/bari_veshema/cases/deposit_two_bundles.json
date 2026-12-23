@@ -1,0 +1,144 @@
+{
+ "case": {
+  "id": "deposit_two_bundles",
+  "title": "Whose is the two hundred?",
+  "summary": "Two men left money with one keeper in separate bundles, one a maneh and one two hundred. Each says: the two hundred is mine. The keeper does not know.",
+  "refs": [
+   "Bava Metzia 37a:4",
+   "Bava Metzia 37a:5",
+   "Bava Metzia 37a:11",
+   "Bava Metzia 37a:12",
+   "Shulchan Arukh, Choshen Mishpat 300:1"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "ought",
+   "doubt": "to_whom",
+   "forum": "court"
+  },
+  "features_note": "'בשני כריכות, דהוה ליה למידק' (Bava Metzia 37a:12). He owes the money for certain, and does not know to whom (37a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_deposit",
+   "authority": "mishna_bm_37a",
+   "case": "deposit_two_bundles",
+   "stance": "not_this_principle",
+   "conditions": "He pays each of them because he should have been careful.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 37a:12",
+    "Bava Metzia 37a:4"
+   ],
+   "quote_he": "רישא נעשה כמי שהפקידו לו בשני כריכות, דהוה ליה למידק",
+   "note": "Rava explains the Mishna's first case, 'the father of one of you left a maneh with me', where he pays each. In one bundle the two men did not mind each other, so he need not have been careful, and the rest lies until Elijah comes (37a:5). The Gemara later reads the first case of one who comes to satisfy Heaven (37a:16)."
+  },
+  {
+   "id": "p_akiva_deposit",
+   "authority": "r_akiva",
+   "case": "deposit_two_bundles",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ],
+     "doubt": [
+      "to_whom"
+     ]
+    },
+    "text": "Where the keeper should have been careful, and surely owes one of them."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 37b:9:1"
+   ],
+   "quote_he": "הפקידו הן עצמן דמסתמא תבעי ליה והוה ליה ברי ושמא חייב אפי' מדינא",
+   "note": "Tosafot say it though the keeper did nothing forbidden. Of one bundle they write that he need not pay even to satisfy Heaven (37a:16:1)."
+  },
+  {
+   "id": "p_rosh_deposit",
+   "authority": "rosh",
+   "case": "deposit_two_bundles",
+   "stance": "not_this_principle",
+   "conditions": "He pays because he was careless. Each depositor swears and takes what he claims.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 3:8:2"
+   ],
+   "quote_he": "ולענין פקדון בשתי כריכות חייב דפשע דהוה ליה למידק",
+   "note": "He sets it against the claim of a maneh, where one owes before Heaven: \"there it is sure against unsure, and here sure against sure\". So for one bundle he does not owe even before Heaven."
+  },
+  {
+   "id": "p_rambam_deposit",
+   "authority": "rambam",
+   "case": "deposit_two_bundles",
+   "stance": "not_this_principle",
+   "conditions": "He pays because he was careless.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Borrowing and Deposit 5:4"
+   ],
+   "quote_he": "ומפסיד מאה מביתו שהרי הוא פושע שהיה לו לכתב שם כל אחד על כיס שלו"
+  },
+  {
+   "id": "p_tur_deposit",
+   "authority": "tur",
+   "case": "deposit_two_bundles",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "He is like one who was careless, and each of them claims the two hundred and swears. If they do not claim it, he owes it only to satisfy Heaven."
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Tur, Choshen Mishpat 300:2"
+   ],
+   "quote_he": "כל אחד ישבע ויטול דהוה ליה כפושע דהוה ליה לדקדק",
+   "note": "The Tur says 'when they claim it from him', and does not say 'for certain'. Each says 'the two hundred is mine' and must swear to it, so we read it as a sure claim, as the Shulchan Arukh says outright."
+  },
+  {
+   "id": "p_sa_deposit",
+   "authority": "shulchan_arukh",
+   "case": "deposit_two_bundles",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "He was careless, for he should have written each name on its purse, and each of them claims for certain. If they are not sure, he owes only to satisfy Heaven."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 300:1"
+   ],
+   "quote_he": "ואי אינהו לא תבעו ליה כל חד בברי אם בא לצאת ידי שמים חייב אבל בדיני אדם פטור",
+   "note": "Of one bundle the Shulchan Arukh exempts him even before Heaven. The gloss, from the Tur: some say that if they claim it he owes, to satisfy Heaven, even there."
+  }
+ ],
+ "links": []
+}

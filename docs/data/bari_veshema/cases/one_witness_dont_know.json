@@ -1,0 +1,117 @@
+{
+ "case": {
+  "id": "one_witness_dont_know",
+  "title": "One witness that he borrowed",
+  "summary": "A man claims a maneh, and one witness says that he lent it. The other answers: I do not know.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 75:12",
+   "Tur, Choshen Mishpat 75:12",
+   "Beit Yosef, Choshen Mishpat 75:6:1"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "ought",
+   "doubt": "owed",
+   "forum": "court",
+   "backing": "witness"
+  },
+  "features_note": "'ועד אחד מעיד שהוא חייב לו' (Tur 75:12). He ought to know: 'דכיון דהו\"ל למידק', R. Yehuda's reason (Beit Yosef 75:6:1). The Tur gives the same rule whether he doubts the loan or the repayment; the case is filed under the loan."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_witness",
+   "authority": "r_yehuda_haterumot",
+   "case": "one_witness_dont_know",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "backing": [
+      "witness"
+     ],
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "Where one witness supports the claimant, and the other should have known. He joins to it that the other cannot swear against the witness."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 75:6:1"
+   ],
+   "quote_he": "כיון שעד אחד מסייע לתובע ברי ושמא ברי עדיף ומתוך שאינו יכול לישבע משלם"
+  },
+  {
+   "id": "p_avraham_witness",
+   "authority": "r_avraham_b_yitzchak",
+   "case": "one_witness_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "He pays because he cannot swear against the witness.",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 75:6:1"
+   ],
+   "quote_he": "פסק ה\"ר אברהם בר יצחק שמתוך שאינו יכול לישבע משלם"
+  },
+  {
+   "id": "p_some_witness",
+   "authority": "yesh_terumot_witness",
+   "case": "one_witness_dont_know",
+   "stance": "ein",
+   "conditions": "He swears heset and does not pay, though the claimant is sure and has a witness.",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 75:6:1"
+   ],
+   "quote_he": "ואיכא מ\"ד משתבע היסת דלא קרינא ביה מחויב שבועה כיון דטעין איני יודע",
+   "note": "The Terumot bring this view and reject it: 'it does not seem right'."
+  },
+  {
+   "id": "p_tur_witness",
+   "authority": "tur",
+   "case": "one_witness_dont_know",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "backing": [
+      "witness"
+     ]
+    },
+    "text": "Where one witness supports the claimant, together with the oath that he cannot swear."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 75:12"
+   ],
+   "quote_he": "דכיון דעד אחד מסייע לתובע ברי ושמא ברי עדיף ומתוך שאינו יכול לישבע משלם"
+  },
+  {
+   "id": "p_sa_witness",
+   "authority": "shulchan_arukh",
+   "case": "one_witness_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "He pays because he owes an oath and cannot swear it.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 75:12"
+   ],
+   "quote_he": "הוה ליה מחוייב שבועה ואינו יכול לישבע ומשלם",
+   "note": "The Tur's other reason, that a sure claim wins, is not in his words."
+  }
+ ],
+ "links": []
+}

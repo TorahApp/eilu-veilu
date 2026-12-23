@@ -1,0 +1,139 @@
+{
+ "case": {
+  "id": "house_stones",
+  "title": "Which stones are mine?",
+  "summary": "A house and its upper floor, owned by two men, collapsed. One recognizes some of the stones as his. The other says: I do not know.",
+  "refs": [
+   "Bava Metzia 116b:1",
+   "Bava Metzia 116b:6",
+   "Bava Metzia 116b:7",
+   "Bava Metzia 116b:8",
+   "Bava Metzia 116b:9"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "ought",
+   "forum": "court"
+  },
+  "features_note": "He should know his stones: 'שרגילות להכיר אבנים אפילו אין בהם סימן' (Tosafot on Bava Metzia 97b:6:3), 'וכן היה לו להכיר אבניו כמו שמכירו חבירו' (Ritva on Ketubot 12b:1). Tosafot on Bava Batra (135a:11:1) say 'שהרבה אבנים דומות זו לזו', but only within a question, which they answer another way. Whether he admits part is what the Gemara debates (116b:8), so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_stones_inferred",
+   "authority": "mishna_bm_116b",
+   "case": "house_stones",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 116b:6"
+   ],
+   "quote_he": "והלה מה טוען? אי דקאמר אין – פשיטא! ואי לא אמר אין, למה נוטל?! אלא דאמר ליה איני יודע",
+   "note": "The second challenge to Rav Nachman: 'shall we say that this refutes him?' (116b:7)."
+  },
+  {
+   "id": "p_mishna_stones_oath",
+   "authority": "mishna_bm_116b",
+   "case": "house_stones",
+   "stance": "not_this_principle",
+   "conditions": {
+    "when": {
+     "backing": [
+      "part_admitted"
+     ]
+    },
+    "text": "Where he admits part and cannot swear about the rest."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 116b:8",
+    "Bava Metzia 116b:9"
+   ],
+   "quote_he": "הכא נמי: כגון שיש עסק שבועה ביניהן"
+  },
+  {
+   "id": "p_shmuel_stones",
+   "authority": "shmuel",
+   "case": "house_stones",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "Where the unsure one should have known."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Ketubot 12b:3"
+   ],
+   "quote_he": "לשמואל מתניתין דהשואל והבית והעליה משום בריא ושמא בריא עדיף מיפרשא ליה"
+  },
+  {
+   "id": "p_yehuda_stones",
+   "authority": "rav_yehuda",
+   "case": "house_stones",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "Because people usually know their own stones."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 46a:10:1"
+   ],
+   "quote_he": "ומשמע דלרב יהודה ניחא התם י\"ל דרגילות הוא שכל אחד מכיר מקצת אבניו"
+  },
+  {
+   "id": "p_rosh_stones",
+   "authority": "rosh",
+   "case": "house_stones",
+   "stance": "not_this_principle",
+   "conditions": {
+    "when": {
+     "backing": [
+      "part_admitted"
+     ]
+    },
+    "text": "He admits fifty stones and does not know of the other fifty, so he owes an oath that he cannot swear."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 10:1:2"
+   ],
+   "quote_he": "דהוה ליה מחויב שבועה ואין יכול לישבע"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_stones_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_stones_oath",
+   "to": "p_mishna_stones_inferred",
+   "refs": [
+    "Bava Metzia 116b:8"
+   ],
+   "quote_he": "כדאמר רב נחמן: כגון שיש עסק שבועה ביניהן",
+   "evidence": "stam_attributes",
+   "note": "Of the stones that are left, Rava thought that the one who said 'I do not know' has the weaker claim. Abaye: on the contrary, the one who knew only these has no more (116b:10-11)."
+  }
+ ]
+}

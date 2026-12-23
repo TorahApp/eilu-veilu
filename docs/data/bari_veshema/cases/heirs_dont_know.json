@@ -1,0 +1,103 @@
+{
+ "case": {
+  "id": "heirs_dont_know",
+  "title": "The heir does not know",
+  "summary": "A man tells an heir: your father owed me a hundred. The heir says: fifty I know of, and fifty I do not know.",
+  "refs": [
+   "Shevuot 47a:11",
+   "Shevuot 47a:13",
+   "Shevuot 47b:1",
+   "Shulchan Arukh, Choshen Mishpat 75:16"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "need_not",
+   "doubt": "owed",
+   "forum": "court",
+   "backing": "part_admitted"
+  },
+  "features_note": "'אבל יורשיו לא היה להם לידע במילי דאבוהון' (Tosafot on Bava Kamma 46a:10:1). He admits part: 'חמשין ידענא וחמשין לא ידענא' (Shevuot 47a:13)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_heirs",
+   "authority": "baraita_shevuot_47a",
+   "case": "heirs_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "The verse frees heirs from the oath that their father would owe, and so from paying for want of it.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 47a:11",
+    "Shevuot 47a:13",
+    "Shevuot 47b:1"
+   ],
+   "quote_he": "דתני רבי אמי: ״שבעת ה׳ תהיה בין שניהם״ – ולא בין היורשין",
+   "note": "Rava's proof: this exempts the heirs, so their father, who gave the same answer, would have had to pay. Tosafot give the ground: heirs are not expected to know (Bava Kamma 46a:10:1). Rav and Shmuel draw something else from the verse (47b:2-3)."
+  },
+  {
+   "id": "p_ri_heirs",
+   "authority": "ri",
+   "case": "heirs_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "It is about the oath: he who cannot swear pays only where he ought to have known, and heirs are not expected to know what their father did.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 46a:10:1"
+   ],
+   "quote_he": "אבל יורשיו לא היה להם לידע במילי דאבוהון"
+  },
+  {
+   "id": "p_rashba_heirs",
+   "authority": "rashba",
+   "case": "heirs_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "It is about the oath: he who cannot swear pays only where his 'I do not know' is weak, and that of heirs is not.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Kamma 46a:3"
+   ],
+   "quote_he": "וטענת היורשים לא ריע דלא היה להם לדעת"
+  },
+  {
+   "id": "p_tur_heirs",
+   "authority": "tur",
+   "case": "heirs_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "It is about the oath: an heir was not expected to know, so he does not pay for want of it. He need not even swear.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 75:20"
+   ],
+   "quote_he": "אבל ביורש לא היה לו לידע",
+   "note": "So too if the heir knows of the loan and not whether it was repaid: his father could have said that he paid."
+  },
+  {
+   "id": "p_sa_heirs",
+   "authority": "shulchan_arukh",
+   "case": "heirs_dont_know",
+   "stance": "not_this_principle",
+   "conditions": "It is about the oath, from which heirs are free. He gives no reason; that this is the reason is our reading, from the Tur.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 75:16"
+   ],
+   "quote_he": "לא שנא אמר חמשים ידענא וחמשים לא ידענא פטור אפי' בלא שבועת היורשים"
+  }
+ ],
+ "links": []
+}

@@ -1,0 +1,210 @@
+{
+ "case": {
+  "id": "cow_lender_sure",
+  "title": "Cow died, lender is sure",
+  "summary": "A man borrowed a cow for part of the time and rented it for part, or borrowed one and rented one, and a cow died. The lender says: it died as a borrowed one. The other says: I do not know. A borrower pays for such a death, a renter does not.",
+  "refs": [
+   "Bava Metzia 97a:14",
+   "Bava Metzia 97b:1",
+   "Bava Metzia 97b:5",
+   "Bava Metzia 97b:6",
+   "Bava Metzia 97b:7",
+   "Bava Metzia 98a:2"
+  ],
+  "features": {
+   "sure": "claimant",
+   "known": "ought",
+   "forum": "court"
+  },
+  "features_note": "He should have known: 'שהיה לו לידע אם שאולה אם שכורה' (Rashba on Ketubot 12b:3). Whether he admits part of the claim is just what the Gemara debates (Bava Metzia 97b:7), and whether his doubt is like 'did I ever owe' or 'did I return it' is disputed too (Rashba on Bava Metzia 97b:1). Both are left blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_cow_inferred",
+   "authority": "mishna_bm_97b",
+   "case": "cow_lender_sure",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 97b:5"
+   ],
+   "quote_he": "שמעת מינה: מנה לי בידך, והלה אומר: איני יודע – חייב",
+   "note": "The Gemara's challenge to Rav Nachman. Rashi explains the Mishna so in its place: 'must pay, since a sure claim beats an unsure one' (97b:1:2)."
+  },
+  {
+   "id": "p_mishna_cow_oath",
+   "authority": "mishna_bm_97b",
+   "case": "cow_lender_sure",
+   "stance": "not_this_principle",
+   "conditions": {
+    "when": {
+     "backing": [
+      "part_admitted"
+     ]
+    },
+    "text": "Where he admits part and cannot swear about the rest: two cows that both died, or three."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 97b:7",
+    "Bava Metzia 98a:4",
+    "Bava Metzia 98a:5"
+   ],
+   "quote_he": "הכא נמי – כגון שיש עסק שבועה ביניהן"
+  },
+  {
+   "id": "p_shmuel_cow",
+   "authority": "shmuel",
+   "case": "cow_lender_sure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "known": [
+      "ought"
+     ]
+    },
+    "text": "Where the unsure one should have known."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Ketubot 12b:3"
+   ],
+   "quote_he": "לשמואל מתניתין דהשואל והבית והעליה משום בריא ושמא בריא עדיף מיפרשא ליה",
+   "note": "He has no other way to read the Mishna, since he rejects the rule of the oath that cannot be sworn."
+  },
+  {
+   "id": "p_nachman_cow_rashba",
+   "authority": "rav_nachman",
+   "case": "cow_lender_sure",
+   "stance": "not_this_principle",
+   "conditions": "Of one cow, borrowed and then rented: he was surely liable for it, so it is like 'I do not know whether I returned it'. The ground is the certain debt.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Bava Metzia 97b:1"
+   ],
+   "quote_he": "אבל ברישא אפילו כר' נחמן אתיא",
+   "note": "The challenge to Rav Nachman is then only from the case of two cows, one borrowed and one rented. At the end he prefers the ground on which the Ramban reads it otherwise: \"this seems to me the main view\"."
+  },
+  {
+   "id": "p_nachman_cow_ramban",
+   "authority": "rav_nachman",
+   "case": "cow_lender_sure",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "doubt": [
+      "owed"
+     ]
+    },
+    "text": "Even of one cow: the duty to pay begins only when it dies, so he doubts whether he ever owed."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Bava Metzia 97b:1"
+   ],
+   "quote_he": "שמסופק אם היתה שאולה בשעת שבורה ומתה אם לאו, הוי ליה כמי שאומר איני יודע אם הפקדת אצלי",
+   "note": "The Rashba quotes the Ramban, who follows Rav Papa on when a borrower becomes liable. We have not read the Ramban's own text."
+  },
+  {
+   "id": "p_rambam_cow",
+   "authority": "rambam",
+   "case": "cow_lender_sure",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "backing": [
+      "alone"
+     ]
+    },
+    "text": "Where he admits no part of the claim. Where he admits one cow and does not know of the other, he pays because he cannot swear (3:4)."
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Borrowing and Deposit 3:3"
+   ],
+   "quote_he": "ישבע השוכר על השכורה שמתה או שאינו יודע ויפטר"
+  },
+  {
+   "id": "p_tur_cow",
+   "authority": "tur",
+   "case": "cow_lender_sure",
+   "stance": "ein",
+   "conditions": "He who takes from another must bring proof.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 344:6"
+   ],
+   "quote_he": "וכשטוען איני יודע ישבע שהוא כדבריו שאינו יודע"
+  },
+  {
+   "id": "p_sa_cow",
+   "authority": "shulchan_arukh",
+   "case": "cow_lender_sure",
+   "stance": "ein",
+   "conditions": "He who takes from another must bring proof. He swears that he does not know.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 344:4"
+   ],
+   "quote_he": "המוציא מחבירו עליו הראיה ואם לא היתה שם ראיה בזמן שהמשאיל טוענו ודאי ישבע השוכר ששכורה מתה או שא\"י"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_cow_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_cow_oath",
+   "to": "p_mishna_cow_inferred",
+   "refs": [
+    "Bava Metzia 97b:7"
+   ],
+   "quote_he": "כדאמר רב נחמן: כגון שיש עסק שבועה ביניהן. הכא נמי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_cow_ramban",
+   "type": "alternative_reading",
+   "from": "p_nachman_cow_ramban",
+   "to": "p_nachman_cow_rashba",
+   "refs": [
+    "Rashba on Bava Metzia 97b:1"
+   ],
+   "quote_he": "נמי פטור לדעת ר' נחמן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_cow_nachman",
+   "type": "follows_from",
+   "from": "p_nachman_cow_ramban",
+   "to": "p_nachman_maneh",
+   "refs": [
+    "Rashba on Bava Metzia 97b:1"
+   ],
+   "quote_he": "הוי ליה כמי שאומר איני יודע אם הפקדת אצלי אם לאו",
+   "evidence": "commentator"
+  }
+ ]
+}

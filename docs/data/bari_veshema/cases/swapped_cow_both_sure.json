@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "swapped_cow_both_sure",
+  "title": "She calved, both are sure",
+  "summary": "A cow was traded for a donkey, or a slave-woman was sold, and she gave birth. The seller says: before the sale. The buyer says: after I acquired her. Neither holds the young: the cow is in the marsh, the slave-woman in the alley.",
+  "refs": [
+   "Bava Metzia 100a:1",
+   "Bava Metzia 100a:7",
+   "Bava Metzia 100a:8",
+   "Bava Metzia 100a:9",
+   "Bava Metzia 100a:10",
+   "Bava Metzia 100a:11",
+   "Bava Metzia 100a:12",
+   "Bava Metzia 100a:13"
+  ],
+  "features": {
+   "sure": "both",
+   "forum": "court"
+  },
+  "features_note": "Both are sure, as Rabba bar Rav Huna reads the Mishna: 'אמר סומכוס אפילו בברי וברי' (Bava Metzia 100a:12). Rava reads it of two who are unsure (100a:13). What they dispute is whose the young is, not a debt, so 'what is in doubt' is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_sumchus_swap_rabba",
+   "authority": "sumchus",
+   "case": "swapped_cow_both_sure",
+   "stance": "not_this_principle",
+   "conditions": "Both are sure, and they divide it.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rabba_b_rav_huna",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 100a:12"
+   ],
+   "quote_he": "אין, אמר סומכוס אפילו בברי וברי",
+   "note": "R. Chiya bar Abba says the same in Bava Kamma 35b:5. The Gemara asks why then the seller swears that he sold the small slave (100a:18). Answer: Sumchus agrees where there is a Torah oath (100a:19). Tosafot ask on R. Shmuel's view that Sumchus divides only what neither side holds: in Bava Kamma 35b the owner of the ox holds his money, both are sure, and he is still said to divide (100a:10:1)."
+  },
+  {
+   "id": "p_sumchus_swap_rava",
+   "authority": "sumchus",
+   "case": "swapped_cow_both_sure",
+   "stance": "not_this_principle",
+   "conditions": "He spoke only where both are unsure, so his rule of dividing does not reach this case.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 100a:13"
+   ],
+   "quote_he": "לעולם כי אמר סומכוס שמא ושמא, אבל ברי וברי לא אמר",
+   "note": "Rava adds 'perhaps' to both claims in the Mishna."
+  },
+  {
+   "id": "p_rif_swap",
+   "authority": "rif",
+   "case": "swapped_cow_both_sure",
+   "stance": "not_this_principle",
+   "conditions": "It stays with the first owner until the other proves his claim. So too when one is sure and one is not.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Bava Metzia 57b:2"
+   ],
+   "quote_he": "או בברי ושמא אע\"ג דקיימא באגם ובסימטא מוקמינן לה אחזקה דמרה קמא",
+   "note": "Whom does he mean by 'sure and unsure'? The Kesef Mishneh takes it of a seller who is sure (Sales 20:10:1)."
+  },
+  {
+   "id": "p_rosh_swap",
+   "authority": "rosh",
+   "case": "swapped_cow_both_sure",
+   "stance": "not_this_principle",
+   "conditions": "It stays with the first owner until the other proves his claim. So too when one is sure and one is not.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 8:18:2"
+   ],
+   "quote_he": "אבל בברי וברי או בברי ושמא אע\"ג דקיימא באגם וסימטא מוקמינן לה אחזקת מרה קמא",
+   "note": "He adds that the halacha is not like Sumchus at all."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sumchus_swap_alt",
+   "type": "alternative_reading",
+   "from": "p_sumchus_swap_rava",
+   "to": "p_sumchus_swap_rabba",
+   "refs": [
+    "Bava Metzia 100a:13"
+   ],
+   "quote_he": "רבא אמר: לעולם כי אמר סומכוס שמא ושמא",
+   "evidence": "amora_attributes",
+   "note": "Against Rabba bar Rav Huna: if they divide when both are sure, why must the Mishna say it of two who are unsure (100a:14-15)? Answered: to show that the first case is of two who are sure (100a:16)."
+  }
+ ]
+}

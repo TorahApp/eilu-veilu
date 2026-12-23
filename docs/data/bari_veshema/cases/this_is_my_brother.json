@@ -1,0 +1,162 @@
+{
+ "case": {
+  "id": "this_is_my_brother",
+  "title": "This is my brother",
+  "summary": "A man says of someone: this is our brother, and he inherits with us. The other brothers say: we do not know.",
+  "refs": [
+   "Bava Batra 134a:10",
+   "Bava Batra 135a:7",
+   "Bava Batra 135a:8",
+   "Bava Batra 135a:9",
+   "Bava Batra 135a:10",
+   "Bava Batra 135a:11",
+   "Bava Batra 135b:1"
+  ],
+  "features": {
+   "doubt": "owed",
+   "forum": "court",
+   "backing": "alone"
+  },
+  "features_note": "'דקא אמרי: אין אנו יודעין' (Bava Batra 135a:9). Who is sure is left blank, as with the father's claim over the blemishes: for Abaye the sure brother is not the claimant, 'דכ״מנה לאחר בידך״ דמי' (135b:1), and the Rashba sets the two cases side by side (Ketubot 76a:2). Whether the brothers should know is disputed: 'אין להם לאחין לידע' (Tosafot on Bava Kamma 46a:10:1), but the Rashba says that they should have (Ketubot 12b:3). It is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_brother_rava",
+   "authority": "mishna_bb_134a",
+   "case": "this_is_my_brother",
+   "stance": "ein",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 135a:10",
+    "Bava Batra 134a:10"
+   ],
+   "quote_he": "זאת אומרת: ״מנה לי בידך״, והלה אומר ״איני יודע״ – פטור"
+  },
+  {
+   "id": "p_mishna_brother_abaye",
+   "authority": "mishna_bb_134a",
+   "case": "this_is_my_brother",
+   "stance": "not_this_principle",
+   "conditions": "The sure one claims for another, so he is not a party to the claim.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 135b:1"
+   ],
+   "quote_he": "ושאני הכא, דכ״מנה לאחר בידך״ דמי",
+   "note": "Rashbam: the man himself does not know that he is their brother, so his own claim is unsure (135b:1:1)."
+  },
+  {
+   "id": "p_abaye_brother",
+   "authority": "abaye",
+   "case": "this_is_my_brother",
+   "stance": "yesh",
+   "conditions": "If the man himself had claimed 'I am your brother'. Even though such a claim is weak, since the brothers cannot know.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Batra 135a:11:1"
+   ],
+   "quote_he": "דאם הוא עצמו היה אומר אחיך אני והוא אומר איני יודע יטול בחלקו אע\"ג דהוי ברי גרוע",
+   "note": "So Tosafot infer from \"it is like a maneh of another in your hand\". By this Abaye makes no difference between a strong sure claim and a weak one, unlike what Tosafot say of Rav Yehuda."
+  },
+  {
+   "id": "p_rashba_brother",
+   "authority": "rashba",
+   "case": "this_is_my_brother",
+   "stance": "not_this_principle",
+   "conditions": "For Rav Huna: the sure brother speaks for one who is unsure. Even a power of attorney would not help, since he is no better than the man who sent him.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Batra 135b:1"
+   ],
+   "quote_he": "דאמרינן ליה לא עדיפת מגברא דאתית מחמתיה"
+  },
+  {
+   "id": "p_rashbam_brother",
+   "authority": "rashbam",
+   "case": "this_is_my_brother",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashbam on Bava Batra 135a:10:1"
+   ],
+   "quote_he": "ואמרי' פטורין דאוקי ממונא בחזקת מריה"
+  },
+  {
+   "id": "p_rambam_brother",
+   "authority": "rambam",
+   "case": "this_is_my_brother",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Inheritances 4:8"
+   ],
+   "quote_he": "הרי שמעון נוטל חצי הממון וראובן שליש שהרי הודה שהם שלשה אחין",
+   "note": "The brother who says 'I do not know' gives nothing, and the one who is sure gives from his own share. He gives no reason for the first."
+  },
+  {
+   "id": "p_sa_brother",
+   "authority": "shulchan_arukh",
+   "case": "this_is_my_brother",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 280:2"
+   ],
+   "quote_he": "ושמעון אומר איני יודע הרי שמעון נוטל חצי הממון",
+   "note": "The same ruling as the Rambam, with no reason given."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_brother_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_brother_abaye",
+   "to": "p_mishna_brother_rava",
+   "refs": [
+    "Bava Batra 135b:1"
+   ],
+   "quote_he": "לעולם אימא לך חייב; ושאני הכא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_brother_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_brother_abaye",
+   "to": "p_mishna_brother_rava",
+   "refs": [
+    "Bava Batra 135b:1"
+   ],
+   "quote_he": "לעולם אימא לך חייב",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_brother",
+   "type": "rules_like",
+   "from": "p_rambam_brother",
+   "to": "p_mishna_brother_rava",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Inheritances 4:8:1"
+   ],
+   "quote_he": "ותירצו דקאמרי אין אנו יודעין",
+   "evidence": "commentator"
+  }
+ ]
+}
