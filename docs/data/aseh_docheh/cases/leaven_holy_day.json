@@ -1,0 +1,135 @@
+{
+ "case": {
+  "id": "leaven_holy_day",
+  "title": "Leaven found, holy day",
+  "summary": "He finds leaven in his house on the holy day of Passover. He must remove it, and burning it is a labour.",
+  "refs": [
+   "Mishneh Torah, Leavened and Unleavened Bread 3:8",
+   "Shulchan Arukh, Orach Chayim 446:1",
+   "Kessef Mishneh on Mishneh Torah, Leavened and Unleavened Bread 3:8:1",
+   "Magen Avraham 446:2"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "applies": "all",
+   "both": "later",
+   "place": "outside"
+  },
+  "features_note": "A holy day has a positive commandment and a prohibition (Magen Avraham 446:2, 'the positive commandment and prohibition of a holy day'). He can keep both by covering it until the evening (the Rambam, Leavened and Unleavened Bread 3:8). To burn it is at once the commandment and the labour, but to move it comes before, so the moment is left blank. That it may not be moved is a law of the Sages, which this map leaves out. Two answers in the Kessef Mishneh (3:8:1) speak only of moving it. His own: the Sages made their words firm. And one in the name of הר\"מ, whom he does not identify further: one who moves it is not yet doing the commandment."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_leaven",
+   "authority": "rambam",
+   "case": "leaven_holy_day",
+   "stance": "ein",
+   "conditions": "He gives no reason.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Leavened and Unleavened Bread 3:8"
+   ],
+   "quote_he": "ואם מצאו ביום טוב כופה עליו כלי עד לערב ומבערו"
+  },
+  {
+   "id": "p_km_leaven",
+   "authority": "kesef_mishneh",
+   "case": "leaven_holy_day",
+   "stance": "ein",
+   "conditions": "It is like the burning of holy things, a positive commandment that does not set aside a holy day.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Leavened and Unleavened Bread 3:8:1"
+   ],
+   "quote_he": "דהא שריפת קדשים מצות עשה ואינו דוחה יו\"ט",
+   "note": "He is asking whether the commandment makes the burning a need of the day, and so permitted."
+  },
+  {
+   "id": "p_sa_leaven",
+   "authority": "shulchan_arukh",
+   "case": "leaven_holy_day",
+   "stance": "ein",
+   "conditions": "He gives no reason.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 446:1"
+   ],
+   "quote_he": "ואם הוא יום טוב יכפה עליו כלי עד הלילה ואז יבערנו",
+   "note": "The words printed after this, 'since he may not move it on a holy day', are the Rema's gloss."
+  },
+  {
+   "id": "p_rema_leaven",
+   "authority": "rema",
+   "case": "leaven_holy_day",
+   "stance": "ein",
+   "conditions": "He may not burn it even where it lies. The Rema does not say why.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 446:1"
+   ],
+   "quote_he": "גם לשרפו במקומו אסור",
+   "note": "His reason for covering it is that it may not be moved on a holy day. That is a law of the Sages, and alone it would say nothing about Torah law. The row is a no because he also forbids the burning, which is a labour; that this means the commandment does not set aside the holy day is our reading."
+  },
+  {
+   "id": "p_ma_leaven",
+   "authority": "magen_avraham",
+   "case": "leaven_holy_day",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 446:2"
+   ],
+   "quote_he": "דלא יראה ניתק לעשה ולכן אינו עובר כשמבערו לבסוף",
+   "note": "His own conclusion: one who keeps his leaven and means to burn it does not sin by waiting, so nothing here has to be set aside. 'So there is no need to force the reasons above.'"
+  },
+  {
+   "id": "p_ma_leaven_first",
+   "authority": "magen_avraham",
+   "case": "leaven_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A holy day has a positive commandment too, and this is not a commandment of the public. The prohibition of keeping leaven does not join its commandment to outweigh them."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 446:2"
+   ],
+   "quote_he": "דלענין לדחות לא מצרפי' לל\"ת",
+   "note": "An earlier step, which he then says is not needed. He takes the last point from Rashi and the Rif on the lost object."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ma_leaven",
+   "type": "defeats_inference",
+   "from": "p_ma_leaven",
+   "to": "p_ma_leaven_first",
+   "refs": [
+    "Magen Avraham 446:2"
+   ],
+   "quote_he": "א\"צ לדוחק הטעמים הנ\"ל",
+   "evidence": "explicit"
+  }
+ ]
+}

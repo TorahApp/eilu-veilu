@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "mother_bird_leper",
+  "title": "Mother bird for leper",
+  "summary": "A leper needs two birds for his cleansing. May he take the mother from the nest, against 'you shall not take the mother' and 'you shall send her away'?",
+  "refs": [
+   "Chullin 141a:7",
+   "Chullin 141a:8",
+   "Chullin 141a:9"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "applies": "all",
+   "place": "outside"
+  },
+  "features_note": "'It is a positive commandment and a prohibition' (Chullin 141a:8). The rest of the sugya, where only the positive commandment is left and one positive commandment stands against another, is outside this map. Whether other birds are to be had is not discussed."
+ },
+ "positions": [
+  {
+   "id": "p_rava_bird",
+   "authority": "rava",
+   "case": "mother_bird_leper",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'you shall surely send'.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 141a:6",
+    "Chullin 141a:7"
+   ],
+   "quote_he": "לדבר מצוה מנין? תלמוד לומר ״תשלח״",
+   "note": "His answer to a scholar who asked why the verse doubles the word. It is worded like a baraita, but no opening word says that it is one. As Mar bar Rav Ashi explains it in the end, the verse is needed for one who took her in order to send her, where there is no prohibition, only a positive commandment (141a:13)."
+  },
+  {
+   "id": "p_mishna_bird",
+   "authority": "mishna_chullin_142a",
+   "case": "mother_bird_leper",
+   "stance": "ein",
+   "conditions": "It gives no reason here.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Chullin 142a:2"
+   ],
+   "quote_he": "לא יטול אדם אם על בנים, אפילו לטהר את המצורע"
+  },
+  {
+   "id": "p_abba_bird",
+   "authority": "r_abba_b_rav_yosef",
+   "case": "mother_bird_leper",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 141a:8"
+   ],
+   "quote_he": "עשה ולא תעשה הוא, ואין עשה דוחה לא תעשה ועשה",
+   "note": "He asks Rav Kahana why the verse was needed. First answer: for one who already took her (141a:9). It is challenged (141a:10-12), and Mar bar Rav Ashi gives another: he took her in order to send her, so there is no prohibition, only a positive commandment (141a:13)."
+  },
+  {
+   "id": "p_rambam_bird",
+   "authority": "rambam",
+   "case": "mother_bird_leper",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ritual Slaughter 13:19"
+   ],
+   "quote_he": "שאין עשה דוחה לא תעשה ועשה",
+   "note": "He adds: 'and a positive commandment does not set aside a positive commandment'. The Lechem Mishneh: the first reason is for one who has not yet taken her, the second for one who has."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_abba_bird",
+   "type": "defeats_inference",
+   "from": "p_abba_bird",
+   "to": "p_rava_bird",
+   "refs": [
+    "Chullin 141a:8"
+   ],
+   "quote_he": "הא לאו הכי, הוה אמינא: לדבר מצוה לא? עשה ולא תעשה הוא",
+   "evidence": "explicit",
+   "status": "deflected",
+   "note": "He asks why a verse is needed at all. The first answer, that he already took her, is challenged. Mar bar Rav Ashi answers: he took her in order to send her, so there is no prohibition, only a positive commandment (141a:9-13)."
+  }
+ ]
+}

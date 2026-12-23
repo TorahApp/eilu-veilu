@@ -1,0 +1,108 @@
+{
+ "case": {
+  "id": "passover_bone",
+  "title": "The marrow bone",
+  "summary": "The Passover offering must be eaten and its bones may not be broken. May he break a bone to eat the marrow?",
+  "refs": [
+   "Pesachim 85a:2",
+   "Pesachim 85a:3",
+   "Pesachim 85a:4",
+   "Zevachim 97b:5"
+  ],
+  "features": {
+   "prohibition": "plain",
+   "applies": "all",
+   "place": "temple"
+  },
+  "features_note": "A prohibition of the Temple: Rava proves his rule for the Temple from here (Zevachim 97b:5). Tosafot there (97b:5:1) say that only a prohibition is involved, and discuss whether both could be kept by burning the bone through with a coal, and whether breaking comes before eating; both are left blank."
+ },
+ "positions": [
+  {
+   "id": "p_bar_bone_first",
+   "authority": "baraita_bone_85a",
+   "case": "passover_bone",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "hava_amina",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 85a:3"
+   ],
+   "quote_he": "שובר ואוכל. ואל תתמה, שהרי יבא עשה וידחה לא תעשה",
+   "note": "Here a baraita itself says the rule in these words."
+  },
+  {
+   "id": "p_bar_bone",
+   "authority": "baraita_bone_85a",
+   "case": "passover_bone",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'they shall not break a bone in it', said again of the second Passover.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 85a:4"
+   ],
+   "quote_he": "הוי אומר אחד עצם שיש בו מוח ואחד עצם שאין בו מוח"
+  },
+  {
+   "id": "p_shimon_bone",
+   "authority": "r_shimon_b_menasya",
+   "case": "passover_bone",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "place": [
+      "temple"
+     ]
+    },
+    "text": "It is a prohibition of the Temple."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Zevachim 97b:5"
+   ],
+   "quote_he": "אמאי? ניתי עשה ולידחי את לא תעשה! אלא אין עשה דוחה לא תעשה שבמקדש"
+  },
+  {
+   "id": "p_tos_bone",
+   "authority": "tosafot",
+   "case": "passover_bone",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "place": [
+      "temple"
+     ]
+    },
+    "text": "The Torah showed it of holy things; they are learned from each other, and not from other law."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Zevachim 97b:5:1"
+   ],
+   "quote_he": "גלי קרא גבי קדשים בעצם שיש בו מוח דלא דחי",
+   "note": "They also ask how eating could set aside breaking at all, since when the bone is broken he is not yet eating."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bone",
+   "type": "defeats_inference",
+   "from": "p_bar_bone",
+   "to": "p_bar_bone_first",
+   "refs": [
+    "Pesachim 85a:4"
+   ],
+   "quote_he": "כשהוא אומר ״ועצם לא ישברו בו״ בפסח שני, שאין תלמוד לומר",
+   "evidence": "explicit"
+  }
+ ]
+}

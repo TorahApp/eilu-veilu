@@ -28,11 +28,11 @@ class RefPattern(unittest.TestCase):
                     "Rosh on Rosh Hashanah 3:11:2", "Tur, Orach Chayim 589:1", "Tur, Yoreh Deah 333:1",
                     "Rashba on Bava Kamma 66b:5", "Meiri on Bava Kamma 93b:5",
                     "Hasagot HaRaavad on Mishneh Torah, Robbery and Lost Property 2:7:1",
-                    "Jerusalem Talmud Gittin 7:6:3", "Ritva on Ketubot 3a:4", "Beit Shmuel 145:10",
+                    "Jerusalem Talmud Gittin 7:6:3", "Jerusalem Talmud Challah 2:1:5", "Ritva on Ketubot 3a:4", "Beit Shmuel 145:10",
                     "Chelkat Mechokek 144:1", "HaMaor HaKatan on Sukkah 14b:1", "Milchemet Hashem on Sukkah 14b:1",
                     "Rambam on Mishnah Sukkah 3:1:1", "Tosafot HaRosh on Kiddushin 46b:7", "Shita Mekubetzet on Bava Metzia 113a:7", "Nimukei Yosef on Bava Metzia 36a:5",
-                    "Shiltei HaGiborim on Beitzah 20b:4",
-                    "Ramban on Leviticus 25:23:1", "Sefer HaChinukh 339:1",
+                    "Shiltei HaGiborim on Beitzah 20b:4", "Rav Nissim Gaon on Shabbat 133a:1",
+                    "Ramban on Leviticus 25:23:1", "Sefer HaChinukh 339:1", "Shibbolei HaLeket 294:3",
                     "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1"]:
             self.assertRegex(ref, REF)
 
@@ -41,11 +41,11 @@ class RefPattern(unittest.TestCase):
                     "Shulchan Arukh, Choshen Mishpat 209:4:1", "Maggid Mishneh on Mishneh Torah, Sales 22:1",
                     "Rashi on Mishneh Torah, Sales 22:1:1", "Tosafot on Eruvin 37b:14",
                     "Tosafot Rid on Pesachim 53a", "Rabbeinu Yonah on Berakhot 6a", "Rif Rosh Hashanah 7b", "Rosh on Rosh Hashanah 3:11", "Tur, Orach Chayim 589",
-                    "Rashba on Bava Kamma 66b", "Meiri on Bava Kamma 93b:5:1", "Hasagot HaRaavad on Mishneh Torah, Theft 1:11",
+                    "Rashba on Bava Kamma 66b", "Meiri on Bava Kamma 93b:5:1", "Rav Nissim Gaon on Shabbat 133a", "Hasagot HaRaavad on Mishneh Torah, Theft 1:11",
                     "Jerusalem Talmud Gittin 7:6", "Jerusalem Talmud Gittin 45b:3", "Beit Shmuel 145",
                     "Jerusalem Talmud Demai 1:1:1", "HaMaor HaKatan on Sukkah 14b", "Milchemet Hashem on Sukkah 14:1",
                     "Rambam on Mishnah Sukkah 3:1", "Rambam on Sukkah 3:1:1",
-                    "Tosafot HaRosh on Kiddushin 46b", "Ramban on Leviticus 25:23", "Ramban on Kiddushin 46b:7", "Sefer HaChinukh 339",
+                    "Tosafot HaRosh on Kiddushin 46b", "Ramban on Leviticus 25:23", "Ramban on Kiddushin 46b:7", "Sefer HaChinukh 339", "Shibbolei HaLeket 294",
                     "Hasagot HaRamban on Sefer HaMitzvot 227:1"]:
             self.assertNotRegex(ref, REF)
 

@@ -1,0 +1,117 @@
+{
+ "case": {
+  "id": "temple_building",
+  "title": "Building the Temple on Shabbat",
+  "summary": "Building the Temple is a positive commandment. May it be done on Shabbat?",
+  "refs": [
+   "Yevamot 6a:7",
+   "Yevamot 6a:8",
+   "Yevamot 6a:9",
+   "Yevamot 6a:11"
+  ],
+  "features": {
+   "applies": "all",
+   "place": "outside"
+  },
+  "features_note": "The Gemara moves from building and tearing down, which carry karet (6a:8), to leading a laden animal, which does not (6a:9), so the kind of prohibition is left blank. The place is 'outside': the prohibition is that of Shabbat, not a law of the service."
+ },
+ "positions": [
+  {
+   "id": "p_bar_temple",
+   "authority": "baraita_temple_shabbat",
+   "case": "temple_building",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'keep My Sabbaths and fear My sanctuary'.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 6a:7"
+   ],
+   "quote_he": "תלמוד לומר: ״את שבתותי תשמורו ומקדשי תיראו״ — כולכם חייבין בכבודי"
+  },
+  {
+   "id": "p_gem_temple_infer",
+   "authority": "gemara_yevamot_3b",
+   "case": "temple_building",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 6a:8"
+   ],
+   "quote_he": "מאי לאו, בבונה וסותר, וטעמא דכתב רחמנא ״את שבתותי תשמורו״, הא לאו הכי — דחי"
+  },
+  {
+   "id": "p_gem_temple",
+   "authority": "gemara_yevamot_3b",
+   "case": "temple_building",
+   "stance": "ein",
+   "conditions": "The forbidden act only prepares for the commandment, and that is already learned from the honour of parents.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 6a:9",
+    "Yevamot 6a:11",
+    "Yevamot 6a:12"
+   ],
+   "quote_he": "לאו דמחמר, ואפילו הכי לא דחי",
+   "note": "It first takes the verse to speak of leading a laden animal. In the end the verse is not needed for that ('yes, it is so', 6a:12), and is given to the fear of the Temple: he fears not the Temple but the One who commanded about it (6a:12-6b:1)."
+  },
+  {
+   "id": "p_rambam_temple",
+   "authority": "rambam",
+   "case": "temple_building",
+   "stance": "ein",
+   "conditions": "He writes of a holy day, and gives no reason.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, The Chosen Temple 1:12"
+   ],
+   "quote_he": "ואין בנין בית המקדש דוחה יום טוב"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_temple_rule",
+   "type": "contradicts",
+   "from": "p_gem_temple",
+   "to": "p_gem_rule",
+   "refs": [
+    "Yevamot 6a:9"
+   ],
+   "quote_he": "ואלא דקיימא לן דאתי עשה ודחי לא תעשה, ליגמר מהכא דלא דחי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Yevamot 6a:10",
+     "Yevamot 6a:11"
+    ],
+    "quote_he": "מה להנך שכן הכשר מצוה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The same question and answer as for the honour of parents: here the act is only a preparation for the commandment."
+   }
+  },
+  {
+   "id": "l_temple_limit",
+   "type": "defeats_inference",
+   "from": "p_gem_temple",
+   "to": "p_gem_temple_infer",
+   "refs": [
+    "Yevamot 6a:9"
+   ],
+   "quote_he": "לא, לאו דמחמר, ואפילו הכי לא דחי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "case": {
+  "id": "leper_head",
+  "title": "The leper's head",
+  "summary": "On the day a leper is cleansed he shaves off all his hair, though the Torah forbids rounding the corners of the head.",
+  "refs": [
+   "Yevamot 5a:2",
+   "Yevamot 5a:3",
+   "Yevamot 5a:4",
+   "Nazir 41a:6",
+   "Nazir 58a:3"
+  ],
+  "features": {
+   "prohibition": "plain",
+   "applies": "some",
+   "both": "no",
+   "place": "outside"
+  },
+  "features_note": "A prohibition alone, for only some: 'the prohibition of rounding, which is not equal for all' (Yevamot 5a:4); Nazir 58b:8 calls it 'a prohibition alone'. Both cannot be kept on the view that shaving the whole head counts as rounding (Yevamot 5a:3; Nazir 58a:5). The Gemara does not speak of the moment here."
+ },
+ "positions": [
+  {
+   "id": "p_bar_head",
+   "authority": "baraita_leper_head",
+   "case": "leper_head",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5a:2",
+    "Yevamot 5a:3",
+    "Rashi on Yevamot 5a:3:1"
+   ],
+   "quote_he": "שומע אני אף מצורע כן",
+   "note": "The baraita: 'his head' teaches that a leper may. The Gemara takes this as a commandment setting aside a prohibition, and Rashi (5a:3:1) spells it out."
+  },
+  {
+   "id": "p_gem_head",
+   "authority": "gemara_yevamot_3b",
+   "case": "leper_head",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "applies": [
+      "some"
+     ]
+    },
+    "text": "This prohibition does not bind everyone, so no rule for others can be learned from it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5a:4"
+   ],
+   "quote_he": "מה ללאו דהקפה, שכן לאו שאין שוה בכל"
+  },
+  {
+   "id": "p_rabbanan_naz_head",
+   "authority": "rabbanan_nazir_40b",
+   "case": "leper_head",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nazir 41a:6"
+   ],
+   "quote_he": "מיבעי להו למידחי לאו דהקפה"
+  },
+  {
+   "id": "p_rava_head",
+   "authority": "rava",
+   "case": "leper_head",
+   "stance": "yesh",
+   "conditions": "Shaving the whole head at once is not rounding; the verse is for one who rounded the corners first and shaved the rest after.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nazir 58a:3",
+    "Nazir 58a:4"
+   ],
+   "quote_he": "וכי אתא קרא, כגון שהקיף ולבסוף גילח",
+   "note": "His own reason is that one who would not be liable for doing it all at once is not liable for this either. That the verse then lets a commandment set aside a prohibition is how the Gemara takes him when it objects from Resh Lakish: he could shave it all at once, and keep both."
+  },
+  {
+   "id": "p_gem_naz_head",
+   "authority": "gemara_nazir_58a",
+   "case": "leper_head",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nazir 58a:5"
+   ],
+   "quote_he": "דכולי עלמא הקפת כל הראש — שמה הקפה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_head_limit",
+   "type": "defeats_inference",
+   "from": "p_gem_head",
+   "to": "p_rabbanan_src_head",
+   "refs": [
+    "Yevamot 5a:4"
+   ],
+   "quote_he": "איכא למיפרך: מה ללאו דהקפה, שכן לאו שאין שוה בכל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rava_head",
+   "type": "defeats_inference",
+   "from": "p_gem_naz_head",
+   "to": "p_rava_head",
+   "refs": [
+    "Nazir 58a:4",
+    "Nazir 58a:5"
+   ],
+   "quote_he": "ומי כתב קרא הכי? והאמר ריש לקיש",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

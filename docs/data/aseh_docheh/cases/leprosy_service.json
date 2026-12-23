@@ -1,0 +1,172 @@
+{
+ "case": {
+  "id": "leprosy_service",
+  "title": "Cutting a mark to serve",
+  "summary": "A kohen has a leprous mark. May he cut it off in order to serve in the Temple?",
+  "refs": [
+   "Shabbat 132b:13",
+   "Shabbat 132b:14",
+   "Shabbat 132b:15"
+  ],
+  "features": {
+   "applies": "all",
+   "moment": "before",
+   "place": "outside"
+  },
+  "features_note": "'When the prohibition is put aside he is not yet doing the commandment' (Shabbat 132b:15). The place is 'outside': cutting a mark is not a prohibition of the Temple. As in circumcision through a mark, whether a positive commandment stands beside it is disputed."
+ },
+ "positions": [
+  {
+   "id": "p_safra_service",
+   "authority": "rav_safra",
+   "case": "leprosy_service",
+   "stance": "ein",
+   "conditions": "Leprosy is stricter than the service.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "deflected",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Shabbat 132b:13"
+   ],
+   "quote_he": "דילמא צרעת חמירא, שכן דוחה את העבודה, ועבודה דוחה את השבת"
+  },
+  {
+   "id": "p_rava_service",
+   "authority": "rava",
+   "case": "leprosy_service",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 132b:13",
+    "Shabbat 132b:14"
+   ],
+   "quote_he": "לאו משום דחמירא צרעת, אלא משום דגברא הוא דלא חזי",
+   "note": "The Gemara gives the answer without naming a speaker. He is unfit to serve in any case until he immerses. Turned away: that answers for unclean marks, but not for clean ones."
+  },
+  {
+   "id": "p_ashi_service",
+   "authority": "rav_ashi",
+   "case": "leprosy_service",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "moment": [
+      "before"
+     ]
+    },
+    "text": "When he cuts the mark he is not yet serving."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shabbat 132b:15"
+   ],
+   "quote_he": "הכא, בעידנא דמתעקר ללאו — לא קא מוקים עשה"
+  },
+  {
+   "id": "p_rashi_service",
+   "authority": "rashi",
+   "case": "leprosy_service",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "moment": [
+      "before"
+     ]
+    },
+    "text": "When he cuts the mark he is not yet serving."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Shabbat 132b:15:1"
+   ],
+   "quote_he": "בעידנא דמיעקר לאו דקציצה אכתי לא מקיים עשה דעבודה"
+  },
+  {
+   "id": "p_meiri_service",
+   "authority": "meiri",
+   "case": "leprosy_service",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "moment": [
+      "before"
+     ]
+    },
+    "text": "The service is not at the time of the cutting."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 132b:2"
+   ],
+   "quote_he": "אבל עבודה הרי אין העבודה בשעת הקציצה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_safra_rava",
+   "type": "defeats_inference",
+   "from": "p_safra_service",
+   "to": "p_rava_mark",
+   "refs": [
+    "Shabbat 132b:13"
+   ],
+   "quote_he": "ממאי דשבת חמירא? דילמא צרעת חמירא",
+   "evidence": "explicit",
+   "status": "deflected",
+   "note": "He asks Rava how he knows that Shabbat is the stricter, which his argument needs."
+  },
+  {
+   "id": "l_rava_safra",
+   "type": "defeats_inference",
+   "from": "p_rava_service",
+   "to": "p_safra_service",
+   "refs": [
+    "Shabbat 132b:13"
+   ],
+   "quote_he": "התם, לאו משום דחמירא צרעת, אלא משום דגברא הוא דלא חזי",
+   "evidence": "stam_attributes",
+   "status": "rejected",
+   "note": "Turned aside in the next step: it does not explain clean marks."
+  },
+  {
+   "id": "l_ashi_rava",
+   "type": "defeats_inference",
+   "from": "p_ashi_service",
+   "to": "p_rava_service",
+   "refs": [
+    "Shabbat 132b:14",
+    "Shabbat 132b:15"
+   ],
+   "quote_he": "נגעים טהורים, מאי איכא למימר",
+   "evidence": "stam_attributes",
+   "note": "The Gemara asks of clean marks, and Rav Ashi gives a reason that holds for them too."
+  },
+  {
+   "id": "l_safra_yoshiya",
+   "type": "follows_from",
+   "from": "p_safra_service",
+   "to": "p_yoshiya_mark",
+   "refs": [
+    "Shabbat 132b:16",
+    "Shabbat 133a:1"
+   ],
+   "quote_he": "תנאי היא",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "note": "Rava and Rav Safra differ as the two Tannaim do: whether the argument from Shabbat is enough, or a verse is needed."
+  }
+ ]
+}

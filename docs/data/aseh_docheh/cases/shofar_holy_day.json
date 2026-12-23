@@ -1,0 +1,196 @@
+{
+ "case": {
+  "id": "shofar_holy_day",
+  "title": "Fetching a shofar, holy day",
+  "summary": "The only shofar is up a tree or across a river. May he break the holy day to bring it?",
+  "refs": [
+   "Rosh Hashanah 32b:23",
+   "Rosh Hashanah 32b:25"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "applies": "all",
+   "both": "no",
+   "moment": "before",
+   "place": "outside"
+  },
+  "features_note": "'A shofar is a positive commandment, and a holy day is a positive commandment and a prohibition' (Rosh Hashanah 32b:25). There is no other shofar (the Rambam, Shofar 1:4). The commandment is done only later (the Ran, 9b:11; the Ritva, 32b:7)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_shofar",
+   "authority": "mishna_rh_32b",
+   "case": "shofar_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Rosh Hashanah 32b:23",
+    "Rosh Hashanah 32b:25"
+   ],
+   "quote_he": "שופר עשה הוא, ויום טוב עשה ולא תעשה — ואין עשה דוחה את לא תעשה ועשה"
+  },
+  {
+   "id": "p_ran_shofar",
+   "authority": "ran",
+   "case": "shofar_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "moment": [
+      "before"
+     ]
+    },
+    "text": "When he breaks the prohibition he is not yet doing the commandment."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Rosh Hashanah 9b:11"
+   ],
+   "quote_he": "דאפי' הוי יו\"ט לא תעשה גרידא לא אתי מכשירי שופר ודחי לה דהא בעידנא דקא מעקר לאו לא מקיים עשה",
+   "note": "The Gemara's reason is true, he says, but it was not needed."
+  },
+  {
+   "id": "p_ritva_shofar",
+   "authority": "ritva",
+   "case": "shofar_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "moment": [
+      "before"
+     ]
+    },
+    "text": "When he breaks the prohibition he is not yet doing the commandment."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Rosh Hashanah 32b:7"
+   ],
+   "quote_he": "היכא דבעידנא דהא עקר ליה ללאו מקיים ליה לעשה",
+   "note": "So he explains it for Chizkiyah, Abaye and Rava; the Gemara gave Rav Ashi's reason for more room."
+  },
+  {
+   "id": "p_rt_shofar",
+   "authority": "rabbeinu_tam",
+   "case": "shofar_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A commandment of the public would set aside a prohibition alone even when it is not done at that moment; but a holy day has a positive commandment too."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 446:2"
+   ],
+   "quote_he": "דעשה דרבים דחי ל\"ת אף על גב דבעידנא דמיעקר לאו לא מקיים עשה",
+   "note": "The Magen Avraham brings the question and the answer from the Shibbolei HaLeket. There (294:3) the answer is anonymous, 'and they explain'; Rabbeinu Tam is named in the next paragraph (294:4), on another question."
+  },
+  {
+   "id": "p_shibbolei_shofar",
+   "authority": "shibbolei_haleket",
+   "case": "shofar_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shibbolei HaLeket 294:3"
+   ],
+   "quote_he": "יום טוב עשה ולא תעשה ושופר עשה ולא אתי עשה ודחי עשה ולא תעשה",
+   "note": "Some wonder, he writes, why this reason is needed, since the shofar is not blown when the prohibition is broken. 'And they explain that a commandment of the public sets aside a prohibition' even so."
+  },
+  {
+   "id": "p_rambam_shofar",
+   "authority": "rambam",
+   "case": "shofar_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Shofar, Sukkah and Lulav 1:4"
+   ],
+   "quote_he": "מפני שתקיעת שופר מצות עשה ויום טוב עשה ולא תעשה ואין עשה דוחה לא תעשה ועשה"
+  },
+  {
+   "id": "p_sa_shofar",
+   "authority": "shulchan_arukh",
+   "case": "shofar_holy_day",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 586:21",
+    "Magen Avraham 586:23"
+   ],
+   "quote_he": "משום די\"ט עשה ול\"ת הוא ואין עשה דשופר דחי ל\"ת ועשה",
+   "note": "The Shulchan Arukh: 'one does not break a holy day for the shofar, even by what the Sages forbade'. Through a non-Jew he allows it, as a law of the Sages upon a law of the Sages. The reason is the Magen Avraham's."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_shofar",
+   "type": "rules_like",
+   "from": "p_rambam_shofar",
+   "to": "p_mishna_shofar",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 1:4:1"
+   ],
+   "quote_he": "שופר עשה הוא וי\"ט עשה ולא תעשה ואין עשה דוחה ל\"ת ועשה",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

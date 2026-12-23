@@ -1,0 +1,160 @@
+{
+ "case": {
+  "id": "leper_kohen",
+  "title": "The leper kohen's beard",
+  "summary": "A leper who is a kohen must shave his beard with a razor, though the Torah forbids kohanim to do so.",
+  "refs": [
+   "Yevamot 5a:5",
+   "Yevamot 5a:7",
+   "Nazir 40b:4",
+   "Nazir 58b:1",
+   "Nazir 58b:2"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "applies": "some",
+   "both": "no",
+   "place": "outside"
+  },
+  "features_note": "A positive commandment beside it, for kohanim only: 'a kohen, whose prohibition is not equal for all' (Nazir 58b:2), brought as a case where a positive commandment sets aside a prohibition and a positive commandment (58b:1). The sugya in Yevamot 5a speaks only of the prohibition; Tosafot (5a:7:1) and the Rashba (5a:4) ask why. It must be a razor (Nazir 40b:4-6, 41a:1), so both cannot be kept."
+ },
+ "positions": [
+  {
+   "id": "p_bar_beard",
+   "authority": "baraita_leper_beard",
+   "case": "leper_kohen",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5a:5"
+   ],
+   "quote_he": "שומע אני אף כהן מצורע כן — תלמוד לומר ״זקנו״"
+  },
+  {
+   "id": "p_gem_beard",
+   "authority": "gemara_yevamot_3b",
+   "case": "leper_kohen",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "applies": [
+      "some"
+     ]
+    },
+    "text": "The verse is needed for the kohanim themselves, so it teaches only of a prohibition that is not for everyone."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5a:7"
+   ],
+   "quote_he": "אפילו לאו שאין שוה בכל לא דחי, קא משמע לן דדחי"
+  },
+  {
+   "id": "p_gem_naz_beard",
+   "authority": "gemara_nazir_58a",
+   "case": "leper_kohen",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "applies": [
+      "some"
+     ]
+    },
+    "text": "The prohibition is not for everyone. Elsewhere a commandment does not set aside a prohibition and a positive commandment."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nazir 58b:1",
+    "Nazir 58b:2"
+   ],
+   "quote_he": "מה לכהן שכן לאו שאינו שוה בכל",
+   "note": "Asked: if so, let the whole Torah learn from the kohen that it does set aside both! This is the answer."
+  },
+  {
+   "id": "p_rabbanan_naz_beard",
+   "authority": "rabbanan_nazir_40b",
+   "case": "leper_kohen",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nazir 40b:4"
+   ],
+   "quote_he": "יכול אפילו מצורע כן — תלמוד לומר: ״זקנו״",
+   "note": "They need this verse to show that he must use a razor (40b:5-8)."
+  },
+  {
+   "id": "p_ri_beard",
+   "authority": "ri",
+   "case": "leper_kohen",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "applies": [
+      "some"
+     ]
+    },
+    "text": "It does not bind women at all. A widow forbidden to a High Priest counts as equal for all, since she sins too."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Yevamot 5a:7:1"
+   ],
+   "quote_he": "דלאו ועשה דגילוח הוה טפי אין שוה בכל שאין שוה בכל נשים",
+   "note": "Tosafot also bring another view: a leper's commandment is stronger than others because it makes peace between him and his wife."
+  },
+  {
+   "id": "p_rashba_beard",
+   "authority": "rashba",
+   "case": "leper_kohen",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Yevamot 5a:4"
+   ],
+   "quote_he": "דזקנו דכהן אצטריך לאשמועינן דאתי עשה דגילוח ודחי עשה ולא תעשה דכהן, דהא בעלמא לא דחי",
+   "note": "He calls this 'the truth of the matter', and explains that the sugya in Yevamot had not yet thought of it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_beard_limit",
+   "type": "defeats_inference",
+   "from": "p_gem_beard",
+   "to": "p_rabbanan_src_beard",
+   "refs": [
+    "Yevamot 5a:7"
+   ],
+   "quote_he": "ואכתי איצטריך, סלקא דעתך אמינא: שאני כהנים",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_naz_beard_rl",
+   "type": "follows_from",
+   "from": "p_rabbanan_naz_beard",
+   "to": "p_rl_rule",
+   "refs": [
+    "Nazir 41a:1",
+    "Nazir 41a:2"
+   ],
+   "quote_he": "מצוה קא עביד, מדלא כתיב ״תער״, כריש לקיש",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "note": "The Gemara proves that the leper must use a razor: if another tool were enough, both could be kept, and by the rule of Resh Lakish the verse would not have let him use a razor. The row itself rests on the verse."
+  }
+ ]
+}

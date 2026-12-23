@@ -1,0 +1,266 @@
+{
+ "case": {
+  "id": "burning_holy",
+  "title": "Burning holy things, holy day",
+  "summary": "Offerings that were left over or defiled must be burned. They are not burned on a holy day.",
+  "refs": [
+   "Shabbat 24b:6",
+   "Shabbat 25a:1",
+   "Pesachim 83a:4",
+   "Pesachim 83b:11",
+   "Pesachim 84a:2"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "applies": "all",
+   "both": "later",
+   "place": "outside"
+  },
+  "features_note": "'A holy day is a positive commandment and a prohibition': this is Rav Ashi's, the Gemara's last answer (Shabbat 25a:1, Pesachim 84a:2), and the Rambam's (Rest on a Holiday 3:8). Tosafot disagree whether Rava agrees (Shabbat 24b:8:1 and Pesachim 84a:1:1, he does; Beitzah 8b:8:1, he does not). He can keep both by waiting: 'he can burn it after the holy day' (Tosafot, Yevamot 5b:5:2)."
+ },
+ "positions": [
+  {
+   "id": "p_gem_burning_q",
+   "authority": "gemara_pesachim_83b",
+   "case": "burning_holy",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 83b:11"
+   ],
+   "quote_he": "ואמאי? ניתי עשה וידחי לא תעשה"
+  },
+  {
+   "id": "p_burn_chizkiyah",
+   "authority": "mishna_pesachim_83a",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'until morning', written twice, gives a second morning for the burning.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "chizkiyah",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 24b:6",
+    "Pesachim 83b:12"
+   ],
+   "quote_he": "בא הכתוב ליתן לו בקר שני לשריפתו"
+  },
+  {
+   "id": "p_burn_abaye",
+   "authority": "mishna_pesachim_83a",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'the burnt offering of Shabbat on its Shabbat', and not a weekday's on a holy day.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 24b:7",
+    "Pesachim 83b:13"
+   ],
+   "quote_he": "עולת שבת בשבתו"
+  },
+  {
+   "id": "p_burn_rava",
+   "authority": "mishna_pesachim_83a",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'that alone may be done for you'.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 24b:8",
+    "Pesachim 83b:14",
+    "Pesachim 84a:1"
+   ],
+   "quote_he": "ולא מילה שלא בזמנה",
+   "note": "The Ri (Tosafot, Shabbat 24b:8:1): Rava himself did not speak of burning holy things, only of late circumcision; the Gemara brings his words here because this follows from them."
+  },
+  {
+   "id": "p_burn_ashi",
+   "authority": "mishna_pesachim_83a",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "'A rest' is a positive commandment, so a holy day has both."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 84a:2",
+    "Shabbat 25a:1"
+   ],
+   "quote_he": "״שבתון״ דיום טוב — עשה הוא, ואין עשה דוחה לא תעשה ועשה"
+  },
+  {
+   "id": "p_rashi_burning",
+   "authority": "rashi",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Shabbat 25a:1:2"
+   ],
+   "quote_he": "דבאש תשרופו דוחה יו\"ט דהוא לא תעשה ועשה"
+  },
+  {
+   "id": "p_tos_burning",
+   "authority": "tosafot",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "both": [
+      "later"
+     ]
+    },
+    "text": "It can be done after the holy day."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Yevamot 5b:5:2"
+   ],
+   "quote_he": "דשאני התם דלא בטלה מצותו בכך ויכול לשורפו אחר יו\"ט",
+   "note": "Their question: why learn from fringes that a commandment does set aside, and not from here that it does not? They add that without the verse of the second morning they would not have made this distinction, and would have said that it does set aside."
+  },
+  {
+   "id": "p_rambam_burning",
+   "authority": "rambam",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Rest on a Holiday 3:8"
+   ],
+   "quote_he": "ועשית מלאכה שאינה לצרך אכילה וכיוצא בהן עשה ולא תעשה ואין עשה דוחה את לא תעשה ועשה"
+  },
+  {
+   "id": "p_sa_burning",
+   "authority": "shulchan_arukh",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": "He gives no reason; he adds that it is left until the evening and burned then.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 506:4"
+   ],
+   "quote_he": "שאין שורפין קדשים בי\"ט אלא מניחה עד הערב ושורפה",
+   "note": "Of impure halla set apart on the holy day."
+  },
+  {
+   "id": "p_meiri_burning",
+   "authority": "meiri",
+   "case": "burning_holy",
+   "stance": "ein",
+   "conditions": "The Torah showed it here: 'until morning', written twice, gives a second morning for the burning.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 132b:2"
+   ],
+   "quote_he": "והנותר ממנו עד בקר ליתן בקר שני לשריפתו שאין שורפין קדשים ביום טוב",
+   "note": "An exception. By his rule a commandment sets aside even a prohibition joined to a positive commandment."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_burn_alt0",
+   "type": "alternative_reading",
+   "from": "p_burn_ashi",
+   "to": "p_burn_chizkiyah",
+   "refs": [
+    "Shabbat 24b:6"
+   ],
+   "quote_he": "אמר חזקיה, וכן תנא דבי חזקיה, אמר קרא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_burn_alt1",
+   "type": "alternative_reading",
+   "from": "p_burn_ashi",
+   "to": "p_burn_abaye",
+   "refs": [
+    "Shabbat 24b:7"
+   ],
+   "quote_he": "אביי אמר, אמר קרא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_burn_alt2",
+   "type": "alternative_reading",
+   "from": "p_burn_ashi",
+   "to": "p_burn_rava",
+   "refs": [
+    "Shabbat 24b:8"
+   ],
+   "quote_he": "רבא אמר, אמר קרא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_burn_q",
+   "type": "defeats_inference",
+   "from": "p_burn_ashi",
+   "to": "p_gem_burning_q",
+   "refs": [
+    "Pesachim 84a:2"
+   ],
+   "quote_he": "רב אשי אמר: ״שבתון״ דיום טוב — עשה הוא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_burning",
+   "type": "rules_like",
+   "from": "p_rambam_burning",
+   "to": "p_burn_ashi",
+   "refs": [
+    "Mishneh Torah, Rest on a Holiday 3:8"
+   ],
+   "quote_he": "ואין עשה דוחה את לא תעשה ועשה",
+   "evidence": "explicit",
+   "according_to": "self"
+  }
+ ]
+}

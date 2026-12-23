@@ -1,0 +1,90 @@
+{
+ "case": {
+  "id": "honour_cook",
+  "title": "Parent orders Shabbat cooking",
+  "summary": "His father told him to slaughter or cook for him on Shabbat. Does honouring parents set aside a labour that carries karet?",
+  "refs": [
+   "Yevamot 5b:12",
+   "Yevamot 5b:13",
+   "Yevamot 5b:14"
+  ],
+  "features": {
+   "prohibition": "karet",
+   "applies": "all",
+   "place": "outside"
+  },
+  "features_note": "Slaughtering and cooking are labours of karet; this is the reading the Gemara first proposes (Yevamot 5b:14). Rashi (6a:5:1) and the Ri (Tosafot 6a:6:1) differ over whether breaking Shabbat is here the only way to do the commandment or only a step to it, so both features are left blank."
+ },
+ "positions": [
+  {
+   "id": "p_bar_cook",
+   "authority": "baraita_honour_shabbat",
+   "case": "honour_cook",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'all of you owe Me honour'.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5b:13",
+    "Yevamot 5b:14"
+   ],
+   "quote_he": "מאי לאו דאמר ליה: שחוט לי, בשל לי"
+  },
+  {
+   "id": "p_gem_cook",
+   "authority": "gemara_yevamot_3b",
+   "case": "honour_cook",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5b:14"
+   ],
+   "quote_he": "וטעמא דכתב רחמנא ״את שבתותי תשמורו״, הא לאו הכי — דחי",
+   "note": "The inference: a verse was needed to forbid it, so elsewhere a commandment does set aside karet."
+  },
+  {
+   "id": "p_rashi_cook",
+   "authority": "rashi",
+   "case": "honour_cook",
+   "stance": "ein",
+   "conditions": "A verse says so here; without it we would think that honour does set aside Shabbat, since there is no other way to do it.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Yevamot 6a:5:1"
+   ],
+   "quote_he": "בעקירת לא תעשה הוא מקיים עשה דכיבוד וזהו הכשר קיומו ואי אפשר לקיימו בלא עקירת לאו",
+   "note": "Rashi keeps the reading of cooking in the conclusion. In levirate marriage, he says, halitza is another way, so nothing can be learned for it."
+  },
+  {
+   "id": "p_rashba_cook",
+   "authority": "rashba",
+   "case": "honour_cook",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "karet"
+     ]
+    },
+    "text": "The prohibition carries karet."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Yevamot 6a:1"
+   ],
+   "quote_he": "דמהיכי תיתי דאתי עשה ודחי לאו חמור שיש בו כרת",
+   "note": "No verse would be needed to say that karet is not set aside; that is why the verse, if it spoke of cooking, would teach the opposite for other cases."
+  }
+ ],
+ "links": []
+}

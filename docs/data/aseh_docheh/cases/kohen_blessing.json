@@ -1,0 +1,63 @@
+{
+ "case": {
+  "id": "kohen_blessing",
+  "title": "Kohen defiled for priestly blessing",
+  "summary": "May a kohen become impure for the dead in order to go and bless the people?",
+  "refs": [
+   "Jerusalem Talmud Berakhot 3:1:19",
+   "Jerusalem Talmud Nazir 7:1:11"
+  ],
+  "features": {
+   "applies": "some",
+   "place": "outside"
+  },
+  "features_note": "The prohibition binds only kohanim. The Yerushalmi calls it only a prohibition; the Bavli counts a positive commandment beside it (Bava Metzia 30a:16), so that is left blank. It does not say whether both can be kept, or speak of the moment. The parallel in Nazir asks it of a High Priest."
+ },
+ "positions": [
+  {
+   "id": "p_gedila_blessing",
+   "authority": "gedila_brother_r_abba",
+   "case": "kohen_blessing",
+   "stance": "yesh",
+   "according_to": "r_acha_yerushalmi",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Berakhot 3:1:19",
+    "Jerusalem Talmud Nazir 7:1:11"
+   ],
+   "quote_he": "וסבר מימר שמצות עשה דוחה למצות לא תעשה",
+   "note": "He told R. Yose in the name of R. Aha that a kohen may. R. Aha denies it, and supplies the reasoning: the man heard from him only the teaching that a kohen who stands in the synagogue and does not bless breaks a positive commandment, and thought that it sets aside the prohibition."
+  },
+  {
+   "id": "p_acha_blessing",
+   "authority": "r_acha_yerushalmi",
+   "case": "kohen_blessing",
+   "stance": "ein",
+   "conditions": "He gives no reason.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Berakhot 3:1:19",
+    "Jerusalem Talmud Nazir 7:1:11"
+   ],
+   "quote_he": "אנא לא אמרית ליה כלום. אייתוניה ואנא אלקוניה",
+   "note": "He says of the one who reported it: 'bring him and I will have him flogged'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_blessing",
+   "type": "opposes",
+   "from": "p_acha_blessing",
+   "to": "p_gedila_blessing",
+   "refs": [
+    "Jerusalem Talmud Berakhot 3:1:19"
+   ],
+   "quote_he": "אנא לא אמרית ליה כלום",
+   "evidence": "explicit"
+  }
+ ]
+}

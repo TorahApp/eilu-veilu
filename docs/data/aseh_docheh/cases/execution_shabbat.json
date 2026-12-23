@@ -1,0 +1,147 @@
+{
+ "case": {
+  "id": "execution_shabbat",
+  "title": "Execution on Shabbat",
+  "summary": "A court sentenced a kohen's daughter to be burned. Burning is a labour of karet on Shabbat, and 'he shall be put to death' is a positive commandment.",
+  "refs": [
+   "Yevamot 6b:4",
+   "Yevamot 6b:9",
+   "Yevamot 6b:11",
+   "Yevamot 6b:16",
+   "Yevamot 7a:5",
+   "Yevamot 7a:7"
+  ],
+  "features": {
+   "prohibition": "karet",
+   "applies": "all",
+   "place": "outside"
+  },
+  "features_note": "The Gemara takes the burning to carry karet, by R. Natan's view of kindling or as boiling the lead (Yevamot 6b:12-15; Rashi 6b:12:1; 7a:6). Whether the court can wait for the next day is disputed in Tosafot (Yevamot 5b:5:2), so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_disciple_exec",
+   "authority": "disciple_r_yishmael_6b",
+   "case": "execution_shabbat",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'you shall not burn a fire in all your dwellings', which teaches of the courts.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 6b:9",
+    "Yevamot 6b:10",
+    "Yevamot 6b:11"
+   ],
+   "quote_he": "ואמר רחמנא: ״לא תבערו״"
+  },
+  {
+   "id": "p_disciple_first",
+   "authority": "disciple_r_yishmael_6b",
+   "case": "execution_shabbat",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 7a:5"
+   ],
+   "quote_he": "אבל מיתת בית דין דחי שבת, דאתי עשה ודחי לא תעשה",
+   "note": "The first step of his argument, as the Gemara first understood it. Then he turned: do we ever hear this of a prohibition with karet? And turned again: a prohibition is always stricter than a positive commandment and still gives way, so 'what is a small strictness to me and what a great one?' (7a:6-7)."
+  },
+  {
+   "id": "p_disciple_shimi",
+   "authority": "disciple_r_yishmael_6b",
+   "case": "execution_shabbat",
+   "stance": "not_this_principle",
+   "according_to": "rav_shimi_b_ashi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yevamot 6b:16",
+    "Yevamot 7a:1"
+   ],
+   "quote_he": "האי תנא לא משום דאתי עשה ודחי לא תעשה, אלא משום דמייתי מקל וחומר",
+   "note": "Rav Shimi bar Ashi: the first step was an argument from the lighter to the stricter. A murderer is taken from the altar, the service sets aside Shabbat, so the execution should set it aside too."
+  },
+  {
+   "id": "p_gem_exec",
+   "authority": "gemara_yevamot_3b",
+   "case": "execution_shabbat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 6b:12"
+   ],
+   "quote_he": "וטעמא דכתב רחמנא ״לא תבערו״, הא לאו הכי — דחי",
+   "note": "The Gemara first answers that this follows R. Yose, for whom kindling is a prohibition alone. That is turned back: the court's burning is the boiling of a lead wick, a full labour, which Rav Sheshet compares to boiling dyes (6b:13-15)."
+  },
+  {
+   "id": "p_gem_exec_answer",
+   "authority": "gemara_yevamot_3b",
+   "case": "execution_shabbat",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 6b:16"
+   ],
+   "quote_he": "אמר רב שימי בר אשי: האי תנא לא משום דאתי עשה ודחי לא תעשה",
+   "note": "By the answer of Rav Shimi bar Ashi nothing can be learned from here for the rule."
+  },
+  {
+   "id": "p_rambam_exec",
+   "authority": "rambam",
+   "case": "execution_shabbat",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'you shall not burn a fire', a warning to the court.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbath 24:7"
+   ],
+   "quote_he": "אף על פי שהענש מצות עשה אינה דוחה שבת"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_exec_verse",
+   "type": "defeats_inference",
+   "from": "p_disciple_exec",
+   "to": "p_disciple_first",
+   "refs": [
+    "Yevamot 7a:7"
+   ],
+   "quote_he": "תלמוד לומר: ״לא תבערו״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_exec_alt",
+   "type": "alternative_reading",
+   "from": "p_disciple_shimi",
+   "to": "p_disciple_first",
+   "refs": [
+    "Yevamot 6b:16"
+   ],
+   "quote_he": "והכי קאמר: מה אני מקיים",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_exec_limit",
+   "type": "defeats_inference",
+   "from": "p_gem_exec_answer",
+   "to": "p_gem_exec",
+   "refs": [
+    "Yevamot 6b:16"
+   ],
+   "quote_he": "האי תנא לא משום דאתי עשה ודחי לא תעשה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "case": {
+  "id": "honour_drive",
+  "title": "Parent orders leading animal",
+  "summary": "His father told him to lead a laden animal on Shabbat, a prohibition without karet, in order to bring him food.",
+  "refs": [
+   "Yevamot 6a:1",
+   "Yevamot 6a:2",
+   "Yevamot 6a:5",
+   "Yevamot 6a:6"
+  ],
+  "features": {
+   "prohibition": "plain",
+   "applies": "all",
+   "moment": "before",
+   "place": "outside"
+  },
+  "features_note": "'The prohibition of leading a laden animal' (Yevamot 6a:1) is weighed as a prohibition alone (6a:2). Rabbeinu Yonah holds that Shabbat's positive commandment does not cover it (the Rashba, 6a:2); the Ri, that beside the honour of parents it counts as nothing (Tosafot 6a:2:1). It comes before the commandment: 'when he sets aside the prohibition he does not do the commandment itself' (the Rashba, 6a:6, after Rabbeinu Chananel). Rashi reads the end of the sugya as speaking of cooking."
+ },
+ "positions": [
+  {
+   "id": "p_bar_drive",
+   "authority": "baraita_honour_shabbat",
+   "case": "honour_drive",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'all of you owe Me honour'.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5b:13",
+    "Yevamot 6a:1"
+   ],
+   "quote_he": "לאו דמחמר, ואפילו הכי לא דחי"
+  },
+  {
+   "id": "p_gem_drive",
+   "authority": "gemara_yevamot_3b",
+   "case": "honour_drive",
+   "stance": "ein",
+   "conditions": "The forbidden act only prepares for the commandment.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 6a:5",
+    "Yevamot 6a:6"
+   ],
+   "quote_he": "מה להנך שכן הכשר מצוה"
+  },
+  {
+   "id": "p_rch_drive",
+   "authority": "r_chananel",
+   "case": "honour_drive",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "moment": [
+      "before"
+     ]
+    },
+    "text": "While he breaks the prohibition he is not yet feeding or clothing his father."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Yevamot 6a:6:1"
+   ],
+   "quote_he": "דמה לכיבוד שכן הכשר מצוה כשמחמר ומטמא ומניח מלהחזיר אבדה"
+  },
+  {
+   "id": "p_rashba_drive",
+   "authority": "rashba",
+   "case": "honour_drive",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "moment": [
+      "before"
+     ]
+    },
+    "text": "When he sets aside the prohibition he does not do the commandment itself."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Yevamot 6a:6"
+   ],
+   "quote_he": "שאני הכא דאין בטולו אלא הכשר מצוה בלבד, ובשעה שמבטל הלאו לא מקיים העשה ממש",
+   "note": "He follows Rabbeinu Chananel, and rejects the way Rashi explains it."
+  },
+  {
+   "id": "p_ri_drive",
+   "authority": "ri",
+   "case": "honour_drive",
+   "stance": "ein",
+   "conditions": "The Torah ruled it for the honour of parents in every case, even where he is doing the commandment itself.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Yevamot 6a:6:1"
+   ],
+   "quote_he": "דכיבוד אב אפי' עוסק בגוף מצוה לא דחי דבכל ענין קא פסיק שלא ישמע לו",
+   "note": "Because honour is mostly done by way of preparing for it. For other commandments, he says, the fringes teach that one who is doing the commandment itself does set the prohibition aside."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_drive_cook",
+   "type": "defeats_inference",
+   "from": "p_bar_drive",
+   "to": "p_gem_cook",
+   "refs": [
+    "Yevamot 6a:1"
+   ],
+   "quote_he": "לאו דמחמר, ואפילו הכי לא דחי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_drive_rule",
+   "type": "contradicts",
+   "from": "p_gem_drive",
+   "to": "p_gem_rule",
+   "refs": [
+    "Yevamot 6a:2"
+   ],
+   "quote_he": "אלא דקיימא לן דאתי עשה ודחי לא תעשה, ליגמר מהכא דלא לידחי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Yevamot 6a:3",
+     "Yevamot 6a:5",
+     "Yevamot 6a:6"
+    ],
+    "quote_he": "מה להנך שכן הכשר מצוה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "First answer: the prohibitions of Shabbat are stricter. Turned away, since the baraita puts them beside other prohibitions. Second: here the act is only a preparation for the commandment."
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "case": {
+  "id": "circumcision_shabbat",
+  "title": "Circumcision on Shabbat",
+  "summary": "Circumcision on the eighth day is done on Shabbat, though wounding is a labour that carries karet.",
+  "refs": [
+   "Yevamot 5b:6",
+   "Yevamot 5b:7",
+   "Yevamot 5b:11"
+  ],
+  "features": {
+   "prohibition": "karet",
+   "applies": "all",
+   "both": "no",
+   "place": "outside"
+  },
+  "features_note": "Shabbat carries karet (Rashi, Yevamot 5b:7:1). Both cannot be kept: the commandment on its day can be done only by putting Shabbat aside (the Rashba, Yevamot 6a:6)."
+ },
+ "positions": [
+  {
+   "id": "p_gem_milah_src",
+   "authority": "gemara_yevamot_3b",
+   "case": "circumcision_shabbat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5b:7"
+   ],
+   "quote_he": "וכי תימא נילף ממילה",
+   "note": "Proposed as a source for every prohibition with karet."
+  },
+  {
+   "id": "p_gem_milah",
+   "authority": "gemara_yevamot_3b",
+   "case": "circumcision_shabbat",
+   "stance": "yesh",
+   "conditions": "Thirteen covenants were made over circumcision. Also, it was given before Sinai.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5b:7",
+    "Yevamot 5b:11"
+   ],
+   "quote_he": "מה למילה, שכן נכרתו עליה שלש עשרה בריתות"
+  },
+  {
+   "id": "p_rambam_milah_shabbat",
+   "authority": "rambam",
+   "case": "circumcision_shabbat",
+   "stance": "yesh",
+   "conditions": "The commandment itself carries karet.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Circumcision 1:9",
+    "Mishneh Torah, Sabbath 19:20"
+   ],
+   "quote_he": "שאין מצות עשה שאין בה כרת דוחה שבת",
+   "note": "He writes that circumcision in its time sets aside Shabbat, and elsewhere that no positive commandment without karet does. That the first rests on the second is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_milah_limit",
+   "type": "defeats_inference",
+   "from": "p_gem_milah",
+   "to": "p_gem_milah_src",
+   "refs": [
+    "Yevamot 5b:7"
+   ],
+   "quote_he": "מה למילה, שכן נכרתו עליה שלש עשרה בריתות",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

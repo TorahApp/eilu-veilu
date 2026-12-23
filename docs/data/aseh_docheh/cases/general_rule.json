@@ -1,0 +1,534 @@
+{
+ "case": {
+  "id": "general_rule",
+  "title": "The general rule",
+  "summary": "The rule itself, apart from any one commandment: a positive commandment that can be done only by breaking a prohibition.",
+  "refs": [
+   "Yevamot 3b:17",
+   "Yevamot 5b:6",
+   "Shabbat 133a:8",
+   "Shabbat 132b:15",
+   "Zevachim 97b:4"
+  ],
+  "features": {
+   "prohibition": "plain",
+   "applies": "all",
+   "both": "no",
+   "moment": "same",
+   "place": "outside"
+  },
+  "features_note": "These are the terms under which the Gemara states the rule: 'a prohibition alone' (Yevamot 3b:17, 5b:6), one that applies to everyone (Yevamot 5a:4-6), where the two cannot both be kept (Shabbat 133a:8), at one moment (Shabbat 132b:15), and outside the Temple (Zevachim 97b:4). A row that sets fewer terms says nothing of the others."
+ },
+ "positions": [
+  {
+   "id": "p_gem_rule",
+   "authority": "gemara_yevamot_3b",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "plain"
+     ]
+    },
+    "text": "The prohibition stands alone."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5b:6"
+   ],
+   "quote_he": "אשכחן דאתי עשה ודחי לא תעשה גרידא"
+  },
+  {
+   "id": "p_ri_karet",
+   "authority": "baraita_yevamot_3b",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "plain",
+      "karet"
+     ]
+    },
+    "text": "Even a prohibition with karet, unless a verse forbids it."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ri",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Yevamot 3b:16:1"
+   ],
+   "quote_he": "סבר האי תנא עשה דוחה לא תעשה שיש בו כרת ולא צריך קרא להיתירא",
+   "note": "So the Ri explains the one who asks in the sugya: otherwise the Tanna would have read 'beside her' as permitting the wife's sister. Rava answers him, he says, that the truth is not so."
+  },
+  {
+   "id": "p_rava_karet_rule",
+   "authority": "rava",
+   "case": "general_rule",
+   "stance": "ein",
+   "conditions": "The prohibition carries karet.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 8a:9"
+   ],
+   "quote_he": "דאין עשה דוחה לא תעשה שיש בו כרת"
+  },
+  {
+   "id": "p_rabbanan_src_head",
+   "authority": "rabbanan_yevamot_5a",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5a:2"
+   ],
+   "quote_he": "נפקא להו מ״ראשו״",
+   "note": "First proposal: the whole Torah learns the rule from the leper who shaves the corners of his head."
+  },
+  {
+   "id": "p_rabbanan_src_beard",
+   "authority": "rabbanan_yevamot_5a",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5a:5",
+    "Yevamot 5a:6"
+   ],
+   "quote_he": "ואם אינו ענין ללאו שאין שוה בכל, תנהו ענין ללאו השוה בכל",
+   "note": "Second proposal: the kohen's beard. The head already teaches a prohibition that is not for everyone, so the beard is free to teach one that is."
+  },
+  {
+   "id": "p_rabbanan_src_nazir",
+   "authority": "rabbanan_yevamot_5a",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5a:8"
+   ],
+   "quote_he": "אלא, אתיא מ״ראשו״ דהך תנא",
+   "note": "Third proposal: the nazir who is a leper."
+  },
+  {
+   "id": "p_rabbanan_src",
+   "authority": "rabbanan_yevamot_5a",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5a:11",
+    "Yevamot 5b:1",
+    "Yevamot 5b:5"
+   ],
+   "quote_he": "אלא: כולה מ״שעטנז״ נפקא",
+   "note": "The Gemara goes back to the first verse, wool and linen beside fringes: words in it are free for this teaching even for those who do not read the verse as the school of R. Yishmael does."
+  },
+  {
+   "id": "p_rl_rule",
+   "authority": "reish_lakish",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "no"
+     ]
+    },
+    "text": "Only where the two cannot both be kept."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shabbat 133a:8",
+    "Nazir 41a:2",
+    "Menachot 40a:7",
+    "Yevamot 20b:16"
+   ],
+   "quote_he": "אם אתה יכול לקיים שניהם מוטב, ואם לאו — יבא עשה וידחה לא תעשה"
+  },
+  {
+   "id": "p_ashi_rule",
+   "authority": "rav_ashi",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "moment": [
+      "same"
+     ]
+    },
+    "text": "Only where the commandment is done at the moment that the prohibition is broken."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shabbat 132b:15"
+   ],
+   "quote_he": "דבעידנא דמתעקר לאו — קא מוקים עשה"
+  },
+  {
+   "id": "p_rt_public",
+   "authority": "rabbeinu_tam",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "plain"
+     ],
+     "moment": [
+      "same",
+      "before"
+     ]
+    },
+    "text": "A commandment of the public sets aside a prohibition alone even where it is not done at the moment that the prohibition is broken."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 446:2"
+   ],
+   "quote_he": "דעשה דרבים דחי ל\"ת אף על גב דבעידנא דמיעקר לאו לא מקיים עשה",
+   "note": "The Magen Avraham brings it in Rabbeinu Tam's name. In the Shibbolei HaLeket (294:3), from which he takes it, those who explain so are not named."
+  },
+  {
+   "id": "p_bar_nazir_rule",
+   "authority": "baraita_leper_nazir",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "plain"
+     ]
+    },
+    "text": "The prohibition stands alone."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nazir 58a:5",
+    "Nazir 58a:6"
+   ],
+   "quote_he": "יליף מ״גדילים״",
+   "note": "The view that reads 'his head' of the nazir: from there it learns of a prohibition and a positive commandment, and from the fringes it learns the plain rule."
+  },
+  {
+   "id": "p_bar_head_rule",
+   "authority": "baraita_leper_head",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "plain"
+     ]
+    },
+    "text": "The prohibition stands alone."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nazir 58a:7",
+    "Nazir 58a:10"
+   ],
+   "quote_he": "ומאן דנפקא ליה מ״ראשו״, מאי טעמא לא נפקא ליה מ״גדילים״",
+   "note": "The view that reads 'his head' of rounding: from there it learns the plain rule. It uses the verse of the fringes for Rava's teaching, that wool and linen threads exempt a garment of any kind (58a:7-9). The sugya in Yevamot 5a turns this source aside."
+  },
+  {
+   "id": "p_yona_rule",
+   "authority": "r_yona",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Challah 2:1:5"
+   ],
+   "quote_he": "מצות עשה דוחה בלא תעשה אף על פי שאינה כתובה בצידה",
+   "note": "The Yerushalmi quotes his rule. The same words are quoted in Beitzah 1:3:5."
+  },
+  {
+   "id": "p_yose_rule",
+   "authority": "r_yose_amora",
+   "case": "general_rule",
+   "stance": "ein",
+   "conditions": "Except where the commandment is written beside the prohibition.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Challah 2:1:5"
+   ],
+   "quote_he": "אין מצות עשה דוחה למצוה בלא תעשה אלא אם כן היתה כתובה בצידה"
+  },
+  {
+   "id": "p_nissim_rule",
+   "authority": "rav_nissim_gaon",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "plain"
+     ]
+    },
+    "text": "A prohibition with no karet, no death by a court and no positive commandment added."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rav Nissim Gaon on Shabbat 133a:1"
+   ],
+   "quote_he": "שכשאירע עם מצות עשה במקום אחד נקיים מצות עשה ולא נחוש לאזהרת לאו",
+   "note": "He explains why the lighter sets aside the heavier: every such prohibition was said on this condition from the start, 'for the warning of the prohibition was said on this condition'."
+  },
+  {
+   "id": "p_ramban_rule",
+   "authority": "ramban",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ramban on Exodus 20:8:1"
+   ],
+   "quote_he": "ולכך אמרו דאתי עשה ודחי לא תעשה",
+   "note": "His reason: a positive commandment comes from love of God and a prohibition from fear, and love is greater than fear."
+  },
+  {
+   "id": "p_rashi_rule",
+   "authority": "rashi",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Yevamot 4a:1:1"
+   ],
+   "quote_he": "אלמא אתי עשה ודחי לא תעשה"
+  },
+  {
+   "id": "p_rif_rule",
+   "authority": "rif",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "no"
+     ]
+    },
+    "text": "Only where the two cannot both be kept."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Yevamot 4b:10",
+    "Rif Yevamot 5a:1"
+   ],
+   "quote_he": "ואם לאו יבא עשה וידחה לא תעשה"
+  },
+  {
+   "id": "p_rosh_rule",
+   "authority": "rosh",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "no"
+     ]
+    },
+    "text": "Only where the two cannot both be kept."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Yevamot 2:3:2"
+   ],
+   "quote_he": "אם אתה יכול לקיים שניהם מוטב ואם לאו יבא עשה וידחה לא תעשה"
+  },
+  {
+   "id": "p_meiri_rule",
+   "authority": "meiri",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "no"
+     ],
+     "moment": [
+      "same"
+     ],
+     "prohibition": [
+      "plain",
+      "with_aseh"
+     ]
+    },
+    "text": "Where it cannot be done in another way and is done at the moment of the sin. On these terms it sets aside even a prohibition joined to a positive commandment, except where the Torah showed that it does not."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 132b:2"
+   ],
+   "quote_he": "אינה דוחה אלא בשאי אפשר לקיים בדרך אחרת ושתהא המצוה מתקיימת בשעת העבירה",
+   "note": "He counts burning leftovers and late circumcision on a holy day among the exceptions that the Torah showed."
+  },
+  {
+   "id": "p_mikraot_rule",
+   "authority": "mefarshei_mikraot_meiri",
+   "case": "general_rule",
+   "stance": "ein",
+   "conditions": "Except where the commandment is written beside the prohibition.",
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 132b:2"
+   ],
+   "quote_he": "שאין עשה דוחה את לא תעשה אא\"כ היתה כתובה בצדה",
+   "note": "The Meiri reports 'the sages who explain Scripture' without a name. It is R. Yose's rule in the Yerushalmi; that comparison is ours."
+  },
+  {
+   "id": "p_rambam_rule",
+   "authority": "rambam",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "no"
+     ]
+    },
+    "text": "Only where the two cannot both be kept."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Fringes 3:6",
+    "Mishneh Torah, Defilement by Leprosy 10:5"
+   ],
+   "quote_he": "וכל מקום שאתה מוצא עשה ולא תעשה אם יכול אתה לקים את שתיהן הרי מוטב. ואם לאו יבוא עשה וידחה את לא תעשה",
+   "note": "In Defilement by Leprosy 10:5 he says it with no terms: 'a positive commandment sets aside a prohibition everywhere'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_ri_karet",
+   "type": "opposes",
+   "from": "p_rava_karet_rule",
+   "to": "p_ri_karet",
+   "refs": [
+    "Tosafot on Yevamot 3b:16:1"
+   ],
+   "quote_he": "השיב לו רבא האמת דאינו כן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_public_ashi",
+   "type": "opposes",
+   "from": "p_rt_public",
+   "to": "p_ashi_rule",
+   "refs": [
+    "Magen Avraham 446:2"
+   ],
+   "quote_he": "דעשה דרבים דחי ל\"ת אף על גב דבעידנא דמיעקר לאו לא מקיים עשה",
+   "evidence": "commentator",
+   "note": "Both accept the rule. They part only over Rav Ashi's condition of one moment, from which this answer takes out a commandment of the public."
+  },
+  {
+   "id": "l_yona_yose",
+   "type": "opposes",
+   "from": "p_yona_rule",
+   "to": "p_yose_rule",
+   "refs": [
+    "Jerusalem Talmud Challah 2:1:5"
+   ],
+   "quote_he": "על דעתיה דרבי יוסי דו אמר אין מצות עשה דוחה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_rl",
+   "type": "rules_like",
+   "from": "p_rambam_rule",
+   "to": "p_rl_rule",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Fringes 3:6:1"
+   ],
+   "quote_he": "אלא כדר\"ל דאמר כ\"מ שאתה מוצא עשה ול\"ת",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  },
+  {
+   "id": "l_rule_from_fringes",
+   "type": "follows_from",
+   "from": "p_gem_rule",
+   "to": "p_gem_fringes",
+   "refs": [
+    "Yevamot 3b:17",
+    "Yevamot 4a:1"
+   ],
+   "quote_he": "לא תעשה גרידא מנלן דדחי",
+   "evidence": "explicit",
+   "basis": "derivation"
+  },
+  {
+   "id": "l_head_rule",
+   "type": "follows_from",
+   "from": "p_bar_head_rule",
+   "to": "p_bar_head",
+   "refs": [
+    "Nazir 58a:7",
+    "Nazir 58a:10"
+   ],
+   "quote_he": "דמפיק ל״ראשו״ ללאו גרידא",
+   "evidence": "stam_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

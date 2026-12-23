@@ -1,0 +1,86 @@
+{
+ "case": {
+  "id": "offerings_shabbat",
+  "title": "Offerings on Shabbat",
+  "summary": "The Passover offering and the daily offering are slaughtered on Shabbat, a labour that carries karet.",
+  "refs": [
+   "Yevamot 5b:8",
+   "Yevamot 5b:9",
+   "Yevamot 5b:10",
+   "Yevamot 5b:11"
+  ],
+  "features": {
+   "prohibition": "karet",
+   "applies": "all",
+   "place": "outside"
+  },
+  "features_note": "Shabbat carries karet (Yevamot 5b:6). The place is marked 'outside' because the prohibition is that of Shabbat, not a law of offerings. Whether both could be kept is not discussed."
+ },
+ "positions": [
+  {
+   "id": "p_gem_offer_src",
+   "authority": "gemara_yevamot_3b",
+   "case": "offerings_shabbat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5b:8",
+    "Yevamot 5b:9",
+    "Yevamot 5b:10"
+   ],
+   "quote_he": "מחדא לא אתיא, תיתי מתרתי",
+   "note": "The Passover offering, the daily offering, and then each pair of the three with circumcision, are proposed as the source for karet."
+  },
+  {
+   "id": "p_gem_offer",
+   "authority": "gemara_yevamot_3b",
+   "case": "offerings_shabbat",
+   "stance": "yesh",
+   "conditions": "Each has a strength of its own: the Passover offering carries karet, the daily offering is constant, both are for the Temple, and all of them came before Sinai.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5b:8",
+    "Yevamot 5b:9",
+    "Yevamot 5b:10",
+    "Yevamot 5b:11"
+   ],
+   "quote_he": "ומכולהו נמי, שכן ישנן לפני הדבור"
+  },
+  {
+   "id": "p_rambam_offer",
+   "authority": "rambam",
+   "case": "offerings_shabbat",
+   "stance": "yesh",
+   "conditions": "The commandment itself carries karet.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Paschal Offering 5:1",
+    "Mishneh Torah, Sabbath 19:20"
+   ],
+   "quote_he": "ודוחה את השבת שאין השני תשלומין לראשון אלא רגל בפני עצמו לפיכך חיבין עליו כרת",
+   "note": "Of the second Passover. We join it to his words in Sabbath 19:20, that no positive commandment without karet sets aside Shabbat."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_offer_limit",
+   "type": "defeats_inference",
+   "from": "p_gem_offer",
+   "to": "p_gem_offer_src",
+   "refs": [
+    "Yevamot 5b:10",
+    "Yevamot 5b:11"
+   ],
+   "quote_he": "ממילה ופסח — שכן כרת! מפסח ותמיד — שכן צורך גבוה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

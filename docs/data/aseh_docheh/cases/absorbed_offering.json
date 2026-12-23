@@ -1,0 +1,129 @@
+{
+ "case": {
+  "id": "absorbed_offering",
+  "title": "An offering that absorbed",
+  "summary": "Meat of a valid offering absorbed the taste of an invalid one. Eating holy meat is a commandment, and an invalid offering is forbidden.",
+  "refs": [
+   "Zevachim 97b:3",
+   "Zevachim 97b:4",
+   "Zevachim 97b:6"
+  ],
+  "features": {
+   "applies": "all",
+   "both": "no",
+   "moment": "same",
+   "place": "temple"
+  },
+  "features_note": "A prohibition of the Temple (Rava, Zevachim 97b:4). Rav Ashi adds a positive commandment, 'it shall be holy' (97b:6), and Rava speaks of a prohibition alone, so that is left blank. Both cannot be kept, since the taste is in the meat (97b:3); eating it is at once the commandment and the sin (Tosafot 97b:4:1 call the commandment 'eating holy things')."
+ },
+ "positions": [
+  {
+   "id": "p_gem_absorbed_q",
+   "authority": "gemara_zevachim_97b",
+   "case": "absorbed_offering",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 97b:4"
+   ],
+   "quote_he": "אמאי? וניתי עשה ולידחי את לא תעשה"
+  },
+  {
+   "id": "p_bar_absorbed_rava",
+   "authority": "baraita_zevachim_97b",
+   "case": "absorbed_offering",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "place": [
+      "temple"
+     ]
+    },
+    "text": "It is a prohibition of the Temple."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Zevachim 97b:3",
+    "Zevachim 97b:4"
+   ],
+   "quote_he": "אין עשה דוחה את לא תעשה שבמקדש",
+   "note": "His proof is R. Shimon b. Menasya's teaching on the marrow bone."
+  },
+  {
+   "id": "p_bar_absorbed_ashi",
+   "authority": "baraita_zevachim_97b",
+   "case": "absorbed_offering",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "'It shall be holy' is a positive commandment beside the prohibition."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Zevachim 97b:3",
+    "Zevachim 97b:6"
+   ],
+   "quote_he": "״יקדש״ עשה הוא, ואין עשה דוחה את לא תעשה ועשה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_absorbed_alt",
+   "type": "alternative_reading",
+   "from": "p_bar_absorbed_ashi",
+   "to": "p_bar_absorbed_rava",
+   "refs": [
+    "Zevachim 97b:6"
+   ],
+   "quote_he": "רב אשי אמר: ״יקדש״ עשה הוא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_absorbed_1",
+   "type": "defeats_inference",
+   "from": "p_bar_absorbed_rava",
+   "to": "p_gem_absorbed_q",
+   "refs": [
+    "Zevachim 97b:4"
+   ],
+   "quote_he": "אמר רבא: אין עשה דוחה את לא תעשה שבמקדש",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_absorbed_2",
+   "type": "defeats_inference",
+   "from": "p_bar_absorbed_ashi",
+   "to": "p_gem_absorbed_q",
+   "refs": [
+    "Zevachim 97b:6"
+   ],
+   "quote_he": "״יקדש״ עשה הוא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rava_bone",
+   "type": "follows_from",
+   "from": "p_bar_absorbed_rava",
+   "to": "p_shimon_bone",
+   "refs": [
+    "Zevachim 97b:4",
+    "Zevachim 97b:5"
+   ],
+   "quote_he": "אלא אין עשה דוחה לא תעשה שבמקדש",
+   "evidence": "amora_attributes",
+   "basis": "derivation"
+  }
+ ]
+}

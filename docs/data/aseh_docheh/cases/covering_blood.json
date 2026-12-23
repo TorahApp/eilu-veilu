@@ -1,0 +1,249 @@
+{
+ "case": {
+  "id": "covering_blood",
+  "title": "Covering blood, holy day",
+  "summary": "He slaughtered a bird on a holy day and must cover its blood. That may mean crushing clods, a forbidden labour.",
+  "refs": [
+   "Beitzah 8b:4",
+   "Beitzah 8b:5",
+   "Beitzah 8b:6",
+   "Beitzah 8b:7",
+   "Beitzah 8b:8",
+   "Jerusalem Talmud Beitzah 1:3:5"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "applies": "all",
+   "both": "no",
+   "moment": "same",
+   "place": "outside"
+  },
+  "features_note": "'In the end, a holy day is a positive commandment and a prohibition' (Beitzah 8b:7). One moment: 'while he crushes he covers' (8b:6). Both cannot be kept when he has no earth prepared (Beitzah 8b:2-4)."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_blood",
+   "authority": "rabba",
+   "case": "covering_blood",
+   "stance": "yesh",
+   "conditions": "When he surely owes the covering.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 8b:2",
+    "Beitzah 8b:4"
+   ],
+   "quote_he": "ודאי, כי קא עביד כתישה — אתי עשה ודחי את לא תעשה",
+   "note": "The Gemara's defence of Rabba, who said that ash from the stove is ready for a sure duty and not for a doubtful one."
+  },
+  {
+   "id": "p_gem_blood_moment",
+   "authority": "gemara_beitzah_8b",
+   "case": "covering_blood",
+   "stance": "ein",
+   "conditions": "When he breaks the prohibition he is not yet doing the commandment.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 8b:5",
+    "Beitzah 8b:6"
+   ],
+   "quote_he": "הכא, בעידנא דקא מעקר לאו — לא מוקים עשה"
+  },
+  {
+   "id": "p_gem_blood",
+   "authority": "gemara_beitzah_8b",
+   "case": "covering_blood",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beitzah 8b:7"
+   ],
+   "quote_he": "סוף סוף, יום טוב עשה ולא תעשה הוא — ואין עשה דוחה את לא תעשה ועשה",
+   "note": "Rava then explains the rule about ash without this principle: it depends on what the owner had in mind (8b:8)."
+  },
+  {
+   "id": "p_riva_blood",
+   "authority": "riva",
+   "case": "covering_blood",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "The positive commandment beside the prohibition is what stops it; the prohibition itself counts as gone, so there are no lashes."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Chullin 141a:9:1"
+   ],
+   "quote_he": "דהא דלא דחי היינו משום עשה אבל הלאו כמאן דליתיה דעשה דחי ליה",
+   "note": "Tosafot object from Chullin 141a, where the prohibition of the mother bird stays in force, and limit the Riva's words to lashes."
+  },
+  {
+   "id": "p_chavraya_blood",
+   "authority": "chavraya",
+   "case": "covering_blood",
+   "stance": "yesh",
+   "conditions": "Once he has slaughtered.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Beitzah 1:3:5"
+   ],
+   "quote_he": "חברייא א‍מרין. שמצות עשה דוחה למצוה בלא תעשה",
+   "note": "The colleagues explain why, if he has already slaughtered, he takes ash that was burned on the holy day. The Yerushalmi here speaks only of a prohibition, and does not say that a holy day has a positive commandment."
+  },
+  {
+   "id": "p_yona_blood",
+   "authority": "r_yona",
+   "case": "covering_blood",
+   "stance": "yesh",
+   "conditions": "Once he has slaughtered.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Jerusalem Talmud Beitzah 1:3:5"
+   ],
+   "quote_he": "מצות עשה דוחה למצוה בלא תעשה אף על פי שאינה כתובה בצידה ניחא",
+   "note": "The Yerushalmi here speaks only of a prohibition, and does not say that a holy day has a positive commandment."
+  },
+  {
+   "id": "p_yose_blood",
+   "authority": "r_yose_amora",
+   "case": "covering_blood",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Jerusalem Talmud Beitzah 1:3:5"
+   ],
+   "quote_he": "מכיון שהתחיל במצוה אומרים לו. מרק",
+   "note": "He too permits it, but not because one law sets aside another: since he began the commandment he is told to finish it."
+  },
+  {
+   "id": "p_sa_blood",
+   "authority": "shulchan_arukh",
+   "case": "covering_blood",
+   "stance": "yesh",
+   "conditions": "After the fact, once he has slaughtered.",
+   "conditions_evidence": "commentator",
+   "according_to": "gra",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 498:15",
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 498:15:1"
+   ],
+   "quote_he": "חברייא אמרין שמ\"ע דוחה למצות ל\"ת",
+   "note": "The Shulchan Arukh: 'if he slaughtered, he may cover with it, though it is not hot enough to roast an egg'. The reason is the Gra's, who gives the Yerushalmi as the source. The Rema adds that a spade already stuck in loose earth is better, if he has one."
+  },
+  {
+   "id": "p_sa_blood_ma",
+   "authority": "shulchan_arukh",
+   "case": "covering_blood",
+   "stance": "not_this_principle",
+   "according_to": "magen_avraham",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 498:15",
+    "Magen Avraham 498:30"
+   ],
+   "quote_he": "דליכא אלא חד איסורא דמוקצ' שרי לטלטלו לצורך כיסוי",
+   "note": "Only one prohibition is left, moving what was set aside, and it is allowed for the sake of the covering. The Magen Avraham names the Rosh as his source."
+  },
+  {
+   "id": "p_taz_blood",
+   "authority": "turei_zahav",
+   "case": "covering_blood",
+   "stance": "yesh",
+   "conditions": "Once he has slaughtered.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 498:16"
+   ],
+   "quote_he": "אף חפירת הדקר מותר מן הדין אלא טפי ניחא להתיר איסור קל מזה",
+   "note": "By law even digging is allowed, as Rabbeinu Tam reads Beit Hillel. But as long as he can keep from a full labour we do not say that the prohibition is set aside, so he takes the ash, which only the Sages forbade."
+  },
+  {
+   "id": "p_rambam_blood",
+   "authority": "rambam",
+   "case": "covering_blood",
+   "stance": "ein",
+   "conditions": "He gives no reason here.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Rest on a Holiday 3:1"
+   ],
+   "quote_he": "ואם עבר ושחט לא יכסה דמם עד לערב",
+   "note": "He speaks of one who has no earth or ash ready. The Maggid Mishneh gives the source of the law and no reason."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_blood_moment",
+   "type": "defeats_inference",
+   "from": "p_rabba_blood",
+   "to": "p_gem_blood_moment",
+   "refs": [
+    "Beitzah 8b:6"
+   ],
+   "quote_he": "הא לא קשיא, דבהדי דכתיש קא מכסי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_blood_rabba",
+   "type": "defeats_inference",
+   "from": "p_gem_blood",
+   "to": "p_rabba_blood",
+   "refs": [
+    "Beitzah 8b:7"
+   ],
+   "quote_he": "סוף סוף, יום טוב עשה ולא תעשה הוא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_sa_blood_alt",
+   "type": "alternative_reading",
+   "from": "p_sa_blood_ma",
+   "to": "p_sa_blood",
+   "refs": [
+    "Magen Avraham 498:30"
+   ],
+   "quote_he": "דליכא אלא חד איסורא דמוקצ' שרי לטלטלו לצורך כיסוי",
+   "evidence": "commentator"
+  }
+ ]
+}

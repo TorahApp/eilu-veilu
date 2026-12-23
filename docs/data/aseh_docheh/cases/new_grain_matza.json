@@ -1,0 +1,126 @@
+{
+ "case": {
+  "id": "new_grain_matza",
+  "title": "Matza from new grain",
+  "summary": "On Passover night there is only matza from the new grain, which is forbidden until the omer is brought.",
+  "refs": [
+   "Jerusalem Talmud Challah 2:1:5"
+  ],
+  "features": {
+   "prohibition": "plain",
+   "applies": "all",
+   "both": "no",
+   "moment": "same",
+   "place": "outside"
+  },
+  "features_note": "The Yerushalmi asks it of a commandment and a prohibition (Challah 2:1:5). There is no old matza (the Meiri, Shabbat 132b:2). Eating it is at once the commandment and the sin; the Meiri gives this case as one of his two terms."
+ },
+ "positions": [
+  {
+   "id": "p_yona_matza",
+   "authority": "r_yona",
+   "case": "new_grain_matza",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Challah 2:1:5"
+   ],
+   "quote_he": "שנייה היא שמצוות עשה דוחה למצוות לא תעשה",
+   "note": "What he was sorry that he had not answered R. Yirmeya."
+  },
+  {
+   "id": "p_yose_matza",
+   "authority": "r_yose_amora",
+   "case": "new_grain_matza",
+   "stance": "ein",
+   "conditions": "The commandment is not written beside the prohibition.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Jerusalem Talmud Challah 2:1:5"
+   ],
+   "quote_he": "אין מצות עשה דוחה למצוה בלא תעשה אלא אם כן היתה כתובה בצידה",
+   "note": "So the Yerushalmi says that Israel bought old grain from merchants, or that new grain was not yet forbidden then."
+  },
+  {
+   "id": "p_meiri_matza",
+   "authority": "meiri",
+   "case": "new_grain_matza",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "moment": [
+      "same"
+     ]
+    },
+    "text": "Only where the commandment is done at the moment that the prohibition is broken."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 132b:2"
+   ],
+   "quote_he": "מי שאין לו מצה מן הישן בלילי ראשון של פסח אוכל מן החדש"
+  },
+  {
+   "id": "p_tos_matza_before",
+   "authority": "tosafot",
+   "case": "new_grain_matza",
+   "stance": "ein",
+   "conditions": "A commandment given before Sinai does not set aside a prohibition given after it.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Kiddushin 38a:1:1"
+   ],
+   "quote_he": "דאין עשה דקודם הדבור דוחה ל\"ת דאחר הדבור",
+   "note": "They give this as the Yerushalmi's answer. We did not find it in the Yerushalmi's text at Challah 2:1:5."
+  },
+  {
+   "id": "p_tos_matza_decree",
+   "authority": "tosafot",
+   "case": "new_grain_matza",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Kiddushin 38a:1:1"
+   ],
+   "quote_he": "דגזירה כזית ראשון אטו כזית שני",
+   "note": "By Torah law the first olive-size is permitted. It was forbidden because of the second, when the commandment is already done."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_matza",
+   "type": "opposes",
+   "from": "p_yona_matza",
+   "to": "p_yose_matza",
+   "refs": [
+    "Jerusalem Talmud Challah 2:1:5"
+   ],
+   "quote_he": "על דעתיה דרבי יוסי דו אמר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_matza_alt",
+   "type": "alternative_reading",
+   "from": "p_tos_matza_decree",
+   "to": "p_tos_matza_before",
+   "refs": [
+    "Tosafot on Kiddushin 38a:1:1"
+   ],
+   "quote_he": "אי נמי יש לומר",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "id": "aseh_docheh",
+ "he": "עשה דוחה לא תעשה",
+ "en": "A positive commandment sets aside a prohibition (aseh docheh lo taaseh): when the only way to do what the Torah commands is to do what it forbids, does the commandment win? Yes: by Torah law the commandment sets the prohibition aside in this case. If the Sages forbade it all the same, as with blue wool on linen or the first act with a forbidden yevama, the row still says yes and its note names the decree. No: by Torah law it does not. A bare no means one thing only, that a commandment never sets aside a prohibition unless the Torah says so there. Every other no names its reason in its condition: the prohibition carries karet; a positive commandment stands beside it; both can be kept; the commandment is not yet being done when the prohibition is broken; it is a prohibition of the Temple; the forbidden act only prepares for the commandment; the commandment was already done; a verse forbids it; or the ruling gives no reason. A yes needs the principle as a stated part of the reason, in the authority's own words or in those of the reader the row is according to; where we join a ruling to the principle ourselves, the row is marked as our inference. Where a verse gives the result, the row gives the result with the verse as its condition. Not this principle: the same result is reached in another way, such as an argument from Shabbat, or the Torah commanding the very act that it otherwise forbids. The map covers the sugya in Yevamot 3b-8a with its proposed sources and how each is turned aside, the forbidden yevama (Yevamot 20a-21a), linen fringes, the leper who is a nazir or a kohen, circumcision through a leprous mark, commandments that meet Shabbat, a holy day or the Temple, and the codes. Left out: whether a commandment done through a sin counts (mitzvah haba'ah ba'aveirah) and whether a forbidden act takes legal effect (iy avid lo mehani), which have maps of their own; saving a life; public need or human dignity; one positive commandment against another; prohibitions of the Sages alone; and the Sages' power to uproot a commandment.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "prohibition": [
+   "plain",
+   "with_aseh",
+   "karet"
+  ],
+  "applies": [
+   "all",
+   "some",
+   "releasable"
+  ],
+  "both": [
+   "no",
+   "other_way",
+   "later"
+  ],
+  "moment": [
+   "same",
+   "before"
+  ],
+  "place": [
+   "outside",
+   "temple"
+  ]
+ },
+ "feature_labels": {
+  "prohibition": {
+   "label": "what the prohibition carries",
+   "values": {
+    "plain": "a prohibition alone (לא תעשה גרידא)",
+    "with_aseh": "a positive commandment beside it (עשה ולא תעשה)",
+    "karet": "karet (לא תעשה שיש בו כרת)"
+   }
+  },
+  "applies": {
+   "label": "whom the prohibition binds",
+   "values": {
+    "all": "everyone (שוה בכל)",
+    "some": "only some, such as kohanim (אין שוה בכל)",
+    "releasable": "one who took it on and can be released (ישנו בשאלה)"
+   }
+  },
+  "both": {
+   "label": "can both be kept?",
+   "values": {
+    "no": "no, the one breaks the other",
+    "other_way": "yes, in another way (אפשר לקיים שניהם)",
+    "later": "yes, by waiting"
+   }
+  },
+  "moment": {
+   "label": "when the prohibition is broken",
+   "values": {
+    "same": "as the commandment is done (בעידנא)",
+    "before": "before the commandment is done"
+   }
+  },
+  "place": {
+   "label": "what kind of law the prohibition is",
+   "values": {
+    "outside": "not a law of the Temple",
+    "temple": "a law of the Temple and its offerings (לא תעשה שבמקדש)"
+   }
+  }
+ },
+ "search_terms": [
+  "עשה.{0,25}(?:דוח|ודוח|וידח|ידח|דחי|נדח)",
+  "(?:דוח|דחי|נדח).{0,25}(?:לא תעשה|ל\"ת|לאו)",
+  "לא תעשה ועשה",
+  "עשה ול(?:א תעשה|\"ת)",
+  "לקי?ים (?:את )?שני?הם",
+  "לקי?ים (?:את )?שתיהן",
+  "דוח(?:ה|ין) (?:את )?ה?צרעת",
+  "(?:אין|אינ[הו]) דוח(?:ה|ין) (?:לא )?(?:את )?(?:ה?שבת|יום טוב|יו\"ט|י\"ט)",
+  "אין שורפין (?:אותה|קדשים)",
+  "אין מחללין עליו (?:את )?(?:יו\"ט|יום טוב)"
+ ],
+ "cases": [
+  "general_rule",
+  "fringes_linen",
+  "fringes_white",
+  "leper_head",
+  "leper_kohen",
+  "leper_nazir",
+  "yavam_sister",
+  "yavam_brothers_wife",
+  "circumcision_shabbat",
+  "offerings_shabbat",
+  "honour_cook",
+  "honour_drive",
+  "temple_building",
+  "execution_shabbat",
+  "circumcision_leprosy",
+  "leprosy_service",
+  "late_circumcision",
+  "burning_holy",
+  "covering_blood",
+  "shofar_holy_day",
+  "leaven_holy_day",
+  "widow_high_priest_yevama",
+  "yevama_forbidden",
+  "yevama_second_act",
+  "rapist_forbidden",
+  "absorbed_offering",
+  "passover_bone",
+  "lost_object",
+  "parent_orders_sin",
+  "mother_bird_leper",
+  "kohen_blessing",
+  "half_slave",
+  "new_grain_matza",
+  "high_priest_leper"
+ ],
+ "open_questions": [
+  {
+   "q": "Is the prohibition pushed aside, or was it never said for such a case? Rav Nissim Gaon: every prohibition was said on the condition that no commandment meets it. The Ramban: the commandment is greater, as love is greater than fear. Tosafot raise a like question for fringes alone: is the mixture 'fully permitted' there, or set aside?",
+   "refs": [
+    "Rav Nissim Gaon on Shabbat 133a:1",
+    "Ramban on Exodus 20:8:1",
+    "Tosafot on Menachot 40a:6:2"
+   ]
+  },
+  {
+   "q": "Does Rava count a holy day as having a positive commandment? In Beitzah he gives up an explanation because of it; in Shabbat he brings a verse instead. The Ri: he does, and the verse is needed only against an argument from vowed offerings. Another answer in Tosafot: he does not, and the Gemara in Beitzah explained him by the accepted law.",
+   "refs": [
+    "Beitzah 8b:7",
+    "Beitzah 8b:8",
+    "Shabbat 133a:12",
+    "Tosafot on Beitzah 8b:8:1",
+    "Tosafot on Shabbat 24b:8:1",
+    "Tosafot on Pesachim 84a:1:1"
+   ]
+  },
+  {
+   "q": "Is there a positive commandment beside the prohibition of cutting a leprous mark? One version in the Gemara says so, yet Rav Ashi gives circumcision through a mark as his first example of the rule. Rabbeinu Tam: it is only a sign of what he means. The Rashba: Rav Ashi spoke by the baraita's first thought, that circumcision is strong enough for both. The Mishneh LaMelech: the Rambam follows a baraita that uses the words for something else.",
+   "refs": [
+    "Shabbat 132b:9",
+    "Shabbat 132b:15",
+    "Tosafot on Shabbat 132b:9:1",
+    "Rashba on Shabbat 132b:6",
+    "Mishneh LaMelech on Mishneh Torah, Defilement by Leprosy 10:5:1"
+   ]
+  },
+  {
+   "q": "Why does the Gemara need the positive commandment of a holy day to explain why he may not fetch a shofar? He does not blow while he climbs the tree, so even a prohibition alone would stand. The Ran: the reason is true but was not needed. The Ritva: it was given for more room. An answer in the Shibbolei HaLeket, which the Magen Avraham brings as Rabbeinu Tam's: a commandment of the public does not need the same moment.",
+   "refs": [
+    "Rosh Hashanah 32b:25",
+    "Ran on Rosh Hashanah 9b:11",
+    "Ritva on Rosh Hashanah 32b:7",
+    "Shibbolei HaLeket 294:3",
+    "Magen Avraham 446:2"
+   ]
+  },
+  {
+   "q": "If the leper kohen shows that a commandment sets aside even both, where the prohibition binds only some, why does a kohen not enter a cemetery to return a lost object, or a High Priest marry a widow in levirate marriage? The Ri: there money is the reason, and the widow herself sins too. Others in Tosafot: a leper's commandment is stronger, since it makes peace in his home.",
+   "refs": [
+    "Nazir 58b:2",
+    "Bava Metzia 30a:16",
+    "Yevamot 20a:17",
+    "Tosafot on Yevamot 5a:7:1",
+    "Tosafot on Bava Metzia 30a:16:1"
+   ]
+  },
+  {
+   "q": "Can a mark with no uncleanness be cut for the sake of the Temple service? Rav Ashi's answer forbids it. The Mishneh LaMelech did not find that the Rambam brings this law, and does not know why.",
+   "refs": [
+    "Shabbat 132b:14",
+    "Shabbat 132b:15",
+    "Mishneh LaMelech on Mishneh Torah, Defilement by Leprosy 10:5:1"
+   ]
+  },
+  {
+   "q": "How could eating the marrow set aside the breaking of the bone, when he is not yet eating as he breaks it? Tosafot leave the question.",
+   "refs": [
+    "Tosafot on Zevachim 97b:5:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 170:1",
+   "reason": "The search matched parts of other words; the text is about washing before a drink."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 696:7",
+   "reason": "A commandment of the individual against a commandment of the many: one positive commandment against another, which this map leaves out."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 215:3",
+   "reason": "A vow to fast on days that turn out to be Shabbat or a holy day. No commandment is weighed against a prohibition here."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 266:6",
+   "reason": "Preparations for circumcision that could have been made the day before: a law of Shabbat, with no word of a commandment against a prohibition."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 266:8",
+   "reason": "Which circumcisions count as being in their time, or are in doubt. The rule itself, that a late one does not set aside Shabbat or a holy day, is cited from Circumcision 1:9 and from Yoreh De'ah 266:2."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 70:12",
+   "reason": "The search matched parts of other words; the text is about a wife's support."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 175:5",
+   "reason": "Which of two widows is bound to which brother. The rule for a woman forbidden by a prohibition is cited from 174:1."
+  },
+  {
+   "ref": "Mishneh Torah, Circumcision 1:10",
+   "reason": "Which circumcisions count as being in their time, or are in doubt. The rule itself, that a late one does not set aside Shabbat or a holy day, is cited from Circumcision 1:9 and from Yoreh De'ah 266:2."
+  },
+  {
+   "ref": "Mishneh Torah, Circumcision 1:11",
+   "reason": "Which circumcisions count as being in their time, or are in doubt. The rule itself, that a late one does not set aside Shabbat or a holy day, is cited from Circumcision 1:9 and from Yoreh De'ah 266:2."
+  },
+  {
+   "ref": "Mishneh Torah, Circumcision 1:12",
+   "reason": "Which circumcisions count as being in their time, or are in doubt. The rule itself, that a late one does not set aside Shabbat or a holy day, is cited from Circumcision 1:9 and from Yoreh De'ah 266:2."
+  },
+  {
+   "ref": "Mishneh Torah, Circumcision 1:15",
+   "reason": "Which circumcisions count as being in their time, or are in doubt. The rule itself, that a late one does not set aside Shabbat or a holy day, is cited from Circumcision 1:9 and from Yoreh De'ah 266:2."
+  },
+  {
+   "ref": "Mishneh Torah, Circumcision 2:7",
+   "reason": "Preparations for circumcision that could have been made the day before: a law of Shabbat, with no word of a commandment against a prohibition."
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 26:23",
+   "reason": "Human dignity setting aside a law, which this map leaves out."
+  },
+  {
+   "ref": "Mishneh Torah, Diverse Species 10:29",
+   "reason": "Human dignity setting aside a law, which this map leaves out."
+  },
+  {
+   "ref": "Mishneh Torah, The Sanhedrin and the Penalties within Their Jurisdiction 24:10",
+   "reason": "Human dignity setting aside a law, which this map leaves out."
+  },
+  {
+   "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 2:6",
+   "reason": "Blowing on Shabbat is forbidden only by the Sages: a commandment of the Torah against a law of the Sages, which this map leaves out."
+  },
+  {
+   "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 8:13",
+   "reason": "The rejoicing at the water-drawing. The text names no commandment that meets a prohibition."
+  },
+  {
+   "ref": "Mishneh Torah, Admission into the Sanctuary 4:9",
+   "reason": "Which offerings have a fixed time and so are brought on Shabbat. It is stated as a law of offerings, and does not weigh a commandment against a prohibition."
+  },
+  {
+   "ref": "Mishneh Torah, Daily Offerings and Additional Offerings 1:7",
+   "reason": "Burning the limbs of the daily offering on Shabbat eve and Shabbat: a law of that offering."
+  },
+  {
+   "ref": "Mishneh Torah, Paschal Offering 6:5",
+   "reason": "Entering the courtyard here is forbidden only by the Sages, and prohibitions of the Sages are left out. He writes: 'let a commandment that carries karet come and set aside a prohibition of theirs'."
+  },
+  {
+   "ref": "Mishneh Torah, Red Heifer 2:5",
+   "reason": "Sprinkling on Shabbat. No commandment is weighed against a prohibition."
+  },
+  {
+   "ref": "Mishneh Torah, Hiring 11:5",
+   "reason": "One who holds back wages breaks both a positive commandment and a prohibition; neither stands against the other."
+  }
+ ],
+ "external_propositions": []
+}

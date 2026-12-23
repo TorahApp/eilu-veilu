@@ -1,0 +1,664 @@
+{
+ "candidates": {
+  "answered": [
+   "p_bar_mark_first vs p_late_abaye (same_authority)",
+   "p_bar_mark_first vs p_late_ashi (same_authority)",
+   "p_bar_mark_first vs p_late_chizkiyah (same_authority)",
+   "p_bar_mark_first vs p_late_rava (same_authority)",
+   "p_gem_bw vs p_gem_drive (same_authority)",
+   "p_gem_bw vs p_gem_karet (same_authority)",
+   "p_gem_bw vs p_gem_temple (same_authority)",
+   "p_gem_cook vs p_gem_drive (same_authority)",
+   "p_gem_cook vs p_gem_karet (same_authority)",
+   "p_gem_cook vs p_gem_temple (same_authority)",
+   "p_gem_drive vs p_gem_exec (same_authority)",
+   "p_gem_drive vs p_gem_milah_src (same_authority)",
+   "p_gem_drive vs p_gem_offer_src (same_authority)",
+   "p_gem_drive vs p_gem_temple_infer (same_authority)",
+   "p_gem_exec vs p_gem_karet (same_authority)",
+   "p_gem_exec vs p_gem_temple (same_authority)",
+   "p_gem_karet vs p_gem_milah_src (same_authority)",
+   "p_gem_karet vs p_gem_offer_src (same_authority)",
+   "p_gem_karet vs p_gem_temple_infer (same_authority)",
+   "p_gem_milah_src vs p_gem_temple (same_authority)",
+   "p_gem_offer_src vs p_gem_temple (same_authority)",
+   "p_rava_bird vs p_rava_head (same_authority)",
+   "p_rava_head vs p_rava_karet (same_authority)",
+   "p_rava_head vs p_rava_karet_rule (same_authority)",
+   "p_rava_head vs p_ri_late (same_authority)",
+   "p_rava_head vs p_tos_late (same_authority)",
+   "p_safra_service vs p_safra_service<=p_yoshiya_mark (inherited)",
+   "p_safra_service vs p_yoshiya_mark (inference)"
+  ],
+  "explained": [
+   "p_ashi_fringes vs p_ashi_service (same_authority)",
+   "p_ashi_mark vs p_ashi_service (same_authority)",
+   "p_ashi_rule vs p_ashi_service (same_authority)",
+   "p_bar_mark vs p_late_abaye (same_authority)",
+   "p_bar_mark vs p_late_ashi (same_authority)",
+   "p_bar_mark vs p_late_chizkiyah (same_authority)",
+   "p_bar_mark vs p_late_rava (same_authority)",
+   "p_bar_sister vs p_ri_karet (same_authority)",
+   "p_gem_beard vs p_gem_drive (same_authority)",
+   "p_gem_beard vs p_gem_karet (same_authority)",
+   "p_gem_beard vs p_gem_temple (same_authority)",
+   "p_gem_drive vs p_gem_head (same_authority)",
+   "p_gem_drive vs p_gem_milah (same_authority)",
+   "p_gem_drive vs p_gem_nazir (same_authority)",
+   "p_gem_drive vs p_gem_offer (same_authority)",
+   "p_gem_fringes vs p_gem_karet (same_authority)",
+   "p_gem_head vs p_gem_karet (same_authority)",
+   "p_gem_head vs p_gem_temple (same_authority)",
+   "p_gem_karet vs p_gem_milah (same_authority)",
+   "p_gem_karet vs p_gem_nazir (same_authority)",
+   "p_gem_karet vs p_gem_offer (same_authority)",
+   "p_gem_karet vs p_gem_rule (same_authority)",
+   "p_gem_milah vs p_gem_temple (same_authority)",
+   "p_gem_nazir vs p_gem_temple (same_authority)",
+   "p_gem_offer vs p_gem_temple (same_authority)",
+   "p_meiri_burning vs p_meiri_fringes (same_authority)",
+   "p_meiri_burning vs p_meiri_mark (same_authority)",
+   "p_meiri_burning vs p_meiri_matza (same_authority)",
+   "p_meiri_burning vs p_meiri_rule (same_authority)",
+   "p_meiri_fringes vs p_meiri_late (same_authority)",
+   "p_meiri_fringes vs p_meiri_service (same_authority)",
+   "p_meiri_late vs p_meiri_mark (same_authority)",
+   "p_meiri_late vs p_meiri_matza (same_authority)",
+   "p_meiri_late vs p_meiri_rule (same_authority)",
+   "p_meiri_mark vs p_meiri_service (same_authority)",
+   "p_meiri_matza vs p_meiri_service (same_authority)",
+   "p_meiri_rule vs p_meiri_service (same_authority)",
+   "p_mishna_widow vs p_mishna_yev_rava (same_authority)",
+   "p_ny_second vs p_ny_yev (same_authority)",
+   "p_rambam_bird vs p_rambam_fringes (same_authority)",
+   "p_rambam_bird vs p_rambam_hpl (same_authority)",
+   "p_rambam_bird vs p_rambam_milah_shabbat (same_authority)",
+   "p_rambam_bird vs p_rambam_nazir (same_authority)",
+   "p_rambam_bird vs p_rambam_offer (same_authority)",
+   "p_rambam_bird vs p_rambam_rule (same_authority)",
+   "p_rambam_bird vs p_rambam_yev (same_authority)",
+   "p_rambam_blood vs p_rambam_milah_shabbat (same_authority)",
+   "p_rambam_blood vs p_rambam_nazir (same_authority)",
+   "p_rambam_blood vs p_rambam_offer (same_authority)",
+   "p_rambam_blood vs p_rambam_rule (same_authority)",
+   "p_rambam_burning vs p_rambam_fringes (same_authority)",
+   "p_rambam_burning vs p_rambam_hpl (same_authority)",
+   "p_rambam_burning vs p_rambam_milah_shabbat (same_authority)",
+   "p_rambam_burning vs p_rambam_offer (same_authority)",
+   "p_rambam_burning vs p_rambam_rule (same_authority)",
+   "p_rambam_burning vs p_rambam_yev (same_authority)",
+   "p_rambam_exec vs p_rambam_milah_shabbat (same_authority)",
+   "p_rambam_exec vs p_rambam_nazir (same_authority)",
+   "p_rambam_exec vs p_rambam_offer (same_authority)",
+   "p_rambam_exec vs p_rambam_rule (same_authority)",
+   "p_rambam_fringes vs p_rambam_lost (same_authority)",
+   "p_rambam_fringes vs p_rambam_rapist (same_authority)",
+   "p_rambam_fringes vs p_rambam_shofar (same_authority)",
+   "p_rambam_fringes vs p_rambam_white (same_authority)",
+   "p_rambam_fringes vs p_rambam_widow (same_authority)",
+   "p_rambam_hpl vs p_rambam_lost (same_authority)",
+   "p_rambam_hpl vs p_rambam_rapist (same_authority)",
+   "p_rambam_hpl vs p_rambam_shofar (same_authority)",
+   "p_rambam_hpl vs p_rambam_white (same_authority)",
+   "p_rambam_hpl vs p_rambam_widow (same_authority)",
+   "p_rambam_late vs p_rambam_milah_shabbat (same_authority)",
+   "p_rambam_late vs p_rambam_nazir (same_authority)",
+   "p_rambam_late vs p_rambam_offer (same_authority)",
+   "p_rambam_late vs p_rambam_rule (same_authority)",
+   "p_rambam_leaven vs p_rambam_milah_shabbat (same_authority)",
+   "p_rambam_leaven vs p_rambam_nazir (same_authority)",
+   "p_rambam_leaven vs p_rambam_offer (same_authority)",
+   "p_rambam_leaven vs p_rambam_rule (same_authority)",
+   "p_rambam_lost vs p_rambam_milah_shabbat (same_authority)",
+   "p_rambam_lost vs p_rambam_nazir (same_authority)",
+   "p_rambam_lost vs p_rambam_offer (same_authority)",
+   "p_rambam_lost vs p_rambam_rule (same_authority)",
+   "p_rambam_lost vs p_rambam_yev (same_authority)",
+   "p_rambam_mark vs p_rambam_rapist (same_authority)",
+   "p_rambam_mark vs p_rambam_white (same_authority)",
+   "p_rambam_milah_shabbat vs p_rambam_parent (same_authority)",
+   "p_rambam_milah_shabbat vs p_rambam_rapist (same_authority)",
+   "p_rambam_milah_shabbat vs p_rambam_second (same_authority)",
+   "p_rambam_milah_shabbat vs p_rambam_shofar (same_authority)",
+   "p_rambam_milah_shabbat vs p_rambam_temple (same_authority)",
+   "p_rambam_milah_shabbat vs p_rambam_white (same_authority)",
+   "p_rambam_milah_shabbat vs p_rambam_widow (same_authority)",
+   "p_rambam_nazir vs p_rambam_parent (same_authority)",
+   "p_rambam_nazir vs p_rambam_rapist (same_authority)",
+   "p_rambam_nazir vs p_rambam_second (same_authority)",
+   "p_rambam_nazir vs p_rambam_shofar (same_authority)",
+   "p_rambam_nazir vs p_rambam_temple (same_authority)",
+   "p_rambam_nazir vs p_rambam_white (same_authority)",
+   "p_rambam_nazir vs p_rambam_widow (same_authority)",
+   "p_rambam_offer vs p_rambam_parent (same_authority)",
+   "p_rambam_offer vs p_rambam_rapist (same_authority)",
+   "p_rambam_offer vs p_rambam_second (same_authority)",
+   "p_rambam_offer vs p_rambam_shofar (same_authority)",
+   "p_rambam_offer vs p_rambam_temple (same_authority)",
+   "p_rambam_offer vs p_rambam_white (same_authority)",
+   "p_rambam_offer vs p_rambam_widow (same_authority)",
+   "p_rambam_parent vs p_rambam_rule (same_authority)",
+   "p_rambam_rapist vs p_rambam_rule (same_authority)",
+   "p_rambam_rapist vs p_rambam_yev (same_authority)",
+   "p_rambam_rule vs p_rambam_second (same_authority)",
+   "p_rambam_rule vs p_rambam_shofar (same_authority)",
+   "p_rambam_rule vs p_rambam_temple (same_authority)",
+   "p_rambam_rule vs p_rambam_white (same_authority)",
+   "p_rambam_rule vs p_rambam_widow (same_authority)",
+   "p_rambam_shofar vs p_rambam_yev (same_authority)",
+   "p_rambam_white vs p_rambam_yev (same_authority)",
+   "p_rambam_widow vs p_rambam_yev (same_authority)",
+   "p_rashba_beard vs p_rashba_cook (same_authority)",
+   "p_rashba_cook vs p_rashba_fringes (same_authority)",
+   "p_rashba_drive vs p_rashba_fringes (same_authority)",
+   "p_rashi_burning vs p_rashi_fringes (same_authority)",
+   "p_rashi_burning vs p_rashi_nazir (same_authority)",
+   "p_rashi_burning vs p_rashi_rule (same_authority)",
+   "p_rashi_burning vs p_rashi_yev (same_authority)",
+   "p_rashi_cook vs p_rashi_mark (same_authority)",
+   "p_rashi_cook vs p_rashi_nazir (same_authority)",
+   "p_rashi_fringes vs p_rashi_late (same_authority)",
+   "p_rashi_fringes vs p_rashi_lost (same_authority)",
+   "p_rashi_fringes vs p_rashi_service (same_authority)",
+   "p_rashi_late vs p_rashi_mark (same_authority)",
+   "p_rashi_late vs p_rashi_nazir (same_authority)",
+   "p_rashi_late vs p_rashi_rule (same_authority)",
+   "p_rashi_late vs p_rashi_yev (same_authority)",
+   "p_rashi_lost vs p_rashi_mark (same_authority)",
+   "p_rashi_lost vs p_rashi_rule (same_authority)",
+   "p_rashi_lost vs p_rashi_yev (same_authority)",
+   "p_rashi_mark vs p_rashi_rapist (same_authority)",
+   "p_rashi_mark vs p_rashi_service (same_authority)",
+   "p_rashi_nazir vs p_rashi_rapist (same_authority)",
+   "p_rashi_nazir vs p_rashi_service (same_authority)",
+   "p_rashi_rule vs p_rashi_service (same_authority)",
+   "p_rashi_service vs p_rashi_yev (same_authority)",
+   "p_ri_beard vs p_ri_drive (same_authority)",
+   "p_ri_beard vs p_ri_lost (same_authority)",
+   "p_ri_drive vs p_ri_fringes (same_authority)",
+   "p_ri_fringes vs p_ri_half (same_authority)",
+   "p_ri_fringes vs p_ri_lost (same_authority)",
+   "p_ri_fringes vs p_ri_widow (same_authority)",
+   "p_rif_rule vs p_rif_second (same_authority)",
+   "p_rif_rule vs p_rif_white (same_authority)",
+   "p_rif_white vs p_rif_yev (same_authority)",
+   "p_ritva_fringes vs p_ritva_shofar (same_authority)",
+   "p_ritva_shofar vs p_ritva_yev (same_authority)",
+   "p_rl_mark vs p_rl_white (same_authority)",
+   "p_rl_rule vs p_rl_white (same_authority)",
+   "p_rl_white vs p_rl_yev (same_authority)",
+   "p_rt_public vs p_rt_shofar (same_authority)",
+   "p_sa_blood vs p_sa_burning (same_authority)",
+   "p_sa_blood vs p_sa_late (same_authority)",
+   "p_sa_blood vs p_sa_leaven (same_authority)",
+   "p_sa_blood vs p_sa_lost (same_authority)",
+   "p_sa_blood vs p_sa_parent (same_authority)",
+   "p_sa_blood vs p_sa_rapist (same_authority)",
+   "p_sa_blood vs p_sa_white (same_authority)",
+   "p_tos_bone vs p_tos_mark (same_authority)",
+   "p_tos_bone vs p_tos_matza_decree (same_authority)",
+   "p_tos_burning vs p_tos_mark (same_authority)",
+   "p_tos_burning vs p_tos_matza_decree (same_authority)",
+   "p_tos_half vs p_tos_mark (same_authority)",
+   "p_tos_half vs p_tos_matza_decree (same_authority)",
+   "p_tos_mark vs p_tos_matza_before (same_authority)",
+   "p_tos_mark vs p_tos_parent (same_authority)",
+   "p_tos_mark vs p_tos_rapist (same_authority)",
+   "p_tos_mark vs p_tos_second (same_authority)"
+  ],
+  "false_positive": [],
+  "unanswered": [
+   "p_ashi_rule vs p_rt_public (link_structure)",
+   "p_bar_acquired vs p_bar_second (same_authority)",
+   "p_gem_blood_moment vs p_rabba_blood (link_structure)",
+   "p_gem_drive vs p_gem_fringes (same_authority)",
+   "p_gem_fringes vs p_gem_temple (same_authority)",
+   "p_rambam_blood vs p_rambam_fringes (same_authority)",
+   "p_rambam_blood vs p_rambam_hpl (same_authority)",
+   "p_rambam_blood vs p_rambam_mark (same_authority)",
+   "p_rambam_blood vs p_rambam_yev (same_authority)",
+   "p_rambam_exec vs p_rambam_fringes (same_authority)",
+   "p_rambam_exec vs p_rambam_hpl (same_authority)",
+   "p_rambam_exec vs p_rambam_mark (same_authority)",
+   "p_rambam_exec vs p_rambam_yev (same_authority)",
+   "p_rambam_fringes vs p_rambam_late (same_authority)",
+   "p_rambam_fringes vs p_rambam_leaven (same_authority)",
+   "p_rambam_fringes vs p_rambam_parent (same_authority)",
+   "p_rambam_fringes vs p_rambam_second (same_authority)",
+   "p_rambam_fringes vs p_rambam_temple (same_authority)",
+   "p_rambam_hpl vs p_rambam_late (same_authority)",
+   "p_rambam_hpl vs p_rambam_leaven (same_authority)",
+   "p_rambam_hpl vs p_rambam_parent (same_authority)",
+   "p_rambam_hpl vs p_rambam_second (same_authority)",
+   "p_rambam_hpl vs p_rambam_temple (same_authority)",
+   "p_rambam_late vs p_rambam_mark (same_authority)",
+   "p_rambam_late vs p_rambam_yev (same_authority)",
+   "p_rambam_leaven vs p_rambam_mark (same_authority)",
+   "p_rambam_leaven vs p_rambam_yev (same_authority)",
+   "p_rambam_mark vs p_rambam_parent (same_authority)",
+   "p_rambam_mark vs p_rambam_second (same_authority)",
+   "p_rambam_mark vs p_rambam_temple (same_authority)",
+   "p_rambam_parent vs p_rambam_yev (same_authority)",
+   "p_rambam_second vs p_rambam_yev (same_authority)",
+   "p_rambam_temple vs p_rambam_yev (same_authority)",
+   "p_rashi_cook vs p_rashi_fringes (same_authority)",
+   "p_rashi_cook vs p_rashi_rule (same_authority)",
+   "p_rashi_cook vs p_rashi_yev (same_authority)",
+   "p_rashi_fringes vs p_rashi_rapist (same_authority)",
+   "p_rashi_rapist vs p_rashi_rule (same_authority)",
+   "p_rashi_rapist vs p_rashi_yev (same_authority)",
+   "p_rif_second vs p_rif_yev (same_authority)",
+   "p_ritva_fringes vs p_ritva_second (same_authority)",
+   "p_ritva_second vs p_ritva_yev (same_authority)",
+   "p_sa_burning vs p_sa_mark (same_authority)",
+   "p_sa_burning vs p_sa_yev (same_authority)",
+   "p_sa_late vs p_sa_mark (same_authority)",
+   "p_sa_late vs p_sa_yev (same_authority)",
+   "p_sa_leaven vs p_sa_mark (same_authority)",
+   "p_sa_leaven vs p_sa_yev (same_authority)",
+   "p_sa_lost vs p_sa_mark (same_authority)",
+   "p_sa_lost vs p_sa_yev (same_authority)",
+   "p_sa_mark vs p_sa_parent (same_authority)",
+   "p_sa_mark vs p_sa_rapist (same_authority)",
+   "p_sa_mark vs p_sa_white (same_authority)",
+   "p_sa_parent vs p_sa_yev (same_authority)",
+   "p_sa_rapist vs p_sa_yev (same_authority)",
+   "p_sa_white vs p_sa_yev (same_authority)",
+   "p_tos_matza_decree vs p_tos_parent (same_authority)",
+   "p_tos_matza_decree vs p_tos_rapist (same_authority)",
+   "p_tos_matza_decree vs p_tos_second (same_authority)"
+  ],
+  "unchecked": [
+   "p_rambam_bird vs p_rambam_mark (same_authority)",
+   "p_rambam_burning vs p_rambam_mark (same_authority)",
+   "p_rambam_lost vs p_rambam_mark (same_authority)",
+   "p_rambam_mark vs p_rambam_shofar (same_authority)",
+   "p_rambam_mark vs p_rambam_widow (same_authority)",
+   "p_rashba_beard vs p_rashba_drive (same_authority)",
+   "p_rashi_burning vs p_rashi_mark (same_authority)",
+   "p_rashi_lost vs p_rashi_nazir (same_authority)",
+   "p_ri_beard vs p_ri_half (same_authority)",
+   "p_ri_beard vs p_ri_widow (same_authority)",
+   "p_sa_mark vs p_sa_shofar (same_authority)"
+  ]
+ },
+ "contradicts": {
+  "l_drive_rule": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_rambam_nazir_q": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_rl_yev_q": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "stam",
+   "rule": null
+  },
+  "l_temple_rule": {
+   "cited": false,
+   "found": true,
+   "kind": "explained",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "abaye",
+   "beit_hillel",
+   "beit_shammai",
+   "beit_shmuel",
+   "dvei_r_yishmael",
+   "magen_avraham",
+   "maggid_mishneh",
+   "meiri",
+   "mishna_rh_32b",
+   "nimukei_yosef",
+   "r_chananel",
+   "r_elazar",
+   "r_eliezer",
+   "r_shimon_b_menasya",
+   "r_yochanan",
+   "r_yona",
+   "r_yonatan",
+   "r_yose_amora",
+   "r_yoshiya",
+   "r_zeira",
+   "raavad",
+   "rabba",
+   "rabbeinu_tam",
+   "rambam",
+   "ramban",
+   "ran",
+   "rashba",
+   "rashi",
+   "rav",
+   "rav_ashi",
+   "rav_yehuda",
+   "rav_zevid_nehardea",
+   "rava",
+   "reish_lakish",
+   "rema",
+   "ri",
+   "rif",
+   "ritva",
+   "riva",
+   "rosh",
+   "shulchan_arukh",
+   "tosafot",
+   "tur",
+   "turei_zahav"
+  ]
+ },
+ "logic": {
+  "beyond_schema": [],
+  "contradicts": {
+   "l_drive_rule": {
+    "kind": "answered",
+    "separation": "unnamed",
+    "features": [
+     "moment"
+    ],
+    "by": "values",
+    "frames": {
+     "p_gem_drive": "fits_if_filled",
+     "p_gem_rule": "fits_if_filled"
+    }
+   },
+   "l_rambam_nazir_q": {
+    "kind": "answered",
+    "separation": "named",
+    "features": [
+     "both"
+    ],
+    "by": "values",
+    "frames": {
+     "p_rambam_nazir": "no_fit",
+     "p_rambam_burning": "no_fit"
+    }
+   },
+   "l_rl_yev_q": {
+    "kind": "answered",
+    "separation": "no_clash"
+   },
+   "l_temple_rule": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "temple_building.prohibition"
+    ]
+   }
+  },
+  "drops": {
+   "p_gem_bw": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_gem_karet"
+    ]
+   },
+   "p_gem_cook": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_gem_karet"
+    ]
+   },
+   "p_gem_exec": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_gem_karet"
+    ]
+   },
+   "p_gem_milah_src": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_gem_karet"
+    ]
+   },
+   "p_gem_offer_src": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_gem_karet"
+    ]
+   },
+   "p_gem_temple_infer": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "temple_building.prohibition"
+    ]
+   },
+   "p_rava_head": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_rava_karet_rule"
+    ]
+   }
+  },
+  "fill_queue_top": [
+   "circumcision_leprosy.prohibition",
+   "yevama_second_act.both",
+   "leper_kohen.moment",
+   "offerings_shabbat.both",
+   "parent_orders_sin.both",
+   "yavam_sister.both",
+   "execution_shabbat.both",
+   "honour_cook.both",
+   "honour_cook.moment",
+   "honour_drive.both"
+  ],
+  "frames": {
+   "baraita_milah_leprosy/abaye": {
+    "verdict": "fits",
+    "sets": [
+     "{both}: 0 fills",
+     "{prohibition}: 1 fills",
+     "{moment}: 1 fills"
+    ]
+   },
+   "baraita_milah_leprosy/chizkiyah": {
+    "verdict": "fits",
+    "sets": [
+     "{both}: 0 fills",
+     "{prohibition}: 1 fills",
+     "{moment}: 1 fills"
+    ]
+   },
+   "baraita_milah_leprosy/rav_ashi": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{prohibition}: 1 fills",
+     "{both}: 0 fills",
+     "{moment}: 1 fills"
+    ]
+   },
+   "baraita_milah_leprosy/rava": {
+    "verdict": "fits",
+    "sets": [
+     "{both}: 0 fills",
+     "{prohibition}: 1 fills",
+     "{moment}: 1 fills"
+    ]
+   },
+   "baraita_yevamot_20b/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills",
+     "{moment}: 1 fills",
+     "{applies}: 2 fills"
+    ]
+   },
+   "baraita_yevamot_3b/ri": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills",
+     "{moment}: 1 fills"
+    ]
+   },
+   "gemara_yevamot_3b/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 4 fills",
+     "{moment}: 7 fills"
+    ]
+   },
+   "meiri/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills",
+     "{moment}: 2 fills"
+    ]
+   },
+   "mishna_yevamot_20a/rava": {
+    "verdict": "fits",
+    "sets": [
+     "{prohibition}: 0 fills",
+     "{applies}: 2 fills"
+    ]
+   },
+   "nimukei_yosef/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills",
+     "{moment}: 1 fills",
+     "{applies}: 2 fills"
+    ]
+   },
+   "rabbeinu_tam/magen_avraham": {
+    "verdict": "fits",
+    "sets": [
+     "{prohibition}: 0 fills"
+    ]
+   },
+   "rambam/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{prohibition, applies, both}: 8 fills"
+    ]
+   },
+   "rashba/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{moment}: 2 fills",
+     "{both}: 2 fills"
+    ]
+   },
+   "rashi/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both, moment}: 2 fills",
+     "{applies, both}: 4 fills",
+     "{prohibition, applies}: 5 fills",
+     "{applies, moment}: 6 fills"
+    ]
+   },
+   "rav_ashi/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{moment}: 0 fills",
+     "{both}: 1 fills",
+     "{prohibition}: 2 fills"
+    ]
+   },
+   "reish_lakish/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{both}: 0 fills"
+    ]
+   },
+   "ri/tosafot": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{applies, moment}: 2 fills",
+     "{applies, both}: 3 fills"
+    ]
+   },
+   "rif/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills",
+     "{moment}: 1 fills",
+     "{applies}: 2 fills"
+    ]
+   },
+   "rif/beit_yosef": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills"
+    ]
+   },
+   "ritva/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{moment}: 1 fills",
+     "{prohibition, both}: 1 fills",
+     "{prohibition, applies}: 2 fills"
+    ]
+   },
+   "shulchan_arukh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{prohibition}: 1 fills",
+     "{both, moment}: 1 fills",
+     "{applies, both}: 2 fills"
+    ]
+   },
+   "shulchan_arukh/beit_shmuel": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{prohibition, both}: 1 fills",
+     "{both, moment}: 1 fills",
+     "{prohibition, applies}: 3 fills",
+     "{applies, both}: 3 fills"
+    ]
+   },
+   "shulchan_arukh/gra": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both, moment}: 1 fills",
+     "{applies, both}: 2 fills",
+     "{prohibition, moment}: 5 fills"
+    ]
+   },
+   "shulchan_arukh/magen_avraham": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{prohibition}: 1 fills",
+     "{both, moment}: 1 fills"
+    ]
+   },
+   "tosafot/plain #p_tos_matza_before": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{prohibition}: 1 fills"
+    ]
+   },
+   "tosafot/plain #p_tos_matza_decree": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 3 fills",
+     "{prohibition, applies, place}: 4 fills",
+     "{applies, moment}: 5 fills"
+    ]
+   }
+  }
+ }
+}

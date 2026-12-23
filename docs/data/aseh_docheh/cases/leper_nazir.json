@@ -1,0 +1,204 @@
+{
+ "case": {
+  "id": "leper_nazir",
+  "title": "The leper nazir",
+  "summary": "A nazir recovered from leprosy in the middle of his vow. The leper must shave; the nazir may not.",
+  "refs": [
+   "Yevamot 5a:8",
+   "Yevamot 5a:9",
+   "Yevamot 5a:10",
+   "Nazir 41a:3",
+   "Nazir 58b:9"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "applies": "releasable",
+   "both": "no",
+   "place": "outside"
+  },
+  "features_note": "A prohibition and a positive commandment: 'a razor shall not pass' and 'he shall be holy' (Rashi, Yevamot 5a:10:1). It can be released by asking a sage (Yevamot 5a:9; Nazir 58b:9). The Rambam differs: while he is a confirmed leper the positive commandment has lapsed. Both cannot be kept, since the leper must use a razor (Nazir 41a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_bar_nazir",
+   "authority": "baraita_leper_nazir",
+   "case": "leper_nazir",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 5a:8"
+   ],
+   "quote_he": "שומע אני אף מצורע ונזיר כן, תלמוד לומר: ״ראשו״"
+  },
+  {
+   "id": "p_eliezer_nazir",
+   "authority": "r_eliezer",
+   "case": "leper_nazir",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nazir 41a:3"
+   ],
+   "quote_he": "ורבי אליעזר מאי טעמא? יליף מ״ראשו״",
+   "note": "From here R. Eliezer learns that the leper's shaving must be with a razor."
+  },
+  {
+   "id": "p_gem_nazir",
+   "authority": "gemara_yevamot_3b",
+   "case": "leper_nazir",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "applies": [
+      "releasable"
+     ]
+    },
+    "text": "A nazir's vow can be released by a sage, so nothing can be learned from it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yevamot 5a:9",
+    "Yevamot 5a:10"
+   ],
+   "quote_he": "מנזיר מאי טעמא לא גמרינן, דאיכא למיפרך שכן ישנו בשאלה",
+   "note": "The proof: were it not so, we would learn from the nazir that a commandment sets aside even a prohibition and a positive commandment, and we hold that it does not."
+  },
+  {
+   "id": "p_gem_naz_nazir",
+   "authority": "gemara_nazir_58a",
+   "case": "leper_nazir",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "applies": [
+      "releasable"
+     ]
+    },
+    "text": "A nazir's vow can be released."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nazir 58b:9"
+   ],
+   "quote_he": "כהן מנזיר לא יליף, שכן ישנו בשאלה"
+  },
+  {
+   "id": "p_rashi_nazir",
+   "authority": "rashi",
+   "case": "leper_nazir",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "applies": [
+      "releasable"
+     ]
+    },
+    "text": "A sage can release him."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Yevamot 5a:10:2"
+   ],
+   "quote_he": "לשאול לחכם ויתיר לו הלכך אתי עשה ודחי ליה"
+  },
+  {
+   "id": "p_rambam_nazir",
+   "authority": "rambam",
+   "case": "leper_nazir",
+   "stance": "yesh",
+   "conditions": "The days of his confirmed leprosy do not count for his vow and he is not holy in them, so the nazir's positive commandment lapses and only the prohibition is left.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Nazariteship 7:15"
+   ],
+   "quote_he": "ובטל העשה מאליו ולא נשאר אלא לא תעשה"
+  },
+  {
+   "id": "p_raavad_nazir",
+   "authority": "raavad",
+   "case": "leper_nazir",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "applies": [
+      "releasable"
+     ]
+    },
+    "text": "This prohibition and positive commandment can be released, and so are light."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Hasagot HaRaavad on Mishneh Torah, Nazariteship 7:15:1"
+   ],
+   "quote_he": "משום דהוה ליה לאו ועשה שישנו בשאלה והיינו דקילי",
+   "note": "He objects to the reason that the Rambam gives, from Yevamot 5a. The Kessef Mishneh (7:15:2): there are two reasons, and the Gemara took one of them."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_naz_nazir_rl",
+   "type": "follows_from",
+   "from": "p_eliezer_nazir",
+   "to": "p_rl_rule",
+   "refs": [
+    "Nazir 41a:5"
+   ],
+   "quote_he": "מצוה קעביד, מדלא כתב ״תער״, כריש לקיש",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "note": "The Gemara proves that the leper must use a razor: if another tool were enough, both could be kept, and by the rule of Resh Lakish the verse would not have let him use a razor. The row itself rests on the verse."
+  },
+  {
+   "id": "l_nazir_limit",
+   "type": "defeats_inference",
+   "from": "p_gem_nazir",
+   "to": "p_rabbanan_src_nazir",
+   "refs": [
+    "Yevamot 5a:9"
+   ],
+   "quote_he": "איכא למיפרך: מה לנזיר מצורע שכן ישנו בשאלה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_nazir_q",
+   "type": "contradicts",
+   "from": "p_rambam_nazir",
+   "to": "p_rambam_burning",
+   "refs": [
+    "Mishneh Torah, Nazariteship 7:15"
+   ],
+   "quote_he": "ובכל מקום אין עשה דוחה לא תעשה ועשה ולמה דוחה עשה של תגלחת הנגע לנזירות",
+   "evidence": "explicit",
+   "raised_by": "self",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Mishneh Torah, Nazariteship 7:15"
+    ],
+    "quote_he": "ובטל העשה מאליו",
+    "evidence": "explicit",
+    "according_to": "self",
+    "note": "He asks it himself, and answers that here only a prohibition is left."
+   }
+  }
+ ]
+}

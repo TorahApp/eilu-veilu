@@ -1,0 +1,148 @@
+{
+ "case": {
+  "id": "rapist_forbidden",
+  "title": "Rapist and forbidden woman",
+  "summary": "One who forced a girl must marry her: 'she shall be his wife'. What if she is forbidden to him by a prohibition?",
+  "refs": [
+   "Ketubot 39a:8",
+   "Ketubot 40a:2",
+   "Ketubot 40a:3"
+  ],
+  "features": {
+   "prohibition": "plain",
+   "both": "other_way",
+   "moment": "same",
+   "place": "outside"
+  },
+  "features_note": "The question is about a woman forbidden by a prohibition alone (Tosafot, Ketubot 40a:2:1). Both can be kept: 'she may not want to stay with him, and then the positive commandment and the prohibition both stand' (the Rambam, Virgin Maiden 3:5). Rav Zevid may mean more, that there is no full commandment here at all; so Tosafot."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_rapist",
+   "authority": "mishna_ketubot_39a",
+   "case": "rapist_forbidden",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'his wife', a woman fit for him.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 39a:8"
+   ],
+   "quote_he": "אשה הראויה לו"
+  },
+  {
+   "id": "p_kahana_rapist",
+   "authority": "rav_kahana_ketubot_40a",
+   "case": "rapist_forbidden",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "deflected",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 40a:2"
+   ],
+   "quote_he": "ניתי עשה ונדחה לא תעשה",
+   "note": "He asked it before Rav Zevid of Nehardea."
+  },
+  {
+   "id": "p_zevid_rapist",
+   "authority": "rav_zevid_nehardea",
+   "case": "rapist_forbidden",
+   "stance": "ein",
+   "conditions": "If she says that she does not want him there is no commandment, unlike circumcision through a mark.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 40a:3"
+   ],
+   "quote_he": "אי אמרה דלא בעינא, מי איתיה לעשה כלל"
+  },
+  {
+   "id": "p_rashi_rapist",
+   "authority": "rashi",
+   "case": "rapist_forbidden",
+   "stance": "ein",
+   "conditions": "If she refuses there is no commandment at all, and she is told to refuse.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Ketubot 40a:3:1"
+   ],
+   "quote_he": "השתא נמי מלמדין אותה לומר איני רוצה"
+  },
+  {
+   "id": "p_tos_rapist",
+   "authority": "tosafot",
+   "case": "rapist_forbidden",
+   "stance": "ein",
+   "conditions": "A commandment that depends on her wish does not count as one that can set aside a prohibition.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Ketubot 40a:2:1"
+   ],
+   "quote_he": "דאפילו אמרה בעינא ליה לא חשיב עשה",
+   "note": "They ask why the verse is needed then, and add two more answers. One: the extra word is for a woman forbidden with karet, who would otherwise be permitted, since she too is owed the fine. The other rests the result on the verse: without it we would say that marrying her is the main commandment, so that the two cannot both be kept."
+  },
+  {
+   "id": "p_rambam_rapist",
+   "authority": "rambam",
+   "case": "rapist_forbidden",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "both": [
+      "other_way"
+     ]
+    },
+    "text": "Both can be kept."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Virgin Maiden 3:5"
+   ],
+   "quote_he": "שהרי אפשר שלא תרצה היא לישב ונמצא עשה ולא תעשה קימין",
+   "note": "He says it both of the rapist and of one who slandered his wife."
+  },
+  {
+   "id": "p_sa_rapist",
+   "authority": "shulchan_arukh",
+   "case": "rapist_forbidden",
+   "stance": "ein",
+   "conditions": "He gives no reason.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 177:4"
+   ],
+   "quote_he": "היתה אסורה לו אפילו איסור דרבנן אינו רשאי לישא אותה",
+   "note": "He says it even of a woman whom only the Sages forbade."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_zevid",
+   "type": "defeats_inference",
+   "from": "p_zevid_rapist",
+   "to": "p_kahana_rapist",
+   "refs": [
+    "Ketubot 40a:3"
+   ],
+   "quote_he": "אבל הכא, אי אמרה דלא בעינא, מי איתיה לעשה כלל",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "case": {
+  "id": "late_circumcision",
+  "title": "Late circumcision, holy day",
+  "summary": "A circumcision that was put off past the eighth day. It may not be done on a holy day.",
+  "refs": [
+   "Shabbat 132b:3",
+   "Shabbat 133a:9",
+   "Shabbat 133a:10",
+   "Shabbat 133a:13"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "applies": "all",
+   "both": "later",
+   "place": "outside"
+  },
+  "features_note": "'A holy day is a positive commandment and a prohibition': this is Rav Ashi's, the Gemara's last answer (Shabbat 133a:13). Tosafot disagree whether Rava agrees (Shabbat 24b:8:1 and Pesachim 84a:1:1, he does; Beitzah 8b:8:1, he does not), and in one place (Shabbat 25a:1:1) take the Amoraim who bring verses to count it as a prohibition alone. He can keep both by waiting: 'he can do it tomorrow' (Rashi, Shabbat 24b:8:3)."
+ },
+ "positions": [
+  {
+   "id": "p_late_chizkiyah",
+   "authority": "baraita_milah_leprosy",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'until morning', written twice, gives a second morning for the burning.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "chizkiyah",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 133a:10"
+   ],
+   "quote_he": "בא הכתוב ליתן לו בקר שני לשריפתו"
+  },
+  {
+   "id": "p_late_abaye",
+   "authority": "baraita_milah_leprosy",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'the burnt offering of Shabbat on its Shabbat', and not a weekday's on a holy day.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 133a:11"
+   ],
+   "quote_he": "עולת שבת בשבתו"
+  },
+  {
+   "id": "p_late_rava",
+   "authority": "baraita_milah_leprosy",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": "A verse says so here: 'that alone may be done for you'.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 133a:12"
+   ],
+   "quote_he": "ולא מילה שלא בזמנה"
+  },
+  {
+   "id": "p_late_ashi",
+   "authority": "baraita_milah_leprosy",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "'A rest' is a positive commandment, so a holy day has both."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 133a:13"
+   ],
+   "quote_he": "״שבתון״ — עשה הוא, והוה ליה יום טוב עשה ולא תעשה, ואין עשה דוחה את לא תעשה ועשה"
+  },
+  {
+   "id": "p_rashi_late",
+   "authority": "rashi",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "both": [
+      "later"
+     ]
+    },
+    "text": "It can be done after the holy day."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Shabbat 24b:8:3"
+   ],
+   "quote_he": "דמצוה שאין זמנה קבוע ויכול לעשותה למחר אינה דוחה יום טוב",
+   "note": "He takes this from Rava's verse, and applies it to burning defiled offerings too."
+  },
+  {
+   "id": "p_ri_late",
+   "authority": "rava",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A holy day has both. The verse is needed only against an argument from vowed offerings."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ri",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 24b:8:1",
+    "Tosafot on Pesachim 84a:1:1"
+   ],
+   "quote_he": "ואית ליה לרבא דיום טוב עשה ולא תעשה כדמוכח בביצה",
+   "note": "The Ri: Rava too counts a holy day as both, as in Beitzah 8b."
+  },
+  {
+   "id": "p_tos_late",
+   "authority": "rava",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": "He does not count a positive commandment on a holy day. What stops the circumcision is the verse, 'that alone may be done for you'.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Shabbat 133a:12",
+    "Tosafot on Beitzah 8b:8:1"
+   ],
+   "quote_he": "אע\"ג דרבא עצמו לית ליה האי סברא",
+   "note": "So the Gemara in Beitzah 8b, which has him give up an explanation because of that positive commandment, explained him by the accepted law."
+  },
+  {
+   "id": "p_rambam_late",
+   "authority": "rambam",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": "He gives no reason here; of a holy day he says elsewhere that it has both (Rest on a Holiday 3:8).",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Circumcision 1:9"
+   ],
+   "quote_he": "ושלא בזמנה אינה דוחה לא את השבת ולא את יום טוב"
+  },
+  {
+   "id": "p_sa_late",
+   "authority": "shulchan_arukh",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": "He gives no reason.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 266:2",
+    "Shulchan Arukh, Orach Chayim 331:4"
+   ],
+   "quote_he": "מילה דוחה י\"ט ושבת בזמנה אבל שלא בזמנה אינה דוחה"
+  },
+  {
+   "id": "p_meiri_late",
+   "authority": "meiri",
+   "case": "late_circumcision",
+   "stance": "ein",
+   "conditions": "The Torah showed it here: 'a rest' makes the holy day a positive commandment as well as a prohibition.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 132b:2"
+   ],
+   "quote_he": "וכן דרשו שמילה שלא בזמנה אינה דוחה שבת ויום טוב שהשבתון עשה",
+   "note": "An exception. By his rule a commandment sets aside even a prohibition joined to a positive commandment."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_late_alt0",
+   "type": "alternative_reading",
+   "from": "p_late_ashi",
+   "to": "p_late_chizkiyah",
+   "refs": [
+    "Shabbat 133a:10"
+   ],
+   "quote_he": "אמר חזקיה, וכן תנא דבי חזקיה, אמר קרא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_late_alt1",
+   "type": "alternative_reading",
+   "from": "p_late_ashi",
+   "to": "p_late_abaye",
+   "refs": [
+    "Shabbat 133a:11"
+   ],
+   "quote_he": "אביי אמר, אמר קרא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_late_alt2",
+   "type": "alternative_reading",
+   "from": "p_late_ashi",
+   "to": "p_late_rava",
+   "refs": [
+    "Shabbat 133a:12"
+   ],
+   "quote_he": "רבא אמר, אמר קרא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rava_late_alt",
+   "type": "alternative_reading",
+   "from": "p_tos_late",
+   "to": "p_ri_late",
+   "refs": [
+    "Tosafot on Beitzah 8b:8:1"
+   ],
+   "quote_he": "דגמרא דחיק נפשיה לאוקומי מילתא דרבא אליבא דהלכתא",
+   "evidence": "commentator"
+  }
+ ]
+}

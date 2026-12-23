@@ -1,0 +1,143 @@
+{
+ "case": {
+  "id": "lost_object",
+  "title": "Lost animal in cemetery",
+  "summary": "A kohen saw a lost animal in a cemetery. He must return it, and may not enter.",
+  "refs": [
+   "Bava Metzia 30a:15",
+   "Bava Metzia 30a:16"
+  ],
+  "features": {
+   "prohibition": "with_aseh",
+   "both": "no",
+   "moment": "before",
+   "place": "outside"
+  },
+  "features_note": "'This is a positive commandment, and that is a prohibition and a positive commandment' (Bava Metzia 30a:16). It comes before the commandment: 'when he enters the cemetery he is not yet returning it' (the Maggid Mishneh, Robbery 11:18:1). It is a law of kohanim only, but the Gemara does not give that weight here, and Tosafot (30a:16:1) discuss why; so it is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_gem_lost",
+   "authority": "gemara_bm_30a",
+   "case": "lost_object",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition. Also, a prohibition is not put aside for money."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 30a:16"
+   ],
+   "quote_he": "האי עשה והאי לא תעשה ועשה, ולא אתי עשה ודחי את לא תעשה ועשה",
+   "note": "So clear, it says, that the verse 'and you hide yourself' is not needed for it."
+  },
+  {
+   "id": "p_ri_lost",
+   "authority": "ri",
+   "case": "lost_object",
+   "stance": "ein",
+   "conditions": "A prohibition is not put aside for money. By the other reason alone it might be, since it is for kohanim only.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Yevamot 5a:7:1"
+   ],
+   "quote_he": "דהתם עיקר פירכא סמיך אמי דחינן איסורא מקמי ממונא"
+  },
+  {
+   "id": "p_rashi_lost",
+   "authority": "rashi",
+   "case": "lost_object",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Bava Metzia 30a:16:1",
+    "Rashi on Bava Metzia 30a:16:2"
+   ],
+   "quote_he": "לא תעשה ועשה - לנפש לא יטמא קדושים יהיו",
+   "note": "Returning has a prohibition of its own too, 'you may not hide yourself'. That does not help: only a positive commandment sets aside."
+  },
+  {
+   "id": "p_rambam_lost",
+   "authority": "rambam",
+   "case": "lost_object",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prohibition": [
+      "with_aseh"
+     ]
+    },
+    "text": "A positive commandment stands beside the prohibition."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 11:18"
+   ],
+   "quote_he": "ועובר על לא תעשה של (ויקרא כא ד) \"לא יטמא בעל בעמיו\" ואין עשה דוחה את לא תעשה ועשה"
+  },
+  {
+   "id": "p_maggid_lost",
+   "authority": "maggid_mishneh",
+   "case": "lost_object",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "moment": [
+      "before"
+     ]
+    },
+    "text": "When he enters he is not yet returning it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 11:18:1"
+   ],
+   "quote_he": "דבעידנא דקא עייל בבית הקברות אכתי לא מקיים מצות עשה דהשב תשיבם",
+   "note": "He says that the text of Rashi and the Rif, with the reason of a joined positive commandment, was not needed."
+  },
+  {
+   "id": "p_sa_lost",
+   "authority": "shulchan_arukh",
+   "case": "lost_object",
+   "stance": "ein",
+   "conditions": "He gives no reason. He speaks of an animal lying under its load.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 272:2"
+   ],
+   "quote_he": "היה כהן והבהמה רובצת בין הקברות אינו מטמא לה"
+  }
+ ],
+ "links": []
+}
