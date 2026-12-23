@@ -1,0 +1,173 @@
+{
+ "case": {
+  "id": "spade_scroll",
+  "title": "A spade to dig with",
+  "summary": "Rava: R. Shimon agrees that a man is liable for carrying out a spade to dig with it, or a Torah scroll to read from it. The Gemara finds this obvious. If that too were a work not needed for itself, no work would ever be needed for itself. It answers: one might have thought that he must need the work both for his own use and for the thing's, such as a spade whose edge is to be mended, or a scroll that is to be corrected. Rava teaches that his own use is enough.",
+  "refs": [
+   "Shabbat 94b:1",
+   "Meiri on Shabbat 94b:1",
+   "Sefer Yereim 274:28"
+  ],
+  "features": {
+   "question": "liable",
+   "purpose": "own",
+   "work": "carrying",
+   "stake": "none",
+   "spoils": "improves"
+  },
+  "features_note": "Its own use: 'במר לחפור בו וספר תורה לקרות בו'; liable: 'דחייב' (Shabbat 94b:1). Nothing else is at stake, and nothing is spoiled."
+ },
+ "positions": [
+  {
+   "id": "p_spade_rava",
+   "authority": "r_shimon",
+   "case": "spade_scroll",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "here the work is needed for itself"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 94b:1"
+   ],
+   "quote_he": "ומודה רבי שמעון במר לחפור בו וספר תורה לקרות בו — דחייב"
+  },
+  {
+   "id": "p_spade_hava",
+   "authority": "r_shimon",
+   "case": "spade_scroll",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "rejected",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 94b:1"
+   ],
+   "quote_he": "מהו דתימא, עד דאיכא לגופו ולגופה",
+   "note": "The thought that Rava shuts out."
+  },
+  {
+   "id": "p_spade_grave",
+   "authority": "r_shimon",
+   "case": "spade_scroll",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "here the work is needed for itself"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 94b:1"
+   ],
+   "quote_he": "לא סוף דבר בחפירת שדהו אלא אפילו לחפור בו קבר למת",
+   "note": "So also a bed taken out to lay the dead on it."
+  },
+  {
+   "id": "p_spade_grave_others",
+   "authority": "cholkin_meiri_94b",
+   "case": "spade_scroll",
+   "stance": "yesh",
+   "conditions": "for a spade to dig a grave with, or a bed for the dead",
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 94b:1"
+   ],
+   "quote_he": "ויש חולקין בשני אלו וכוללים אותם עם מלאכה שאין צריכה לגופה",
+   "note": "The Meiri's words for them; he does not name them."
+  },
+  {
+   "id": "p_spade_bed_yereim",
+   "authority": "r_shimon",
+   "case": "spade_scroll",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "here the work is needed for itself"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "r_eliezer_metz",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Sefer Yereim 274:28"
+   ],
+   "quote_he": "אבל המוציא מטה להוציא המת ומוציא מר לחפור בו מחייב ר\"ש",
+   "note": "Of a bed taken out to carry the dead on. He means to carry it, and he needs the bed: without it he cannot carry out the dead. The zav needs his pouch no more in the street than at home."
+  },
+  {
+   "id": "p_spade_bed_riva",
+   "authority": "r_shimon",
+   "case": "spade_scroll",
+   "stance": "yesh",
+   "conditions": "for a bed taken out to carry the dead on: it is like the pouch of the zav, which R. Shimon exempts",
+   "conditions_evidence": "commentator",
+   "according_to": "riva",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Sefer Yereim 274:28"
+   ],
+   "quote_he": "ולפי שראיתי את ר' יצחק (בן) הרא\"ש הלוי זצ\"ל שדימה אותו",
+   "note": "Only as the Sefer Yere'im reports him: he likened the one to the other. We take the name to be the Riva, R. Yitzchak b. Asher HaLevi."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_spade_kml",
+   "type": "defeats_inference",
+   "from": "p_spade_rava",
+   "to": "p_spade_hava",
+   "refs": [
+    "Shabbat 94b:1"
+   ],
+   "quote_he": "קא משמע לן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_spade_grave_op",
+   "type": "opposes",
+   "from": "p_spade_grave_others",
+   "to": "p_spade_grave",
+   "refs": [
+    "Meiri on Shabbat 94b:1"
+   ],
+   "quote_he": "ויש חולקין בשני אלו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_spade_bed_alt",
+   "type": "alternative_reading",
+   "from": "p_spade_bed_yereim",
+   "to": "p_spade_bed_riva",
+   "refs": [
+    "Sefer Yereim 274:28"
+   ],
+   "quote_he": "שדימה אותו נתתי את לבי לחלק בהם",
+   "evidence": "commentator"
+  }
+ ]
+}

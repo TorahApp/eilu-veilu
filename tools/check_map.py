@@ -73,7 +73,7 @@ YERUSHALMI = f"Jerusalem Talmud ({TRACTATE}|Challah|Terumot)"  # Challah and Ter
 MISHNEH_TORAH = r"Mishneh Torah, [A-Z][A-Za-z', ]+"
 SA_SECTION = "(Orach Chayim|Yoreh De'ah|Even HaEzer|Choshen Mishpat)"
 SHULCHAN_ARUKH = f"Shulchan Arukh, {SA_SECTION}"
-RAMBAM_COMMENTARIES = "(Maggid Mishneh|Kessef Mishneh|Lechem Mishneh|Mishneh LaMelech|Sha'ar HaMelekh|Hasagot HaRaavad)"
+RAMBAM_COMMENTARIES = "(Maggid Mishneh|Kessef Mishneh|Lechem Mishneh|Mishneh LaMelech|Sha'ar HaMelekh|Hasagot HaRaavad|Migdal Oz)"
 SA_COMMENTARIES = "(Siftei Kohen|Turei Zahav|Me'irat Einayim|Beur HaGra|Be'ur HaGra|Ketzot HaChoshen|Be'er HaGolah|Nekudot HaKesef)"
 LOC = r"\d+(:\d+){1,2}"
 REF = re.compile("^(" + "|".join([
@@ -91,7 +91,7 @@ REF = re.compile("^(" + "|".join([
     r"Ramban on (Genesis|Exodus|Leviticus|Numbers|Deuteronomy) \d+:\d+:\d+",  # chapter, verse, comment
     r"(Sefer HaChinukh|Sefer Yereim|Hasagot HaRamban on Sefer HaMitzvot, (Positive|Negative) Commandments) \d+:\d+",  # mitzvah, paragraph
     r"Sefer Mitzvot Gadol, (Positive|Negative) Commandments \d+:\d+",  # mitzvah, paragraph
-    r"(Shibbolei HaLeket|Chakham Tzvi|Teshuvot HaRan|Terumat HaDeshen, Part II?) \d+:\d+",  # siman, paragraph
+    r"(Shibbolei HaLeket|Chakham Tzvi|Teshuvot HaRan|Terumat HaDeshen, Part II?|Sefer HaTerumah, (Simanim|Psakim)|Ohr Zarua, Volume II?) \d+:\d+",  # siman, paragraph
     rf"Rif {TRACTATE} \d+[ab]:\d+",  # folio of the Rif, then paragraph
     rf"Rosh on {TRACTATE} \d+:\d+:\d+",  # chapter, siman, paragraph
     rf"Tur, ({SA_SECTION}|Yoreh Deah) \d+:\d+",  # the API spells the Tur's section without the apostrophe

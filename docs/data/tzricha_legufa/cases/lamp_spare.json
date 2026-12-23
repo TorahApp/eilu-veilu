@@ -1,0 +1,175 @@
+{
+ "case": {
+  "id": "lamp_spare",
+  "title": "A lamp, to spare oil",
+  "summary": "The Mishna: a man who puts out a lamp to spare the lamp, the oil or the wick is liable. R. Yose exempts him for all but the wick, \"because he makes charcoal\". The Gemara asks whom R. Yose follows, since R. Yehuda would hold him liable for all of them and R. Shimon for none. Ulla: he follows R. Yehuda, but putting out is a kind of demolishing, and a man is liable for that only when he will build again in the same place. R. Yochanan: he follows R. Shimon.",
+  "refs": [
+   "Shabbat 29b:12",
+   "Shabbat 31b:6",
+   "Shabbat 30a:1",
+   "Shabbat 31b:8",
+   "Mishneh Torah, Sabbath 1:7",
+   "Beit Yosef, Orach Chayim 278:2:1",
+   "Mishnah Berurah 278:3"
+  ],
+  "features": {
+   "question": "liable",
+   "purpose": "save",
+   "work": "extinguishing",
+   "stake": "money"
+  },
+  "features_note": "Liable: 'כחס על הנר, כחס על השמן ... חייב' (Shabbat 29b:12). To save something, and money: 'כחס על השמן'. This case is the lamp and the oil; the wick that needs singeing is the next one. Whether it spoils is left blank: the Rishonim speak of putting out as a work that spoils and mends elsewhere."
+ },
+ "positions": [
+  {
+   "id": "p_spare_yehuda",
+   "authority": "r_yehuda",
+   "case": "lamp_spare",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 30a:1"
+   ],
+   "quote_he": "מדקתני סיפא חייב — שמע מינה רבי יהודה היא"
+  },
+  {
+   "id": "p_spare_shimon",
+   "authority": "r_shimon",
+   "case": "lamp_spare",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 31b:6"
+   ],
+   "quote_he": "ואי כרבי שמעון סבירא ליה, פתילה נמי ליפטר"
+  },
+  {
+   "id": "p_spare_yose_yochanan",
+   "authority": "r_yose",
+   "case": "lamp_spare",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 31b:8"
+   ],
+   "quote_he": "ורבי יוחנן אמר: לעולם כרבי שמעון סבירא ליה"
+  },
+  {
+   "id": "p_spare_yose_ulla",
+   "authority": "r_yose",
+   "case": "lamp_spare",
+   "stance": "not_this_principle",
+   "according_to": "ulla",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 31b:6"
+   ],
+   "quote_he": "לעולם כרבי יהודה סבירא ליה, וקסבר רבי יוסי סותר על מנת לבנות במקומו הוי סותר",
+   "note": "He follows R. Yehuda on our rule. By Ulla he exempts because this is demolishing with no building in its place. The wick that a man spares is the exception: he puts it out in order to light it again, so he demolishes to build in the same place, and is liable (Rashi on 31b:6:2)."
+  },
+  {
+   "id": "p_spare_rambam",
+   "authority": "rambam",
+   "case": "lamp_spare",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbath 1:7"
+   ],
+   "quote_he": "הרי שכבה את הנר מפני שהוא צריך לשמן או לפתילה כדי שלא יאבד",
+   "note": "In his commentary: 'ואין הלכה כרבי יוסי' (Shabbat 2:5:1)."
+  },
+  {
+   "id": "p_spare_tur",
+   "authority": "tur",
+   "case": "lamp_spare",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 278:2:1"
+   ],
+   "quote_he": "וא\"כ לדברי הפוסקים כר\"ש הלכה כר' יוסי",
+   "note": "The Tur: 'ואם כבהו מפני שחס על הנר או על השמן או על הפתילה פטור' (278:1). The Beit Yosef counts him with those who rule like R. Shimon (278:1:1)."
+  },
+  {
+   "id": "p_spare_mb",
+   "authority": "mishnah_berurah",
+   "case": "lamp_spare",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liable"
+     ]
+    },
+    "text": "he brings no sin offering, but the Sages still forbid it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 278:3"
+   ],
+   "quote_he": "כ\"ז מקרי אינו צריך לגופו שהרי אינו מכוין לתכלית המלאכה עצמה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_spare",
+   "type": "opposes",
+   "from": "p_spare_shimon",
+   "to": "p_spare_yehuda",
+   "refs": [
+    "Shabbat 31b:6"
+   ],
+   "quote_he": "אי כרבי יהודה סבירא ליה, אפילו בהנך נמי ליחייב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_spare_yose_alt",
+   "type": "alternative_reading",
+   "from": "p_spare_yose_yochanan",
+   "to": "p_spare_yose_ulla",
+   "refs": [
+    "Shabbat 31b:8"
+   ],
+   "quote_he": "ורבי יוחנן אמר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_spare_yose_sh",
+   "type": "follows_from",
+   "from": "p_spare_yose_yochanan",
+   "to": "p_spare_shimon",
+   "refs": [
+    "Shabbat 31b:8"
+   ],
+   "quote_he": "לעולם כרבי שמעון סבירא ליה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_spare_rmb",
+   "type": "rules_like",
+   "from": "p_spare_rambam",
+   "to": "p_spare_yehuda",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:7:2"
+   ],
+   "quote_he": "וכר' יהודה ודלא כר' יוסי",
+   "evidence": "commentator"
+  }
+ ]
+}

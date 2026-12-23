@@ -1,0 +1,733 @@
+{
+ "case": {
+  "id": "general_rule",
+  "title": "The rule itself",
+  "summary": "A man does a full forbidden work on Shabbat, and means to do it, but not for the end that the work serves. R. Yehuda holds him liable, and R. Shimon exempts him. No sugya has the two of them argue the general rule face to face. It is gathered from single cases, above all from the man who carries out a dead body. This case gives the rule and the authorities who rule on it as a rule.",
+  "refs": [
+   "Shabbat 105b:7",
+   "Shabbat 73b:6",
+   "Chagigah 10a:15",
+   "Jerusalem Talmud Shabbat 2:5:4",
+   "Shabbat 31b:6",
+   "Shabbat 42a:3",
+   "Rabbeinu Chananel on Shabbat 142a:1",
+   "Rashba on Shabbat 94b:2",
+   "Migdal Oz on Mishneh Torah, Sabbath 1:7:1",
+   "Chiddushei Ramban on Shabbat 121b:3",
+   "Meiri on Shabbat 29b:14",
+   "HaMaor HaKatan on Shabbat 38b:2",
+   "Maggid Mishneh on Mishneh Torah, Sabbath 1:7:1",
+   "HaMaor HaKatan on Shabbat 13a:1",
+   "Sefer Yereim 274:28",
+   "Mishneh Torah, Sabbath 1:7",
+   "Tosafot on Shabbat 3a:2:2",
+   "Sefer Mitzvot Gadol, Negative Commandments 65:19",
+   "Sefer HaTerumah, Psakim 254:7",
+   "Milchemet Hashem on Shabbat 45b:1",
+   "Rashba on Shabbat 3a:3",
+   "Ran on Shabbat 35b:20",
+   "Kessef Mishneh on Mishneh Torah, Sabbath 1:7:1",
+   "Biur Halacha 319:3:4",
+   "Meiri on Shabbat 106a:8",
+   "Mishnah Berurah 316:34",
+   "Beur HaGra on Shulchan Arukh, Orach Chayim 316:8:5"
+  ],
+  "features": {
+   "question": "liable",
+   "spoils": "improves"
+  },
+  "features_note": "Liable: 'חייב עליה' and 'פטור עליה' (Shabbat 105b:7). Improves: 'הני מילי מתקן' (Shabbat 73b:6), said of R. Yehuda; where he only spoils, R. Yehuda exempts him too. The work, the end he has in mind and what is at stake are blank, since the rule is stated of all of them."
+ },
+ "positions": [
+  {
+   "id": "p_gen_yehuda",
+   "authority": "r_yehuda",
+   "case": "general_rule",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "spoils": [
+      "improves"
+     ]
+    },
+    "text": "where he mends something by it"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 73b:6"
+   ],
+   "quote_he": "ואפילו לרבי יהודה, דאמר מלאכה שאינה צריכה לגופה חייב עליה — הני מילי מתקן",
+   "note": "Tosafot, in the name of the Ri, think that this is learned from the first Tanna on the dead body, who is presumably R. Yehuda (93b:7:1). The Rashba of the Tosafot points instead to R. Yehuda's words on what serves an idol (90a). Rav Nissim Gaon and R. Chananel find the source in the bowl over the scorpion."
+  },
+  {
+   "id": "p_gen_shimon",
+   "authority": "r_shimon",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chagigah 10a:15"
+   ],
+   "quote_he": "כרבי שמעון, דאמר: מלאכה שאינה צריכה לגופה — פטור עליה"
+  },
+  {
+   "id": "p_gen_shimon_yer",
+   "authority": "r_shimon",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Shabbat 2:5:4"
+   ],
+   "quote_he": "כן רבי שמעון אומר. עד שיהא לו צורך בגופו שלדבר",
+   "note": "The Yerushalmi does not use the Bavli's name for the rule. It says that he must need the thing itself."
+  },
+  {
+   "id": "p_gen_yose_yer",
+   "authority": "r_yose",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Shabbat 2:5:4"
+   ],
+   "quote_he": "רבי יוסי ורבי שמעון שניהן אמרו דבר אחד",
+   "note": "From R. Yose's words on the lamp. In the Bavli too R. Yochanan says so, and Ulla reads him the other way. See the next row and the case of the lamp."
+  },
+  {
+   "id": "p_gen_yose_ulla",
+   "authority": "r_yose",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "ulla",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 31b:6"
+   ],
+   "quote_he": "לעולם כרבי יהודה סבירא ליה",
+   "note": "Said of R. Yose's words on the lamp. By Ulla he exempts there for another reason, that putting out is a kind of demolishing."
+  },
+  {
+   "id": "p_gen_shmuel",
+   "authority": "shmuel",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "במלאכה שאינה צריכה לגופה סבר לה כרבי יהודה",
+   "note": "The Gemara says so to explain why he let people put out glowing metal in the street and not glowing wood. The same words stand in Zevachim 92a:2."
+  },
+  {
+   "id": "p_gen_chananel",
+   "authority": "r_chananel",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rabbeinu Chananel on Shabbat 142a:1"
+   ],
+   "quote_he": "והלכתא כרבא דקאי כר' שמעון דסבר כל מלאכה שאינה צריכה לגופה פטור עליה",
+   "note": "So also on 12a: 'וקיי\"ל כר' שמעון' (12a:1). On 42a he writes 'קיי\"ל כשמואל' and names both of Shmuel's rules, this one and the rule of what he did not mean. We cannot tell whether he takes both as law there. See the open question."
+  },
+  {
+   "id": "p_gen_hai",
+   "authority": "rav_hai",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "rashba",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shabbat 94b:2"
+   ],
+   "quote_he": "ורבנו האי גאון ז\"ל גם הוא נראה מדבריו שהוא פוסק כן"
+  },
+  {
+   "id": "p_gen_raavad",
+   "authority": "raavad",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shabbat 94b:2"
+   ],
+   "quote_he": "וכן פסק הראב\"ד ז\"ל",
+   "note": "In his gloss on the Rambam he only reports R. Chananel's ruling and his proof (on Sabbath 1:7)."
+  },
+  {
+   "id": "p_gen_yehudai",
+   "authority": "rav_yehudai_gaon",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "migdal_oz",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Migdal Oz on Mishneh Torah, Sabbath 1:7:1"
+   ],
+   "quote_he": "בסדר רב יהודה גאון ז\"ל פסק ג\"כ כר\"ש",
+   "note": "Our text of the Migdal Oz reads 'Rav Yehuda Gaon'. We take this to be Rav Yehudai Gaon. The Sefer Yere'im calls the Halakhot Gedolot his book. What is reported from that book stands here under its own name, Halakhot Gedolot, and only this report under his."
+  },
+  {
+   "id": "p_gen_rif_ramban",
+   "authority": "rif",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "ramban",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Chiddushei Ramban on Shabbat 121b:3"
+   ],
+   "quote_he": "ומכאן אתה למד שהלכה כר\"ש במלאכה שא\"צ לגופה, וכ\"ד רבינו הגדול ז\"ל",
+   "note": "His proof: the Rif copies the Mishna of R. Yose as R. Shimon's, and the leave to open an abscess and trap a snake. He copied Shmuel on wood only to show that for R. Shimon wood too may be put out. The Ran says the same (35b:20)."
+  },
+  {
+   "id": "p_gen_rif_meiri",
+   "authority": "rif",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "meiri",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 29b:14"
+   ],
+   "quote_he": "וגדולי הפוסקים נראה מדעתם שפטור עליה",
+   "note": "By 'the great decisors' the Meiri means the Rif. Yet on 121b:2 he sets out the reading for those who rule like R. Yehuda and ends 'זו היא שיטת גדולי הפוסקים'. See the open question on the Rif."
+  },
+  {
+   "id": "p_gen_rif_maor",
+   "authority": "rif",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "baal_hamaor",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "HaMaor HaKatan on Shabbat 38b:2"
+   ],
+   "quote_he": "דהלכה כר' יהודה כמלאכה שאינה צריכה לגופה",
+   "note": "'כי נראה': from the Rif's copying of Shmuel, and from his leaving out Rav Yehuda's three reports in the name of Rav. The Maor then asks how the Rif can also copy Shmuel's leave to trap a snake."
+  },
+  {
+   "id": "p_gen_rif_maggid",
+   "authority": "rif",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:7:1"
+   ],
+   "quote_he": "ומדברי ההלכות שכתבו פרק כירה נראה שפוסקים כר' יהודה וכשמואל",
+   "note": "The Rashba reads him so too: 'נראה שפוסק כרבי יהודה' (94b:2). The Maggid calls the Ramban's reading forced. The Migdal Oz writes that the Rif 'ruled so expressly' (1:7:1); we found no such ruling in the Rif's own words."
+  },
+  {
+   "id": "p_gen_maor",
+   "authority": "baal_hamaor",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "HaMaor HaKatan on Shabbat 13a:1"
+   ],
+   "quote_he": "הילכך במלאכה שאינה צריכה לגופה קי\"ל כר' יהודה",
+   "note": "He first brings two proofs for R. Shimon: the law follows R. Yose, and Rava came late. He tips the scale by Ravina, the end of the Gemara's teachers, who builds on Shmuel."
+  },
+  {
+   "id": "p_gen_yereim",
+   "authority": "r_eliezer_metz",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer Yereim 274:28"
+   ],
+   "quote_he": "וקיי\"ל כר' יהודה דאמר מלאכה שאינה צריכה לגופה חייב עליה דקאי שמואל כוותיה"
+  },
+  {
+   "id": "p_gen_rambam",
+   "authority": "rambam",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbath 1:7"
+   ],
+   "quote_he": "כל העושה מלאכה בשבת אף על פי שאינו צריך לגופה של מלאכה חיב עליה",
+   "note": "His cases: a lamp put out to spare the oil, the wick or the clay; a thorn carried and a coal put out so that people are not hurt."
+  },
+  {
+   "id": "p_gen_tosafot",
+   "authority": "tosafot",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Shabbat 3a:2:2"
+   ],
+   "quote_he": "ומיהו לדידן קי\"ל כר\"ש דרבא דהוי בתראה סבר כותיה",
+   "note": "The Smag gives this ruling in the name of the Ri (Negative Commandments 65:19)."
+  },
+  {
+   "id": "p_gen_ri",
+   "authority": "ri",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "smag",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Sefer Mitzvot Gadol, Negative Commandments 65:19"
+   ],
+   "quote_he": "ופוסק רבינו יצחק דכרבי שמעון קיימא לן"
+  },
+  {
+   "id": "p_gen_haterumah",
+   "authority": "sefer_haterumah",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer HaTerumah, Psakim 254:7"
+   ],
+   "quote_he": "וכן הלכה מלאכה שאינה צריכה לגופה פטור עליה כר\"ש"
+  },
+  {
+   "id": "p_gen_milchemet",
+   "authority": "ramban",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Milchemet Hashem on Shabbat 45b:1"
+   ],
+   "quote_he": "שהלכה כדברי ר\"ש אף במלאכה שאינה צריכה לגופה",
+   "note": "His chief proof is the leave to step on a snake or a scorpion as one walks."
+  },
+  {
+   "id": "p_gen_rashba",
+   "authority": "rashba",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Shabbat 3a:3"
+   ],
+   "quote_he": "ואנן קיימא לן כרבי שמעון דפטור"
+  },
+  {
+   "id": "p_gen_ran",
+   "authority": "ran",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Shabbat 35b:20"
+   ],
+   "quote_he": "קיימא לן כר' שמעון דאמר מלאכה שאינה צריכה לגופה פטור עליה"
+  },
+  {
+   "id": "p_gen_ramach",
+   "authority": "ramach",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sabbath 1:7:1"
+   ],
+   "quote_he": "אע''פ שהרי''ף פסק כן לא נראה לר''ח ולכל רבותי מפני כמה סתומות דהוא כר''ש",
+   "note": "He writes against the Rambam, in the name of R. Chananel and of all his own teachers. He says that the Rif did rule like the Rambam, and brings proofs from the Rif's own book the other way."
+  },
+  {
+   "id": "p_gen_rosh",
+   "authority": "rosh",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Biur Halacha 319:3:4"
+   ],
+   "quote_he": "הרא\"ש [ויתר הפוסקים] דס\"ל דמשאצ\"ל פטור",
+   "note": "So the Biur Halacha counts him. The Rosh's own words lean on the leave to open an abscess: see that case. What is left open is his copy of Shmuel's rule on the coal, with 'וכן הלכתא' (Shabbat 3:14)."
+  },
+  {
+   "id": "p_gen_meiri",
+   "authority": "meiri",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 29b:14",
+    "Meiri on Shabbat 106a:8"
+   ],
+   "quote_he": "ולזו דעתנו נוטה ממה שראינו במשנה זו שר' יוסי חלק בה עם ר' יהודה",
+   "note": "He leans to it and does not decree it. His proof is the Mishna of the lamp: between R. Yehuda and R. Yose the law follows R. Yose. On 106a:8 he says the same of this rule and points back to this place. On the Mishna of the dead he writes that the law follows the first Tanna; see that case."
+  },
+  {
+   "id": "p_gen_mb",
+   "authority": "mishnah_berurah",
+   "case": "general_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liable"
+     ]
+    },
+    "text": "he brings no sin offering, but the Sages still forbid it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 316:34"
+   ],
+   "quote_he": "ורוב הפוסקים פוסקים כדעה הראשונה דפטור מחטאת משום דבעינן מלאכת מחשבת ואסור מדרבנן",
+   "note": "He adds that putting out a fire is graver than other bans of the Sages, since it can bring liability by all views (278:3)."
+  },
+  {
+   "id": "p_gen_gra",
+   "authority": "gra",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 316:8:5"
+   ],
+   "quote_he": "אבל כל הפוסקים פ' בזה כר\"ש דרבא ס\"ל כוותיה",
+   "note": "Set against the Rambam. The words that follow in our text, that Shmuel holds so too (42a), do not fit the Gemara there; we quote only what comes before them."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_gen",
+   "type": "opposes",
+   "from": "p_gen_shimon",
+   "to": "p_gen_yehuda",
+   "refs": [
+    "Shabbat 105b:7"
+   ],
+   "quote_he": "הא — רבי יהודה, הא — רבי שמעון",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_gen_rif",
+   "type": "alternative_reading",
+   "from": "p_gen_rif_ramban",
+   "to": "p_gen_rif_maggid",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:7:1"
+   ],
+   "quote_he": "עד שהרמב״ן ז״ל דחק לומר שאף כונת ההלכות היתה לפסוק כר״ש",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gen_rif2",
+   "type": "alternative_reading",
+   "from": "p_gen_rif_ramban",
+   "to": "p_gen_rif_maor",
+   "refs": [
+    "Chiddushei Ramban on Shabbat 121b:3"
+   ],
+   "quote_he": "בא ללמדנו שלמאי דס\"ל כר\"ש אפי' של עץ נמי מותר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gen_yose_alt",
+   "type": "alternative_reading",
+   "from": "p_gen_yose_yer",
+   "to": "p_gen_yose_ulla",
+   "refs": [
+    "Shabbat 31b:8"
+   ],
+   "quote_he": "ורבי יוחנן אמר: לעולם כרבי שמעון סבירא ליה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_gen_yose_shimon",
+   "type": "follows_from",
+   "from": "p_gen_yose_yer",
+   "to": "p_gen_shimon_yer",
+   "basis": "agreement",
+   "refs": [
+    "Jerusalem Talmud Shabbat 2:5:4"
+   ],
+   "quote_he": "רבי יוסי ורבי שמעון שניהן אמרו דבר אחד",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_gen_shmuel_yehuda",
+   "type": "follows_from",
+   "from": "p_gen_shmuel",
+   "to": "p_gen_yehuda",
+   "basis": "agreement",
+   "refs": [
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "במלאכה שאינה צריכה לגופה סבר לה כרבי יהודה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_gen_yereim_shm",
+   "type": "follows_from",
+   "from": "p_gen_yereim",
+   "to": "p_gen_shmuel",
+   "refs": [
+    "Sefer Yereim 274:28"
+   ],
+   "quote_he": "דקאי שמואל כוותיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_mb_rambam",
+   "type": "opposes",
+   "from": "p_gen_mb",
+   "to": "p_gen_rambam",
+   "refs": [
+    "Mishnah Berurah 316:34"
+   ],
+   "quote_he": "ולהרמב\"ם חייב - אפילו שלא לצורך כל שנתכוין למלאכה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_gra_rambam",
+   "type": "opposes",
+   "from": "p_gen_gra",
+   "to": "p_gen_rambam",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 316:8:5"
+   ],
+   "quote_he": "ולהרמב\"ם. שם מאן תנא כו' והוא פסק כר\"י",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_ramach_rambam",
+   "type": "opposes",
+   "from": "p_gen_ramach",
+   "to": "p_gen_rambam",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sabbath 1:7:1"
+   ],
+   "quote_he": "לא נראה לר''ח ולכל רבותי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gen_yehudai_rambam",
+   "type": "opposes",
+   "from": "p_gen_yehudai",
+   "to": "p_gen_rambam",
+   "refs": [
+    "Migdal Oz on Mishneh Torah, Sabbath 1:7:1"
+   ],
+   "quote_he": "אבל ר\"מ ז\"ל הלך בשיטת ר\"י אלפס",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gen_milch",
+   "type": "opposes",
+   "from": "p_gen_milchemet",
+   "to": "p_gen_maor",
+   "refs": [
+    "Milchemet Hashem on Shabbat 45b:1"
+   ],
+   "quote_he": "שהלכה כדברי ר\"ש אף במלאכה שאינה צריכה לגופה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_raavad_rambam",
+   "type": "opposes",
+   "from": "p_gen_raavad",
+   "to": "p_gen_rambam",
+   "refs": [
+    "Hasagot HaRaavad on Mishneh Torah, Sabbath 1:7:1"
+   ],
+   "quote_he": "ר\"ח ז\"ל פסק כר\"ש שהוא פוטר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gen_rmb_y",
+   "type": "rules_like",
+   "from": "p_gen_rambam",
+   "to": "p_gen_yehuda",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 19:22:1"
+   ],
+   "quote_he": "וכבר נזכר פרק ראשון דעת רבינו לפסוק כר\"י",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gen_from_dead",
+   "type": "follows_from",
+   "from": "p_gen_yehuda",
+   "to": "p_dead_yehuda",
+   "refs": [
+    "Tosafot on Shabbat 93b:7:1"
+   ],
+   "quote_he": "דמהכא קים לן בכל דוכתא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gen_ch_purse",
+   "type": "follows_from",
+   "from": "p_gen_chananel",
+   "to": "p_purse_rava",
+   "refs": [
+    "Rabbeinu Chananel on Shabbat 142a:1"
+   ],
+   "quote_he": "והלכתא כרבא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_tos_purse",
+   "type": "follows_from",
+   "from": "p_gen_tosafot",
+   "to": "p_purse_rava",
+   "refs": [
+    "Tosafot on Shabbat 3a:2:2"
+   ],
+   "quote_he": "דרבא דהוי בתראה סבר כותיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_rashba_purse",
+   "type": "follows_from",
+   "from": "p_gen_rashba",
+   "to": "p_purse_rava",
+   "refs": [
+    "Rashba on Shabbat 121b:3"
+   ],
+   "quote_he": "ורבא דהוא בתראה נמי כותיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_gra_purse",
+   "type": "follows_from",
+   "from": "p_gen_gra",
+   "to": "p_purse_rava",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 316:8:5"
+   ],
+   "quote_he": "דרבא ס\"ל כוותיה שם קמ\"א ב'",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_meiri_yose",
+   "type": "follows_from",
+   "from": "p_gen_meiri",
+   "to": "p_spare_yose_yochanan",
+   "refs": [
+    "Meiri on Shabbat 29b:14"
+   ],
+   "quote_he": "וכלל ידוע ר' יהודה ור' יוסי הלכה כר' יוסי",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_shm_coal",
+   "type": "follows_from",
+   "from": "p_gen_shmuel",
+   "to": "p_coal_shmuel",
+   "refs": [
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "במלאכה שאינה צריכה לגופה סבר לה כרבי יהודה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_gen_maor_thorn",
+   "type": "follows_from",
+   "from": "p_gen_maor",
+   "to": "p_thorn_ravina",
+   "refs": [
+    "HaMaor HaKatan on Shabbat 13a:1"
+   ],
+   "quote_he": "ולדידן מכרעת דשמואל משום דקם ליה רבינא דהוא סוף הוראה בשיטתיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_gen_rosh_abscess",
+   "type": "follows_from",
+   "from": "p_gen_rosh",
+   "to": "p_abscess_rosh",
+   "basis": "agreement",
+   "refs": [
+    "Rosh on Shabbat 19:5:1"
+   ],
+   "quote_he": "דשרינן מלאכה שאינה צריכה לגופה בשביל צערא",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_gen_rmb_kill",
+   "type": "follows_from",
+   "from": "p_gen_milchemet",
+   "to": "p_kill_sheshet_ramban",
+   "refs": [
+    "Chiddushei Ramban on Shabbat 121b:3"
+   ],
+   "quote_he": "ומכאן אתה למד שהלכה כר\"ש במלאכה שא\"צ לגופה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_gen_bowl",
+   "type": "follows_from",
+   "from": "p_gen_yehuda",
+   "to": "p_bowl_yehuda",
+   "refs": [
+    "Rabbeinu Chananel on Shabbat 105b:3"
+   ],
+   "quote_he": "לא אשכחן לה עיקר אלא מהא",
+   "evidence": "commentator"
+  }
+ ]
+}

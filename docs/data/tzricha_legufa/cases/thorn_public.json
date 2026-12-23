@@ -1,0 +1,117 @@
+{
+ "case": {
+  "id": "thorn_public",
+  "title": "A thorn in the street",
+  "summary": "Ravina draws a conclusion from Shmuel: a thorn in the public domain may be carried away in steps of less than four cubits at a time, and in a karmelit even a long way. He does not permit carrying it away outright. If carrying it only to keep people from harm is no full work, why not?",
+  "refs": [
+   "Shabbat 42a:3",
+   "Maggid Mishneh on Mishneh Torah, Sabbath 1:7:3",
+   "HaMaor HaKatan on Shabbat 13a:1",
+   "Mishneh Torah, Sabbath 1:7",
+   "Meiri on Shabbat 42a:2",
+   "Shulchan Arukh, Orach Chayim 308:18"
+  ],
+  "features": {
+   "question": "outright",
+   "purpose": "harm",
+   "work": "carrying",
+   "stake": "many",
+   "spoils": "improves"
+  },
+  "features_note": "Outright: 'מוליכו' (Shabbat 42a:3). Harm, and many: 'משום דחיישינן שמא יזוקו בו רבים' (Shulchan Arukh 308:18). Improves: he clears the road; our own reading."
+ },
+ "positions": [
+  {
+   "id": "p_thorn_ravina",
+   "authority": "ravina",
+   "case": "thorn_public",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:7:3",
+    "Shabbat 42a:3",
+    "HaMaor HaKatan on Shabbat 13a:1"
+   ],
+   "quote_he": "דרבינא ס״ל כר״י במלאכה שאינה צריכה לגופה והוא מסקנא דגמ' שם",
+   "note": "In the Gemara: 'הלכך קוץ ברשות הרבים מוליכו פחות פחות מארבע אמות'. The Ba'al HaMaor builds his ruling on this line. He grants that of this ruling 'אפילו ר\"ש מודה בה': where less than four cubits at a time will do, R. Shimon too would not let him carry it outright. Still, since Ravina learns it from Shmuel and does not dispute him on the coal, he holds like Shmuel (13a:1)."
+  },
+  {
+   "id": "p_thorn_rambam",
+   "authority": "rambam",
+   "case": "thorn_public",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbath 1:7"
+   ],
+   "quote_he": "וכן המעביר את הקוץ ארבע אמות ברשות הרבים או המכבה את הגחלת כדי שלא יזוקו בהן רבים חיב"
+  },
+  {
+   "id": "p_thorn_meiri",
+   "authority": "meiri",
+   "case": "thorn_public",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "outright"
+     ]
+    },
+    "text": "even for one who exempts from the offering: where he can do it in an unusual way, he should"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 42a:2"
+   ],
+   "quote_he": "ולכתחלה כל שאיפשר לו לשנות ישנה",
+   "note": "An answer he gives with 'perhaps' to the question why the thorn is not simply permitted."
+  },
+  {
+   "id": "p_thorn_sa",
+   "authority": "shulchan_arukh",
+   "case": "thorn_public",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 308:18"
+   ],
+   "quote_he": "ובמקום היזקא דרבים לא גזר רבנן שבות",
+   "note": "He permits only what is a ban of the Sages by all views: less than four cubits, or a karmelit."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_thorn_shm",
+   "type": "follows_from",
+   "from": "p_thorn_ravina",
+   "to": "p_coal_shmuel",
+   "refs": [
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "אמר רבינא: הלכך קוץ ברשות הרבים",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_thorn_rmb",
+   "type": "rules_like",
+   "from": "p_thorn_rambam",
+   "to": "p_thorn_ravina",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:7:3"
+   ],
+   "quote_he": "זה נלמד ממימרא דרבינא",
+   "evidence": "commentator"
+  }
+ ]
+}

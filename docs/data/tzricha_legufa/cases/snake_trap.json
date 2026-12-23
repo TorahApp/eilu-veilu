@@ -1,0 +1,504 @@
+{
+ "case": {
+  "id": "snake_trap",
+  "title": "Trapping a snake",
+  "summary": "R. Yehoshua ben Matya in the Mishna (Eduyot 2:5): a man who traps a snake on Shabbat only so that it does not bite him is exempt, and if he wants it for medicine he is liable. Shmuel counts this among three exemptions that also mean permitted. In one version Rav says that the source is R. Shimon. Yet Shmuel himself follows R. Yehuda on wood coals. The Halakhot Gedolot asks how both can stand, and the answers differ.",
+  "refs": [
+   "Shabbat 107a:3",
+   "Shabbat 107b:10",
+   "Sefer Yereim 274:18",
+   "Sefer Yereim 274:26",
+   "Rabbeinu Chananel on Shabbat 96a:2",
+   "Rashba on Shabbat 42a:1",
+   "Tosafot on Shabbat 3a:2:2",
+   "HaMaor HaKatan on Shabbat 38b:2",
+   "Maggid Mishneh on Mishneh Torah, Sabbath 10:17:1",
+   "Meiri on Shabbat 3a:2",
+   "Magen Avraham 316:12",
+   "Mishnah Berurah 316:27"
+  ],
+  "features": {
+   "question": "outright",
+   "purpose": "harm",
+   "work": "trapping",
+   "stake": "pain"
+  },
+  "features_note": "Outright: 'דפטור ומותר' (Shabbat 107a:3). To keep off harm: 'שלא ישכנו'. Pain: 'דצד נחש לאו משום סכנה פטור' (Tosafot on Shabbat 3a:2:1); a snake that surely kills is another matter. Whether it spoils is not said."
+ },
+ "positions": [
+  {
+   "id": "p_snake_shimon",
+   "authority": "r_shimon",
+   "case": "snake_trap",
+   "stance": "yesh",
+   "conditions": "he is exempt; that he may do it outright is Shmuel's word, not Rav's",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 107b:10"
+   ],
+   "quote_he": "מאן תנא? אמר רב יהודה אמר רב: רבי שמעון היא, דאמר מלאכה שאינה צריכה לגופה פטור עליה",
+   "note": "The third of three versions of which text Rav spoke about, so this tie is not certain. The Gemara quotes the rule with no name; in the Mishna it is R. Yehoshua ben Matya's (Eduyot 2:5), and Rav says that it is R. Shimon's view. The Meiri: for those who rule like R. Yehuda, this passage is not exact here, as 'some teach it of' shows (107b:2)."
+  },
+  {
+   "id": "p_snake_shmuel_bahag",
+   "authority": "shmuel",
+   "case": "snake_trap",
+   "stance": "not_this_principle",
+   "according_to": "bahag",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sefer Yereim 274:18"
+   ],
+   "quote_he": "מיהו מידי דאית בה היזק מורה ר' יהודה כגון צידת נחש שלא ישכנו",
+   "note": "The Halakhot Gedolot, which the Sefer Yere'im calls Rav Yehudai Gaon's, in the longer of his two reports; he closes it 'עד כאן דעת הגאון ולשונו'. The ground is harm to many, 'משום היזק רבים', as with the glowing metal. The printed text says that in such a case R. Yehuda 'מורה' (agrees), yet it ends that Shmuel disputes him there, 'ופליג עליה דר' יהודה בההיא'. The Rashba reports the Halakhot Gedolot in this second way, with Rav Hai (42a:1)."
+  },
+  {
+   "id": "p_snake_shmuel_bahag_pain",
+   "authority": "shmuel",
+   "case": "snake_trap",
+   "stance": "not_this_principle",
+   "according_to": "bahag",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sefer Yereim 274:26"
+   ],
+   "quote_he": "דמשום (צערא) דמורסא ופחד הנחש אע\"ג דליכא סכנה התיר שמואל אע\"ג דמחייב מלאכה מדאורייתא",
+   "note": "The same book in the shorter report: pain and fright are ground enough, though the act is a full work. Here too he is said to prove it from the glowing metal."
+  },
+  {
+   "id": "p_snake_shmuel_yereim",
+   "authority": "shmuel",
+   "case": "snake_trap",
+   "stance": "not_this_principle",
+   "according_to": "r_eliezer_metz",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Sefer Yereim 274:18"
+   ],
+   "quote_he": "ס\"ל לשמואל דכל צידה שאינה אלא להבריח את ההיזק ממנו לא מקריא צידה",
+   "note": "So Shmuel disagrees with Rav, who called it a work not needed for itself."
+  },
+  {
+   "id": "p_snake_shmuel_chananel",
+   "authority": "shmuel",
+   "case": "snake_trap",
+   "stance": "not_this_principle",
+   "according_to": "r_chananel",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rabbeinu Chananel on Shabbat 96a:2"
+   ],
+   "quote_he": "היכא דאית ביה היזק לרבים כגון גחלת של מתכת וכגון עקרב שלא תישוך כגון הני בלחוד פליגי שמואל על ר' יהודה",
+   "note": "The same ground as in the longer report of the Halakhot Gedolot: harm to many."
+  },
+  {
+   "id": "p_snake_shmuel_hai",
+   "authority": "shmuel",
+   "case": "snake_trap",
+   "stance": "not_this_principle",
+   "according_to": "rav_hai",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shabbat 42a:1"
+   ],
+   "quote_he": "אלא דשמואל לא סבירא ליה כוותיה במקום דאיכא הזיקא, ומשום הכי התיר לצוד את הנחש",
+   "note": "As the Rashba reports him, and he adds that the Halakhot Gedolot and R. Chananel wrote the same. The ground is harm, though the act is a full work for Shmuel."
+  },
+  {
+   "id": "p_snake_shmuel_rashba",
+   "authority": "shmuel",
+   "case": "snake_trap",
+   "stance": "ein",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shabbat 42a:1"
+   ],
+   "quote_he": "דשמואל בההיא לאו כרבי שמעון סבירא ליה",
+   "note": "His first answer, like Rabbeinu Tam's: Shmuel means only that for one who exempts here, 'exempt' means permitted. He then brings Rav Hai's answer."
+  },
+  {
+   "id": "p_snake_shmuel_tam",
+   "authority": "shmuel",
+   "case": "snake_trap",
+   "stance": "ein",
+   "according_to": "rabbeinu_tam",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 3a:2:2"
+   ],
+   "quote_he": "וליה לא ס\"ל כר\"ש",
+   "note": "By him Shmuel says 'exempt and permitted' only for R. Shimon's view. For himself he holds that it is forbidden."
+  },
+  {
+   "id": "p_snake_shmuel_maor",
+   "authority": "shmuel",
+   "case": "snake_trap",
+   "stance": "ein",
+   "according_to": "baal_hamaor",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "HaMaor HaKatan on Shabbat 38b:2"
+   ],
+   "quote_he": "לא משום דס\"ל הכין במפיס מורסא ובצידת נחש אלא אליבא דמאן דתני להו קא חשיב להו",
+   "note": "The same answer as Rabbeinu Tam's: Shmuel only counts these for the one who taught them."
+  },
+  {
+   "id": "p_snake_shimon_tam",
+   "authority": "r_shimon",
+   "case": "snake_trap",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "pain"
+     ]
+    },
+    "text": "where he is in pain: for that the Sages did not forbid it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rabbeinu_tam",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 3a:2:2"
+   ],
+   "quote_he": "דלר\"ש דאמר מלאכה שאינה צריכה לגופה פטור בהני תלת פטור ומותר"
+  },
+  {
+   "id": "p_snake_rambam",
+   "authority": "rambam",
+   "case": "snake_trap",
+   "stance": "not_this_principle",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 10:17:1"
+   ],
+   "quote_he": "וכן צידת הנחש שאינו צד כדרכו אלא מתעסק בו",
+   "note": "The Rambam permits it (10:25) though he rules like R. Yehuda. The Maggid takes it that the law follows Rav's first version, so that R. Yehuda agrees about the snake. Or: since many are harmed by it, it counts like danger to life; so, he says, 'some of the commentators' wrote, and he does not name them; the Rashba explains Shmuel so (42a:1). Rav Hai and the Halakhot Gedolot he names only as agreeing that both are permitted."
+  },
+  {
+   "id": "p_snake_rambam_batim",
+   "authority": "rambam",
+   "case": "snake_trap",
+   "stance": "not_this_principle",
+   "according_to": "sefer_habatim",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 10:17:1"
+   ],
+   "quote_he": "אבל דברים אלו אין כונתו למלאכה שכל כונתו הוא להוציא לחה ולהנצל",
+   "note": "In a work not needed for itself he means to do the work; here he means only to be saved."
+  },
+  {
+   "id": "p_snake_meiri",
+   "authority": "meiri",
+   "case": "snake_trap",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "pain"
+     ]
+    },
+    "text": "where he fears a bite, though there is no danger to life"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 3a:2"
+   ],
+   "quote_he": "שהרי מלאכה שאין צריכה לגופה פטור עליה בדיעבד ובמקום חשש נשיכה מותר לכתחילה"
+  },
+  {
+   "id": "p_snake_maor",
+   "authority": "baal_hamaor",
+   "case": "snake_trap",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "HaMaor HaKatan on Shabbat 38b:2"
+   ],
+   "quote_he": "י\"ל שאין הלכה כר\"ש במפיס מורסא וצידת נחש",
+   "note": "An answer he offers ('one may say') to the question how the Rif can copy both of Shmuel's rules."
+  },
+  {
+   "id": "p_snake_sa",
+   "authority": "shulchan_arukh",
+   "case": "snake_trap",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "pain"
+     ]
+    },
+    "text": "where he fears harm: for that the Sages did not forbid it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 316:12"
+   ],
+   "quote_he": "משום דהוי מלאכה שא\"צ לגופה ובמקום הזיקא לא גזרו",
+   "note": "The Shulchan Arukh permits it with no reason (316:7)."
+  },
+  {
+   "id": "p_snake_mb",
+   "authority": "mishnah_berurah",
+   "case": "snake_trap",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "pain"
+     ]
+    },
+    "text": "where he fears harm: for that the Sages did not forbid it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 316:27"
+   ],
+   "quote_he": "וקי\"ל דמלאכה שאינו צריך לגופה פטור אבל אסור מדרבנן והכא משום הזיקא אפילו איסור דרבנן ליכא",
+   "note": "And for the Rambam: this is not called a work at all."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_snake_bahag",
+   "type": "contradicts",
+   "from": "p_snake_shmuel_bahag",
+   "to": "p_coal_shmuel",
+   "raised_by": "bahag",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Sefer Yereim 274:18"
+    ],
+    "quote_he": "לעולם כר\"י ס\"ל מיהו מידי דאית בה היזק מורה ר' יהודה",
+    "evidence": "commentator",
+    "according_to": "bahag",
+    "note": "Shmuel does follow R. Yehuda, but not where many are harmed; the report says both that R. Yehuda agrees there and that Shmuel disputes him there. Glowing metal hurts many, since its glow fades while it still burns. A coal of wood does not."
+   },
+   "refs": [
+    "Sefer Yereim 274:18"
+   ],
+   "quote_he": "דשמואל אדשמואל דבצידת נחש שלא ישכנו אמר שמואל פטור ומותר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_bahag_yer",
+   "type": "contradicts",
+   "from": "p_snake_shmuel_yereim",
+   "to": "p_coal_shmuel",
+   "raised_by": "bahag",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Sefer Yereim 274:18"
+    ],
+    "quote_he": "וההיא דשמואל אדשמואל מתרצינן דלית ליה ההיא דרב",
+    "evidence": "commentator",
+    "according_to": "r_eliezer_metz",
+    "note": "Shmuel does not hold what Rav said, that this trapping is a work not needed for itself. For him, trapping only to drive off a harm is no trapping at all."
+   },
+   "refs": [
+    "Sefer Yereim 274:18"
+   ],
+   "quote_he": "דשמואל אדשמואל דבצידת נחש שלא ישכנו אמר שמואל פטור ומותר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_hai_rashba",
+   "type": "contradicts",
+   "from": "p_snake_shmuel_hai",
+   "to": "p_coal_shmuel",
+   "raised_by": "rashba",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Rashba on Shabbat 42a:1"
+    ],
+    "quote_he": "דכיון דדרכו להזיק ורבים ניזוקין בו כסכנת נפשות חשיב ליה שמואל, דאי אפשר לרבים ליזהר ממנו",
+    "evidence": "commentator",
+    "according_to": "rashba",
+    "note": "A snake goes about and harms many, and they cannot all guard against it, so Shmuel counts it like danger to life. A coal of wood stays where it is, and each can keep away from it."
+   },
+   "refs": [
+    "Rashba on Shabbat 42a:1"
+   ],
+   "quote_he": "היאך התיר שמואל צידת נחש שהיא מלאכה דאורייתא משום הזיקא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_bahag_hai",
+   "type": "follows_from",
+   "from": "p_snake_shmuel_bahag",
+   "to": "p_snake_shmuel_hai",
+   "basis": "agreement",
+   "refs": [
+    "Rashba on Shabbat 42a:1"
+   ],
+   "quote_he": "וכן כתבו הרב בעל ההלכות ז\"ל ור\"ח ז\"ל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_ch_hai",
+   "type": "follows_from",
+   "from": "p_snake_shmuel_chananel",
+   "to": "p_snake_shmuel_hai",
+   "basis": "agreement",
+   "refs": [
+    "Rashba on Shabbat 42a:1"
+   ],
+   "quote_he": "וכן כתבו הרב בעל ההלכות ז\"ל ור\"ח ז\"ל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_hai_alt",
+   "type": "alternative_reading",
+   "from": "p_snake_shmuel_hai",
+   "to": "p_snake_shmuel_rashba",
+   "refs": [
+    "Rashba on Shabbat 42a:1"
+   ],
+   "quote_he": "אבל רבנו האי גאון ז\"ל כתב",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_bahag_alt",
+   "type": "alternative_reading",
+   "from": "p_snake_shmuel_bahag_pain",
+   "to": "p_snake_shmuel_bahag",
+   "refs": [
+    "Sefer Yereim 274:26"
+   ],
+   "quote_he": "והביא ראיה מדאמרינן בפ' כירה מכבין גחלת של מתכת אבל לא של עץ",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_snake_tam_alt",
+   "type": "alternative_reading",
+   "from": "p_snake_shmuel_tam",
+   "to": "p_snake_shmuel_bahag",
+   "refs": [
+    "Tosafot on Zevachim 92a:2:1"
+   ],
+   "quote_he": "ור\"ת תירץ דהא דחשיב לה שמואל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_yer_alt",
+   "type": "alternative_reading",
+   "from": "p_snake_shmuel_yereim",
+   "to": "p_snake_shmuel_bahag",
+   "refs": [
+    "Sefer Yereim 274:18"
+   ],
+   "quote_he": "היכי שרינן איסור וחיוב כרת וסקילה משום היזק רבים",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_yer_alt2",
+   "type": "alternative_reading",
+   "from": "p_snake_shmuel_yereim",
+   "to": "p_snake_shmuel_bahag_pain",
+   "refs": [
+    "Sefer Yereim 274:26"
+   ],
+   "quote_he": "היכי תיסק אדעתין למישרי איסורא דאורייתא משום היזק רבים וצער יחיד",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_maor_shm",
+   "type": "follows_from",
+   "from": "p_snake_maor",
+   "to": "p_coal_shmuel",
+   "refs": [
+    "HaMaor HaKatan on Shabbat 38b:2"
+   ],
+   "quote_he": "וכל שכן דאשכחן ליה לדשמואל דס\"ל כר' יהודה בגחלת של עץ",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_snake_ch_alt",
+   "type": "alternative_reading",
+   "from": "p_snake_shmuel_chananel",
+   "to": "p_snake_shmuel_tam",
+   "refs": [
+    "Rabbeinu Chananel on Shabbat 96a:2"
+   ],
+   "quote_he": "אבל במלאכה שאינה צריכה לגופה שמואל כרבי יהודה ס\"ל",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_snake_tam_coal",
+   "type": "follows_from",
+   "from": "p_snake_shmuel_tam",
+   "to": "p_gen_shmuel",
+   "refs": [
+    "Tosafot on Shabbat 3a:2:2"
+   ],
+   "quote_he": "במלאכה שאינה צריכה לגופה סבר לה כר\"י",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_rmb_self",
+   "type": "contradicts",
+   "from": "p_snake_rambam",
+   "to": "p_gen_rambam",
+   "raised_by": "ramach",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Maggid Mishneh on Mishneh Torah, Sabbath 10:17:1"
+    ],
+    "quote_he": "שאין הלכה אלא כלישנא קמא ששנו הא דאר״י אמר רב על משנתנו דהצד שלא לצורך אבל אינך אפילו לר״י אתיין",
+    "evidence": "commentator",
+    "according_to": "maggid_mishneh",
+    "note": "Only trapping for no need depends on R. Shimon. The snake and the abscess are no full work, so R. Yehuda permits them too."
+   },
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sabbath 1:7:3"
+   ],
+   "quote_he": "כיון שפסק הלכה כר' יהודה אמאי התיר צידת נחש ומפיס מורסא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_snake_rmb_alt",
+   "type": "alternative_reading",
+   "from": "p_snake_rambam_batim",
+   "to": "p_snake_rambam",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 10:17:1"
+   ],
+   "quote_he": "בספר הבתים יראה לי שאין זה מלאכה שאינה צריכה לגופה",
+   "evidence": "commentator"
+  }
+ ]
+}

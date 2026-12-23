@@ -36,6 +36,7 @@ class RefPattern(unittest.TestCase):
                     "Ramban on Leviticus 25:23:1", "Sefer HaChinukh 339:1", "Sefer Yereim 304:2", "Shibbolei HaLeket 294:3", "Chakham Tzvi 86:3", "Tosafot Yeshanim on Yoma 74a:1", "Rabbeinu Chananel on Pesachim 46b:1",
                     "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1",
                     "Chiddushei Ramban on Chullin 39b:2", "Penei Yehoshua on Beitzah 12a:7", "Sefer Mitzvot Gadol, Negative Commandments 75:1", "Teshuvot HaRan 43:17", "Terumat HaDeshen, Part I 237:2", "Terumat HaDeshen, Part II 256:1",
+                    "Migdal Oz on Mishneh Torah, Sabbath 1:7:1", "Sefer HaTerumah, Simanim 254:1", "Sefer HaTerumah, Psakim 238:1", "Ohr Zarua, Volume II 432:1",
                     "Nekudot HaKesef on Shulchan Arukh, Yoreh De'ah 305:1"]:
             self.assertRegex(ref, REF)
 
@@ -50,7 +51,8 @@ class RefPattern(unittest.TestCase):
                     "Rambam on Mishnah Sukkah 3:1", "Rambam on Sukkah 3:1:1",
                     "Tosafot HaRosh on Kiddushin 46b", "Ramban on Leviticus 25:23", "Ramban on Kiddushin 46b:7", "Sefer HaChinukh 339", "Sefer Yereim 304", "Shibbolei HaLeket 294", "Chakham Tzvi 86", "Tosafot Yeshanim on Yoma 74a", "Rabbeinu Chananel on Pesachim 46b",
                     "Hasagot HaRamban on Sefer HaMitzvot 227:1",
-                    "Chiddushei Ramban on Chullin 39b", "Penei Yehoshua on Beitzah 12a", "Sefer Mitzvot Gadol, Negative Commandments 75", "Sefer Mitzvot Gadol 75:1", "Teshuvot HaRan 43", "Terumat HaDeshen 237:2", "Terumat HaDeshen, Part III 1:1"]:
+                    "Chiddushei Ramban on Chullin 39b", "Penei Yehoshua on Beitzah 12a", "Sefer Mitzvot Gadol, Negative Commandments 75", "Sefer Mitzvot Gadol 75:1", "Teshuvot HaRan 43", "Terumat HaDeshen 237:2", "Terumat HaDeshen, Part III 1:1",
+                    "Migdal Oz on Mishneh Torah, Sabbath 1:7", "Sefer HaTerumah 254:1", "Ohr Zarua 432:1", "Ohr Zarua, Volume III 1:1"]:
             self.assertNotRegex(ref, REF)
 
 

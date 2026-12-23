@@ -310,6 +310,9 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const state = { tab: "grid", sel: null, opCase: "", q: "", sim: null, codeWork: "", codePrinciple: "", codeQ: "" };
 // Per principle: what a cold visit selects, and the "Start here" picks. Each is "<kind>:<id>".
 const START = {
+  tzricha_legufa: { start: "position:p_dead_shimon", picks: [
+    ["Liable all the same", "position:p_gen_rambam"], ["Shmuel against Shmuel", "position:p_snake_shmuel_bahag"], ["Kashya", "position:p_anger_yehuda"],
+    ["What is \"for itself\"?", "position:p_dead_shimon_tos"], ["Whom does the Rif follow?", "position:p_gen_rif_ramban"], ["Fire and property", "position:p_fire_ran"]] },
   mitoch: { start: "position:p_bh_child", picks: [
     ["Any need at all?", "position:p_rashi_stones"], ["For everyone?", "position:p_papa_incense"], ["The rule refused", "position:p_akiva_chametz"],
     ["Kashya", "position:p_yochanan_lamp"], ["Which works?", "position:p_rambam_works_maggid"], ["No living soul", "position:p_ramban_dead"]] },

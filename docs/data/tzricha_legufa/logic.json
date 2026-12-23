@@ -1,0 +1,4078 @@
+{
+ "principle": "tzricha_legufa",
+ "schema": {
+  "question": [
+   "liable",
+   "outright"
+  ],
+  "purpose": [
+   "own",
+   "rid",
+   "harm",
+   "save",
+   "other",
+   "none"
+  ],
+  "work": [
+   "carrying",
+   "extinguishing",
+   "kindling",
+   "digging",
+   "building",
+   "demolishing",
+   "trapping",
+   "killing",
+   "wounding",
+   "tearing",
+   "selecting",
+   "not_shabbat"
+  ],
+  "stake": [
+   "pain",
+   "many",
+   "dignity",
+   "holy",
+   "money",
+   "none"
+  ],
+  "spoils": [
+   "improves",
+   "spoils"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what is asked?",
+   "values": {
+    "liable": "does he owe a sin offering? (חייב או פטור)",
+    "outright": "may he do it to begin with? (לכתחילה)"
+   }
+  },
+  "purpose": {
+   "label": "what does he do it for?",
+   "values": {
+    "own": "for the use that the work or the thing itself has (לגופה)",
+    "rid": "to be rid of the thing",
+    "harm": "to keep off harm, pain or dirt",
+    "save": "to save something",
+    "other": "for another use",
+    "none": "for no use"
+   }
+  },
+  "work": {
+   "label": "which work is it?",
+   "values": {
+    "carrying": "carrying out (הוצאה)",
+    "extinguishing": "putting out a fire (כיבוי)",
+    "kindling": "kindling (הבערה)",
+    "digging": "digging (חופר)",
+    "building": "building, or making an opening (בונה)",
+    "demolishing": "demolishing (סותר)",
+    "trapping": "trapping (צידה)",
+    "killing": "killing (נטילת נשמה)",
+    "wounding": "wounding (חובל)",
+    "tearing": "tearing (קורע)",
+    "selecting": "selecting (בורר)",
+    "not_shabbat": "none: a ban outside Shabbat"
+   }
+  },
+  "stake": {
+   "label": "what is at stake? (blank where disputed)",
+   "values": {
+    "pain": "his own pain or fright, with no danger to life",
+    "many": "harm to many people",
+    "dignity": "human dignity (כבוד הבריות)",
+    "holy": "a mitzvah or holy writings",
+    "money": "property",
+    "none": "none of these"
+   }
+  },
+  "spoils": {
+   "label": "does the act mend or spoil? (blank where disputed or not said)",
+   "values": {
+    "improves": "it mends something (מתקן)",
+    "spoils": "it only spoils (מקלקל)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/TzrichaLegufa.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [
+  "p_gen_hai",
+  "p_gen_rif_meiri",
+  "p_gen_rif_maor",
+  "p_gen_rif_maggid",
+  "p_gen_meiri",
+  "p_dead_meiri",
+  "p_dignity_sa",
+  "p_smell_hanaah",
+  "p_smell_maor",
+  "p_spade_hava",
+  "p_spade_bed_riva",
+  "p_pit_yehuda_first",
+  "p_coal_rosh",
+  "p_thorn_meiri",
+  "p_snake_maor",
+  "p_abscess_maor",
+  "p_kill_huna",
+  "p_kill_meiri",
+  "p_kill_rambam_tread",
+  "p_tdead_rambam",
+  "p_books_rambam"
+ ],
+ "frames": {
+  "baal_hamaor/plain": {
+   "authority": "baal_hamaor",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_maor",
+    "p_kill_maor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_coals_exempt/plain": {
+   "authority": "baraita_coals_exempt",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coals_b"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_coals_liable/plain": {
+   "authority": "baraita_coals_liable",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coals_a"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_five_killed/rashba": {
+   "authority": "baraita_five_killed",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_kill_five_rashba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_shammai/r_ilaa #p_fest_shammai_ilaa": {
+   "authority": "beit_shammai",
+   "reader": "r_ilaa",
+   "branch": null,
+   "kept": [
+    "p_fest_shammai_ilaa"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_fest_shammai_ilaa"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "cholkin_meiri_94b/meiri": {
+   "authority": "cholkin_meiri_94b",
+   "reader": "meiri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_spade_grave_others"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gra/plain": {
+   "authority": "gra",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_gra"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "meiri/plain": {
+   "authority": "meiri",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question",
+    "work",
+    "stake"
+   ],
+   "rows": [
+    "p_abscess_meiri",
+    "p_outside_meiri",
+    "p_sick_meiri",
+    "p_snake_meiri"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sick_meiri",
+     "p_outside_meiri"
+    ],
+    [
+     "p_snake_meiri",
+     "p_outside_meiri"
+    ],
+    [
+     "p_abscess_meiri",
+     "p_outside_meiri"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "spoils"
+     ],
+     "fill": {
+      "abscess.spoils": "improves",
+      "lamp_sick.spoils": "improves",
+      "outside_shabbat.spoils": "spoils",
+      "snake_trap.spoils": "improves"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishnah_berurah/plain": {
+   "authority": "mishnah_berurah",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose",
+    "stake"
+   ],
+   "rows": [
+    "p_abscess_mb",
+    "p_coal_mb",
+    "p_dignity_mb",
+    "p_fest_mb",
+    "p_fire_mb",
+    "p_gen_mb",
+    "p_pit_mb",
+    "p_select_bh",
+    "p_sick_mb",
+    "p_snake_mb",
+    "p_spare_mb",
+    "p_trap_mb",
+    "p_wick_mb"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_gen_mb",
+     "p_dignity_mb"
+    ],
+    [
+     "p_gen_mb",
+     "p_wick_mb"
+    ],
+    [
+     "p_gen_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_gen_mb",
+     "p_select_bh"
+    ],
+    [
+     "p_dignity_mb",
+     "p_sick_mb"
+    ],
+    [
+     "p_dignity_mb",
+     "p_spare_mb"
+    ],
+    [
+     "p_dignity_mb",
+     "p_pit_mb"
+    ],
+    [
+     "p_dignity_mb",
+     "p_fest_mb"
+    ],
+    [
+     "p_dignity_mb",
+     "p_coal_mb"
+    ],
+    [
+     "p_dignity_mb",
+     "p_snake_mb"
+    ],
+    [
+     "p_dignity_mb",
+     "p_abscess_mb"
+    ],
+    [
+     "p_dignity_mb",
+     "p_trap_mb"
+    ],
+    [
+     "p_sick_mb",
+     "p_wick_mb"
+    ],
+    [
+     "p_sick_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_sick_mb",
+     "p_select_bh"
+    ],
+    [
+     "p_spare_mb",
+     "p_wick_mb"
+    ],
+    [
+     "p_spare_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_spare_mb",
+     "p_select_bh"
+    ],
+    [
+     "p_wick_mb",
+     "p_pit_mb"
+    ],
+    [
+     "p_wick_mb",
+     "p_fest_mb"
+    ],
+    [
+     "p_wick_mb",
+     "p_coal_mb"
+    ],
+    [
+     "p_wick_mb",
+     "p_snake_mb"
+    ],
+    [
+     "p_wick_mb",
+     "p_abscess_mb"
+    ],
+    [
+     "p_wick_mb",
+     "p_trap_mb"
+    ],
+    [
+     "p_pit_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_pit_mb",
+     "p_select_bh"
+    ],
+    [
+     "p_fest_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_fest_mb",
+     "p_select_bh"
+    ],
+    [
+     "p_coal_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_coal_mb",
+     "p_select_bh"
+    ],
+    [
+     "p_snake_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_snake_mb",
+     "p_select_bh"
+    ],
+    [
+     "p_abscess_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_abscess_mb",
+     "p_select_bh"
+    ],
+    [
+     "p_trap_mb",
+     "p_fire_mb"
+    ],
+    [
+     "p_trap_mb",
+     "p_select_bh"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question",
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "work",
+      "stake"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "purpose",
+      "spoils"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm",
+      "house_fire.spoils": "spoils",
+      "lamp_spare.spoils": "improves"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake",
+      "spoils"
+     ],
+     "fill": {
+      "general_rule.stake": "holy",
+      "house_fire.spoils": "spoils",
+      "lamp_spare.spoils": "improves",
+      "trap_no_need.spoils": "spoils"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work",
+      "spoils"
+     ],
+     "fill": {
+      "coal_public.spoils": "spoils",
+      "general_rule.work": "building",
+      "house_fire.spoils": "improves",
+      "lamp_sick.spoils": "spoils",
+      "lamp_spare.spoils": "spoils"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mordechai/beit_yosef": {
+   "authority": "mordechai",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_fire_mordechai"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chananel/plain": {
+   "authority": "r_chananel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_chananel",
+    "p_purse_chananel",
+    "p_zav_chananel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chananel/ramban": {
+   "authority": "r_chananel",
+   "reader": "ramban",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_dignity_chananel",
+    "p_gen_chananel",
+    "p_purse_chananel",
+    "p_zav_chananel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_dignity_chananel",
+     "p_gen_chananel"
+    ],
+    [
+     "p_dignity_chananel",
+     "p_purse_chananel"
+    ],
+    [
+     "p_dignity_chananel",
+     "p_zav_chananel"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "holy"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer_metz/plain": {
+   "authority": "r_eliezer_metz",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_yereim"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/plain": {
+   "authority": "r_shimon",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/abaye": {
+   "authority": "r_shimon",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon",
+    "p_zav_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/baal_hamaor": {
+   "authority": "r_shimon",
+   "reader": "baal_hamaor",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "work"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_dead_shimon_maor",
+    "p_gen_shimon",
+    "p_pit_shimon_maor",
+    "p_select_maor",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_dead_shimon_maor",
+     "p_select_maor"
+    ],
+    [
+     "p_pit_shimon_maor",
+     "p_select_maor"
+    ],
+    [
+     "p_select_maor",
+     "p_gen_shimon"
+    ],
+    [
+     "p_select_maor",
+     "p_sick_shimon"
+    ],
+    [
+     "p_select_maor",
+     "p_spare_shimon"
+    ],
+    [
+     "p_select_maor",
+     "p_coal_shimon"
+    ],
+    [
+     "p_select_maor",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_select_maor",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm",
+      "selecting.purpose": "none"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/meiri": {
+   "authority": "r_shimon",
+   "reader": "meiri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_dead_shimon_meiri",
+    "p_demolish_meiri",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_select_meiri",
+    "p_sick_shimon",
+    "p_smell_meiri",
+    "p_spade_grave",
+    "p_spare_shimon",
+    "p_tdead_shimon_meiri",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_dead_shimon_meiri",
+     "p_spade_grave"
+    ],
+    [
+     "p_dead_shimon_meiri",
+     "p_select_meiri"
+    ],
+    [
+     "p_dead_shimon_meiri",
+     "p_demolish_meiri"
+    ],
+    [
+     "p_smell_meiri",
+     "p_spade_grave"
+    ],
+    [
+     "p_smell_meiri",
+     "p_select_meiri"
+    ],
+    [
+     "p_smell_meiri",
+     "p_demolish_meiri"
+    ],
+    [
+     "p_spade_grave",
+     "p_tdead_shimon_meiri"
+    ],
+    [
+     "p_spade_grave",
+     "p_gen_shimon"
+    ],
+    [
+     "p_spade_grave",
+     "p_sick_shimon"
+    ],
+    [
+     "p_spade_grave",
+     "p_spare_shimon"
+    ],
+    [
+     "p_spade_grave",
+     "p_pit_shimon"
+    ],
+    [
+     "p_spade_grave",
+     "p_coal_shimon"
+    ],
+    [
+     "p_spade_grave",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_spade_grave",
+     "p_anger_shimon"
+    ],
+    [
+     "p_tdead_shimon_meiri",
+     "p_select_meiri"
+    ],
+    [
+     "p_tdead_shimon_meiri",
+     "p_demolish_meiri"
+    ],
+    [
+     "p_select_meiri",
+     "p_gen_shimon"
+    ],
+    [
+     "p_select_meiri",
+     "p_sick_shimon"
+    ],
+    [
+     "p_select_meiri",
+     "p_spare_shimon"
+    ],
+    [
+     "p_select_meiri",
+     "p_pit_shimon"
+    ],
+    [
+     "p_select_meiri",
+     "p_coal_shimon"
+    ],
+    [
+     "p_select_meiri",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_select_meiri",
+     "p_anger_shimon"
+    ],
+    [
+     "p_demolish_meiri",
+     "p_gen_shimon"
+    ],
+    [
+     "p_demolish_meiri",
+     "p_sick_shimon"
+    ],
+    [
+     "p_demolish_meiri",
+     "p_spare_shimon"
+    ],
+    [
+     "p_demolish_meiri",
+     "p_pit_shimon"
+    ],
+    [
+     "p_demolish_meiri",
+     "p_coal_shimon"
+    ],
+    [
+     "p_demolish_meiri",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_demolish_meiri",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm",
+      "smelling_dead.purpose": "harm",
+      "tear_dead.purpose": "harm"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/or_zarua": {
+   "authority": "r_shimon",
+   "reader": "or_zarua",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tdead_ohr",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/r_chananel": {
+   "authority": "r_shimon",
+   "reader": "r_chananel",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_smell_chananel",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_smell_chananel",
+     "p_gen_shimon"
+    ],
+    [
+     "p_smell_chananel",
+     "p_sick_shimon"
+    ],
+    [
+     "p_smell_chananel",
+     "p_spare_shimon"
+    ],
+    [
+     "p_smell_chananel",
+     "p_pit_shimon"
+    ],
+    [
+     "p_smell_chananel",
+     "p_coal_shimon"
+    ],
+    [
+     "p_smell_chananel",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_smell_chananel",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "holy",
+      "smelling_dead.stake": "dignity"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/r_eliezer_metz": {
+   "authority": "r_shimon",
+   "reader": "r_eliezer_metz",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_dead_shimon_yereim",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spade_bed_yereim",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_dead_shimon_yereim",
+     "p_spade_bed_yereim"
+    ],
+    [
+     "p_spade_bed_yereim",
+     "p_gen_shimon"
+    ],
+    [
+     "p_spade_bed_yereim",
+     "p_sick_shimon"
+    ],
+    [
+     "p_spade_bed_yereim",
+     "p_spare_shimon"
+    ],
+    [
+     "p_spade_bed_yereim",
+     "p_pit_shimon"
+    ],
+    [
+     "p_spade_bed_yereim",
+     "p_coal_shimon"
+    ],
+    [
+     "p_spade_bed_yereim",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_spade_bed_yereim",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/r_ilaa": {
+   "authority": "r_shimon",
+   "reader": "r_ilaa",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_smell_ilaa",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_smell_ilaa",
+     "p_gen_shimon"
+    ],
+    [
+     "p_smell_ilaa",
+     "p_sick_shimon"
+    ],
+    [
+     "p_smell_ilaa",
+     "p_spare_shimon"
+    ],
+    [
+     "p_smell_ilaa",
+     "p_pit_shimon"
+    ],
+    [
+     "p_smell_ilaa",
+     "p_coal_shimon"
+    ],
+    [
+     "p_smell_ilaa",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_smell_ilaa",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "holy",
+      "smelling_dead.stake": "dignity"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/r_yochanan": {
+   "authority": "r_shimon",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_dead_shimon",
+    "p_gen_shimon_yer",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/r_yochanan_achuha": {
+   "authority": "r_shimon",
+   "reader": "r_yochanan_achuha",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_dignity_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_dignity_shimon",
+     "p_gen_shimon"
+    ],
+    [
+     "p_dignity_shimon",
+     "p_sick_shimon"
+    ],
+    [
+     "p_dignity_shimon",
+     "p_spare_shimon"
+    ],
+    [
+     "p_dignity_shimon",
+     "p_pit_shimon"
+    ],
+    [
+     "p_dignity_shimon",
+     "p_coal_shimon"
+    ],
+    [
+     "p_dignity_shimon",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_dignity_shimon",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "holy"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "spoils"
+     ],
+     "fill": {
+      "coal_public.spoils": "spoils"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/r_yose_amora": {
+   "authority": "r_shimon",
+   "reader": "r_yose_amora",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tdead_shimon_yer",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rabbeinu_tam": {
+   "authority": "r_shimon",
+   "reader": "rabbeinu_tam",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "stake"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_snake_shimon_tam",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/ramban": {
+   "authority": "r_shimon",
+   "reader": "ramban",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_select_ramban",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_select_ramban",
+     "p_gen_shimon"
+    ],
+    [
+     "p_select_ramban",
+     "p_sick_shimon"
+    ],
+    [
+     "p_select_ramban",
+     "p_spare_shimon"
+    ],
+    [
+     "p_select_ramban",
+     "p_pit_shimon"
+    ],
+    [
+     "p_select_ramban",
+     "p_coal_shimon"
+    ],
+    [
+     "p_select_ramban",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_select_ramban",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake",
+      "spoils"
+     ],
+     "fill": {
+      "general_rule.stake": "dignity",
+      "tear_anger.spoils": "spoils"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/ran": {
+   "authority": "r_shimon",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "stake"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_books_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon",
+    "p_trap_shimon_ran"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rashba": {
+   "authority": "r_shimon",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose",
+    "stake"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_books_shimon_rashba",
+    "p_coal_shimon",
+    "p_dead_shimon_rashba",
+    "p_fest_gemara",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_smell_rashba",
+    "p_spare_shimon",
+    "p_tdead_shimon_rashba",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_dead_shimon_rashba",
+     "p_smell_rashba"
+    ],
+    [
+     "p_smell_rashba",
+     "p_fest_gemara"
+    ],
+    [
+     "p_smell_rashba",
+     "p_tdead_shimon_rashba"
+    ],
+    [
+     "p_smell_rashba",
+     "p_books_shimon_rashba"
+    ],
+    [
+     "p_smell_rashba",
+     "p_gen_shimon"
+    ],
+    [
+     "p_smell_rashba",
+     "p_sick_shimon"
+    ],
+    [
+     "p_smell_rashba",
+     "p_spare_shimon"
+    ],
+    [
+     "p_smell_rashba",
+     "p_pit_shimon"
+    ],
+    [
+     "p_smell_rashba",
+     "p_coal_shimon"
+    ],
+    [
+     "p_smell_rashba",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_smell_rashba",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm",
+      "tear_dead.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "holy",
+      "smelling_dead.stake": "dignity"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rashi": {
+   "authority": "r_shimon",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_dead_shimon_rashi",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tdead_shimon_rashi",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav": {
+   "authority": "r_shimon",
+   "reader": "rav",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_abscess_shimon",
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_snake_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon",
+    "p_trap_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_hai": {
+   "authority": "r_shimon",
+   "reader": "rav_hai",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_smell_hai",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_smell_hai",
+     "p_gen_shimon"
+    ],
+    [
+     "p_smell_hai",
+     "p_sick_shimon"
+    ],
+    [
+     "p_smell_hai",
+     "p_spare_shimon"
+    ],
+    [
+     "p_smell_hai",
+     "p_pit_shimon"
+    ],
+    [
+     "p_smell_hai",
+     "p_coal_shimon"
+    ],
+    [
+     "p_smell_hai",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_smell_hai",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "holy",
+      "smelling_dead.stake": "dignity"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_hamnuna": {
+   "authority": "r_shimon",
+   "reader": "rav_hamnuna",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon",
+    "p_wick_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_wick_shimon",
+     "p_gen_shimon"
+    ],
+    [
+     "p_wick_shimon",
+     "p_sick_shimon"
+    ],
+    [
+     "p_wick_shimon",
+     "p_spare_shimon"
+    ],
+    [
+     "p_wick_shimon",
+     "p_pit_shimon"
+    ],
+    [
+     "p_wick_shimon",
+     "p_coal_shimon"
+    ],
+    [
+     "p_wick_shimon",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_wick_shimon",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work",
+      "stake"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake",
+      "spoils"
+     ],
+     "fill": {
+      "general_rule.stake": "dignity",
+      "tear_anger.spoils": "spoils"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work",
+      "spoils"
+     ],
+     "fill": {
+      "coal_public.spoils": "spoils",
+      "general_rule.work": "building",
+      "lamp_sick.spoils": "spoils",
+      "lamp_spare.spoils": "spoils"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rav_yosef": {
+   "authority": "r_shimon",
+   "reader": "rav_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_kill_shimon_five",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/rava": {
+   "authority": "r_shimon",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spade_rava",
+    "p_spare_shimon",
+    "p_tflesh_shimon"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_spade_rava",
+     "p_gen_shimon"
+    ],
+    [
+     "p_spade_rava",
+     "p_sick_shimon"
+    ],
+    [
+     "p_spade_rava",
+     "p_spare_shimon"
+    ],
+    [
+     "p_spade_rava",
+     "p_pit_shimon"
+    ],
+    [
+     "p_spade_rava",
+     "p_coal_shimon"
+    ],
+    [
+     "p_spade_rava",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_spade_rava",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake",
+      "spoils"
+     ],
+     "fill": {
+      "general_rule.stake": "dignity",
+      "tear_anger.spoils": "spoils"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/ri #p_tdead_shimon_ri": {
+   "authority": "r_shimon",
+   "reader": "ri",
+   "branch": null,
+   "kept": [
+    "p_tdead_shimon_ri"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "purpose"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tdead_shimon_ri",
+    "p_tflesh_shimon",
+    "p_zav_shimon_tos"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_zav_shimon_tos",
+     "p_tdead_shimon_ri"
+    ],
+    [
+     "p_tdead_shimon_ri",
+     "p_gen_shimon"
+    ],
+    [
+     "p_tdead_shimon_ri",
+     "p_sick_shimon"
+    ],
+    [
+     "p_tdead_shimon_ri",
+     "p_spare_shimon"
+    ],
+    [
+     "p_tdead_shimon_ri",
+     "p_pit_shimon"
+    ],
+    [
+     "p_tdead_shimon_ri",
+     "p_coal_shimon"
+    ],
+    [
+     "p_tdead_shimon_ri",
+     "p_tflesh_shimon"
+    ],
+    [
+     "p_tdead_shimon_ri",
+     "p_anger_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "dignity"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work",
+      "spoils"
+     ],
+     "fill": {
+      "tear_anger.spoils": "improves",
+      "tear_dead.spoils": "spoils"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/ri #p_tdead_shimon_ri_93": {
+   "authority": "r_shimon",
+   "reader": "ri",
+   "branch": null,
+   "kept": [
+    "p_tdead_shimon_ri_93"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tdead_shimon_ri_93",
+    "p_tflesh_shimon",
+    "p_zav_shimon_tos"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/tosafot #p_demolish_tos": {
+   "authority": "r_shimon",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_demolish_tos"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon_tos",
+    "p_coal_shimon",
+    "p_dead_shimon_tos",
+    "p_demolish_tos",
+    "p_gen_shimon",
+    "p_pit_shimon_tos",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon",
+    "p_trap_shimon_tos"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/tosafot #p_demolish_tos_mishkan": {
+   "authority": "r_shimon",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [
+    "p_demolish_tos_mishkan"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "work"
+   ],
+   "rows": [
+    "p_anger_shimon_tos",
+    "p_coal_shimon",
+    "p_dead_shimon_tos",
+    "p_demolish_tos_mishkan",
+    "p_gen_shimon",
+    "p_pit_shimon_tos",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon",
+    "p_trap_shimon_tos"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_dead_shimon_tos",
+     "p_demolish_tos_mishkan"
+    ],
+    [
+     "p_pit_shimon_tos",
+     "p_demolish_tos_mishkan"
+    ],
+    [
+     "p_trap_shimon_tos",
+     "p_demolish_tos_mishkan"
+    ],
+    [
+     "p_anger_shimon_tos",
+     "p_demolish_tos_mishkan"
+    ],
+    [
+     "p_demolish_tos_mishkan",
+     "p_gen_shimon"
+    ],
+    [
+     "p_demolish_tos_mishkan",
+     "p_sick_shimon"
+    ],
+    [
+     "p_demolish_tos_mishkan",
+     "p_spare_shimon"
+    ],
+    [
+     "p_demolish_tos_mishkan",
+     "p_coal_shimon"
+    ],
+    [
+     "p_demolish_tos_mishkan",
+     "p_tflesh_shimon"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "demolish.purpose": "own",
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon/tosafot_rid": {
+   "authority": "r_shimon",
+   "reader": "tosafot_rid",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_anger_shimon",
+    "p_coal_shimon",
+    "p_gen_shimon",
+    "p_pit_shimon",
+    "p_sick_shimon",
+    "p_spare_shimon",
+    "p_tflesh_shimon",
+    "p_trap_shimon_rid"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua_b_levi/baal_hamaor": {
+   "authority": "r_yehoshua_b_levi",
+   "reader": "baal_hamaor",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_kill_rybl_maor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/plain": {
+   "authority": "r_yehuda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "spoils"
+   ],
+   "rows": [
+    "p_anger_yehuda",
+    "p_gen_yehuda",
+    "p_sick_yehuda",
+    "p_spare_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/abaye": {
+   "authority": "r_yehuda",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "spoils"
+   ],
+   "rows": [
+    "p_anger_yehuda",
+    "p_gen_yehuda",
+    "p_sick_yehuda",
+    "p_spare_yehuda",
+    "p_zav_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/penei_moshe": {
+   "authority": "r_yehuda",
+   "reader": "penei_moshe",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "spoils"
+   ],
+   "rows": [
+    "p_anger_yehuda",
+    "p_gen_yehuda",
+    "p_sick_yehuda",
+    "p_spare_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rashi": {
+   "authority": "r_yehuda",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "spoils"
+   ],
+   "rows": [
+    "p_anger_yehuda",
+    "p_gen_yehuda",
+    "p_sick_yehuda",
+    "p_spare_yehuda",
+    "p_tdead_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rav_nissim_gaon": {
+   "authority": "r_yehuda",
+   "reader": "rav_nissim_gaon",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "spoils"
+   ],
+   "rows": [
+    "p_anger_yehuda",
+    "p_bowl_yehuda",
+    "p_gen_yehuda",
+    "p_sick_yehuda",
+    "p_spare_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rav_yosef": {
+   "authority": "r_yehuda",
+   "reader": "rav_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "spoils"
+   ],
+   "rows": [
+    "p_anger_yehuda",
+    "p_gen_yehuda",
+    "p_kill_yehuda",
+    "p_sick_yehuda",
+    "p_spare_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/ri": {
+   "authority": "r_yehuda",
+   "reader": "ri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "spoils"
+   ],
+   "rows": [
+    "p_anger_yehuda",
+    "p_dead_yehuda",
+    "p_gen_yehuda",
+    "p_sick_yehuda",
+    "p_spare_yehuda"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan_b_zakkai/rav_nissim_gaon": {
+   "authority": "r_yochanan_b_zakkai",
+   "reader": "rav_nissim_gaon",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bowl_yohanan"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/r_chanina": {
+   "authority": "r_yose",
+   "reader": "r_chanina",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "purpose"
+   ],
+   "rows": [
+    "p_wick_yose_yer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/r_yochanan": {
+   "authority": "r_yose",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_yose_yer",
+    "p_spare_yose_yochanan"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/rav_hamnuna": {
+   "authority": "r_yose",
+   "reader": "rav_hamnuna",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "purpose"
+   ],
+   "rows": [
+    "p_wick_yose"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/ulla": {
+   "authority": "r_yose",
+   "reader": "ulla",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_yose_ulla"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raavad/rashba": {
+   "authority": "raavad",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_raavad"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raavya/mordechai": {
+   "authority": "raavya",
+   "reader": "mordechai",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_fire_raavya"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramach/kesef_mishneh": {
+   "authority": "ramach",
+   "reader": "kesef_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_ramach"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_rambam",
+    "p_coals_rambam",
+    "p_dead_rambam",
+    "p_gen_rambam",
+    "p_spare_rambam",
+    "p_thorn_rambam",
+    "p_trap_rambam",
+    "p_zav_rambam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_anger_rambam",
+    "p_coal_rambam",
+    "p_coals_rambam",
+    "p_dead_rambam",
+    "p_fire_rambam",
+    "p_gen_rambam",
+    "p_spare_rambam",
+    "p_thorn_rambam",
+    "p_trap_rambam",
+    "p_zav_rambam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/sefer_habatim": {
+   "authority": "rambam",
+   "reader": "sefer_habatim",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_rambam",
+    "p_coals_rambam",
+    "p_dead_rambam",
+    "p_gen_rambam",
+    "p_spare_rambam",
+    "p_thorn_rambam",
+    "p_trap_rambam",
+    "p_zav_rambam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/plain": {
+   "authority": "ramban",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_dignity_ramban",
+    "p_gen_milchemet",
+    "p_kill_ramban"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/rashba #p_dignity_ramban": {
+   "authority": "ramban",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [
+    "p_dignity_ramban"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_dignity_ramban",
+    "p_gen_milchemet",
+    "p_kill_ramban"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/rashba #p_dignity_ramban_rashba": {
+   "authority": "ramban",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [
+    "p_dignity_ramban_rashba"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_dignity_ramban_rashba",
+    "p_gen_milchemet",
+    "p_kill_ramban"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_dignity_ramban_rashba",
+     "p_gen_milchemet"
+    ],
+    [
+     "p_dignity_ramban_rashba",
+     "p_kill_ramban"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "holy",
+      "kill_harmful.stake": "holy"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ran/plain": {
+   "authority": "ran",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "stake"
+   ],
+   "rows": [
+    "p_dignity_ran",
+    "p_fire_ran",
+    "p_gen_ran",
+    "p_kill_ran"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_gen_ran",
+     "p_dignity_ran"
+    ],
+    [
+     "p_gen_ran",
+     "p_fire_ran"
+    ],
+    [
+     "p_dignity_ran",
+     "p_kill_ran"
+    ],
+    [
+     "p_kill_ran",
+     "p_fire_ran"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "holy",
+      "kill_harmful.stake": "holy"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": true
+    }
+   ],
+   "core": []
+  },
+  "rashba/plain": {
+   "authority": "rashba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_rashba",
+    "p_kill_rashba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_sheshet/ramban": {
+   "authority": "rav_sheshet",
+   "reader": "ramban",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_kill_sheshet_ramban"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yehudai_gaon/migdal_oz": {
+   "authority": "rav_yehudai_gaon",
+   "reader": "migdal_oz",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_yehudai"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_purse_rava"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/tosafot": {
+   "authority": "rava",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_purse_rava_tos"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ravina/maggid_mishneh": {
+   "authority": "ravina",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_thorn_ravina"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_fire_rema"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/smag": {
+   "authority": "ri",
+   "reader": "smag",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_anger_ri",
+    "p_gen_ri"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/ramban": {
+   "authority": "rif",
+   "reader": "ramban",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gen_rif_ramban"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/plain": {
+   "authority": "rosh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_abscess_rosh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/mishnah_berurah": {
+   "authority": "rosh",
+   "reader": "mishnah_berurah",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_abscess_rosh",
+    "p_gen_rosh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rov_poskim_meiri/meiri": {
+   "authority": "rov_poskim_meiri",
+   "reader": "meiri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_zav_meiri"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sefer_haterumah/plain": {
+   "authority": "sefer_haterumah",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_abscess_haterumah",
+    "p_gen_haterumah",
+    "p_tflesh_haterumah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/plain": {
+   "authority": "shmuel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_shmuel",
+    "p_gen_shmuel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/baal_hamaor": {
+   "authority": "shmuel",
+   "reader": "baal_hamaor",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_shmuel",
+    "p_gen_shmuel",
+    "p_snake_shmuel_maor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/bahag": {
+   "authority": "shmuel",
+   "reader": "bahag",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_shmuel",
+    "p_gen_shmuel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/r_chananel": {
+   "authority": "shmuel",
+   "reader": "r_chananel",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_shmuel_chananel",
+    "p_gen_shmuel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/r_eliezer_metz": {
+   "authority": "shmuel",
+   "reader": "r_eliezer_metz",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_shmuel",
+    "p_gen_shmuel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/rabbeinu_tam": {
+   "authority": "shmuel",
+   "reader": "rabbeinu_tam",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_shmuel",
+    "p_gen_shmuel",
+    "p_snake_shmuel_tam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/rashba": {
+   "authority": "shmuel",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_shmuel",
+    "p_gen_shmuel",
+    "p_snake_shmuel_rashba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/rav_hai": {
+   "authority": "shmuel",
+   "reader": "rav_hai",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_coal_shmuel_hai",
+    "p_gen_shmuel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/magen_avraham": {
+   "authority": "shulchan_arukh",
+   "reader": "magen_avraham",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "stake"
+   ],
+   "rows": [
+    "p_abscess_sa",
+    "p_coal_sa",
+    "p_snake_sa",
+    "p_trap_sa"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/mishnah_berurah": {
+   "authority": "shulchan_arukh",
+   "reader": "mishnah_berurah",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_kill_sa_tread",
+    "p_tflesh_sa"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "smag/plain": {
+   "authority": "smag",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_tflesh_smag"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tk_shabbat_121a/rav_nissim_gaon": {
+   "authority": "tk_shabbat_121a",
+   "reader": "rav_nissim_gaon",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bowl_tk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "work"
+   ],
+   "rows": [
+    "p_fest_tosafot",
+    "p_gen_tosafot",
+    "p_outside_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_gen_tosafot",
+     "p_outside_tosafot"
+    ],
+    [
+     "p_fest_tosafot",
+     "p_outside_tosafot"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "work"
+     ],
+     "fill": {
+      "general_rule.work": "building"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {
+      "general_rule.stake": "dignity"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "question",
+      "purpose"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "question",
+      "spoils"
+     ],
+     "fill": {
+      "outside_shabbat.spoils": "spoils"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "purpose",
+      "spoils"
+     ],
+     "fill": {
+      "general_rule.purpose": "harm",
+      "outside_shabbat.spoils": "improves"
+     },
+     "degenerate": true
+    }
+   ],
+   "core": []
+  },
+  "tur/beit_yosef": {
+   "authority": "tur",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question",
+    "purpose",
+    "stake"
+   ],
+   "rows": [
+    "p_coal_tur",
+    "p_sick_tur",
+    "p_spare_tur",
+    "p_wick_tur"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sick_tur",
+     "p_wick_tur"
+    ],
+    [
+     "p_spare_tur",
+     "p_wick_tur"
+    ],
+    [
+     "p_wick_tur",
+     "p_coal_tur"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "purpose"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "stake"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "spoils"
+     ],
+     "fill": {
+      "coal_public.spoils": "spoils",
+      "lamp_sick.spoils": "spoils",
+      "lamp_spare.spoils": "spoils"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "turei_zahav/plain": {
+   "authority": "turei_zahav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_fest_taz"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "yesh_mi_sa_311/gra": {
+   "authority": "yesh_mi_sa_311",
+   "reader": "gra",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_dignity_lenient_sa"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "yesh_mirabboteinu_mordechai/raavya": {
+   "authority": "yesh_mirabboteinu_mordechai",
+   "reader": "raavya",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "stake"
+   ],
+   "rows": [
+    "p_fire_lenient"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "yeshuot_yaakov/mishnah_berurah": {
+   "authority": "yeshuot_yaakov",
+   "reader": "mishnah_berurah",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "purpose"
+   ],
+   "rows": [
+    "p_select_yeshuot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_anger_kashya": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_sick_meiri_abscess": {
+   "kind": "answered",
+   "separation": "no_clash"
+  },
+  "l_smell_dead_kashya": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "purpose"
+   ],
+   "by": "values_and_conditions",
+   "frames": {
+    "p_smell_ilaa": "fits_if_filled",
+    "p_dead_shimon": "fits"
+   }
+  },
+  "l_snake_bahag": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_snake_bahag_yer": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_snake_hai_rashba": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_snake_rmb_self": {
+   "kind": "not_a_stance_clash"
+  }
+ },
+ "drops": [
+  {
+   "row": "p_demolish_yesh_omrim",
+   "frame": "r_shimon/meiri",
+   "reading": {
+    "authority": "r_shimon",
+    "reader": "meiri",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "question",
+    "purpose"
+   ],
+   "on": "named",
+   "fill": {
+    "demolish.purpose": "harm"
+   },
+   "core": []
+  },
+  {
+   "row": "p_kill_yannai",
+   "frame": "r_yannai/ramban",
+   "reading": {
+    "authority": "r_yannai",
+    "reader": "ramban",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "purpose",
+    "work",
+    "stake",
+    "spoils"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tdead_shimon_some",
+   "frame": "r_shimon/rashba",
+   "reading": {
+    "authority": "r_shimon",
+    "reader": "rashba",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "question",
+    "purpose",
+    "stake"
+   ],
+   "on": "named",
+   "fill": {
+    "general_rule.purpose": "harm"
+   },
+   "core": []
+  },
+  {
+   "row": "p_tflesh_shimon_first",
+   "frame": "r_shimon/plain",
+   "reading": {
+    "authority": "r_shimon",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts",
+   "S": [
+    "question"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": [
+    [
+     "p_tflesh_shimon_first",
+     "p_coal_shimon"
+    ]
+   ]
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "general_rule.purpose",
+   "value": "harm",
+   "needed_by": [
+    "mishnah_berurah/plain",
+    "r_shimon/meiri",
+    "r_shimon/r_chananel",
+    "r_shimon/r_eliezer_metz",
+    "r_shimon/r_ilaa",
+    "r_shimon/r_yochanan_achuha",
+    "r_shimon/ramban",
+    "r_shimon/rashba",
+    "r_shimon/rav_hai",
+    "r_shimon/rav_hamnuna",
+    "r_shimon/rava",
+    "r_shimon/ri #p_tdead_shimon_ri",
+    "ramban/rashba #p_dignity_ramban_rashba"
+   ]
+  },
+  {
+   "slot": "general_rule.work",
+   "value": "building",
+   "needed_by": [
+    "r_shimon/baal_hamaor",
+    "r_shimon/tosafot #p_demolish_tos_mishkan",
+    "tosafot/plain"
+   ]
+  },
+  {
+   "slot": "tear_dead.purpose",
+   "value": "harm",
+   "needed_by": [
+    "r_shimon/meiri",
+    "r_shimon/rashba"
+   ]
+  },
+  {
+   "slot": "general_rule.stake",
+   "value": "holy",
+   "needed_by": [
+    "ran/plain"
+   ]
+  },
+  {
+   "slot": "kill_harmful.stake",
+   "value": "holy",
+   "needed_by": [
+    "ran/plain"
+   ]
+  },
+  {
+   "slot": "smelling_dead.purpose",
+   "value": "harm",
+   "needed_by": [
+    "r_shimon/meiri"
+   ]
+  }
+ ]
+}

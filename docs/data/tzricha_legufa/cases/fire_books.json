@@ -1,0 +1,95 @@
+{
+ "case": {
+  "id": "fire_books",
+  "title": "A fire near holy books",
+  "summary": "The Yerushalmi brings a baraita: one may even put out a fire to save holy books. It says that this is R. Shimon's, who holds that no ban of the Sages stands in the way of holy writings. The Ran and the Rashba explain that putting out this fire is only a ban of the Sages because of our rule.",
+  "refs": [
+   "Jerusalem Talmud Shabbat 16:3:5",
+   "Ran on Shabbat 42b:19",
+   "Rashba on Shabbat 115a:2",
+   "Maggid Mishneh on Mishneh Torah, Sabbath 23:26:1"
+  ],
+  "features": {
+   "question": "outright",
+   "purpose": "save",
+   "work": "extinguishing",
+   "stake": "holy"
+  },
+  "features_note": "Outright: 'אף מכבין להציל' (Yerushalmi, Shabbat 16:3:5). To save, and holy: 'בפני כתבי הקודש'. Whether it spoils is not said."
+ },
+ "positions": [
+  {
+   "id": "p_books_shimon",
+   "authority": "r_shimon",
+   "case": "fire_books",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "holy"
+     ]
+    },
+    "text": "to save holy writings: no ban of the Sages stands in their way"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Shabbat 42b:19"
+   ],
+   "quote_he": "מציל לרבי שמעון דאמר מלאכה שאינה צריכה לגופה פטור עליה",
+   "note": "The Yerushalmi itself names only R. Shimon's rule on bans of the Sages: 'אין דבר משום שבות עומד בפני כתבי הקודש'."
+  },
+  {
+   "id": "p_books_shimon_rashba",
+   "authority": "r_shimon",
+   "case": "fire_books",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "holy"
+     ]
+    },
+    "text": "to save holy writings: no ban of the Sages stands in their way"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shabbat 115a:2"
+   ],
+   "quote_he": "מציל לר\"ש דאמר מלאכה שאינה צריכה לגופה פטור עליה"
+  },
+  {
+   "id": "p_books_rambam",
+   "authority": "rambam",
+   "case": "fire_books",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 23:26:1"
+   ],
+   "quote_he": "אני אומר שיש בזה כעין סיוע לרבינו ז\"ל שהוא פוסק בכמה מקומות דלא כר\"ש",
+   "note": "Our Mishna and Gemara do not mention this leave. The Maggid Mishneh hears in that some support for the Rambam: the law does not follow R. Shimon. He then gives the answer that he calls the main one for those who rule like R. Yehuda, 'וזה נ\"ל עיקר לדעת הפוסקים כר\"י': not every ban of the Sages gives way to holy writings. So the support he finds here is the weaker point."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_books",
+   "type": "opposes",
+   "from": "p_books_rambam",
+   "to": "p_books_shimon",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 23:26:1"
+   ],
+   "quote_he": "ולפי שאין הלכה כמותו סתמו במשנה ולא הזכירו כבוי בשום צד",
+   "evidence": "commentator"
+  }
+ ]
+}

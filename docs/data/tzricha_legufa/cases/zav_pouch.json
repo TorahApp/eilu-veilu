@@ -1,0 +1,152 @@
+{
+ "case": {
+  "id": "zav_pouch",
+  "title": "The pouch of a zav",
+  "summary": "A man with a flow (zav) goes out wearing a pouch that keeps his clothes clean. One baraita exempts him, and another holds him liable to a sin offering. Abaye and Rava both say: the one is R. Shimon and the other R. Yehuda. He does not need the flow that the pouch holds. Rav Yosef had first set the two baraitot on another dispute, R. Meir and R. Yehuda (Shabbat 11b:9).",
+  "refs": [
+   "Shabbat 12a:3",
+   "Shabbat 11b:9",
+   "Tosafot on Shabbat 93b:7:2",
+   "Rabbeinu Chananel on Shabbat 12a:1",
+   "Mishneh Torah, Sabbath 19:22",
+   "Meiri on Shabbat 11b:3"
+  ],
+  "features": {
+   "question": "liable",
+   "purpose": "harm",
+   "work": "carrying",
+   "stake": "none",
+   "spoils": "improves"
+  },
+  "features_note": "To keep off dirt: 'כדי שלא יטנפו כליו' (Shabbat 11b:13). Liable: R. Yehuda 'חייב עליה' (Rashi on 12a:3:1). A man who needs the pouch to count his flows is a different case: there the Gemara says that he needs it, though Tosafot count even that as not needed for itself (93b:7:2)."
+ },
+ "positions": [
+  {
+   "id": "p_zav_yehuda",
+   "authority": "r_yehuda",
+   "case": "zav_pouch",
+   "stance": "ein",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 12a:3"
+   ],
+   "quote_he": "הא רבי יהודה, והא רבי שמעון",
+   "note": "Rava says the same: 'אביי ורבא דאמרי תרוייהו'. Rashi names the rule: 'דאמר מלאכה שאינה צריכה לגופה' (12a:3:1)."
+  },
+  {
+   "id": "p_zav_shimon",
+   "authority": "r_shimon",
+   "case": "zav_pouch",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shabbat 12a:3"
+   ],
+   "quote_he": "הא רבי יהודה, והא רבי שמעון",
+   "note": "Rava says the same."
+  },
+  {
+   "id": "p_zav_shimon_tos",
+   "authority": "r_shimon",
+   "case": "zav_pouch",
+   "stance": "yesh",
+   "according_to": "ri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 93b:7:2"
+   ],
+   "quote_he": "ואפילו למנות ראיותיו או נקיים דצריך הכיס מ\"מ אין צריך להוצאה זו",
+   "note": "He does not need the pouch itself. Even one who needs it to count his flows does not need this carrying: he could as well sit in one place."
+  },
+  {
+   "id": "p_zav_chananel",
+   "authority": "r_chananel",
+   "case": "zav_pouch",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rabbeinu Chananel on Shabbat 12a:1"
+   ],
+   "quote_he": "הא דקתני פטור לר' שמעון דאמר מלאכה שאינה צריכה לגופה פטור עליה וקיי\"ל כר' שמעון"
+  },
+  {
+   "id": "p_zav_rambam",
+   "authority": "rambam",
+   "case": "zav_pouch",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sabbath 19:22"
+   ],
+   "quote_he": "ואף על פי שאינו צריך לגוף ההוצאה אלא כדי שלא יתלכלכו בגדיו שהמלאכה שאינה צריכה לגופה חיב עליה"
+  },
+  {
+   "id": "p_zav_meiri",
+   "authority": "rov_poskim_meiri",
+   "case": "zav_pouch",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liable"
+     ]
+    },
+    "text": "he brings no sin offering, but the Sages still forbid it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 11b:3"
+   ],
+   "quote_he": "שרוב פוסקי' כתבו שמלאכה שאין צריכה לגופה פטור עליה ולדעתם לא יצא הזב בכיס שלו ואם יצא פטור",
+   "note": "Set against the Rambam: 'זו היא שיטת גדולי המחברים'. The Meiri does not decide here."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_zav",
+   "type": "opposes",
+   "from": "p_zav_shimon",
+   "to": "p_zav_yehuda",
+   "refs": [
+    "Shabbat 12a:3"
+   ],
+   "quote_he": "הא רבי יהודה, והא רבי שמעון",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_zav_rmb",
+   "type": "rules_like",
+   "from": "p_zav_rambam",
+   "to": "p_zav_yehuda",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 19:22:1"
+   ],
+   "quote_he": "וכבר נזכר פרק ראשון דעת רבינו לפסוק כר\"י",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_zav_op",
+   "type": "opposes",
+   "from": "p_zav_meiri",
+   "to": "p_zav_rambam",
+   "refs": [
+    "Meiri on Shabbat 11b:3"
+   ],
+   "quote_he": "זו היא שיטת גדולי המחברים אלא שרוב פוסקי' כתבו",
+   "evidence": "commentator"
+  }
+ ]
+}

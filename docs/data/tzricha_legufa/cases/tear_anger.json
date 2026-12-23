@@ -1,0 +1,138 @@
+{
+ "case": {
+  "id": "tear_anger",
+  "title": "Tearing a garment in anger",
+  "summary": "The Mishna exempts a man who tears in anger, and a baraita holds him liable. The Gemara: the one is R. Shimon and the other R. Yehuda. But R. Yehuda speaks only of a man who mends, and this man spoils! R. Avin: this too mends, since it calms his temper. The Gemara adds that it speaks of a man who does it to put fear into his household.",
+  "refs": [
+   "Shabbat 105b:2",
+   "Shabbat 105b:3",
+   "Shabbat 105b:7",
+   "Tosafot on Shabbat 93b:7:2",
+   "Maggid Mishneh on Mishneh Torah, Sabbath 8:8:1",
+   "Sefer Mitzvot Gadol, Negative Commandments 65:18"
+  ],
+  "features": {
+   "question": "liable",
+   "purpose": "other",
+   "work": "tearing",
+   "stake": "none"
+  },
+  "features_note": "Another use: 'דקעביד נחת רוח ליצרו', 'דקא עביד למירמא אימתא אאינשי ביתיה' (Shabbat 105b:8-9). Liable: 'חייב עליה'. Whether it mends or spoils is what the Gemara argues, so it is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_anger_yehuda",
+   "authority": "r_yehuda",
+   "case": "tear_anger",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 105b:7"
+   ],
+   "quote_he": "הא רבי יהודה, דאמר מלאכה שאין צריכה לגופה — חייב עליה"
+  },
+  {
+   "id": "p_anger_shimon",
+   "authority": "r_shimon",
+   "case": "tear_anger",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 105b:7"
+   ],
+   "quote_he": "הא רבי שמעון, דאמר מלאכה שאין צריכה לגופה — פטור עליה"
+  },
+  {
+   "id": "p_anger_shimon_tos",
+   "authority": "r_shimon",
+   "case": "tear_anger",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 93b:7:2"
+   ],
+   "quote_he": "דבמשכן היתה קריעה לצורך תיקון דבר הנקרע",
+   "note": "And so they reject Rashi's measure: a man who tears to frighten his household does want the tear."
+  },
+  {
+   "id": "p_anger_rambam",
+   "authority": "rambam",
+   "case": "tear_anger",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 8:8:1"
+   ],
+   "quote_he": "שכיון שהוא פוסק כר' יהודה במלאכה שאינה צריכה לגופה שהוא חייב עליה כל שהוא עושה הדבר דרך נקמה וכעס הרי זה נקרא מתקן אצל יצרו וחייב",
+   "note": "The Rambam gives R. Avin's reason: 'והואיל וחמתו שוככת בדבר זה הרי הוא כמתקן' (10:10). Of a man who wounds another in a quarrel he says the same, 'ואף על פי שאינו צריך לדם' (8:8)."
+  },
+  {
+   "id": "p_anger_ri",
+   "authority": "ri",
+   "case": "tear_anger",
+   "stance": "yesh",
+   "according_to": "smag",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Sefer Mitzvot Gadol, Negative Commandments 65:18"
+   ],
+   "quote_he": "אבל ר\"י פוסק לפני' כר' שמעון"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_anger",
+   "type": "opposes",
+   "from": "p_anger_shimon",
+   "to": "p_anger_yehuda",
+   "refs": [
+    "Shabbat 105b:7"
+   ],
+   "quote_he": "הא — רבי יהודה, הא — רבי שמעון",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_anger_kashya",
+   "type": "contradicts",
+   "from": "p_anger_yehuda",
+   "to": "p_pit_yehuda",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Shabbat 105b:8"
+    ],
+    "quote_he": "האי נמי מתקן הוא, דקעביד נחת רוח ליצרו",
+    "evidence": "amora_attributes",
+    "according_to": "r_avin",
+    "note": "Tearing in anger mends something: it calms his temper. The Gemara asks from what R. Yehuda is known to hold of a man who spoils, and names no case; that the pit is one is our own tie."
+   },
+   "refs": [
+    "Shabbat 105b:8"
+   ],
+   "quote_he": "אימר דשמעת ליה לרבי יהודה במתקן, במקלקל מי שמעת ליה",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_anger_rmb",
+   "type": "rules_like",
+   "from": "p_anger_rambam",
+   "to": "p_anger_yehuda",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 8:8:1"
+   ],
+   "quote_he": "שכיון שהוא פוסק כר' יהודה",
+   "evidence": "commentator"
+  }
+ ]
+}

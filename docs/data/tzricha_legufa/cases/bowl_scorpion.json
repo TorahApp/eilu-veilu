@@ -1,0 +1,88 @@
+{
+ "case": {
+  "id": "bowl_scorpion",
+  "title": "A bowl over a scorpion",
+  "summary": "The Mishna: one may turn a bowl over a scorpion so that it does not bite. R. Yehuda tells that such a case came before Rabban Yochanan ben Zakkai in Arav, and he said: \"I fear that he owes a sin offering.\" The Geonim and R. Chananel say that this is the only place where R. Yehuda's own view on a work not needed for itself can be seen.",
+  "refs": [
+   "Shabbat 121a:7",
+   "Rav Nissim Gaon on Shabbat 12a:1"
+  ],
+  "features": {
+   "question": "outright",
+   "purpose": "harm",
+   "work": "trapping",
+   "stake": "pain"
+  },
+  "features_note": "Outright: 'כופין' (Shabbat 121a:7). To keep off harm: 'שלא תישך'. Pain: as with the snake. Whether it spoils is not said."
+ },
+ "positions": [
+  {
+   "id": "p_bowl_tk",
+   "authority": "tk_shabbat_121a",
+   "case": "bowl_scorpion",
+   "stance": "yesh",
+   "according_to": "rav_nissim_gaon",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rav Nissim Gaon on Shabbat 12a:1"
+   ],
+   "quote_he": "תנא קמא דאמר כופין קסבר מלאכה שאינה צריכה לגופה פטור עליה"
+  },
+  {
+   "id": "p_bowl_yehuda",
+   "authority": "r_yehuda",
+   "case": "bowl_scorpion",
+   "stance": "ein",
+   "according_to": "rav_nissim_gaon",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rav Nissim Gaon on Shabbat 12a:1"
+   ],
+   "quote_he": "ור' יהודה קאמר חייב עליה",
+   "note": "'לא אשכחנן לה [עיקרא] אלא מן האי': he finds R. Yehuda's view rooted only here. R. Chananel writes the same (105b:3)."
+  },
+  {
+   "id": "p_bowl_yohanan",
+   "authority": "r_yochanan_b_zakkai",
+   "case": "bowl_scorpion",
+   "stance": "ein",
+   "conditions": "he fears that the man owes a sin offering, and is not sure",
+   "conditions_evidence": "commentator",
+   "according_to": "rav_nissim_gaon",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rav Nissim Gaon on Shabbat 12a:1"
+   ],
+   "quote_he": "ומעשה נמי אתא לקמיה רבן יוחנן בן זכאי ואסר",
+   "note": "In the Mishna he speaks with doubt: 'חוששני לו מחטאת'. Rashi: 'איני יודע אם חייב משום צידה אם לאו', since the scorpion was not chasing the man (121a:7:5). 'He forbade it' is Rav Nissim's way of putting it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bowl",
+   "type": "opposes",
+   "from": "p_bowl_yehuda",
+   "to": "p_bowl_tk",
+   "refs": [
+    "Rav Nissim Gaon on Shabbat 12a:1"
+   ],
+   "quote_he": "כי פליגי במתני' במלאכה שאינה לגופה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_bowl_yoh",
+   "type": "follows_from",
+   "from": "p_bowl_yehuda",
+   "to": "p_bowl_yohanan",
+   "basis": "agreement",
+   "refs": [
+    "Shabbat 121a:7"
+   ],
+   "quote_he": "אמר רבי יהודה: מעשה בא לפני רבן יוחנן בן זכאי",
+   "evidence": "llm_inferred"
+  }
+ ]
+}

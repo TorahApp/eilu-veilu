@@ -1,0 +1,88 @@
+{
+ "case": {
+  "id": "dead_child_purse",
+  "title": "A dead child and purse",
+  "summary": "Rava: a man who carries out a dead child with a purse hanging on its neck is exempt. The Gemara asks: let him be liable for the child! It answers that Rava holds like R. Shimon. Those who rule like R. Shimon rest mainly on this line, since Rava came late.",
+  "refs": [
+   "Shabbat 141b:21",
+   "Shabbat 141b:26",
+   "Tosafot on Shabbat 141b:21:1",
+   "Rabbeinu Chananel on Shabbat 142a:1"
+  ],
+  "features": {
+   "question": "liable",
+   "purpose": "rid",
+   "work": "carrying",
+   "stake": "none",
+   "spoils": "improves"
+  },
+  "features_note": "Liable: 'פטור' and 'וליחייב משום תינוק' (Shabbat 141b:26). To be rid of it: Rashi there compares it to carrying out the dead for burial, 'ומוציא מת לקוברו מלאכה שא\"צ לגופה היא' (141b:26:1)."
+ },
+ "positions": [
+  {
+   "id": "p_purse_rava",
+   "authority": "rava",
+   "case": "dead_child_purse",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 141b:26"
+   ],
+   "quote_he": "רבא כרבי שמעון סבירא ליה דאמר: כל מלאכה שאין צריך לגופה — פטור עליה"
+  },
+  {
+   "id": "p_purse_rava_tos",
+   "authority": "rava",
+   "case": "dead_child_purse",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 141b:21:1"
+   ],
+   "quote_he": "תינוק מת מה צריך לכיס והוי מלאכה שאינה צריכה לגופה ופטור",
+   "note": "Tosafot use the rule for the purse as well as for the child: a dead child has no need of a purse to play with. Their other answer: in his grief he gives the purse no thought."
+  },
+  {
+   "id": "p_purse_chananel",
+   "authority": "r_chananel",
+   "case": "dead_child_purse",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rabbeinu Chananel on Shabbat 142a:1"
+   ],
+   "quote_he": "והלכתא כרבא דקאי כר' שמעון"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_purse_dead",
+   "type": "follows_from",
+   "from": "p_purse_rava",
+   "to": "p_dead_shimon",
+   "refs": [
+    "Rashi on Shabbat 141b:26:1"
+   ],
+   "quote_he": "ומוציא מת לקוברו מלאכה שא\"צ לגופה היא כדאמר בהמצניע",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_purse_gen",
+   "type": "follows_from",
+   "from": "p_purse_rava",
+   "to": "p_gen_shimon",
+   "basis": "agreement",
+   "refs": [
+    "Shabbat 141b:26"
+   ],
+   "quote_he": "רבא כרבי שמעון סבירא ליה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

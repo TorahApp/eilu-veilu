@@ -1,0 +1,86 @@
+{
+ "case": {
+  "id": "coals_warm",
+  "title": "Raking coals to warm himself",
+  "summary": "A man rakes coals on Shabbat to warm himself by them, and they flare up. One baraita holds him liable, and another exempts him. The Gemara: the first holds that a man is liable for a work not needed for itself, and the second that he is exempt.",
+  "refs": [
+   "Keritot 20b:5",
+   "Mishneh Torah, Offerings for Unintentional Transgressions 7:12"
+  ],
+  "features": {
+   "question": "liable",
+   "purpose": "other",
+   "work": "kindling",
+   "stake": "none",
+   "spoils": "improves"
+  },
+  "features_note": "Another use: 'שאינו צריך להבעירן אלא להתחמם בחתייתן' (Rashi on Keritot 20b:5:1). Liable: 'חייב', 'פטור' (Keritot 20b:5). Improves: he is warmed; our own reading. Raking so as to put out the upper coals is another case, and stands in the map of what he does not mean."
+ },
+ "positions": [
+  {
+   "id": "p_coals_a",
+   "authority": "baraita_coals_liable",
+   "case": "coals_warm",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Keritot 20b:5"
+   ],
+   "quote_he": "הדתניא: חייב, קסבר: מלאכה שאינה צריכה לגופה – חייב עליה"
+  },
+  {
+   "id": "p_coals_b",
+   "authority": "baraita_coals_exempt",
+   "case": "coals_warm",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Keritot 20b:5"
+   ],
+   "quote_he": "והא דתנא: פטור, קסבר: מלאכה שאינה צריכה לגופה פטור עליה"
+  },
+  {
+   "id": "p_coals_rambam",
+   "authority": "rambam",
+   "case": "coals_warm",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Offerings for Unintentional Transgressions 7:12"
+   ],
+   "quote_he": "חיב שתים מפני שמלאכה שאינה צריכה לגופה חיב עליה",
+   "note": "Liable twice, for kindling and for putting out. The Kessef Mishneh asks how, if he did not mean them to flare up, and suggests that he knew it must happen (7:12:2)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_coals",
+   "type": "opposes",
+   "from": "p_coals_b",
+   "to": "p_coals_a",
+   "refs": [
+    "Keritot 20b:5"
+   ],
+   "quote_he": "תני חדא: חייב, ותני אידך: פטור",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_coals_rmb",
+   "type": "rules_like",
+   "from": "p_coals_rambam",
+   "to": "p_coals_a",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Offerings for Unintentional Transgressions 7:12:2"
+   ],
+   "quote_he": "ורבינו מפרש לה דחייב שתים משום מכבה ומבעיר",
+   "evidence": "commentator"
+  }
+ ]
+}

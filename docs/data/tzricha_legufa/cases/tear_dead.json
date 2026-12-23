@@ -1,0 +1,278 @@
+{
+ "case": {
+  "id": "tear_dead",
+  "title": "Tearing for his dead",
+  "summary": "The Mishna exempts a man who tears for his dead, and a baraita holds him liable, though he has done his duty of tearing. The Gemara first says that the baraita speaks of a relative whom he must mourn, and the Mishna of a stranger. Later it answers for tearing in anger that one text is R. Shimon's and the other R. Yehuda's. Does that answer serve for the dead as well? If so, R. Shimon exempts a man even when he tears as he must. In the Yerushalmi R. Yose ties the Mishna itself to R. Shimon.",
+  "refs": [
+   "Shabbat 105b:3",
+   "Shabbat 105b:4",
+   "Rashi on Shabbat 105b:7:1",
+   "Rashba on Shabbat 105b:2",
+   "Tosafot on Shabbat 105b:7:1",
+   "Tosafot on Shabbat 93b:7:2",
+   "Meiri on Shabbat 29b:15",
+   "Jerusalem Talmud Shabbat 13:3:2",
+   "Penei Moshe on Jerusalem Talmud Shabbat 13:3:2:4",
+   "Ohr Zarua, Volume II 432:1",
+   "Mishneh Torah, Sabbath 10:10",
+   "Maggid Mishneh on Mishneh Torah, Sabbath 10:10:2"
+  ],
+  "features": {
+   "question": "liable",
+   "work": "tearing",
+   "stake": "holy"
+  },
+  "features_note": "For his own dead, so a mitzvah: 'שהיא צורך מצוה' (Tosafot on 105b:7:1). What the tearing is for is the dispute, and is left blank: only his duty, as Rashi has it by the Rashba, or, for Tosafot, a mitzvah that makes the tearing needed for itself. They add that it is no mere spoiling, since the garment is now fit to wear (105b:7:1). Liable: 'חייב' (Shabbat 105b:3). Whether it mends is disputed, and left blank."
+ },
+ "positions": [
+  {
+   "id": "p_tdead_yehuda",
+   "authority": "r_yehuda",
+   "case": "tear_dead",
+   "stance": "ein",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Shabbat 105b:7:1"
+   ],
+   "quote_he": "ולא מתוקמא אלא כר' יהודה דהא מלאכה שאינה צריכה לגופה היא כמוציא את המת לקוברו"
+  },
+  {
+   "id": "p_tdead_shimon_rashi",
+   "authority": "r_shimon",
+   "case": "tear_dead",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shabbat 105b:2"
+   ],
+   "quote_he": "מתו דמתניתין היינו ר\"ש, ואפילו במת דידיה דבעי אבולי עליה, [דהיא] מלאכה שאינה צריכה לגופה",
+   "note": "As the Rashba spells out Rashi's words."
+  },
+  {
+   "id": "p_tdead_shimon_ri",
+   "authority": "r_shimon",
+   "case": "tear_dead",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "where he must tear, the work is needed for itself because of the mitzvah; and it is no mere spoiling, since the garment is now fit to wear"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ri",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 105b:7:1"
+   ],
+   "quote_he": "וא\"כ הויא מלאכה שצריכה לגופה כיון שהיא צורך מצוה",
+   "note": "Two steps. It is needed for itself because it is a mitzvah. And it does not count as spoiling: 'ובמת דידיה דאיכא מצוה חשיב מתקן'. R. Shimon does not count a mitzvah alone as mending, so they add that the tearing puts the garment right for him to wear at any time, and Rabbeinu Tam's distinction: elsewhere the mending comes only at the end, and here it comes with the tearing itself. The Rashba reports Tosafot by the mitzvah, and asks on that. On 93b:7:2 the Ri is reported the other way."
+  },
+  {
+   "id": "p_tdead_shimon_ri_93",
+   "authority": "r_shimon",
+   "case": "tear_dead",
+   "stance": "yesh",
+   "according_to": "ri",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 93b:7:2"
+   ],
+   "quote_he": "וכן קורע על מתו או שובר כלים למירמי אימתא אאינשי דביתיה אין צריכין לגופה דבמשכן היתה קריעה לצורך תיקון דבר הנקרע",
+   "note": "From the Ri's measure, the need that the work served in the Tabernacle: there they tore in order to mend the thing that was torn."
+  },
+  {
+   "id": "p_tdead_shimon_meiri",
+   "authority": "r_shimon",
+   "case": "tear_dead",
+   "stance": "yesh",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 29b:15"
+   ],
+   "quote_he": "או קיום מצוה כגון קריעה על מתו ור' שמעון פוטר בכל אלו"
+  },
+  {
+   "id": "p_tdead_shimon_yer",
+   "authority": "r_shimon",
+   "case": "tear_dead",
+   "stance": "yesh",
+   "according_to": "r_yose_amora",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Shabbat 13:3:2"
+   ],
+   "quote_he": "הוי צורך מימר דרבי שמעון היא",
+   "note": "The students asked R. Ba why the Mishna does not say that he has done his duty of tearing, and said: it can only be R. Shimon's, 'עד שיהא לו צורך בגופו שלדבר'. R. Ba thought that there was no need to say so. R. Yose rejects his answer and ends that it must be R. Shimon's. The Meiri too counts this Mishna for R. Shimon (29b:14)."
+  },
+  {
+   "id": "p_tdead_yehuda_yer",
+   "authority": "r_yehuda",
+   "case": "tear_dead",
+   "stance": "not_this_principle",
+   "according_to": "penei_moshe",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Penei Moshe on Jerusalem Talmud Shabbat 13:3:2:4"
+   ],
+   "quote_he": "ופטור משום מקלקל ויצא גם כן ידי קריעה",
+   "note": "R. Ba's side in the Yerushalmi, as the Penei Moshe explains it: the Mishna can be R. Yehuda's too, and the man is exempt because he spoils."
+  },
+  {
+   "id": "p_tdead_shimon_some",
+   "authority": "r_shimon",
+   "case": "tear_dead",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "he must wear a torn garment all seven days, so here the work is needed for itself"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shabbat 105b:2"
+   ],
+   "quote_he": "משום דצריך ללבוש בגד קרוע כל שבעה וקרעו לפניו, אף לר\"ש מקרי מלאכה הצריכה לגופה",
+   "note": "'ויש מפרשים'. The Rashba rejects it: some must tear and need not go about in a torn garment."
+  },
+  {
+   "id": "p_tdead_shimon_rashba",
+   "authority": "r_shimon",
+   "case": "tear_dead",
+   "stance": "yesh",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shabbat 105b:2"
+   ],
+   "quote_he": "ודברי רש\"י ז\"ל נראה לי עיקר",
+   "note": "His proof: a man who carries out the dead also does a mitzvah, and R. Shimon exempts him with no division."
+  },
+  {
+   "id": "p_tdead_ohr",
+   "authority": "r_shimon",
+   "case": "tear_dead",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liable"
+     ]
+    },
+    "text": "he brings no sin offering, but the Sages still forbid it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "or_zarua",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ohr Zarua, Volume II 432:1"
+   ],
+   "quote_he": "מתני' ר\"ש היא דאמר משאצ\"ל פטור עליה ואפי' קרע על מתו שחייב להתאבל עליו פטור אבל אסור",
+   "note": "He draws from this that on the middle days of a festival one may tear outright, and says that so is the law in practice."
+  },
+  {
+   "id": "p_tdead_rambam",
+   "authority": "rambam",
+   "case": "tear_dead",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Sabbath 10:10",
+    "Maggid Mishneh on Mishneh Torah, Sabbath 10:10:2"
+   ],
+   "quote_he": "על מת שהוא חיב לקרע עליו חיב מפני שמישב את דעתו בדבר זה",
+   "note": "The words are the Rambam's (10:10). The Maggid sends us to his account on 8:8, where the ground is that the Rambam rules like R. Yehuda. He says that there of anger, and only sets tearing for the dead beside it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tdead",
+   "type": "opposes",
+   "from": "p_tdead_shimon_rashi",
+   "to": "p_tdead_yehuda",
+   "refs": [
+    "Rashi on Shabbat 105b:7:1"
+   ],
+   "quote_he": "ומתו אמתו הכי נמי הוה מצי לתרוצי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_tdead_ri_alt",
+   "type": "alternative_reading",
+   "from": "p_tdead_shimon_ri",
+   "to": "p_tdead_shimon_rashi",
+   "refs": [
+    "Tosafot on Shabbat 105b:7:1"
+   ],
+   "quote_he": "ונראה לר\"י דלא מתרץ אלא חמתו אחמתו",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_tdead_ri_two",
+   "type": "alternative_reading",
+   "from": "p_tdead_shimon_ri",
+   "to": "p_tdead_shimon_ri_93",
+   "refs": [
+    "Tosafot on Shabbat 105b:7:1"
+   ],
+   "quote_he": "ונראה לר\"י דלא מתרץ אלא חמתו אחמתו",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_tdead_some_alt",
+   "type": "alternative_reading",
+   "from": "p_tdead_shimon_some",
+   "to": "p_tdead_shimon_rashi",
+   "refs": [
+    "Rashba on Shabbat 105b:2"
+   ],
+   "quote_he": "ויש מפרשים",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_tdead_rashba_alt",
+   "type": "alternative_reading",
+   "from": "p_tdead_shimon_rashba",
+   "to": "p_tdead_shimon_ri",
+   "refs": [
+    "Rashba on Shabbat 105b:2"
+   ],
+   "quote_he": "ואינו מחוור, דא\"כ אף המוציא את המת לקוברו יהא חייב, דמצוה קא עביד",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_tdead_yer_alt",
+   "type": "alternative_reading",
+   "from": "p_tdead_yehuda_yer",
+   "to": "p_tdead_yehuda",
+   "refs": [
+    "Penei Moshe on Jerusalem Talmud Shabbat 13:3:2:4"
+   ],
+   "quote_he": "דלא צריכין לאוקמי המתני' כר\"ש",
+   "evidence": "llm_inferred"
+  }
+ ]
+}

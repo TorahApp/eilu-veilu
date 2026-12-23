@@ -1,0 +1,178 @@
+{
+ "case": {
+  "id": "lamp_sick",
+  "title": "A lamp beside the sick",
+  "summary": "The Mishna exempts a man who puts out a lamp for fear of gentiles, of robbers or of an evil spirit, or so that a sick man can sleep. The Gemara: the Mishna's end shows that it is R. Yehuda's, so its beginning must speak of a sick man in danger, for whom it is simply permitted. A baraita taught by R. Oshaya says: he should not put it out, and if he did he is exempt. That one speaks of a man who is not in danger, and is R. Shimon's. This case is the sick man who is not in danger.",
+  "refs": [
+   "Shabbat 29b:12",
+   "Shabbat 30a:1",
+   "Shabbat 30a:2",
+   "Beit Yosef, Orach Chayim 278:1:1",
+   "Shulchan Arukh, Orach Chayim 278:1",
+   "Mishnah Berurah 278:3",
+   "Meiri on Shabbat 29b:15"
+  ],
+  "features": {
+   "question": "liable",
+   "purpose": "harm",
+   "work": "extinguishing",
+   "stake": "pain"
+  },
+  "features_note": "Liable: '״חייב חטאת״ מיבעי ליה' (Shabbat 30a:1). To keep off harm: the light, not the putting out, is what matters to him; 'לצורך דבר אחר' (Rashi on 30a:1:2). Pain, not danger: 'בחולה שאין בו סכנה' (30a:2). Whether it spoils is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_sick_yehuda",
+   "authority": "r_yehuda",
+   "case": "lamp_sick",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 30a:1"
+   ],
+   "quote_he": "ואי בחולה שאין בו סכנה ״חייב חטאת״ מיבעי ליה"
+  },
+  {
+   "id": "p_sick_shimon",
+   "authority": "r_shimon",
+   "case": "lamp_sick",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liable"
+     ]
+    },
+    "text": "he brings no sin offering, but the Sages still forbid it"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shabbat 30a:2"
+   ],
+   "quote_he": "ואם כבה, פטור אבל אסור! — ההיא בחולה שאין בו סכנה, ורבי שמעון היא"
+  },
+  {
+   "id": "p_sick_tur",
+   "authority": "tur",
+   "case": "lamp_sick",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liable"
+     ]
+    },
+    "text": "he brings no sin offering, but the Sages still forbid it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 278:1:1"
+   ],
+   "quote_he": "משום דס\"ל מלאכה שאינה צריכה לגופה פטור עליה ורבינו פוסק כר\"ש",
+   "note": "The Tur's own words give no reason: 'או לצורך חולה שאין בו סכנה פטור אבל אסור' (278:1)."
+  },
+  {
+   "id": "p_sick_sa",
+   "authority": "shulchan_arukh",
+   "case": "lamp_sick",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 278:1"
+   ],
+   "quote_he": "מותר לכבות הנר בשביל שישן החולה שיש בו סכנה",
+   "note": "He rules only of a sick man in danger, for whom every work is permitted. Of one not in danger he says nothing here."
+  },
+  {
+   "id": "p_sick_mb",
+   "authority": "mishnah_berurah",
+   "case": "lamp_sick",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liable"
+     ]
+    },
+    "text": "he brings no sin offering, but the Sages still forbid it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 278:3"
+   ],
+   "quote_he": "ואפי' להפוסקים דס\"ל דאין על כיבוי חיוב חטאת משום דהוי מלאכה שאין צריך לגופה אפ\"ה אסור מדברי סופרים",
+   "note": "He adds that the Rambam holds him liable."
+  },
+  {
+   "id": "p_sick_meiri",
+   "authority": "meiri",
+   "case": "lamp_sick",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "liable"
+     ]
+    },
+    "text": "he brings no sin offering, but the Sages still forbid it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 29b:15"
+   ],
+   "quote_he": "ומתוך כך פטור אלא שאסור",
+   "note": "He is explaining R. Shimon, to whom he leans just before (29b:14). He asks why this stays forbidden, when for the abscess the Sages permitted it outright."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sick",
+   "type": "opposes",
+   "from": "p_sick_shimon",
+   "to": "p_sick_yehuda",
+   "refs": [
+    "Shabbat 30a:2"
+   ],
+   "quote_he": "ורבי שמעון היא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_sick_meiri_abscess",
+   "type": "contradicts",
+   "from": "p_sick_meiri",
+   "to": "p_abscess_meiri",
+   "raised_by": "meiri",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Meiri on Shabbat 29b:15"
+    ],
+    "quote_he": "שאין זה הסרת נזק בידים ועוד שאין הנזק מבורר כל כך שיבא מצד הנר ועוד שאפשר לו בצדדים אחרים",
+    "evidence": "commentator",
+    "according_to": "meiri",
+    "note": "Three answers: putting out the lamp does not itself take the harm away; it is not so clear that the harm comes from the lamp; and he can help himself in other ways, such as a screen."
+   },
+   "refs": [
+    "Meiri on Shabbat 29b:15"
+   ],
+   "quote_he": "ואע\"פ שבהפסת מורסא התירו לכתחילה ואף בזו היה לנו לומר כן",
+   "evidence": "commentator"
+  }
+ ]
+}

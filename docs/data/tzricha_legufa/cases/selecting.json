@@ -1,0 +1,150 @@
+{
+ "case": {
+  "id": "selecting",
+  "title": "Selecting waste from food",
+  "summary": "Selecting is one of the works that the Mishna lists. A man who picks waste out of his food wants to be rid of the waste, and has no use for it. Is this then not like carrying out the dead? And if so, how can selecting be liable for R. Shimon at all?",
+  "refs": [
+   "Shabbat 73a:6",
+   "Chiddushei Ramban on Shabbat 106a:1",
+   "Meiri on Shabbat 106a:5",
+   "HaMaor HaKatan on Shabbat 37b:1",
+   "Biur Halacha 319:3:4"
+  ],
+  "features": {
+   "question": "liable",
+   "work": "selecting",
+   "stake": "none",
+   "spoils": "improves"
+  },
+  "features_note": "What it is for is the dispute, and is left blank: to be rid of the waste ('שבוררו כדי לדחות הנזק מעליו', Biur Halacha 319:3:4), or for the work itself, which puts the food right. Improves: 'מפני שהוא מתקנה על מנהג העולם' (Meiri on 106a:5). Liable: 'אמאי חייב' (the same Biur Halacha)."
+ },
+ "positions": [
+  {
+   "id": "p_select_ramban",
+   "authority": "r_shimon",
+   "case": "selecting",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "here the work is needed for itself: it puts the food itself right"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ramban",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Chiddushei Ramban on Shabbat 106a:1"
+   ],
+   "quote_he": "וכן הזורה והבורר ומאן דשקיל איקופי מגלימא כולן דומות למילה",
+   "note": "Of circumcision he had said: he needs this person to be circumcised."
+  },
+  {
+   "id": "p_select_meiri",
+   "authority": "r_shimon",
+   "case": "selecting",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "here the work is needed for itself: it puts the food itself right"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 106a:5"
+   ],
+   "quote_he": "ומטעם זה נקראים זורה ובורר מלאכה הצריכה לגופה אע\"פ שאין הכונה אלא לדחיית המוץ בזורה והפסולת והצרורות בבורר",
+   "note": "In the name of commentators whose words he praises."
+  },
+  {
+   "id": "p_select_maor",
+   "authority": "r_shimon",
+   "case": "selecting",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "selecting"
+     ]
+    },
+    "text": "driving off the waste is the very work here, as it was in the Tabernacle"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "baal_hamaor",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "HaMaor HaKatan on Shabbat 37b:1"
+   ],
+   "quote_he": "וזה הוא עיקר מלאכתן לדחות המוץ והצרורות",
+   "note": "Of winnowing and selecting. They are the only two works, he says, that were not done in the Tabernacle for the thing itself; so a man is liable for them, and for all that is derived from them, though he only drives something away."
+  },
+  {
+   "id": "p_select_yeshuot",
+   "authority": "yeshuot_yaakov",
+   "case": "selecting",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "here the work is needed for itself, for waste mixed into food: it was not fit to eat, and the selecting makes it food. Of two kinds of food, setting one aside is not needed for itself"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Biur Halacha 319:3:4"
+   ],
+   "quote_he": "ומשוי ליה אוכל ע\"י הברירה הזאת"
+  },
+  {
+   "id": "p_select_bh",
+   "authority": "mishnah_berurah",
+   "case": "selecting",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "here the work is needed for itself, and for two kinds of food as well, if they are mixed: each is put right by taking the other out"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Biur Halacha 319:3:4"
+   ],
+   "quote_he": "דגם בשני מיני אוכלים המעורבים מתיפה כל מין ע\"י ברירת חבירו ממנו וע\"כ מיקרי מלאכה הצריכה לגופה",
+   "note": "So he explains how the Rosh and others, who rule like R. Shimon, can hold a man liable for it. Where one kind only lies on top of the other, it is not selecting at all."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_select_bh_yy",
+   "type": "defeats_inference",
+   "from": "p_select_bh",
+   "to": "p_select_yeshuot",
+   "refs": [
+    "Biur Halacha 319:3:4"
+   ],
+   "quote_he": "וקשה דלפי דבריו אמאי העתיק הרא\"ש",
+   "evidence": "commentator"
+  }
+ ]
+}

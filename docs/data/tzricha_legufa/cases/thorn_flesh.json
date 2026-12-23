@@ -1,0 +1,166 @@
+{
+ "case": {
+  "id": "thorn_flesh",
+  "title": "A needle for a thorn",
+  "summary": "The Mishna (Shabbat 122b) lets a man move a needle on Shabbat to take out a thorn. The Gemara in Sanhedrin worries: he may draw blood, which is a grave work! It answers that he only spoils. But R. Shimon holds a man liable for a wound even when he spoils. It answers: R. Shimon also exempts for a work not needed for itself.",
+  "refs": [
+   "Sanhedrin 84b:16",
+   "Sanhedrin 84b:17",
+   "Sanhedrin 85a:1",
+   "Sanhedrin 84b:19",
+   "Sanhedrin 84b:18",
+   "Rashi on Sanhedrin 84b:17:1",
+   "Sefer Mitzvot Gadol, Negative Commandments 65:19",
+   "Sefer HaTerumah, Simanim 254:1",
+   "Biur Halacha 308:11:1"
+  ],
+  "features": {
+   "question": "outright",
+   "purpose": "harm",
+   "work": "wounding",
+   "stake": "pain",
+   "spoils": "spoils"
+  },
+  "features_note": "Outright: 'מחט של יד ליטול בה את הקוץ' (Sanhedrin 84b:16). Harm and pain: he takes the thorn out. Spoils: 'התם מקלקל הוא' (84b:17); Rashi: he has no need of the wound, and would rather not make it."
+ },
+ "positions": [
+  {
+   "id": "p_tflesh_shimon",
+   "authority": "r_shimon",
+   "case": "thorn_flesh",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sanhedrin 85a:1",
+    "Sanhedrin 84b:19"
+   ],
+   "quote_he": "ורבי שמעון האמר: כל מלאכה שאינה צריכה לגופה – פטור עליה",
+   "note": "The Gemara does not say what lifts the Sages' ban, though he takes the thorn out to begin with. The Smag says that it is pain (65:19)."
+  },
+  {
+   "id": "p_tflesh_shimon_first",
+   "authority": "r_shimon",
+   "case": "thorn_flesh",
+   "stance": "ein",
+   "conditions": "he may draw blood, and for R. Shimon a man is liable for a wound even when he only spoils",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sanhedrin 84b:18",
+    "Sanhedrin 84b:19"
+   ],
+   "quote_he": "אלא למאן דאמר: חייב, מאי איכא למימר",
+   "note": "The question, before the answer from our rule."
+  },
+  {
+   "id": "p_tflesh_yehuda",
+   "authority": "r_yehuda",
+   "case": "thorn_flesh",
+   "stance": "not_this_principle",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Sanhedrin 84b:17:1"
+   ],
+   "quote_he": "וכל המקלקלין פטורין בחלול שבת דמלאכת מחשבת כתיב ואין מחייב אמקלקל אלא רבי שמעון",
+   "note": "The Gemara names no one who exempts a man who spoils; Rashi says that only R. Shimon holds him liable. The Smag names R. Yehuda (65:19)."
+  },
+  {
+   "id": "p_tflesh_smag",
+   "authority": "smag",
+   "case": "thorn_flesh",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "pain"
+     ]
+    },
+    "text": "where he is in pain: for that the Sages did not forbid it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer Mitzvot Gadol, Negative Commandments 65:19"
+   ],
+   "quote_he": "ופטר עליה ר' שמעון ואין כאן אלא איסורא דרבנן ובמקום צערא לא גזור"
+  },
+  {
+   "id": "p_tflesh_haterumah",
+   "authority": "sefer_haterumah",
+   "case": "thorn_flesh",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "pain"
+     ]
+    },
+    "text": "where he is in pain: for that the Sages did not forbid it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer HaTerumah, Simanim 254:1"
+   ],
+   "quote_he": "ואע\"ג דחביל בשבת דהוי מלאכה שאינה צריכה לגופה",
+   "note": "The limit he states of the abscess (238:1), and he compares the two (254:7)."
+  },
+  {
+   "id": "p_tflesh_sa",
+   "authority": "shulchan_arukh",
+   "case": "thorn_flesh",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "pain"
+     ]
+    },
+    "text": "where he is in pain: for that the Sages did not forbid it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Biur Halacha 308:11:1"
+   ],
+   "quote_he": "משום דמקלקל הוא וגם היא מלאכה שאין צריך לגופה ובמקום צערא לא גזרו רבנן",
+   "note": "Two grounds together: he also spoils. From the Biur Halacha on 308:11."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tflesh_first",
+   "type": "defeats_inference",
+   "from": "p_tflesh_shimon",
+   "to": "p_tflesh_shimon_first",
+   "refs": [
+    "Sanhedrin 85a:1"
+   ],
+   "quote_he": "ורבי שמעון האמר: כל מלאכה שאינה צריכה לגופה – פטור עליה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_tflesh_gen",
+   "type": "follows_from",
+   "from": "p_tflesh_shimon",
+   "to": "p_gen_shimon",
+   "refs": [
+    "Sanhedrin 85a:1"
+   ],
+   "quote_he": "ורבי שמעון האמר: כל מלאכה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

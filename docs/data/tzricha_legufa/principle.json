@@ -1,0 +1,252 @@
+{
+ "id": "tzricha_legufa",
+ "he": "מלאכה שאינה צריכה לגופה",
+ "en": "\"A work not needed for itself\" (melacha she'eina tzricha legufa). On Shabbat a man does a full forbidden work, and means to do it, but not for the end that the work serves: he carries out a dead body to have it out of his house. R. Yehuda holds him liable, and R. Shimon exempts him. Yes: because the work is not needed for itself the man is exempt, or the ban on it is only the Sages', and that is a stated part of the reason, in the words of the authority or of the reader the row follows. Where the case asks if he is liable, a bare yes says that he owes no sin offering, and does not say that he may do it; most who say yes add that the Sages forbid it, and then the row says so. Where the case asks if he may do it, a yes names what lifts the Sages' ban, such as pain or harm to many, if the text names it. No: he is liable, or may not do it, all the same. A bare no means that he refuses the rule: a man is liable though he does not need the work for itself. Any other no names its ground: here the work is needed for itself; or the Torah exempts him and the Sages still forbid it; or the act is outside Shabbat. Others name their own ground, such as a wound. So such a no does not deny the rule elsewhere. Not this principle: the ruling rests on something else. There is danger to life, or he only spoils, or this is no work at all, or he did not mean it. The neighbour \"what he does not mean\" (davar she'eino mitkaven) has its own map. There he does not mean the forbidden work, which may come of what he does. Here he means it, for another end. R. Shimon is lenient in both, and Shmuel only in the neighbour. Coverage: see the map page.",
+ "stances": [
+  "yesh",
+  "ein"
+ ],
+ "feature_schema": {
+  "question": [
+   "liable",
+   "outright"
+  ],
+  "purpose": [
+   "own",
+   "rid",
+   "harm",
+   "save",
+   "other",
+   "none"
+  ],
+  "work": [
+   "carrying",
+   "extinguishing",
+   "kindling",
+   "digging",
+   "building",
+   "demolishing",
+   "trapping",
+   "killing",
+   "wounding",
+   "tearing",
+   "selecting",
+   "not_shabbat"
+  ],
+  "stake": [
+   "pain",
+   "many",
+   "dignity",
+   "holy",
+   "money",
+   "none"
+  ],
+  "spoils": [
+   "improves",
+   "spoils"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what is asked?",
+   "values": {
+    "liable": "does he owe a sin offering? (חייב או פטור)",
+    "outright": "may he do it to begin with? (לכתחילה)"
+   }
+  },
+  "purpose": {
+   "label": "what does he do it for?",
+   "values": {
+    "own": "for the use that the work or the thing itself has (לגופה)",
+    "rid": "to be rid of the thing",
+    "harm": "to keep off harm, pain or dirt",
+    "save": "to save something",
+    "other": "for another use",
+    "none": "for no use"
+   }
+  },
+  "work": {
+   "label": "which work is it?",
+   "values": {
+    "carrying": "carrying out (הוצאה)",
+    "extinguishing": "putting out a fire (כיבוי)",
+    "kindling": "kindling (הבערה)",
+    "digging": "digging (חופר)",
+    "building": "building, or making an opening (בונה)",
+    "demolishing": "demolishing (סותר)",
+    "trapping": "trapping (צידה)",
+    "killing": "killing (נטילת נשמה)",
+    "wounding": "wounding (חובל)",
+    "tearing": "tearing (קורע)",
+    "selecting": "selecting (בורר)",
+    "not_shabbat": "none: a ban outside Shabbat"
+   }
+  },
+  "stake": {
+   "label": "what is at stake? (blank where disputed)",
+   "values": {
+    "pain": "his own pain or fright, with no danger to life",
+    "many": "harm to many people",
+    "dignity": "human dignity (כבוד הבריות)",
+    "holy": "a mitzvah or holy writings",
+    "money": "property",
+    "none": "none of these"
+   }
+  },
+  "spoils": {
+   "label": "does the act mend or spoil? (blank where disputed or not said)",
+   "values": {
+    "improves": "it mends something (מתקן)",
+    "spoils": "it only spoils (מקלקל)"
+   }
+  }
+ },
+ "search_terms": [
+  "(?:צריכ(?:ה|ין)|צריך|צריכא) ל(?:ה)?גופ(?:ה|ו|א|ן)",
+  "(?:שא\"צ|א\"צ|שאי\"צ) ל(?:ה)?גופ(?:ה|ו|א)",
+  "(?:מ)?שא(?:י)?צ\"ל|משאצל\"ג",
+  "צורך ב?(?:ל)?גופו של(?: )?דבר",
+  "צורך גוף המלאכה",
+  "מכוין לתכלית(?:ה| המלאכה)"
+ ],
+ "cases": [
+  "general_rule",
+  "carry_dead",
+  "dead_dignity",
+  "smelling_dead",
+  "spade_scroll",
+  "dead_child_purse",
+  "zav_pouch",
+  "lamp_sick",
+  "lamp_spare",
+  "wick_singe",
+  "pit_earth",
+  "pit_festival",
+  "coal_public",
+  "thorn_public",
+  "snake_trap",
+  "abscess",
+  "thorn_flesh",
+  "trap_no_need",
+  "kill_harmful",
+  "bowl_scorpion",
+  "tear_anger",
+  "tear_dead",
+  "coals_warm",
+  "house_fire",
+  "fire_books",
+  "selecting",
+  "demolish",
+  "outside_shabbat"
+ ],
+ "open_questions": [
+  {
+   "q": "What makes a work \"needed for itself\"? Rashi: he would not rather that the thing had never come to him. The Ri: he does it for the need that it served in the Tabernacle. The Rashba: he gains from the act itself, and not only that a harm is kept off. The Ba'al HaMaor makes the same point a rule: a work done to drive a harm away from the man who does it is not needed for itself; winnowing and selecting are the exception, since driving off is their very work. The Meiri: he means only to take away a thing he has no need of at all; and a work that spoils counts only where the spoiling is the start of a mending. The Sefer Yere'im: he has in mind the act that is called a work, and also has a use for the thing it is done to. The Meiri rejects a measure like Rashi's, since a man who builds a fallen house would also rather it had not fallen. We mark each measure by its author and do not choose.",
+   "refs": [
+    "Rashi on Shabbat 93b:7:3",
+    "Tosafot on Shabbat 93b:7:2",
+    "Rashba on Shabbat 94a:3",
+    "Sefer Yereim 274:28",
+    "Meiri on Shabbat 3a:4",
+    "HaMaor HaKatan on Shabbat 37b:1",
+    "Meiri on Shabbat 29b:15"
+   ]
+  },
+  {
+   "q": "Burying the dead is a mitzvah. Why then is carrying them out for burial not needed for itself? The Meiri asks this, hoped that the Yerushalmi had answered it by speaking of a gentile's corpse, and in the end finds that the question has come back.",
+   "refs": [
+    "Meiri on Shabbat 93b:8",
+    "Jerusalem Talmud Shabbat 10:5:4"
+   ]
+  },
+  {
+   "q": "What did the Rif rule? He copies Shmuel, who forbids a wood coal because he holds like R. Yehuda. He also copies the Mishna of the lamp with R. Yochanan's words, and Shmuel's leave to trap a snake and open an abscess. The Ramban and the Ran read him with R. Shimon; the Ba'al HaMaor, the Rashba and the Maggid Mishneh lean to R. Yehuda. The Meiri speaks of 'the great decisors', his name for the Rif, in two ways: on the lamp he writes that they seem to exempt (29b:14); on the harmful creatures he gives as 'the way of the great decisors' the reading that fits those who rule like R. Yehuda (121b:2). In the Rif's own text we found no ruling on this.",
+   "refs": [
+    "Meiri on Shabbat 29b:14",
+    "Meiri on Shabbat 121b:2",
+    "Rif Shabbat 19b:5",
+    "Chiddushei Ramban on Shabbat 121b:3",
+    "Ran on Shabbat 35b:20",
+    "Maggid Mishneh on Mishneh Torah, Sabbath 1:7:1",
+    "Rashba on Shabbat 94b:2"
+   ]
+  },
+  {
+   "q": "R. Chananel rules like R. Shimon on 12a and on 142a, and the Raavad, the Ramban and the Rashba report him so. Yet on 42a he writes that the law follows Shmuel, and names both of Shmuel's rules. Perhaps he means there only the rule of what a man does not mean, for he ends that the law is like R. Shimon. We do not decide.",
+   "refs": [
+    "Rabbeinu Chananel on Shabbat 42a:2",
+    "Rabbeinu Chananel on Shabbat 12a:1",
+    "Rabbeinu Chananel on Shabbat 142a:1"
+   ]
+  },
+  {
+   "q": "How can the Rambam permit trapping a snake and opening an abscess, if he holds a man liable for a work not needed for itself? The Maggid Mishneh gives an answer from the versions in the Gemara, and another from harm to many; the Sefer HaBatim says that such a man does not mean the work at all. The Biur Halacha adds answers of its own. The same is asked of the snake and scorpion that do not surely kill: he lets a man tread on them as he walks (11:4). The Maggid Mishneh says that his words look like the Ramban's reading, that the man means it, though he rules like R. Yehuda, and does not say how. The Magen Avraham offers fear for life. The Meiri brings another reading for R. Yehuda: the man does not mean to kill, and in a place of danger that is permitted.",
+   "refs": [
+    "Mishneh Torah, Sabbath 11:4",
+    "Maggid Mishneh on Mishneh Torah, Sabbath 11:4:2",
+    "Magen Avraham 316:23",
+    "Meiri on Shabbat 121b:2",
+    "Mishneh Torah, Sabbath 10:17",
+    "Mishneh Torah, Sabbath 10:25",
+    "Maggid Mishneh on Mishneh Torah, Sabbath 10:17:1",
+    "Biur Halacha 316:7:2"
+   ]
+  },
+  {
+   "q": "What did the Rosh mean by 'and so is the law' on Shabbat 3:14? He copies there that Shmuel holds like R. Yehuda on our rule, then Ravina's ruling on the thorn, then these words. They may close only Ravina's ruling. On the mother's milk he builds on the leave to open an abscess, as R. Shimon has it (19:5), and the Biur Halacha counts him with those who exempt.",
+   "refs": [
+    "Rosh on Shabbat 3:14:1",
+    "Rosh on Shabbat 19:5:1",
+    "Biur Halacha 319:3:4"
+   ]
+  },
+  {
+   "q": "The Meiri leans to R. Shimon in two places (29b:14, 106a:8). Yet on the Mishna of the dead he writes 'and the law follows the first Tanna, and some rule like R. Shimon, as will be explained' (93b:8). Is that his own ruling, or only a report before he explains? The words 'and the law is not like R. Yose' on 29b:11 are not his: they close what he quotes from the Rambam.",
+   "refs": [
+    "Meiri on Shabbat 93b:8",
+    "Meiri on Shabbat 29b:14",
+    "Meiri on Shabbat 106a:8",
+    "Meiri on Shabbat 29b:11"
+   ]
+  },
+  {
+   "q": "Is wounding or burning a full work for R. Shimon even when it only spoils, and is it still exempt when not needed for itself? Rashi learns the dispute over spoiling from our dispute; the Ramban and Tosafot reject that. We left wounding for a dog's sake and burning for the ash out of the map, since it turns on spoiling.",
+   "refs": [
+    "Shabbat 106a:2",
+    "Chiddushei Ramban on Shabbat 106a:1",
+    "Rashba on Shabbat 106a:1",
+    "Tosafot on Sanhedrin 84b:19:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:54",
+   "reason": "Not our term: 'שאצ\"ל' here is the abbreviation for 'one need not say' (the formula said when a bill of divorce is handed over)."
+  }
+ ],
+ "external_propositions": [
+  {
+   "id": "x_shimon_mitkaven",
+   "principle": "davar_sheeino_mitkaven",
+   "authority": "r_shimon",
+   "stance": "yesh",
+   "claim": "R. Shimon permits what a man does not mean, unless it must follow.",
+   "refs": [
+    "Shabbat 46b:7"
+   ],
+   "quote_he": "הא שמעינן ליה לרבי שמעון דאמר דבר שאין מתכוין — מותר"
+  },
+  {
+   "id": "x_shmuel_mitkaven",
+   "principle": "davar_sheeino_mitkaven",
+   "authority": "shmuel",
+   "stance": "yesh",
+   "claim": "Shmuel holds like R. Shimon on what a man does not mean, though he holds like R. Yehuda on a work not needed for itself.",
+   "refs": [
+    "Shabbat 42a:3"
+   ],
+   "quote_he": "בדבר שאין מתכוין סבר לה כרבי שמעון"
+  }
+ ]
+}

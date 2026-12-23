@@ -1,0 +1,134 @@
+{
+ "case": {
+  "id": "demolish",
+  "title": "Demolishing in order to build",
+  "summary": "Demolishing is one of the works that the Mishna lists, and only for a man who means to build. The man does not want the ruin; he wants the new building. Is demolishing ever needed for itself?",
+  "refs": [
+   "Shabbat 73a:9",
+   "Shabbat 31b:6",
+   "Tosafot on Shabbat 93b:7:2",
+   "Tosafot on Shabbat 31b:6:1",
+   "Meiri on Shabbat 73a:5",
+   "Meiri on Shabbat 106a:8"
+  ],
+  "features": {
+   "question": "liable",
+   "work": "demolishing",
+   "stake": "none",
+   "spoils": "improves"
+  },
+  "features_note": "What it is for is the dispute, and is left blank: only the building that will follow, or the ruin too, as the start of it. Improves: 'סותר ע\"מ לבנות' (Rashi on Shabbat 31b:6:2). Liable: 'מיחייב' (the same)."
+ },
+ "positions": [
+  {
+   "id": "p_demolish_tos",
+   "authority": "r_shimon",
+   "case": "demolish",
+   "stance": "yesh",
+   "conditions": "unless the new building will be better than the old one was",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 93b:7:2"
+   ],
+   "quote_he": "לא מחייב ר' שמעון דבעי שתהא צריכה לגופה אלא כגון שסותר ע\"מ לתקן יותר ממה שהיה בתחלה",
+   "note": "They prove it from the lamp: R. Shimon exempts a man who spares the wick, though he will light it again."
+  },
+  {
+   "id": "p_demolish_tos_mishkan",
+   "authority": "r_shimon",
+   "case": "demolish",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "demolishing"
+     ]
+    },
+    "text": "demolishing to build again, though he ends no better off than if nothing had ever stood there: so it was done in the Tabernacle"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 31b:6:1"
+   ],
+   "quote_he": "אבל סותר אשכחן במשכן שאין מתקן בסתירה זו יותר משלא היה בנוי שם מעולם ולהכי מחייב שם אפי' ר\"ש",
+   "note": "The passage opens the other way: 'ור\"ש פוטר אפי' בסותר על מנת לבנות במקומו', unless the demolishing leaves him better off than if nothing had been built there. Then they ask how demolishing can ever be liable for R. Shimon, and answer with these words. Putting out was done in the Tabernacle only to make charcoal, so there R. Shimon asks for more."
+  },
+  {
+   "id": "p_demolish_yesh_omrim",
+   "authority": "r_shimon",
+   "case": "demolish",
+   "stance": "yesh",
+   "according_to": "meiri",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 73a:5"
+   ],
+   "quote_he": "שהרי סותר אי אתה מוצא בה מלאכה צריכה לגופה",
+   "note": "'יש אומרים'. So the Mishna that lists demolishing would be R. Yehuda's. The Meiri says that by his own way there is no need of this."
+  },
+  {
+   "id": "p_demolish_meiri",
+   "authority": "r_shimon",
+   "case": "demolish",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "purpose": [
+      "own"
+     ]
+    },
+    "text": "here the work is needed for itself: the ruin is the start of the mending, which cannot come without it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Shabbat 106a:8"
+   ],
+   "quote_he": "אלא שאף ר' שמעון מודה באלו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_demolish_op",
+   "type": "alternative_reading",
+   "from": "p_demolish_meiri",
+   "to": "p_demolish_tos",
+   "refs": [
+    "Meiri on Shabbat 106a:8"
+   ],
+   "quote_he": "ואין זה נראה",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_demolish_tos_alt",
+   "type": "alternative_reading",
+   "from": "p_demolish_tos_mishkan",
+   "to": "p_demolish_tos",
+   "refs": [
+    "Tosafot on Shabbat 31b:6:1"
+   ],
+   "quote_he": "וי\"ל דכולהו ממשכן ילפינן לה",
+   "evidence": "llm_inferred"
+  },
+  {
+   "id": "l_demolish_def",
+   "type": "defeats_inference",
+   "from": "p_demolish_meiri",
+   "to": "p_demolish_yesh_omrim",
+   "refs": [
+    "Meiri on Shabbat 73a:5"
+   ],
+   "quote_he": "אינך צריך לכך",
+   "evidence": "commentator"
+  }
+ ]
+}

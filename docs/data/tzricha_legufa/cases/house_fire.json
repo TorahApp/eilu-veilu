@@ -1,0 +1,211 @@
+{
+ "case": {
+  "id": "house_fire",
+  "title": "A fire in the house",
+  "summary": "A fire breaks out on Shabbat, and no one is in danger. The Mishna lets a man save food and clothes from it, but not put it out. For those who rule like R. Shimon, putting it out is only a ban of the Sages: he wants his house, not charcoal. For the many who could be hurt by a coal in the street that ban gives way. Does it give way for his property?",
+  "refs": [
+   "Shabbat 121a:6",
+   "Maggid Mishneh on Mishneh Torah, Sabbath 12:3:1",
+   "Ran on Shabbat 61a:5",
+   "Beit Yosef, Orach Chayim 334:34:1",
+   "Shulchan Arukh, Orach Chayim 334:26",
+   "Mishnah Berurah 334:76"
+  ],
+  "features": {
+   "question": "outright",
+   "purpose": "save",
+   "work": "extinguishing",
+   "stake": "money"
+  },
+  "features_note": "Outright: 'למה אסרו לכבות דליקה בשבת' (Ran on Shabbat 61a:5). To save, and money: 'אלא להצלת ביתו'. Whether it spoils is not said."
+ },
+ "positions": [
+  {
+   "id": "p_fire_rambam",
+   "authority": "rambam",
+   "case": "house_fire",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 12:3:1"
+   ],
+   "quote_he": "גם זה כר\"י בדוקא דאי לר\"ש פטור אבל אסור",
+   "note": "The Rambam: 'המכבה אותה מפני אבוד ממון חיב שאין אבוד ממון דוחה שבת אלא אבוד נפשות' (12:3)."
+  },
+  {
+   "id": "p_fire_ran",
+   "authority": "ran",
+   "case": "house_fire",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "stake": [
+      "money"
+     ]
+    },
+    "text": "the Sages forbid it, though the Torah does not: only money is at stake"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Shabbat 61a:5"
+   ],
+   "quote_he": "דודאי כבוי דליקה מיתסר אפילו לר\"ש דאמר מלאכה שאינה צריכה לגופה פטור עליה",
+   "note": "His first reason: if he needed the charcoal it would be a ban of the Torah, and not everyone can tell the two apart."
+  },
+  {
+   "id": "p_fire_lenient",
+   "authority": "yesh_mirabboteinu_mordechai",
+   "case": "house_fire",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "stake": [
+      "money"
+     ]
+    },
+    "text": "even where only money is at stake"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "raavya",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 334:34:1"
+   ],
+   "quote_he": "הילכך שרי אפי' בשבת משום איבוד ממון והוי כמו מפיס מורסא דלר\"ש שרי משום צערא",
+   "note": "Quoted by the Raavya, whose passage the Mordechai on Beitzah copies, and the Beit Yosef from him."
+  },
+  {
+   "id": "p_fire_mordechai",
+   "authority": "mordechai",
+   "case": "house_fire",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "stake": [
+      "money"
+     ]
+    },
+    "text": "the Sages forbid it, though the Torah does not: only money is at stake"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 334:34:1"
+   ],
+   "quote_he": "אבל משום ממון דעלמא אין מכבין לעולם ואפילו לר\"ש",
+   "note": "His own words on Shabbat, as the Beit Yosef quotes them. For harm to many a coal may be put out, since there people's bodies are at risk. He adds that in most lands they now put out fires on Shabbat, for fear that children who cannot flee will be burned, 'אליבא דרבי שמעון דקי\"ל כוותיה'."
+  },
+  {
+   "id": "p_fire_raavya",
+   "authority": "raavya",
+   "case": "house_fire",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "stake": [
+      "money"
+     ]
+    },
+    "text": "the Sages forbid it, though the Torah does not: only money is at stake"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "mordechai",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 334:34:1"
+   ],
+   "quote_he": "ולאו מילתא היא דמפיס מורסא צערא דגופיה הוא",
+   "note": "From the Mordechai on Beitzah, in a passage that is signed 'ראבי\"ה'. An abscess hurts the man's own body, and a fire only his property. A further proof there is given in the name of Rabbeinu Yoel."
+  },
+  {
+   "id": "p_fire_rema",
+   "authority": "rema",
+   "case": "house_fire",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "stake": [
+      "money"
+     ]
+    },
+    "text": "the Sages forbid it where only money is at stake; he permits it where there is danger as well"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 334:26"
+   ],
+   "quote_he": "ודוקא לכבות הדליקה דהוי מלאכה שאינה צריכה לגופה ויש סכנה אם לא יכבה אבל אסור לחלל שבת כדי להציל [ממון]",
+   "note": "The Mishnah Berurah: with danger it would be permitted even if it were a full work. The words are there to teach that for money even this is forbidden (334:76)."
+  },
+  {
+   "id": "p_fire_mb",
+   "authority": "mishnah_berurah",
+   "case": "house_fire",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "stake": [
+      "money"
+     ]
+    },
+    "text": "the Sages forbid it, though the Torah does not: only money is at stake"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 334:76"
+   ],
+   "quote_he": "דלענין הצלת ממון אסור לחלל שבת אפילו במלאכה שא\"צ לגופה דאפילו באיסור דרבנן אסור"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_fire_mord",
+   "type": "opposes",
+   "from": "p_fire_raavya",
+   "to": "p_fire_lenient",
+   "refs": [
+    "Beit Yosef, Orach Chayim 334:34:1"
+   ],
+   "quote_he": "ולאו מילתא היא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_fire_rmb_gen",
+   "type": "follows_from",
+   "from": "p_fire_rambam",
+   "to": "p_gen_rambam",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sabbath 12:3:1"
+   ],
+   "quote_he": "גם זה כר\"י בדוקא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_fire_len_abscess",
+   "type": "follows_from",
+   "from": "p_fire_lenient",
+   "to": "p_abscess_shimon",
+   "basis": "agreement",
+   "refs": [
+    "Beit Yosef, Orach Chayim 334:34:1"
+   ],
+   "quote_he": "והוי כמו מפיס מורסא דלר\"ש שרי משום צערא",
+   "evidence": "commentator"
+  }
+ ]
+}
