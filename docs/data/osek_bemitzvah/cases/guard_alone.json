@@ -1,0 +1,211 @@
+{
+ "case": {
+  "id": "guard_alone",
+  "title": "Lone guard of the dead",
+  "summary": "He watches over a dead man who is not his relative. He sits by him and could say the Shema or do other commandments as he sits.",
+  "refs": [
+   "Berakhot 18a:5",
+   "Berakhot 18a:8",
+   "Rashi on Berakhot 18a:8:1"
+  ],
+  "features": {
+   "work": "deed",
+   "engaged": "doing"
+  },
+  "features_note": "'The guard of the dead, though he is not his relative, is exempt from the Shema' (Berakhot 18a:8). The Ran says that he could do several commandments as he guards; whether he could is left blank, since the Beit Yosef has Tosafot answer otherwise. No text says which came first."
+ },
+ "positions": [
+  {
+   "id": "p_bar_guard",
+   "authority": "baraita_berakhot_18a",
+   "case": "guard_alone",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Berakhot 18a:8",
+    "Rashi on Berakhot 18a:8:1"
+   ],
+   "quote_he": "משום דעוסק במצוה"
+  },
+  {
+   "id": "p_mishna_guard_obj",
+   "authority": "mishna_berakhot_17b",
+   "case": "guard_alone",
+   "stance": "ein",
+   "conditions": "He only watches over the dead, who is not his own.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Berakhot 18a:4"
+   ],
+   "quote_he": "מתו — אין, אבל משמרו — לא",
+   "note": "An inference from the words 'his dead', which stand in the Mishna (17b:12) and also in the baraita that the Gemara has just discussed (17b:17). The Gemara does not say which it means; Rabbeinu Yonah takes it of the Mishna (Rabbeinu Yonah on Berakhot 10a:1). It is answered at once from another baraita."
+  },
+  {
+   "id": "p_rambam_guard",
+   "authority": "rambam",
+   "case": "guard_alone",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Reading the Shema 4:3",
+    "Mishneh Torah, Reading the Shema 4:1"
+   ],
+   "quote_he": "ואם היה משמר את המת אף על פי שאינו מתו פטור מקריאת שמע",
+   "note": "He gives no reason. The ruling stands under the rule that opens the chapter."
+  },
+  {
+   "id": "p_ran_guard",
+   "authority": "ran",
+   "case": "guard_alone",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot",
+      "trouble"
+     ]
+    },
+    "text": "Even where he could do both, if the other takes trouble."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Sukkah 11a:6"
+   ],
+   "quote_he": "והא משמר ודאי אפשר לו לקיים כמה מצות ולמה אמרו פטור"
+  },
+  {
+   "id": "p_tos_guard",
+   "authority": "tosafot",
+   "case": "guard_alone",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot"
+     ]
+    },
+    "text": "Only where doing the other would hinder the first."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 71:5:1"
+   ],
+   "quote_he": "ומיהו לדעת התוספות והרא\"ש שם היכא שאפשר לו לקיים שתי המצות צריך לקיים את שתיהן",
+   "note": "Tosafot do not speak of the guard. The Beit Yosef applies their limit to him."
+  },
+  {
+   "id": "p_rosh_guard",
+   "authority": "rosh",
+   "case": "guard_alone",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot"
+     ]
+    },
+    "text": "Only where doing the other would hinder the first."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 71:5:1"
+   ],
+   "quote_he": "ומיהו לדעת התוספות והרא\"ש שם היכא שאפשר לו לקיים שתי המצות צריך לקיים את שתיהן",
+   "note": "The Rosh does not speak of the guard. The Beit Yosef applies his limit to him."
+  },
+  {
+   "id": "p_ma_guard",
+   "authority": "magen_avraham",
+   "case": "guard_alone",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot",
+      "trouble"
+     ]
+    },
+    "text": "Even where he could do both, if the other takes trouble."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 38:10"
+   ],
+   "quote_he": "וכן המשמר המת פטור מכל המצות אף על פי שיוכל לקיים כל המצות",
+   "note": "He sums up the Ran here: 'all this is the Ran's words'."
+  },
+  {
+   "id": "p_sa_guard",
+   "authority": "shulchan_arukh",
+   "case": "guard_alone",
+   "stance": "yesh",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 341:6",
+    "Shulchan Arukh, Orach Chayim 71:3",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 341:18:1"
+   ],
+   "quote_he": "דעוסק במצוה הוא ופטור משאר המצות"
+  },
+  {
+   "id": "p_mb_guard",
+   "authority": "mishnah_berurah",
+   "case": "guard_alone",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 71:12"
+   ],
+   "quote_he": "מפני שהוא עוסק במצוה ששומרו מן העכברים",
+   "note": "He may not be strict with himself and read then."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_guard_obj",
+   "type": "defeats_inference",
+   "from": "p_bar_guard",
+   "to": "p_mishna_guard_obj",
+   "refs": [
+    "Berakhot 18a:5"
+   ],
+   "quote_he": "והתניא: המשמר את המת, אף על פי שאינו מתו — פטור",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_guard",
+   "type": "rules_like",
+   "from": "p_rambam_guard",
+   "to": "p_bar_guard",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Reading the Shema 4:3:2"
+   ],
+   "quote_he": "ואם היה משמר וכו' עד ונשמט האחר וקורא. ברייתא שם",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "case": {
+  "id": "both_easily",
+  "title": "Could do both with ease",
+  "summary": "He is busy with a commandment and could fulfil the other as he goes, with no trouble at all. Is he exempt even then?",
+  "refs": [
+   "Ran on Sukkah 11a:7",
+   "Shulchan Arukh, Orach Chayim 38:8",
+   "Magen Avraham 38:9"
+  ],
+  "features": {
+   "work": "deed",
+   "both": "easily",
+   "begun": "begun"
+  },
+  "features_note": "He is already busy with the first. The Ran's limit: 'whenever he need not trouble himself at all, but can fulfil both in the ordinary way of the first' (Ran on Sukkah 11a:7). No one act is named, so whether he is at it now is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_ran_easily",
+   "authority": "ran",
+   "case": "both_easily",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "both": [
+      "easily"
+     ]
+    },
+    "text": "He can do both with no trouble."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Sukkah 11a:7"
+   ],
+   "quote_he": "שכל שאינו צריך לטרוח כלל אלא כדרכו במצוה ראשונה יכול לצאת ידי שניהם",
+   "note": "He does not put it as a duty: it is only good to do both, 'and from being good, why be called bad?' So the Gemara asks why a wedding party does not simply eat in the sukkah."
+  },
+  {
+   "id": "p_rema_easily",
+   "authority": "rema",
+   "case": "both_easily",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "both": [
+      "easily"
+     ]
+    },
+    "text": "He can do both at once with no trouble."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 38:8"
+   ],
+   "quote_he": "אבל אם יכול לעשות שתיהן כאחת בלא טורח יעשה שתיהן"
+  },
+  {
+   "id": "p_rambam_easily",
+   "authority": "rambam",
+   "case": "both_easily",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot",
+      "trouble",
+      "easily"
+     ]
+    },
+    "text": "Even where the other takes no trouble."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 38:9",
+    "Maggid Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 6:4:2"
+   ],
+   "quote_he": "דלדעתו ולדעת הגאונים אפי' אין צריך לטרוח אחר שתיהן פטור",
+   "note": "The Magen Avraham reads this in the Maggid Mishneh, who says only that travellers on a commandment are exempt in every case. The Rambam himself sets no limit."
+  },
+  {
+   "id": "p_geonim_easily",
+   "authority": "geonim_maggid",
+   "case": "both_easily",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot",
+      "trouble",
+      "easily"
+     ]
+    },
+    "text": "Even where the other takes no trouble."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 38:9",
+    "Maggid Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 6:4:2"
+   ],
+   "quote_he": "דלדעתו ולדעת הגאונים אפי' אין צריך לטרוח אחר שתיהן פטור"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rema_ran_easily",
+   "type": "follows_from",
+   "from": "p_rema_easily",
+   "to": "p_ran_easily",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 38:8"
+   ],
+   "quote_he": "הגהות אשירי בשם א\"ז ור\"ן פ' הישן",
+   "evidence": "explicit",
+   "basis": "agreement"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "case": {
+  "id": "priests_service",
+  "title": "Kohanim at the service",
+  "summary": "Kohanim at their service, Levites on their platform and Israelites standing by are exempt from prayer and tefillin.",
+  "refs": [
+   "Zevachim 19a:22",
+   "Rashi on Zevachim 19a:22:4",
+   "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:13"
+  ],
+  "features": {
+   "work": "deed",
+   "engaged": "doing"
+  },
+  "features_note": "'Kohanim at their service' (Zevachim 19a:22): they are at the act. The text does not say whether they could do both or which came first."
+ },
+ "positions": [
+  {
+   "id": "p_bar_priests",
+   "authority": "baraita_zevachim_19a",
+   "case": "priests_service",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Zevachim 19a:22",
+    "Rashi on Zevachim 19a:22:4"
+   ],
+   "quote_he": "דקיימא לן (סוכה דף כה.) העוסק במצוה פטור מן המצוה",
+   "note": "The Gemara brings the baraita for another question, whether tefillin come between a kohen's vestments and his body."
+  },
+  {
+   "id": "p_rambam_priests",
+   "authority": "rambam",
+   "case": "priests_service",
+   "stance": "yesh",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:13",
+    "Kessef Mishneh on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:13:6"
+   ],
+   "quote_he": "ופירש\"י דטעמא משום דהעוסק במצוה פטור מן המצוה",
+   "note": "The Rambam gives no reason. The Kesef Mishneh cites Rashi's."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_priests",
+   "type": "rules_like",
+   "from": "p_rambam_priests",
+   "to": "p_bar_priests",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:13:6"
+   ],
+   "quote_he": "פרק שני דזבחים (דף י\"ט)",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "candidates": {
+  "answered": [
+   "p_gem_agents vs p_gem_party_obj (same_authority)",
+   "p_gem_agents_obj vs p_gem_groom (same_authority)",
+   "p_gem_agents_obj vs p_gem_men (same_authority)",
+   "p_gem_agents_obj vs p_gem_men<=p_bar_verse (inherited)",
+   "p_gem_agents_obj vs p_gem_men<=p_yitzchak_men (inherited)",
+   "p_gem_agents_obj vs p_gem_own_obj (same_authority)",
+   "p_gem_agents_obj vs p_gem_widow_obj (same_authority)",
+   "p_gem_groom vs p_gem_party_obj (same_authority)",
+   "p_gem_men vs p_gem_party_obj (same_authority)",
+   "p_gem_men<=p_bar_verse vs p_gem_party_obj (inherited)",
+   "p_gem_men<=p_yitzchak_men vs p_gem_party_obj (inherited)",
+   "p_gem_own vs p_gem_widow_obj (same_authority)",
+   "p_gem_own<=p_rav_own vs p_gem_widow_obj (inherited)",
+   "p_gem_own_obj vs p_gem_party_obj (same_authority)",
+   "p_gem_party_obj vs p_gem_widow_obj (same_authority)",
+   "p_mishna_bearers vs p_mishna_guard_obj (same_authority)",
+   "p_mishna_dead vs p_mishna_guard_obj (same_authority)",
+   "p_mishna_dead_rashba vs p_mishna_guard_obj (same_authority)",
+   "p_mishna_dead_rashba<=p_gem_groom vs p_mishna_guard_obj (inherited)"
+  ],
+  "explained": [
+   "p_bar_groom_huna vs p_bar_widow (same_authority)",
+   "p_bar_verse vs p_bar_widow (same_authority)",
+   "p_gem_agents vs p_gem_own (same_authority)",
+   "p_gem_agents vs p_gem_own<=p_rav_own (inherited)",
+   "p_gem_groom vs p_gem_own (same_authority)",
+   "p_gem_groom vs p_gem_own<=p_rav_own (inherited)",
+   "p_gem_men vs p_gem_own (same_authority)",
+   "p_gem_men vs p_gem_own<=p_rav_own (inherited)",
+   "p_gem_men<=p_bar_verse vs p_gem_own (inherited)",
+   "p_gem_men<=p_bar_verse vs p_gem_own<=p_rav_own (inherited)",
+   "p_gem_men<=p_yitzchak_men vs p_gem_own (inherited)",
+   "p_gem_men<=p_yitzchak_men vs p_gem_own<=p_rav_own (inherited)",
+   "p_hai_agents vs p_hai_own (same_authority)",
+   "p_hai_agents vs p_hai_widow (same_authority)",
+   "p_hai_groom vs p_hai_own (same_authority)",
+   "p_hai_groom vs p_hai_widow (same_authority)",
+   "p_ma_dealer<=p_rashi_dealer vs p_ma_rest (inherited)",
+   "p_ma_digger vs p_ma_escorts (same_authority)",
+   "p_ma_digger vs p_ma_night (same_authority)",
+   "p_ma_digger vs p_ma_rest (same_authority)",
+   "p_ma_escorts vs p_ma_guard (same_authority)",
+   "p_ma_guard vs p_ma_night (same_authority)",
+   "p_ma_guard vs p_ma_rest (same_authority)",
+   "p_ma_party vs p_ma_rest (same_authority)",
+   "p_ma_party<=p_rashi_party vs p_ma_rest (inherited)",
+   "p_ma_rest vs p_ma_scribes (same_authority)",
+   "p_mb_both_aims vs p_mb_public (same_authority)",
+   "p_mb_both_aims vs p_mb_rest (same_authority)",
+   "p_mb_both_aims<=p_akiva_paid vs p_mb_public (inherited)",
+   "p_mb_both_aims<=p_akiva_paid vs p_mb_rest (inherited)",
+   "p_mb_digger vs p_mb_public (same_authority)",
+   "p_mb_digger vs p_mb_rest (same_authority)",
+   "p_mb_guard vs p_mb_rest (same_authority)",
+   "p_mb_night vs p_mb_public (same_authority)",
+   "p_mb_paid_scribe vs p_mb_public (same_authority)",
+   "p_mb_paid_scribe vs p_mb_rest (same_authority)",
+   "p_mb_public vs p_mb_scribes (same_authority)",
+   "p_mb_public vs p_mb_trouble (same_authority)",
+   "p_mb_rest vs p_mb_scribes (same_authority)",
+   "p_mb_rest vs p_mb_trouble (same_authority)",
+   "p_meiri_finder vs p_meiri_own (same_authority)",
+   "p_meiri_finder vs p_meiri_rest (same_authority)",
+   "p_meiri_finder vs p_meiri_study (same_authority)",
+   "p_meiri_finder vs p_meiri_trouble (same_authority)",
+   "p_meiri_night vs p_meiri_own (same_authority)",
+   "p_meiri_night vs p_meiri_rest (same_authority)",
+   "p_meiri_night vs p_meiri_study (same_authority)",
+   "p_meiri_own vs p_meiri_rule (same_authority)",
+   "p_meiri_rest vs p_meiri_rule (same_authority)",
+   "p_meiri_rule vs p_meiri_study (same_authority)",
+   "p_meiri_rule vs p_meiri_trouble (same_authority)",
+   "p_mishna_bearers vs p_mishna_escorts (same_authority)",
+   "p_rambam_agents vs p_rambam_widow (same_authority)",
+   "p_rambam_bearers vs p_rambam_two (same_authority)",
+   "p_rambam_bearers vs p_rambam_widow (same_authority)",
+   "p_rambam_dead vs p_rambam_two (same_authority)",
+   "p_rambam_dead vs p_rambam_widow (same_authority)",
+   "p_rambam_digger vs p_rambam_widow (same_authority)",
+   "p_rambam_easily vs p_rambam_widow (same_authority)",
+   "p_rambam_finder vs p_rambam_two (same_authority)",
+   "p_rambam_finder vs p_rambam_widow (same_authority)",
+   "p_rambam_groom vs p_rambam_two (same_authority)",
+   "p_rambam_groom vs p_rambam_widow (same_authority)",
+   "p_rambam_guard vs p_rambam_widow (same_authority)",
+   "p_rambam_marriage vs p_rambam_two (same_authority)",
+   "p_rambam_marriage vs p_rambam_widow (same_authority)",
+   "p_rambam_night vs p_rambam_widow (same_authority)",
+   "p_rambam_priests vs p_rambam_widow (same_authority)",
+   "p_rambam_public vs p_rambam_two (same_authority)",
+   "p_rambam_public vs p_rambam_widow (same_authority)",
+   "p_rambam_rule vs p_rambam_two (same_authority)",
+   "p_rambam_rule vs p_rambam_widow (same_authority)",
+   "p_ran_begun vs p_ran_rest (same_authority)",
+   "p_ran_digger vs p_ran_easily (same_authority)",
+   "p_ran_digger vs p_ran_rest (same_authority)",
+   "p_ran_easily vs p_ran_finder (same_authority)",
+   "p_ran_easily vs p_ran_groom (same_authority)",
+   "p_ran_easily vs p_ran_guard (same_authority)",
+   "p_ran_easily vs p_ran_night (same_authority)",
+   "p_ran_easily vs p_ran_rule (same_authority)",
+   "p_ran_easily vs p_ran_trouble (same_authority)",
+   "p_ran_finder vs p_ran_rest (same_authority)",
+   "p_ran_groom vs p_ran_rest (same_authority)",
+   "p_ran_guard vs p_ran_rest (same_authority)",
+   "p_ran_night vs p_ran_rest (same_authority)",
+   "p_ran_rest vs p_ran_rule (same_authority)",
+   "p_ran_rest vs p_ran_trouble (same_authority)",
+   "p_ran_rest vs p_ran_trouble<=p_chisda_night (inherited)",
+   "p_rav_own vs p_rav_party_ran (same_authority)",
+   "p_rema_easily vs p_rema_scribes (same_authority)",
+   "p_rema_easily vs p_rema_trouble (same_authority)",
+   "p_rema_easily vs p_rema_trouble<=p_ran_trouble (inherited)",
+   "p_rema_easily<=p_ran_easily vs p_rema_scribes (inherited)",
+   "p_rema_easily<=p_ran_easily vs p_rema_trouble (inherited)",
+   "p_rema_easily<=p_ran_easily vs p_rema_trouble<=p_ran_trouble (inherited)",
+   "p_ritva_night vs p_ritva_rest (same_authority)",
+   "p_ritva_night vs p_ritva_trouble (same_authority)",
+   "p_ritva_rest vs p_ritva_rule (same_authority)",
+   "p_ritva_rest vs p_ritva_trouble_kid (same_authority)",
+   "p_ritva_rule vs p_ritva_trouble (same_authority)",
+   "p_rosh_finder vs p_rosh_party (same_authority)",
+   "p_rosh_finder vs p_rosh_party<=p_shila_rosh (inherited)",
+   "p_rosh_finder vs p_rosh_party_sukkah (same_authority)",
+   "p_rosh_finder vs p_rosh_party_sukkah<=p_zeira_party (inherited)",
+   "p_rosh_finder vs p_rosh_rest (same_authority)",
+   "p_rosh_finder vs p_rosh_trouble (same_authority)",
+   "p_rosh_guard vs p_rosh_party (same_authority)",
+   "p_rosh_guard vs p_rosh_party<=p_shila_rosh (inherited)",
+   "p_rosh_guard vs p_rosh_rest (same_authority)",
+   "p_rosh_guard vs p_rosh_trouble (same_authority)",
+   "p_rosh_night vs p_rosh_party (same_authority)",
+   "p_rosh_night vs p_rosh_party<=p_shila_rosh (inherited)",
+   "p_rosh_night vs p_rosh_party_sukkah (same_authority)",
+   "p_rosh_night vs p_rosh_party_sukkah<=p_zeira_party (inherited)",
+   "p_rosh_night vs p_rosh_rest (same_authority)",
+   "p_rosh_night vs p_rosh_trouble (same_authority)",
+   "p_sa_bearers vs p_sa_escorts (same_authority)",
+   "p_sa_digger vs p_sa_escorts (same_authority)",
+   "p_sa_escorts vs p_sa_groom (same_authority)",
+   "p_sa_escorts vs p_sa_marriage (same_authority)",
+   "p_sa_escorts vs p_sa_night (same_authority)",
+   "p_sa_escorts vs p_sa_public (same_authority)",
+   "p_sa_escorts vs p_sa_two (same_authority)",
+   "p_tos_finder vs p_tos_rest (same_authority)",
+   "p_tos_finder vs p_tos_trouble (same_authority)",
+   "p_tos_guard vs p_tos_rest (same_authority)",
+   "p_tos_guard vs p_tos_trouble (same_authority)",
+   "p_tos_night vs p_tos_rest (same_authority)",
+   "p_tos_night vs p_tos_trouble (same_authority)"
+  ],
+  "false_positive": [],
+  "unanswered": [
+   "p_chananya_scribes_ma vs p_chananya_scribes_y (link_structure)",
+   "p_chananya_scribes_y vs p_tk_scribes_y (link_structure)",
+   "p_meiri_night vs p_meiri_trouble (same_authority)",
+   "p_mishna_bearers_printed vs p_mishna_dead (same_authority)",
+   "p_rambam_easily vs p_rambam_two (same_authority)",
+   "p_rambam_night vs p_rambam_two (same_authority)",
+   "p_sa_groom vs p_sa_two (same_authority)",
+   "p_sa_marriage vs p_sa_two (same_authority)"
+  ],
+  "unchecked": [
+   "p_bar_guard vs p_bar_guard_two (same_authority)",
+   "p_ma_dealer vs p_ma_digger (same_authority)",
+   "p_ma_dealer vs p_ma_guard (same_authority)",
+   "p_ma_dealer vs p_ma_party (same_authority)",
+   "p_ma_dealer vs p_ma_party<=p_rashi_party (inherited)",
+   "p_ma_dealer vs p_ma_rest (same_authority)",
+   "p_ma_dealer vs p_ma_scribes (same_authority)",
+   "p_ma_dealer<=p_rashi_dealer vs p_ma_escorts (inherited)",
+   "p_ma_dealer<=p_rashi_dealer vs p_ma_night (inherited)",
+   "p_ma_escorts vs p_ma_party (same_authority)",
+   "p_ma_escorts vs p_ma_party<=p_rashi_party (inherited)",
+   "p_ma_escorts vs p_ma_scribes (same_authority)",
+   "p_ma_night vs p_ma_party (same_authority)",
+   "p_ma_night vs p_ma_party<=p_rashi_party (inherited)",
+   "p_ma_night vs p_ma_scribes (same_authority)",
+   "p_mb_both_aims vs p_mb_dealer (same_case)",
+   "p_mb_both_aims vs p_mb_night (same_authority)",
+   "p_mb_both_aims<=p_akiva_paid vs p_mb_night (inherited)",
+   "p_mb_dealer vs p_mb_digger (same_authority)",
+   "p_mb_dealer vs p_mb_guard (same_authority)",
+   "p_mb_dealer vs p_mb_paid_scribe (same_case)",
+   "p_mb_dealer vs p_mb_public (same_authority)",
+   "p_mb_dealer vs p_mb_rest (same_authority)",
+   "p_mb_dealer vs p_mb_scribes (same_authority)",
+   "p_mb_dealer vs p_mb_trouble (same_authority)",
+   "p_mb_dealer<=p_ma_dealer vs p_mb_digger (inherited)",
+   "p_mb_dealer<=p_ma_dealer vs p_mb_guard (inherited)",
+   "p_mb_dealer<=p_ma_dealer vs p_mb_public (inherited)",
+   "p_mb_dealer<=p_ma_dealer vs p_mb_rest (inherited)",
+   "p_mb_dealer<=p_ma_dealer vs p_mb_scribes (inherited)",
+   "p_mb_dealer<=p_ma_dealer vs p_mb_trouble (inherited)",
+   "p_mb_digger vs p_mb_night (same_authority)",
+   "p_mb_guard vs p_mb_night (same_authority)",
+   "p_mb_guard vs p_mb_public (same_authority)",
+   "p_mb_night vs p_mb_paid_scribe (same_authority)",
+   "p_mb_night vs p_mb_scribes (same_authority)",
+   "p_meiri_finder vs p_meiri_widow (same_authority)",
+   "p_meiri_night vs p_meiri_widow (same_authority)",
+   "p_meiri_own vs p_meiri_widow (same_authority)",
+   "p_meiri_rest vs p_meiri_widow (same_authority)",
+   "p_meiri_rule vs p_meiri_widow (same_authority)",
+   "p_meiri_study vs p_meiri_widow (same_authority)",
+   "p_meiri_trouble vs p_meiri_widow (same_authority)",
+   "p_rambam_agents vs p_rambam_two (same_authority)",
+   "p_rambam_digger vs p_rambam_two (same_authority)",
+   "p_rambam_guard vs p_rambam_two (same_authority)",
+   "p_rambam_priests vs p_rambam_two (same_authority)",
+   "p_ran_begun vs p_ran_easily (same_authority)",
+   "p_ran_easily vs p_ran_trouble<=p_chisda_night (inherited)",
+   "p_rashba_agents vs p_rashba_widow (same_authority)",
+   "p_rashba_groom vs p_rashba_widow (same_authority)",
+   "p_rashba_pledge vs p_rashba_widow (same_authority)",
+   "p_rema_begun vs p_rema_easily (same_authority)",
+   "p_rema_begun vs p_rema_easily<=p_ran_easily (inherited)",
+   "p_rema_begun<=p_ran_begun vs p_rema_easily (inherited)",
+   "p_rema_begun<=p_ran_begun vs p_rema_easily<=p_ran_easily (inherited)",
+   "p_ritva_begun vs p_ritva_rest (same_authority)",
+   "p_ritva_begun vs p_ritva_trouble (same_authority)",
+   "p_sa_bearers vs p_sa_two (same_authority)",
+   "p_sa_digger vs p_sa_two (same_authority)",
+   "p_sa_finder vs p_sa_two (same_authority)",
+   "p_sa_groom vs p_sa_scribes (same_authority)",
+   "p_sa_guard vs p_sa_two (same_authority)",
+   "p_sa_marriage vs p_sa_scribes (same_authority)",
+   "p_sa_night vs p_sa_two (same_authority)",
+   "p_sa_party_sukkah vs p_sa_two (same_authority)",
+   "p_sa_pledge vs p_sa_two (same_authority)",
+   "p_sa_public vs p_sa_two (same_authority)"
+  ]
+ },
+ "contradicts": {
+  "l_chananya_scribes": {
+   "cited": false,
+   "found": true,
+   "kind": "unchecked",
+   "raised_by": "magen_avraham",
+   "rule": "inherited"
+  },
+  "l_digger_clauses": {
+   "cited": false,
+   "found": true,
+   "kind": "unchecked",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "abaye",
+   "beit_hillel",
+   "beit_shammai",
+   "geonim_maggid",
+   "magen_avraham",
+   "meiri",
+   "mishnah_berurah",
+   "or_zarua",
+   "r_akiva",
+   "r_elazar_b_r_tzadok",
+   "r_eliezer",
+   "r_shimon",
+   "r_yehuda",
+   "r_yochanan",
+   "r_zeira",
+   "raah",
+   "raavad",
+   "raavya",
+   "rabba",
+   "rabbeinu_yerucham",
+   "rabbeinu_yonah",
+   "rambam",
+   "ran",
+   "rashba",
+   "rashi",
+   "rav",
+   "rav_chisda",
+   "rav_hai",
+   "rav_yosef",
+   "rava",
+   "rema",
+   "ritva",
+   "rosh",
+   "shulchan_arukh",
+   "siftei_kohen",
+   "sma",
+   "tosafot",
+   "tur"
+  ]
+ },
+ "logic": {
+  "beyond_schema": [
+   "r_chananya_b_akavya/magen_avraham: p_chananya_scribes_ma, p_chananya_scribes_y"
+  ],
+  "contradicts": {
+   "l_chananya_scribes": {
+    "kind": "answered",
+    "separation": "outside_schema"
+   },
+   "l_digger_clauses": {
+    "kind": "answered",
+    "separation": "if_filled",
+    "fills": [
+     "digger_alone.both"
+    ]
+   }
+  },
+  "drops": {
+   "p_gem_agents_obj": {
+    "kind": "conflicts",
+    "on": "named",
+    "against": [
+     "p_gem_men"
+    ]
+   },
+   "p_gem_party_obj": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "party_sukkah.work"
+    ]
+   }
+  },
+  "fill_queue_top": [
+   "digger_alone.both",
+   "groom_virgin.both",
+   "finder_tending.both",
+   "guard_alone.both",
+   "bearers.both",
+   "parent_begun.both",
+   "party_shema.both",
+   "shema_verse.both",
+   "shema_verse.engaged",
+   "groom_widow.both"
+  ],
+  "frames": {
+   "baraita_berakhot_14b/rashi": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills",
+     "{begun}: 1 fills"
+    ]
+   },
+   "baraita_berakhot_18a/rashi": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills",
+     "{begun}: 2 fills"
+    ]
+   },
+   "baraita_sukkah_25a/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{work}: 0 fills",
+     "{both}: 2 fills",
+     "{engaged}: 2 fills",
+     "{begun}: 2 fills"
+    ]
+   },
+   "baraita_sukkah_25a/rav_huna": {
+    "verdict": "fits",
+    "sets": [
+     "{work}: 0 fills (degenerate)",
+     "{engaged}: 2 fills",
+     "{both}: 3 fills",
+     "{begun}: 3 fills"
+    ]
+   },
+   "gemara_sukkah_25a/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{work}: 0 fills",
+     "{engaged}: 2 fills",
+     "{begun}: 2 fills",
+     "{both}: 3 fills"
+    ]
+   },
+   "magen_avraham/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 2 fills"
+    ]
+   },
+   "meiri/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{work, engaged}: 2 fills",
+     "{both, engaged}: 4 fills"
+    ]
+   },
+   "mishna_berakhot_17b/mishnah_berurah": {
+    "verdict": "fits",
+    "sets": [
+     "{work}: 0 fills",
+     "{engaged}: 0 fills",
+     "{both}: 2 fills"
+    ]
+   },
+   "mishna_berakhot_17b/rashi": {
+    "verdict": "fits",
+    "sets": [
+     "{work}: 0 fills",
+     "{engaged}: 1 fills",
+     "{begun}: 1 fills",
+     "{both}: 2 fills"
+    ]
+   },
+   "mishnah_berurah/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 4 fills"
+    ]
+   },
+   "r_chananya_b_akavya/magen_avraham": {
+    "verdict": "conditions_conflict",
+    "sets": []
+   },
+   "rambam/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 7 fills",
+     "{begun}: 6 fills"
+    ]
+   },
+   "rambam/kesef_mishneh": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 10 fills",
+     "{begun}: 8 fills"
+    ]
+   },
+   "rambam/magen_avraham": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{begun}: 6 fills",
+     "{both, engaged}: 6 fills"
+    ]
+   },
+   "rambam/maggid_mishneh": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both, engaged}: 5 fills",
+     "{begun}: 6 fills"
+    ]
+   },
+   "ran/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 2 fills",
+     "{engaged}: 3 fills"
+    ]
+   },
+   "rav/ran": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{work}: 1 fills",
+     "{engaged}: 1 fills",
+     "{both}: 2 fills",
+     "{begun}: 2 fills"
+    ]
+   },
+   "rav_hai/rashba": {
+    "verdict": "fits",
+    "sets": [
+     "{work}: 0 fills (degenerate)",
+     "{engaged}: 2 fills",
+     "{begun}: 3 fills",
+     "{both}: 4 fills"
+    ]
+   },
+   "rema/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills",
+     "{engaged}: 2 fills"
+    ]
+   },
+   "ritva/plain #p_ritva_trouble": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 2 fills",
+     "{engaged}: 2 fills"
+    ]
+   },
+   "ritva/plain #p_ritva_trouble_kid": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{engaged}: 2 fills"
+    ]
+   },
+   "rosh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 2 fills",
+     "{work, engaged}: 2 fills",
+     "{engaged, begun}: 2 fills"
+    ]
+   },
+   "rosh/beit_yosef": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 2 fills",
+     "{work, engaged}: 2 fills",
+     "{engaged, begun}: 3 fills"
+    ]
+   },
+   "rosh/turei_zahav": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 3 fills",
+     "{work, engaged}: 3 fills",
+     "{engaged, begun}: 3 fills"
+    ]
+   },
+   "shulchan_arukh/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills"
+    ]
+   },
+   "shulchan_arukh/beit_yosef": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 1 fills"
+    ]
+   },
+   "shulchan_arukh/magen_avraham": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 2 fills"
+    ]
+   },
+   "shulchan_arukh/mishnah_berurah": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 6 fills"
+    ]
+   },
+   "shulchan_arukh/siftei_kohen": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 3 fills"
+    ]
+   },
+   "shulchan_arukh/sma": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{both}: 2 fills"
+    ]
+   },
+   "tosafot/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{both}: 0 fills",
+     "{engaged}: 1 fills"
+    ]
+   },
+   "tosafot/beit_yosef": {
+    "verdict": "fits",
+    "sets": [
+     "{both}: 0 fills",
+     "{engaged}: 1 fills"
+    ]
+   }
+  }
+ }
+}

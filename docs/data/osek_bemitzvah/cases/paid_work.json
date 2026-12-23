@@ -1,0 +1,154 @@
+{
+ "case": {
+  "id": "paid_work",
+  "title": "Commandment done for pay",
+  "summary": "He writes or sells holy articles for a living, returns a lost object for a fee, or lends for his own gain. Is he still busy with a commandment?",
+  "refs": [
+   "Magen Avraham 38:8",
+   "Mishnah Berurah 38:24",
+   "Biur Halacha 38:8:2",
+   "Rashi on Sukkah 26a:2:1"
+  ],
+  "features": {
+   "engaged": "doing"
+  },
+  "features_note": "He is at the work. Whether work done for gain is a commandment at all is the question itself, so what occupies him is left blank. None of these texts says whether he could do both or which came first."
+ },
+ "positions": [
+  {
+   "id": "p_rashi_dealer",
+   "authority": "rashi",
+   "case": "paid_work",
+   "stance": "yesh",
+   "conditions": "Dealers who buy in order to supply those in need.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Sukkah 26a:2:1"
+   ],
+   "quote_he": "הלוקחין מהן כדי למכור ולהמציאן לצריך להם",
+   "note": "His comment on the baraita that exempts scribes and their dealers."
+  },
+  {
+   "id": "p_ma_dealer",
+   "authority": "magen_avraham",
+   "case": "paid_work",
+   "stance": "split",
+   "conditions": "Not busy with a commandment when his main aim is profit. Busy with one when he takes pay only for his lost time, or when his main aim is the commandment.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 38:8"
+   ],
+   "quote_he": "דאם עושה כדי להשתכר בו לא מקרי עוסק במצוה",
+   "note": "He infers the first half from Rashi. Then he asks from Nedarim, where a paid finder counts as busy with a commandment, and gives the two exceptions as two answers. He points also to one who looks for his own needle while he searches for leaven, and is still an agent of a commandment (Magen Avraham 433:14)."
+  },
+  {
+   "id": "p_mb_dealer",
+   "authority": "mishnah_berurah",
+   "case": "paid_work",
+   "stance": "split",
+   "conditions": "Exempt, even if he profits, when his main aim is to supply those in need; obliged when his main aim is only profit.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 38:24"
+   ],
+   "quote_he": "אבל אם עיקר כוונתם רק להשתכר לא מיקרי עוסק במצוה"
+  },
+  {
+   "id": "p_mb_both_aims",
+   "authority": "mishnah_berurah",
+   "case": "paid_work",
+   "stance": "yesh",
+   "conditions": "He means both equally, the commandment and his own gain.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Biur Halacha 38:8:2"
+   ],
+   "quote_he": "דאם כונתו לשניהם בשוה מיקרי עוסק במצוה",
+   "note": "In the Biur Halacha, by the same author. He compares the Eliyah Rabbah on siman 589, of one who blows the shofar both to practise and to fulfil the commandment."
+  },
+  {
+   "id": "p_mb_paid_scribe",
+   "authority": "mishnah_berurah",
+   "case": "paid_work",
+   "stance": "yesh",
+   "conditions": "A scribe, even one who began only for the pay: the writing itself is a commandment. Trade is not, so there the aim decides.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Biur Halacha 38:8:2"
+   ],
+   "quote_he": "ואפילו אם אנו יודעין שעיקר התחלתו לכתוב היה רק בשביל שכר ולולי זה לא היה מתחיל",
+   "note": "In the Biur Halacha, by the same author, who puts it with some hesitation. Elsewhere he brings a responsum that an agent who travels mainly for his own gain is not exempt from the sukkah (Biur Halacha 640:7:1)."
+  },
+  {
+   "id": "p_akiva_paid",
+   "authority": "r_akiva",
+   "case": "paid_work",
+   "stance": "yesh",
+   "conditions": "Even where he also means his own benefit.",
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Biur Halacha 38:8:2",
+    "Bava Metzia 82b:1"
+   ],
+   "quote_he": "דאפי' היכא שהוא מכוין להנאתו ג\"כ מיקרי עוסק במצוה",
+   "certainty": "possible",
+   "note": "Drawn from the lender who uses the pledge. The Biur Halacha then says that perhaps the Gemara means a lender who also has the commandment in mind."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ma_rashi_dealer",
+   "type": "follows_from",
+   "from": "p_ma_dealer",
+   "to": "p_rashi_dealer",
+   "refs": [
+    "Magen Avraham 38:8"
+   ],
+   "quote_he": "פירש\"י הלוקחים כדי להמציאן למכור למי שצריך להם",
+   "evidence": "explicit",
+   "note": "He infers the limit from Rashi's words."
+  },
+  {
+   "id": "l_mb_ma_dealer",
+   "type": "follows_from",
+   "from": "p_mb_dealer",
+   "to": "p_ma_dealer",
+   "refs": [
+    "Mishnah Berurah 38:24"
+   ],
+   "quote_he": "לא מיקרי עוסק במצוה [מ\"א]",
+   "evidence": "explicit",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_mb_akiva_paid",
+   "type": "follows_from",
+   "from": "p_mb_both_aims",
+   "to": "p_akiva_paid",
+   "refs": [
+    "Biur Halacha 38:8:2"
+   ],
+   "quote_he": "היינו שמסתמא מכוין בזה לקיים מצות בוראו ומכוין להנאתו ג\"כ",
+   "evidence": "llm_inferred",
+   "note": "His reading of R. Akiva comes just before the ruling; that the ruling rests on it is our inference. What he cites for it is the Eliyah Rabbah on siman 589: one who blows the shofar both to practise and to fulfil the commandment has fulfilled it."
+  }
+ ]
+}

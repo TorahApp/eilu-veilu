@@ -1,0 +1,122 @@
+{
+ "case": {
+  "id": "impure_men",
+  "title": "The impure men, Passover",
+  "summary": "Men who had become impure through a corpse could not bring the Passover offering (Numbers 9:6). Who were they? Each answer has them busy with the dead, and the Gemara offers this as a second source for the rule.",
+  "refs": [
+   "Sukkah 25a:11",
+   "Sukkah 25b:1",
+   "Sukkah 25b:2",
+   "Sukkah 25b:3"
+  ],
+  "features": {
+   "work": "deed",
+   "both": "cannot",
+   "begun": "begun"
+  },
+  "features_note": "They were 'busy with a met mitzvah whose seventh day fell on Passover eve' (Sukkah 25b:2), so they could not bring the offering that day. They began before the time of the offering: 'the time of the duty of Passover had not come' (25b:3). The text does not say whether they were still at the burial when the day came."
+ },
+ "positions": [
+  {
+   "id": "p_yose_men",
+   "authority": "r_yose_haglili",
+   "case": "impure_men",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sukkah 25a:11"
+   ],
+   "quote_he": "מהתם נפקא, דתניא",
+   "note": "He says only that they carried Joseph's coffin. R. Yitzchak objects that those men had time to become pure (Sukkah 25b:1); he does not question the rule."
+  },
+  {
+   "id": "p_akiva_men",
+   "authority": "r_akiva",
+   "case": "impure_men",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sukkah 25a:11",
+    "Sukkah 25b:1"
+   ],
+   "quote_he": "מישאל ואלצפן היו, שהיו עוסקין בנדב ואביהוא",
+   "note": "He says who the men were, and the Gemara draws the rule from the baraita. R. Yitzchak objects that these too had time to become pure."
+  },
+  {
+   "id": "p_yitzchak_men",
+   "authority": "r_yitzchak",
+   "case": "impure_men",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sukkah 25a:11",
+    "Sukkah 25b:2"
+   ],
+   "quote_he": "עוסקין במת מצוה היו שחל שביעי שלהן להיות בערב פסח"
+  },
+  {
+   "id": "p_gem_men",
+   "authority": "gemara_sukkah_25a",
+   "case": "impure_men",
+   "stance": "yesh",
+   "conditions": "Even from a commandment that carries karet, and even once the time of the other has come.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sukkah 25b:3"
+   ],
+   "quote_he": "אבל התם, דאיכא כרת — אימא לא, צריכא",
+   "note": "Why two sources? From the men alone: perhaps only because the time of the offering had not come. From the Shema alone: perhaps only because it carries no karet."
+  },
+  {
+   "id": "p_rashi_men",
+   "authority": "rashi",
+   "case": "impure_men",
+   "stance": "yesh",
+   "conditions": "A light commandment now at hand need not wait for a weighty one still to come.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Sukkah 25b:2:2"
+   ],
+   "quote_he": "מצוה קלה הבאה לידך אינך צריך לדחותה מפני חמורה העתידה לבוא",
+   "note": "They became impure within seven days of the festival, though this would keep them from the offering."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_gem_men_verse",
+   "type": "follows_from",
+   "from": "p_gem_men",
+   "to": "p_bar_verse",
+   "refs": [
+    "Sukkah 25b:3"
+   ],
+   "quote_he": "ואי אשמעינן הכא — משום דליכא כרת",
+   "evidence": "explicit",
+   "note": "The Shema alone would not teach it for a commandment that carries karet."
+  },
+  {
+   "id": "l_gem_men_yitzchak",
+   "type": "follows_from",
+   "from": "p_gem_men",
+   "to": "p_yitzchak_men",
+   "refs": [
+    "Sukkah 25b:3"
+   ],
+   "quote_he": "דאי אשמעינן התם — משום דלא מטא זמן חיובא דפסח",
+   "evidence": "explicit",
+   "note": "The men alone would not teach it for a time that has already come."
+  }
+ ]
+}

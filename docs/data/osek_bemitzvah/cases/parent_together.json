@@ -1,0 +1,121 @@
+{
+ "case": {
+  "id": "parent_together",
+  "title": "Parent's order, neither begun",
+  "summary": "His father says 'bring me water', and another commandment waits for him too. He has begun neither.",
+  "refs": [
+   "Kiddushin 32a:14",
+   "Ran on Kiddushin 13b:2",
+   "Ritva on Kiddushin 32a:2",
+   "Mishneh Torah, Rebels 6:13",
+   "Shulchan Arukh, Yoreh De'ah 240:12"
+  ],
+  "features": {
+   "work": "deed",
+   "both": "cannot",
+   "begun": "together"
+  },
+  "features_note": "Isi's law is 'where both are before him' (Ran on Kiddushin 13b:2), and one of them must be left to others or put aside (Kiddushin 32a:14). He is not at either, so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_elazar_together",
+   "authority": "r_elazar_b_matya",
+   "case": "parent_together",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 32a:14"
+   ],
+   "quote_he": "מניח אני כבוד אבא, ועושה את המצוה. שאני ואבא חייבים במצוה",
+   "note": "He leaves his father's honour and does the commandment. His reason is that his father too is bound by it, not that he is busy."
+  },
+  {
+   "id": "p_isi_together",
+   "authority": "isi_b_yehuda",
+   "case": "parent_together",
+   "stance": "not_this_principle",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kiddushin 32a:14",
+    "Ran on Kiddushin 13b:2"
+   ],
+   "quote_he": "ה\"מ בששתיהן לפניו",
+   "note": "He weighs the two: if others can do the commandment, he honours his father; if not, the commandment comes first. The rule does not arise, since he has begun neither. Rav Matna rules like him."
+  },
+  {
+   "id": "p_ritva_together",
+   "authority": "ritva",
+   "case": "parent_together",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Kiddushin 32a:2"
+   ],
+   "quote_he": "בזו הוצרכנו ששתיהן לפניו",
+   "note": "The rule does not arise, since both are before him and he has begun neither. One must be weighed against the other."
+  },
+  {
+   "id": "p_ran_together",
+   "authority": "ran",
+   "case": "parent_together",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Kiddushin 13b:2"
+   ],
+   "quote_he": "הלכה כאיסי בן יהודה. מיהו ה\"מ בששתיהן לפניו",
+   "note": "The rule does not arise, since both are before him and he has begun neither."
+  },
+  {
+   "id": "p_rambam_together",
+   "authority": "rambam",
+   "case": "parent_together",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Rebels 6:13"
+   ],
+   "quote_he": "תעשה ויתעסק בכבוד אביו שאין מבטלין מצוה מפני מצוה",
+   "note": "If others can do the commandment, it is done by them and he honours his father, for one commandment is not cancelled for another. If not, he does the commandment, since he and his father are both bound by it."
+  },
+  {
+   "id": "p_sa_together",
+   "authority": "shulchan_arukh",
+   "case": "parent_together",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 240:12"
+   ],
+   "quote_he": "אם אפשר למצוה שתעשה ע\"י אחרים יעסוק בכבוד אביו",
+   "note": "He gives no reason in his own words. The rule appears only in the Rema's gloss, for one who has already begun. Another gloss there: if the time of the commandment will not pass, he honours his father first and does it afterwards."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_together",
+   "type": "rules_like",
+   "from": "p_rambam_together",
+   "to": "p_isi_together",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Rebels 6:13:1"
+   ],
+   "quote_he": "אמר רב מתנה הלכה כאיסי בן יהודה",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  }
+ ]
+}

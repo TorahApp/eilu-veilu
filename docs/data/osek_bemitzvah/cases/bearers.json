@@ -1,0 +1,114 @@
+{
+ "case": {
+  "id": "bearers",
+  "title": "Bearers and their relief",
+  "summary": "The bearers, their relief and the relief of their relief: are all whom the bier needs exempt from the Shema, even while they are not carrying? The text of the Mishna itself is in doubt.",
+  "refs": [
+   "Berakhot 17b:13",
+   "Tosafot on Berakhot 17b:13:1",
+   "Shulchan Arukh, Orach Chayim 72:1",
+   "Shulchan Arukh, Yoreh De'ah 358:1",
+   "Mishneh Torah, Reading the Shema 4:4"
+  ],
+  "features": {
+   "work": "deed",
+   "engaged": "between",
+   "begun": "begun"
+  },
+  "features_note": "The relief are waiting for their turn. 'They began and took him out, and the time to read came' (Mishneh Torah, Reading the Shema 4:4). Whether the relief could read while others carry is left blank: some may have the time, but they may be called at any moment (Mishnah Berurah 72:1)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_bearers",
+   "authority": "mishna_berakhot_17b",
+   "case": "bearers",
+   "stance": "yesh",
+   "conditions": "All whom the bier needs, before it or behind it.",
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Jerusalem Talmud Berakhot 3:1:1",
+    "Tosafot on Berakhot 17b:13:1",
+    "Mishnah Berurah 72:2"
+   ],
+   "quote_he": "כולם פטורים מק\"ש לפי שהם טרודים טרדת מצוה",
+   "note": "This is the text that Tosafot prefer, and the Mishna in the Yerushalmi reads so too. The printed Mishna, which is Rashi's text, obliges those behind the bier even if it needs them. The reason is the Mishnah Berurah's, on the Shulchan Arukh's ruling, which follows this text; he exempts the last of them even if they have time to read while the first are carrying (72:1)."
+  },
+  {
+   "id": "p_mishna_bearers_printed",
+   "authority": "mishna_berakhot_17b",
+   "case": "bearers",
+   "stance": "ein",
+   "conditions": "Those behind the bier, even if it needs them: they have already done their duty to the dead.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Berakhot 17b:13",
+    "Rashi on Berakhot 17b:13:5"
+   ],
+   "quote_he": "אף אם צורך בהם חייבים הואיל שכבר יצאו ידי חובתן מן המת",
+   "note": "This is the printed Mishna. Those before the bier are exempt if it needs them. Tosafot prefer the text that exempts all whom it needs, before or behind."
+  },
+  {
+   "id": "p_rambam_bearers",
+   "authority": "rambam",
+   "case": "bearers",
+   "stance": "yesh",
+   "conditions": "All whom the bier needs, before it or behind it.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Reading the Shema 4:4",
+    "Mishneh Torah, Reading the Shema 4:1"
+   ],
+   "quote_he": "כל שיש למטה צרך בהן כגון נושאי המטה וחלופיהן וחלופי חלופיהן בין שהיו לפני המטה בין שהיו לאחר המטה פטורין",
+   "note": "He gives no reason. The ruling stands under the rule that opens the chapter, that one who is troubled and hurries to a commandment is exempt."
+  },
+  {
+   "id": "p_sa_bearers",
+   "authority": "shulchan_arukh",
+   "case": "bearers",
+   "stance": "yesh",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 72:1",
+    "Mishnah Berurah 72:2"
+   ],
+   "quote_he": "לפי שהם טרודים טרדת מצוה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bearers_readings",
+   "type": "alternative_reading",
+   "from": "p_mishna_bearers_printed",
+   "to": "p_mishna_bearers",
+   "refs": [
+    "Tosafot on Berakhot 17b:13:1"
+   ],
+   "quote_he": "לכך נראה כגרסת הספרים שלפני המטה ושלאחר המטה",
+   "evidence": "commentator",
+   "note": "Two texts of one Mishna."
+  },
+  {
+   "id": "l_rambam_bearers",
+   "type": "rules_like",
+   "from": "p_rambam_bearers",
+   "to": "p_mishna_bearers",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Reading the Shema 4:4:2"
+   ],
+   "quote_he": "מאחר שלמטה צורך בהם פטורים",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  }
+ ]
+}

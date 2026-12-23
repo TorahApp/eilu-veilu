@@ -1,0 +1,159 @@
+{
+ "case": {
+  "id": "groom_widow",
+  "title": "Bridegroom at ease",
+  "summary": "A man who marries a widow is also doing a commandment, but he is not worried. He must read the Shema.",
+  "refs": [
+   "Sukkah 25a:5",
+   "Sukkah 25a:8",
+   "Berakhot 11a:9"
+  ],
+  "features": {
+   "work": "calm"
+  },
+  "features_note": "'One who marries a virgin is troubled; one who marries a widow is not' (Sukkah 25a:8). The Rambam: 'though he is busy with a commandment' (Reading the Shema 4:2). Whether this means at the wedding or after it is what the Rishonim dispute, so the rest is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_bar_widow",
+   "authority": "baraita_sukkah_25a",
+   "case": "groom_widow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "calm"
+     ]
+    },
+    "text": "His mind is not troubled."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sukkah 25a:5",
+    "Sukkah 25a:8"
+   ],
+   "quote_he": "כונס אלמנה לא טריד",
+   "note": "'One who marries a virgin is exempt, a widow obliged.' The Gemara gives the reason."
+  },
+  {
+   "id": "p_gem_widow_obj",
+   "authority": "gemara_sukkah_25a",
+   "case": "groom_widow",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Sukkah 25a:8"
+   ],
+   "quote_he": "אי הכי, אפילו כונס את האלמנה נמי?",
+   "note": "Raised as an objection: if one on the way to a commandment is exempt, so should a widow's bridegroom be."
+  },
+  {
+   "id": "p_hai_widow",
+   "authority": "rav_hai",
+   "case": "groom_widow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "calm"
+     ]
+    },
+    "text": "His mind is not troubled."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Berakhot 11a:3"
+   ],
+   "quote_he": "אבל העוסק במצוה ולא טריד כגון כונס אלמנה",
+   "note": "Even while he is occupied with the wedding itself, as the Rashba reads him."
+  },
+  {
+   "id": "p_rambam_widow",
+   "authority": "rambam",
+   "case": "groom_widow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "calm"
+     ]
+    },
+    "text": "His mind is not troubled."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Reading the Shema 4:2"
+   ],
+   "quote_he": "אף על פי שעוסק במצוה חיב לקרות הואיל ואין לו דבר שמבלבל דעתו",
+   "note": "'And so everything like this.' It is not clear how this fits his ruling that agents of a commandment are exempt with no limit (Shofar, Sukkah and Lulav 6:4)."
+  },
+  {
+   "id": "p_rashba_widow",
+   "authority": "rashba",
+   "case": "groom_widow",
+   "stance": "split",
+   "conditions": "On his way to marry her he is exempt, as one busy with a commandment; after the wedding he is not, since he is not troubled.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Berakhot 11a:2"
+   ],
+   "quote_he": "ופריק דלאו דאזיל לכנוס קאמר דההיא מבשבתך נפקא",
+   "note": "The baraita speaks of after the wedding."
+  },
+  {
+   "id": "p_meiri_widow",
+   "authority": "meiri",
+   "case": "groom_widow",
+   "stance": "split",
+   "conditions": "On his way to the wedding or at it he is exempt, as one busy with a commandment; once he has married her he is not.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sukkah 25a:6"
+   ],
+   "quote_he": "שאלו הולך לכנוס או עוסק עכשיו במצות כניסה היה פטור מדין עוסק במצוה ואף באלמנה כן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rashba_hai_widow",
+   "type": "opposes",
+   "from": "p_rashba_widow",
+   "to": "p_hai_widow",
+   "refs": [
+    "Rashba on Berakhot 11a:3"
+   ],
+   "quote_he": "אבל ראיתי לרבנו האי גאון ז\"ל שכתב בפירושיו",
+   "evidence": "commentator",
+   "note": "The Rashba sets Rav Hai's reading beside his own: for Rav Hai the widow's bridegroom is obliged even while he is busy with the marriage."
+  },
+  {
+   "id": "l_gem_widow",
+   "type": "defeats_inference",
+   "from": "p_bar_widow",
+   "to": "p_gem_widow_obj",
+   "refs": [
+    "Sukkah 25a:8"
+   ],
+   "quote_he": "כונס את הבתולה טריד, כונס אלמנה לא טריד",
+   "evidence": "stam_attributes",
+   "note": "The baraita itself obliges him, and the Gemara gives the reason."
+  }
+ ]
+}

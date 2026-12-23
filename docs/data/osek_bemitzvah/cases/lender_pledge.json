@@ -1,0 +1,164 @@
+{
+ "case": {
+  "id": "lender_pledge",
+  "title": "Lender with a pledge",
+  "summary": "Lending is a commandment. Does the lender, who holds a pledge until he is paid, count as busy with it, and so as a paid guard of the pledge?",
+  "refs": [
+   "Bava Metzia 82a:9",
+   "Bava Metzia 82a:10",
+   "Bava Metzia 82b:1",
+   "Shulchan Arukh, Choshen Mishpat 72:2"
+  ],
+  "features": {
+   "engaged": "keeping"
+  },
+  "features_note": "He holds the pledge in his keeping. The Gemara sets the dispute 'where the lender needs the pledge' for his own use, and asks whether he does a commandment at all (Bava Metzia 82b:1), so what occupies him is left blank. So is whether he could do both, which no text states of the lender."
+ },
+ "positions": [
+  {
+   "id": "p_akiva_pledge",
+   "authority": "r_akiva",
+   "case": "lender_pledge",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 82a:10",
+    "Bava Metzia 82b:1"
+   ],
+   "quote_he": "מצוה קא עביד שהלוהו, והוי שומר שכר",
+   "note": "The Gemara's conclusion does not name the rule; it says that all agree with Rav Yosef, whose reason is the bread for the poor."
+  },
+  {
+   "id": "p_akiva_pledge_finder",
+   "authority": "r_akiva",
+   "case": "lender_pledge",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Metzia 82a:9",
+    "Rashi on Bava Metzia 82a:9:1"
+   ],
+   "quote_he": "דטעמא דר' עקיבא משום דשומר שכר מצוה הוא והעוסק במצוה. פטור מן המצוה",
+   "note": "The Gemara's earlier attempt: R. Eliezer and R. Akiva dispute what Rabba and Rav Yosef dispute."
+  },
+  {
+   "id": "p_eliezer_pledge",
+   "authority": "r_eliezer",
+   "case": "lender_pledge",
+   "stance": "ein",
+   "conditions": "He lends for his own benefit, to use the pledge, so it is no commandment.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 82a:10",
+    "Bava Metzia 82b:1"
+   ],
+   "quote_he": "לאו מצוה קא עביד, שלהנאתו מתכוין, והוי שומר חנם",
+   "note": "On a lost object he agrees with Rav Yosef."
+  },
+  {
+   "id": "p_raavad_pledge",
+   "authority": "raavad",
+   "case": "lender_pledge",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "engaged": [
+      "doing",
+      "keeping"
+     ]
+    },
+    "text": "All the time the pledge is with him."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Bava Kamma 56b:4",
+    "Beit Yosef, Choshen Mishpat 72:2:1"
+   ],
+   "quote_he": "שהוא סבור דכל שהמשכון בידו פטור מן המצוה",
+   "note": "The Rashba infers it from the Raavad's words on Bava Metzia 82 ('it seems that he holds'). In a responsum that the Beit Yosef quotes, he counts the Raavad among those who exempt the lender after the loan as well."
+  },
+  {
+   "id": "p_rashba_pledge",
+   "authority": "rashba",
+   "case": "lender_pledge",
+   "stance": "yesh",
+   "conditions": "Only at the time of the loan. Still he is a paid guard until he returns the pledge, as one who was paid at the start.",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 72:2:1"
+   ],
+   "quote_he": "שאינו פטור מפרוטה דרב יוסף אלא בשעת ההלואה בלבד",
+   "note": "From a responsum. He rejects the view of the Raavad and others, that the lender is exempt after the loan too."
+  },
+  {
+   "id": "p_shach_pledge",
+   "authority": "siftei_kohen",
+   "case": "lender_pledge",
+   "stance": "yesh",
+   "conditions": "At the time of the loan. For that coin he is a paid guard as long as the pledge is with him.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 72:10:1"
+   ],
+   "quote_he": "משום דהעוסק במצוה פטור מן המצו' ומשום ההיא פרוטה נעש' ש\"ש כל זמן היותו אצלו"
+  },
+  {
+   "id": "p_sa_pledge",
+   "authority": "shulchan_arukh",
+   "case": "lender_pledge",
+   "stance": "yesh",
+   "conditions": "At the time of the loan.",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 72:2",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 72:10:1"
+   ],
+   "quote_he": "מטעם דהמלוה על המשכון מצוה קעביד ואלו מתרמי ליה עני בההיא שעתא לא הוה בעי למיתב ליה פרוט'",
+   "note": "The Shulchan Arukh rules that the lender is a paid guard, and gives no reason. The Rema's gloss brings the view that he is an unpaid guard."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_akiva_pledge",
+   "type": "opposes",
+   "from": "p_eliezer_pledge",
+   "to": "p_akiva_pledge",
+   "refs": [
+    "Bava Metzia 82a:10",
+    "Bava Metzia 82b:1"
+   ],
+   "quote_he": "במלוה צריך למשכון קמיפלגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_akiva_pledge_readings",
+   "type": "alternative_reading",
+   "from": "p_akiva_pledge",
+   "to": "p_akiva_pledge_finder",
+   "refs": [
+    "Bava Metzia 82a:10"
+   ],
+   "quote_he": "בשומר אבידה – דכולי עלמא אית להו דרב יוסף",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

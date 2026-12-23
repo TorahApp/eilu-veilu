@@ -85,6 +85,7 @@ REF = re.compile("^(" + "|".join([
     rf"(HaMaor HaKatan|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",
     rf"Rambam on Mishnah {TRACTATE} \d+:\d+:\d+",  # chapter, mishna, comment
     rf"Jerusalem Talmud ({TRACTATE}|Challah) \d+:\d+:\d+",  # chapter, halakha, segment; Challah has no Bavli
+    rf"Penei Moshe on Jerusalem Talmud {TRACTATE} \d+:\d+:\d+:\d+",  # the same, then comment
     r"Ramban on (Genesis|Exodus|Leviticus|Numbers|Deuteronomy) \d+:\d+:\d+",  # chapter, verse, comment
     r"(Sefer HaChinukh|Hasagot HaRamban on Sefer HaMitzvot, (Positive|Negative) Commandments) \d+:\d+",  # mitzvah, paragraph
     r"Shibbolei HaLeket \d+:\d+",  # siman, paragraph
@@ -97,6 +98,7 @@ REF = re.compile("^(" + "|".join([
     rf"Beit Yosef, {SA_SECTION} \d+:\d+:\d+",
     rf"{SA_COMMENTARIES} on {SHULCHAN_ARUKH} {LOC}",
     rf"(Magen Avraham|Mishnah Berurah|Beit Shmuel|Chelkat Mechokek) \d+:\d+",
+    r"Biur Halacha \d+:\d+:\d+",  # siman, seif, comment
 ]) + ")$")
 
 

@@ -1,0 +1,105 @@
+{
+ "case": {
+  "id": "study_tefillin",
+  "title": "A student and tefillin",
+  "summary": "The Mekhilta says that one who is busy with Torah is exempt from tefillin. Is that because he is busy with a commandment?",
+  "refs": [
+   "Ran on Rosh Hashanah 4a:4",
+   "Ritva on Sukkah 10b:4",
+   "Shulchan Arukh, Orach Chayim 38:10",
+   "Mishnah Berurah 38:34"
+  ],
+  "features": {
+   "work": "study",
+   "engaged": "doing",
+   "begun": "begun"
+  },
+  "features_note": "He is in the middle of learning: 'he is already busy with Torah from before' (Mishnah Berurah 38:34). The Ritva says that he can do both and the others do not say, so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_mekhilta_ran",
+   "authority": "mekhilta_tefillin",
+   "case": "study_tefillin",
+   "stance": "yesh",
+   "according_to": "ran",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Rosh Hashanah 4a:4"
+   ],
+   "quote_he": "ואפשר דטעמא דמלתא משום דהעוסק במצוה פטור מן המצו'",
+   "certainty": "possible",
+   "note": "The first of two reasons that the Ran offers. The Mekhilta gives none."
+  },
+  {
+   "id": "p_mekhilta_ran_sign",
+   "authority": "mekhilta_tefillin",
+   "case": "study_tefillin",
+   "stance": "not_this_principle",
+   "according_to": "ran",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Rosh Hashanah 4a:4"
+   ],
+   "quote_he": "א\"נ שהעוסק בתורה א\"צ אות שדברי תורה הן עליו לאות",
+   "certainty": "possible",
+   "note": "His second reason: words of Torah are themselves a sign on him, so he needs no other."
+  },
+  {
+   "id": "p_mekhilta_ritva",
+   "authority": "mekhilta_tefillin",
+   "case": "study_tefillin",
+   "stance": "not_this_principle",
+   "according_to": "ritva",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Sukkah 10b:4"
+   ],
+   "quote_he": "לאו מהאי טעמא הוא דהא אפשר לקיים שתיהם",
+   "note": "He can do both, so it cannot be this rule. His mind is on his learning, and tefillin must not be out of the wearer's mind. The Ritva quotes the ruling without naming the Mekhilta."
+  },
+  {
+   "id": "p_sa_tefillin",
+   "authority": "shulchan_arukh",
+   "case": "study_tefillin",
+   "stance": "not_this_principle",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 38:10",
+    "Mishnah Berurah 38:34"
+   ],
+   "quote_he": "שאני מצות תפילין שעיקר תועלתה הוא לתורה",
+   "note": "He is exempt all day except at the time of the Shema and prayer. The Mishnah Berurah asks why, since a student must stop for every other commandment, and answers that tefillin are there for the sake of Torah."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mekhilta_ran",
+   "type": "alternative_reading",
+   "from": "p_mekhilta_ran_sign",
+   "to": "p_mekhilta_ran",
+   "refs": [
+    "Ran on Rosh Hashanah 4a:4"
+   ],
+   "quote_he": "א\"נ שהעוסק בתורה א\"צ אות",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_mekhilta_ritva",
+   "type": "alternative_reading",
+   "from": "p_mekhilta_ritva",
+   "to": "p_mekhilta_ran",
+   "refs": [
+    "Ritva on Sukkah 10b:4",
+    "Ran on Rosh Hashanah 4a:4"
+   ],
+   "quote_he": "לאו מהאי טעמא הוא",
+   "evidence": "llm_inferred"
+  }
+ ]
+}

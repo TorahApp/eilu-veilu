@@ -1,0 +1,148 @@
+{
+ "case": {
+  "id": "own_trouble",
+  "title": "Troubled over his own affairs",
+  "summary": "His ship sank, or he is mourning after the burial. His mind is as troubled as a bridegroom's. Is he exempt too?",
+  "refs": [
+   "Sukkah 25a:9",
+   "Sukkah 25a:10",
+   "Sukkah 25b:4",
+   "Berakhot 11a:10"
+  ],
+  "features": {
+   "work": "own"
+  },
+  "features_note": "'There he is troubled with an optional trouble' (Sukkah 25a:10). He is not at any commandment, so the other features do not apply and are left blank."
+ },
+ "positions": [
+  {
+   "id": "p_gem_own_obj",
+   "authority": "gemara_sukkah_25a",
+   "case": "own_trouble",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Sukkah 25a:9"
+   ],
+   "quote_he": "וכל היכא דטריד, הכי נמי דפטור",
+   "note": "Raised as an objection: if trouble is what exempts a bridegroom, let it exempt a man whose ship sank."
+  },
+  {
+   "id": "p_gem_own",
+   "authority": "gemara_sukkah_25a",
+   "case": "own_trouble",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "own"
+     ]
+    },
+    "text": "His trouble is not over a commandment."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sukkah 25a:10"
+   ],
+   "quote_he": "התם טריד טירדא דרשות"
+  },
+  {
+   "id": "p_rav_own",
+   "authority": "rav",
+   "case": "own_trouble",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "own"
+     ]
+    },
+    "text": "His trouble is not over a commandment."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sukkah 25a:9",
+    "Sukkah 25a:10"
+   ],
+   "quote_he": "אבל חייב בכל המצות האמורות בתורה חוץ מן התפילין",
+   "note": "R. Abba bar Zavda reports him. He himself gives a reason only for tefillin, and obliges a mourner in the sukkah as well. That a mourner should settle his mind is the Gemara's explanation of that ruling (Sukkah 25b:6)."
+  },
+  {
+   "id": "p_hai_own",
+   "authority": "rav_hai",
+   "case": "own_trouble",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "own"
+     ]
+    },
+    "text": "His trouble is not over a commandment."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Berakhot 11a:3"
+   ],
+   "quote_he": "או דטריד ולאו במצוה כגון מי שטבעה ספינתו בים וכגון אבל, חייב"
+  },
+  {
+   "id": "p_meiri_own",
+   "authority": "meiri",
+   "case": "own_trouble",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "own"
+     ]
+    },
+    "text": "His trouble is not over a commandment."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sukkah 25a:6"
+   ],
+   "quote_he": "שאילו טבעה ספינתו בים ודאי חייב אלא טירדא שיש בה סרך מצוה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_gem_own",
+   "type": "defeats_inference",
+   "from": "p_gem_own",
+   "to": "p_gem_own_obj",
+   "refs": [
+    "Sukkah 25a:10"
+   ],
+   "quote_he": "הכא טריד טירדא דמצוה, התם טריד טירדא דרשות",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_gem_rav_own",
+   "type": "follows_from",
+   "from": "p_gem_own",
+   "to": "p_rav_own",
+   "refs": [
+    "Sukkah 25a:9"
+   ],
+   "quote_he": "והאמר רבי אבא בר זבדא אמר רב",
+   "evidence": "stam_attributes",
+   "note": "Rav's ruling on a mourner shows that trouble alone does not exempt."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "parent_begun",
+  "title": "Parent's order, already begun",
+  "summary": "He has already begun a commandment when his father calls, or when one comes that no one else can do.",
+  "refs": [
+   "Ran on Kiddushin 13b:2",
+   "Ritva on Kiddushin 32a:2",
+   "Shulchan Arukh, Yoreh De'ah 240:12"
+  ],
+  "features": {
+   "work": "deed",
+   "engaged": "doing",
+   "begun": "begun"
+  },
+  "features_note": "'When he has begun the commandment' (Ran on Kiddushin 13b:2; Rema on Yoreh De'ah 240:12). The Ritva speaks even of where he can do both, and the others do not say, so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_ran_begun",
+   "authority": "ran",
+   "case": "parent_begun",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "begun": [
+      "begun"
+     ]
+    },
+    "text": "He has begun. It does not matter which commandment is greater, or that others could finish the first."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Kiddushin 13b:2"
+   ],
+   "quote_he": "לא יניח את הראשונה דהא קי\"ל (ברכות דף יא.) העוסק במצוה פטור מן המצוה ולא מפלגינן בין מצוה למצוה"
+  },
+  {
+   "id": "p_ritva_begun",
+   "authority": "ritva",
+   "case": "parent_begun",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "begun": [
+      "begun"
+     ]
+    },
+    "text": "He has begun, and even where he could do both."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Kiddushin 32a:2"
+   ],
+   "quote_he": "אבל כשהתחיל כבר במצוה ובאת לידו מצוה אחרת הא קיימא לן בהדיא שהעוסק במצוה פטור מן המצוה"
+  },
+  {
+   "id": "p_rema_begun",
+   "authority": "rema",
+   "case": "parent_begun",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "begun": [
+      "begun"
+     ]
+    },
+    "text": "He has begun."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 240:12"
+   ],
+   "quote_he": "ואם התחיל במצוה תחלה יגמור דהעוסק במצוה פטור מן המצוה"
+  },
+  {
+   "id": "p_rashi_begun",
+   "authority": "rashi",
+   "case": "parent_begun",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "begun": [
+      "begun"
+     ]
+    },
+    "text": "He has begun."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 240:23:1"
+   ],
+   "quote_he": "והכי משמע מדברי רש\"י שכתב ויש מצוה אחרת לפניו",
+   "note": "The Beit Yosef infers it: Rashi says that the other commandment is 'before him', so if he had begun it he would go on."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rema_ran_begun",
+   "type": "follows_from",
+   "from": "p_rema_begun",
+   "to": "p_ran_begun",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 240:12"
+   ],
+   "quote_he": "ב\"י בשם הר\"ן",
+   "evidence": "explicit",
+   "basis": "agreement"
+  }
+ ]
+}

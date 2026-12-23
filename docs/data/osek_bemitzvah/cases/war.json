@@ -1,0 +1,68 @@
+{
+ "case": {
+  "id": "war",
+  "title": "Soldier in a disputed war",
+  "summary": "A war to weaken the nations so that they will not attack. R. Yehuda calls it a commandment and the Sages call it optional. Rava: the name matters for whether its soldiers are exempt from commandments.",
+  "refs": [
+   "Sotah 44b:7",
+   "Sotah 44b:8",
+   "Rashi on Sotah 44b:8:5"
+  ],
+  "features": {
+   "engaged": "doing"
+  },
+  "features_note": "'As long as he is busy with it' (Rashi on Sotah 44b:7:1). Whether the war is a commandment is the dispute itself, so what occupies him is left blank. Nor is it said whether he could do both or which came first."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_war",
+   "authority": "r_yehuda",
+   "case": "war",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sotah 44b:8"
+   ],
+   "quote_he": "מר קרי לה מצוה ומר קרי רשות. נפקא מינה לעוסק במצוה שפטור מן המצוה",
+   "note": "Rashi: this is why R. Yehuda uses the word 'commandment'."
+  },
+  {
+   "id": "p_rabbanan_war",
+   "authority": "rabbanan_sotah_44b",
+   "case": "war",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "work": [
+      "own"
+     ]
+    },
+    "text": "This war is optional, not a commandment."
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sotah 44b:8"
+   ],
+   "quote_he": "מר קרי לה מצוה ומר קרי רשות. נפקא מינה לעוסק במצוה שפטור מן המצוה",
+   "note": "All agree that Joshua's wars were an obligation and David's wars for gain were optional. Rashi: in Joshua's wars all agree that one who is busy with them is exempt (Rashi on Sotah 44b:8:2)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_war",
+   "type": "opposes",
+   "from": "p_yehuda_war",
+   "to": "p_rabbanan_war",
+   "refs": [
+    "Sotah 44b:8"
+   ],
+   "quote_he": "כי פליגי למעוטי נכרים דלא ליתי עלייהו",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

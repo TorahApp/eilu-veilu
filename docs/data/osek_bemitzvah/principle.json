@@ -1,0 +1,253 @@
+{
+ "id": "osek_bemitzvah",
+ "he": "העוסק במצוה פטור מן המצוה",
+ "en": "One who is busy with a commandment is exempt from a commandment (osek bemitzvah patur min hamitzvah): when another commandment comes, does being taken up with the first exempt him from it? Yes: in this case he is exempt, because he is busy with a commandment or troubled by one. A yes needs that reason as a stated part of the ruling, in the authority's own words or in those of the reader the row is according to; where we supply it ourselves, the row is marked as our inference. A bare yes means that the text sets no limit; it does not say whether he is exempt even where he could do both. Where an authority says so, the condition says which: only where doing the other would hinder the first, or even where he could do both. No: in this case he is obliged. A bare no means one thing only, that being busy with a commandment never exempts. Every other no names its reason in its condition: he can do both; he only has the thing by him; his mind is at ease; his trouble or his aim is not over a commandment; he does not count as busy with a commandment; he has already done his share; or he is a student, whom the Meiri alone puts outside this rule. Not this principle: he is exempt for another reason, such as pain, drink, the honour of the dead, or the greatness of study; or the rule does not arise, since he has begun neither; or he is a student who must stop, and the text does not name this rule. The map covers the sources of the rule (Sukkah 25a-b, Berakhot 11a), those sent on a commandment, the bridegroom and his party, scribes and paid work, the needs of the public, those who tend and bury the dead (Berakhot 14b, 17b-18a), one who keeps a lost object or a pledge (Bava Kamma 56b, Bava Metzia 82a-b), a parent's order, Torah study, the Temple service, war (Sotah 44b), and the codes. Left out: whether a commandment sets aside a prohibition (aseh docheh lo taaseh), which has a map of its own; which of two commandments goes first when both wait for him, except where a source answers by this rule; the general exemption of women; and one who was forced (ones), except where a source makes the answer depend on it.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "both": [
+   "cannot",
+   "trouble",
+   "easily"
+  ],
+  "work": [
+   "deed",
+   "worry",
+   "calm",
+   "study",
+   "own"
+  ],
+  "engaged": [
+   "doing",
+   "between",
+   "keeping"
+  ],
+  "begun": [
+   "begun",
+   "together"
+  ]
+ },
+ "feature_labels": {
+  "both": {
+   "label": "can he do both?",
+   "values": {
+    "cannot": "no, the other would cost him something of the first (אי אפשר לקיים שתיהן)",
+    "trouble": "yes, but it takes trouble (צריך לטרוח)",
+    "easily": "yes, with no trouble (בלא טורח)"
+   }
+  },
+  "work": {
+   "label": "what he is taken up with",
+   "values": {
+    "deed": "a commandment to be done",
+    "worry": "the worry of a commandment (טירדא דמצוה)",
+    "calm": "a commandment that does not trouble his mind (לא טריד)",
+    "study": "Torah study",
+    "own": "something optional, not a commandment (דרשות)"
+   }
+  },
+  "engaged": {
+   "label": "is he at it now?",
+   "values": {
+    "doing": "yes, he is doing it (עוסק)",
+    "between": "no, he is on the way, resting, waiting or thinking of it",
+    "keeping": "no, he only has the thing by him or on him (מקיים ולא עוסק)"
+   }
+  },
+  "begun": {
+   "label": "which came first",
+   "values": {
+    "begun": "he had begun before the other came (התחיל)",
+    "together": "both are before him and he has begun neither (שתיהן לפניו)"
+   }
+  }
+ },
+ "search_terms": [
+  "עו?ס[וי]?ק(?:ים|ין)? ב(?:ה)?מצו",
+  "במצוה.{0,12}פטור",
+  "ש(?:לוחי|ליחי) מצוה",
+  "טרו?ד.{0,30}מצוה",
+  "טירד[את] ד?מצוה",
+  "העוסק(?:ים|ין)? ב(?:ה)?מת",
+  "ה?משמר את ה?מת",
+  "החופר (?:כוך|קבר)",
+  "נושאי ה?מטה",
+  "מלאכת שמים",
+  "(?:נחפז|הולכי[םן]?) לדבר מצוה",
+  "שומר א[וב]?י?בי?דה",
+  "התחיל במצוה",
+  "היה לפניו עשי[וי]?ת מצוה",
+  "פרוטה דרב יוסף"
+ ],
+ "cases": [
+  "shema_verse",
+  "impure_men",
+  "both_trouble",
+  "both_easily",
+  "agents_walking",
+  "agents_night",
+  "groom_virgin",
+  "groom_widow",
+  "own_trouble",
+  "party_sukkah",
+  "party_shema",
+  "scribes",
+  "paid_work",
+  "public_needs",
+  "own_dead",
+  "bearers",
+  "escorts",
+  "guard_alone",
+  "digger_alone",
+  "two_take_turns",
+  "finder_tending",
+  "finder_at_rest",
+  "lender_pledge",
+  "parent_together",
+  "parent_begun",
+  "study_other",
+  "study_marriage",
+  "study_shema",
+  "study_tefillin",
+  "priests_service",
+  "war"
+ ],
+ "open_questions": [
+  {
+   "q": "How far does the Rambam's rule go? He exempts agents of a commandment from the sukkah day and night with no limit, and the Maggid Mishneh reads him so. Yet a man who marries a widow must read the Shema 'though he is busy with a commandment', because nothing troubles his mind; and two who guard the dead must take turns. The texts read here do not say how these fit together.",
+   "refs": [
+    "Mishneh Torah, Shofar, Sukkah and Lulav 6:4",
+    "Mishneh Torah, Reading the Shema 4:1",
+    "Mishneh Torah, Reading the Shema 4:2",
+    "Mishneh Torah, Reading the Shema 4:3",
+    "Maggid Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 6:4:2"
+   ]
+  },
+  {
+   "q": "Does study count? The Rambam gives the rule 'all the more so for Torah study' for a man who puts off marriage, yet he has a student stop for any commandment that others cannot do. The Shulchan Arukh rules both ways too, without the reason. The Meiri says outright that study is not in this rule. Marriage can be done later, but the Rambam does not say that this is the reason. The Kesef Mishneh on Torah Study, the Maggid Mishneh on Marriage and the Shakh, Taz and Gra on the Shulchan Arukh do not raise the question.",
+   "refs": [
+    "Mishneh Torah, Marriage 15:2",
+    "Mishneh Torah, Torah Study 3:4",
+    "Meiri on Moed Katan 9b:1",
+    "Shulchan Arukh, Yoreh De'ah 246:18",
+    "Shulchan Arukh, Even HaEzer 1:3",
+    "Kessef Mishneh on Mishneh Torah, Torah Study 3:4:1"
+   ]
+  },
+  {
+   "q": "The Ritva on Sukkah limits the rule to where he cannot do both. The Ritva on Kiddushin says 'even where he can do both', once he has begun. Does having begun make the difference, or did he change his mind?",
+   "refs": [
+    "Ritva on Sukkah 10b:4",
+    "Ritva on Sukkah 25a:1",
+    "Ritva on Kiddushin 32a:2"
+   ]
+  },
+  {
+   "q": "The Meiri obliges a man who can do the second commandment without holding up the first. Yet he exempts travellers on a commandment even from a sukkah that stands ready, though nothing holds them back from it. Is their whole journey the act, as the Ran says?",
+   "refs": [
+    "Meiri on Sukkah 25a:3",
+    "Meiri on Sukkah 25a:7",
+    "Meiri on Sukkah 26a:2"
+   ]
+  },
+  {
+   "q": "If an exempt man does the second commandment all the same, has he fulfilled it? For a mourner before the burial, R. Akiva Eiger, quoted in the Mishnah Berurah, says no: he must read the Shema again after the burial. For one busy with the needs of the public, the Peri Megadim, also quoted there, says yes: he is not really exempt from the Shema, only busy then with another commandment. A student who chooses to stop is obliged in tefillin from that moment, and may say the blessing. For the others we found no answer. The first Tanna lets a bridegroom read if he wants, and Rabban Shimon b. Gamliel does not let everyone, since 'we can attest that he cannot put his mind to it'. The Rambam lets any exempt man read whose mind is free; the Ritva says that the other commandment is like an optional act to him now.",
+   "refs": [
+    "Mishnah Berurah 71:3",
+    "Mishnah Berurah 70:18",
+    "Mishnah Berurah 38:33",
+    "Berakhot 16b:7",
+    "Berakhot 17b:10",
+    "Mishneh Torah, Reading the Shema 4:7",
+    "Ritva on Sukkah 25a:1"
+   ]
+  },
+  {
+   "q": "Why does the Shulchan Arukh exempt a mourner before the burial even where others see to everything? He gives no reason. In the Rambam, whose ruling is the same, the Kesef Mishneh points to the mourner's mind, which is not free. The Yerushalmi asks why he may not even be strict with himself, and answers: the honour of the dead, or that no one else will carry his load. The Mishnah Berurah takes the first as the Shulchan Arukh's view. The Magen Avraham says elsewhere that he is exempt so that he can see to the needs of the dead. How much of this is the rule of being busy with a commandment?",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 71:1",
+    "Shulchan Arukh, Yoreh De'ah 341:1",
+    "Kessef Mishneh on Mishneh Torah, Reading the Shema 4:3:1",
+    "Jerusalem Talmud Berakhot 3:1:5",
+    "Mishnah Berurah 71:5",
+    "Magen Avraham 696:16"
+   ]
+  },
+  {
+   "q": "'As long as he is busy guarding it', says the Rambam of a lost object. Does he mean only while the finder tends it, as Tosafot say, or all the time it is with him, as the Rashba reads the Raavad on a pledge?",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 13:10",
+    "Tosafot on Bava Kamma 56b:10:1",
+    "Rashba on Bava Kamma 56b:4"
+   ]
+  },
+  {
+   "q": "May he begin a commandment that will make him miss another? The Ritva: yes, if the other's time has not come. The Magen Avraham: once the time of the Shema has come, a scribe may not begin to write. A baraita forbids taking out the dead close to the time of the Shema, and the Shulchan Arukh rules so.",
+   "refs": [
+    "Ritva on Sukkah 25a:1",
+    "Magen Avraham 38:10",
+    "Berakhot 19a:18",
+    "Shulchan Arukh, Orach Chayim 72:2"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 433:8",
+   "reason": "One who searches a heap for leaven and then goes on to look for a needle: about the danger of scorpions."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 526:5",
+   "reason": "Wages for digging a grave on the second day of a holy day."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 571:2",
+   "reason": "A scholar should not fast, because it takes from the work of Heaven. He is not exempted from a commandment."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 403:9",
+   "reason": "One who gathers bones for burial is exempt, even if many gather together, and may not be strict with himself, 'for the honour of the bones'. The section lists the guard of the dead beside him; the map has the guard from Yoreh De'ah 341:6. The ruling does not name being busy with a commandment, and the Shakh sets the two apart: guards take turns, and gatherers need not (403:3:1)."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 34:17",
+   "reason": "About whose testimony is accepted; 'busy with commandments' describes his character."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 263:2",
+   "reason": "An elder who began to return a lost animal must go on, though it is beneath him. It is about finishing what he began, not about another commandment."
+  },
+  {
+   "ref": "Mishneh Torah, Repentance 3:4",
+   "reason": "About doing more commandments between Rosh Hashanah and Yom Kippur."
+  },
+  {
+   "ref": "Mishneh Torah, Theft 4:4",
+   "reason": "A finder who claims theft does not pay double, since he is like a paid guard. The reason for that is in Robbery and Lost Property 13:10, which the map cites."
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 11:14",
+   "reason": "The source of Choshen Mishpat 263:2: an elder who began to return an animal must go on."
+  },
+  {
+   "ref": "Mishneh Torah, Testimony 11:2",
+   "reason": "About whose testimony is accepted; 'busy with commandments' describes his character."
+  },
+  {
+   "ref": "Mishneh Torah, Mourning 4:3",
+   "reason": "Bearers of the dead may not wear sandals, in case a strap tears."
+  },
+  {
+   "ref": "Mishneh Torah, Kings and Wars 3:9",
+   "reason": "One who sets aside the king's order because he was busy with a commandment is not punished. The reason given is that the Master's words come before the servant's."
+  },
+  {
+   "ref": "Mishneh Torah, Kings and Wars 11:4",
+   "reason": "A description of the king to come, who is busy with commandments."
+  }
+ ],
+ "external_propositions": []
+}

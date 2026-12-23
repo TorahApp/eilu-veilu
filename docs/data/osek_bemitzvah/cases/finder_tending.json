@@ -1,0 +1,270 @@
+{
+ "case": {
+  "id": "finder_tending",
+  "title": "Tending a lost object",
+  "summary": "He found a lost object and must return it. While he shakes out the cloth or feeds the animal, a poor man asks for bread. If he is exempt from giving, he gains by the guarding, and Rav Yosef makes him liable as a paid guard.",
+  "refs": [
+   "Bava Kamma 56b:9",
+   "Bava Kamma 56b:10",
+   "Rashi on Bava Kamma 56b:10:1",
+   "Nedarim 33b:6"
+  ],
+  "features": {
+   "work": "deed",
+   "engaged": "doing",
+   "begun": "begun"
+  },
+  "features_note": "The poor man comes 'while he is bringing it home or seeing to its needs' (Rosh on Bava Kamma 6:4:1): 'at the time he is dealing with it, such as spreading it out for its own good' (Tosafot on Bava Kamma 56b:10:1). Tosafot say he cannot do both and the Ran that he could shake it out later, so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_yosef_finder",
+   "authority": "rav_yosef",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Kamma 56b:10",
+    "Rashi on Bava Kamma 56b:10:1"
+   ],
+   "quote_he": "דהעוסק במצוה פטור מן המצוה מובלכתך בדרך נפקא לן",
+   "note": "Rav Yosef says only that the finder has 'the benefit of not having to give bread to a poor man'. Rashi gives the reason."
+  },
+  {
+   "id": "p_yosef_finder_alt",
+   "authority": "rav_yosef",
+   "case": "finder_tending",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 56b:11"
+   ],
+   "quote_he": "כיון דרחמנא שעבדיה בעל כורחיה, הלכך כשומר שכר דמי",
+   "note": "'Some explain it so.' He is like a paid guard because the Torah bound him against his will."
+  },
+  {
+   "id": "p_rabba_finder",
+   "authority": "rabba",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "according_to": "ri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 56b:10:1"
+   ],
+   "quote_he": "דגם רבה מודה לרב יוסף דעוסק במצוה פטור מן המצוה אלא דס\"ל דלא נעשה שומר שכר בכך",
+   "note": "Rabba calls the finder an unpaid guard. The Ri: he accepts the rule, and holds only that this does not make the finder a paid guard. That the case is not common is said in Nedarim 33b:7, about a vow."
+  },
+  {
+   "id": "p_ami_asi_forbid",
+   "authority": "ami_asi_forbid",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Nedarim 33b:6",
+    "Ran on Nedarim 33b:6:2"
+   ],
+   "quote_he": "דכי מהדר ליה אבידתו מיפטר מלמיתב ליה פרוטה לעני שהעוסק במצוה פטור מן המצוה",
+   "note": "One of R. Ami and R. Asi; the Gemara does not say which. If a vow bars the finder from the owner's property, he may not return the object, for the exemption is a benefit. A second version of the dispute has both agree that he may (Nedarim 34a:4-5)."
+  },
+  {
+   "id": "p_ami_asi_permit",
+   "authority": "ami_asi_permit",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Nedarim 33b:7",
+    "Ran on Nedarim 33b:7:1"
+   ],
+   "quote_he": "כיון דלא שכיח לא הוי בכלל איסור הנאה",
+   "note": "The other of the two. He grants the exemption, but it is rare that a poor man comes at that moment, so it does not count as a benefit under the vow. The Ran: he is still a paid guard for it."
+  },
+  {
+   "id": "p_tos_finder",
+   "authority": "tosafot",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot"
+     ]
+    },
+    "text": "Only where doing the other would hinder the first."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Kamma 56b:10:1"
+   ],
+   "quote_he": "ודוקא בשעה דמתעסק בה כגון שוטח לצורכה"
+  },
+  {
+   "id": "p_rosh_finder",
+   "authority": "rosh",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "conditions": "While he brings it home or tends to its needs.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 6:4:1"
+   ],
+   "quote_he": "פטור מליתן לו פת. דהעוסק במצוה פטור מן המצוה",
+   "note": "Still he is an unpaid guard: the Rosh follows Rabba (Rosh on Bava Metzia 2:17:1)."
+  },
+  {
+   "id": "p_ran_finder",
+   "authority": "ran",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot",
+      "trouble"
+     ]
+    },
+    "text": "Even where he could do both, if the other takes trouble."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Sukkah 11a:6"
+   ],
+   "quote_he": "ובההיא שעתא ודאי פטור למיתב פרוטה לעני אע\"פ שאפשר לקיים את שתיהן ולחזור לנערו",
+   "note": "In Nedarim he explains 'the coin of Rav Yosef' by the rule (Ran on Nedarim 33b:6:2)."
+  },
+  {
+   "id": "p_meiri_finder",
+   "authority": "meiri",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "conditions": "While he tends it or guards it.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 56b:2"
+   ],
+   "quote_he": "הואיל ונפטר בשמירתה מכמה מצות שיש בהם חסרון כיס כגון נתינת פת לעני וכיוצא בה שהרי העוסק במצוה פטור מן המצוה"
+  },
+  {
+   "id": "p_rambam_finder",
+   "authority": "rambam",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "conditions": "As long as he is busy guarding it.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 13:10"
+   ],
+   "quote_he": "מפני שהוא עוסק במצוה ונפטר מכמה מצות עשה כל זמן שהוא עוסק בשמירתה",
+   "note": "So he is liable as a paid guard."
+  },
+  {
+   "id": "p_sma_finder",
+   "authority": "sma",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "conditions": "While he is tending the object.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 267:16"
+   ],
+   "quote_he": "הוא פטור מליתן לו דהעוסק במצוה פטור מן המצוה",
+   "note": "He explains why the Shulchan Arukh treats the finder as a paid guard."
+  },
+  {
+   "id": "p_sa_finder",
+   "authority": "shulchan_arukh",
+   "case": "finder_tending",
+   "stance": "yesh",
+   "conditions": "While he is tending the object.",
+   "conditions_evidence": "commentator",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 267:16",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 267:16"
+   ],
+   "quote_he": "ובזמן שעוסק בתיקון האבידה אם בא עני ומבקש ממנו דבר צדקה או פת לחם הוא פטור מליתן לו",
+   "note": "The Shulchan Arukh rules that the finder is liable as a paid guard, and gives no reason. The Rema's gloss brings the view that he is an unpaid guard."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yosef_versions",
+   "type": "alternative_reading",
+   "from": "p_yosef_finder_alt",
+   "to": "p_yosef_finder",
+   "refs": [
+    "Bava Kamma 56b:11"
+   ],
+   "quote_he": "איכא דמפרשי הכי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_yosef",
+   "type": "rules_like",
+   "from": "p_rambam_finder",
+   "to": "p_yosef_finder",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 13:10:1"
+   ],
+   "quote_he": "פסק כרב יוסף דאמר שומר האבדה כשומר שכר",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  },
+  {
+   "id": "l_ami_asi_yosef",
+   "type": "follows_from",
+   "from": "p_ami_asi_forbid",
+   "to": "p_yosef_finder",
+   "refs": [
+    "Nedarim 33b:6"
+   ],
+   "quote_he": "דקא מהני ליה פרוטה דרב יוסף",
+   "evidence": "explicit",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_ami_asi_permit_yosef",
+   "type": "follows_from",
+   "from": "p_ami_asi_permit",
+   "to": "p_yosef_finder",
+   "refs": [
+    "Nedarim 33b:7"
+   ],
+   "quote_he": "ומשום פרוטה דרב יוסף לא שכיח",
+   "evidence": "explicit",
+   "basis": "agreement",
+   "note": "He accepts the premise too, and answers that the case is not common."
+  }
+ ]
+}

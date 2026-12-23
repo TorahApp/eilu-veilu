@@ -1,0 +1,154 @@
+{
+ "case": {
+  "id": "digger_alone",
+  "title": "A lone gravedigger",
+  "summary": "He digs a niche for the dead and there is no one to take his place. Diggers strike and rest by turns. Is he exempt while he rests?",
+  "refs": [
+   "Berakhot 14b:16",
+   "Berakhot 14b:18",
+   "Rashi on Berakhot 14b:16:4"
+  ],
+  "features": {
+   "work": "deed",
+   "engaged": "doing",
+   "begun": "begun"
+  },
+  "features_note": "He is digging when 'the time of the Shema comes' (Berakhot 14b:16). The first clause of the baraita speaks 'of one' digger (Berakhot 14b:18). The Ran adds that he also rests; Tosafot do not discuss it. So whether he could do both is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_bar_digger",
+   "authority": "baraita_berakhot_14b",
+   "case": "digger_alone",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Berakhot 14b:16",
+    "Rashi on Berakhot 14b:16:4"
+   ],
+   "quote_he": "דהעוסק במצוה פטור מן המצוה כדאמרינן בפ\"ק",
+   "note": "Brought against Rav, who washed his hands, said the Shema, and only then put on tefillin and prayed."
+  },
+  {
+   "id": "p_ran_digger",
+   "authority": "ran",
+   "case": "digger_alone",
+   "stance": "yesh",
+   "conditions": "Even while he rests between blows.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Sukkah 11a:6"
+   ],
+   "quote_he": "דרכן של חופרין דבתר דמחו בה טובא מיפשי פורתא והדרי ומחו ובעידנא דמיפשי למה הוא פטור",
+   "note": "A proof that he is exempt though he could do both."
+  },
+  {
+   "id": "p_rambam_digger",
+   "authority": "rambam",
+   "case": "digger_alone",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Reading the Shema 4:3",
+    "Mishneh Torah, Reading the Shema 4:1"
+   ],
+   "quote_he": "וכן החופר קבר למת פטור מקריאת שמע",
+   "note": "He gives no reason. The Kesef Mishneh: 'so too' means that two diggers take turns, like two guards (4:3:3)."
+  },
+  {
+   "id": "p_ma_digger",
+   "authority": "magen_avraham",
+   "case": "digger_alone",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "both": [
+      "cannot",
+      "trouble"
+     ]
+    },
+    "text": "Even while he rests a little."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Magen Avraham 38:10"
+   ],
+   "quote_he": "וחופר קבר אף על פי שנח מעט פטור",
+   "note": "He gives this as a case where the other takes trouble. He sums up the Ran here: 'all this is the Ran's words'."
+  },
+  {
+   "id": "p_mb_digger",
+   "authority": "mishnah_berurah",
+   "case": "digger_alone",
+   "stance": "yesh",
+   "conditions": "Even while he rests a little, since the rest gives him strength to dig again.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 71:13"
+   ],
+   "quote_he": "אפילו בשעת נוחו מעט שגם אז נקרא עדיין עוסק במצוה"
+  },
+  {
+   "id": "p_sa_digger",
+   "authority": "shulchan_arukh",
+   "case": "digger_alone",
+   "stance": "yesh",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 71:5",
+    "Mishnah Berurah 71:13"
+   ],
+   "quote_he": "שגם אז נקרא עדיין עוסק במצוה שעי\"ז יתחזק כוחו לחזור ולחפור"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_digger",
+   "type": "rules_like",
+   "from": "p_rambam_digger",
+   "to": "p_bar_digger",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Reading the Shema 4:3:3"
+   ],
+   "quote_he": "וכן החופר קבר וכו'. ברייתא פרק היה קורא",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  },
+  {
+   "id": "l_digger_clauses",
+   "type": "contradicts",
+   "from": "p_bar_digger",
+   "to": "p_bar_digger_two",
+   "refs": [
+    "Berakhot 14b:17"
+   ],
+   "quote_he": "הא גופא קשיא, רישא אמר פטור, וסיפא חייב",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Berakhot 14b:18"
+    ],
+    "quote_he": "סיפא בתרי, ורישא בחד",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "The last clause speaks of two diggers, the first of one."
+   }
+  }
+ ]
+}

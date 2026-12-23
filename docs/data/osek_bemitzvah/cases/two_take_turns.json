@@ -1,0 +1,157 @@
+{
+ "case": {
+  "id": "two_take_turns",
+  "title": "Two who take turns",
+  "summary": "Two guard the dead, or two dig. One can go on while the other steps away to read.",
+  "refs": [
+   "Berakhot 18a:8",
+   "Berakhot 18a:9",
+   "Berakhot 14b:16",
+   "Berakhot 14b:18",
+   "Shulchan Arukh, Orach Chayim 71:4",
+   "Shulchan Arukh, Orach Chayim 71:6"
+  ],
+  "features": {
+   "work": "deed",
+   "both": "easily",
+   "engaged": "doing"
+  },
+  "features_note": "'One guards and one reads, and one guards and one reads' (Berakhot 18a:8), so the commandment loses nothing. The digging baraita's last clause is 'of two' (14b:18). Its diggers had begun when 'the time of the Shema came' (14b:16); of the guards no text says which came first, so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_bar_guard_two",
+   "authority": "baraita_berakhot_18a",
+   "case": "two_take_turns",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "both": [
+      "easily"
+     ]
+    },
+    "text": "They can take turns."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Berakhot 18a:8"
+   ],
+   "quote_he": "היו שנים — זה משמר וזה קורא, וזה משמר וזה קורא",
+   "note": "Compare those who eulogise the dead before them: they slip away one by one and read (Berakhot 19a:19). No reason is given there."
+  },
+  {
+   "id": "p_azzai_two",
+   "authority": "ben_azzai",
+   "case": "two_take_turns",
+   "stance": "ein",
+   "conditions": "On a ship they need not even take turns: they may leave the dead in one corner and pray together in another.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Berakhot 18a:8"
+   ],
+   "quote_he": "מניחו בזוית זו, ומתפללין שניהם בזוית אחרת",
+   "note": "Ravina: he does not worry about mice there, and the first Tanna does (18a:9)."
+  },
+  {
+   "id": "p_bar_digger_two",
+   "authority": "baraita_berakhot_14b",
+   "case": "two_take_turns",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "both": [
+      "easily"
+     ]
+    },
+    "text": "They can take turns."
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Berakhot 14b:16",
+    "Berakhot 14b:18"
+   ],
+   "quote_he": "סיפא בתרי, ורישא בחד",
+   "note": "Rashi: one leaves his fellow digging, comes up, puts on tefillin, reads and prays; then they change places (Rashi on Berakhot 14b:18:1)."
+  },
+  {
+   "id": "p_rambam_two",
+   "authority": "rambam",
+   "case": "two_take_turns",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "both": [
+      "easily"
+     ]
+    },
+    "text": "They can take turns."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Reading the Shema 4:3"
+   ],
+   "quote_he": "ואם היו השומרים שנים האחד משמר והשני נשמט למקום אחר וקורא"
+  },
+  {
+   "id": "p_sa_two",
+   "authority": "shulchan_arukh",
+   "case": "two_take_turns",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "both": [
+      "cannot"
+     ],
+     "work": [
+      "deed"
+     ]
+    },
+    "ein": {
+     "both": [
+      "easily"
+     ],
+     "work": [
+      "deed"
+     ]
+    },
+    "text": "All who are needed for the digging at once are exempt; if there are more, they take turns. So too two guards."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 71:4",
+    "Shulchan Arukh, Orach Chayim 71:6",
+    "Shulchan Arukh, Yoreh De'ah 365:1"
+   ],
+   "quote_he": "היו ב' או יות' חופרים כל הצריכים לצרכי החפיר' בבת אחת פטורים ואם יש נוספים נשמטים וקורין"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_two",
+   "type": "rules_like",
+   "from": "p_rambam_two",
+   "to": "p_bar_guard_two",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Reading the Shema 4:3:2"
+   ],
+   "quote_he": "ואם היה משמר וכו' עד ונשמט האחר וקורא. ברייתא שם",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  }
+ ]
+}
