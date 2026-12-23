@@ -57,19 +57,19 @@ how the case features part each `contradicts` link. To try it locally:
 
 `tools/find_tensions.py` looks for the kind of contradiction the Gemara itself
 raises: one authority holding opposite stances in two cases (or sure in one and
-unsure in the other, or a split that the other case falls on the wrong side
-of), even across two Amoraim's readings of him; two of an authority's own
-rulings in one case whose stances clash and that no link relates; or a position
-that follows from a premise the same reader rejects elsewhere. Each candidate is
+unsure in the other, or a split that the other case falls on the wrong side of),
+even across two Amoraim's readings of him; two of an authority's own rulings in
+one case whose stances clash and that no link relates; or a position that
+follows from a premise the same reader rejects elsewhere. Each candidate is
 labelled unanswered, explained, unchecked (a plain-text split the engine cannot
-place), answered or known false positive, and written to
-`docs/data/<principle>/tensions.md`. The `contradicts` links are used only as an
-answer key, to measure recall; the rules never read them. Each link says who
-raised the kashya (`raised_by`), and recall is reported separately for the
-Gemara's own kashyot and for those Tosafot raise. Where a Tosafot kashya needs a
-row that Tosafot themselves report, the report marks it, since the engine could
-see that row. A candidate is a question to check against the text, not a
-finding.
+place, or a condition on a detail the other case does not record), answered or
+known false positive, and written to `docs/data/<principle>/tensions.md`. The
+`contradicts` links are used only as an answer key, to measure recall; the rules
+never read them. Each link says who raised the kashya (`raised_by`), and recall
+is reported separately for the Gemara's own kashyot and for those Tosafot raise.
+Where a Tosafot kashya needs a row that Tosafot themselves report, the report
+marks it, since the engine could see that row. A candidate is a question to
+check against the text, not a finding.
 
 Across principles, `tools/find_tensions.py` compares any external proposition
 that carries a `stance` on a mapped principle against its authority's live rows

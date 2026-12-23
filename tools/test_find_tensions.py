@@ -337,17 +337,22 @@ class Features(unittest.TestCase):
         self.assertEqual(self.kind(pos("a", "x", "c1", "ein", **when(level=["torah", "rabbinic"])),
                                    pos("b", "x", "c2", "yesh")), "unanswered")
 
-    def test_missing_feature_stays(self):
-        self.assertEqual(self.kind(pos("a", "x", "c1", "ein", **when(level=["torah"])), pos("b", "x", "c3", "yesh")),
-                         "unanswered")
+    def test_blank_feature_is_unchecked(self):
+        rows = [pos("a", "x", "c1", "ein", **when(level=["torah"])), pos("b", "x", "c3", "yesh")]
+        self.assertEqual(self.kind(*rows), "unchecked")
+        self.assertEqual(self.kind(*reversed(rows)), "unchecked")
 
     def test_disjoint_whens_explain(self):
         self.assertEqual(self.kind(pos("a", "x", "c3", "ein", **when(level=["torah"])),
                                    pos("b", "x", "c4", "yesh", **when(level=["rabbinic"]))), "explained")
 
-    def test_two_whens_on_different_features_are_not_compared_as_text(self):
+    def test_two_whens_on_different_features_are_unchecked(self):
         self.assertEqual(self.kind(pos("a", "x", "c3", "ein", **when("one", level=["torah"])),
-                                   pos("b", "x", "c4", "yesh", **when("two", trigger=["own"]))), "unanswered")
+                                   pos("b", "x", "c4", "yesh", **when("two", trigger=["own"]))), "unchecked")
+
+    def test_a_blank_the_other_rows_own_when_fills_is_not_unchecked(self):
+        self.assertEqual(self.kind(pos("a", "x", "c3", "ein", **when("one", level=["torah"])),
+                                   pos("b", "x", "c4", "yesh", **when("two", level=["torah", "rabbinic"]))), "unanswered")
 
     def test_split_variant_must_fit_the_cases(self):
         split = {"yesh": {"level": ["rabbinic"]}, "ein": {"level": ["torah"]}, "text": "t"}
@@ -430,10 +435,18 @@ class Polarity(unittest.TestCase):
         self.assertEqual(t["kind"], "unanswered")
         self.assertIn("`c1` falls on the ein side of the split `s`", t["reason"])
 
-    def test_unplaced_structured_split_stays_unanswered(self):
+    def test_structured_split_against_a_blank_is_unchecked(self):
         t = self.found([pos("s", "x", "c1", "split", **self.SPLIT), pos("b", "x", "c3", "yesh")])[frozenset({"s", "b"})]
-        self.assertEqual(t["kind"], "unanswered")
-        self.assertIn("cannot be placed", t["reason"])
+        self.assertEqual(t["kind"], "unchecked")
+        self.assertIn("which `c3` does not record", t["reason"])
+
+    def test_a_split_names_every_blank(self):
+        split = {"conditions": {"yesh": {"wording": ["alai"], "owner": ["own"]}, "ein": {"wording": ["harei_zo"]},
+                                "text": "t"}, "conditions_evidence": "amora_attributes"}
+        t = find_tensions(make_map([pos("s", "x", "c1", "split", **split), pos("b", "x", "c2", "yesh")],
+                                   features={"c1": {}, "c2": {}}))[0]
+        self.assertEqual(t["kind"], "unchecked")
+        self.assertIn("depends on `wording` and `owner`, which `c2` does not record", t["reason"])
 
     def test_multi_feature_split_requires_all_side_features(self):
         features = {"c1": {"owner": "others"}, "c2": {"wording": "alai", "owner": "own"},
@@ -446,6 +459,7 @@ class Polarity(unittest.TestCase):
         self.assertEqual(check([pos("s", "x", "c1", "split", **split), pos("b", "x", "c2", "yesh")]), {})
         self.assertEqual(check([pos("s", "x", "c1", "split", **split), pos("b", "x", "c4", "ein")]), {})
         own_ein = check([pos("s", "x", "c1", "split", **split), pos("b", "x", "c3", "ein")])[frozenset({"s", "b"})]
+        self.assertEqual(own_ein["kind"], "unanswered")
         self.assertIn("cannot be placed", own_ein["reason"])
         other_yesh = check([pos("s", "x", "c1", "split", **split), pos("b", "x", "c4", "yesh")])[frozenset({"s", "b"})]
         self.assertIn("falls on the ein side", other_yesh["reason"])
@@ -503,7 +517,7 @@ class CrossReader(unittest.TestCase):
 class OneSided(unittest.TestCase):
     def test_both_scoped_says_so_once(self):
         rows = [pos("a", "x", "c3", "ein", **when("one", level=["torah"])),
-                pos("b", "x", "c4", "yesh", **when("two", trigger=["own"]))]
+                pos("b", "x", "c4", "yesh", **when("two", level=["torah", "rabbinic"]))]
         reason = find_tensions(make_map(rows))[0]["reason"]
         self.assertIn("both rows are scoped ('one' / 'two')", reason)
         self.assertNotIn("unqualified", reason)

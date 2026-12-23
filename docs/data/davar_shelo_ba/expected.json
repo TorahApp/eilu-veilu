@@ -64,19 +64,19 @@
    "p_huna_fetus vs p_huna_palm_nby<=p_rav_field_nby (inherited)",
    "p_meir_conv_abaye vs p_meir_keifel_rbc (cross_reader)",
    "p_meir_conv_nby vs p_meir_keifel_rbc (cross_reader)",
-   "p_meir_conv_nby<=p_reby_terumah_nby vs p_meir_keifel_rbc (inherited)",
    "p_meir_conv_stam vs p_meir_keifel_rbc (same_authority)",
+   "p_rema_artisan vs p_rema_konam (same_authority)",
+   "p_rema_konam vs p_sa_konam (link_structure)",
+   "p_shmuel_fetus vs p_shmuel_surplus (same_authority)"
+  ],
+  "unchecked": [
+   "p_meir_conv_nby<=p_reby_terumah_nby vs p_meir_keifel_rbc (inherited)",
    "p_meir_daikni vs p_meir_keifel_rbc (same_authority)",
    "p_meir_hekdesh_abaye vs p_meir_keifel_rbc (cross_reader)",
    "p_meir_hekdesh_chisda vs p_meir_keifel_rbc (cross_reader)",
    "p_meir_hekdesh_rav vs p_meir_keifel_rbc (cross_reader)",
    "p_meir_keifel_rbc vs p_meir_surplus_stam (same_authority)",
    "p_meir_keifel_rbc vs p_meir_yakir (same_authority)",
-   "p_rema_artisan vs p_rema_konam (same_authority)",
-   "p_rema_konam vs p_sa_konam (link_structure)",
-   "p_shmuel_fetus vs p_shmuel_surplus (same_authority)"
-  ],
-  "unchecked": [
    "p_nachman_fetus vs p_nachman_loan (same_authority)",
    "p_nachman_fetus vs p_nachman_palm (same_authority)",
    "p_rambam_artisan vs p_rambam_daikni (same_authority)",

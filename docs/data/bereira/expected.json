@@ -155,7 +155,6 @@
    "p_rambam_brothers_yovel vs p_rambam_whichever_mm (same_authority)",
    "p_rambam_courtyard vs p_rambam_kalbon (same_authority)",
    "p_rambam_courtyard vs p_rambam_met (same_authority)",
-   "p_rambam_dog_lm vs p_rambam_kutim (same_authority)",
    "p_rambam_dog_lm vs p_rambam_met (same_authority)",
    "p_rambam_kalbon vs p_rambam_pit (same_authority)",
    "p_rambam_kalbon vs p_rambam_whichever_mm (same_authority)",
@@ -177,15 +176,12 @@
    "p_sa_courtyard vs p_sa_whichever (same_authority)",
    "p_sa_door vs p_sa_pit (same_authority)",
    "p_sa_pit vs p_sa_whichever (same_authority)",
-   "p_shmuel_brothers vs p_shmuel_get_tosafot (same_authority)",
-   "p_yehuda_ayo_stam vs p_yehuda_die_mesharshya (same_authority)",
    "p_yehuda_ayo_stam vs p_yehuda_die_rava (same_authority)",
    "p_yehuda_ayo_stam vs p_yehuda_gleanings (same_authority)",
    "p_yehuda_chests vs p_yehuda_die_rava (same_authority)",
    "p_yehuda_gleanings vs p_yehuda_kutim_tosafot (same_authority)",
    "p_yehuda_kutim_stam vs p_yehuda_sage_rav (inference)",
    "p_yochanan_ayo vs p_yochanan_kutim_tosafot (same_authority)",
-   "p_yochanan_barrel vs p_yochanan_kutim_tosafot (same_authority)",
    "p_yochanan_get vs p_yochanan_kutim_tosafot (same_authority)"
   ],
   "unchecked": [
@@ -199,6 +195,7 @@
    "p_rambam_coin vs p_rambam_gentile (same_authority)",
    "p_rambam_courtyard vs p_rambam_gentile (same_authority)",
    "p_rambam_dog_lm vs p_rambam_gentile (same_authority)",
+   "p_rambam_dog_lm vs p_rambam_kutim (same_authority)",
    "p_rambam_five vs p_rambam_gentile (same_authority)",
    "p_rambam_gentile vs p_rambam_kalbon (same_authority)",
    "p_rambam_gentile vs p_rambam_kutim (same_authority)",
@@ -216,7 +213,10 @@
    "p_sa_gentile vs p_sa_pit (same_authority)",
    "p_sa_gentile vs p_sa_sage (same_authority)",
    "p_sa_gentile vs p_sa_shabbatot (same_authority)",
-   "p_sa_gentile vs p_sa_shituf (same_authority)"
+   "p_sa_gentile vs p_sa_shituf (same_authority)",
+   "p_shmuel_brothers vs p_shmuel_get_tosafot (same_authority)",
+   "p_yehuda_ayo_stam vs p_yehuda_die_mesharshya (same_authority)",
+   "p_yochanan_barrel vs p_yochanan_kutim_tosafot (same_authority)"
   ]
  },
  "contradicts": {
@@ -307,7 +307,7 @@
   "l_tos_rav_yehuda_vs_die": {
    "cited": false,
    "found": true,
-   "kind": "unanswered",
+   "kind": "unchecked",
    "raised_by": "tosafot",
    "rule": "cross_reader"
   },
@@ -342,7 +342,7 @@
   "l_tos_yehuda_chests_vs_die": {
    "cited": false,
    "found": true,
-   "kind": "unanswered",
+   "kind": "unchecked",
    "raised_by": "tosafot",
    "rule": "same_authority"
   },

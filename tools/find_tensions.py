@@ -48,7 +48,8 @@ differing plain-text conditions, a structured split variant row, or a code's
 safek in a case where the Talmud itself leaves a teiku safek: a Tanna's, an
 Amora's or the stam's, from a source, not a code's or a commentator's),
 `unchecked` (a split, or a split variant, whose condition is plain text and so
-cannot be placed against the other case), `answered` (one side is
+cannot be placed against the other case; or a structured condition on a feature
+the other row's case leaves blank), `answered` (one side is
 rejected, reversed, hava_amina or deflected, or blocked by a defeats_inference
 from the same reading or a settled one), or `false_positive` (listed in
 KNOWN_FALSE_POSITIVES after a reviewer checked the text).
@@ -460,6 +461,28 @@ def by_variant(ctx, p, q):
     return None
 
 
+def unrecorded(clause, row, features):
+    """The features the clause names that neither row's case nor its own `when` gives; empty if a recorded value
+    already breaks the clause: then the blank decides nothing."""
+    given = features.keys() | clauses(row).get("when", {}).keys()
+    return [] if excluded_by(clause, features) else [k for k in clause if k not in given]
+
+
+def by_blank_feature(ctx, p, q):
+    """A structured limit names a feature that the other row's case leaves blank. Filling it might separate the rows,
+    so the pair is unchecked, never explained. Only the two rows' own conditions are read: a split variant whose
+    sides cannot be placed for a blank leaves the pair unanswered."""
+    for r, other in ((p, q), (q, p)):
+        if other["stance"] == "split":
+            continue
+        clause = clauses(r).get(other["stance"] if r["stance"] == "split" else "when", {})
+        blanks = unrecorded(clause, other, case_features(ctx, other))
+        if blanks:
+            names = " and ".join(f"`{k}`" for k in blanks)
+            return "unchecked", f"`{r['id']}` depends on {names}, which `{other['case']}` does not record", []
+    return None
+
+
 def scope_note(p, q):
     """Which rows carry a condition that did not separate them. A split's own condition is already placed by the
     clash note, so only a non-split row's is named."""
@@ -481,7 +504,7 @@ def explain(ctx, p, q, note=None):
     """(kind, reason, rows cited) for a clashing pair of one authority; the first answer wins. `note` says how the
     stances clash, when it is not plain yesh against ein."""
     for check in (by_shadow, by_status, by_block, by_features, by_conditions, by_variant, by_split_text,
-                  by_sugya_doubt):
+                  by_sugya_doubt, by_blank_feature):
         found = check(ctx, p, q)
         if found:
             return found
@@ -905,8 +928,8 @@ SECTIONS = {
     "false_positive": ("Known false positives", "A reviewer checked these against the text. Each gives the reason, "
                                                 "and the field the map would need for the engine to see it."),
     "explained": ("Explained", "Something in the map appears to separate the two rows."),
-    "unchecked": ("Unchecked", "A split's plain-text condition may separate the two rows, but the engine cannot place "
-                               "the other case on a side of it."),
+    "unchecked": ("Unchecked", "A condition may separate the two rows, but the engine cannot tell: it is a split's "
+                               "plain text, or it depends on a detail that the other row's case does not record."),
     "answered": ("Answered", "One side is dropped in the map, or blocked by a defeats_inference that binds the other side."),
 }
 
@@ -918,7 +941,7 @@ INTRO = """These are machine-generated candidates, not findings. `tools/find_ten
 - **Unanswered**: nothing in the map separates the rows.
 - **Known false positive**: a reviewer checked the candidate against the text and found no contradiction.
 - **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a structured split reading places both cases on their sides, a code rules out of a doubt the Talmud itself leaves open in that case (a Tanna's, an Amora's or the anonymous Gemara's teiku safek, from a source), a row's condition is written against a case feature (such as `law_level` or `hangs_on`) and the other row's case falls outside it, or both rows carry different plain-text conditions (there the engine only sees that the texts differ; it does not check that they exclude each other).
-- **Unchecked**: a split (or split variant) whose condition is plain text may separate them, but the engine cannot place the other case on one of its sides.
+- **Unchecked**: a split (or split variant) whose condition is plain text may separate them, but the engine cannot place the other case on one of its sides; or a row's condition is written against a case feature that the other row's case does not record, because it was not looked up, is disputed or varies within the case (the case's `features_note` may say which), so the engine cannot tell whether it separates them.
 - **Answered**: one side is rejected, reversed, hava_amina or deflected, or is blocked by a defeats_inference from the same reading, the anonymous Gemara, or a settled conclusion.
 - Stances clash when one row is `yesh` and the other `ein`; when one is `safek` (the authority is unsure) and the other definite, unless the text itself leaves the safek open (teiku); or when one is `split` and the other row's case does not fall on the split's side of the same stance.
 - Rules: `same_authority` (one authority, two cases), `cross_reader` (the same, across two Amoraim's readings of him), `same_case` (two of his own rulings in one case whose stances clash and that no link relates), `inherited` (through a follower, or a code that rules like one), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).

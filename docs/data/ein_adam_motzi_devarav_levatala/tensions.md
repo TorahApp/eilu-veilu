@@ -8,7 +8,7 @@ These are machine-generated candidates, not findings. `tools/find_tensions.py` l
 - **Unanswered**: nothing in the map separates the rows.
 - **Known false positive**: a reviewer checked the candidate against the text and found no contradiction.
 - **Explained**: something in the map appears to separate them: the reader has their own row for the other case, a premise is replaced in that reading, a structured split reading places both cases on their sides, a code rules out of a doubt the Talmud itself leaves open in that case (a Tanna's, an Amora's or the anonymous Gemara's teiku safek, from a source), a row's condition is written against a case feature (such as `law_level` or `hangs_on`) and the other row's case falls outside it, or both rows carry different plain-text conditions (there the engine only sees that the texts differ; it does not check that they exclude each other).
-- **Unchecked**: a split (or split variant) whose condition is plain text may separate them, but the engine cannot place the other case on one of its sides.
+- **Unchecked**: a split (or split variant) whose condition is plain text may separate them, but the engine cannot place the other case on one of its sides; or a row's condition is written against a case feature that the other row's case does not record, because it was not looked up, is disputed or varies within the case (the case's `features_note` may say which), so the engine cannot tell whether it separates them.
 - **Answered**: one side is rejected, reversed, hava_amina or deflected, or is blocked by a defeats_inference from the same reading, the anonymous Gemara, or a settled conclusion.
 - Stances clash when one row is `yesh` and the other `ein`; when one is `safek` (the authority is unsure) and the other definite, unless the text itself leaves the safek open (teiku); or when one is `split` and the other row's case does not fall on the split's side of the same stance.
 - Rules: `same_authority` (one authority, two cases), `cross_reader` (the same, across two Amoraim's readings of him), `same_case` (two of his own rulings in one case whose stances clash and that no link relates), `inherited` (through a follower, or a code that rules like one), `inference` (a follows_from or depends_on with a weak premise), `link_structure` (a link whose ends don't fit its type).
@@ -69,7 +69,7 @@ None.
 
 ### Unchecked (0)
 
-A split's plain-text condition may separate the two rows, but the engine cannot place the other case on a side of it.
+A condition may separate the two rows, but the engine cannot tell: it is a split's plain text, or it depends on a detail that the other row's case does not record.
 
 None.
 

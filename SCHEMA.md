@@ -183,12 +183,17 @@ excludes the other row's case, or when the two rows' `when` clauses allow no
 common value of some feature. A split reading answers a tension only if the
 two rows' cases fall on the sides their stances claim. Two structured
 conditions are never compared as text: if their features don't separate the
-rows, the tension stays unanswered.
+rows, the tension stays unanswered. If a condition names a feature that the
+other row's case leaves blank, and that row's own `when` does not name it, the
+pair is `unchecked`: the blank never counts as a separation, and the reason
+names the missing feature. The blank may be deliberate (disputed, or varying
+within the case); the case's `features_note` should say so.
 
 A `split` row clashes with a `yesh` or `ein` row of the same authority in
 another case unless that case falls on the split's side of the same stance. With
-structured sides the finder places the case by its features; a case it cannot
-place stays unanswered. A split whose condition is plain text cannot be placed,
+structured sides the finder places the case by its features; a case whose
+values fit neither side stays unanswered, and one with the needed value blank is
+`unchecked`. A split whose condition is plain text cannot be placed,
 so the finder reports the pair as `unchecked`, apart from what it explains.
 Against a split, a `when` row is compared with the split's opposite side only,
 not with the split's own case.

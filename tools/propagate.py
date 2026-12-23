@@ -39,6 +39,8 @@ Limits:
 - The depends_on links in the maps point at external propositions (claims about
   another principle). The simulation cannot assume or drop those; it lists the
   ones an assumed row commits to (external_premises).
+- Only unanswered tensions are compared. One that the finder leaves unchecked (a
+  plain-text split, or a detail a case does not record) is not reported.
 """
 import argparse
 import json
