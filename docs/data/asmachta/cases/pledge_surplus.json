@@ -1,0 +1,83 @@
+{
+ "case": {
+  "id": "pledge_surplus",
+  "title": "Pledge surplus given \"from now\"",
+  "summary": "One lends on a pledged object, on terms that if it is not redeemed by a set day the lender collects his debt from it and the surplus is a gift to him from now.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 73:17"
+  ],
+  "features": {
+   "question": "transfer",
+   "amount": "beyond",
+   "form": "from_now",
+   "benefit": "received",
+   "holder": "claimant"
+  },
+  "features_note": "Form: 'והמותר יהיה מתנה מעכשיו' (Choshen Mishpat 73:17). Amount: what is asked about is the surplus over the debt. Benefit and holder: 'המלוה את חבירו על המשכון'."
+ },
+ "positions": [
+  {
+   "id": "p_sa_surplus",
+   "authority": "shulchan_arukh",
+   "case": "pledge_surplus",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 73:17"
+   ],
+   "quote_he": "שיגבה כדי חובו מהמשכון והמותר יהיה מתנה מעכשיו הוי אסמכתא",
+   "note": "Of one who gives the whole pledge 'from now' he says next: 'יש מי שאומר דלא הוי אסמכתא'. The pledge is already in the lender's hand, and on the deposit that is his very reason for the opposite ruling, 'שהרי הוא תחת ידו' (207:11). Our remark: what the Maggid Mishneh says for the Rambam on the pledged field, 'שהרי הוא מוחזק כבר מחמת מעותיו שהלוהו' (Sales 11:2:1), would fit here as well; he does not speak of this case."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_surplus_whole",
+   "type": "contradicts",
+   "from": "p_sa_surplus",
+   "to": "p_sa_from_now_field",
+   "raised_by": "sma",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 73:44"
+    ],
+    "quote_he": "כיון דמה שאמר שיגבה מעצמו חובו הוי אסמכתא גם בהמותר ה\"ל אסמכתא",
+    "evidence": "commentator",
+    "according_to": "sma",
+    "note": "Here 'from now' was said only of the surplus. The collection of the debt itself is an asmachta, and so the surplus is one too. The Shach (73:47:1) rejects this; his own answer is on the link to the general rule."
+   },
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 73:44"
+   ],
+   "quote_he": "דשאני הכא דאמר דיהיה קנו לו מעכשיו כל המשכון",
+   "evidence": "commentator",
+   "note": "The Sma sets the two halves of 73:17 against each other, and denies that they are two opinions."
+  },
+  {
+   "id": "l_sa_surplus_general",
+   "type": "contradicts",
+   "from": "p_sa_surplus",
+   "to": "p_sa_from_now",
+   "raised_by": "siftei_kohen",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 73:47:1"
+    ],
+    "quote_he": "דכיון דאמר מעכשיו מיחזי כזביני",
+    "evidence": "commentator",
+    "according_to": "siftei_kohen",
+    "note": "'From now' helps only where the deal looks like a sale. To collect the debt and give the surplus as a gift is a fine, and does not look like a sale at all."
+   },
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 73:47:1",
+    "Shulchan Arukh, Choshen Mishpat 207:14"
+   ],
+   "quote_he": "דכיון דבמעכשיו ליכא אסמכתא מה לי כולו או מקצתו",
+   "evidence": "commentator",
+   "note": "The Shach's argument against the Sma: if 'from now' removes an asmachta, it should not matter whether it is said of all or of part."
+  }
+ ]
+}

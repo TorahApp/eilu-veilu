@@ -1,0 +1,194 @@
+{
+ "case": {
+  "id": "bond_third_party",
+  "title": "Bond with a third party",
+  "summary": "A borrower who has paid part of his debt leaves the bond with a third party and says: if I have not paid you by such a day, give him his bond. The day comes and he has not paid. R. Yose says the third party hands the bond over; R. Yehuda says he does not. The Gemara names the dispute: whether an asmachta acquires.",
+  "refs": [
+   "Bava Batra 168a:13",
+   "Bava Batra 168a:14",
+   "Bava Batra 168a:15",
+   "Bava Batra 168a:16",
+   "Nedarim 27b:5",
+   "Nedarim 27b:6",
+   "Bava Metzia 117b:3",
+   "Bava Metzia 117b:6"
+  ],
+  "features": {
+   "question": "transfer",
+   "control": "own",
+   "amount": "beyond",
+   "form": "bare",
+   "holder": "third"
+  },
+  "features_note": "What is asked is whether the bond is handed over ('יתן', 'לא יתן', Bava Batra 168a:13). Control: he thinks it is in his power to pay, 'דסבור כל זה בידי לעשות' (Rashi on Sanhedrin 24b:19:1, of this case). Amount: Rabbeinu Tam counts this case among those where he exaggerates, 'וההיא דמשליש חשיב אסמכתא כיון דגזים' (Tosafot on Bava Metzia 74a:1:1). Form: he only says it (168a:13). Holder: 'והשליש את שטרו'."
+ },
+ "positions": [
+  {
+   "id": "p_yose_bond",
+   "authority": "r_yose",
+   "case": "bond_third_party",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 168a:13",
+    "Bava Batra 168a:14"
+   ],
+   "quote_he": "רבי יוסי סבר: אסמכתא קניא",
+   "note": "His ruling in the Mishna is 'יתן' (168a:13); the reason is the Gemara's."
+  },
+  {
+   "id": "p_yehuda_bond",
+   "authority": "r_yehuda",
+   "case": "bond_third_party",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 168a:13",
+    "Bava Batra 168a:14",
+    "Bava Metzia 117b:6"
+   ],
+   "quote_he": "ורבי יהודה סבר: אסמכתא לא קניא",
+   "note": "His ruling in the Mishna is 'לא יתן' (168a:13). R. Yochanan gives another reason, in a row of its own; the Gemara answers it with this one (Bava Metzia 117b:6)."
+  },
+  {
+   "id": "p_yehuda_bond_benefit",
+   "authority": "r_yehuda",
+   "case": "bond_third_party",
+   "stance": "not_this_principle",
+   "according_to": "r_yochanan",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 117b:1",
+    "Bava Metzia 117b:3",
+    "Bava Metzia 117b:6"
+   ],
+   "quote_he": "בשלשה מקומות שנה לנו רבי יהודה אסור לאדם שיהנה מממון חבירו",
+   "note": "R. Yochanan counts the bond as the third of the three places. Tosafot (117b:1:1): on this account an asmachta does acquire, but since the gift is not wholehearted the Sages kept the lender from gaining by it. The Gemara answers that the bond is an asmachta, 'ושמעינן ליה לרבי יהודה דאמר לא קני' (117b:6)."
+  },
+  {
+   "id": "p_rav_bond_not",
+   "authority": "rav",
+   "case": "bond_third_party",
+   "stance": "ein",
+   "according_to": "rav_nachman",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Nedarim 27b:6",
+    "Tosafot on Bava Batra 168a:15:1"
+   ],
+   "quote_he": "אין הלכה כרבי יוסי דאמר אסמכתא קניא",
+   "note": "Rav Nachman said this in the name of Rabba bar Avuh, who said it in the name of Rav. Tosafot (Bava Batra 168a:15:1) read the same in Bava Batra too: 'גרסינן אין הלכה ולא גרסינן הלכה'."
+  },
+  {
+   "id": "p_rav_bond_yes",
+   "authority": "rav",
+   "case": "bond_third_party",
+   "stance": "yesh",
+   "according_to": "rav_nachman",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 168a:15"
+   ],
+   "quote_he": "הלכה כרבי יוסי",
+   "note": "The text as printed in Bava Batra. Tosafot there reject it because of Nedarim 27b:6."
+  },
+  {
+   "id": "p_yochanan_bond",
+   "authority": "r_yochanan",
+   "case": "bond_third_party",
+   "stance": "yesh",
+   "according_to": "r_ami",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 168a:15"
+   ],
+   "quote_he": "רבי יוחנן מלמדנו פעם ראשונה ושניה הלכה כרבי יוסי",
+   "note": "R. Ami says it when such a case comes before him. The Gemara closes: 'ואין הלכה כרבי יוסי' (168a:16)."
+  },
+  {
+   "id": "p_rambam_bond",
+   "authority": "rambam",
+   "case": "bond_third_party",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 11:5"
+   ],
+   "quote_he": "לא יתן השליש את השטר שזו אסמכתא היא"
+  },
+  {
+   "id": "p_sa_bond",
+   "authority": "shulchan_arukh",
+   "case": "bond_third_party",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 55:1",
+    "Shulchan Arukh, Choshen Mishpat 207:12"
+   ],
+   "quote_he": "לא יתן השליש את השטר שזו אסמכתא היא",
+   "note": "In both places. 55:1 goes on to the exception of an act of acquisition before an important court."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bond",
+   "type": "opposes",
+   "from": "p_yose_bond",
+   "to": "p_yehuda_bond",
+   "refs": [
+    "Bava Batra 168a:14"
+   ],
+   "quote_he": "במאי קמיפלגי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_yehuda_bond_reasons",
+   "type": "alternative_reading",
+   "from": "p_yehuda_bond",
+   "to": "p_yehuda_bond_benefit",
+   "refs": [
+    "Bava Metzia 117b:6"
+   ],
+   "quote_he": "ומי שפרע מקצת חובו נמי הוי אסמכתא, ושמעינן ליה לרבי יהודה דאמר לא קני",
+   "evidence": "stam_attributes",
+   "note": "Two reasons for one ruling."
+  },
+  {
+   "id": "l_rav_bond_text",
+   "type": "alternative_reading",
+   "from": "p_rav_bond_yes",
+   "to": "p_rav_bond_not",
+   "refs": [
+    "Tosafot on Bava Batra 168a:15:1"
+   ],
+   "quote_he": "גרסינן אין הלכה ולא גרסינן הלכה",
+   "evidence": "commentator",
+   "note": "Two texts of one tradition."
+  },
+  {
+   "id": "l_rambam_bond",
+   "type": "rules_like",
+   "from": "p_rambam_bond",
+   "to": "p_yehuda_bond",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:5:1"
+   ],
+   "quote_he": "וקי״ל כר״י דאמר הכין ודלא כרבי יוסי",
+   "evidence": "commentator"
+  }
+ ]
+}

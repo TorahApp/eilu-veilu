@@ -1,0 +1,59 @@
+{
+ "case": {
+  "id": "fast_vow",
+  "title": "Conditional vow to fast",
+  "summary": "One vows: if I do not go to such a place, I will fast.",
+  "refs": [
+   "Shulchan Arukh, Orach Chayim 562:13"
+  ],
+  "features": {
+   "question": "vow",
+   "control": "own",
+   "form": "bare"
+  },
+  "features_note": "A vow with no recipient. Control: whether he goes is up to him; the gloss in the text explains asmachta as relying on being able to do the thing."
+ },
+ "positions": [
+  {
+   "id": "p_sa_fast",
+   "authority": "shulchan_arukh",
+   "case": "fast_vow",
+   "stance": "ein",
+   "conditions": "where the condition is an optional matter ('דבר הרשות')",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 562:13"
+   ],
+   "quote_he": "מאחר שמה שהתנה הוא דבר הרשות הוי אסמכתא",
+   "note": "Brought as 'יש מי שאומר'. If he said 'if I do not do this mitzvah', or 'if God saves me from trouble', it is not an asmachta. By the Magen Avraham (562:16) he may write it so in order to show that many dispute it, 'ולכן יש להחמיר'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_fast_charity",
+   "type": "contradicts",
+   "from": "p_sa_fast",
+   "to": "p_sa_charity",
+   "raised_by": "magen_avraham",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Magen Avraham 562:16"
+    ],
+    "quote_he": "ואפשר דמ\"ה כת' יש מי שאומר להודיע דרבים חולקים בדבר ולכן יש להחמיר",
+    "evidence": "commentator",
+    "according_to": "magen_avraham",
+    "note": "Offered only as possible ('ואפשר'): he writes 'there is one who says' to show that many dispute it, and so one should be strict and keep the fast."
+   },
+   "refs": [
+    "Magen Avraham 562:16"
+   ],
+   "quote_he": "וצ\"ע גבי צדקה פסק דאפי' לדבר הרשו' לא הוי אסמכתא",
+   "evidence": "commentator",
+   "note": "The Magen Avraham calls it forced to tell the two apart, 'ודוחק לחלק', since the next siman says in the name of the Rosh that a fast is like charity."
+  }
+ ]
+}

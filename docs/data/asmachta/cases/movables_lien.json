@@ -1,0 +1,104 @@
+{
+ "case": {
+  "id": "movables_lien",
+  "title": "Lien on movables",
+  "summary": "A borrower pledges his movables along with his land, so that the lender can collect from them even after they are sold. Rav Chisda: only if he wrote for him 'not like an asmachta and not like a form of documents'.",
+  "refs": [
+   "Bava Batra 44b:4",
+   "Mishneh Torah, Creditor and Debtor 18:2",
+   "Shulchan Arukh, Choshen Mishpat 60:1",
+   "Shulchan Arukh, Choshen Mishpat 113:1"
+  ],
+  "features": {
+   "question": "transfer",
+   "form": "clause"
+  },
+  "features_note": "Form: 'דלא כאסמכתא ודלא כטופסא דשטרי' (Bava Batra 44b:4)."
+ },
+ "positions": [
+  {
+   "id": "p_chisda_lien",
+   "authority": "rav_chisda",
+   "case": "movables_lien",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "clause"
+     ]
+    },
+    "text": "where the deed says 'not like an asmachta'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 44b:4"
+   ],
+   "quote_he": "והוא דכתב ליה: ״דלא כאסמכתא ודלא כטופסא דשטרי״",
+   "note": "He limits Rabba's rule of acquiring movables along with land. Tosafot (44b:4:1) are unsure whether the clause is needed for land alone."
+  },
+  {
+   "id": "p_rambam_lien",
+   "authority": "rambam",
+   "case": "movables_lien",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "clause"
+     ]
+    },
+    "text": "where the deed says 'not like an asmachta'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 18:2"
+   ],
+   "quote_he": "שלא כאסמכתא ושלא כטפסי השטרות הרי זה טורף"
+  },
+  {
+   "id": "p_sa_lien",
+   "authority": "shulchan_arukh",
+   "case": "movables_lien",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "clause",
+      "from_now"
+     ]
+    },
+    "text": "where the deed says 'not like an asmachta', or 'from now'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 113:1",
+    "Shulchan Arukh, Choshen Mishpat 60:1"
+   ],
+   "quote_he": "והוא שכתב לו דלא כאסמכתא ודלא כטופסי דשטרי",
+   "note": "Or that he pledges them 'from now' (113:1). By custom, he writes, sold movables are no longer collected from (60:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_lien",
+   "type": "rules_like",
+   "from": "p_rambam_lien",
+   "to": "p_chisda_lien",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 18:2:2"
+   ],
+   "quote_he": "ואמר רב חסדא והוא דכתיב ליה דלא כאסמכתא",
+   "evidence": "commentator"
+  }
+ ]
+}

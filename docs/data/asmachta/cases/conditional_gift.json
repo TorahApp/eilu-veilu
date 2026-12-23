@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "conditional_gift",
+  "title": "House promised on condition",
+  "summary": "One says: if you go with me to Jerusalem on such a day, I will give you this house, or sell it to you for so much. The other goes. No act of acquisition was made at the time.",
+  "refs": [
+   "Mishneh Torah, Sales 11:2",
+   "Mishneh Torah, Sales 11:3",
+   "Mishneh Torah, Sales 11:6",
+   "Shulchan Arukh, Choshen Mishpat 207:13"
+  ],
+  "features": {
+   "question": "transfer",
+   "control": "recipient",
+   "form": "bare",
+   "holder": "self"
+  },
+  "features_note": "Holder: the giver, since the other takes possession only afterwards ('שהחזיק בבית אחר שקים התנאי', Mishneh Torah, Sales 11:3). Form: 'אם לא קנה עתה' (Mishneh Torah, Sales 11:2). Control: the condition is in the other party's hands, 'שקיום התנאי אינו תלוי ביד המוכר רק ביד הלוקח' (the Rema in Choshen Mishpat 207:13)."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_gift",
+   "authority": "rambam",
+   "case": "conditional_gift",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "form": [
+      "bare",
+      "kinyan"
+     ]
+    },
+    "text": "where it was not acquired from now ('אם לא קנה עתה'), even with an act of acquisition"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 11:2",
+    "Mishneh Torah, Sales 11:3",
+    "Mishneh Torah, Sales 11:6",
+    "Mishneh Torah, Creditor and Debtor 25:8",
+    "Maggid Mishneh on Mishneh Torah, Sales 11:13:1"
+   ],
+   "quote_he": "לא קנה. שזו אסמכתא היא",
+   "note": "Against this he sets a true condition, where the buyer has already acquired and only has to keep the condition (11:1-3). His reason: whoever says 'if' has not made up his mind (11:6). An act of acquisition by itself does not help: he says so of a guarantor, 'אף על פי שקנו מידו' (Creditor and Debtor 25:8), and the Maggid Mishneh finds it in him generally, 'דדין אסמכתא שייך אפילו בקניין' (11:13:1)."
+  },
+  {
+   "id": "p_ramban_gift",
+   "authority": "ramban",
+   "case": "conditional_gift",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "control": [
+      "recipient"
+     ]
+    },
+    "text": "where the condition is in the recipient's hands ('שתלה תנאו בדעת הקונה')"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:3:2"
+   ],
+   "quote_he": "דכיון שתלה תנאו בדעת הקונה ולא ידע אי עביד לה או לא לאו אסמכתא היא דגמר ומקנה"
+  },
+  {
+   "id": "p_sa_gift",
+   "authority": "shulchan_arukh",
+   "case": "conditional_gift",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:13",
+    "Shulchan Arukh, Choshen Mishpat 207:2"
+   ],
+   "quote_he": "שכל האומר אם יהיה אם לא יהיה לא גמר והקנה",
+   "note": "In 207:2 he brings the Rambam's line between a condition on what was acquired and an asmachta as 'יש אומרים'."
+  },
+  {
+   "id": "p_rema_gift",
+   "authority": "rema",
+   "case": "conditional_gift",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "control": [
+      "recipient"
+     ]
+    },
+    "text": "where the condition is in the buyer's hands ('רק ביד הלוקח')"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:13"
+   ],
+   "quote_he": "אם תעשה לי כך תקנה הוי אסמכתא",
+   "note": "In a gloss that begins 'ויש אומרים', from the Tur in the name of the Ri. The outcome is the Shulchan Arukh's; the reason is that the condition is not in the seller's power."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_gift",
+   "type": "opposes",
+   "from": "p_ramban_gift",
+   "to": "p_rambam_gift",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:3:2"
+   ],
+   "quote_he": "בזה חילק הרמב\"ן ז\"ל",
+   "evidence": "commentator"
+  }
+ ]
+}

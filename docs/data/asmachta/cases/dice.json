@@ -1,0 +1,306 @@
+{
+ "case": {
+  "id": "dice",
+  "title": "Dice players",
+  "summary": "The Mishna disqualifies a dice player as a judge and witness. Rami bar Chama: because a stake on a game is an asmachta, which does not acquire, so that the winner holds something like stolen money. Rav Sheshet: such a thing is not an asmachta at all, and he is disqualified because he takes no part in settling the world. What is recorded here is whether the loser's stake binds him, not whether the player is disqualified.",
+  "refs": [
+   "Sanhedrin 24b:15",
+   "Sanhedrin 24b:17",
+   "Sanhedrin 24b:18",
+   "Sanhedrin 24b:19",
+   "Sanhedrin 24b:20",
+   "Sanhedrin 24b:21",
+   "Sanhedrin 25a:4",
+   "Sanhedrin 25a:5"
+  ],
+  "features": {
+   "question": "pay",
+   "control": "chance",
+   "amount": "beyond",
+   "form": "bare"
+  },
+  "features_note": "Control: Tosafot (Sanhedrin 24b:19:1): 'דלאו בידו הוא כלל'; Rashi (24b:19:1): he does not know whether he will win. Amount: Tosafot there: 'ואע\"ג דגזים'. Form: Tosafot there contrast playing where board and place are made over to the winner. Whether the money is laid out is not said in the Gemara, so holder is blank. In explaining why the Mishna lists pigeon racers too, the Gemara has the dice player trust in his own skill, 'קים לי בנפשאי דידענא טפי' (25b:1)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_dice_rami",
+   "authority": "mishna_sanhedrin_24b",
+   "case": "dice",
+   "stance": "ein",
+   "according_to": "rami_bar_chama",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 24b:18"
+   ],
+   "quote_he": "משום דהוה אסמכתא, ואסמכתא לא קניא",
+   "note": "The Gemara objects from R. Yehuda, whose words in the Mishna show that the reason is settling the world (24b:21), and answers that Rami holds that the Rabbis dispute him (24b:22-25a:3)."
+  },
+  {
+   "id": "p_mishna_dice_sheshet",
+   "authority": "mishna_sanhedrin_24b",
+   "case": "dice",
+   "stance": "not_this_principle",
+   "according_to": "rav_sheshet",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 24b:19"
+   ],
+   "quote_he": "אלא לפי שאין עסוקין ביישובו של עולם"
+  },
+  {
+   "id": "p_sheshet_dice",
+   "authority": "rav_sheshet",
+   "case": "dice",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 24b:19"
+   ],
+   "quote_he": "כל כי האי גוונא לאו אסמכתא היא",
+   "note": "Rashi (24b:19:1): since he does not know who will win and still stakes, he makes up his mind to transfer out of the doubt."
+  },
+  {
+   "id": "p_yehuda_dice",
+   "authority": "r_yehuda",
+   "case": "dice",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sanhedrin 24b:17",
+    "Sanhedrin 24b:21"
+   ],
+   "quote_he": "אלמא, טעמא דמתניתין משום יישובו של עולם הוא",
+   "note": "He permits one who has another trade. That would not follow if the winnings were like stolen money; but the Gemara does not say more than that this is the reason."
+  },
+  {
+   "id": "p_yehuda_dice_tosafot",
+   "authority": "r_yehuda",
+   "case": "dice",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "control": [
+      "chance"
+     ]
+    },
+    "text": "where he does not rely on himself, since he does not know whether he will win ('לא סמיך אמידי')"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Eruvin 82a:4:1"
+   ],
+   "quote_he": "אבל לר' יהודה דמכשר היכא דגמיר אומנות אחריתי קסבר דכה\"ג לאו אסמכתא היא",
+   "note": "What follows from his ruling, as Tosafot draw it out: even by Rami bar Chama it is only the Rabbis who hold it an asmachta. So they permit dice, since the ruling is like R. Yehuda. That the money must be laid out on the board is said by the Ri of the ruling (Sanhedrin 24b:19:1), not of R. Yehuda."
+  },
+  {
+   "id": "p_tarfon_dice",
+   "authority": "r_tarfon",
+   "case": "dice",
+   "stance": "ein",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Sanhedrin 25a:5",
+    "Rashi on Sanhedrin 25a:5:2"
+   ],
+   "quote_he": "הויא אסמכתא ולא אמרינן מספיקא גמר ואקני",
+   "note": "The Gemara assigns to R. Yehuda in the name of R. Tarfon the baraita that disqualifies a player even if he has another trade, because R. Tarfon says of two who bet a nazirite vow that neither is a nazirite. The step to asmachta is Rashi's."
+  },
+  {
+   "id": "p_tam_dice",
+   "authority": "rabbeinu_tam",
+   "case": "dice",
+   "stance": "yesh",
+   "conditions": "where each of two stakes against the other, and so wants to acquire in turn",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Sanhedrin 24b:19:1",
+    "Tosafot on Bava Metzia 74a:1:1"
+   ],
+   "quote_he": "מגו דאי מרווח בעי איהו למקני בההיא הנאה גמר ומקני לחבריה",
+   "note": "His first reason, in place of Rashi's. Tosafot object from the deposit, where both sides also stand to gain, and report (Bava Metzia 74a:1:1): 'ור\"ת בעצמו חזר בו', and that in Sefer HaYashar he wrote of two who bet with each other that they had made an act of acquisition. The Rema (Choshen Mishpat 207:13) still brings this reason as 'some say'."
+  },
+  {
+   "id": "p_tam_dice_other",
+   "authority": "rabbeinu_tam",
+   "case": "dice",
+   "stance": "yesh",
+   "conditions": "where the very purpose is that one or the other should win",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 74a:1:1",
+    "Tosafot on Eruvin 82a:4:1"
+   ],
+   "quote_he": "אבל משחק בקוביא אדעתא דהכי קא עבדי שירויחו זה או זה",
+   "note": "The other reason Tosafot bring in his name ('ועוד פר\"ת'), after reporting that he took back the first. An asmachta is a promise like the deposit, the pledged field or the bond, made only so that the other will rely on him; dice are played for one or the other to win."
+  },
+  {
+   "id": "p_tosafot_dice",
+   "authority": "tosafot",
+   "case": "dice",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "holder": [
+      "laid_out"
+     ]
+    },
+    "text": "where the money of both lies on the board"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sanhedrin 24b:19:1"
+   ],
+   "quote_he": "דמשחק בקוביא קני דווקא כשמעות שניהם על פי הדף",
+   "note": "In the course of the Ri's explanation, which supports Rashi's. That dice are no asmachta is not enough by itself: the board and the place are made over to the winner so as to acquire the money on it, and that is the act of acquisition."
+  },
+  {
+   "id": "p_rambam_dice",
+   "authority": "rambam",
+   "case": "dice",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 6:10",
+    "Mishneh Torah, Testimony 10:4"
+   ],
+   "quote_he": "הואיל ולקח ממון חברו בחנם דרך שחוק והתול הרי זה גוזל",
+   "note": "Rabbinic robbery, 'though he took it with the owner's consent'. The reason he gives is not asmachta. He disqualifies only one with no other trade (Testimony 10:4). The Maggid Mishneh (Robbery 6:10:1) finds this puzzling, since the view that it is an asmachta was rejected. The Gra reads him as holding just that view, in a row of its own."
+  },
+  {
+   "id": "p_rambam_dice_gra",
+   "authority": "rambam",
+   "case": "dice",
+   "stance": "ein",
+   "according_to": "gra",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 207:36"
+   ],
+   "quote_he": "דס\"ל כרמי ב\"ח דהוי אסמכתא וכ\"פ הרמב\"ם",
+   "note": "The Gra is explaining those who forbid any play, whom the Rema sets aside: they hold with Rami bar Chama, and so does the Rambam rule."
+  },
+  {
+   "id": "p_sa_dice",
+   "authority": "shulchan_arukh",
+   "case": "dice",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 34:16",
+    "Shulchan Arukh, Choshen Mishpat 370:2",
+    "Shulchan Arukh, Choshen Mishpat 370:3"
+   ],
+   "quote_he": "הואיל ואינו עוסק בישובו של עולם",
+   "note": "The reason for disqualifying him (34:16). In 370:2 he calls the winnings rabbinic robbery, giving no reason; in 370:3 he brings 'יש מי שאומר' that playing with a non-Jew has no robbery in it but is idle pursuit, and that others dispute this and disqualify only one with no other trade."
+  },
+  {
+   "id": "p_rema_dice",
+   "authority": "rema",
+   "case": "dice",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "holder": [
+      "laid_out"
+     ]
+    },
+    "text": "where the money is laid out on the board"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:13",
+    "Shulchan Arukh, Choshen Mishpat 370:3"
+   ],
+   "quote_he": "אבל כשמעות מוכנין על הדף מותר לשחוק ואין בו אסמכתא",
+   "note": "Against 'יש חולקין' who forbid any play; he adds a view that the board must belong to both. The Sma (207:33) explains by the board: it is lent and made over to both, and acquires the money for the winner, so that laying it out is itself the act of acquisition. In 370:3 the Rema writes that the custom is to play dice."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_dice_readings",
+   "type": "alternative_reading",
+   "from": "p_mishna_dice_sheshet",
+   "to": "p_mishna_dice_rami",
+   "refs": [
+    "Sanhedrin 24b:20"
+   ],
+   "quote_he": "מאי בינייהו? איכא בינייהו דגמר אומנותא אחריתי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_tam_dice",
+   "type": "alternative_reading",
+   "from": "p_tam_dice_other",
+   "to": "p_tam_dice",
+   "refs": [
+    "Tosafot on Bava Metzia 74a:1:1"
+   ],
+   "quote_he": "ור\"ת בעצמו חזר בו",
+   "evidence": "commentator",
+   "note": "Two reasons he gave; he took back the first."
+  },
+  {
+   "id": "l_yehuda_dice",
+   "type": "alternative_reading",
+   "from": "p_yehuda_dice_tosafot",
+   "to": "p_yehuda_dice",
+   "refs": [
+    "Tosafot on Eruvin 82a:4:1"
+   ],
+   "quote_he": "קסבר דכה\"ג לאו אסמכתא היא",
+   "evidence": "commentator",
+   "note": "Not rival accounts: the Gemara gives his reason, and Tosafot say what it implies about asmachta."
+  },
+  {
+   "id": "l_rambam_dice_readings",
+   "type": "alternative_reading",
+   "from": "p_rambam_dice_gra",
+   "to": "p_rambam_dice",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 207:36"
+   ],
+   "quote_he": "וכ\"פ הרמב\"ם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_dice",
+   "type": "opposes",
+   "from": "p_sheshet_dice",
+   "to": "p_mishna_dice_rami",
+   "refs": [
+    "Sanhedrin 24b:19"
+   ],
+   "quote_he": "רב ששת אמר",
+   "evidence": "explicit",
+   "note": "Rav Sheshet against the Mishna as Rami bar Chama reads it."
+  }
+ ]
+}

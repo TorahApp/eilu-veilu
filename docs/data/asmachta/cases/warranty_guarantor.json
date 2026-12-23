@@ -1,0 +1,92 @@
+{
+ "case": {
+  "id": "warranty_guarantor",
+  "title": "Guaranteeing a sold field",
+  "summary": "Reuven sells Shimon a field, and Levi takes the warranty on himself: if a creditor seizes the field, Levi will pay. He made no act of acquisition.",
+  "refs": [
+   "Mishneh Torah, Creditor and Debtor 25:7",
+   "Shulchan Arukh, Choshen Mishpat 131:9"
+  ],
+  "features": {
+   "question": "pay",
+   "form": "bare",
+   "holder": "self"
+  },
+  "features_note": "Form: against this is set 'ואם קנו מידו' (Mishneh Torah, Creditor and Debtor 25:7). Benefit is left blank: whether the buyer trusted him, as a lender does, is what the Maggid Mishneh (25:7:1) denies."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_warranty",
+   "authority": "rambam",
+   "case": "warranty_guarantor",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 25:7"
+   ],
+   "quote_he": "וקבל אחריות עליו לא נשתעבד לוי שזו אסמכתא היא",
+   "note": "If they took an act of acquisition from him that he is guarantor for the price whenever the buyer claims it, he is bound. The Maggid Mishneh (25:7:1) knows no source for this in the Gemara; he explains that a lender parts with his money on the guarantor's word, while a buyer pays for land that he holds."
+  },
+  {
+   "id": "p_raavad_warranty",
+   "authority": "raavad",
+   "case": "warranty_guarantor",
+   "stance": "yesh",
+   "conditions": "where he said it when the money was given",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 25:7:1"
+   ],
+   "quote_he": "שאם אמר בשעת מתן מעות משתעבד ואין בערבות משום אסמכתא",
+   "note": "His gloss, as the Maggid Mishneh quotes it."
+  },
+  {
+   "id": "p_sa_warranty",
+   "authority": "shulchan_arukh",
+   "case": "warranty_guarantor",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 131:9"
+   ],
+   "quote_he": "וקבל אחריות עליו לא נשתעבד לוי",
+   "note": "Brought as 'יש שכתבו', without the word asmachta; the wording is otherwise the Rambam's."
+  },
+  {
+   "id": "p_rema_warranty",
+   "authority": "rema",
+   "case": "warranty_guarantor",
+   "stance": "yesh",
+   "conditions": "where he said it when the money was given",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 131:9"
+   ],
+   "quote_he": "וי\"א דאין ערב באחריות בשעת מתן מעות משום אסמכתא ומשתעבד",
+   "note": "Reported as 'some say', from the Tur in the name of the Raavad."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_warranty",
+   "type": "opposes",
+   "from": "p_raavad_warranty",
+   "to": "p_rambam_warranty",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 25:7:1"
+   ],
+   "quote_he": "ובהשגות א\"א שבוש הוא זה",
+   "evidence": "commentator"
+  }
+ ]
+}

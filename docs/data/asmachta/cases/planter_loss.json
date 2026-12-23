@@ -1,0 +1,168 @@
+{
+ "case": {
+  "id": "planter_loss",
+  "title": "Planter who spoils the trees",
+  "summary": "A planter, who works for a share of the improvement, said: if I cause a loss I will leave. He caused a loss. Does he leave without his share?",
+  "refs": [
+   "Bava Metzia 109a:15",
+   "Bava Metzia 109a:16"
+  ],
+  "features": {
+   "question": "forfeit",
+   "amount": "beyond",
+   "form": "bare"
+  },
+  "features_note": "He gives up his share of the improvement ('בלא שבחא', Bava Metzia 109a:15). Amount: more than the loss, for the loss itself is deducted and the rest is given to him ('מאי דאפסיד – מנכינן ליה ואידך יהבינן ליה', 109a:16)."
+ },
+ "positions": [
+  {
+   "id": "p_ryehuda_planter",
+   "authority": "rav_yehuda",
+   "case": "planter_loss",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 109a:15"
+   ],
+   "quote_he": "מסתלק בלא שבחא",
+   "note": "Rashi (109a:15:1): his 'I will leave' means without the improvement. He does not say whether an asmachta acquires or this is not one; the Gemara brings Rava's answer that it is one."
+  },
+  {
+   "id": "p_kahana_planter",
+   "authority": "rav_kahana",
+   "case": "planter_loss",
+   "stance": "yesh",
+   "conditions": "where he said 'without the improvement'",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 109a:15"
+   ],
+   "quote_he": "ומודה רב כהנא דאי אמר אי [מ]פסידנא מסתלקנא בלא שבחא, מסתלק בלא שבחא",
+   "note": "Where he said only 'I will leave', Rav Kahana gives him the improvement, since that is all he meant (Rashi 109a:15:2). The dispute with Rav Yehuda is about what the words mean, not about asmachta, and it is not said in which sense the promise binds."
+  },
+  {
+   "id": "p_rava_planter",
+   "authority": "rava",
+   "case": "planter_loss",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "amount": [
+      "beyond"
+     ]
+    },
+    "text": "beyond the loss itself ('ואידך יהבינן ליה')"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 109a:15",
+    "Rashi on Bava Metzia 109a:15:3"
+   ],
+   "quote_he": "אסמכתא היא, ואסמכתא לא קניא",
+   "note": "Rashi (109a:15:3): even if he said it outright."
+  },
+  {
+   "id": "p_rambam_planter",
+   "authority": "rambam",
+   "case": "planter_loss",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 10:6"
+   ],
+   "quote_he": "הרי זה אסמכתא ואין מנכין לו אלא מה שהפסיד"
+  },
+  {
+   "id": "p_sa_planter",
+   "authority": "shulchan_arukh",
+   "case": "planter_loss",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 330:2"
+   ],
+   "quote_he": "הרי זה אסמכתא ואין מנכין לו אלא מה שהפסיד"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_planter",
+   "type": "opposes",
+   "from": "p_rava_planter",
+   "to": "p_ryehuda_planter",
+   "refs": [
+    "Bava Metzia 109a:15"
+   ],
+   "quote_he": "רבא אמר: אסמכתא היא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_planter_kahana",
+   "type": "opposes",
+   "from": "p_rava_planter",
+   "to": "p_kahana_planter",
+   "refs": [
+    "Rashi on Bava Metzia 109a:15:3"
+   ],
+   "quote_he": "ואפילו אמרת הכי לא מסלקינן ליה בלא שבחא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rava_planter_best",
+   "type": "contradicts",
+   "from": "p_rava_planter",
+   "to": "p_rava_best",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Metzia 109a:16"
+    ],
+    "quote_he": "התם מאי דאפסיד – משלם, הכא מאי דאפסיד – מנכינן ליה ואידך יהבינן ליה",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "There he pays only what was lost; here too the loss is deducted, and only the rest is an asmachta."
+   },
+   "refs": [
+    "Bava Metzia 109a:16"
+   ],
+   "quote_he": "ולרבא מאי שנא מהא דתנן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_planter",
+   "type": "rules_like",
+   "from": "p_rambam_planter",
+   "to": "p_rava_planter",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Hiring 10:6:1"
+   ],
+   "quote_he": "ופסק כרבא דהוא בתרא ועיקר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_planter",
+   "type": "rules_like",
+   "from": "p_sa_planter",
+   "to": "p_rava_planter",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 330:2:1"
+   ],
+   "quote_he": "ופסקו הפוסקים כרבא דבתרא הוא",
+   "evidence": "commentator"
+  }
+ ]
+}

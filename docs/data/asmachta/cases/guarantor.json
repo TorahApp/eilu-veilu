@@ -1,0 +1,210 @@
+{
+ "case": {
+  "id": "guarantor",
+  "title": "The guarantor",
+  "summary": "One who says 'lend him, and I am the guarantor' promises to pay if the borrower does not. Amemar makes it depend on the dispute about asmachta. Rav Ashi: every day an asmachta does not acquire and a guarantor is bound; so he binds himself in return for the pleasure of being trusted.",
+  "refs": [
+   "Bava Batra 173b:9",
+   "Bava Batra 173b:13",
+   "Bava Batra 173b:14",
+   "Bava Batra 173b:15",
+   "Mishneh Torah, Creditor and Debtor 25:2",
+   "Shulchan Arukh, Choshen Mishpat 129:2"
+  ],
+  "features": {
+   "question": "pay",
+   "form": "bare",
+   "benefit": "trusted",
+   "holder": "self"
+  },
+  "features_note": "Benefit: 'בההוא הנאה דקא מהימן ליה' (Bava Batra 173b:15). Form: 'ואינו צריך קנין' when the money is given (Mishneh Torah, Creditor and Debtor 25:2)."
+ },
+ "positions": [
+  {
+   "id": "p_yose_guarantor",
+   "authority": "r_yose",
+   "case": "guarantor",
+   "stance": "yesh",
+   "according_to": "amemar",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 173b:13"
+   ],
+   "quote_he": "לרבי יוסי דאמר: אסמכתא קניא – ערב משתעבד",
+   "note": "What Rav Ashi rejects is that a guarantor is bound only on R. Yose's view (173b:14), not that R. Yose binds him."
+  },
+  {
+   "id": "p_yehuda_guarantor",
+   "authority": "r_yehuda",
+   "case": "guarantor",
+   "stance": "ein",
+   "according_to": "amemar",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 173b:13"
+   ],
+   "quote_he": "לרבי יהודה דאמר: אסמכתא לא קניא – ערב לא משתעבד",
+   "note": "Rav Ashi answers from daily practice (173b:14)."
+  },
+  {
+   "id": "p_yehuda_guarantor_ashi",
+   "authority": "r_yehuda",
+   "case": "guarantor",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "trusted"
+     ]
+    },
+    "text": "because he gains the pleasure of being trusted"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_ashi",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Batra 173b:14",
+    "Bava Batra 173b:15"
+   ],
+   "quote_he": "דאסמכתא לא קניא וערב משתעבד",
+   "note": "Rav Ashi does not name R. Yehuda. That he too binds a guarantor is our inference: the answer is to Amemar's words on R. Yehuda, and it separates a guarantor from asmachta for one who holds that an asmachta does not acquire."
+  },
+  {
+   "id": "p_ashi_guarantor",
+   "authority": "rav_ashi",
+   "case": "guarantor",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "trusted"
+     ]
+    },
+    "text": "because he gains the pleasure of being trusted"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 173b:14",
+    "Bava Batra 173b:15"
+   ],
+   "quote_he": "בההוא הנאה דקא מהימן ליה – גמר ומשתעבד נפשיה"
+  },
+  {
+   "id": "p_rambam_guarantor",
+   "authority": "rambam",
+   "case": "guarantor",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "trusted"
+     ]
+    },
+    "text": "because he gains by being trusted"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 25:2"
+   ],
+   "quote_he": "הואיל ויש לו הנאה שהאמינוהו בית דין באותה הניה שעבד עצמו",
+   "note": "The reason is written of one whom a court accepts as guarantor; one who says it when the money is given is bound with no act of acquisition."
+  },
+  {
+   "id": "p_sa_guarantor",
+   "authority": "shulchan_arukh",
+   "case": "guarantor",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "trusted"
+     ]
+    },
+    "text": "because he gains by being trusted"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 129:2"
+   ],
+   "quote_he": "הואיל ויש לו הנאה שהאמינוהו ב\"ד באותה הנאה שעבד עצמו",
+   "note": "As in the Rambam, the reason is written of the court's guarantor."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_guarantor",
+   "type": "opposes",
+   "from": "p_yose_guarantor",
+   "to": "p_yehuda_guarantor",
+   "status": "rejected",
+   "refs": [
+    "Bava Batra 173b:13"
+   ],
+   "quote_he": "ערב דמשתעבד, מחלוקת רבי יהודה ורבי יוסי",
+   "evidence": "amora_attributes",
+   "note": "By Amemar's account, which Rav Ashi rejects."
+  },
+  {
+   "id": "l_guarantor_yehuda",
+   "type": "alternative_reading",
+   "from": "p_yehuda_guarantor_ashi",
+   "to": "p_yehuda_guarantor",
+   "refs": [
+    "Bava Batra 173b:14"
+   ],
+   "quote_he": "דאסמכתא לא קניא וערב משתעבד",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_guarantor_dispute",
+   "type": "same_dispute_as",
+   "from": "guarantor",
+   "to": "bond_third_party",
+   "status": "rejected",
+   "refs": [
+    "Bava Batra 173b:13"
+   ],
+   "quote_he": "ערב דמשתעבד, מחלוקת רבי יהודה ורבי יוסי",
+   "evidence": "explicit",
+   "note": "Amemar's equation, which Rav Ashi rejects (173b:14)."
+  },
+  {
+   "id": "l_rambam_guarantor",
+   "type": "rules_like",
+   "from": "p_rambam_guarantor",
+   "to": "p_ashi_guarantor",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 25:2"
+   ],
+   "quote_he": "הואיל ויש לו הנאה",
+   "evidence": "explicit",
+   "note": "He gives Rav Ashi's reason."
+  },
+  {
+   "id": "l_sa_guarantor",
+   "type": "rules_like",
+   "from": "p_sa_guarantor",
+   "to": "p_ashi_guarantor",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 129:2"
+   ],
+   "quote_he": "הואיל ויש לו הנאה",
+   "evidence": "explicit",
+   "note": "He gives Rav Ashi's reason."
+  }
+ ]
+}

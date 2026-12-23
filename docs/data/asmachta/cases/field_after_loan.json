@@ -1,0 +1,87 @@
+{
+ "case": {
+  "id": "field_after_loan",
+  "title": "Same promise after the loan",
+  "summary": "The borrower makes the same promise about the field, but only after the money was lent.",
+  "refs": [
+   "Bava Metzia 66a:7",
+   "Bava Metzia 66a:10"
+  ],
+  "features": {
+   "question": "transfer",
+   "amount": "beyond",
+   "form": "bare",
+   "benefit": "already"
+  },
+  "features_note": "As in the case before, but 'לאחר מתן מעות' (Bava Metzia 66a:7). Benefit: the loan had already been given, in the same words."
+ },
+ "positions": [
+  {
+   "id": "p_huna_after",
+   "authority": "rav_huna",
+   "case": "field_after_loan",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66a:7"
+   ],
+   "quote_he": "לאחר מתן מעות – לא קנה אלא כנגד מעותיו",
+   "note": "He does acquire up to the value of his money. Tosafot (66a:7:1) say this is where he told him to acquire it for collection."
+  },
+  {
+   "id": "p_nachman_after_first",
+   "authority": "rav_nachman",
+   "case": "field_after_loan",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66a:7"
+   ],
+   "quote_he": "אפילו לאחר מתן מעות – קנה הכל",
+   "note": "His first view, given up (66a:10). He ruled so in a case of the Exilarch, and Rav Yehuda tore up the document (66a:8)."
+  },
+  {
+   "id": "p_nachman_after",
+   "authority": "rav_nachman",
+   "case": "field_after_loan",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66a:10"
+   ],
+   "quote_he": "אפילו בשעת מתן מעות – לא קנה ולא כלום",
+   "note": "'Even' at the time of the loan, so all the more after it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_after_huna_nachman",
+   "type": "opposes",
+   "from": "p_huna_after",
+   "to": "p_nachman_after_first",
+   "refs": [
+    "Bava Metzia 66a:7"
+   ],
+   "quote_he": "ורב נחמן אמר: אפילו לאחר מתן מעות – קנה הכל",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_after_nachman",
+   "type": "alternative_reading",
+   "from": "p_nachman_after",
+   "to": "p_nachman_after_first",
+   "refs": [
+    "Bava Metzia 66a:10"
+   ],
+   "quote_he": "הדר אמר רב נחמן",
+   "evidence": "stam_attributes",
+   "note": "He changed his mind; not two reports of one view."
+  }
+ ]
+}

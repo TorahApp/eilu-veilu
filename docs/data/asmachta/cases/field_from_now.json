@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "field_from_now",
+  "title": "Field pledged \"from now\"",
+  "summary": "The same loan on a field, where the borrower says: if I do not repay you within three years, acquire it from now.",
+  "refs": [
+   "Bava Metzia 66b:1",
+   "Mishneh Torah, Creditor and Debtor 6:4",
+   "Shulchan Arukh, Choshen Mishpat 207:9"
+  ],
+  "features": {
+   "question": "transfer",
+   "amount": "beyond",
+   "form": "from_now",
+   "benefit": "received"
+  },
+  "features_note": "Form: 'קני מעכשיו' (Bava Metzia 66b:1). The rest as in the plain pledge of a field."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_from_now",
+   "authority": "mishna_bm_65b",
+   "case": "field_from_now",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "from_now"
+     ]
+    },
+    "text": "said 'from now'"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 65b:2",
+    "Bava Metzia 66b:1",
+    "Rashi on Bava Metzia 66b:1:1"
+   ],
+   "quote_he": "דאמר ליה קני מעכשיו",
+   "note": "Rashi (66b:1:1): 'דלאו אסמכתא היא אלא קנין גמור היא'."
+  },
+  {
+   "id": "p_tosafot_from_now_field",
+   "authority": "tosafot",
+   "case": "field_from_now",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "from_now"
+     ],
+     "benefit": [
+      "received"
+     ]
+    },
+    "text": "said 'from now', in return for a loan"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Metzia 66a:11:1"
+   ],
+   "quote_he": "דמהני הכא מעכשיו בלא ב\"ד חשוב",
+   "note": "Because this asmachta is better than others: it is somewhat like a sale, and he did him a favour with the loan."
+  },
+  {
+   "id": "p_rambam_from_now_field",
+   "authority": "rambam",
+   "case": "field_from_now",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "from_now"
+     ]
+    },
+    "text": "said 'from now'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 6:4"
+   ],
+   "quote_he": "אם לא אחזיר לך עד שלש שנים קנה אותה מעכשו",
+   "note": "If he pays after three years, 'הרי כל הפרות ללוקח'."
+  },
+  {
+   "id": "p_sa_from_now_field",
+   "authority": "shulchan_arukh",
+   "case": "field_from_now",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "from_now"
+     ]
+    },
+    "text": "said 'from now'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:9",
+    "Shulchan Arukh, Choshen Mishpat 73:17"
+   ],
+   "quote_he": "תהא שלי מעכשיו קנה",
+   "note": "Of a pledged object, 'acquire it from now' for the whole of it, he brings the same as 'יש מי שאומר דלא הוי אסמכתא' (73:17)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_from_now_field",
+   "type": "rules_like",
+   "from": "p_rambam_from_now_field",
+   "to": "p_mishna_from_now",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 6:4:1"
+   ],
+   "quote_he": "דין האסמכתא שהיא בלא מעכשיו בדוקא מפורש שם",
+   "evidence": "commentator"
+  }
+ ]
+}

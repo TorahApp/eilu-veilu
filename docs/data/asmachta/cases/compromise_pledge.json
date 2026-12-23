@@ -1,0 +1,67 @@
+{
+ "case": {
+  "id": "compromise_pledge",
+  "title": "Pledges for a compromise",
+  "summary": "Two sides submit to a compromise without an act of acquisition, and leave pledges with the mediators to make it hold. They said 'not like an asmachta', or 'from now'.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 12:19"
+  ],
+  "features": {
+   "question": "forfeit",
+   "form": "clause",
+   "holder": "third"
+  },
+  "features_note": "Form: 'אא\"כ אמרו דלא כאסמכתא או מעכשיו' (Choshen Mishpat 12:19). Holder: 'ביד הפשרנים'. The features do not record 'from now' here, since either is enough."
+ },
+ "positions": [
+  {
+   "id": "p_sa_compromise",
+   "authority": "shulchan_arukh",
+   "case": "compromise_pledge",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "clause",
+      "from_now"
+     ]
+    },
+    "text": "where they said 'not like an asmachta' or 'from now'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 12:19"
+   ],
+   "quote_he": "אינו כלום אא\"כ אמרו דלא כאסמכתא או מעכשיו",
+   "note": "Without either, 'אינו כלום'. A bond left as the pledge is of no use in any case."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_clause_compromise",
+   "type": "contradicts",
+   "from": "p_sa_compromise",
+   "to": "p_sa_clause",
+   "raised_by": "siftei_kohen",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 12:26:1"
+    ],
+    "quote_he": "ר\"ז סי\"ח וצ\"ע",
+    "evidence": "commentator",
+    "according_to": "siftei_kohen",
+    "note": "He leaves it needing further study."
+   },
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 12:26:1"
+   ],
+   "quote_he": "אא\"כ אמרו דלא כאסמכתא ע\"ל סי' ס\"א ס\"ה בהגה וסי' ר\"ז סי\"ח וצ\"ע",
+   "evidence": "commentator",
+   "note": "The Shach refers to 61:5 and 207:18, where the clause does not save a penalty."
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "case": {
+  "id": "deposit_forfeit",
+  "title": "Buyer forfeits the deposit",
+  "summary": "The buyer's half of the same bargain: if I back out, my deposit, which you already hold, is forgiven to you. Commentators divide over whether R. Yehuda disputes this half too.",
+  "refs": [
+   "Bava Metzia 48b:7",
+   "Bava Metzia 48b:8",
+   "Mishneh Torah, Sales 11:4",
+   "Shulchan Arukh, Choshen Mishpat 207:11"
+  ],
+  "features": {
+   "question": "forfeit",
+   "control": "own",
+   "amount": "beyond",
+   "form": "bare",
+   "holder": "claimant"
+  },
+  "features_note": "He gives up money he has already handed over, 'ערבוני מחול לך' (Bava Metzia 48b:7). Control and amount as in the seller's half (the Rema in Choshen Mishpat 207:13; Tosafot on Bava Metzia 74a:1:1, who name this very clause). Holder: 'שהרי הוא תחת ידו' (Mishneh Torah, Sales 11:4)."
+ },
+ "positions": [
+  {
+   "id": "p_yose_forfeit",
+   "authority": "r_yose",
+   "case": "deposit_forfeit",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 48b:7",
+    "Bava Metzia 77b:13",
+    "Bava Metzia 77b:14"
+   ],
+   "quote_he": "רבי יוסי לטעמיה, דאמר: אסמכתא קניא",
+   "note": "'נתקיימו התנאים' covers both halves."
+  },
+  {
+   "id": "p_yehuda_forfeit_rashi",
+   "authority": "r_yehuda",
+   "case": "deposit_forfeit",
+   "stance": "ein",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Metzia 48b:8",
+    "Rashi on Bava Metzia 48b:8:1"
+   ],
+   "quote_he": "לא זה ימחול ולא זה יכפול"
+  },
+  {
+   "id": "p_yehuda_forfeit_maggid",
+   "authority": "r_yehuda",
+   "case": "deposit_forfeit",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "holder": [
+      "claimant"
+     ]
+    },
+    "text": "where the other party already holds it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:4:1",
+    "Maggid Mishneh on Mishneh Torah, Sales 11:5:1",
+    "Maggid Mishneh on Mishneh Torah, Sales 11:2:1"
+   ],
+   "quote_he": "אבל במחול לך ד״ה קנה",
+   "note": "The Maggid Mishneh explains the Rambam: R. Yehuda disputes only the seller's promise to double. The Kesef Mishneh (11:4:2) says the same and notes that it is not Rashi's reading. The limit to what the other party holds is not in his words here: it comes from the bond, which differs because a third party holds it and not the lender (11:5:1), and from his general statement that there is no asmachta in what the other already holds (11:2:1)."
+  },
+  {
+   "id": "p_rambam_forfeit",
+   "authority": "rambam",
+   "case": "deposit_forfeit",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "holder": [
+      "claimant"
+     ]
+    },
+    "text": "where the other party already holds it ('שהרי הוא תחת ידו')"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 11:4"
+   ],
+   "quote_he": "אם חזר בו הלוקח קנה זה הערבון שהרי הוא תחת ידו"
+  },
+  {
+   "id": "p_raavad_forfeit",
+   "authority": "raavad",
+   "case": "deposit_forfeit",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:4:1",
+    "Shulchan Arukh, Choshen Mishpat 207:11"
+   ],
+   "quote_he": "והר״א ז״ל מפרשה כדברי יתר המפרשים דאפילו במחול לך פליגי",
+   "note": "The Maggid Mishneh had the Raavad's gloss before him: 'אין הכל מודים בזה'. The gloss goes on to a seller who says something of his own, which the Maggid Mishneh explains as said when the deposit was given. The Rema (Choshen Mishpat 207:11) also reports this view, from the Tur, in the name of Rashi and the Raavad."
+  },
+  {
+   "id": "p_sa_forfeit",
+   "authority": "shulchan_arukh",
+   "case": "deposit_forfeit",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "holder": [
+      "claimant"
+     ]
+    },
+    "text": "where the other party already holds it ('שהרי הוא תחת ידו')"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:11"
+   ],
+   "quote_he": "אם חזר בו הלוקח קנה זה הערבון שהרי הוא תחת ידו",
+   "note": "The Rema adds that some dispute this, and all the more so where a third party holds it."
+  },
+  {
+   "id": "p_rema_forfeit",
+   "authority": "rema",
+   "case": "deposit_forfeit",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:11"
+   ],
+   "quote_he": "ויש חולקין וס\"ל דאפי' אם חזר בו הלוקח לא קנה המוכר",
+   "note": "His report of others, from the Tur in the name of Rashi and the Raavad, and the Beit Yosef in the name of the Rosh. He does not say that he rules so."
+  },
+  {
+   "id": "p_ran_forfeit",
+   "authority": "ran",
+   "case": "deposit_forfeit",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Nedarim 27b:7:1"
+   ],
+   "quote_he": "אלמא אסמכתא אפילו גבי מתנה ומחילה לא קניא",
+   "note": "He first explains Nedarim by the rule that what the other already holds is no asmachta, cites the Rambam for it, and turns away from it. He argues partly from Rashi on the deposit, and partly from the bond with a third party, which he takes as giving up what was paid."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_forfeit",
+   "type": "opposes",
+   "from": "p_yose_forfeit",
+   "to": "p_yehuda_forfeit_rashi",
+   "refs": [
+    "Bava Metzia 48b:8",
+    "Rashi on Bava Metzia 48b:8:1"
+   ],
+   "quote_he": "לא זה ימחול ולא זה יכפול",
+   "evidence": "commentator",
+   "note": "On Rashi's reading; on the Maggid Mishneh's they agree here."
+  },
+  {
+   "id": "l_forfeit_readings",
+   "type": "alternative_reading",
+   "from": "p_yehuda_forfeit_maggid",
+   "to": "p_yehuda_forfeit_rashi",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sales 11:4:2"
+   ],
+   "quote_he": "ודלא כרש\"י שפירש דיו שיקנה כנגד ערבונו לא זה יכפול ולא זה ימחול",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_forfeit_raavad",
+   "type": "opposes",
+   "from": "p_raavad_forfeit",
+   "to": "p_rambam_forfeit",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:4:1"
+   ],
+   "quote_he": "דאפילו במחול לך פליגי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_forfeit_ran",
+   "type": "opposes",
+   "from": "p_ran_forfeit",
+   "to": "p_rambam_forfeit",
+   "refs": [
+    "Ran on Nedarim 27b:7:1"
+   ],
+   "quote_he": "וכן דעת הרמב\"ם ז\"ל ואין כן דעת רש\"י ז\"ל",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_forfeit_rema",
+   "type": "opposes",
+   "from": "p_rema_forfeit",
+   "to": "p_sa_forfeit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:11"
+   ],
+   "quote_he": "ויש חולקין וס\"ל דאפי' אם חזר בו הלוקח לא קנה המוכר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_forfeit",
+   "type": "rules_like",
+   "from": "p_rambam_forfeit",
+   "to": "p_yehuda_forfeit_maggid",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:4:1"
+   ],
+   "quote_he": "אבל במחול לך ד״ה קנה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_forfeit_mortgage",
+   "type": "contradicts",
+   "from": "p_rambam_forfeit",
+   "to": "p_rambam_mortgage",
+   "raised_by": "maggid_mishneh",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Maggid Mishneh on Mishneh Torah, Sales 11:2:1"
+    ],
+    "quote_he": "בעל השדה לא החזיקו בדבר אם לא יתקיים מה שאמר",
+    "evidence": "commentator",
+    "according_to": "maggid_mishneh",
+    "note": "The rule needs the owner to have handed it over for the purpose of acquiring if the condition is met; the lender held the field already because of his loan. He also says that the Gemara may speak of a field the lender does not hold."
+   },
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:2:1"
+   ],
+   "quote_he": "והרבה חולקים בזה ועיקר ראייתם מאותה דאיזהו נשך",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh reports the proof brought against the Rambam's rule that there is no asmachta in what the other already holds: the lender holds the field, and still acquires only with 'from now'."
+  },
+  {
+   "id": "l_rambam_forfeit_bond",
+   "type": "contradicts",
+   "from": "p_rambam_forfeit",
+   "to": "p_rambam_bond",
+   "raised_by": "ran",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Maggid Mishneh on Mishneh Torah, Sales 11:5:1",
+     "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 207:16:1"
+    ],
+    "quote_he": "ואינה ביד המלוה אלא ביד השליש",
+    "evidence": "commentator",
+    "according_to": "maggid_mishneh",
+    "note": "The bond is with a third party and not with the lender. Had the lender held both bond and money, the Maggid Mishneh says, he might well collect it all by the Rambam. The Shach takes this as the main answer; the Kesef Mishneh has one of his own, that the borrower means to bind himself anew for the whole sum."
+   },
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sales 11:4:2",
+    "Ran on Nedarim 27b:7:1"
+   ],
+   "quote_he": "אלא אי קשיא הא קשיא דתנן בפ' גט פשוט",
+   "evidence": "commentator",
+   "note": "The Ran, as the Kesef Mishneh quotes him, finds this stronger than the question from the pledged field: he who leaves the bond with a third party in effect gives up what he has paid, and yet R. Yehuda says that it is not handed over, so there is asmachta in giving up a claim too."
+  }
+ ]
+}

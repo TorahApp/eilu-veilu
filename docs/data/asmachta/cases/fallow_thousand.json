@@ -1,0 +1,158 @@
+{
+ "case": {
+  "id": "fallow_thousand",
+  "title": "Fallow field, a thousand zuz",
+  "summary": "A man took a field to work and said: if I leave it fallow I will give you a thousand zuz. He left a third of it fallow. Nehardea says he must give a third of the thousand; Rava says it is an asmachta.",
+  "refs": [
+   "Bava Metzia 104b:9",
+   "Bava Metzia 104b:10",
+   "Shulchan Arukh, Choshen Mishpat 328:2"
+  ],
+  "features": {
+   "question": "pay",
+   "control": "own",
+   "amount": "beyond",
+   "form": "bare",
+   "holder": "self"
+  },
+  "features_note": "Amount: 'גוזמא בעלמא הוא דקגזים' (Bava Metzia 104b:10). Control: Tosafot (Sanhedrin 24b:19:1) of this case: 'אע\"ג דהוי בידו ממש לגמרי'."
+ },
+ "positions": [
+  {
+   "id": "p_nehardai_thousand",
+   "authority": "nehardai",
+   "case": "fallow_thousand",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 104b:9"
+   ],
+   "quote_he": "דינא הוא דיהיב ליה תלת מאה ותלתין ותלתא ותילתא",
+   "note": "In proportion to the third left fallow. Nehardea do not say whether they hold that an asmachta acquires or that this is not one; Rava answers that it is one."
+  },
+  {
+   "id": "p_rava_thousand",
+   "authority": "rava",
+   "case": "fallow_thousand",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "amount": [
+      "beyond"
+     ]
+    },
+    "text": "where he exaggerates ('גוזמא בעלמא')"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 104b:9",
+    "Bava Metzia 104b:10"
+   ],
+   "quote_he": "אסמכתא היא, ואסמכתא לא קניא"
+  },
+  {
+   "id": "p_rambam_thousand",
+   "authority": "rambam",
+   "case": "fallow_thousand",
+   "stance": "ein",
+   "conditions": "where he set a fixed sum ('דבר קצוב')",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 8:13"
+   ],
+   "quote_he": "הרי זו אסמכתא ואינו חיב לשלם",
+   "note": "His example is a hundred dinars. He still pays what the field could have yielded."
+  },
+  {
+   "id": "p_sa_thousand",
+   "authority": "shulchan_arukh",
+   "case": "fallow_thousand",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 328:2"
+   ],
+   "quote_he": "אם אוביר ולא אעביד אשלם אלף זוז הרי זו אסמכתא",
+   "note": "He still pays what the field could have yielded."
+  },
+  {
+   "id": "p_rema_thousand",
+   "authority": "rema",
+   "case": "fallow_thousand",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "amount": [
+      "beyond"
+     ]
+    },
+    "text": "exaggerated"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:13"
+   ],
+   "quote_he": "אבל אי גזים ואמר אם לא אעבוד אשלם אלפא זוזי הוי אסמכתא ולא קניא",
+   "note": "In a gloss that begins 'ויש אומרים', from the Tur in the name of the Ri."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_thousand",
+   "type": "opposes",
+   "from": "p_rava_thousand",
+   "to": "p_nehardai_thousand",
+   "refs": [
+    "Bava Metzia 104b:9"
+   ],
+   "quote_he": "רבא אמר: אסמכתא היא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rava_thousand_best",
+   "type": "contradicts",
+   "from": "p_rava_thousand",
+   "to": "p_rava_best",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Metzia 104b:10"
+    ],
+    "quote_he": "התם לא קא גזים, הכא כיון דקאמר מילתא יתירתא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "To pay for what was lost is no exaggeration; a thousand zuz is."
+   },
+   "refs": [
+    "Bava Metzia 104b:10"
+   ],
+   "quote_he": "ולרבא, מאי שנא מהא דתנן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_thousand",
+   "type": "rules_like",
+   "from": "p_rambam_thousand",
+   "to": "p_rava_thousand",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 328:3:1"
+   ],
+   "quote_he": "וכן פסק הרמב\"ם",
+   "evidence": "commentator"
+  }
+ ]
+}

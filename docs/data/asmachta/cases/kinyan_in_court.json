@@ -1,0 +1,114 @@
+{
+ "case": {
+  "id": "kinyan_in_court",
+  "title": "Acquisition before an important court",
+  "summary": "The Gemara's closing rule: an asmachta does acquire, provided that he was not prevented by duress and that they took an act of acquisition from him before an important court.",
+  "refs": [
+   "Nedarim 27b:8",
+   "Mishneh Torah, Sales 11:13",
+   "Mishneh Torah, Sales 11:14",
+   "Shulchan Arukh, Choshen Mishpat 55:1",
+   "Shulchan Arukh, Choshen Mishpat 207:15"
+  ],
+  "features": {
+   "question": "forfeit",
+   "control": "own",
+   "form": "bet_din",
+   "holder": "court"
+  },
+  "features_note": "Form: 'דקנו מיניה בבית דין חשוב' (Nedarim 27b:8). The rule is given after the case of documents left with the court, whose other features it keeps; Rashi (27b:8:1) applies it also where nothing was handed over."
+ },
+ "positions": [
+  {
+   "id": "p_gemara_court",
+   "authority": "gemara_nedarim_27b",
+   "case": "kinyan_in_court",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "bet_din"
+     ]
+    },
+    "text": "by an act of acquisition before an important court, and without duress"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 27b:8"
+   ],
+   "quote_he": "והלכתא: אסמכתא קניא",
+   "note": "The anonymous ruling. Rashi (27b:8:4): all three are needed, no duress, an act of acquisition and an important court."
+  },
+  {
+   "id": "p_rambam_court",
+   "authority": "rambam",
+   "case": "kinyan_in_court",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "bet_din"
+     ],
+     "holder": [
+      "court"
+     ]
+    },
+    "text": "before an important court, with his documents left there, and without duress"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 11:13",
+    "Mishneh Torah, Sales 11:14"
+   ],
+   "quote_he": "אסמכתא שקנו מידו עליה בבית דין חשוב הרי זה קנה",
+   "note": "He also requires that his documents be left with the court."
+  },
+  {
+   "id": "p_sa_court",
+   "authority": "shulchan_arukh",
+   "case": "kinyan_in_court",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "bet_din"
+     ],
+     "holder": [
+      "court"
+     ]
+    },
+    "text": "before an important court, with his documents left there, and without duress"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:15",
+    "Shulchan Arukh, Choshen Mishpat 55:1"
+   ],
+   "quote_he": "אסמכתא שקנו עליה בבית דין חשוב הרי זה קנה",
+   "note": "He too requires that the documents be left with the court."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_court",
+   "type": "rules_like",
+   "from": "p_rambam_court",
+   "to": "p_gemara_court",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:13:1"
+   ],
+   "quote_he": "דין זה פשוט הוא ומבואר בגמרא",
+   "evidence": "commentator"
+  }
+ ]
+}

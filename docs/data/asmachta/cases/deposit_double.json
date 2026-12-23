@@ -1,0 +1,131 @@
+{
+ "case": {
+  "id": "deposit_double",
+  "title": "Seller will double the deposit",
+  "summary": "A buyer gives a deposit and says: if I back out, my deposit is forgiven to you; the seller answers: if I back out, I will double your deposit. This case is the seller's half. R. Yose says the conditions stand. R. Yehuda says it is enough that the deposit buys in proportion to itself.",
+  "refs": [
+   "Bava Metzia 48b:7",
+   "Bava Metzia 48b:8",
+   "Bava Metzia 77b:13",
+   "Bava Metzia 77b:14",
+   "Bava Metzia 77b:15"
+  ],
+  "features": {
+   "question": "pay",
+   "control": "own",
+   "amount": "beyond",
+   "form": "bare",
+   "holder": "self"
+  },
+  "features_note": "The seller promises to give more, 'אכפול לך ערבונך' (Bava Metzia 48b:7). Tosafot (48b:7:1) take it as double in goods, not in money. Control: the Rema counts the deposit among things in one's own power ('אבל מה שבידן לא כמו שנתבאר גבי ערבון', Choshen Mishpat 207:13). Amount: Rabbeinu Tam says it is an asmachta because he exaggerates (Tosafot on Bava Metzia 74a:1:1). Holder: what he promises to add is still his."
+ },
+ "positions": [
+  {
+   "id": "p_yose_double",
+   "authority": "r_yose",
+   "case": "deposit_double",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 48b:7",
+    "Bava Metzia 77b:13",
+    "Bava Metzia 77b:14"
+   ],
+   "quote_he": "רבי יוסי לטעמיה, דאמר: אסמכתא קניא",
+   "note": "His own words are 'נתקיימו התנאים'."
+  },
+  {
+   "id": "p_yehuda_double",
+   "authority": "r_yehuda",
+   "case": "deposit_double",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Metzia 48b:8",
+    "Tosafot on Sanhedrin 24b:19:1"
+   ],
+   "quote_he": "אליבא דר' יהודה דהויא אסמכתא ולא קניא",
+   "note": "His own words are 'דיו שיקנה כנגד ערבונו' (48b:8). The Gemara gives the reason only for R. Yose; Tosafot state it for R. Yehuda."
+  },
+  {
+   "id": "p_rambam_double",
+   "authority": "rambam",
+   "case": "deposit_double",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 11:4"
+   ],
+   "quote_he": "אין מחיבין אותו לכפל הערבון שזו אסמכתא היא"
+  },
+  {
+   "id": "p_sa_double",
+   "authority": "shulchan_arukh",
+   "case": "deposit_double",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:11"
+   ],
+   "quote_he": "אין מחייבין אותו לכפול הערבון שזו אסמכתא היא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_double",
+   "type": "opposes",
+   "from": "p_yose_double",
+   "to": "p_yehuda_double",
+   "refs": [
+    "Bava Metzia 48b:7",
+    "Bava Metzia 48b:8"
+   ],
+   "quote_he": "רבי יהודה אומר: דיו שיקנה כנגד ערבונו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_double_leshitato",
+   "type": "follows_from",
+   "from": "p_yose_double",
+   "to": "p_yose_bond",
+   "basis": "agreement",
+   "refs": [
+    "Bava Metzia 48b:7"
+   ],
+   "quote_he": "רבי יוסי לטעמיה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_double",
+   "type": "rules_like",
+   "from": "p_rambam_double",
+   "to": "p_yehuda_double",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:4:1"
+   ],
+   "quote_he": "לא נחלק ר' יהודה אלא באומר אכפול לך ערבונך",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_double",
+   "type": "rules_like",
+   "from": "p_sa_double",
+   "to": "p_yehuda_double",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 207:19"
+   ],
+   "quote_he": "לא פליג רבי יהודה אלא באומר אכפול לך ערבונך",
+   "evidence": "commentator"
+  }
+ ]
+}

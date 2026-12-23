@@ -1,0 +1,135 @@
+{
+ "case": {
+  "id": "wine_agent",
+  "title": "Agent bought no wine",
+  "summary": "One gave another money to buy him wine, and he neglected it and did not buy. Must he make good what the other would have gained at the market price of Zolshefat?",
+  "refs": [
+   "Bava Metzia 73b:9",
+   "Bava Metzia 73b:10",
+   "Bava Metzia 73b:11",
+   "Bava Metzia 73b:12",
+   "Bava Metzia 74a:1"
+  ],
+  "features": {
+   "question": "pay",
+   "control": "others",
+   "amount": "loss",
+   "form": "bare",
+   "holder": "self"
+  },
+  "features_note": "Control: 'הכא לאו בידו' (Bava Metzia 74a:1); Rashi (74a:1:1): perhaps they will not sell to him. Amount: Tosafot call it a case 'דלא גזים' (66b:10:1). Form: 'הואיל ולא קנו מידו' (Rashi on Bava Metzia 73b:11:1)."
+ },
+ "positions": [
+  {
+   "id": "p_chama_wine",
+   "authority": "rav_chama",
+   "case": "wine_agent",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Metzia 73b:9"
+   ],
+   "quote_he": "משלם ליה כדקא אזיל אפרוותא דזולשפט",
+   "note": "He does not say why. That his ruling treats the commitment as binding is our inference from Rav Ashi's answer; Rashi (73b:11:1) says 'even if he promised', which may mean that Rav Chama obliges him without a promise."
+  },
+  {
+   "id": "p_zevid_wine",
+   "authority": "rav_zevid_nehardea",
+   "case": "wine_agent",
+   "stance": "yesh",
+   "conditions": "for wine in general, not for a particular wine",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "amemar",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Bava Metzia 73b:10"
+   ],
+   "quote_he": "הני מילי ב״יין״ סתם, אבל ב״יין זה״ – לא",
+   "note": "Said in explanation of Rav Chama. For a particular wine: 'מי יימר דמזבני ליה ניהליה'. As with Rav Chama, that this treats the commitment as binding is our inference from Rav Ashi's answer."
+  },
+  {
+   "id": "p_ashi_wine",
+   "authority": "rav_ashi",
+   "case": "wine_agent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "control": [
+      "others"
+     ]
+    },
+    "text": "where it is not in his power ('הכא לאו בידו')"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 73b:11",
+    "Bava Metzia 74a:1"
+   ],
+   "quote_he": "אפילו ״יין״ סתם נמי לא, מאי טעמא – אסמכתא היא"
+  },
+  {
+   "id": "p_rema_wine",
+   "authority": "rema",
+   "case": "wine_agent",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "control": [
+      "others"
+     ]
+    },
+    "text": "what depends on others"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:13"
+   ],
+   "quote_he": "דדילמא לא ירצו למכור לו הוי אסמכתא בכל ענין ולא קנה",
+   "note": "In a gloss that begins 'ויש אומרים', from the Tur in the name of the Ri: what depends on others is always an asmachta."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wine_agent",
+   "type": "opposes",
+   "from": "p_ashi_wine",
+   "to": "p_chama_wine",
+   "refs": [
+    "Bava Metzia 73b:11"
+   ],
+   "quote_he": "רב אשי אמר: אפילו ״יין״ סתם נמי לא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_ashi_wine_best",
+   "type": "contradicts",
+   "from": "p_ashi_wine",
+   "to": "p_ashi_best",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Metzia 73b:12",
+     "Bava Metzia 74a:1"
+    ],
+    "quote_he": "הכא לאו בידו",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "There it is in his power to work the field; here others may not sell to him."
+   },
+   "refs": [
+    "Bava Metzia 73b:12"
+   ],
+   "quote_he": "ולרב אשי מאי שנא מהא דתנן",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

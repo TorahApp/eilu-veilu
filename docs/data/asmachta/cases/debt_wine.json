@@ -1,0 +1,60 @@
+{
+ "case": {
+  "id": "debt_wine",
+  "title": "Collect from this wine",
+  "summary": "Rav bar Shabba owed Rav Kahana money and said: if I do not pay you by such a day, collect from this wine. Is wine, which is there to be sold, like land?",
+  "refs": [
+   "Bava Metzia 66b:15",
+   "Bava Metzia 66b:16"
+  ],
+  "features": {
+   "question": "transfer",
+   "amount": "beyond",
+   "form": "bare"
+  },
+  "features_note": "Whether the wine passes to the creditor ('גבי מהאי חמרא', Bava Metzia 66b:15). Amount: Tosafot (66b:10:1) say it too is like an exaggeration, since it was not yet the season to sell and he gives it cheaply; Rashi (66b:15:1) says a price was set and it then rose."
+ },
+ "positions": [
+  {
+   "id": "p_papa_wine",
+   "authority": "rav_papa",
+   "case": "debt_wine",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66b:15"
+   ],
+   "quote_he": "אבל חמרא כיון דלזבוני קאי – כזוזי דמי",
+   "note": "What Rav Papa thought to say ('סבר רב פפא למימר'), before he was answered."
+  },
+  {
+   "id": "p_rabba_wine",
+   "authority": "rabba",
+   "case": "debt_wine",
+   "stance": "ein",
+   "according_to": "rav_huna_b_r_yehoshua",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 66b:16"
+   ],
+   "quote_he": "כל דאי – לא קני",
+   "note": "Rav Huna son of Rav Yehoshua: 'הכי אמרינן משמיה דרבה'. The Maggid Mishneh (Sales 11:6:1) quotes it in the name of Rava, as the source of the Rambam's general rule."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_debt_wine",
+   "type": "opposes",
+   "from": "p_rabba_wine",
+   "to": "p_papa_wine",
+   "refs": [
+    "Bava Metzia 66b:16"
+   ],
+   "quote_he": "אמר ליה רב הונא בריה דרב יהושע לרב פפא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

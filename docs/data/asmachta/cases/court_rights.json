@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "court_rights",
+  "title": "Documents left with the court",
+  "summary": "A man left his documents with the court and said: if I do not come within thirty days, let these rights of mine be void. He was prevented and did not come. Rav Huna says his rights are void; Rava says he was under duress. The Gemara then asks: but it is an asmachta.",
+  "refs": [
+   "Nedarim 27a:6",
+   "Nedarim 27a:7",
+   "Nedarim 27b:4",
+   "Nedarim 27b:5",
+   "Nedarim 27b:6",
+   "Nedarim 27b:7"
+  ],
+  "features": {
+   "question": "forfeit",
+   "control": "own",
+   "form": "bare",
+   "holder": "court"
+  },
+  "features_note": "He voids his own rights ('ליבטלון הני זכוותאי', Nedarim 27a:6). Control: he thinks he can come in time (Rashi on Nedarim 27b:4:1). Holder: 'דאתפיס זכוותא בבי דינא'."
+ },
+ "positions": [
+  {
+   "id": "p_huna_court",
+   "authority": "rav_huna",
+   "case": "court_rights",
+   "stance": "yesh",
+   "conditions": "where he said that his rights are void ('דאמר לבטלן זכותיה')",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 27a:6",
+    "Nedarim 27b:4",
+    "Nedarim 27b:7"
+   ],
+   "quote_he": "בטיל זכוותיה",
+   "note": "The Gemara first says that it is because the documents were handed over (27b:4), objects from the bond left with a third party (27b:5-6), and answers that here he said 'let my rights be void' (27b:7). Tosafot (27b:7:1): that is an admission."
+  },
+  {
+   "id": "p_huna_court_assumed",
+   "authority": "rav_huna",
+   "case": "court_rights",
+   "stance": "ein",
+   "conditions": "as long as this is taken for an ordinary asmachta",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 27b:4"
+   ],
+   "quote_he": "ולרב הונא, מכדי אסמכתא היא. ואסמכתא לא קניא",
+   "note": "What the Gemara takes for granted in asking on him: that for Rav Huna too an asmachta does not acquire. That stands; what is answered is that here he voided his rights. Tosafot (27b:4:1): it could have said that he holds that an asmachta acquires, but preferred to square him with the ruling."
+  },
+  {
+   "id": "p_rava_court",
+   "authority": "rava",
+   "case": "court_rights",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 27a:7"
+   ],
+   "quote_he": "אנוס הוא, ואנוס רחמנא פטריה",
+   "note": "His ground is duress, not asmachta."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_huna_court_after",
+   "type": "contradicts",
+   "from": "p_huna_court",
+   "to": "p_huna_after",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Bava Metzia 66a:11:1"
+    ],
+    "quote_he": "דהוי במקרקעי לא חשיב כאתפיס דהתם דהוי במטלטלי",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "Holding land is not like holding movables."
+   },
+   "refs": [
+    "Tosafot on Bava Metzia 66a:11:1"
+   ],
+   "quote_he": "ה\"ל למיפרך דרב הונא אדרב הונא",
+   "evidence": "commentator",
+   "note": "Tosafot ask why the Gemara did not set Rav Huna's two rulings against each other, since the lender too holds the field."
+  },
+  {
+   "id": "l_huna_court_mortgage",
+   "type": "contradicts",
+   "from": "p_huna_court_assumed",
+   "to": "p_huna_mortgage",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Bava Metzia 66a:11:1",
+     "Ran on Nedarim 27b:4:1"
+    ],
+    "quote_he": "דבשעת מתן מעות לא חשיב לה אסמכתא",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "The pledged field is no ordinary asmachta: the money was lent on just these terms. The Ran (27b:4:1) answers otherwise, that the Gemara knew that Rav Huna had gone back on that ruling, 'דהדר ביה רב הונא'. Rabbeinu Tam, in the same Tosafot: there the lender himself holds the field."
+   },
+   "refs": [
+    "Tosafot on Bava Metzia 66a:11:1",
+    "Ran on Nedarim 27b:4:1"
+   ],
+   "quote_he": "והא רב הונא פליג עליה הכא ואמר בשעת מתן מעות קונה הכל",
+   "evidence": "commentator",
+   "note": "In Nedarim the Gemara assumes that for Rav Huna an asmachta does not acquire; on the pledged field he says that the lender acquires it all."
+  },
+  {
+   "id": "l_huna_court_readings",
+   "type": "alternative_reading",
+   "from": "p_huna_court",
+   "to": "p_huna_court_assumed",
+   "refs": [
+    "Nedarim 27b:7"
+   ],
+   "quote_he": "שאני הכא דאמר לבטלן זכותיה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

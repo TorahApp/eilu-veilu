@@ -1,0 +1,4546 @@
+{
+ "principle": "asmachta",
+ "schema": {
+  "question": [
+   "transfer",
+   "pay",
+   "forfeit",
+   "vow"
+  ],
+  "control": [
+   "own",
+   "recipient",
+   "others",
+   "chance"
+  ],
+  "amount": [
+   "loss",
+   "beyond"
+  ],
+  "form": [
+   "bare",
+   "kinyan",
+   "from_now",
+   "bet_din",
+   "clause"
+  ],
+  "benefit": [
+   "received",
+   "trusted",
+   "already"
+  ],
+  "holder": [
+   "self",
+   "claimant",
+   "third",
+   "court",
+   "laid_out"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the commitment is",
+   "values": {
+    "transfer": "a thing passes to the other, or is pledged to him (קני)",
+    "pay": "he will pay a sum (אשלם)",
+    "forfeit": "he loses money or a right of his own (מחול לך)",
+    "vow": "a vow (נדר)"
+   }
+  },
+  "control": {
+   "label": "whether the condition is in his power",
+   "values": {
+    "own": "in his own power, or so he thinks (בידו)",
+    "recipient": "in the hands of the one who would gain (בדעת הקונה)",
+    "others": "it depends on third parties (לאו בידו)",
+    "chance": "in no one's power, as a throw of dice (לאו בידו כלל)"
+   }
+  },
+  "amount": {
+   "label": "how much he promised",
+   "values": {
+    "loss": "no more than what the other lost or is owed (לא גזים)",
+    "beyond": "more than that, an exaggeration (גוזמא)"
+   }
+  },
+  "form": {
+   "label": "how it was done",
+   "values": {
+    "bare": "words or a deed only",
+    "kinyan": "an act of acquisition (קנו מידו)",
+    "from_now": "he said 'from now' (מעכשיו)",
+    "bet_din": "an act of acquisition before an important court (בית דין חשוב)",
+    "clause": "the deed says 'not like an asmachta' (דלא כאסמכתא)"
+   }
+  },
+  "benefit": {
+   "label": "what he got for the promise",
+   "values": {
+    "received": "a loan or favour given him at that time (בשעת מתן מעות)",
+    "trusted": "another parted with money on his word at that time (בההוא הנאה דקא מהימן ליה)",
+    "already": "the loan had already been given (לאחר מתן מעות)"
+   }
+  },
+  "holder": {
+   "label": "who holds what was promised",
+   "values": {
+    "self": "he himself",
+    "claimant": "the other party already (תחת ידו)",
+    "third": "a third party (שליש)",
+    "court": "the court",
+    "laid_out": "laid out between them (על הדף)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/Asmachta.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [],
+ "frames": {
+  "gemara_bm_66b/plain": {
+   "authority": "gemara_bm_66b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gemara_in_time"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gemara_nedarim_27b/plain": {
+   "authority": "gemara_nedarim_27b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "form"
+   ],
+   "rows": [
+    "p_gemara_court"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mar_zutra_b_rav_mari/plain": {
+   "authority": "mar_zutra_b_rav_mari",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_zutra_collect"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "minyumi/rav_nachman": {
+   "authority": "minyumi",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_minyumi_mortgage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bm_104a/plain": {
+   "authority": "mishna_bm_104a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_best"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bm_65b/plain #p_mishna_mortgage_now": {
+   "authority": "mishna_bm_65b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_mishna_mortgage_now"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "form"
+   ],
+   "rows": [
+    "p_mishna_from_now"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bm_65b/plain #p_mishna_mortgage_yose": {
+   "authority": "mishna_bm_65b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_mishna_mortgage_yose"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "form"
+   ],
+   "rows": [
+    "p_mishna_from_now",
+    "p_mishna_mortgage_yose"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_sanhedrin_24b/plain": {
+   "authority": "mishna_sanhedrin_24b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_pigeon_race"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_sanhedrin_24b/rami_bar_chama": {
+   "authority": "mishna_sanhedrin_24b",
+   "reader": "rami_bar_chama",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_dice_rami",
+    "p_mishna_pigeon_race"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_sanhedrin_24b/rav_sheshet": {
+   "authority": "mishna_sanhedrin_24b",
+   "reader": "rav_sheshet",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_pigeon_race"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "nehardai/plain": {
+   "authority": "nehardai",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nehardai_thousand"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/plain": {
+   "authority": "r_meir",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_best"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_tarfon/rashi": {
+   "authority": "r_tarfon",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tarfon_dice"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/plain": {
+   "authority": "r_yehuda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_bond"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/maggid_mishneh": {
+   "authority": "r_yehuda",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "holder"
+   ],
+   "rows": [
+    "p_yehuda_bond",
+    "p_yehuda_forfeit_maggid"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_forfeit_maggid",
+     "p_yehuda_bond"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "holder"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "received",
+      "deposit_forfeit.benefit": "already"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rashi": {
+   "authority": "r_yehuda",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_bond",
+    "p_yehuda_forfeit_rashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/rav_ashi": {
+   "authority": "r_yehuda",
+   "reader": "rav_ashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "benefit"
+   ],
+   "rows": [
+    "p_yehuda_bond",
+    "p_yehuda_guarantor_ashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_guarantor_ashi",
+     "p_yehuda_bond"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "already"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "holder"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control"
+     ],
+     "fill": {
+      "guarantor.control": "chance"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "amount"
+     ],
+     "fill": {
+      "guarantor.amount": "loss"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehuda/tosafot": {
+   "authority": "r_yehuda",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "control"
+   ],
+   "rows": [
+    "p_yehuda_bond",
+    "p_yehuda_dice_tosafot",
+    "p_yehuda_double"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehuda_double",
+     "p_yehuda_dice_tosafot"
+    ],
+    [
+     "p_yehuda_dice_tosafot",
+     "p_yehuda_bond"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "control"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "holder"
+     ],
+     "fill": {
+      "dice.holder": "claimant"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "already",
+      "deposit_double.benefit": "already",
+      "dice.benefit": "received"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_ami": {
+   "authority": "r_yochanan",
+   "reader": "r_ami",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_bond"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/plain": {
+   "authority": "r_yose",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yose_bond",
+    "p_yose_double",
+    "p_yose_forfeit"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/amemar": {
+   "authority": "r_yose",
+   "reader": "amemar",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yose_bond",
+    "p_yose_double",
+    "p_yose_forfeit",
+    "p_yose_guarantor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raavad/maggid_mishneh": {
+   "authority": "raavad",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_raavad_forfeit",
+    "p_raavad_warranty"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_raavad_forfeit",
+     "p_raavad_warranty"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "holder"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control"
+     ],
+     "fill": {
+      "warranty_guarantor.control": "chance"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "amount"
+     ],
+     "fill": {
+      "warranty_guarantor.amount": "loss"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "deposit_forfeit.benefit": "already",
+      "warranty_guarantor.benefit": "received"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/rav_huna_b_r_yehoshua": {
+   "authority": "rabba",
+   "reader": "rav_huna_b_r_yehoshua",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rabba_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbeinu_tam/tosafot": {
+   "authority": "rabbeinu_tam",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_tam_dice_other",
+    "p_tam_match"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tam_dice_other",
+     "p_tam_match"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "control"
+     ],
+     "fill": {
+      "match_fine.control": "others"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "amount"
+     ],
+     "fill": {
+      "match_fine.amount": "loss"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "form"
+     ],
+     "fill": {
+      "match_fine.form": "bet_din"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "holder"
+     ],
+     "fill": {
+      "dice.holder": "claimant"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "dice.benefit": "already",
+      "match_fine.benefit": "received"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "rows": [
+    "p_rambam_best",
+    "p_rambam_bond",
+    "p_rambam_court",
+    "p_rambam_court_any",
+    "p_rambam_double",
+    "p_rambam_forfeit",
+    "p_rambam_from_now",
+    "p_rambam_from_now_field",
+    "p_rambam_gift",
+    "p_rambam_guarantor",
+    "p_rambam_guarantor_cond",
+    "p_rambam_lien",
+    "p_rambam_match",
+    "p_rambam_mortgage",
+    "p_rambam_planter",
+    "p_rambam_thousand",
+    "p_rambam_warranty"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_bond",
+     "p_rambam_forfeit"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_from_now_field"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_best"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_forfeit"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_from_now_field"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_best"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_thousand"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_planter"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_guarantor_cond"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_warranty"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_from_now_field"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_best"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_thousand"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_planter"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_guarantor_cond"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_warranty"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_thousand"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_planter"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_guarantor_cond"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_warranty"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_thousand",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_thousand",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_thousand",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_thousand",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_planter",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_planter",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_planter",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_planter",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_guarantor_cond"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_warranty"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_guarantor_cond",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_guarantor_cond",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_guarantor_cond",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_warranty",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_warranty",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_warranty",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_court_any",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_court_any",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_gift",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_gift",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_from_now",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_lien",
+     "p_rambam_match"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "form",
+      "benefit"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "already",
+      "conditional_gift.benefit": "already",
+      "court_nothing_left.benefit": "received",
+      "deposit_double.benefit": "already",
+      "deposit_forfeit.benefit": "trusted",
+      "fallow_best.benefit": "trusted",
+      "fallow_thousand.benefit": "already",
+      "kinyan_in_court.benefit": "already",
+      "match_fine.form": "kinyan",
+      "planter_loss.benefit": "already",
+      "warranty_guarantor.benefit": "already"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "benefit",
+      "holder"
+     ],
+     "fill": {
+      "conditional_gift.benefit": "already",
+      "court_nothing_left.benefit": "already",
+      "deposit_double.benefit": "already",
+      "fallow_best.benefit": "received",
+      "fallow_thousand.benefit": "already",
+      "field_from_now.holder": "claimant",
+      "field_mortgage.holder": "laid_out",
+      "from_now_general.holder": "claimant",
+      "guarantor_condition.benefit": "already",
+      "match_fine.benefit": "already",
+      "movables_lien.holder": "claimant",
+      "planter_loss.holder": "laid_out",
+      "warranty_guarantor.benefit": "already"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "control",
+      "amount"
+     ],
+     "fill": {
+      "court_nothing_left.question": "vow",
+      "field_from_now.control": "chance",
+      "field_mortgage.control": "others",
+      "from_now_general.amount": "loss",
+      "guarantor.control": "chance",
+      "guarantor_condition.control": "others",
+      "match_fine.control": "others",
+      "movables_lien.control": "chance",
+      "planter_loss.control": "chance",
+      "warranty_guarantor.control": "others"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "amount",
+      "holder"
+     ],
+     "fill": {
+      "conditional_gift.amount": "beyond",
+      "court_nothing_left.amount": "beyond",
+      "field_from_now.holder": "claimant",
+      "field_mortgage.holder": "laid_out",
+      "from_now_general.amount": "loss",
+      "guarantor.amount": "loss",
+      "guarantor_condition.amount": "beyond",
+      "match_fine.amount": "beyond",
+      "movables_lien.amount": "loss",
+      "planter_loss.holder": "laid_out",
+      "warranty_guarantor.amount": "beyond"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control",
+      "benefit"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "already",
+      "court_nothing_left.control": "others",
+      "deposit_double.benefit": "already",
+      "deposit_forfeit.benefit": "received",
+      "fallow_best.benefit": "received",
+      "fallow_thousand.benefit": "already",
+      "field_from_now.control": "chance",
+      "field_mortgage.control": "others",
+      "from_now_general.benefit": "received",
+      "guarantor.control": "chance",
+      "guarantor_condition.control": "others",
+      "kinyan_in_court.benefit": "received",
+      "match_fine.control": "others",
+      "movables_lien.control": "chance",
+      "planter_loss.control": "others",
+      "warranty_guarantor.control": "others"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/gra": {
+   "authority": "rambam",
+   "reader": "gra",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "rows": [
+    "p_rambam_best",
+    "p_rambam_bond",
+    "p_rambam_court",
+    "p_rambam_court_any",
+    "p_rambam_dice_gra",
+    "p_rambam_double",
+    "p_rambam_forfeit",
+    "p_rambam_from_now",
+    "p_rambam_from_now_field",
+    "p_rambam_gift",
+    "p_rambam_guarantor",
+    "p_rambam_guarantor_cond",
+    "p_rambam_lien",
+    "p_rambam_match",
+    "p_rambam_mortgage",
+    "p_rambam_planter",
+    "p_rambam_thousand",
+    "p_rambam_warranty"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_dice_gra",
+     "p_rambam_forfeit"
+    ],
+    [
+     "p_rambam_dice_gra",
+     "p_rambam_from_now_field"
+    ],
+    [
+     "p_rambam_dice_gra",
+     "p_rambam_best"
+    ],
+    [
+     "p_rambam_dice_gra",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_dice_gra",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_dice_gra",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_dice_gra",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_forfeit"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_from_now_field"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_best"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_forfeit"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_from_now_field"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_best"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_double",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_thousand"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_planter"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_guarantor_cond"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_warranty"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_forfeit",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_from_now_field"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_best"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_thousand"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_planter"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_guarantor_cond"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_warranty"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_from_now_field",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_thousand"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_planter"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_guarantor_cond"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_warranty"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_best",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_thousand",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_thousand",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_thousand",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_thousand",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_planter",
+     "p_rambam_guarantor"
+    ],
+    [
+     "p_rambam_planter",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_planter",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_planter",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_guarantor_cond"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_warranty"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_guarantor",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_guarantor_cond",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_guarantor_cond",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_guarantor_cond",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_warranty",
+     "p_rambam_court"
+    ],
+    [
+     "p_rambam_warranty",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_warranty",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_court_any"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_gift"
+    ],
+    [
+     "p_rambam_court",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_court_any",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_court_any",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_gift",
+     "p_rambam_from_now"
+    ],
+    [
+     "p_rambam_gift",
+     "p_rambam_lien"
+    ],
+    [
+     "p_rambam_from_now",
+     "p_rambam_match"
+    ],
+    [
+     "p_rambam_lien",
+     "p_rambam_match"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "form",
+      "benefit"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "already",
+      "conditional_gift.benefit": "already",
+      "court_nothing_left.benefit": "received",
+      "deposit_double.benefit": "already",
+      "deposit_forfeit.benefit": "trusted",
+      "dice.benefit": "already",
+      "fallow_best.benefit": "trusted",
+      "fallow_thousand.benefit": "already",
+      "kinyan_in_court.benefit": "already",
+      "match_fine.form": "kinyan",
+      "planter_loss.benefit": "already",
+      "warranty_guarantor.benefit": "already"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "benefit",
+      "holder"
+     ],
+     "fill": {
+      "conditional_gift.benefit": "already",
+      "court_nothing_left.benefit": "already",
+      "deposit_double.benefit": "already",
+      "dice.holder": "laid_out",
+      "fallow_best.benefit": "received",
+      "fallow_thousand.benefit": "already",
+      "field_from_now.holder": "claimant",
+      "field_mortgage.holder": "laid_out",
+      "from_now_general.holder": "claimant",
+      "guarantor_condition.benefit": "already",
+      "match_fine.benefit": "already",
+      "movables_lien.holder": "claimant",
+      "planter_loss.holder": "laid_out",
+      "warranty_guarantor.benefit": "already"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "control",
+      "amount"
+     ],
+     "fill": {
+      "court_nothing_left.question": "vow",
+      "field_from_now.control": "chance",
+      "field_mortgage.control": "others",
+      "from_now_general.amount": "loss",
+      "guarantor.control": "others",
+      "guarantor_condition.control": "chance",
+      "match_fine.control": "chance",
+      "movables_lien.control": "chance",
+      "planter_loss.control": "chance",
+      "warranty_guarantor.control": "chance"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "amount",
+      "holder"
+     ],
+     "fill": {
+      "conditional_gift.amount": "beyond",
+      "court_nothing_left.amount": "beyond",
+      "dice.holder": "laid_out",
+      "field_from_now.holder": "claimant",
+      "field_mortgage.holder": "laid_out",
+      "from_now_general.amount": "loss",
+      "guarantor.amount": "loss",
+      "guarantor_condition.amount": "beyond",
+      "match_fine.amount": "beyond",
+      "movables_lien.amount": "loss",
+      "planter_loss.holder": "laid_out",
+      "warranty_guarantor.amount": "beyond"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control",
+      "benefit"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "already",
+      "court_nothing_left.control": "chance",
+      "deposit_double.benefit": "already",
+      "deposit_forfeit.benefit": "received",
+      "fallow_best.benefit": "received",
+      "fallow_thousand.benefit": "already",
+      "field_from_now.control": "others",
+      "field_mortgage.control": "chance",
+      "from_now_general.benefit": "received",
+      "guarantor.control": "others",
+      "guarantor_condition.control": "chance",
+      "kinyan_in_court.benefit": "received",
+      "match_fine.control": "chance",
+      "movables_lien.control": "others",
+      "planter_loss.control": "chance",
+      "warranty_guarantor.control": "chance"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/maggid_mishneh": {
+   "authority": "ramban",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "control"
+   ],
+   "rows": [
+    "p_ramban_gift"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ran/plain": {
+   "authority": "ran",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ran_forfeit"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/maggid_mishneh": {
+   "authority": "rashba",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_court_any"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashi/plain": {
+   "authority": "rashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "form"
+   ],
+   "rows": [
+    "p_rashi_court_any"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/rav_nachman #p_rav_bond_not": {
+   "authority": "rav",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_rav_bond_not"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_bond_not"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/rav_nachman #p_rav_bond_yes": {
+   "authority": "rav",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_rav_bond_yes"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_bond_yes"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/plain": {
+   "authority": "rav_ashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "control",
+    "benefit"
+   ],
+   "rows": [
+    "p_ashi_best",
+    "p_ashi_guarantor",
+    "p_ashi_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ashi_wine",
+     "p_ashi_best"
+    ],
+    [
+     "p_ashi_wine",
+     "p_ashi_guarantor"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "control"
+     ],
+     "fill": {
+      "guarantor.control": "chance"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "fallow_best.benefit": "received",
+      "wine_agent.benefit": "already"
+     },
+     "degenerate": true
+    }
+   ],
+   "core": []
+  },
+  "rav_chama/plain": {
+   "authority": "rav_chama",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chama_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_chisda/plain": {
+   "authority": "rav_chisda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "form"
+   ],
+   "rows": [
+    "p_chisda_lien"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/plain": {
+   "authority": "rav_huna",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "benefit"
+   ],
+   "rows": [
+    "p_huna_after",
+    "p_huna_court",
+    "p_huna_mortgage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_huna_mortgage",
+     "p_huna_after"
+    ],
+    [
+     "p_huna_after",
+     "p_huna_court"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "court_rights.benefit": "received"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control"
+     ],
+     "fill": {
+      "field_after_loan.control": "chance",
+      "field_mortgage.control": "others"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "holder"
+     ],
+     "fill": {
+      "field_after_loan.holder": "claimant",
+      "field_mortgage.holder": "court"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_kahana/plain": {
+   "authority": "rav_kahana",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_kahana_planter"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_nachman/plain": {
+   "authority": "rav_nachman",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nachman_after",
+    "p_nachman_mortgage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_papa/plain": {
+   "authority": "rav_papa",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_papa_land"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_sheshet/plain": {
+   "authority": "rav_sheshet",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sheshet_dice"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yehuda/plain": {
+   "authority": "rav_yehuda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ryehuda_planter"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_zevid_nehardea/amemar": {
+   "authority": "rav_zevid_nehardea",
+   "reader": "amemar",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_zevid_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "amount"
+   ],
+   "rows": [
+    "p_rava_best",
+    "p_rava_planter",
+    "p_rava_thousand"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_best",
+     "p_rava_thousand"
+    ],
+    [
+     "p_rava_best",
+     "p_rava_planter"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "amount"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "fallow_best.benefit": "already",
+      "fallow_thousand.benefit": "received",
+      "planter_loss.benefit": "received"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "holder"
+   ],
+   "rows": [
+    "p_rema_best",
+    "p_rema_charity",
+    "p_rema_collect",
+    "p_rema_court_any",
+    "p_rema_dice",
+    "p_rema_forfeit",
+    "p_rema_from_now",
+    "p_rema_gift",
+    "p_rema_guarantor_cond",
+    "p_rema_handed",
+    "p_rema_match",
+    "p_rema_signs",
+    "p_rema_thousand",
+    "p_rema_warranty",
+    "p_rema_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_forfeit",
+     "p_rema_signs"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_collect"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_best"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_dice"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_guarantor_cond"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_warranty"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_court_any"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_handed"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_wine"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_thousand"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_collect"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_best"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_dice"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_guarantor_cond"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_warranty"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_court_any"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_collect",
+     "p_rema_wine"
+    ],
+    [
+     "p_rema_collect",
+     "p_rema_thousand"
+    ],
+    [
+     "p_rema_collect",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_collect",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_best"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_dice"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_guarantor_cond"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_warranty"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_court_any"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_best",
+     "p_rema_thousand"
+    ],
+    [
+     "p_rema_best",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_best",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_dice"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_guarantor_cond"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_warranty"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_court_any"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_dice",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_dice",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_guarantor_cond",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_guarantor_cond",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_warranty",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_warranty",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_court_any",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_court_any",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_gift",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_gift",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_from_now",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_from_now",
+     "p_rema_charity"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "control",
+      "amount"
+     ],
+     "fill": {
+      "borrower_signs.control": "chance",
+      "charity_vow.amount": "loss",
+      "court_nothing_left.control": "chance",
+      "from_now_general.amount": "beyond",
+      "guarantor_condition.control": "chance",
+      "handed_over.control": "others",
+      "match_fine.control": "chance",
+      "mortgage_collect.control": "chance",
+      "warranty_guarantor.control": "chance"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "charity_vow.benefit": "received",
+      "conditional_gift.benefit": "already",
+      "court_nothing_left.benefit": "received",
+      "deposit_forfeit.benefit": "already",
+      "dice.benefit": "received",
+      "fallow_best.benefit": "received",
+      "fallow_thousand.benefit": "already",
+      "from_now_general.benefit": "already",
+      "guarantor_condition.benefit": "received",
+      "handed_over.benefit": "already",
+      "match_fine.benefit": "received",
+      "warranty_guarantor.benefit": "received",
+      "wine_agent.benefit": "already"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/sma": {
+   "authority": "rema",
+   "reader": "sma",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "holder"
+   ],
+   "rows": [
+    "p_rema_best",
+    "p_rema_charity",
+    "p_rema_collect",
+    "p_rema_court_any",
+    "p_rema_dice",
+    "p_rema_forfeit",
+    "p_rema_from_now",
+    "p_rema_gift",
+    "p_rema_guarantor_cond",
+    "p_rema_handed",
+    "p_rema_match",
+    "p_rema_signs",
+    "p_rema_thousand",
+    "p_rema_warranty",
+    "p_rema_wine"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_forfeit",
+     "p_rema_signs"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_collect"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_best"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_dice"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_guarantor_cond"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_warranty"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_court_any"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_forfeit",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_handed"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_wine"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_thousand"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_signs",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_collect"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_best"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_dice"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_guarantor_cond"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_warranty"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_court_any"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_handed",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_collect",
+     "p_rema_wine"
+    ],
+    [
+     "p_rema_collect",
+     "p_rema_thousand"
+    ],
+    [
+     "p_rema_collect",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_collect",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_best"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_dice"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_guarantor_cond"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_warranty"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_court_any"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_wine",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_best",
+     "p_rema_thousand"
+    ],
+    [
+     "p_rema_best",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_best",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_dice"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_guarantor_cond"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_warranty"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_court_any"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_thousand",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_dice",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_dice",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_guarantor_cond",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_guarantor_cond",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_warranty",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_warranty",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_court_any",
+     "p_rema_gift"
+    ],
+    [
+     "p_rema_court_any",
+     "p_rema_from_now"
+    ],
+    [
+     "p_rema_gift",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_gift",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_from_now",
+     "p_rema_match"
+    ],
+    [
+     "p_rema_from_now",
+     "p_rema_charity"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "control",
+      "amount"
+     ],
+     "fill": {
+      "borrower_signs.control": "chance",
+      "charity_vow.amount": "loss",
+      "court_nothing_left.control": "chance",
+      "from_now_general.amount": "beyond",
+      "guarantor_condition.control": "chance",
+      "handed_over.control": "others",
+      "match_fine.control": "chance",
+      "mortgage_collect.control": "chance",
+      "warranty_guarantor.control": "chance"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "charity_vow.benefit": "received",
+      "conditional_gift.benefit": "already",
+      "court_nothing_left.benefit": "received",
+      "deposit_forfeit.benefit": "already",
+      "dice.benefit": "received",
+      "fallow_best.benefit": "received",
+      "fallow_thousand.benefit": "already",
+      "from_now_general.benefit": "already",
+      "guarantor_condition.benefit": "received",
+      "handed_over.benefit": "already",
+      "match_fine.benefit": "received",
+      "warranty_guarantor.benefit": "received",
+      "wine_agent.benefit": "already"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/tosafot": {
+   "authority": "ri",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ri_match"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/maggid_mishneh": {
+   "authority": "rif",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rif_court_any"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/rema": {
+   "authority": "rosh",
+   "reader": "rema",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rosh_handed"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "rows": [
+    "p_sa_best",
+    "p_sa_bond",
+    "p_sa_charity",
+    "p_sa_clause",
+    "p_sa_compromise",
+    "p_sa_court",
+    "p_sa_court_any",
+    "p_sa_double",
+    "p_sa_fast",
+    "p_sa_forfeit",
+    "p_sa_from_now",
+    "p_sa_from_now_field",
+    "p_sa_gift",
+    "p_sa_guarantor",
+    "p_sa_guarantor_cond",
+    "p_sa_lien",
+    "p_sa_match",
+    "p_sa_mortgage",
+    "p_sa_planter",
+    "p_sa_surplus",
+    "p_sa_thousand",
+    "p_sa_warranty"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_bond",
+     "p_sa_forfeit"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_from_now_field"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_best"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_guarantor"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_forfeit"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_from_now_field"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_best"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_guarantor"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_double",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_mortgage"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_surplus"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_thousand"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_planter"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_guarantor_cond"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_warranty"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_court_any"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_gift"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_clause"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_match"
+    ],
+    [
+     "p_sa_forfeit",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_from_now_field"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_best"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_guarantor"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_surplus"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_thousand"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_planter"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_guarantor_cond"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_warranty"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_court_any"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_gift"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_clause"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_match"
+    ],
+    [
+     "p_sa_from_now_field",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_surplus",
+     "p_sa_best"
+    ],
+    [
+     "p_sa_surplus",
+     "p_sa_guarantor"
+    ],
+    [
+     "p_sa_surplus",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_surplus",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_surplus",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_surplus",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_surplus",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_thousand"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_planter"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_guarantor_cond"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_warranty"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_court_any"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_gift"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_clause"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_match"
+    ],
+    [
+     "p_sa_best",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_thousand",
+     "p_sa_guarantor"
+    ],
+    [
+     "p_sa_thousand",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_thousand",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_thousand",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_thousand",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_thousand",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_planter",
+     "p_sa_guarantor"
+    ],
+    [
+     "p_sa_planter",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_planter",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_planter",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_planter",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_planter",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_guarantor",
+     "p_sa_guarantor_cond"
+    ],
+    [
+     "p_sa_guarantor",
+     "p_sa_warranty"
+    ],
+    [
+     "p_sa_guarantor",
+     "p_sa_court_any"
+    ],
+    [
+     "p_sa_guarantor",
+     "p_sa_gift"
+    ],
+    [
+     "p_sa_guarantor",
+     "p_sa_clause"
+    ],
+    [
+     "p_sa_guarantor",
+     "p_sa_match"
+    ],
+    [
+     "p_sa_guarantor",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_guarantor_cond",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_guarantor_cond",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_guarantor_cond",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_guarantor_cond",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_guarantor_cond",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_warranty",
+     "p_sa_court"
+    ],
+    [
+     "p_sa_warranty",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_warranty",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_warranty",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_warranty",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_court",
+     "p_sa_court_any"
+    ],
+    [
+     "p_sa_court",
+     "p_sa_gift"
+    ],
+    [
+     "p_sa_court",
+     "p_sa_clause"
+    ],
+    [
+     "p_sa_court",
+     "p_sa_match"
+    ],
+    [
+     "p_sa_court",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_court_any",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_court_any",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_court_any",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_court_any",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_gift",
+     "p_sa_from_now"
+    ],
+    [
+     "p_sa_gift",
+     "p_sa_lien"
+    ],
+    [
+     "p_sa_gift",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_gift",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_from_now",
+     "p_sa_clause"
+    ],
+    [
+     "p_sa_from_now",
+     "p_sa_match"
+    ],
+    [
+     "p_sa_from_now",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_lien",
+     "p_sa_clause"
+    ],
+    [
+     "p_sa_lien",
+     "p_sa_match"
+    ],
+    [
+     "p_sa_lien",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_clause",
+     "p_sa_compromise"
+    ],
+    [
+     "p_sa_clause",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_compromise",
+     "p_sa_match"
+    ],
+    [
+     "p_sa_compromise",
+     "p_sa_fast"
+    ],
+    [
+     "p_sa_match",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_charity",
+     "p_sa_fast"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "benefit",
+      "holder"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "already",
+      "charity_vow.holder": "court",
+      "compromise_pledge.benefit": "received",
+      "conditional_gift.benefit": "already",
+      "court_nothing_left.benefit": "already",
+      "deposit_double.benefit": "already",
+      "deposit_forfeit.benefit": "already",
+      "fallow_best.benefit": "received",
+      "fallow_thousand.benefit": "already",
+      "fast_vow.holder": "laid_out",
+      "field_from_now.holder": "court",
+      "field_mortgage.holder": "claimant",
+      "from_now_general.holder": "court",
+      "guarantor_condition.benefit": "already",
+      "match_fine.benefit": "already",
+      "movables_lien.holder": "court",
+      "penalty_clause.benefit": "already",
+      "planter_loss.holder": "laid_out",
+      "warranty_guarantor.benefit": "already"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "amount",
+      "form",
+      "holder"
+     ],
+     "fill": {
+      "charity_vow.holder": "claimant",
+      "conditional_gift.amount": "beyond",
+      "fast_vow.holder": "court",
+      "field_from_now.holder": "court",
+      "field_mortgage.holder": "court",
+      "from_now_general.amount": "loss",
+      "guarantor.amount": "loss",
+      "match_fine.amount": "beyond",
+      "movables_lien.holder": "court",
+      "planter_loss.holder": "court",
+      "warranty_guarantor.amount": "beyond"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "amount",
+      "holder"
+     ],
+     "fill": {
+      "charity_vow.amount": "beyond",
+      "court_nothing_left.question": "forfeit",
+      "fast_vow.amount": "loss",
+      "field_from_now.holder": "court",
+      "field_mortgage.holder": "claimant",
+      "from_now_general.holder": "court",
+      "guarantor.amount": "loss",
+      "guarantor_condition.amount": "beyond",
+      "match_fine.amount": "beyond",
+      "movables_lien.holder": "court",
+      "penalty_clause.amount": "beyond",
+      "planter_loss.holder": "laid_out",
+      "warranty_guarantor.amount": "beyond"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "control",
+      "amount"
+     ],
+     "fill": {
+      "charity_vow.amount": "beyond",
+      "compromise_pledge.control": "others",
+      "court_nothing_left.control": "recipient",
+      "fast_vow.amount": "loss",
+      "field_from_now.control": "chance",
+      "field_mortgage.control": "others",
+      "from_now_general.amount": "loss",
+      "guarantor.control": "chance",
+      "guarantor_condition.control": "others",
+      "match_fine.control": "others",
+      "movables_lien.control": "chance",
+      "penalty_clause.control": "others",
+      "planter_loss.control": "chance",
+      "pledge_surplus.control": "others",
+      "warranty_guarantor.control": "others"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control",
+      "amount",
+      "holder"
+     ],
+     "fill": {
+      "charity_vow.holder": "claimant",
+      "compromise_pledge.control": "chance",
+      "court_nothing_left.control": "others",
+      "fast_vow.holder": "laid_out",
+      "field_from_now.holder": "court",
+      "field_mortgage.holder": "laid_out",
+      "from_now_general.holder": "claimant",
+      "guarantor.control": "chance",
+      "guarantor_condition.control": "others",
+      "match_fine.control": "others",
+      "movables_lien.holder": "court",
+      "penalty_clause.control": "others",
+      "planter_loss.holder": "laid_out",
+      "pledge_surplus.control": "chance",
+      "warranty_guarantor.control": "others"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control",
+      "benefit"
+     ],
+     "fill": {
+      "bond_third_party.benefit": "already",
+      "charity_vow.benefit": "received",
+      "compromise_pledge.control": "chance",
+      "court_nothing_left.control": "others",
+      "deposit_double.benefit": "already",
+      "deposit_forfeit.benefit": "received",
+      "fallow_best.benefit": "received",
+      "fallow_thousand.benefit": "already",
+      "fast_vow.benefit": "already",
+      "field_from_now.control": "chance",
+      "field_mortgage.control": "others",
+      "from_now_general.benefit": "received",
+      "guarantor.control": "chance",
+      "guarantor_condition.control": "others",
+      "kinyan_in_court.benefit": "received",
+      "match_fine.control": "others",
+      "movables_lien.control": "chance",
+      "penalty_clause.control": "others",
+      "planter_loss.control": "others",
+      "pledge_surplus.control": "others",
+      "warranty_guarantor.control": "others"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "rows": [
+    "p_tosafot_court_any",
+    "p_tosafot_credit",
+    "p_tosafot_dice",
+    "p_tosafot_from_now",
+    "p_tosafot_from_now_field"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_from_now_field",
+     "p_tosafot_credit"
+    ],
+    [
+     "p_tosafot_from_now_field",
+     "p_tosafot_from_now"
+    ],
+    [
+     "p_tosafot_dice",
+     "p_tosafot_credit"
+    ],
+    [
+     "p_tosafot_dice",
+     "p_tosafot_from_now"
+    ],
+    [
+     "p_tosafot_credit",
+     "p_tosafot_court_any"
+    ],
+    [
+     "p_tosafot_court_any",
+     "p_tosafot_from_now"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "form",
+      "holder"
+     ],
+     "fill": {
+      "field_from_now.holder": "claimant",
+      "from_now_general.holder": "court"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "court_nothing_left.benefit": "received",
+      "dice.benefit": "received",
+      "dice_credit.benefit": "already",
+      "from_now_general.benefit": "already"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control",
+      "holder"
+     ],
+     "fill": {
+      "court_nothing_left.control": "others",
+      "field_from_now.control": "others"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "question",
+      "holder"
+     ],
+     "fill": {
+      "court_nothing_left.question": "forfeit",
+      "field_from_now.holder": "claimant",
+      "from_now_general.holder": "court"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "amount",
+      "holder"
+     ],
+     "fill": {
+      "court_nothing_left.amount": "loss",
+      "field_from_now.holder": "claimant",
+      "from_now_general.holder": "court"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/gra": {
+   "authority": "tosafot",
+   "reader": "gra",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "rows": [
+    "p_tosafot_court_any",
+    "p_tosafot_dice",
+    "p_tosafot_from_now",
+    "p_tosafot_from_now_field"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_from_now_field",
+     "p_tosafot_from_now"
+    ],
+    [
+     "p_tosafot_dice",
+     "p_tosafot_from_now"
+    ],
+    [
+     "p_tosafot_court_any",
+     "p_tosafot_from_now"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "holder"
+     ],
+     "fill": {
+      "field_from_now.holder": "court",
+      "from_now_general.holder": "claimant"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "benefit"
+     ],
+     "fill": {
+      "court_nothing_left.benefit": "received",
+      "dice.benefit": "received",
+      "from_now_general.benefit": "already"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "control"
+     ],
+     "fill": {
+      "court_nothing_left.control": "chance",
+      "field_from_now.control": "chance"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "amount"
+     ],
+     "fill": {
+      "court_nothing_left.amount": "beyond",
+      "from_now_general.amount": "loss"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_ashi_wine_best": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "control"
+   ],
+   "by": "values",
+   "frames": {
+    "p_ashi_wine": "fits_if_filled",
+    "p_ashi_best": "fits_if_filled"
+   }
+  },
+  "l_huna_court_after": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "question"
+   ],
+   "by": "values",
+   "frames": {
+    "p_huna_court": "no_fit",
+    "p_huna_after": "no_fit"
+   }
+  },
+  "l_huna_court_mortgage": {
+   "kind": "dropped_end",
+   "row": "p_huna_court_assumed",
+   "separation": "unnamed",
+   "features": [
+    "question"
+   ],
+   "by": "values",
+   "frames": {
+    "p_huna_court_assumed": "no_fit",
+    "p_huna_mortgage": "no_fit"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "court_rights.benefit"
+    ]
+   }
+  },
+  "l_rambam_best_gift": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "question",
+    "control"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_best": "no_fit",
+    "p_rambam_gift": "no_fit"
+   }
+  },
+  "l_rambam_forfeit_bond": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "holder"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_forfeit": "no_fit",
+    "p_rambam_bond": "no_fit"
+   }
+  },
+  "l_rambam_forfeit_mortgage": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "question"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_forfeit": "no_fit",
+    "p_rambam_mortgage": "no_fit"
+   }
+  },
+  "l_rambam_guarantor_cond": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "form"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_guarantor_cond": "no_fit",
+    "p_rambam_guarantor": "no_fit"
+   }
+  },
+  "l_rava_planter_best": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "amount"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_planter": "fits",
+    "p_rava_best": "fits"
+   }
+  },
+  "l_rava_thousand_best": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "amount"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_thousand": "fits",
+    "p_rava_best": "fits"
+   }
+  },
+  "l_sa_clause_compromise": {
+   "kind": "unresolved",
+   "separation": "named",
+   "features": [
+    "question",
+    "holder"
+   ],
+   "by": "values",
+   "frames": {
+    "p_sa_compromise": "no_fit",
+    "p_sa_clause": "no_fit"
+   }
+  },
+  "l_sa_fast_charity": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "charity_vow.amount": "loss",
+    "fast_vow.amount": "beyond"
+   }
+  },
+  "l_sa_guarantor_cond": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "form"
+   ],
+   "by": "values",
+   "frames": {
+    "p_sa_guarantor_cond": "no_fit",
+    "p_sa_guarantor": "no_fit"
+   }
+  },
+  "l_sa_surplus_general": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "pledge_surplus.control": "chance"
+   }
+  },
+  "l_sa_surplus_whole": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "field_from_now.holder": "court"
+   }
+  },
+  "l_tosafot_from_now": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "field_from_now.control": "chance"
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_huna_court_assumed",
+   "frame": "rav_huna/plain #p_huna_court_assumed",
+   "reading": {
+    "authority": "rav_huna",
+    "reader": "plain",
+    "branch": null,
+    "kept": [
+     "p_huna_court_assumed"
+    ],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "benefit"
+   ],
+   "on": "named",
+   "fill": {
+    "court_rights.benefit": "already"
+   },
+   "core": []
+  },
+  {
+   "row": "p_nachman_after_first",
+   "frame": "rav_nachman/plain",
+   "reading": {
+    "authority": "rav_nachman",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_nachman_in_time",
+   "frame": "rav_nachman/nehardai",
+   "reading": {
+    "authority": "rav_nachman",
+    "reader": "nehardai",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {
+    "borrower_signs.control": "chance",
+    "field_mortgage.control": "others"
+   },
+   "core": []
+  },
+  {
+   "row": "p_nachman_in_time_ashi",
+   "frame": "rav_nachman/rav_ashi",
+   "reading": {
+    "authority": "rav_nachman",
+    "reader": "rav_ashi",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {
+    "borrower_signs.control": "chance",
+    "field_mortgage.control": "others"
+   },
+   "core": []
+  },
+  {
+   "row": "p_nachman_mortgage_first",
+   "frame": "rav_nachman/plain",
+   "reading": {
+    "authority": "rav_nachman",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_papa_beer",
+   "frame": "rav_papa/plain",
+   "reading": {
+    "authority": "rav_papa",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_papa_collect_first",
+   "frame": "rav_papa/plain",
+   "reading": {
+    "authority": "rav_papa",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_papa_wine",
+   "frame": "rav_papa/plain",
+   "reading": {
+    "authority": "rav_papa",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_ravina_price",
+   "frame": "ravina/plain",
+   "reading": {
+    "authority": "ravina",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tam_dice",
+   "frame": "rabbeinu_tam/tosafot",
+   "reading": {
+    "authority": "rabbeinu_tam",
+    "reader": "tosafot",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {
+    "match_fine.control": "others"
+   },
+   "core": []
+  },
+  {
+   "row": "p_yehuda_guarantor",
+   "frame": "r_yehuda/amemar",
+   "reading": {
+    "authority": "r_yehuda",
+    "reader": "amemar",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "control",
+    "amount",
+    "form",
+    "benefit",
+    "holder"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "bond_third_party.benefit",
+   "value": "already",
+   "needed_by": [
+    "r_yehuda/rav_ashi",
+    "rambam/plain",
+    "rambam/gra",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "charity_vow.amount",
+   "value": "loss",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma",
+    "l_sa_fast_charity"
+   ]
+  },
+  {
+   "slot": "conditional_gift.benefit",
+   "value": "already",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "deposit_double.benefit",
+   "value": "already",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "fallow_thousand.benefit",
+   "value": "already",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "field_from_now.holder",
+   "value": "court",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "tosafot/gra",
+    "l_sa_surplus_whole"
+   ]
+  },
+  {
+   "slot": "warranty_guarantor.benefit",
+   "value": "already",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "borrower_signs.control",
+   "value": "chance",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "court_nothing_left.benefit",
+   "value": "received",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra"
+   ]
+  },
+  {
+   "slot": "court_nothing_left.control",
+   "value": "chance",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "deposit_forfeit.benefit",
+   "value": "trusted",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra"
+   ]
+  },
+  {
+   "slot": "fallow_best.benefit",
+   "value": "trusted",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra"
+   ]
+  },
+  {
+   "slot": "from_now_general.amount",
+   "value": "beyond",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "from_now_general.holder",
+   "value": "court",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "tosafot/plain"
+   ]
+  },
+  {
+   "slot": "guarantor_condition.control",
+   "value": "chance",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "handed_over.control",
+   "value": "others",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "kinyan_in_court.benefit",
+   "value": "already",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra"
+   ]
+  },
+  {
+   "slot": "match_fine.control",
+   "value": "chance",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "match_fine.form",
+   "value": "kinyan",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra"
+   ]
+  },
+  {
+   "slot": "mortgage_collect.control",
+   "value": "chance",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "planter_loss.benefit",
+   "value": "already",
+   "needed_by": [
+    "rambam/plain",
+    "rambam/gra"
+   ]
+  },
+  {
+   "slot": "warranty_guarantor.control",
+   "value": "chance",
+   "needed_by": [
+    "rema/plain",
+    "rema/sma"
+   ]
+  },
+  {
+   "slot": "charity_vow.holder",
+   "value": "court",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "compromise_pledge.benefit",
+   "value": "received",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "court_nothing_left.benefit",
+   "value": "already",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "court_rights.benefit",
+   "value": "received",
+   "needed_by": [
+    "rav_huna/plain"
+   ]
+  },
+  {
+   "slot": "deposit_forfeit.benefit",
+   "value": "already",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "dice.benefit",
+   "value": "already",
+   "needed_by": [
+    "rambam/gra"
+   ]
+  },
+  {
+   "slot": "fallow_best.benefit",
+   "value": "received",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "fast_vow.amount",
+   "value": "beyond",
+   "needed_by": [
+    "l_sa_fast_charity"
+   ]
+  },
+  {
+   "slot": "fast_vow.holder",
+   "value": "laid_out",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "field_from_now.control",
+   "value": "chance",
+   "needed_by": [
+    "l_tosafot_from_now"
+   ]
+  },
+  {
+   "slot": "field_from_now.holder",
+   "value": "claimant",
+   "needed_by": [
+    "tosafot/plain"
+   ]
+  },
+  {
+   "slot": "field_mortgage.holder",
+   "value": "claimant",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "from_now_general.holder",
+   "value": "claimant",
+   "needed_by": [
+    "tosafot/gra"
+   ]
+  },
+  {
+   "slot": "guarantor.control",
+   "value": "chance",
+   "needed_by": [
+    "rav_ashi/plain"
+   ]
+  },
+  {
+   "slot": "guarantor_condition.benefit",
+   "value": "already",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "match_fine.benefit",
+   "value": "already",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "match_fine.control",
+   "value": "others",
+   "needed_by": [
+    "rabbeinu_tam/tosafot"
+   ]
+  },
+  {
+   "slot": "movables_lien.holder",
+   "value": "court",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "penalty_clause.benefit",
+   "value": "already",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "planter_loss.holder",
+   "value": "laid_out",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "pledge_surplus.control",
+   "value": "chance",
+   "needed_by": [
+    "l_sa_surplus_general"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "case": {
+  "id": "dice_credit",
+  "title": "Playing on credit",
+  "summary": "The players do not lay out money, but trust each other to pay.",
+  "refs": [
+   "Tosafot on Sanhedrin 24b:19:1",
+   "Tosafot on Eruvin 82a:4:1",
+   "Shulchan Arukh, Choshen Mishpat 207:13",
+   "Shulchan Arukh, Choshen Mishpat 370:3"
+  ],
+  "features": {
+   "question": "pay",
+   "control": "chance",
+   "amount": "beyond",
+   "holder": "self"
+  },
+  "features_note": "As in the case of dice, but 'באמנה' (Tosafot on Sanhedrin 24b:19:1; the Rema in Choshen Mishpat 207:13): the money is still with the loser. Form is left blank: whether an act of acquisition would help is what the texts of Tosafot differ over."
+ },
+ "positions": [
+  {
+   "id": "p_tosafot_credit",
+   "authority": "tosafot",
+   "case": "dice_credit",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "form": [
+      "bare",
+      "kinyan"
+     ]
+    },
+    "text": "even with an act of acquisition, unless it was before an important court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Sanhedrin 24b:19:1"
+   ],
+   "quote_he": "אבל המשחקים באמנה אפילו הקנו לא מהני אם לא הקנו בב\"ד חשוב",
+   "note": "The text as printed, which makes a debt at dice an asmachta although Tosafot have just said that dice are none. The Gra (207:34) calls it faulty and fills it in from Tosafot in Eruvin."
+  },
+  {
+   "id": "p_tosafot_credit_gra",
+   "authority": "tosafot",
+   "case": "dice_credit",
+   "stance": "not_this_principle",
+   "according_to": "gra",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 207:34"
+   ],
+   "quote_he": "ט\"ס הוא וחסר שם וצ\"ל כמ\"ש תוס' בעירובין",
+   "note": "The Gra: a line has dropped out, and it should read as Tosafot do in Eruvin. He adds in his own words 'דודאי אין כאן מקום לב\"ד חשוב'. What is missing on credit is then an act of acquisition, not the making up of his mind."
+  },
+  {
+   "id": "p_ri_credit",
+   "authority": "ri",
+   "case": "dice_credit",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Eruvin 82a:4:1"
+   ],
+   "quote_he": "ולמ\"ד לאו אסמכתא היא היאך יקנה בדברים בלא קנין",
+   "note": "He need not pay on either view. By the one who holds that dice are an asmachta, even an act of acquisition fails without an important court; by the one who holds that they are not, and so the ruling, words alone do not acquire."
+  },
+  {
+   "id": "p_rema_credit",
+   "authority": "rema",
+   "case": "dice_credit",
+   "stance": "not_this_principle",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 207:33",
+    "Shulchan Arukh, Choshen Mishpat 207:13"
+   ],
+   "quote_he": "אע\"ג דאינו אסמכתא דגמר והקנה וכנ\"ל מ\"מ אין כאן חוב גמור",
+   "note": "The Rema's words are 'אין מוציאין ממנו מה שהפסיד'. The Sma gives two reasons, and neither is asmachta: there is no full debt that a court could collect; or everything needs an act of acquisition, which on credit is missing. The Gra (207:34) too: 'בדברים בלא קנין'. In 370:3 the Rema refers back to this."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tosafot_credit_text",
+   "type": "alternative_reading",
+   "from": "p_tosafot_credit_gra",
+   "to": "p_tosafot_credit",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 207:34"
+   ],
+   "quote_he": "ט\"ס הוא וחסר שם",
+   "evidence": "commentator",
+   "note": "The printed text, and the text as the Gra corrects it."
+  }
+ ]
+}

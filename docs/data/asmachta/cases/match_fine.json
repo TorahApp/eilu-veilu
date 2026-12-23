@@ -1,0 +1,118 @@
+{
+ "case": {
+  "id": "match_fine",
+  "title": "Fine for breaking a match",
+  "summary": "Two sides agree on a match, and each takes on a fine if it backs out.",
+  "refs": [
+   "Tosafot on Bava Metzia 66a:11:1",
+   "Tosafot on Nedarim 27b:8:1",
+   "Mishneh Torah, Sales 11:18",
+   "Shulchan Arukh, Even HaEzer 50:6",
+   "Shulchan Arukh, Choshen Mishpat 207:16"
+  ],
+  "features": {
+   "question": "pay",
+   "holder": "self"
+  },
+  "features_note": "Amount is left blank: that the fine only pays for the shame, 'דלאו גוזמא הוא' (Tosafot on Nedarim 27b:8:1), is the Ri's argument, and stands on his row and the Rema's. Form is left blank: Tosafot there say that it binds with no 'from now' and no important court, but not whether an act of acquisition was made, and the Rema asks for one, 'ומיהו קנין צריך' (Choshen Mishpat 207:16)."
+ },
+ "positions": [
+  {
+   "id": "p_ri_match",
+   "authority": "ri",
+   "case": "match_fine",
+   "stance": "yesh",
+   "conditions": "since the fine only pays for the shame ('דדמי בושתו הוא')",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Nedarim 27b:8:1",
+    "Tosafot on Bava Metzia 66a:11:1"
+   ],
+   "quote_he": "דלפי שמתבייש ביותר מי שחוזר בו לא חשוב אסמכתא כלל",
+   "note": "In Bava Metzia (66a:11:1) Tosafot give two reasons: it is a universal custom, like the merchants' mark, and he has shamed the other. They say the same of a teacher who took on a fine if he left and no other is to be found."
+  },
+  {
+   "id": "p_tam_match",
+   "authority": "rabbeinu_tam",
+   "case": "match_fine",
+   "stance": "ein",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Nedarim 27b:8:1"
+   ],
+   "quote_he": "היינו כי היכי דליהוו ב\"ד חשוב ולא יהא ערבון אסמכתא",
+   "note": "So he explains why the whole town is gathered for a match: without an important court it would be an asmachta. By his first reason for dice, Tosafot say, no match fine would be an asmachta (Sanhedrin 24b:19:1); he went back on that reason (Tosafot on Bava Metzia 74a:1:1)."
+  },
+  {
+   "id": "p_rambam_match",
+   "authority": "rambam",
+   "case": "match_fine",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Sales 11:18"
+   ],
+   "quote_he": "כשהיו חכמי ספרד רוצים להקנות באסמכתא כך היו עושין",
+   "note": "He does not rule on a plain fine. That it would not bind is our inference from the way round it that he describes and says he used for matches: an unconditional debt, forgiven if the condition is kept."
+  },
+  {
+   "id": "p_sa_match",
+   "authority": "shulchan_arukh",
+   "case": "match_fine",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 50:6",
+    "Shulchan Arukh, Choshen Mishpat 207:16"
+   ],
+   "quote_he": "עושים בענין שלא יהא אסמכתא",
+   "note": "That a plain fine would be an asmachta is implied: he gives the way to avoid it, by two unconditional deeds."
+  },
+  {
+   "id": "p_rema_match",
+   "authority": "rema",
+   "case": "match_fine",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "kinyan"
+     ]
+    },
+    "text": "by an act of acquisition ('ומיהו קנין צריך'), since the fine only pays for the shame ('לדמי הבושת')"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 50:6",
+    "Shulchan Arukh, Choshen Mishpat 207:16"
+   ],
+   "quote_he": "וי\"א דכל קנסות שעושים בשדוכין אין בהם משום אסמכתא",
+   "note": "'And this is the common custom.' In 207:16 he gives the shame as the reason, says that an act of acquisition is still needed, and adds the teacher's fine."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_match",
+   "type": "opposes",
+   "from": "p_ri_match",
+   "to": "p_tam_match",
+   "refs": [
+    "Tosafot on Nedarim 27b:8:1"
+   ],
+   "quote_he": "ואין נראה לר\"י",
+   "evidence": "commentator"
+  }
+ ]
+}

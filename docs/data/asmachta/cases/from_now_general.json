@@ -1,0 +1,130 @@
+{
+ "case": {
+  "id": "from_now_general",
+  "title": "\"From now\" in any condition",
+  "summary": "One says: if I come by such a day, acquire this house from now, and they took an act of acquisition from him. Does 'from now' remove every asmachta?",
+  "refs": [
+   "Mishneh Torah, Sales 11:7",
+   "Shulchan Arukh, Choshen Mishpat 207:14",
+   "Tosafot on Bava Metzia 66a:11:1",
+   "Tosafot on Nedarim 27b:8:1"
+  ],
+  "features": {
+   "question": "transfer",
+   "control": "own",
+   "form": "from_now"
+  },
+  "features_note": "Form: 'קנה מעכשו' (Mishneh Torah, Sales 11:7). Control: the condition is that the speaker himself comes."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_from_now",
+   "authority": "rambam",
+   "case": "from_now_general",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "from_now"
+     ]
+    },
+    "text": "said 'from now'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 11:7"
+   ],
+   "quote_he": "כל האומר קנה מעכשו אין כאן אסמכתא כלל וקנה"
+  },
+  {
+   "id": "p_sa_from_now",
+   "authority": "shulchan_arukh",
+   "case": "from_now_general",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "from_now"
+     ]
+    },
+    "text": "said 'from now'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:14"
+   ],
+   "quote_he": "כל האומר קנה מעכשיו אין כאן אסמכתא כלל וקנה"
+  },
+  {
+   "id": "p_rema_from_now",
+   "authority": "rema",
+   "case": "from_now_general",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:14"
+   ],
+   "quote_he": "וי\"א דמעכשיו לחוד לא מהני לסלק אסמכתא אלא בעינן ג\"כ שיקנו ממנו בב\"ד חשוב ומעכשיו",
+   "note": "His report of others, 'וי\"א', citing Tosafot, the Rosh and the Mordechai; he does not say that he rules so."
+  },
+  {
+   "id": "p_tosafot_from_now",
+   "authority": "tosafot",
+   "case": "from_now_general",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Metzia 66a:11:1",
+    "Tosafot on Nedarim 27b:8:1"
+   ],
+   "quote_he": "אלמא בשאר אסמכתות אפי' מעכשיו לא קני אלא דוקא בב\"ד חשוב",
+   "note": "Proved from Nedarim 27b:8: a plain act of acquisition is by kerchief, which works only from now, and the Gemara still asks for an important court."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_from_now",
+   "type": "opposes",
+   "from": "p_tosafot_from_now",
+   "to": "p_rambam_from_now",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:14"
+   ],
+   "quote_he": "דמעכשיו לחוד לא מהני לסלק אסמכתא",
+   "evidence": "commentator",
+   "note": "The Rema sets this view, which he cites from Tosafot, the Rosh and the Mordechai, against the Shulchan Arukh's words, which are the Rambam's."
+  },
+  {
+   "id": "l_tosafot_from_now",
+   "type": "contradicts",
+   "from": "p_tosafot_from_now",
+   "to": "p_tosafot_from_now_field",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Nedarim 27b:8:1"
+    ],
+    "quote_he": "דאסמכתא דהתם שאני לפי שהוא דרך מכר",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "The pledge of a field is by way of sale."
+   },
+   "refs": [
+    "Tosafot on Nedarim 27b:8:1"
+   ],
+   "quote_he": "והא דמשמע באיזהו נשך דמעכשיו מועיל בלא ב\"ד חשוב",
+   "evidence": "commentator"
+  }
+ ]
+}

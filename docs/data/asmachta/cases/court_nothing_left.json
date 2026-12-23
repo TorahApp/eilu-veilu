@@ -1,0 +1,165 @@
+{
+ "case": {
+  "id": "court_nothing_left",
+  "title": "Important court, nothing left there",
+  "summary": "Does an act of acquisition before an important court make any asmachta bind, or only that of a litigant who left his documents with the court?",
+  "refs": [
+   "Nedarim 27b:8",
+   "Maggid Mishneh on Mishneh Torah, Sales 11:13:1",
+   "Tosafot on Bava Metzia 66a:11:1",
+   "Shulchan Arukh, Choshen Mishpat 207:15",
+   "Shulchan Arukh, Choshen Mishpat 55:1"
+  ],
+  "features": {
+   "form": "bet_din",
+   "holder": "self"
+  },
+  "features_note": "Form: 'דקנו מיניה בבית דין חשוב' (Nedarim 27b:8). Holder: nothing has been handed over, 'ואע\"ג דלא מתפיס' (Rashi on Nedarim 27b:8:1). Question and control are blank, since the case is any asmachta of that kind."
+ },
+ "positions": [
+  {
+   "id": "p_rashi_court_any",
+   "authority": "rashi",
+   "case": "court_nothing_left",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "bet_din"
+     ]
+    },
+    "text": "by an act of acquisition before an important court, and without duress"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Nedarim 27b:8:1",
+    "Rashi on Nedarim 27b:8:4"
+   ],
+   "quote_he": "והלכתא אסמכתא קניא - ואע\"ג דלא מתפיס",
+   "note": "Printed as Rashi. All three are needed: no duress, an act of acquisition and an important court (27b:8:4)."
+  },
+  {
+   "id": "p_tosafot_court_any",
+   "authority": "tosafot",
+   "case": "court_nothing_left",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "bet_din"
+     ]
+    },
+    "text": "before an important court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Metzia 66a:11:1"
+   ],
+   "quote_he": "אלמא בשאר אסמכתות אפי' מעכשיו לא קני אלא דוקא בב\"ד חשוב",
+   "note": "They take the closing rule of Nedarim 27b:8 for every asmachta."
+  },
+  {
+   "id": "p_rif_court_any",
+   "authority": "rif",
+   "case": "court_nothing_left",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:13:1",
+    "Beit Yosef, Choshen Mishpat 207:19:1"
+   ],
+   "quote_he": "דהאי פיסקא ליתיה אלא במתפיס זכוותיה בלחוד ומסתברא כוותיה",
+   "note": "The Rif quotes this from a Gaon and agrees. The Beit Yosef (207:19:1) found an old commentary to Nedarim that gives it in the name of Rav Hai, and he lays out at length what the Rif may mean. As he reads the Ramban, the Ran and the Rashba on the Rif, 'from now' binds even without an important court; the Rosh, he says, may have read the Rif otherwise."
+  },
+  {
+   "id": "p_rashba_court_any",
+   "authority": "rashba",
+   "case": "court_nothing_left",
+   "stance": "ein",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Sales 11:13:1",
+    "Beit Yosef, Choshen Mishpat 207:19:1"
+   ],
+   "quote_he": "דבשאר דברים שאין מטכסיסי הדין אין ב״ד חשוב מעלה ומוריד בהן",
+   "note": "In matters that are not court procedure an important court makes no difference. With 'from now' it binds even without one, as the Beit Yosef (207:19:1) quotes from his responsa: 'במעכשיו בלחוד סגי ליה'."
+  },
+  {
+   "id": "p_rambam_court_any",
+   "authority": "rambam",
+   "case": "court_nothing_left",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Sales 11:13"
+   ],
+   "quote_he": "והוא שיתפס זכיותיו בבית דין",
+   "note": "Only by what he requires: that the documents be left with the court. The Maggid Mishneh (11:13:1) counts this as agreed with the Gaon and the Rif."
+  },
+  {
+   "id": "p_sa_court_any",
+   "authority": "shulchan_arukh",
+   "case": "court_nothing_left",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:15",
+    "Shulchan Arukh, Choshen Mishpat 55:1"
+   ],
+   "quote_he": "והוא שיתפיס זכיותיו בבית דין",
+   "note": "Only by what he requires, as in the Rambam. Yet in 207:17 he tells two who agree on a fine to make an act of acquisition 'דלא כאסמכתא ובב\"ד חשוב', and there no documents are left with the court."
+  },
+  {
+   "id": "p_rema_court_any",
+   "authority": "rema",
+   "case": "court_nothing_left",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "form": [
+      "bet_din"
+     ]
+    },
+    "text": "before an important court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 55:1",
+    "Shulchan Arukh, Choshen Mishpat 207:15"
+   ],
+   "quote_he": "דלא בעינן שהתפיס שטרו מאחר דקנו מיניה בב\"ד חשוב",
+   "note": "Reported as 'some say', from the Tur in the name of the Rosh; in 207:15 he adds that the Rosh writes that this is the practice. An important court is three who know the laws of asmachta."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_court_any",
+   "type": "opposes",
+   "from": "p_tosafot_court_any",
+   "to": "p_rif_court_any",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 207:19:1"
+   ],
+   "quote_he": "והתו' פסקו דאפי' בלא מתפיס זכוותיה קניא אסמכתא בב\"ד חשוב",
+   "evidence": "commentator",
+   "note": "The Rosh, quoted in the Beit Yosef, sets the two side by side."
+  }
+ ]
+}

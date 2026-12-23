@@ -1,0 +1,94 @@
+{
+ "case": {
+  "id": "pigeon_racers",
+  "title": "Pigeon racers",
+  "summary": "The Mishna also disqualifies 'those who fly pigeons'. By one account they race them for a stake: if your pigeon gets ahead of mine, I will give you so much. R. Chama bar Oshaya: they lure other people's birds. Why does the Mishna need this besides dice? One relies on himself, the other on his pigeon. As with dice, what is recorded is whether the stake binds.",
+  "refs": [
+   "Sanhedrin 25a:13",
+   "Sanhedrin 25a:16",
+   "Sanhedrin 25a:18",
+   "Sanhedrin 25a:19",
+   "Sanhedrin 25b:1",
+   "Sanhedrin 25b:2"
+  ],
+  "features": {
+   "question": "pay",
+   "form": "bare"
+  },
+  "features_note": "Form: 'ליוני אתן לך כך וכך' (Rashi on Sanhedrin 25a:13:1). Control is left blank: whether the racer thinks it is in his own power is just what the Gemara weighs, 'בנקשא תליא מילתא, ואנא ידענא לנקושי טפי' (25b:2)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_pigeon_race",
+   "authority": "mishna_sanhedrin_24b",
+   "case": "pigeon_racers",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Sanhedrin 25a:18",
+    "Sanhedrin 25a:19",
+    "Sanhedrin 25b:1",
+    "Sanhedrin 25b:2"
+   ],
+   "quote_he": "דאי תנא תולה בדעת עצמו – התם הוא דלא גמר ומקני",
+   "note": "Had the Mishna taught only dice, one might have said that there he does not make up his mind to transfer, since he trusts himself, but that he who relies on his pigeon does; so it teaches the pigeon too. The word asmachta is Rashi's here, 'דהויא אסמכתא' (25a:18:1). The explanation goes with the view that dice are an asmachta, against Rav Sheshet. Tosafot use it to support Rashi on dice: it shows that what a man thinks is in his own power is more of an asmachta, not less, against Rabbeinu Tam (Sanhedrin 24b:19:1; Bava Metzia 74a:1:1; Eruvin 82a:4:1)."
+  },
+  {
+   "id": "p_mishna_pigeon_lure",
+   "authority": "mishna_sanhedrin_24b",
+   "case": "pigeon_racers",
+   "stance": "not_this_principle",
+   "according_to": "r_chama_b_oshaya",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 25a:13",
+    "Sanhedrin 25a:16"
+   ],
+   "quote_he": "רבי חמא בר אושעיא אמר: ״ארא״",
+   "note": "Rashi (25a:13:2): a bird trained to bring pigeons from their place, and there is robbery in it. He does not take it of a race, since that would be the same as dice (25a:16)."
+  },
+  {
+   "id": "p_rambam_pigeon",
+   "authority": "rambam",
+   "case": "pigeon_racers",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Testimony 10:4"
+   ],
+   "quote_he": "מפני שחזקתן שגוזלים יונים של אחרים בחנם"
+  },
+  {
+   "id": "p_sa_pigeon",
+   "authority": "shulchan_arukh",
+   "case": "pigeon_racers",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 34:16"
+   ],
+   "quote_he": "מפני שחזקתן שגוזלים יונים של אחרים",
+   "note": "He adds that those who race animals or birds for a stake are like dice players, disqualified if they have no other trade."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_pigeon_readings",
+   "type": "alternative_reading",
+   "from": "p_mishna_pigeon_lure",
+   "to": "p_mishna_pigeon_race",
+   "refs": [
+    "Sanhedrin 25a:14"
+   ],
+   "quote_he": "מאן דאמר: ״אי תקדמיה יונך ליון״, מאי טעמא לא אמר ״ארא״",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

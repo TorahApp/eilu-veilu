@@ -1,0 +1,197 @@
+{
+ "case": {
+  "id": "field_mortgage",
+  "title": "Field forfeited for a loan",
+  "summary": "One lends on the security of a field and says to the borrower: if you do not repay me within three years, it is mine. The Mishna says that it becomes his. Rav Huna says this of a promise made when the money is given; one made later is the next case. The Gemara asks how, if an asmachta does not acquire, and answers that the Mishna is R. Yose's or that he said 'acquire it from now'.",
+  "refs": [
+   "Bava Metzia 65b:2",
+   "Bava Metzia 66a:7",
+   "Bava Metzia 66a:10",
+   "Bava Metzia 66a:11",
+   "Bava Metzia 66a:12",
+   "Bava Metzia 66b:1",
+   "Bava Metzia 66b:17"
+  ],
+  "features": {
+   "question": "transfer",
+   "amount": "beyond",
+   "form": "bare",
+   "benefit": "received"
+  },
+  "features_note": "Whether the field passes: 'הרי היא שלי' (Bava Metzia 65b:2). Amount: Rabbeinu Tam names this case as an exaggeration (Tosafot on Bava Metzia 74a:1:1). Form: without 'from now', which is a case of its own (66b:1). Benefit: 'עשה לו טובה בהלואה' (Tosafot on Bava Metzia 66a:11:1). Holder is left blank: the Maggid Mishneh (Sales 11:2:1) disputes whether the lender counts as holding the field for this purpose."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_mortgage_yose",
+   "authority": "mishna_bm_65b",
+   "case": "field_mortgage",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 65b:2",
+    "Bava Metzia 66a:12"
+   ],
+   "quote_he": "מתניתין רבי יוסי היא, דאמר אסמכתא קניא"
+  },
+  {
+   "id": "p_mishna_mortgage_now",
+   "authority": "mishna_bm_65b",
+   "case": "field_mortgage",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 66b:1",
+    "Rashi on Bava Metzia 66b:1:1"
+   ],
+   "quote_he": "דאמר ליה קני מעכשיו",
+   "note": "On this answer the Mishna does not speak of the bare condition at all; its ruling is recorded in the case 'From now'."
+  },
+  {
+   "id": "p_huna_mortgage",
+   "authority": "rav_huna",
+   "case": "field_mortgage",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "received"
+     ]
+    },
+    "text": "where the condition is made when the money is given ('בשעת מתן מעות')"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66a:7"
+   ],
+   "quote_he": "בשעת מתן מעות – קנה הכל",
+   "note": "Tosafot (66a:11:1) say that by Rav Huna this is not an asmachta, or is a better one than others, since he lent on these terms; elsewhere an asmachta does not acquire for him, as the Gemara assumes in Nedarim 27b:4. The Ran there (27b:4:1) says instead that Rav Huna went back on this ruling, as Rav Nachman did."
+  },
+  {
+   "id": "p_nachman_mortgage_first",
+   "authority": "rav_nachman",
+   "case": "field_mortgage",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66a:7",
+    "Bava Metzia 66a:11"
+   ],
+   "quote_he": "אני אומר אסמכתא קניא",
+   "note": "His first view, given up: 'הדר אמר רב נחמן' (66a:10). Rashi (66a:11:1): 'הייתי רגיל לומר', but Minyumi turned me from it."
+  },
+  {
+   "id": "p_nachman_mortgage",
+   "authority": "rav_nachman",
+   "case": "field_mortgage",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66a:10",
+    "Bava Metzia 66b:17"
+   ],
+   "quote_he": "אפילו בשעת מתן מעות – לא קנה ולא כלום",
+   "note": "He adds that the field and the produce go back (66b:17). Rava objects from the Mishna (66a:10)."
+  },
+  {
+   "id": "p_minyumi_mortgage",
+   "authority": "minyumi",
+   "case": "field_mortgage",
+   "stance": "ein",
+   "according_to": "rav_nachman",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 66a:11"
+   ],
+   "quote_he": "ומניומי אמר: אסמכתא לא קניא"
+  },
+  {
+   "id": "p_rambam_mortgage",
+   "authority": "rambam",
+   "case": "field_mortgage",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 6:4"
+   ],
+   "quote_he": "הרי זה לא קנה מפני שהיא אסמכתא"
+  },
+  {
+   "id": "p_sa_mortgage",
+   "authority": "shulchan_arukh",
+   "case": "field_mortgage",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:9",
+    "Shulchan Arukh, Choshen Mishpat 73:17"
+   ],
+   "quote_he": "הוי אסמכתא ולא קנה",
+   "note": "He puts it of a field worth more than the loan, 'והוא שוה יותר'; the gloss adds that some call it an asmachta even where it is not. He says the same of a pledged object that is to be the lender's outright, 'שאם לא יפדנו לזמן פלו' יהיה מוחלט' (73:17). Where only the surplus is given 'from now' is a case of its own. The Rema (207:9) reports a view that it acquires even without 'from now' if at the start the borrower insisted on pledging only this land."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mortgage_readings",
+   "type": "alternative_reading",
+   "from": "p_mishna_mortgage_now",
+   "to": "p_mishna_mortgage_yose",
+   "refs": [
+    "Bava Metzia 66b:1"
+   ],
+   "quote_he": "איבעית אימא: דאמר ליה קני מעכשיו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_mortgage_yose",
+   "type": "follows_from",
+   "from": "p_mishna_mortgage_yose",
+   "to": "p_yose_bond",
+   "basis": "agreement",
+   "refs": [
+    "Bava Metzia 66a:12",
+    "Rashi on Bava Metzia 66a:12:1"
+   ],
+   "quote_he": "רבי יוסי היא, דאמר אסמכתא קניא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_mortgage_huna_nachman",
+   "type": "opposes",
+   "from": "p_huna_mortgage",
+   "to": "p_nachman_mortgage",
+   "refs": [
+    "Bava Metzia 66a:10"
+   ],
+   "quote_he": "הדר אמר רב נחמן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_mortgage_nachman",
+   "type": "alternative_reading",
+   "from": "p_nachman_mortgage",
+   "to": "p_nachman_mortgage_first",
+   "refs": [
+    "Bava Metzia 66a:10"
+   ],
+   "quote_he": "הדר אמר רב נחמן",
+   "evidence": "stam_attributes",
+   "note": "He changed his mind; not two reports of one view."
+  }
+ ]
+}

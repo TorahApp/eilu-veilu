@@ -1,0 +1,104 @@
+{
+ "case": {
+  "id": "mortgage_collect",
+  "title": "Collecting from the forfeited field",
+  "summary": "Granted that the pledged field does not become the lender's when the borrower fails to pay, may the lender at least collect his money from it, as if it were set aside for the debt?",
+  "refs": [
+   "Bava Metzia 66b:9",
+   "Bava Metzia 66b:10",
+   "Bava Metzia 66b:11"
+  ],
+  "features": {
+   "question": "transfer",
+   "amount": "loss",
+   "form": "bare",
+   "benefit": "received"
+  },
+  "features_note": "He would take only the value of his money: 'קונה בה כנגד מעותיו' (Rashi on Bava Metzia 66b:10:1), so nothing is beyond the debt. The rest as in the pledge of a field."
+ },
+ "positions": [
+  {
+   "id": "p_papa_collect_first",
+   "authority": "rav_papa",
+   "case": "mortgage_collect",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66b:9"
+   ],
+   "quote_he": "אף על גב דאמור רבנן אסמכתא לא קניא, אפותיקי הויא למיגבא מינה",
+   "note": "As first understood. The yes is not that an asmachta acquires, for he grants that it does not, but that the promise still sets the field aside to collect from. After the objections the Gemara explains his words otherwise."
+  },
+  {
+   "id": "p_papa_collect",
+   "authority": "rav_papa",
+   "case": "mortgage_collect",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 66b:11",
+    "Rashi on Bava Metzia 66b:11:2"
+   ],
+   "quote_he": "דאמר ליה לא יהא לך פרעון אלא מזו",
+   "note": "He made the field the only source of payment, apart from the asmachta: 'דבלאו אסמכתא נמי שווייה אפותיקי' (Rashi)."
+  },
+  {
+   "id": "p_zutra_collect",
+   "authority": "mar_zutra_b_rav_mari",
+   "case": "mortgage_collect",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 66b:10"
+   ],
+   "quote_he": "סוף סוף אסמכתא היא, ואסמכתא לא קניא",
+   "note": "Said to Ravina, of one who did say 'acquire it for collection'. Rashi (66b:10:2): he said it only on an 'if', and every 'if' is an asmachta."
+  },
+  {
+   "id": "p_rema_collect",
+   "authority": "rema",
+   "case": "mortgage_collect",
+   "stance": "yesh",
+   "conditions": "where he said that there would be no payment but from this",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:9"
+   ],
+   "quote_he": "וכן אם אמר ליה אם לא אפרע לך לא יהא לך פרעון אלא מזו הוי אפותיקי וקנה",
+   "note": "He may still pay him off with money. The Sma (207:20): though he said 'if', it is no asmachta for this. He notes that the Gemara's wording for Rav Papa has no 'if'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_collect_papa",
+   "type": "alternative_reading",
+   "from": "p_papa_collect",
+   "to": "p_papa_collect_first",
+   "refs": [
+    "Bava Metzia 66b:11"
+   ],
+   "quote_he": "אלא אפותיקי דאמר רב פפא, מאי היא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_collect",
+   "type": "opposes",
+   "from": "p_zutra_collect",
+   "to": "p_papa_collect_first",
+   "refs": [
+    "Bava Metzia 66b:10"
+   ],
+   "quote_he": "ואי אמר קני למיגבא מיניה – קני",
+   "evidence": "explicit"
+  }
+ ]
+}

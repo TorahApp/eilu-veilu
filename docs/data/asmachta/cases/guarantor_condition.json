@@ -1,0 +1,127 @@
+{
+ "case": {
+  "id": "guarantor_condition",
+  "title": "Guarantor on a condition",
+  "summary": "The guarantor adds a condition of his own: give him, and I will give you if such a thing happens. The Rambam and the Shulchan Arukh rule the same of one who guarantees to produce the borrower and adds that if he does not produce him he will pay.",
+  "refs": [
+   "Mishneh Torah, Creditor and Debtor 25:8",
+   "Mishneh Torah, Creditor and Debtor 25:14",
+   "Shulchan Arukh, Choshen Mishpat 131:10",
+   "Shulchan Arukh, Choshen Mishpat 131:12"
+  ],
+  "features": {
+   "question": "pay",
+   "form": "kinyan",
+   "holder": "self"
+  },
+  "features_note": "Form: 'אף על פי שקנו מידו' (Mishneh Torah, Creditor and Debtor 25:8). The texts do not say here whether he gains by being trusted."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_guarantor_cond",
+   "authority": "rambam",
+   "case": "guarantor_condition",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 25:8",
+    "Mishneh Torah, Creditor and Debtor 25:14"
+   ],
+   "quote_he": "אף על פי שקנו מידו לא נשתעבד מפני שהוא אסמכתא",
+   "note": "On a guarantor for the borrower's person he reports that some of the Geonim obliged him, and inclines to the view that it is an asmachta (25:14)."
+  },
+  {
+   "id": "p_sa_guarantor_cond",
+   "authority": "shulchan_arukh",
+   "case": "guarantor_condition",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 131:10",
+    "Shulchan Arukh, Choshen Mishpat 131:12"
+   ],
+   "quote_he": "אף על פי שקנו מידו לא נשתעבד מפני שהוא אסמכתא",
+   "note": "With 'from now' he is bound: 'שכל קנין מעכשיו אין בו משום אסמכתא'."
+  },
+  {
+   "id": "p_rema_guarantor_cond",
+   "authority": "rema",
+   "case": "guarantor_condition",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 131:10",
+    "Shulchan Arukh, Choshen Mishpat 131:12",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 131:19"
+   ],
+   "quote_he": "וי\"א דאין בערבות משום אסמכתא",
+   "note": "Reported as 'some say'; the printed source note is '(טור סי\"א בשם י\"א)'. The text of 131:10 does not set it off as a gloss, but the Sma (131:19) speaks of it together with the other views 'דמייתי מור\"ם אחר זה'. His account of it: since the Gemara binds a guarantor although every guarantee is an asmachta, they drew no line between one asmachta and another."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_guarantor_cond",
+   "type": "opposes",
+   "from": "p_rema_guarantor_cond",
+   "to": "p_sa_guarantor_cond",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 131:10"
+   ],
+   "quote_he": "וי\"א דאין בערבות משום אסמכתא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_guarantor_cond",
+   "type": "contradicts",
+   "from": "p_sa_guarantor_cond",
+   "to": "p_sa_guarantor",
+   "raised_by": "tur",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 131:20"
+    ],
+    "quote_he": "אבל הכא שתלה שיעבודו בתנאי לא גמר ומקני",
+    "evidence": "commentator",
+    "according_to": "tur",
+    "note": "An ordinary guarantor does not hang his obligation on anything else; here he hangs it on a condition, and relies on its not being met."
+   },
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 131:20"
+   ],
+   "quote_he": "ואע\"ג דכל ערב הוי אסמכתא שאני כל ערב דלא תלה שעבודו בדבר אחר",
+   "evidence": "commentator",
+   "note": "The Tur asks it of the Rambam's ruling (Choshen Mishpat 131), and the Sma brings it on the Shulchan Arukh, who copies the Rambam: every guarantee is an asmachta, and yet a guarantor is bound. Cited here from the Sma, who quotes him."
+  },
+  {
+   "id": "l_rambam_guarantor_cond",
+   "type": "contradicts",
+   "from": "p_rambam_guarantor_cond",
+   "to": "p_rambam_guarantor",
+   "raised_by": "tur",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 131:20"
+    ],
+    "quote_he": "אבל הכא שתלה שיעבודו בתנאי לא גמר ומקני",
+    "evidence": "commentator",
+    "according_to": "tur",
+    "note": "An ordinary guarantor does not hang his obligation on anything else, and for the pleasure of being trusted he makes up his mind; here he hangs it on a condition, and relies on its not being met."
+   },
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 131:20",
+    "Beit Yosef, Choshen Mishpat 131:13:1"
+   ],
+   "quote_he": "ואע\"ג דכל ערב הוי אסמכתא שאני כל ערב דלא תלה שעבודו בדבר אחר",
+   "evidence": "commentator",
+   "note": "The Tur quotes the Rambam on a guarantor who adds a condition, and goes on to ask how he differs from every guarantor. The Beit Yosef marks where the Rambam's words end and the Tur's begin. Cited here from the Sma, who quotes the Tur in slightly shorter form."
+  }
+ ]
+}

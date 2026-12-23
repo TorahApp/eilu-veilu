@@ -1,0 +1,194 @@
+{
+ "case": {
+  "id": "fallow_best",
+  "title": "Fallow field, paying the loss",
+  "summary": "A sharecropper writes: if I leave the field fallow and do not work it, I will pay from the best. He left it fallow. The field is assessed for what it could have yielded, and he pays.",
+  "refs": [
+   "Bava Metzia 104a:7",
+   "Bava Metzia 104a:8",
+   "Bava Metzia 73b:12",
+   "Bava Metzia 104b:10",
+   "Bava Metzia 109a:16"
+  ],
+  "features": {
+   "question": "pay",
+   "control": "own",
+   "amount": "loss",
+   "form": "bare",
+   "holder": "self"
+  },
+  "features_note": "Control: 'התם בידו' (Bava Metzia 73b:12). Amount: 'התם לא קא גזים' (104b:10), 'מאי דאפסיד – משלם' (109a:16). Form: it is written in his lease (104a:7), with no other act mentioned."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_best",
+   "authority": "mishna_bm_104a",
+   "case": "fallow_best",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 104a:7"
+   ],
+   "quote_he": "אם אוביר ולא אעביד אשלם במיטבא",
+   "note": "The Mishna does not mention asmachta. Rashi (104b:10:1): 'ולאו אסמכתא היא דהכי אפסדיה'. Rashi on Sanhedrin (24b:19:1) as printed gives it as an example of asmachta; Tosafot there call that a scribe's error for the promise of a thousand zuz. By Rav Hai Gaon, as the Kesef Mishneh reports (Sales 11:6:2), this too is an asmachta and binds by an enactment."
+  },
+  {
+   "id": "p_meir_best",
+   "authority": "r_meir",
+   "case": "fallow_best",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 104a:8"
+   ],
+   "quote_he": "אם אוביר ולא אעביד אשלם במיטבא",
+   "note": "Brought to show that R. Meir expounded the wording laymen use in their documents. He does not mention asmachta. Tosafot (104a:8:1): 'דהא לאו אסמכתא היא', so what he adds is that it holds even where it was not written."
+  },
+  {
+   "id": "p_rava_best",
+   "authority": "rava",
+   "case": "fallow_best",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "amount": [
+      "loss"
+     ]
+    },
+    "text": "where he does not exaggerate but pays what was lost"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 104b:10",
+    "Bava Metzia 109a:16"
+   ],
+   "quote_he": "התם לא קא גזים",
+   "note": "The Gemara's account of how Rava squares this Mishna with his rule."
+  },
+  {
+   "id": "p_ashi_best",
+   "authority": "rav_ashi",
+   "case": "fallow_best",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "control": [
+      "own"
+     ]
+    },
+    "text": "where it is in his power ('התם בידו')"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 73b:12"
+   ],
+   "quote_he": "ולרב אשי מאי שנא מהא דתנן",
+   "note": "The Gemara's account of how Rav Ashi squares this Mishna with his rule: 'התם בידו'."
+  },
+  {
+   "id": "p_rambam_best",
+   "authority": "rambam",
+   "case": "fallow_best",
+   "stance": "yesh",
+   "conditions": "where he did not set a fixed sum ('שלא פסק על עצמו דבר קצוב')",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 8:13"
+   ],
+   "quote_he": "התנה שישלם במיטבא ולפיכך גמר ושעבד עצמו",
+   "note": "His own words sound as if this is no asmachta: with a fixed sum it would be 'כאסמכתא', but here he made up his mind. The Kesef Mishneh (Sales 11:6:2) brings both explanations: that it is none, like Tosafot, and so he is bound by law; and the one he prefers, that it is an asmachta and he pays by an enactment."
+  },
+  {
+   "id": "p_sa_best",
+   "authority": "shulchan_arukh",
+   "case": "fallow_best",
+   "stance": "yesh",
+   "conditions": "only as much as the field could have yielded ('אלא נותן כפי מה שראויה לעשות בלבד')",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 328:2"
+   ],
+   "quote_he": "שמין אותה כמה היא ראויה לעשות ונותן לו חלקו",
+   "note": "He gives the liability without the written promise. The Be'er HaGolah (328:2) suggests that he left the wording out to teach that he owes it even if he did not write it. If he promised a thousand zuz he still owes only this."
+  },
+  {
+   "id": "p_rema_best",
+   "authority": "rema",
+   "case": "fallow_best",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "control": [
+      "own"
+     ],
+     "amount": [
+      "loss"
+     ]
+    },
+    "text": "in his power, and not exaggerated"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:13"
+   ],
+   "quote_he": "אם אוביר ולא אעבוד אשלם במיטב לא הוי אסמכתא וקניא",
+   "note": "In a gloss that begins 'ויש אומרים', from the Tur in the name of the Ri."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_best_gift",
+   "type": "contradicts",
+   "from": "p_rambam_best",
+   "to": "p_rambam_gift",
+   "raised_by": "tur",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kessef Mishneh on Mishneh Torah, Sales 11:6:2"
+    ],
+    "quote_he": "אלא דכל היכא דבידו ולא גזים קנסוהו רבנן",
+    "evidence": "commentator",
+    "according_to": "kesef_mishneh",
+    "note": "Following Rav Hai Gaon: this promise too is an asmachta, and he pays by an enactment, because the other relied on him. The Kesef Mishneh grants that the Rambam's words in Hiring 8:13 sound as if it were no asmachta at all, and explains them otherwise."
+   },
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Sales 11:6:2"
+   ],
+   "quote_he": "כתב הטור לא חילק בין היכא שהוא בידו אם לאו וזה תימה דבגמרא מחלק בזה",
+   "evidence": "commentator",
+   "note": "The Kesef Mishneh brings the Tur's question: the Rambam's general rule about 'if' draws no line between what is in one's power and what is not, though the Gemara does, on this very promise. Cited here from the Kesef Mishneh, who quotes him."
+  },
+  {
+   "id": "l_rambam_best",
+   "type": "rules_like",
+   "from": "p_rambam_best",
+   "to": "p_mishna_best",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Hiring 8:13:1"
+   ],
+   "quote_he": "המקבל שדה מחבירו וכו'. משנה",
+   "evidence": "commentator"
+  }
+ ]
+}

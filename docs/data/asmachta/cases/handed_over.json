@@ -1,0 +1,58 @@
+{
+ "case": {
+  "id": "handed_over",
+  "title": "Handed over on an asmachta",
+  "summary": "Something did not pass because it was promised on an asmachta, but it has since come into the other's hand. Must he give it back?",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 207:10"
+  ],
+  "features": {
+   "form": "bare",
+   "holder": "claimant"
+  },
+  "features_note": "Holder: 'אע\"ג שבא לידו' (the Rema in Choshen Mishpat 207:10). Form: 'שלא קנה משום אסמכתא', so with none of the forms that remove one. The rest is blank, since he says it of 'any thing'."
+ },
+ "positions": [
+  {
+   "id": "p_rema_handed",
+   "authority": "rema",
+   "case": "handed_over",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:10"
+   ],
+   "quote_he": "וכן בכל דבר שלא קנה משום אסמכתא אע\"ג שבא לידו צריך להחזיר משום דהוי בטעות",
+   "note": "From the Mordechai and the Nimukei Yosef: he handed it over by mistake. The Rema then brings those who dispute it, and does not decide here."
+  },
+  {
+   "id": "p_rosh_handed",
+   "authority": "rosh",
+   "case": "handed_over",
+   "stance": "yesh",
+   "according_to": "rema",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:10"
+   ],
+   "quote_he": "ויש חולקים ואומרים דאם בא ליד הקונה קנה ולא הוי מחילה או נתינה בטעות",
+   "note": "The Rema cites the Rosh and the Rivash. By them only the produce the lender ate after the three years goes back, since on a loan it looks somewhat like interest. The yes here is because of the handing over; the promise by itself did not bind."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_handed",
+   "type": "opposes",
+   "from": "p_rosh_handed",
+   "to": "p_rema_handed",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:10"
+   ],
+   "quote_he": "ויש חולקים ואומרים דאם בא ליד הקונה קנה",
+   "evidence": "commentator"
+  }
+ ]
+}

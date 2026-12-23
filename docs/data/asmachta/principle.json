@@ -1,0 +1,472 @@
+{
+ "id": "asmachta",
+ "he": "אסמכתא",
+ "en": "Asmachta: whether a commitment made on a condition the speaker expects will never be put to the test ('if I do not pay by such a day, the field is yours'; 'if I leave the field fallow, I will pay a thousand zuz') binds him once the condition is met. Some hold that an asmachta acquires, some that it does not, since he never made up his mind to it; and some commitments of this shape are said not to be an asmachta at all. Yes: in that case the commitment binds (the thing passes, the sum is owed, the right is lost), whether because an asmachta acquires or because this is not one; the row's note or conditions say which. No: it does not bind. Not covered: the unrelated sense of the word, a verse used as a support for a rabbinic law (אסמכתא בעלמא), and conditions in general (תנאי) except where a source sets them against asmachta.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "transfer",
+   "pay",
+   "forfeit",
+   "vow"
+  ],
+  "control": [
+   "own",
+   "recipient",
+   "others",
+   "chance"
+  ],
+  "amount": [
+   "loss",
+   "beyond"
+  ],
+  "form": [
+   "bare",
+   "kinyan",
+   "from_now",
+   "bet_din",
+   "clause"
+  ],
+  "benefit": [
+   "received",
+   "trusted",
+   "already"
+  ],
+  "holder": [
+   "self",
+   "claimant",
+   "third",
+   "court",
+   "laid_out"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the commitment is",
+   "values": {
+    "transfer": "a thing passes to the other, or is pledged to him (קני)",
+    "pay": "he will pay a sum (אשלם)",
+    "forfeit": "he loses money or a right of his own (מחול לך)",
+    "vow": "a vow (נדר)"
+   }
+  },
+  "control": {
+   "label": "whether the condition is in his power",
+   "values": {
+    "own": "in his own power, or so he thinks (בידו)",
+    "recipient": "in the hands of the one who would gain (בדעת הקונה)",
+    "others": "it depends on third parties (לאו בידו)",
+    "chance": "in no one's power, as a throw of dice (לאו בידו כלל)"
+   }
+  },
+  "amount": {
+   "label": "how much he promised",
+   "values": {
+    "loss": "no more than what the other lost or is owed (לא גזים)",
+    "beyond": "more than that, an exaggeration (גוזמא)"
+   }
+  },
+  "form": {
+   "label": "how it was done",
+   "values": {
+    "bare": "words or a deed only",
+    "kinyan": "an act of acquisition (קנו מידו)",
+    "from_now": "he said 'from now' (מעכשיו)",
+    "bet_din": "an act of acquisition before an important court (בית דין חשוב)",
+    "clause": "the deed says 'not like an asmachta' (דלא כאסמכתא)"
+   }
+  },
+  "benefit": {
+   "label": "what he got for the promise",
+   "values": {
+    "received": "a loan or favour given him at that time (בשעת מתן מעות)",
+    "trusted": "another parted with money on his word at that time (בההוא הנאה דקא מהימן ליה)",
+    "already": "the loan had already been given (לאחר מתן מעות)"
+   }
+  },
+  "holder": {
+   "label": "who holds what was promised",
+   "values": {
+    "self": "he himself",
+    "claimant": "the other party already (תחת ידו)",
+    "third": "a third party (שליש)",
+    "court": "the court",
+    "laid_out": "laid out between them (על הדף)"
+   }
+  }
+ },
+ "search_terms": [
+  "אסמכת(?:א|ות)",
+  "לא גמר ומקנ[יה]",
+  "לא גמר (?:בלבו )?(?:להקנותו|והקנ[הי])",
+  "(?:משחק|משחקים|משחקין) בקוב?יא",
+  "אם אוביר"
+ ],
+ "cases": [
+  "bond_third_party",
+  "deposit_double",
+  "deposit_forfeit",
+  "field_mortgage",
+  "field_after_loan",
+  "field_from_now",
+  "borrower_signs",
+  "pledge_surplus",
+  "handed_over",
+  "mortgage_collect",
+  "debt_wine",
+  "wine_agent",
+  "fallow_best",
+  "fallow_thousand",
+  "planter_loss",
+  "dice",
+  "pigeon_racers",
+  "dice_credit",
+  "guarantor",
+  "guarantor_condition",
+  "warranty_guarantor",
+  "court_rights",
+  "kinyan_in_court",
+  "court_nothing_left",
+  "conditional_gift",
+  "from_now_general",
+  "movables_lien",
+  "penalty_clause",
+  "compromise_pledge",
+  "match_fine",
+  "charity_vow",
+  "fast_vow"
+ ],
+ "open_questions": [
+  {
+   "q": "In whose power must the condition be for it to be an asmachta? By Rav Ashi's case, what is not in his power is the asmachta and working the field, which is in his power, is not (Bava Metzia 73b:11-74a:1). By Rashi on dice, it is the reverse: he relies on its being in his power, while a dice player, who knows it is not, makes up his mind to it (Sanhedrin 24b:19:1). Tosafot make three classes: wholly in his power, not in his power but in others', and not in anyone's (Sanhedrin 24b:19:1; Bava Metzia 74a:1:1), and the Rema writes them out as 'ויש אומרים' (Choshen Mishpat 207:13). The Tur wonders that the Rambam draws no such line, and the Kesef Mishneh answers from Rav Hai Gaon (Sales 11:6:2).",
+   "refs": [
+    "Bava Metzia 73b:12",
+    "Bava Metzia 74a:1",
+    "Rashi on Sanhedrin 24b:19:1",
+    "Tosafot on Sanhedrin 24b:19:1",
+    "Tosafot on Bava Metzia 74a:1:1",
+    "Shulchan Arukh, Choshen Mishpat 207:13",
+    "Kessef Mishneh on Mishneh Torah, Sales 11:6:2"
+   ]
+  },
+  {
+   "q": "Did Rav rule like R. Yose or not? Bava Batra 168a:15 has 'הלכה כרבי יוסי' and Nedarim 27b:6 'אין הלכה כרבי יוסי', from the same chain of tradition. Tosafot (Bava Batra 168a:15:1) correct the first by the second, and then ask how Rav Nachman, who passed it on, could himself have ruled at first that the pledged field passes. They answer that there the lender holds the field, while here only a third party holds the bond; and also that the loan was given on those very terms, not merely to make the other rely on his words. So the question that is left is which text is right: Tosafot say that most copies read as they do, but the printed text does not.",
+   "refs": [
+    "Bava Batra 168a:15",
+    "Nedarim 27b:6",
+    "Tosafot on Bava Batra 168a:15:1",
+    "Bava Metzia 66a:11"
+   ]
+  },
+  {
+   "q": "The Shulchan Arukh writes that a vow binds even as an asmachta (Choshen Mishpat 207:19; Yoreh De'ah 258:10, of charity), and brings in Orach Chayim 562:13, as 'יש מי שאומר', that a vow to fast 'if I do not go to such a place' is an asmachta. The Magen Avraham (562:16) finds it forced to tell the two apart, since a fast is compared to charity, and offers that 'there is one who says' is written to show that many dispute it, so that one should be strict. Is that what the Shulchan Arukh meant, or does he hold the view he brings?",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:19",
+    "Shulchan Arukh, Yoreh De'ah 258:10",
+    "Shulchan Arukh, Orach Chayim 562:13",
+    "Magen Avraham 562:16"
+   ]
+  },
+  {
+   "q": "In Choshen Mishpat 21:1 one who agreed, with an act of acquisition, to lose his claim if he does not come on a set day and swear, loses it, and no important court is mentioned; the Rema adds that without the act of acquisition it is an asmachta. How does this fit with the important court of 207:15? The Shach (21:5:1) reports that the Sma asks for an important court and 'from now' in the first half of the seif, and that the Bach disagrees: since no money is clearly taken from anyone, an act of acquisition is enough. The Taz (21:2) answers that no important court is needed in this whole siman, since this is no asmachta: the two sides dispute the facts, and he means that after that day he will believe the other. The case was not mapped.",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 21:1",
+    "Shulchan Arukh, Choshen Mishpat 207:15",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 21:5:1",
+    "Turei Zahav on Shulchan Arukh, Choshen Mishpat 21:2"
+   ]
+  },
+  {
+   "q": "Why does the Rambam call dice winnings rabbinic robbery (Robbery and Lost Property 6:10), if the view that they are an asmachta was rejected? The Maggid Mishneh (6:10:1) asks it, leaves it for further study, and points to Shabbat 149b for support. The Gra (207:36) writes that the Rambam does rule like Rami bar Chama, that it is an asmachta; but the Rambam disqualifies only a player with no other trade (Testimony 10:4), which in the Gemara goes with the other reason (Sanhedrin 24b:20).",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 207:36",
+    "Mishneh Torah, Testimony 10:4",
+    "Sanhedrin 24b:20",
+    "Mishneh Torah, Robbery and Lost Property 6:10",
+    "Maggid Mishneh on Mishneh Torah, Robbery and Lost Property 6:10:1"
+   ]
+  },
+  {
+   "q": "Why does the clause 'not like an asmachta' work for a lien on movables (Bava Batra 44b:4; Choshen Mishpat 113:1) and not for a penalty (207:18)? The Beit Yosef (207:23:1) brings the Rosh and others that it does not help a penalty, and a Gaon that it shows he made up his mind; and he says that the Rashbam's words on Rav Chisda's clause lean to the Gaon. The Gra (207:59) answers that the lien is not a real asmachta, 'דלא הוי אסמכתא ממש', since the loan was given mainly on the land, and the movables go with it; the clause is only there so that no one will say it was written as a form. And in a compromise with pledges the clause is enough by itself (Choshen Mishpat 12:19), which the Shach (12:26:1) sets against 207:18 and leaves for further study.",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 207:59",
+    "Shulchan Arukh, Choshen Mishpat 12:19",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 12:26:1",
+    "Bava Batra 44b:4",
+    "Shulchan Arukh, Choshen Mishpat 113:1",
+    "Shulchan Arukh, Choshen Mishpat 207:18",
+    "Beit Yosef, Choshen Mishpat 207:23:1"
+   ]
+  },
+  {
+   "q": "Why does the loan not make the borrower's promise of his field binding, as being trusted does for the guarantor (Bava Batra 173b:15)? Tosafot (Bava Metzia 66a:11:1) say that the favour of the loan makes this asmachta better than others, and yet by the ruling it acquires only with 'from now' (Mishneh Torah, Creditor and Debtor 6:4; Choshen Mishpat 207:9).",
+   "refs": [
+    "Bava Batra 173b:15",
+    "Bava Metzia 66a:10",
+    "Tosafot on Bava Metzia 66a:11:1",
+    "Mishneh Torah, Creditor and Debtor 6:4",
+    "Shulchan Arukh, Choshen Mishpat 207:9"
+   ]
+  },
+  {
+   "q": "Is Rav Papa's last word, that the field passes where the borrower 'is particular about the land' (Bava Metzia 66b:8), the ruling? Nothing in the passage rejects it, and the Rema brings a view like it by Tosafot's explanation (Choshen Mishpat 207:9; Tosafot 66b:7:1; the Gra, 207:21); but neither the Rambam (Creditor and Debtor 6:4) nor the Shulchan Arukh (207:9) mentions any of the signs where he rules on the pledged field. And how did the sages of Nehardea report in Rav Nachman's name that it passes 'at its time' (66b:2), when his last view is that it does not pass at all (66a:10)?",
+   "refs": [
+    "Bava Metzia 66b:8",
+    "Bava Metzia 66b:2",
+    "Bava Metzia 66a:10",
+    "Tosafot on Bava Metzia 66b:7:1",
+    "Mishneh Torah, Creditor and Debtor 6:4",
+    "Shulchan Arukh, Choshen Mishpat 207:9",
+    "Beur HaGra on Shulchan Arukh, Choshen Mishpat 207:21"
+   ]
+  },
+  {
+   "q": "How far does the ruling on an important court reach (Nedarim 27b:8)? By a Gaon and the Rif, and so the Rashba, only to one who left his documents with the court (Maggid Mishneh, Sales 11:13:1); by Tosafot (Bava Metzia 66a:11:1) and Rashi there (Nedarim 27b:8:1), to every asmachta. The Rambam (Sales 11:13) and the Shulchan Arukh (207:15) require that the documents be left with the court; yet the Shulchan Arukh sends those who agree on a fine to an important court (207:17), and the Rema brings the view that nothing need be left there. The commentators also differ over what the Rif holds of 'from now' without a court (Beit Yosef 207:19:1).",
+   "refs": [
+    "Nedarim 27b:8",
+    "Maggid Mishneh on Mishneh Torah, Sales 11:13:1",
+    "Tosafot on Bava Metzia 66a:11:1",
+    "Rashi on Nedarim 27b:8:1",
+    "Mishneh Torah, Sales 11:13",
+    "Shulchan Arukh, Choshen Mishpat 207:15",
+    "Shulchan Arukh, Choshen Mishpat 207:17",
+    "Beit Yosef, Choshen Mishpat 207:19:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Berakhot 41b:3",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Pesachim 81b:10",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Pesachim 96b:13",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Yoma 74a:8",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Yoma 80b:7",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Sukkah 6a:8",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Sukkah 28b:5",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Taanit 27a:2",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Moed Katan 3a:9",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Moed Katan 3a:22",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Chagigah 4a:8",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Yevamot 21a:13",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Yevamot 24a:3",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Yevamot 52b:7",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Yevamot 72a:9",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Yevamot 100b:10",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Nedarim 49a:5",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Kiddushin 78a:6",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Bava Metzia 88b:1",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Bava Batra 160b:9",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Sanhedrin 83a:4",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Avodah Zarah 38a:1",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Menachot 92b:20",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Chullin 17b:7",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Chullin 64b:1",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Chullin 77a:15",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Meilah 11b:17",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Meilah 15a:10",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Niddah 25a:20",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Niddah 28a:11",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Niddah 46b:7",
+   "reason": "A verse as a support for a rabbinic law (אסמכתא בעלמא): the other sense of the word."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 34:24",
+   "reason": "Disqualification and repentance of dice players and the like: laws of witnesses, not whether the stake binds."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 34:31",
+   "reason": "Disqualification and repentance of dice players and the like: laws of witnesses, not whether the stake binds."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 92:3",
+   "reason": "Who is suspected on an oath: laws of oaths."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 42:10",
+   "reason": "The clause 'not like an asmachta' decides how doubtful wording in a deed is read, not whether a promise binds."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 54:1",
+   "reason": "Only the heading of the siman names asmachta; the seif is about a new deed or a receipt after part payment."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 85:3",
+   "reason": "The Rema mentions a deed under suspicion of asmachta only as an excuse for having borrowed from one's own debtor."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 129:8",
+   "reason": "The Rema, from a responsum of the Rashba: a guarantor for a borrower's asmachta is bound though the borrower is not. It belongs here and was left for later."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 190:11",
+   "reason": "Selling a field while pressing for the rest of the price: whether the sale is complete, not an asmachta."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 8:3",
+   "reason": "Selling a field while pressing for the rest of the price: whether the sale is complete, not an asmachta."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 8:5",
+   "reason": "Selling a field while pressing for the rest of the price: whether the sale is complete, not an asmachta."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 206:4",
+   "reason": "The Rema on agreeing to sell at a future valuation: mainly an agreement in words (קנין דברים); asmachta is a second reason."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 207:1",
+   "reason": "Only the heading of the siman names asmachta; the seif is about an ordinary condition."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 207:8",
+   "reason": "An agent's unclear answer to the seller: the seller did not rely on it. Not a promise on a condition of his own."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 11:12",
+   "reason": "An agent's unclear answer to the seller: the seller did not rely on it. Not a promise on a condition of his own."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 6:1",
+   "reason": "The produce eaten from a field sold by an asmachta: laws of interest."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 6:7",
+   "reason": "The produce eaten from a pledge, compared with a field sold by an asmachta: laws of interest."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 207:20",
+   "reason": "An unconditional obligation, set against asmachta: there is no condition to rule on."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 11:15",
+   "reason": "An unconditional obligation, set against asmachta: there is no condition to rule on."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 209:2",
+   "reason": "Selling the unknown contents of a house or box, compared to dice: the buyer does not rely on it."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 232:10",
+   "reason": "Whether a slave who plays dice is a faulty purchase: laws of mistaken sale."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 250:18",
+   "reason": "A dying man's gift by deed: whether he meant to give only through the deed, not an asmachta."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 250:21",
+   "reason": "A dying man's gift by deed: whether he meant to give only through the deed, not an asmachta."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 8:10",
+   "reason": "A dying man's gift by deed: whether he meant to give only through the deed, not an asmachta."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 8:12",
+   "reason": "A dying man's gift by deed: whether he meant to give only through the deed, not an asmachta."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 370:1",
+   "reason": "The heading names dice players; the seif is about those who fly pigeons."
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 4:33",
+   "reason": "The clause 'not like an asmachta' in the wording of a ketubah."
+  }
+ ]
+}
