@@ -1,0 +1,202 @@
+{
+ "id": "kavana",
+ "he": "מצוות צריכות כוונה",
+ "en": "Intent to fulfil a commandment (mitzvot tzrichot kavana): does one who does the act of a commandment, but not in order to fulfil it, still fulfil it? Each case says which of three questions it answers: does he himself fulfil it without that intent (לצאת); must one who blows or reads for others intend to discharge them (להוציא); and does he transgress 'do not add' without intending the commandment (לעבור). Yes: in that case the intent is needed, and without it he does not fulfil it, does not discharge the hearer, or does not transgress. No: it is not needed. A yes to one question is not a yes to another. One who means not to fulfil it, or does not know what he is hearing or eating, is a separate question: even one who does not require intent may say that he has not fulfilled it, and such a row is marked as not this principle. Left out: attention to the meaning of the words (כוונת הלב in the first verse of Shema or in prayer), except where a source ties it to this question; intent in offerings (לשמה, פיגול); intent for a forbidden act, which has its own map (דבר שאינו מתכוין); and work done for the sake of a commandment, as in making tefillin or fringes (לשמה).",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "latzet",
+   "motzi",
+   "laavor"
+  ],
+  "act": [
+   "eating",
+   "hearing",
+   "words",
+   "object"
+  ],
+  "level": [
+   "torah",
+   "rabbinic"
+  ],
+  "intent": [
+   "other",
+   "unaware",
+   "against"
+  ],
+  "time": [
+   "in",
+   "out"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "latzet": "does he fulfil it himself? (לצאת)",
+    "motzi": "must the one who blows or reads intend to discharge the hearer? (משמיע)",
+    "laavor": "does he transgress 'do not add'? (לעבור)"
+   }
+  },
+  "act": {
+   "label": "what the commandment is done with",
+   "values": {
+    "eating": "eating (אכילה)",
+    "hearing": "blowing, or hearing a blast, a reading or a blessing (שמיעה)",
+    "words": "saying or reading it himself (קריאה, אמירה)",
+    "object": "wearing, dwelling in or applying a thing (tefillin, sukkah, blood)"
+   }
+  },
+  "level": {
+   "label": "level of law",
+   "values": {
+    "torah": "Torah law",
+    "rabbinic": "rabbinic law"
+   }
+  },
+  "intent": {
+   "label": "what he had in mind (the one whose intent is asked about: the hearer, or in the question of discharging, the blower or reader)",
+   "values": {
+    "other": "he means the act, but not to fulfil the commandment (or not for this hearer)",
+    "unaware": "he does not know the day or the thing (סבור שהוא חול או שאין זו מצה)",
+    "against": "he means not to fulfil it, or means another thing (מתכוין שלא לצאת)"
+   }
+  },
+  "time": {
+   "label": "in the commandment's time",
+   "values": {
+    "in": "in its time (בזמנו)",
+    "out": "outside its time (שלא בזמנו)"
+   }
+  }
+ },
+ "search_terms": [
+  "צריכ(?:ות|ין|ה) כוונה",
+  "צריכות כונה",
+  "(?:נתכו?ון|נתכוין|נתכוונו|יתכוין|מתכוין|כיון|כוון לבו|כון (?:את )?לבו) (?:שלא )?לצאת",
+  "דעתו שלא לצאת",
+  "מכונים שלא לצאת",
+  "(?:מצה|המגי?לה) בלא כו?ונה",
+  "(?:להוציא|שיכוין להוציא) השומע",
+  "המתעסק בתקיעת",
+  "ולא כיו?ו?ן לבו"
+ ],
+ "cases": [
+  "any_mitzva",
+  "shema_reading",
+  "passerby_shofar",
+  "forced_matza",
+  "matza_unaware",
+  "shofar_music",
+  "shofar_practice",
+  "hearer_and_blower",
+  "hearer_no_intent",
+  "megilla_writing",
+  "megilla_heard",
+  "lettuce_twice",
+  "maror_unintended",
+  "tefillin_two_pairs",
+  "tefillin_add_in_time",
+  "tefillin_add_out_of_time",
+  "sukkah_eighth",
+  "blood_added",
+  "contrary_intent",
+  "beer_blessing",
+  "prayer_overheard",
+  "havdala_twice",
+  "blessing_heard",
+  "omer_told"
+ ],
+ "open_questions": [
+  {
+   "q": "Must one intend to fulfil the rest of Shema too? The Shulchan Arukh rules that commandments need intent (Orach Chayim 60:4), and in the next se'if that one who was reading in the Torah, or proofreading these passages, has fulfilled the rest even without directing his heart, if he did in the first verse (60:5). The Magen Avraham (60:4) answers that 60:5 is about attention to the words, and that intent to fulfil is needed throughout. He also finds the other reading in the Kesef Mishneh and in the Rambam's wording: intent to fulfil is needed only in the first verse. The Mishnah Berurah (60:11) gives the first and reports the second as 'some say'. The Gra (60:5:1) says that the Rashba wondered at the ruling; the Rashba's words were not read for this map.",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 60:4",
+    "Shulchan Arukh, Orach Chayim 60:5",
+    "Magen Avraham 60:4",
+    "Mishnah Berurah 60:11",
+    "Kessef Mishneh on Mishneh Torah, Reading the Shema 2:1:1",
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 60:5:1"
+   ]
+  },
+  {
+   "q": "Why can one who told a friend tonight's count of the omer not count again with a blessing (Orach Chayim 489:4), if commandments need intent (60:4)? The Gra says that the se'if follows the view that they do not. The Taz calls it only a warning beforehand. The Magen Avraham (489:8, 489:10) says that perhaps it is out of regard for that view, so as not to risk a blessing in vain, and the Mishnah Berurah (489:22) explains it so. The Beit Yosef (489:2:1) takes the ruling from the Abudraham, who does not mention intent. Which of these is the Shulchan Arukh's own reason, he does not say.",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 489:4",
+    "Shulchan Arukh, Orach Chayim 60:4",
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 489:4:1",
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 489:7",
+    "Magen Avraham 489:8",
+    "Magen Avraham 489:10",
+    "Mishnah Berurah 489:22",
+    "Beit Yosef, Orach Chayim 489:2:1"
+   ]
+  },
+  {
+   "q": "Is the Rambam's text on matza right? He rules that one forced to eat matza has fulfilled it (Leavened and Unleavened Bread 6:3) and that the shofar needs intent (Shofar 2:4). The Maggid Mishneh offers a difference and then doubts the text, since he had seen no one who separates one commandment from another in this. The Ran does separate them, by the enjoyment of eating.",
+   "refs": [
+    "Mishneh Torah, Leavened and Unleavened Bread 6:3",
+    "Mishneh Torah, Shofar, Sukkah and Lulav 2:4",
+    "Maggid Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 2:4:2",
+    "Ran on Rosh Hashanah 7b:5"
+   ]
+  },
+  {
+   "q": "Who fulfils it when forced to eat matza? For the Ra'ah, one who knows that it is Pesach and matza, but not one who does not know (Ran on Rosh Hashanah 7b:3). Rabbeinu Yerucham, in the name of Tosafot (Beit Yosef 475:23:1), says the reverse: one who thought it was chametz has fulfilled it, but one who knew and did not want to eat it has not, since he means not to fulfil it. The Shulchan Arukh (475:4) rules on the Ra'ah's side about knowledge, and the Magen Avraham (475:14) says that even one who knew and refused has fulfilled it. Yet elsewhere the Shulchan Arukh says that one who means not to fulfil a commandment does not (Orach Chayim 6:4, 296:7). Is eating different there too? The Magen Avraham's reason, that he ate and enjoyed it, suggests so.",
+   "refs": [
+    "Ran on Rosh Hashanah 7b:3",
+    "Beit Yosef, Orach Chayim 475:23:1",
+    "Shulchan Arukh, Orach Chayim 475:4",
+    "Magen Avraham 475:14",
+    "Shulchan Arukh, Orach Chayim 6:4",
+    "Shulchan Arukh, Orach Chayim 296:7"
+   ]
+  },
+  {
+   "q": "Do rabbinic commandments need intent? The Magen Avraham (60:3), citing the Radbaz, limits the Shulchan Arukh's ruling to commandments of Torah law. The Mishnah Berurah (60:10) says that several places in the Shulchan Arukh, and the Gra on 489, seem to disagree; the Shulchan Arukh does require intent for the megilla (690:13), and so does the Rambam (Scroll of Esther 2:5), of which the Maggid Mishneh says that perhaps all agree about it. Tosafot (Rosh Hashanah 28a:17:1) say that Rava did not cite the baraita on the bitter herb because one might have thought that only rabbinic commandments do without intent.",
+   "refs": [
+    "Magen Avraham 60:3",
+    "Mishnah Berurah 60:10",
+    "Shulchan Arukh, Orach Chayim 690:13",
+    "Mishneh Torah, Scroll of Esther and Hanukkah 2:5",
+    "Maggid Mishneh on Mishneh Torah, Scroll of Esther and Hanukkah 2:5:1",
+    "Tosafot on Rosh Hashanah 28a:17:1"
+   ]
+  },
+  {
+   "q": "Does the Shulchan Arukh's ruling on lettuce rest on this question? One who has only bitter herb for the first dipping says both blessings then and eats it again without a blessing (Orach Chayim 475:2). That is Rav Chisda's practice (Pesachim 115a:1-2), and Tosafot (115a:1:1) infer from it that intent is needed. The se'if gives no reason, so it is not a row.",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 475:2",
+    "Pesachim 115a:1",
+    "Pesachim 115a:2",
+    "Tosafot on Pesachim 115a:1:1"
+   ]
+  },
+  {
+   "q": "One who took beer for wine and corrected himself at the end: the Shulchan Arukh quotes 'some say' that he has fulfilled it (Orach Chayim 209:1). Tosafot (Berakhot 12a:20:1) report that the Rif is lenient because the Gemara's question is unsettled, and that the Ri is strict. A lenient ruling out of doubt says nothing about intent, so neither the Rif nor the se'if is a row.",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 209:1",
+    "Tosafot on Berakhot 12a:20:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 63:4",
+   "reason": "Attention in the first verse of Shema: he says that even one who holds that commandments do not need intent agrees there, so it is a separate requirement."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 167:7",
+   "reason": "Drying the hands between hearing the blessing over bread and eating: an interruption, not intent."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 3:1",
+   "reason": "Slaughter of ordinary animals needs no intent: a condition of valid slaughter, not the fulfilment of a commandment."
+  }
+ ]
+}

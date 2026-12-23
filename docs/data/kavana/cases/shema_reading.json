@@ -1,0 +1,129 @@
+{
+ "case": {
+  "id": "shema_reading",
+  "title": "Reading when Shema came",
+  "summary": "One was reading the passage of Shema in the Torah when its time came. The Mishna: if he directed his heart, he has fulfilled it. To what: to fulfilling it, or only to reading, where he had been proofreading?",
+  "refs": [
+   "Berakhot 13a:16",
+   "Berakhot 13a:22",
+   "Berakhot 13a:23",
+   "Berakhot 13a:24",
+   "Rosh Hashanah 28b:2",
+   "Rosh Hashanah 28b:3"
+  ],
+  "features": {
+   "question": "latzet",
+   "act": "words",
+   "level": "torah",
+   "intent": "other",
+   "time": "in"
+  },
+  "features_note": "'יצא' (Berakhot 13a:16). He is reading ('היה קורא בתורה'), for study or to correct the scroll ('בקורא להגיה', 13a:24). The Rambam derives the duty from a verse (Reading the Shema 1:1). 'והגיע זמן המקרא' (Berakhot 13a:16)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_shema",
+   "authority": "mishna_berakhot_13a",
+   "case": "shema_reading",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Berakhot 13a:16",
+    "Berakhot 13a:22"
+   ],
+   "quote_he": "שמע מינה מצות צריכות כוונה"
+  },
+  {
+   "id": "p_mishna_shema_read",
+   "authority": "mishna_berakhot_13a",
+   "case": "shema_reading",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Berakhot 13a:23",
+    "Berakhot 13a:24",
+    "Rosh Hashanah 28b:3"
+   ],
+   "quote_he": "בקורא להגיה",
+   "note": "'Directed his heart' means to read. Rashi: a proofreader does not intend even to read (Berakhot 13a:24:1). Tosafot: he reads the words as they are spelled, and must read them with their proper vowels (13a:24:1)."
+  },
+  {
+   "id": "p_rambam_shema",
+   "authority": "rambam",
+   "case": "shema_reading",
+   "stance": "split",
+   "conditions": "needed in the first verse; for the rest, even one who was proofreading has fulfilled it",
+   "conditions_evidence": "commentator",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Reading the Shema 2:1",
+    "Kessef Mishneh on Mishneh Torah, Reading the Shema 2:1:1"
+   ],
+   "quote_he": "דאיכא כוונה גמורה בפסוק ראשון שאר פרשיות אפילו קראן להגיה לית לן בה",
+   "note": "The Rambam's words: 'אפלו היה קורא בתורה כדרכו או מגיה את הפרשיות האלו בעונת קריאה יצא והוא שכון לבו בפסוק ראשון'. The Kesef Mishneh takes the intent for the first verse from the baraita about attention of the heart, and reads the Mishna by it. The Magen Avraham (60:4) finds in the Rambam's wording too that intent to fulfil is needed only there: 'וכ\"מ לשון הרמב\"ם'."
+  },
+  {
+   "id": "p_sa_shema",
+   "authority": "shulchan_arukh",
+   "case": "shema_reading",
+   "stance": "not_this_principle",
+   "according_to": "magen_avraham",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 60:4",
+    "Shulchan Arukh, Orach Chayim 60:5"
+   ],
+   "quote_he": "היינו שיכוין לצאת אבל כוונת הלב שישים על לבו מה שהוא אומר א\"צ אלא בפ' ראשון",
+   "note": "Intent to fulfil it is needed throughout, by 60:4; this se'if is about attention to the words, which is needed only in the first verse. So too the Mishnah Berurah (60:11), who also reports the other reading."
+  },
+  {
+   "id": "p_sa_shema_km",
+   "authority": "shulchan_arukh",
+   "case": "shema_reading",
+   "stance": "split",
+   "conditions": "needed in the first verse; the rest is fulfilled without it",
+   "conditions_evidence": "commentator",
+   "according_to": "kesef_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Reading the Shema 2:1:1",
+    "Shulchan Arukh, Orach Chayim 60:5",
+    "Magen Avraham 60:4"
+   ],
+   "quote_he": "דאיכא כוונה גמורה בפסוק ראשון שאר פרשיות אפילו קראן להגיה לית לן בה",
+   "note": "The Kesef Mishneh, R. Karo's own commentary, says this of the Rambam's words, which the se'if copies. The Magen Avraham infers from it that one who intended to fulfil only the first verse has fulfilled it all: 'משמע דס\"ל דאפי' לא כיון לצאת רק בפ' ראשון יצא'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_shema_km",
+   "type": "alternative_reading",
+   "from": "p_sa_shema_km",
+   "to": "p_sa_shema",
+   "refs": [
+    "Magen Avraham 60:4"
+   ],
+   "quote_he": "ובכ\"מ פ\"ב משמע דס\"ל דאפי' לא כיון לצאת רק בפ' ראשון יצא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shema_defeat",
+   "type": "defeats_inference",
+   "from": "p_mishna_shema_read",
+   "to": "p_mishna_shema",
+   "refs": [
+    "Berakhot 13a:23"
+   ],
+   "quote_he": "מאי ״אם כוון לבו״ — לקרות",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

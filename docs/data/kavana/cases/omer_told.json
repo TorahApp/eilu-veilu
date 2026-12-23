@@ -1,0 +1,97 @@
+{
+ "case": {
+  "id": "omer_told",
+  "title": "Telling a friend the count",
+  "summary": "At dusk a friend asks what tonight's count of the omer is. If he answers \"today is so many\", can he still count with a blessing?",
+  "refs": [
+   "Shulchan Arukh, Orach Chayim 489:4"
+  ],
+  "features": {
+   "question": "latzet",
+   "act": "words"
+  },
+  "features_note": "He says the count ('אם יאמר לו היום כך וכך', Orach Chayim 489:4). His intent is blank, since the Gra and the Taz differ on it. Whether counting today is Torah law is disputed (Beit Yosef 489:2:1), so the level is blank."
+ },
+ "positions": [
+  {
+   "id": "p_sa_omer_gra",
+   "authority": "shulchan_arukh",
+   "case": "omer_told",
+   "stance": "ein",
+   "according_to": "gra",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 489:4:1",
+    "Shulchan Arukh, Orach Chayim 489:4"
+   ],
+   "quote_he": "למ\"ד מצו' א\"צ כוונה",
+   "note": "The Shulchan Arukh: 'אינו יכול לחזור ולמנו' בברכה'. The Gra says this is by the view that commandments do not need intent. The Beit Yosef (489:2:1) quotes the ruling from the Abudraham, who draws it ('ולפיכך') from the Rambam's words that one who counted without a blessing has fulfilled it."
+  },
+  {
+   "id": "p_sa_omer_taz",
+   "authority": "shulchan_arukh",
+   "case": "omer_told",
+   "stance": "not_this_principle",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 489:7"
+   ],
+   "quote_he": "אלא ודאי דזה דומה למתכוין שלא לצא'",
+   "note": "Answering a question is like meaning not to fulfil it, so even if intent is not needed he has not fulfilled it, and he counts again with a blessing ('ודאי לא יצא וצריך לחזור ולמנות בברכ''); the se'if only warns him beforehand to avoid it."
+  },
+  {
+   "id": "p_sa_omer_ma",
+   "authority": "shulchan_arukh",
+   "case": "omer_told",
+   "stance": "not_this_principle",
+   "according_to": "magen_avraham",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 489:8",
+    "Magen Avraham 489:10"
+   ],
+   "quote_he": "ואפשר כיון דאסור לברך ברכה לבטלה אם היה סתם אסור לברך שני' כיון די\"א מצות א\"צ כוונ'",
+   "note": "Said on the Rema's gloss at 489:3; on this se'if the Magen Avraham refers back to it (489:10). Intent is needed, but a second blessing might be in vain, since some say that it is not; so the ruling is about the blessing and does not decide the question. The Mishnah Berurah (489:22) explains the se'if so: 'לענין ברכה צריך להחמיר ולחוש להך דעה'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_omer_taz",
+   "type": "alternative_reading",
+   "from": "p_sa_omer_taz",
+   "to": "p_sa_omer_gra",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Orach Chayim 489:7"
+   ],
+   "quote_he": "דכאן לא מזהיר אלא לכתחל'",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_omer_ma",
+   "type": "alternative_reading",
+   "from": "p_sa_omer_ma",
+   "to": "p_sa_omer_gra",
+   "refs": [
+    "Magen Avraham 489:8"
+   ],
+   "quote_he": "כיון די\"א מצות א\"צ כוונ'",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_omer_ma_taz",
+   "type": "alternative_reading",
+   "from": "p_sa_omer_ma",
+   "to": "p_sa_omer_taz",
+   "refs": [
+    "Magen Avraham 489:8"
+   ],
+   "quote_he": "אסור לברך שני'",
+   "evidence": "commentator"
+  }
+ ]
+}

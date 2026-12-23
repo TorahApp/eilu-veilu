@@ -1,0 +1,76 @@
+{
+ "case": {
+  "id": "sukkah_eighth",
+  "title": "Sukkah on the eighth day",
+  "summary": "One sleeps in the sukkah on the eighth day, not for the commandment. If commandments do not need intent, does he transgress \"do not add\"?",
+  "refs": [
+   "Rosh Hashanah 28b:8",
+   "Rosh Hashanah 28b:9",
+   "Rosh Hashanah 28b:23",
+   "Rosh Hashanah 28b:24",
+   "Eruvin 96a:5"
+  ],
+  "features": {
+   "question": "laavor",
+   "act": "object",
+   "level": "torah",
+   "intent": "other",
+   "time": "out"
+  },
+  "features_note": "'ילקה' (Rosh Hashanah 28b:8): lashes, so Torah law. Rashi: 'שלא לשום מצוה' (28b:8:2). The eighth day is after its time (28b:9, 28b:24)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_sukkah_time",
+   "authority": "rava",
+   "case": "sukkah_eighth",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh Hashanah 28b:9"
+   ],
+   "quote_he": "מצות אינו עובר עליהן אלא בזמנן",
+   "note": "His first answer: outside its time he does not transgress at all. Rav Shemen bar Abba objects from the priestly blessing (28b:10), the Gemara defends it, and then Rava's other answer is given."
+  },
+  {
+   "id": "p_rava_sukkah",
+   "authority": "rava",
+   "case": "sukkah_eighth",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "laavor"
+     ],
+     "time": [
+      "out"
+     ]
+    },
+    "text": "to transgress outside the commandment's time"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh Hashanah 28b:24"
+   ],
+   "quote_he": "שלא בזמנו — בעי כוונה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_sukkah_alt",
+   "type": "alternative_reading",
+   "from": "p_rava_sukkah_time",
+   "to": "p_rava_sukkah",
+   "refs": [
+    "Rosh Hashanah 28b:9"
+   ],
+   "quote_he": "שאני אומר: מצות אינו עובר עליהן אלא בזמנן",
+   "evidence": "explicit"
+  }
+ ]
+}

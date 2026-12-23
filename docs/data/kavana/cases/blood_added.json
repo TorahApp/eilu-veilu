@@ -1,0 +1,90 @@
+{
+ "case": {
+  "id": "blood_added",
+  "title": "Four applications for one",
+  "summary": "Blood that needs one application was mixed with blood that needs four. R. Yehoshua: if he gives four, he transgresses \"do not add\", though he does not mean the extra ones for the firstborn.",
+  "refs": [
+   "Rosh Hashanah 28b:15",
+   "Rosh Hashanah 28b:16",
+   "Rosh Hashanah 28b:23",
+   "Rosh Hashanah 28b:24"
+  ],
+  "features": {
+   "question": "laavor",
+   "act": "object",
+   "level": "torah",
+   "intent": "other",
+   "time": "in"
+  },
+  "features_note": "'הרי הוא עובר על ״בל תוסיף״' (Rosh Hashanah 28b:16). Rashi: the extra ones are not meant for the firstborn (28b:24:1). 'בזמנו' (28b:24)."
+ },
+ "positions": [
+  {
+   "id": "p_yehoshua_blood",
+   "authority": "r_yehoshua",
+   "case": "blood_added",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Rosh Hashanah 28b:16",
+    "Rosh Hashanah 28b:24"
+   ],
+   "quote_he": "והא מתן דמים לרבי יהושע, דלעבור ולא בעי כוונה",
+   "note": "R. Eliezer answers that 'do not add' is said only of the blood by itself (28b:17), which is another question."
+  },
+  {
+   "id": "p_rava_blood_first",
+   "authority": "rava",
+   "case": "blood_added",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh Hashanah 28b:23"
+   ],
+   "quote_he": "לעבור — בעי כוונה",
+   "note": "His first wording, for every case of adding. The Gemara objects from R. Yehoshua and Rava's words are restated."
+  },
+  {
+   "id": "p_rava_blood",
+   "authority": "rava",
+   "case": "blood_added",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "laavor"
+     ],
+     "time": [
+      "in"
+     ]
+    },
+    "text": "to transgress in the commandment's time"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh Hashanah 28b:24"
+   ],
+   "quote_he": "לעבור, בזמנו — לא בעי כוונה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_blood_alt",
+   "type": "alternative_reading",
+   "from": "p_rava_blood",
+   "to": "p_rava_blood_first",
+   "refs": [
+    "Rosh Hashanah 28b:24"
+   ],
+   "quote_he": "אלא אמר רבא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

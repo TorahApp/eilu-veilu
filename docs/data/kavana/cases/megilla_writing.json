@@ -1,0 +1,77 @@
+{
+ "case": {
+  "id": "megilla_writing",
+  "title": "Copying or proofreading the megilla",
+  "summary": "One read the megilla while copying it, expounding it or proofreading it. If he directed his heart he has fulfilled the reading, and if not he has not.",
+  "refs": [
+   "Megillah 17a:10",
+   "Megillah 18b:10"
+  ],
+  "features": {
+   "question": "latzet",
+   "act": "words",
+   "level": "rabbinic",
+   "intent": "other"
+  },
+  "features_note": "'היה כותבה, דורשה ומגיהה' (Megillah 17a:10). The Rambam: 'מצות עשה מדברי סופרים' (Scroll of Esther 1:1)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_megilla",
+   "authority": "mishna_megillah_17a",
+   "case": "megilla_writing",
+   "stance": "yesh",
+   "according_to": "rambam",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Megillah 17a:10",
+    "Maggid Mishneh on Mishneh Torah, Scroll of Esther and Hanukkah 2:5:1"
+   ],
+   "quote_he": "ופי' רבינו אם כוון לבו לצאת",
+   "note": "The Mishna says only 'אם כוון לבו'; the Maggid Mishneh points out that the Rambam explains it as intent to fulfil the commandment."
+  },
+  {
+   "id": "p_rambam_megilla",
+   "authority": "rambam",
+   "case": "megilla_writing",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Scroll of Esther and Hanukkah 2:5",
+    "Mishneh Torah, Scroll of Esther and Hanukkah 2:6"
+   ],
+   "quote_he": "אם כון את לבו לצאת בקריאה זו יצא ואם לא כון לבו לא יצא",
+   "note": "The Maggid Mishneh adds that perhaps all agree about the megilla ('ואולי שהכל מודים במגילה')."
+  },
+  {
+   "id": "p_sa_megilla",
+   "authority": "shulchan_arukh",
+   "case": "megilla_writing",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 690:13"
+   ],
+   "quote_he": "אם כוון לבו לצאת ידי חובתו יצא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_megilla",
+   "type": "rules_like",
+   "from": "p_sa_megilla",
+   "to": "p_mishna_megilla",
+   "according_to": "gra",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 690:13:1"
+   ],
+   "quote_he": "כמ\"ד מצות צריכות כוונה ומתני' לצאת י\"ח",
+   "evidence": "commentator"
+  }
+ ]
+}

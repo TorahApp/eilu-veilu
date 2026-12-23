@@ -14,3 +14,4 @@ import EiluVeilu.Chazaka
 import EiluVeilu.Asmachta
 import EiluVeilu.ZehVazehGorem
 import EiluVeilu.Migo
+import EiluVeilu.Kavana

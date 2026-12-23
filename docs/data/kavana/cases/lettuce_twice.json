@@ -1,0 +1,153 @@
+{
+ "case": {
+  "id": "lettuce_twice",
+  "title": "Lettuce dipped twice",
+  "summary": "On Pesach night they bring lettuce, which he dips before the meal, and then matza and lettuce again. Why eat it twice?",
+  "refs": [
+   "Pesachim 114a:10",
+   "Pesachim 114b:1",
+   "Pesachim 114b:2",
+   "Pesachim 114b:6",
+   "Pesachim 114b:7",
+   "Pesachim 114b:12",
+   "Pesachim 115a:1",
+   "Pesachim 115a:2"
+  ],
+  "features": {
+   "question": "latzet",
+   "act": "eating",
+   "level": "rabbinic",
+   "intent": "other"
+  },
+  "features_note": "'ודילמא לא איכוון למרור' (Pesachim 114b:1): he eats the first as a vegetable. Tosafot on Rosh Hashanah 28a:17:1 place this discussion in vegetables of rabbinic law ('בירקות דרבנן')."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_lettuce",
+   "authority": "mishna_pesachim_114a",
+   "case": "lettuce_twice",
+   "stance": "yesh",
+   "according_to": "reish_lakish",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 114b:1"
+   ],
+   "quote_he": "זאת אומרת מצות צריכות כוונה"
+  },
+  {
+   "id": "p_mishna_lettuce_children",
+   "authority": "mishna_pesachim_114a",
+   "case": "lettuce_twice",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 114b:2",
+    "Pesachim 114b:3"
+   ],
+   "quote_he": "כי היכי דליהוי היכירא לתינוקות",
+   "note": "Perhaps commandments do not need intent, and the second dipping is so that the children will notice."
+  },
+  {
+   "id": "p_yose_lettuce",
+   "authority": "r_yose",
+   "case": "lettuce_twice",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 114b:6",
+    "Pesachim 114b:7"
+   ],
+   "quote_he": "אם כן, מאי ״מצוה״",
+   "note": "R. Yose: though he dipped lettuce, it is a commandment to bring lettuce again. The Gemara tries the children for him too, and rejects it because he says 'a commandment'."
+  },
+  {
+   "id": "p_rl_lettuce",
+   "authority": "reish_lakish",
+   "case": "lettuce_twice",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Pesachim 114b:1",
+    "Pesachim 114b:6"
+   ],
+   "quote_he": "אמר ריש לקיש: זאת אומרת מצות צריכות כוונה",
+   "note": "He infers it from the Mishna. When a baraita is brought against him, the Gemara defends him: 'תנאי היא' (114b:6). Tosafot too take it as his view: 'כר\"ל דבעי כוונה' (115a:1:1)."
+  },
+  {
+   "id": "p_huna_lettuce",
+   "authority": "rav_huna",
+   "case": "lettuce_twice",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 114b:12:1"
+   ],
+   "quote_he": "רב הונא סבר כריש לקיש דבעי כוונה",
+   "note": "Rav Huna has him bless over the bitter herb only at the second eating (Pesachim 114b:12)."
+  },
+  {
+   "id": "p_chisda_lettuce",
+   "authority": "rav_chisda",
+   "case": "lettuce_twice",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 115a:1:1"
+   ],
+   "quote_he": "רב חסדא נמי נראה דסבר כר\"ל דבעי כוונה",
+   "note": "Rav Chisda has him say both blessings at the first eating and eat again without a blessing (Pesachim 115a:1). Tosafot argue that if he did not require intent he would say that the first eating is enough."
+  },
+  {
+   "id": "p_gemara_lettuce",
+   "authority": "gemara_pesachim_115a",
+   "case": "lettuce_twice",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 115a:1:1",
+    "Pesachim 115a:2"
+   ],
+   "quote_he": "וסתמא דמסדר הש\"ס סבר הכי מדאיצטריך לפסוק כרב חסדא",
+   "note": "Tosafot infer it from the ruling 'והלכתא כוותיה דרב חסדא': if intent were not needed, it would be plain that he does not bless at the second eating."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_lettuce_defeat",
+   "type": "defeats_inference",
+   "from": "p_mishna_lettuce_children",
+   "to": "p_mishna_lettuce",
+   "refs": [
+    "Pesachim 114b:2"
+   ],
+   "quote_he": "ממאי? דילמא: לעולם מצות אין צריכות כוונה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_lettuce_maror",
+   "type": "same_dispute_as",
+   "from": "lettuce_twice",
+   "to": "maror_unintended",
+   "refs": [
+    "Pesachim 114b:6"
+   ],
+   "quote_he": "תנאי היא",
+   "evidence": "stam_attributes",
+   "note": "The baraita 'אכלן בלא מתכוין — יצא' is brought against Reish Lakish, and the answer is that Tannaim dispute it: R. Yose holds like him. Rashi: this Tanna does not require intent and R. Yose does (114b:6:1)."
+  }
+ ]
+}

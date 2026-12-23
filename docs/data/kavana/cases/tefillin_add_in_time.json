@@ -1,0 +1,111 @@
+{
+ "case": {
+  "id": "tefillin_add_in_time",
+  "title": "Second pair, in its time",
+  "summary": "The same dispute, explained another way: both hold that he fulfils the commandment without intent, and they dispute whether one who wears a second pair without intent transgresses \"do not add\".",
+  "refs": [
+   "Eruvin 96a:1",
+   "Eruvin 96a:2"
+  ],
+  "features": {
+   "question": "laavor",
+   "act": "object",
+   "level": "torah",
+   "intent": "other",
+   "time": "in"
+  },
+  "features_note": "'לעבור משום ״בל תוסיף״' (Eruvin 96a:1). Shabbat is taken as a time for tefillin, as in the previous explanation (Rashi on 96a:2:1 sets the next one apart by this). The rest as in the previous case."
+ },
+ "positions": [
+  {
+   "id": "p_tk_add",
+   "authority": "tk_eruvin_95a",
+   "case": "tefillin_add_in_time",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "laavor"
+     ]
+    },
+    "text": "to transgress 'do not add'"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 96a:1"
+   ],
+   "quote_he": "דתנא קמא סבר: לעבור משום ״בל תוסיף״ לא בעי כוונה",
+   "branch": "They dispute intent to transgress (Eruvin 96a:1)"
+  },
+  {
+   "id": "p_rg_add",
+   "authority": "rabban_gamliel",
+   "case": "tefillin_add_in_time",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "laavor"
+     ]
+    },
+    "text": "to transgress 'do not add'"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 96a:1"
+   ],
+   "quote_he": "ורבן גמליאל סבר: לעבור משום ״בל תוסיף״ בעי כוונה",
+   "branch": "They dispute intent to transgress (Eruvin 96a:1)"
+  },
+  {
+   "id": "p_tk_add_agreed",
+   "authority": "tk_eruvin_95a",
+   "case": "tefillin_add_in_time",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 96a:2"
+   ],
+   "quote_he": "דכולי עלמא לא לעבור בעי כוונה ולא לצאת בעי כוונה",
+   "note": "In the explanation the Gemara rejects: in its time, both hold that he transgresses without intent.",
+   "branch": "They dispute intent outside its time (Eruvin 96a:2-3)"
+  },
+  {
+   "id": "p_rg_add_agreed",
+   "authority": "rabban_gamliel",
+   "case": "tefillin_add_in_time",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 96a:2"
+   ],
+   "quote_he": "דכולי עלמא לא לעבור בעי כוונה ולא לצאת בעי כוונה",
+   "note": "In the explanation the Gemara rejects: in its time, both hold that he transgresses without intent.",
+   "branch": "They dispute intent outside its time (Eruvin 96a:2-3)"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tk_rg_add",
+   "type": "opposes",
+   "from": "p_tk_add",
+   "to": "p_rg_add",
+   "refs": [
+    "Eruvin 96a:1"
+   ],
+   "quote_he": "והכא לעבור משום ״בל תוסיף״ קמיפלגי",
+   "evidence": "stam_attributes",
+   "branch": "They dispute intent to transgress (Eruvin 96a:1)"
+  }
+ ]
+}

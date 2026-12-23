@@ -1,0 +1,2568 @@
+{
+ "principle": "kavana",
+ "schema": {
+  "question": [
+   "latzet",
+   "motzi",
+   "laavor"
+  ],
+  "act": [
+   "eating",
+   "hearing",
+   "words",
+   "object"
+  ],
+  "level": [
+   "torah",
+   "rabbinic"
+  ],
+  "intent": [
+   "other",
+   "unaware",
+   "against"
+  ],
+  "time": [
+   "in",
+   "out"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what the ruling answers",
+   "values": {
+    "latzet": "does he fulfil it himself? (לצאת)",
+    "motzi": "must the one who blows or reads intend to discharge the hearer? (משמיע)",
+    "laavor": "does he transgress 'do not add'? (לעבור)"
+   }
+  },
+  "act": {
+   "label": "what the commandment is done with",
+   "values": {
+    "eating": "eating (אכילה)",
+    "hearing": "blowing, or hearing a blast, a reading or a blessing (שמיעה)",
+    "words": "saying or reading it himself (קריאה, אמירה)",
+    "object": "wearing, dwelling in or applying a thing (tefillin, sukkah, blood)"
+   }
+  },
+  "level": {
+   "label": "level of law",
+   "values": {
+    "torah": "Torah law",
+    "rabbinic": "rabbinic law"
+   }
+  },
+  "intent": {
+   "label": "what he had in mind (the one whose intent is asked about: the hearer, or in the question of discharging, the blower or reader)",
+   "values": {
+    "other": "he means the act, but not to fulfil the commandment (or not for this hearer)",
+    "unaware": "he does not know the day or the thing (סבור שהוא חול או שאין זו מצה)",
+    "against": "he means not to fulfil it, or means another thing (מתכוין שלא לצאת)"
+   }
+  },
+  "time": {
+   "label": "in the commandment's time",
+   "values": {
+    "in": "in its time (בזמנו)",
+    "out": "outside its time (שלא בזמנו)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/Kavana.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [
+  "p_rava_general_ramban",
+  "p_rava_music_ramban",
+  "p_baraita_music_bark",
+  "p_mishna_lettuce_children",
+  "p_sa_omer_ma"
+ ],
+ "frames": {
+  "bahag/tur": {
+   "authority": "bahag",
+   "reader": "tur",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bahag_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_pesachim_114b/plain": {
+   "authority": "baraita_pesachim_114b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_baraita_maror"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_rh_28b/plain": {
+   "authority": "baraita_rh_28b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_baraita_hearer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gemara_pesachim_115a/tosafot": {
+   "authority": "gemara_pesachim_115a",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gemara_lettuce"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_megillah_17a/rambam": {
+   "authority": "mishna_megillah_17a",
+   "reader": "rambam",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_megilla"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_rh_27b/rosh": {
+   "authority": "mishna_rh_27b",
+   "reader": "rosh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_passerby_rosh"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chananel/tur": {
+   "authority": "r_chananel",
+   "reader": "tur",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chananel_general",
+    "p_chananel_music"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua/plain": {
+   "authority": "r_yehoshua",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehoshua_blood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yose/plain": {
+   "authority": "r_yose",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_yose_hearer",
+    "p_yose_hearer_self",
+    "p_yose_lettuce"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_zeira/plain": {
+   "authority": "r_zeira",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_zeira_hearer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_zeira/ramban": {
+   "authority": "r_zeira",
+   "reader": "ramban",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_zeira_general_ramban",
+    "p_zeira_hearer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raah/beit_yosef": {
+   "authority": "raah",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "intent"
+   ],
+   "rows": [
+    "p_raah_against"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raah/maggid_mishneh": {
+   "authority": "raah",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_raah_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raah/ran": {
+   "authority": "raah",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_raah_matza"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain [They dispute intent to fulfil (Eruvin 95b:21-22)]": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": "They dispute intent to fulfil (Eruvin 95b:21-22)",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rg_tefillin"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain [They dispute intent to transgress (Eruvin 96a:1)]": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": "They dispute intent to transgress (Eruvin 96a:1)",
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rg_add",
+    "p_rg_fulfil_add"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rg_fulfil_add",
+     "p_rg_add"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rashi [They dispute intent to fulfil (Eruvin 95b:21-22)]": {
+   "authority": "rabban_gamliel",
+   "reader": "rashi",
+   "branch": "They dispute intent to fulfil (Eruvin 95b:21-22)",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rg_tefillin_rashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rashi [They dispute intent to transgress (Eruvin 96a:1)]": {
+   "authority": "rabban_gamliel",
+   "reader": "rashi",
+   "branch": "They dispute intent to transgress (Eruvin 96a:1)",
+   "kept": [],
+   "paired": true,
+   "verdict": "fits",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rg_add",
+    "p_rg_fulfil_add"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rg_fulfil_add",
+     "p_rg_add"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "question"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbeinu_yerucham/beit_yosef": {
+   "authority": "rabbeinu_yerucham",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yerucham_unaware"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbeinu_yonah/plain": {
+   "authority": "rabbeinu_yonah",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "act"
+   ],
+   "rows": [
+    "p_yonah_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbeinu_yonah/beit_yosef": {
+   "authority": "rabbeinu_yonah",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "act"
+   ],
+   "rows": [
+    "p_yonah_words"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rambam_blessing",
+    "p_rambam_hearer",
+    "p_rambam_hearer_self",
+    "p_rambam_matza",
+    "p_rambam_megilla",
+    "p_rambam_passerby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_passerby",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_hearer"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_hearer_self"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_megilla"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_writing.time": "out",
+      "passerby_shofar.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/beit_yosef": {
+   "authority": "rambam",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rambam_blessing",
+    "p_rambam_general",
+    "p_rambam_hearer",
+    "p_rambam_hearer_self",
+    "p_rambam_matza",
+    "p_rambam_megilla",
+    "p_rambam_passerby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_general",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_passerby",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_hearer"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_hearer_self"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_megilla"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {
+      "any_mitzva.act": "hearing"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "any_mitzva.time": "out",
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_writing.time": "out",
+      "passerby_shofar.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/kesef_mishneh": {
+   "authority": "rambam",
+   "reader": "kesef_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rambam_blessing",
+    "p_rambam_hearer",
+    "p_rambam_hearer_self",
+    "p_rambam_matza",
+    "p_rambam_megilla",
+    "p_rambam_passerby"
+   ],
+   "unplaced": [
+    "p_rambam_shema"
+   ],
+   "clashing_pairs": [
+    [
+     "p_rambam_passerby",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_hearer"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_hearer_self"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_megilla"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_writing.time": "out",
+      "passerby_shofar.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rambam_blessing",
+    "p_rambam_hearer",
+    "p_rambam_hearer_self",
+    "p_rambam_matza",
+    "p_rambam_megilla",
+    "p_rambam_passerby",
+    "p_rambam_practice"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_practice",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_passerby",
+     "p_rambam_matza"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_hearer"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_hearer_self"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_megilla"
+    ],
+    [
+     "p_rambam_matza",
+     "p_rambam_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_writing.time": "out",
+      "passerby_shofar.time": "out",
+      "shofar_practice.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/ran": {
+   "authority": "rambam",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "question",
+    "act"
+   ],
+   "rows": [
+    "p_rambam_blessing",
+    "p_rambam_hearer",
+    "p_rambam_hearer_self",
+    "p_rambam_matza_ran",
+    "p_rambam_megilla",
+    "p_rambam_passerby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_matza_ran",
+     "p_rambam_passerby"
+    ],
+    [
+     "p_rambam_matza_ran",
+     "p_rambam_hearer"
+    ],
+    [
+     "p_rambam_matza_ran",
+     "p_rambam_hearer_self"
+    ],
+    [
+     "p_rambam_matza_ran",
+     "p_rambam_megilla"
+    ],
+    [
+     "p_rambam_matza_ran",
+     "p_rambam_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_writing.time": "out",
+      "passerby_shofar.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/ran": {
+   "authority": "rashba",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_chisda/tosafot": {
+   "authority": "rav_chisda",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chisda_lettuce"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_hai/rabbeinu_yonah": {
+   "authority": "rav_hai",
+   "reader": "rabbeinu_yonah",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_hai_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/tosafot": {
+   "authority": "rav_huna",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_huna_lettuce"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_sherira/tur": {
+   "authority": "rav_sherira",
+   "reader": "tur",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sherira_general",
+    "p_sherira_hearer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain #p_rava_sukkah": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_rava_sukkah"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "time"
+   ],
+   "rows": [
+    "p_rava_blood",
+    "p_rava_general",
+    "p_rava_music",
+    "p_rava_sukkah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_general",
+     "p_rava_sukkah"
+    ],
+    [
+     "p_rava_music",
+     "p_rava_sukkah"
+    ],
+    [
+     "p_rava_sukkah",
+     "p_rava_blood"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "any_mitzva.time": "in",
+      "shofar_music.time": "in"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain #p_rava_sukkah_time": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_rava_sukkah_time"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question",
+    "time"
+   ],
+   "rows": [
+    "p_rava_blood",
+    "p_rava_general",
+    "p_rava_music"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/plain": {
+   "authority": "reish_lakish",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rl_lettuce"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/tosafot": {
+   "authority": "ri",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ri_prayer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/plain": {
+   "authority": "rif",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rif_hearer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/rosh": {
+   "authority": "rif",
+   "reader": "rosh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rif_general",
+    "p_rif_hearer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ritz_giat/tur": {
+   "authority": "ritz_giat",
+   "reader": "tur",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_giat_general",
+    "p_giat_music"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/plain": {
+   "authority": "rosh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rosh_general",
+    "p_rosh_hearer",
+    "p_rosh_hearer_self"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/beit_yosef": {
+   "authority": "rosh",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_rosh_general",
+    "p_rosh_hearer",
+    "p_rosh_hearer_self",
+    "p_rosh_maror"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuels_father_message/rava": {
+   "authority": "shmuels_father_message",
+   "reader": "rava",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_message_matza"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_sa_blessing",
+    "p_sa_general",
+    "p_sa_hearer",
+    "p_sa_hearer_self",
+    "p_sa_matza",
+    "p_sa_megilla",
+    "p_sa_megilla_heard",
+    "p_sa_music",
+    "p_sa_passerby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_general",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_passerby",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {
+      "any_mitzva.act": "hearing"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "any_mitzva.time": "out",
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_heard.time": "out",
+      "megilla_writing.time": "out",
+      "passerby_shofar.time": "out",
+      "shofar_music.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/gra": {
+   "authority": "shulchan_arukh",
+   "reader": "gra",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_sa_blessing",
+    "p_sa_general",
+    "p_sa_hearer",
+    "p_sa_hearer_self",
+    "p_sa_matza",
+    "p_sa_matza_gra",
+    "p_sa_megilla",
+    "p_sa_megilla_heard",
+    "p_sa_music",
+    "p_sa_omer_gra",
+    "p_sa_passerby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_matza_gra",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_matza_gra",
+     "p_sa_passerby"
+    ],
+    [
+     "p_sa_matza_gra",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_matza_gra",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_matza_gra",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_matza_gra",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_matza_gra",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_matza_gra",
+     "p_sa_blessing"
+    ],
+    [
+     "p_sa_omer_gra",
+     "p_sa_general"
+    ],
+    [
+     "p_sa_omer_gra",
+     "p_sa_passerby"
+    ],
+    [
+     "p_sa_omer_gra",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_omer_gra",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_omer_gra",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_omer_gra",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_omer_gra",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_omer_gra",
+     "p_sa_blessing"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_passerby",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act",
+      "level"
+     ],
+     "fill": {
+      "any_mitzva.act": "hearing",
+      "omer_told.level": "torah"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "act",
+      "intent"
+     ],
+     "fill": {
+      "any_mitzva.act": "hearing",
+      "omer_told.intent": "against"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "any_mitzva.time": "out",
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_heard.time": "out",
+      "megilla_writing.time": "out",
+      "omer_told.time": "in",
+      "passerby_shofar.time": "out",
+      "shofar_music.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/kesef_mishneh": {
+   "authority": "shulchan_arukh",
+   "reader": "kesef_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_sa_blessing",
+    "p_sa_general",
+    "p_sa_hearer",
+    "p_sa_hearer_self",
+    "p_sa_matza",
+    "p_sa_megilla",
+    "p_sa_megilla_heard",
+    "p_sa_music",
+    "p_sa_passerby"
+   ],
+   "unplaced": [
+    "p_sa_shema_km"
+   ],
+   "clashing_pairs": [
+    [
+     "p_sa_general",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_passerby",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {
+      "any_mitzva.act": "hearing"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "any_mitzva.time": "out",
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_heard.time": "out",
+      "megilla_writing.time": "out",
+      "passerby_shofar.time": "out",
+      "shofar_music.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/magen_avraham": {
+   "authority": "shulchan_arukh",
+   "reader": "magen_avraham",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question",
+    "act",
+    "level"
+   ],
+   "rows": [
+    "p_sa_blessing",
+    "p_sa_general_ma",
+    "p_sa_hearer",
+    "p_sa_hearer_self",
+    "p_sa_matza",
+    "p_sa_matza_ma",
+    "p_sa_megilla",
+    "p_sa_megilla_heard",
+    "p_sa_music",
+    "p_sa_passerby"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_general_ma",
+     "p_sa_general_ma"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_matza_ma"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_passerby"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_general_ma",
+     "p_sa_blessing"
+    ],
+    [
+     "p_sa_matza_ma",
+     "p_sa_passerby"
+    ],
+    [
+     "p_sa_matza_ma",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_matza_ma",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_matza_ma",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_matza_ma",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_matza_ma",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_matza_ma",
+     "p_sa_blessing"
+    ],
+    [
+     "p_sa_passerby",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act",
+      "level"
+     ],
+     "fill": {
+      "any_mitzva.act": "object"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "level",
+      "time"
+     ],
+     "fill": {
+      "any_mitzva.time": "out",
+      "blessing_heard.level": "torah",
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_heard.time": "in",
+      "megilla_writing.time": "in",
+      "passerby_shofar.level": "torah",
+      "passerby_shofar.time": "out",
+      "shofar_music.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/turei_zahav": {
+   "authority": "shulchan_arukh",
+   "reader": "turei_zahav",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_sa_blessing",
+    "p_sa_general",
+    "p_sa_hearer",
+    "p_sa_hearer_self",
+    "p_sa_matza",
+    "p_sa_megilla",
+    "p_sa_megilla_heard",
+    "p_sa_music",
+    "p_sa_passerby",
+    "p_sa_practice"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_practice",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_general",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_passerby",
+     "p_sa_matza"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_music"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_hearer_self"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_megilla_heard"
+    ],
+    [
+     "p_sa_matza",
+     "p_sa_blessing"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {
+      "any_mitzva.act": "hearing"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "any_mitzva.time": "out",
+      "blessing_heard.time": "out",
+      "hearer_and_blower.time": "out",
+      "hearer_no_intent.time": "out",
+      "megilla_heard.time": "out",
+      "megilla_writing.time": "out",
+      "passerby_shofar.time": "out",
+      "shofar_music.time": "out",
+      "shofar_practice.time": "out"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tk_eruvin_95a/plain [They dispute intent to fulfil (Eruvin 95b:21-22)]": {
+   "authority": "tk_eruvin_95a",
+   "reader": "plain",
+   "branch": "They dispute intent to fulfil (Eruvin 95b:21-22)",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tk_tefillin"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tk_eruvin_95a/plain [They dispute intent to transgress (Eruvin 96a:1)]": {
+   "authority": "tk_eruvin_95a",
+   "reader": "plain",
+   "branch": "They dispute intent to transgress (Eruvin 96a:1)",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_tk_add",
+    "p_tk_fulfil_add"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tk_eruvin_95a/rashi [They dispute intent to fulfil (Eruvin 95b:21-22)]": {
+   "authority": "tk_eruvin_95a",
+   "reader": "rashi",
+   "branch": "They dispute intent to fulfil (Eruvin 95b:21-22)",
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tk_tefillin_rashi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tk_eruvin_95a/rashi [They dispute intent to transgress (Eruvin 96a:1)]": {
+   "authority": "tk_eruvin_95a",
+   "reader": "rashi",
+   "branch": "They dispute intent to transgress (Eruvin 96a:1)",
+   "kept": [],
+   "paired": true,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_tk_add",
+    "p_tk_fulfil_add"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tk_rh_29a/plain": {
+   "authority": "tk_rh_29a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_tk_hearer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tosafot_matza"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tur/plain": {
+   "authority": "tur",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "question"
+   ],
+   "rows": [
+    "p_tur_general",
+    "p_tur_hearer",
+    "p_tur_hearer_self",
+    "p_tur_maror",
+    "p_tur_music"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tur_general",
+     "p_tur_maror"
+    ],
+    [
+     "p_tur_music",
+     "p_tur_maror"
+    ],
+    [
+     "p_tur_hearer",
+     "p_tur_maror"
+    ],
+    [
+     "p_tur_hearer_self",
+     "p_tur_maror"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "act"
+     ],
+     "fill": {
+      "any_mitzva.act": "hearing"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "level"
+     ],
+     "fill": {
+      "any_mitzva.level": "torah"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "intent"
+     ],
+     "fill": {
+      "any_mitzva.intent": "other",
+      "maror_unintended.intent": "against"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "time"
+     ],
+     "fill": {
+      "any_mitzva.time": "in",
+      "hearer_and_blower.time": "in",
+      "hearer_no_intent.time": "in",
+      "maror_unintended.time": "out",
+      "shofar_music.time": "in"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_rambam_matza_shofar": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "act"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rambam_matza": "fits",
+    "p_rambam_hearer_self": "fits"
+   }
+  },
+  "l_rava_music_sukkah": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "question"
+   ],
+   "by": "values",
+   "frames": {
+    "p_rava_music": "fits",
+    "p_rava_sukkah": "no_fit"
+   }
+  },
+  "l_sa_general_matza": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "any_mitzva.act": "hearing"
+   }
+  },
+  "l_sa_general_omer": {
+   "kind": "reader_shadow",
+   "row": "p_sa_general_ma",
+   "separation": "if_filled",
+   "fills": {
+    "any_mitzva.act": "eating"
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_baraita_music",
+   "frame": "baraita_rh_28b/plain",
+   "reading": {
+    "authority": "baraita_rh_28b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_hearer",
+   "frame": "mishna_rh_32b/plain",
+   "reading": {
+    "authority": "mishna_rh_32b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_lettuce",
+   "frame": "mishna_pesachim_114a/reish_lakish",
+   "reading": {
+    "authority": "mishna_pesachim_114a",
+    "reader": "reish_lakish",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_music",
+   "frame": "mishna_rh_32b/plain",
+   "reading": {
+    "authority": "mishna_rh_32b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_passerby",
+   "frame": "mishna_rh_27b/plain",
+   "reading": {
+    "authority": "mishna_rh_27b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_passerby_blower",
+   "frame": "mishna_rh_27b/plain",
+   "reading": {
+    "authority": "mishna_rh_27b",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_shema",
+   "frame": "mishna_berakhot_13a/plain",
+   "reading": {
+    "authority": "mishna_berakhot_13a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rava_blood_first",
+   "frame": "rava/plain #p_rava_sukkah",
+   "reading": {
+    "authority": "rava",
+    "reader": "plain",
+    "branch": null,
+    "kept": [
+     "p_rava_sukkah"
+    ],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "time"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rg_add_agreed",
+   "frame": "rabban_gamliel/plain [They dispute intent outside its time (Eruvin 96a:2-3)]",
+   "reading": {
+    "authority": "rabban_gamliel",
+    "reader": "plain",
+    "branch": "They dispute intent outside its time (Eruvin 96a:2-3)",
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rg_add_out",
+   "frame": "rabban_gamliel/plain [They dispute intent outside its time (Eruvin 96a:2-3)]",
+   "reading": {
+    "authority": "rabban_gamliel",
+    "reader": "plain",
+    "branch": "They dispute intent outside its time (Eruvin 96a:2-3)",
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "time"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_rg_fulfil_out",
+   "frame": "rabban_gamliel/plain [They dispute intent outside its time (Eruvin 96a:2-3)]",
+   "reading": {
+    "authority": "rabban_gamliel",
+    "reader": "plain",
+    "branch": "They dispute intent outside its time (Eruvin 96a:2-3)",
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tk_add_agreed",
+   "frame": "tk_eruvin_95a/plain [They dispute intent outside its time (Eruvin 96a:2-3)]",
+   "reading": {
+    "authority": "tk_eruvin_95a",
+    "reader": "plain",
+    "branch": "They dispute intent outside its time (Eruvin 96a:2-3)",
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tk_add_out",
+   "frame": "tk_eruvin_95a/plain [They dispute intent outside its time (Eruvin 96a:2-3)]",
+   "reading": {
+    "authority": "tk_eruvin_95a",
+    "reader": "plain",
+    "branch": "They dispute intent outside its time (Eruvin 96a:2-3)",
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "time"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_tk_fulfil_out",
+   "frame": "tk_eruvin_95a/plain [They dispute intent outside its time (Eruvin 96a:2-3)]",
+   "reading": {
+    "authority": "tk_eruvin_95a",
+    "reader": "plain",
+    "branch": "They dispute intent outside its time (Eruvin 96a:2-3)",
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "question",
+    "act",
+    "level",
+    "intent",
+    "time"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "any_mitzva.act",
+   "value": "hearing",
+   "needed_by": [
+    "rambam/beit_yosef",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/gra",
+    "shulchan_arukh/kesef_mishneh",
+    "shulchan_arukh/turei_zahav",
+    "tur/plain",
+    "l_sa_general_matza"
+   ]
+  },
+  {
+   "slot": "any_mitzva.act",
+   "value": "eating",
+   "needed_by": [
+    "l_sa_general_omer"
+   ]
+  },
+  {
+   "slot": "any_mitzva.act",
+   "value": "object",
+   "needed_by": [
+    "shulchan_arukh/magen_avraham"
+   ]
+  },
+  {
+   "slot": "any_mitzva.time",
+   "value": "in",
+   "needed_by": [
+    "rava/plain #p_rava_sukkah"
+   ]
+  },
+  {
+   "slot": "omer_told.level",
+   "value": "torah",
+   "needed_by": [
+    "shulchan_arukh/gra"
+   ]
+  },
+  {
+   "slot": "shofar_music.time",
+   "value": "in",
+   "needed_by": [
+    "rava/plain #p_rava_sukkah"
+   ]
+  }
+ ]
+}

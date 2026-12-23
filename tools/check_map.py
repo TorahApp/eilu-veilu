@@ -79,7 +79,11 @@ REF = re.compile("^(" + "|".join([
     rf"{TRACTATE} \d+[ab]:\d+",
     # Commentary printed on the Talmud page (Ran on Nedarim): daf, Gemara segment, comment.
     rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
-    rf"(Ran|Tosafot Rid) on {TRACTATE} \d+[ab]:\d+",  # Ran on the Rif (e.g. Gittin) and Tosafot Rid: folio, then comment
+    # Ran on the Rif (e.g. Gittin), Tosafot Rid, and Rabbeinu Yonah on the Rif: folio, then comment
+    rf"(Ran|Tosafot Rid|Rabbeinu Yonah) on {TRACTATE} \d+[ab]:\d+",
+    rf"Rif {TRACTATE} \d+[ab]:\d+",  # folio of the Rif, then paragraph
+    rf"Rosh on {TRACTATE} \d+:\d+:\d+",  # chapter, siman, paragraph
+    rf"Tur, {SA_SECTION} \d+:\d+",
     rf"{MISHNEH_TORAH} \d+:\d+",
     rf"{RAMBAM_COMMENTARIES} on {MISHNEH_TORAH} \d+:\d+:\d+",
     rf"{SHULCHAN_ARUKH} \d+:\d+",

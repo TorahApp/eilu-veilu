@@ -1,0 +1,91 @@
+{
+ "case": {
+  "id": "tefillin_add_out_of_time",
+  "title": "Second pair, wrong time",
+  "summary": "A third way: Shabbat is not a time for tefillin, and they dispute whether one transgresses \"do not add\" outside the commandment's time without intent. The Gemara rejects it.",
+  "refs": [
+   "Eruvin 96a:2",
+   "Eruvin 96a:3",
+   "Eruvin 96a:4",
+   "Eruvin 96a:5"
+  ],
+  "features": {
+   "question": "laavor",
+   "act": "object",
+   "level": "torah",
+   "intent": "other",
+   "time": "out"
+  },
+  "features_note": "'לעבור שלא בזמנו' (Eruvin 96a:3). The rest as in the previous case."
+ },
+ "positions": [
+  {
+   "id": "p_tk_add_out",
+   "authority": "tk_eruvin_95a",
+   "case": "tefillin_add_out_of_time",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "laavor"
+     ],
+     "time": [
+      "out"
+     ]
+    },
+    "text": "to transgress 'do not add' outside the commandment's time"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 96a:3"
+   ],
+   "quote_he": "תנא קמא סבר: לא בעי כוונה",
+   "note": "Rejected: then even one pair should be forbidden, and one who sleeps in a sukkah on the eighth day should be lashed (96a:4-5).",
+   "branch": "They dispute intent outside its time (Eruvin 96a:2-3)"
+  },
+  {
+   "id": "p_rg_add_out",
+   "authority": "rabban_gamliel",
+   "case": "tefillin_add_out_of_time",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "laavor"
+     ],
+     "time": [
+      "out"
+     ]
+    },
+    "text": "to transgress 'do not add' outside the commandment's time"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Eruvin 96a:3"
+   ],
+   "quote_he": "ורבן גמליאל סבר: לעבור שלא בזמנו בעי כוונה",
+   "branch": "They dispute intent outside its time (Eruvin 96a:2-3)"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tk_rg_add_out",
+   "type": "opposes",
+   "from": "p_tk_add_out",
+   "to": "p_rg_add_out",
+   "refs": [
+    "Eruvin 96a:3"
+   ],
+   "quote_he": "והכא ב״לעבור שלא בזמנו״ קמיפלגי",
+   "evidence": "stam_attributes",
+   "status": "rejected",
+   "branch": "They dispute intent outside its time (Eruvin 96a:2-3)"
+  }
+ ]
+}

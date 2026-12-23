@@ -1,0 +1,114 @@
+{
+ "case": {
+  "id": "passerby_shofar",
+  "title": "Passing behind the synagogue",
+  "summary": "One was passing behind a synagogue, or lived next to it, and heard the shofar or the megilla. The Mishna: if he directed his heart he has fulfilled it, and if not he has not. The question here is about the hearer.",
+  "refs": [
+   "Rosh Hashanah 27b:2",
+   "Rosh Hashanah 28b:4",
+   "Rosh Hashanah 28b:5",
+   "Rosh Hashanah 29a:2",
+   "Rosh Hashanah 29a:3"
+  ],
+  "features": {
+   "question": "latzet",
+   "act": "hearing",
+   "intent": "other"
+  },
+  "features_note": "'אם כוון לבו — יצא' (Rosh Hashanah 27b:2), said of the hearer. He hears in passing. The Mishna names both the shofar and the megilla, so the level is blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_passerby",
+   "authority": "mishna_rh_27b",
+   "case": "passerby_shofar",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Rosh Hashanah 28b:4"
+   ],
+   "quote_he": "מאי לאו, אם כוון לבו לצאת",
+   "note": "Brought as an objection to Rava."
+  },
+  {
+   "id": "p_mishna_passerby_hear",
+   "authority": "mishna_rh_27b",
+   "case": "passerby_shofar",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Rosh Hashanah 28b:5"
+   ],
+   "quote_he": "לשמוע?! והא שמע! סבור, חמור בעלמא הוא",
+   "note": "He must intend to hear a shofar; without that he may think it is only a donkey."
+  },
+  {
+   "id": "p_mishna_passerby_rosh",
+   "authority": "mishna_rh_27b",
+   "case": "passerby_shofar",
+   "stance": "yesh",
+   "according_to": "rosh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Rosh Hashanah 3:11:2"
+   ],
+   "quote_he": "ופשטא דמתני' וברייתא לא כוותיה",
+   "note": "The Rosh calls the Gemara's answers forced, and cites the Yerushalmi, which infers from this Mishna that commandments need intent."
+  },
+  {
+   "id": "p_rambam_passerby",
+   "authority": "rambam",
+   "case": "passerby_shofar",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Shofar, Sukkah and Lulav 2:5"
+   ],
+   "quote_he": "ושמע התקיעות משליח צבור יצא אם נתכון לצאת"
+  },
+  {
+   "id": "p_sa_passerby",
+   "authority": "shulchan_arukh",
+   "case": "passerby_shofar",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 589:9"
+   ],
+   "quote_he": "ושמע תקיעו' משליח צבור יצא אם נתכוין לצאת"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_passerby_defeat",
+   "type": "defeats_inference",
+   "from": "p_mishna_passerby_hear",
+   "to": "p_mishna_passerby",
+   "refs": [
+    "Rosh Hashanah 28b:5"
+   ],
+   "quote_he": "לא — לשמוע",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_passerby_rosh",
+   "type": "alternative_reading",
+   "from": "p_mishna_passerby_rosh",
+   "to": "p_mishna_passerby_hear",
+   "refs": [
+    "Rosh on Rosh Hashanah 3:11:2"
+   ],
+   "quote_he": "שינוייא דחיקא נינהו",
+   "evidence": "commentator"
+  }
+ ]
+}

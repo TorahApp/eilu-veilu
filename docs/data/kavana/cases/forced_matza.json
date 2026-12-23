@@ -1,0 +1,208 @@
+{
+ "case": {
+  "id": "forced_matza",
+  "title": "Forced to eat matza",
+  "summary": "Persians forced a man to eat matza on Pesach night. He did not mean to fulfil the commandment, but he ate.",
+  "refs": [
+   "Rosh Hashanah 28a:16",
+   "Rosh Hashanah 28a:17",
+   "Rosh Hashanah 28a:18"
+  ],
+  "features": {
+   "question": "latzet",
+   "act": "eating",
+   "level": "torah",
+   "intent": "other",
+   "time": "in"
+  },
+  "features_note": "'יצא' (Rosh Hashanah 28a:16); 'התם, אכול מצה אמר רחמנא — והא אכל' (28a:18). Rashi: 'שלא נתכוון לצאת' (28a:17:1). The Rambam: 'מצות עשה מן התורה' (Leavened and Unleavened Bread 6:1). He eats it 'בלילי הפסח' (Ran on Rosh Hashanah 7b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_message_matza",
+   "authority": "shmuels_father_message",
+   "case": "forced_matza",
+   "stance": "ein",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Rosh Hashanah 28a:17",
+    "Rosh Hashanah 28a:16"
+   ],
+   "quote_he": "אמר רבא, זאת אומרת: התוקע לשיר — יצא",
+   "note": "The message says 'כפאו ואכל מצה — יצא', and Rava draws the conclusion from it. Rav Ashi explains who forced him: 'שכפאוהו פרסיים'. The Rosh, the Ran and the Gra quote the conclusion from Rabba."
+  },
+  {
+   "id": "p_tosafot_matza",
+   "authority": "tosafot",
+   "case": "forced_matza",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Tosafot on Pesachim 115a:1:1"
+   ],
+   "quote_he": "ולית הלכתא כוותיה דאבוה דשמואל",
+   "note": "Tosafot reject the ruling because the Gemara's conclusion on the lettuce follows those who require intent; that the forced eater therefore does not fulfil it is our inference. They add that eating needs less intent than prayer or blowing: 'דלגבי אכילה לא בעינן כוונה כולי האי'. This is not the case of one who means not to fulfil it: they rest it on the need for intent ('דאית ליה… אין צריכות כוונה'). Tosafot have no row on commandments in general: on Sukkah (39a:3:2) they write as if intent is not needed."
+  },
+  {
+   "id": "p_raah_matza",
+   "authority": "raah",
+   "case": "forced_matza",
+   "stance": "ein",
+   "conditions": "he knows that it is Pesach and that this is matza",
+   "conditions_evidence": "commentator",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Rosh Hashanah 7b:3"
+   ],
+   "quote_he": "דדוקא כי האי גוונא יצא שיודע הוא שעכשיו פסח וזו מצה אלא שאינו מתכוין לצאת"
+  },
+  {
+   "id": "p_rambam_matza",
+   "authority": "rambam",
+   "case": "forced_matza",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Leavened and Unleavened Bread 6:3"
+   ],
+   "quote_he": "אכל מצה בלא כונה כגון שאנסוהו עכו\"ם או לסטים לאכל יצא ידי חובתו",
+   "note": "The Maggid Mishneh wonders whether the text should read 'לא יצא' (Shofar 2:4:2)."
+  },
+  {
+   "id": "p_rambam_matza_ran",
+   "authority": "rambam",
+   "case": "forced_matza",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "act": [
+      "eating"
+     ]
+    },
+    "text": "eating, since he has the enjoyment of it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Rosh Hashanah 7b:5"
+   ],
+   "quote_he": "דאע\"ג דבתקיעת שופר לא יצא הכא יצא שכן נהנה",
+   "note": "The Ran gives another reason too: the Gemara shows no one who openly disputes the ruling on matza ('כיון דלא חזינן בגמרא מאן דפליג עליה בהדיא'). The Kesef Mishneh quotes the Ran and explains him (Shofar 2:4:1)."
+  },
+  {
+   "id": "p_sa_matza",
+   "authority": "shulchan_arukh",
+   "case": "forced_matza",
+   "stance": "ein",
+   "conditions": "he knows that it is Pesach night and that he is obliged to eat matza",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 475:4"
+   ],
+   "quote_he": "יצא ידי חובתו כיון שהוא יודע שהלילה פסח ושהוא חייב באכילת מצה"
+  },
+  {
+   "id": "p_sa_matza_gra",
+   "authority": "shulchan_arukh",
+   "case": "forced_matza",
+   "stance": "ein",
+   "conditions": "matza, where 'he did eat', and not the shofar",
+   "conditions_evidence": "commentator",
+   "according_to": "gra",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beur HaGra on Shulchan Arukh, Orach Chayim 475:4:1"
+   ],
+   "quote_he": "לא קי\"ל כמ\"ש רבא שם זאת אומרת כו' אלא כמ\"ד התם כו'"
+  },
+  {
+   "id": "p_sa_matza_ma",
+   "authority": "shulchan_arukh",
+   "case": "forced_matza",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "act": [
+      "eating"
+     ]
+    },
+    "text": "eating, since he ate and enjoyed it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "magen_avraham",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Magen Avraham 475:14"
+   ],
+   "quote_he": "במידי דאכילה שאני שהרי אכל ונהנ' בכך",
+   "note": "And so, he says, even one who knew that it was matza, did not want to eat it and was forced has fulfilled it. The Mishnah Berurah (475:34) reports authorities who disagree and require intent for eating as for any commandment."
+  },
+  {
+   "id": "p_yerucham_matza",
+   "authority": "rabbeinu_yerucham",
+   "case": "forced_matza",
+   "stance": "not_this_principle",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Orach Chayim 475:23:1"
+   ],
+   "quote_he": "ואפי' למ\"ד דמצות אין צריכות כוונה אם מתכוין שלא לצאת לא יצא",
+   "note": "One who knew that it was matza, did not want to eat it and was forced has not fulfilled it, since he means not to; so even for the view that commandments do not need intent. Rabbeinu Yerucham writes it in the name of Tosafot, and the Beit Yosef quotes him."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_matza_message",
+   "type": "rules_like",
+   "from": "p_rambam_matza",
+   "to": "p_message_matza",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Leavened and Unleavened Bread 6:3:1"
+   ],
+   "quote_he": "ופסק רבינו כן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_matza_shofar",
+   "type": "contradicts",
+   "from": "p_rambam_matza",
+   "to": "p_rambam_hearer_self",
+   "raised_by": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 2:4:2"
+   ],
+   "quote_he": "ואני תמה בדברי רבינו",
+   "evidence": "commentator",
+   "note": "He asks from the whole ruling on the shofar, the intent of the hearer to fulfil it and of the blower to discharge him ('כונת שומע לצאת וכונת משמיע להוציא').",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ran on Rosh Hashanah 7b:5",
+     "Kessef Mishneh on Mishneh Torah, Shofar, Sukkah and Lulav 2:4:1"
+    ],
+    "quote_he": "ולא פליגא דידיה אדידיה",
+    "evidence": "commentator",
+    "according_to": "ran",
+    "note": "For the shofar the Rambam follows R. Zeira; for matza the Gemara shows no one who disagrees, and the eater enjoys it. The Maggid Mishneh suggests something close, that with the shofar there is no act but hearing, but is not satisfied and doubts the text. The Kesef Mishneh sets the question beside the Ran's answer."
+   }
+  }
+ ]
+}
