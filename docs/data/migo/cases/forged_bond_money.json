@@ -1,0 +1,245 @@
+{
+ "case": {
+  "id": "forged_bond_money",
+  "title": "The forged bond: money",
+  "summary": "A man claims a hundred zuz on a bond. Told that it is forged, he whispers: yes, but I had a good bond and lost it. He could have stood by the bond.",
+  "refs": [
+   "Bava Batra 32b:3",
+   "Bava Batra 32b:4",
+   "Bava Batra 32b:5",
+   "Mishneh Torah, Creditor and Debtor 14:6",
+   "Shulchan Arukh, Choshen Mishpat 83:4"
+  ],
+  "features": {
+   "aim": "take",
+   "against": "void_deed"
+  },
+  "features_note": "He wants to collect money that the other holds (Bava Batra 32b:3, 32b:5). Against him, the bond is 'חספא בעלמא' by his own admission (32b:4). The better claim: 'שטרא מעליא הוא' (32b:4), which no source here calls brazen. That is recorded in words only: with `better` filled in here, the search in tools/stance_logic.py does not finish."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_bond",
+   "authority": "rabba",
+   "case": "forged_bond_money",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 32b:4"
+   ],
+   "quote_he": "מה לו לשקר? אי בעי, אמר ליה: שטרא מעליא הוא",
+   "note": "Our text has the man whisper to Rava (32b:3) and Rabba reply (32b:4)."
+  },
+  {
+   "id": "p_yosef_bond",
+   "authority": "rav_yosef",
+   "case": "forged_bond_money",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "void_deed"
+     ]
+    },
+    "text": "where all he relies on is the void bond"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 32b:4"
+   ],
+   "quote_he": "אמאי קא סמכת – אהאי שטרא; האי שטרא חספא בעלמא הוא"
+  },
+  {
+   "id": "p_idi_bond",
+   "authority": "rav_idi_b_avin",
+   "case": "forged_bond_money",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "take"
+     ]
+    },
+    "text": "for money, to leave it where it stands"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 32b:5"
+   ],
+   "quote_he": "והלכתא כוותיה דרב יוסף בזוזי – דהיכא דקיימי זוזי, לוקמו"
+  },
+  {
+   "id": "p_ri_bond",
+   "authority": "ri",
+   "case": "forged_bond_money",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "take"
+     ]
+    },
+    "text": "to take from another, without a good bond"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Batra 32b:5:1"
+   ],
+   "quote_he": "אף על גב דמיגו להוציא לא אמרינן שאני התם דאיכא שטרא",
+   "note": "The words contrast this with the creditors who hold a good bond (Ketubot 85a)."
+  },
+  {
+   "id": "p_rambam_bond",
+   "authority": "rambam",
+   "case": "forged_bond_money",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "take"
+     ],
+     "against": [
+      "void_deed"
+     ]
+    },
+    "text": "for a loan, on a bond he admits is void"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 14:6"
+   ],
+   "quote_he": "ואלו רצה אמר אינו מזיף שהרי נתקים בבית דין אינו גובה בו כלום",
+   "note": "His reason: 'שהרי זה השטר כחרס הוא חשוב'. The Maggid Mishneh (Plaintiff and Defendant 15:9:1) names the split between land and a loan as his source."
+  },
+  {
+   "id": "p_sa_bond",
+   "authority": "shulchan_arukh",
+   "case": "forged_bond_money",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "take"
+     ],
+     "against": [
+      "void_deed"
+     ]
+    },
+    "text": "for money, on a bond he admits is void"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 83:4"
+   ],
+   "quote_he": "ואמר המלוה כן הדבר אבל שטר כשר היה לי ואבד נשבע הלוה היסת ונפטר",
+   "note": "The borrower says that the bond is forged or was given on trust. The limit is the Be'er HaGolah's (83:4): the Gemara ruled so because the bond is 'mere clay' and money stays where it is."
+  },
+  {
+   "id": "p_ramban_bond",
+   "authority": "ramban",
+   "case": "forged_bond_money",
+   "stance": "yesh",
+   "conditions": "the bond was confirmed before he admitted it was forged",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 14:6:1"
+   ],
+   "quote_he": "אבל אם קיימו ואחר מכן הודה נאמן מדין מגו ומגבין אותו",
+   "note": "They read the Gemara's case of a bond not yet confirmed when he admitted that it was forged; then there was no migo at that moment."
+  },
+  {
+   "id": "p_rashba_bond",
+   "authority": "rashba",
+   "case": "forged_bond_money",
+   "stance": "yesh",
+   "conditions": "the bond was confirmed before he admitted it was forged",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 14:6:1"
+   ],
+   "quote_he": "אבל אם קיימו ואחר מכן הודה נאמן מדין מגו ומגבין אותו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bond_dispute",
+   "type": "opposes",
+   "from": "p_yosef_bond",
+   "to": "p_rabba_bond",
+   "refs": [
+    "Bava Batra 32b:4"
+   ],
+   "quote_he": "אמר ליה רב יוסף: אמאי קא סמכת – אהאי שטרא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_bond_idi",
+   "type": "follows_from",
+   "from": "p_idi_bond",
+   "to": "p_yosef_bond",
+   "basis": "agreement",
+   "refs": [
+    "Bava Batra 32b:5"
+   ],
+   "quote_he": "והלכתא כוותיה דרב יוסף בזוזי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_bond_ramban",
+   "type": "opposes",
+   "from": "p_rambam_bond",
+   "to": "p_ramban_bond",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 14:6:1"
+   ],
+   "quote_he": "וטעם לדין זה מפני מה אינו נאמן במגו נחלקו בו המפרשים",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_bond_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_bond",
+   "to": "p_yosef_bond",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Plaintiff and Defendant 15:9:1"
+   ],
+   "quote_he": "וכרב יוסף בדין ההלואה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_bond_sa",
+   "type": "rules_like",
+   "from": "p_sa_bond",
+   "to": "p_yosef_bond",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 83:4"
+   ],
+   "quote_he": "ואיפסקא שם הלכת' כוותיה דרב יוסף",
+   "evidence": "commentator"
+  }
+ ]
+}

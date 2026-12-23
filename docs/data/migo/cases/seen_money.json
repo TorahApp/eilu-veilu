@@ -1,0 +1,81 @@
+{
+ "case": {
+  "id": "seen_money",
+  "title": "Witnesses saw money change hands",
+  "summary": "Witnesses saw a borrower give the lender money, but do not know what for. The lender, who holds a bond, says that it was for another debt. He could have said that it was a gift.",
+  "refs": [
+   "Mishneh Torah, Creditor and Debtor 14:9",
+   "Shulchan Arukh, Choshen Mishpat 58:2"
+  ],
+  "features": {
+   "aim": "collect",
+   "against": "none",
+   "better": "able"
+  },
+  "features_note": "He swears and collects on his bond; the witnesses do not say that it was repayment (Creditor and Debtor 14:9). The better claim: 'מתוך שיכול לומר מתנה נתנם לי' (14:9)."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_seen",
+   "authority": "rambam",
+   "case": "seen_money",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 14:9"
+   ],
+   "quote_he": "מתוך שיכול לומר מתנה נתנם לי נאמן לומר פרעון של חוב אחר הן"
+  },
+  {
+   "id": "p_sa_seen",
+   "authority": "shulchan_arukh",
+   "case": "seen_money",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 58:2"
+   ],
+   "quote_he": "מתוך שיכול לומר מתנה נתנם לי נאמן לומר פרעון של חוב אחר הוא"
+  },
+  {
+   "id": "p_rema_seen",
+   "authority": "rema",
+   "case": "seen_money",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "collect"
+     ]
+    },
+    "text": "to collect from another, where two witnesses saw the money given"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 58:2"
+   ],
+   "quote_he": "וכן נ\"ל עיקר דהמוציא מחבירו עליו הראיה",
+   "note": "A gloss: some hold that the bond is weakened even here, and he agrees. The one who takes from another must bring proof. Only where two witnesses saw it; with one, he does not say so."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_seen_dispute",
+   "type": "opposes",
+   "from": "p_rema_seen",
+   "to": "p_sa_seen",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 58:2"
+   ],
+   "quote_he": "הגה וי\"ח וס\"ל דאפי' בכה\"ג אתרע שטרא",
+   "evidence": "commentator"
+  }
+ ]
+}

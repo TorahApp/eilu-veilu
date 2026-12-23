@@ -1,0 +1,5215 @@
+{
+ "principle": "migo",
+ "schema": {
+  "aim": [
+   "keep",
+   "take",
+   "collect",
+   "oath",
+   "issur",
+   "korban",
+   "testimony"
+  ],
+  "against": [
+   "edim",
+   "chazaka",
+   "shtar",
+   "void_deed",
+   "chashash",
+   "none"
+  ],
+  "raised": [
+   "by_him",
+   "open"
+  ],
+  "better": [
+   "able",
+   "brazen",
+   "afraid",
+   "closed"
+  ]
+ },
+ "feature_labels": {
+  "aim": {
+   "label": "what he wants from being believed",
+   "values": {
+    "keep": "to keep what he holds, or owe nothing (להחזיק)",
+    "take": "to take from another (להוציא)",
+    "collect": "to collect on a good bond that he holds (איכא שטרא)",
+    "oath": "to be free of an oath (ליפטר משבועה)",
+    "issur": "to be permitted: to marry, to marry a priest, to eat a firstborn (איסור)",
+    "korban": "to be exempt from an offering (קרבן)",
+    "testimony": "witnesses who want to undo their own signature (עדות)"
+   }
+  },
+  "against": {
+   "label": "what stands against his claim",
+   "values": {
+    "edim": "witnesses (במקום עדים)",
+    "chazaka": "a presumption (במקום חזקה)",
+    "shtar": "a deed in the other side's hand (שטרך בידי)",
+    "void_deed": "his own deed, void by his own admission (חספא בעלמא)",
+    "chashash": "only a fear (חששא)",
+    "none": "none of these, as the text tells it"
+   }
+  },
+  "raised": {
+   "label": "how the matter came up",
+   "values": {
+    "by_him": "only from his own mouth (הפה שאסר; אין שור שחוט לפניך)",
+    "open": "already open without him (שור שחוט לפניך)"
+   }
+  },
+  "better": {
+   "label": "the better claim he gave up",
+   "values": {
+    "able": "one that the text says he could have made, and that no source here calls brazen or frightening",
+    "brazen": "one that people are ashamed to make to the face of a man who knows (מיגו דהעזה, אין אדם מעיז)",
+    "afraid": "one that he would be afraid to make, lest he be caught (שירא לומר)",
+    "closed": "one that was not really open to him (לא מצית אמרת)"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/Migo.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [],
+ "frames": {
+  "abaye/plain": {
+   "authority": "abaye",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "against",
+    "better"
+   ],
+   "rows": [
+    "p_abaye_donkey",
+    "p_abaye_land",
+    "p_abaye_orphans"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baal_haterumot/beit_yosef": {
+   "authority": "baal_haterumot",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_terumot_debt"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_keritot_11b/r_ami": {
+   "authority": "chachamim_keritot_11b",
+   "reader": "r_ami",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sages_fat_migo"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_ketubot_18b/plain": {
+   "authority": "chachamim_ketubot_18b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "raised"
+   ],
+   "rows": [
+    "p_sages_signed"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gemara_ketubot_27b/plain": {
+   "authority": "gemara_ketubot_27b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_gemara_siege"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gemara_shevuot_45b/plain": {
+   "authority": "gemara_shevuot_45b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gemara_bailee"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_ketubot_22a/plain": {
+   "authority": "mishna_ketubot_22a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_mishna_captive",
+    "p_mishna_married"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "nimukei_yosef/siftei_kohen": {
+   "authority": "nimukei_yosef",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nimukei_minor"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_abahu/plain": {
+   "authority": "r_abahu",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_abahu_other"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_abba/rashbam": {
+   "authority": "r_abba",
+   "reader": "rashbam",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_abba_silver_rashbam"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_abba/ri": {
+   "authority": "r_abba",
+   "reader": "ri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_abba_silver_ri"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_abba/tosafot": {
+   "authority": "r_abba",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_abba_silver_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer/plain #p_eliezer_seen": {
+   "authority": "r_eliezer",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_eliezer_seen"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_eliezer_bride",
+    "p_eliezer_seen",
+    "p_eliezer_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer/plain #p_eliezer_seen_none": {
+   "authority": "r_eliezer",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_eliezer_seen_none"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_eliezer_bride",
+    "p_eliezer_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer_b_yaakov/plain": {
+   "authority": "r_eliezer_b_yaakov",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "better"
+   ],
+   "rows": [
+    "p_reby_heir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_ilaa/plain": {
+   "authority": "r_ilaa",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_ilaa_firstborn"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_meir/tosafot": {
+   "authority": "r_meir",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_meir_signed"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_natan/abaye": {
+   "authority": "r_natan",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_natan_sons"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimshon_of_chinon/siftei_kohen": {
+   "authority": "r_shimshon_of_chinon",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_shimshon_bride",
+    "p_shimshon_donkey",
+    "p_shimshon_fat",
+    "p_shimshon_silver",
+    "p_shimshon_war"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shimshon_silver",
+     "p_shimshon_bride"
+    ],
+    [
+     "p_shimshon_donkey",
+     "p_shimshon_bride"
+    ],
+    [
+     "p_shimshon_bride",
+     "p_shimshon_war"
+    ],
+    [
+     "p_shimshon_bride",
+     "p_shimshon_fat"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "against"
+     ],
+     "fill": {
+      "ate_fat.against": "chashash",
+      "known_war.against": "chashash",
+      "snatched_silver.against": "chashash"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "ate_fat.raised": "by_him",
+      "known_war.raised": "by_him",
+      "rented_donkey.raised": "by_him",
+      "snatched_silver.raised": "by_him"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "ate_fat.better": "able",
+      "bride_claim.better": "afraid",
+      "known_war.better": "able",
+      "rented_donkey.better": "able",
+      "snatched_silver.better": "able"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua/plain #p_yehoshua_seen": {
+   "authority": "r_yehoshua",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_yehoshua_seen"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "raised"
+   ],
+   "rows": [
+    "p_yehoshua_bride",
+    "p_yehoshua_field",
+    "p_yehoshua_seen",
+    "p_yehoshua_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehoshua_field",
+     "p_yehoshua_bride"
+    ],
+    [
+     "p_yehoshua_field",
+     "p_yehoshua_wood"
+    ],
+    [
+     "p_yehoshua_field",
+     "p_yehoshua_seen"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "seen_with_man.raised": "open",
+      "wood_accident.raised": "open"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "bride_claim.better": "afraid",
+      "father_field.better": "able",
+      "seen_with_man.better": "afraid",
+      "wood_accident.better": "afraid"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yehoshua/plain #p_yehoshua_seen_none": {
+   "authority": "r_yehoshua",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_yehoshua_seen_none"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "raised"
+   ],
+   "rows": [
+    "p_yehoshua_bride",
+    "p_yehoshua_field",
+    "p_yehoshua_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yehoshua_field",
+     "p_yehoshua_bride"
+    ],
+    [
+     "p_yehoshua_field",
+     "p_yehoshua_wood"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "wood_accident.raised": "open"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "bride_claim.better": "afraid",
+      "father_field.better": "able",
+      "wood_accident.better": "afraid"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_chiyya_b_avin": {
+   "authority": "r_yochanan",
+   "reader": "r_chiyya_b_avin",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_divorced_yes"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/r_yitzchak_shevuot_45b": {
+   "authority": "r_yochanan",
+   "reader": "r_yitzchak_shevuot_45b",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_wage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rav_yitzchak_b_yosef": {
+   "authority": "r_yochanan",
+   "reader": "rav_yitzchak_b_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_divorced_no"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/plain": {
+   "authority": "rabba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rabba_bond",
+    "p_rabba_deed",
+    "p_rabba_land"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/rashi": {
+   "authority": "rabba",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rabba_bond",
+    "p_rabba_deed",
+    "p_rabba_land"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabba/tosafot": {
+   "authority": "rabba",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "better"
+   ],
+   "rows": [
+    "p_rabba_bond",
+    "p_rabba_deed",
+    "p_rabba_donkey",
+    "p_rabba_land",
+    "p_rabba_partial_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rabba_donkey",
+     "p_rabba_partial_tosafot"
+    ],
+    [
+     "p_rabba_partial_tosafot",
+     "p_rabba_land"
+    ],
+    [
+     "p_rabba_partial_tosafot",
+     "p_rabba_deed"
+    ],
+    [
+     "p_rabba_partial_tosafot",
+     "p_rabba_bond"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "ancestors_land.better": "able",
+      "forged_bond_money.better": "able",
+      "rented_donkey.better": "able"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "against"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "ancestors_land.raised": "by_him",
+      "forged_bond_money.raised": "by_him",
+      "forged_deed_land.raised": "by_him",
+      "partial_admission.raised": "open",
+      "rented_donkey.raised": "by_him"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain #p_gamliel_wood #p_gamliel_seen": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_gamliel_wood",
+    "p_gamliel_seen"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_bride",
+    "p_gamliel_seen",
+    "p_gamliel_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain #p_gamliel_wood #p_gamliel_seen_none": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_gamliel_wood",
+    "p_gamliel_seen_none"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_bride",
+    "p_gamliel_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain #p_gamliel_wood_none #p_gamliel_seen": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_gamliel_wood_none",
+    "p_gamliel_seen"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_bride",
+    "p_gamliel_seen"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/plain #p_gamliel_wood_none #p_gamliel_seen_none": {
+   "authority": "rabban_gamliel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_gamliel_wood_none",
+    "p_gamliel_seen_none"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_bride"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rav_nachman #p_gamliel_bride_nachman #p_gamliel_wood #p_gamliel_seen": {
+   "authority": "rabban_gamliel",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_gamliel_bride_nachman",
+    "p_gamliel_wood",
+    "p_gamliel_seen"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_bride_nachman",
+    "p_gamliel_seen",
+    "p_gamliel_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rav_nachman #p_gamliel_bride_nachman #p_gamliel_wood #p_gamliel_seen_none": {
+   "authority": "rabban_gamliel",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_gamliel_bride_nachman",
+    "p_gamliel_wood",
+    "p_gamliel_seen_none"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_bride_nachman",
+    "p_gamliel_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rav_nachman #p_gamliel_bride_nachman #p_gamliel_wood_none #p_gamliel_seen": {
+   "authority": "rabban_gamliel",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_gamliel_bride_nachman",
+    "p_gamliel_wood_none",
+    "p_gamliel_seen"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_bride_nachman",
+    "p_gamliel_seen"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rav_nachman #p_gamliel_bride_nachman #p_gamliel_wood_none #p_gamliel_seen_none": {
+   "authority": "rabban_gamliel",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_gamliel_bride_nachman",
+    "p_gamliel_wood_none",
+    "p_gamliel_seen_none"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_bride_nachman"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rav_nachman #p_gamliel_bride_status #p_gamliel_wood #p_gamliel_seen": {
+   "authority": "rabban_gamliel",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_gamliel_bride_status",
+    "p_gamliel_wood",
+    "p_gamliel_seen"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_seen",
+    "p_gamliel_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rav_nachman #p_gamliel_bride_status #p_gamliel_wood #p_gamliel_seen_none": {
+   "authority": "rabban_gamliel",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_gamliel_bride_status",
+    "p_gamliel_wood",
+    "p_gamliel_seen_none"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabban_gamliel/rav_nachman #p_gamliel_bride_status #p_gamliel_wood_none #p_gamliel_seen": {
+   "authority": "rabban_gamliel",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [
+    "p_gamliel_bride_status",
+    "p_gamliel_wood_none",
+    "p_gamliel_seen"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gamliel_seen"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbanan_ketubot_18a/tosafot": {
+   "authority": "rabbanan_ketubot_18a",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "better"
+   ],
+   "rows": [
+    "p_rabbanan_heir"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "aim",
+    "against",
+    "better"
+   ],
+   "rows": [
+    "p_rambam_bailee",
+    "p_rambam_bond",
+    "p_rambam_bride",
+    "p_rambam_captive",
+    "p_rambam_deed",
+    "p_rambam_deposit",
+    "p_rambam_donkey",
+    "p_rambam_fat",
+    "p_rambam_married",
+    "p_rambam_mortgage",
+    "p_rambam_orphans",
+    "p_rambam_orphans_quiet",
+    "p_rambam_partner",
+    "p_rambam_seen",
+    "p_rambam_siege",
+    "p_rambam_signed",
+    "p_rambam_son",
+    "p_rambam_wage",
+    "p_rambam_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_donkey",
+     "p_rambam_deed"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_seen"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_wage"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_deed",
+     "p_rambam_bond"
+    ],
+    [
+     "p_rambam_deed",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_deed",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_deed",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_seen"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_wage"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_seen",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_seen",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_seen",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_wage",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_wage",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_wage",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_orphans_quiet",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_orphans_quiet",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_fat"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "aim",
+      "against"
+     ],
+     "fill": {
+      "lost_mortgage.against": "chashash",
+      "orphans_field.against": "chazaka"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "ate_fat.better": "able",
+      "bride_claim.better": "able",
+      "captive_pure.better": "able",
+      "forged_bond_money.better": "afraid",
+      "hired_worker.better": "able",
+      "lost_mortgage.better": "able",
+      "rented_donkey.better": "afraid",
+      "signed_witnesses.better": "able",
+      "this_is_my_son.better": "able",
+      "was_married.better": "able",
+      "wood_accident.better": "able"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim",
+      "raised"
+     ],
+     "fill": {
+      "deposit_deed.raised": "open",
+      "forged_bond_money.raised": "by_him",
+      "forged_deed_land.raised": "open",
+      "hired_worker.raised": "open",
+      "lost_mortgage.raised": "open",
+      "orphans_field.raised": "by_him",
+      "orphans_field_quiet.raised": "open",
+      "rented_donkey.raised": "by_him",
+      "wood_accident.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "aim",
+    "against",
+    "better"
+   ],
+   "rows": [
+    "p_rambam_bailee",
+    "p_rambam_bond",
+    "p_rambam_bride",
+    "p_rambam_captive",
+    "p_rambam_deed",
+    "p_rambam_deposit",
+    "p_rambam_donkey",
+    "p_rambam_fat",
+    "p_rambam_land",
+    "p_rambam_married",
+    "p_rambam_mortgage",
+    "p_rambam_orphans",
+    "p_rambam_orphans_quiet",
+    "p_rambam_partner",
+    "p_rambam_seen",
+    "p_rambam_siege",
+    "p_rambam_signed",
+    "p_rambam_silver",
+    "p_rambam_son",
+    "p_rambam_wage",
+    "p_rambam_war",
+    "p_rambam_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_silver",
+     "p_rambam_war"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_deed"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_seen"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_wage"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_silver",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_war"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_deed"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_seen"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_wage"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_land",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_donkey"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_deed"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_bond"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_seen"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_wage"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_war",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_deed"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_seen"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_wage"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_donkey",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_deed",
+     "p_rambam_bond"
+    ],
+    [
+     "p_rambam_deed",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_deed",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_deed",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_seen"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_wage"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_mortgage"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_bond",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_seen",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_seen",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_seen",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_wage",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_wage",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_wage",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_orphans"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_mortgage",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_orphans_quiet"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_deposit"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_orphans",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_orphans_quiet",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_orphans_quiet",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_bailee"
+    ],
+    [
+     "p_rambam_deposit",
+     "p_rambam_partner"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_bailee",
+     "p_rambam_fat"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_bride"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_wood"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_signed"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_married"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_captive"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_siege"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_partner",
+     "p_rambam_fat"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "ancestors_land.better": "brazen",
+      "ate_fat.better": "able",
+      "bride_claim.better": "able",
+      "captive_pure.better": "able",
+      "forged_bond_money.better": "brazen",
+      "hired_worker.better": "able",
+      "lost_mortgage.better": "able",
+      "rented_donkey.better": "brazen",
+      "signed_witnesses.better": "able",
+      "snatched_silver.better": "brazen",
+      "this_is_my_son.better": "able",
+      "war_claim.better": "afraid",
+      "was_married.better": "able",
+      "wood_accident.better": "able"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim",
+      "against",
+      "raised"
+     ],
+     "fill": {
+      "lost_mortgage.against": "chazaka",
+      "orphans_field.against": "chashash",
+      "snatched_silver.against": "chashash",
+      "this_is_my_son.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/maggid_mishneh": {
+   "authority": "ramban",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ramban_bond"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rami_bar_chama/plain": {
+   "authority": "rami_bar_chama",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rami_deposit"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/maggid_mishneh": {
+   "authority": "rashba",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_bond"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/rema": {
+   "authority": "rashba",
+   "reader": "rema",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_others_rema"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/siftei_kohen": {
+   "authority": "rashba",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_others"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashbam/plain": {
+   "authority": "rashbam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_rashbam_divorced",
+    "p_rashbam_land",
+    "p_rashbam_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rashbam_land",
+     "p_rashbam_son"
+    ],
+    [
+     "p_rashbam_son",
+     "p_rashbam_divorced"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "against"
+     ],
+     "fill": {
+      "husband_divorced.against": "chashash"
+     },
+     "degenerate": true
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "ancestors_land.raised": "by_him",
+      "husband_divorced.raised": "by_him",
+      "this_is_my_son.raised": "open"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "ancestors_land.better": "able",
+      "husband_divorced.better": "able",
+      "this_is_my_son.better": "afraid"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/rav_menashya_b_zevid": {
+   "authority": "rav",
+   "reader": "rav_menashya_b_zevid",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_wage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav/tosafot": {
+   "authority": "rav",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rav_silver"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_assi/plain": {
+   "authority": "rav_assi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_assi_married"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_avira/rav_papa": {
+   "authority": "rav_avira",
+   "reader": "rav_papa",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_avira_mortgage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_chisda/plain": {
+   "authority": "rav_chisda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chisda_deposit",
+    "p_chisda_land"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_idi_b_avin/plain": {
+   "authority": "rav_idi_b_avin",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "aim"
+   ],
+   "rows": [
+    "p_idi_bond",
+    "p_idi_deed"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_idi_deed",
+     "p_idi_bond"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "aim"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "forged_bond_money.better": "afraid"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "forged_bond_money.raised": "open",
+      "forged_deed_land.raised": "by_him"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yehuda/plain": {
+   "authority": "rav_yehuda",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yehuda_mortgage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/plain": {
+   "authority": "rav_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_yosef_bond",
+    "p_yosef_deed",
+    "p_yosef_divorced"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yosef_deed",
+     "p_yosef_divorced"
+    ],
+    [
+     "p_yosef_bond",
+     "p_yosef_divorced"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "against"
+     ],
+     "fill": {
+      "husband_divorced.against": "chashash"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "forged_bond_money.better": "able",
+      "husband_divorced.better": "afraid"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "forged_bond_money.raised": "by_him",
+      "forged_deed_land.raised": "by_him",
+      "husband_divorced.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_zevid/rav_papa": {
+   "authority": "rav_zevid",
+   "reader": "rav_papa",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_zevid_mortgage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_rava_deposit",
+    "p_rava_divorced",
+    "p_rava_donkey",
+    "p_rava_land"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_land",
+     "p_rava_donkey"
+    ],
+    [
+     "p_rava_land",
+     "p_rava_divorced"
+    ],
+    [
+     "p_rava_donkey",
+     "p_rava_deposit"
+    ],
+    [
+     "p_rava_donkey",
+     "p_rava_divorced"
+    ],
+    [
+     "p_rava_deposit",
+     "p_rava_divorced"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "ancestors_land.better": "able",
+      "husband_divorced.better": "brazen",
+      "rented_donkey.better": "afraid"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim",
+      "raised"
+     ],
+     "fill": {
+      "ancestors_land.raised": "by_him",
+      "deposit_deed.raised": "by_him",
+      "rented_donkey.raised": "open"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "against",
+      "raised"
+     ],
+     "fill": {
+      "ancestors_land.raised": "by_him",
+      "husband_divorced.against": "chashash",
+      "rented_donkey.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/tosafot": {
+   "authority": "rava",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_rava_deposit_tosafot",
+    "p_rava_divorced",
+    "p_rava_donkey",
+    "p_rava_land"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rava_deposit_tosafot",
+     "p_rava_land"
+    ],
+    [
+     "p_rava_deposit_tosafot",
+     "p_rava_divorced"
+    ],
+    [
+     "p_rava_land",
+     "p_rava_donkey"
+    ],
+    [
+     "p_rava_land",
+     "p_rava_divorced"
+    ],
+    [
+     "p_rava_donkey",
+     "p_rava_divorced"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "ancestors_land.better": "afraid",
+      "husband_divorced.better": "brazen",
+      "rented_donkey.better": "able"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim",
+      "raised"
+     ],
+     "fill": {
+      "ancestors_land.raised": "open",
+      "deposit_deed.raised": "by_him",
+      "rented_donkey.raised": "by_him"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "against",
+      "raised"
+     ],
+     "fill": {
+      "ancestors_land.raised": "by_him",
+      "husband_divorced.against": "chashash",
+      "rented_donkey.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava_b_sharshom/plain": {
+   "authority": "rava_b_sharshom",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sharshom_orphans"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rebbi/abaye": {
+   "authority": "rebbi",
+   "reader": "abaye",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rebbi_sons"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "aim",
+    "better"
+   ],
+   "rows": [
+    "p_rema_condition",
+    "p_rema_court",
+    "p_rema_damage",
+    "p_rema_damage_mine",
+    "p_rema_others",
+    "p_rema_seen",
+    "p_rema_signed",
+    "p_rema_vessel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_court",
+     "p_rema_damage_mine"
+    ],
+    [
+     "p_rema_court",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_others",
+     "p_rema_damage_mine"
+    ],
+    [
+     "p_rema_others",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_damage",
+     "p_rema_damage_mine"
+    ],
+    [
+     "p_rema_damage",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_damage_mine",
+     "p_rema_seen"
+    ],
+    [
+     "p_rema_damage_mine",
+     "p_rema_condition"
+    ],
+    [
+     "p_rema_damage_mine",
+     "p_rema_vessel"
+    ],
+    [
+     "p_rema_seen",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_condition",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_vessel",
+     "p_rema_signed"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "conditional_bond.better": "able",
+      "court_acceptance.better": "able",
+      "goods_of_others.better": "able",
+      "permitted_damage.better": "able",
+      "permitted_damage_mine.better": "brazen",
+      "signed_witnesses.better": "brazen"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "conditional_bond.raised": "open",
+      "court_acceptance.raised": "open",
+      "goods_of_others.raised": "open",
+      "permitted_damage.raised": "open",
+      "permitted_damage_mine.raised": "by_him",
+      "seen_money.raised": "open",
+      "similar_vessel.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/siftei_kohen": {
+   "authority": "rema",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "aim",
+    "better"
+   ],
+   "rows": [
+    "p_rema_condition",
+    "p_rema_court",
+    "p_rema_damage",
+    "p_rema_damage_mine",
+    "p_rema_minor",
+    "p_rema_others",
+    "p_rema_seen",
+    "p_rema_signed",
+    "p_rema_vessel"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_minor",
+     "p_rema_court"
+    ],
+    [
+     "p_rema_minor",
+     "p_rema_others"
+    ],
+    [
+     "p_rema_minor",
+     "p_rema_damage"
+    ],
+    [
+     "p_rema_minor",
+     "p_rema_seen"
+    ],
+    [
+     "p_rema_minor",
+     "p_rema_condition"
+    ],
+    [
+     "p_rema_minor",
+     "p_rema_vessel"
+    ],
+    [
+     "p_rema_court",
+     "p_rema_damage_mine"
+    ],
+    [
+     "p_rema_court",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_others",
+     "p_rema_damage_mine"
+    ],
+    [
+     "p_rema_others",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_damage",
+     "p_rema_damage_mine"
+    ],
+    [
+     "p_rema_damage",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_damage_mine",
+     "p_rema_seen"
+    ],
+    [
+     "p_rema_damage_mine",
+     "p_rema_condition"
+    ],
+    [
+     "p_rema_damage_mine",
+     "p_rema_vessel"
+    ],
+    [
+     "p_rema_seen",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_condition",
+     "p_rema_signed"
+    ],
+    [
+     "p_rema_vessel",
+     "p_rema_signed"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "conditional_bond.better": "able",
+      "court_acceptance.better": "able",
+      "goods_of_others.better": "able",
+      "permitted_damage.better": "able",
+      "permitted_damage_mine.better": "brazen",
+      "signed_as_minor.better": "brazen",
+      "signed_witnesses.better": "brazen"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "conditional_bond.raised": "open",
+      "court_acceptance.raised": "open",
+      "goods_of_others.raised": "open",
+      "permitted_damage.raised": "open",
+      "permitted_damage_mine.raised": "by_him",
+      "seen_money.raised": "open",
+      "signed_as_minor.raised": "by_him",
+      "similar_vessel.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/tosafot": {
+   "authority": "ri",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "aim"
+   ],
+   "rows": [
+    "p_ri_bond",
+    "p_ri_deed",
+    "p_ri_other"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ri_deed",
+     "p_ri_bond"
+    ],
+    [
+     "p_ri_bond",
+     "p_ri_other"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "aim"
+     ],
+     "fill": {},
+     "degenerate": true
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "forged_bond_money.better": "afraid",
+      "other_debt.better": "able"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "forged_bond_money.raised": "open",
+      "forged_deed_land.raised": "by_him",
+      "other_debt.raised": "by_him"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/beit_yosef": {
+   "authority": "rif",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rif_debt"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rivash/rema": {
+   "authority": "rivash",
+   "reader": "rema",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rivash_condition"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/rema": {
+   "authority": "rosh",
+   "reader": "rema",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rosh_others"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/siftei_kohen": {
+   "authority": "rosh",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "aim",
+    "better"
+   ],
+   "rows": [
+    "p_rosh_bailee_shach"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/sma": {
+   "authority": "rosh",
+   "reader": "sma",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "better"
+   ],
+   "rows": [
+    "p_rosh_bailee",
+    "p_rosh_partner"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rosh_bailee",
+     "p_rosh_partner"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "bailee_oath.raised": "by_him",
+      "partner_oath.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/rav_nachman": {
+   "authority": "shmuel",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shmuel_wage"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/rav_yehuda": {
+   "authority": "shmuel",
+   "reader": "rav_yehuda",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shmuel_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/tosafot": {
+   "authority": "shmuel",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shmuel_silver"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "aim",
+    "against",
+    "better"
+   ],
+   "rows": [
+    "p_sa_bailee",
+    "p_sa_bond",
+    "p_sa_bride",
+    "p_sa_captive",
+    "p_sa_debt",
+    "p_sa_deed",
+    "p_sa_deposit",
+    "p_sa_firstborn",
+    "p_sa_married",
+    "p_sa_mortgage",
+    "p_sa_orphans",
+    "p_sa_orphans_quiet",
+    "p_sa_other",
+    "p_sa_partner",
+    "p_sa_scribe",
+    "p_sa_seen",
+    "p_sa_siege",
+    "p_sa_silver",
+    "p_sa_son",
+    "p_sa_sons",
+    "p_sa_wage",
+    "p_sa_war",
+    "p_sa_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_debt",
+     "p_sa_scribe"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_silver"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_bond"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_deed"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_other"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_seen"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_wage"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_mortgage"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_deed"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_other"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_seen"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_wage"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_mortgage"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_bond"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_other"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_seen"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_wage"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_mortgage"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_other",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_other",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_other",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_other",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_seen",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_seen",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_seen",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_seen",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_wage",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_wage",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_wage",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_wage",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_orphans_quiet",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_orphans_quiet",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_orphans_quiet",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_bride",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_married",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_captive",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_siege",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_firstborn",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_son",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_sons",
+     "p_sa_war"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "bride_claim.better": "able",
+      "captive_pure.better": "able",
+      "debt_early.better": "able",
+      "firstborn_blemish.better": "able",
+      "forged_bond_money.better": "brazen",
+      "hired_worker.better": "able",
+      "lost_mortgage.better": "able",
+      "other_debt.better": "able",
+      "scribal_error.better": "brazen",
+      "snatched_silver.better": "brazen",
+      "sons_at_betrothal.better": "able",
+      "this_is_my_son.better": "able",
+      "war_claim.better": "afraid",
+      "was_married.better": "able",
+      "wood_accident.better": "able"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim",
+      "against",
+      "raised"
+     ],
+     "fill": {
+      "lost_mortgage.against": "chazaka",
+      "orphans_field.against": "chashash",
+      "snatched_silver.against": "chashash",
+      "sons_at_betrothal.raised": "open",
+      "this_is_my_son.raised": "open"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/rema": {
+   "authority": "shulchan_arukh",
+   "reader": "rema",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "aim",
+    "against",
+    "better"
+   ],
+   "rows": [
+    "p_sa_bailee",
+    "p_sa_bond",
+    "p_sa_bride",
+    "p_sa_captive",
+    "p_sa_debt",
+    "p_sa_deed",
+    "p_sa_deposit",
+    "p_sa_firstborn",
+    "p_sa_married",
+    "p_sa_mortgage",
+    "p_sa_orphans",
+    "p_sa_orphans_quiet",
+    "p_sa_other",
+    "p_sa_partner",
+    "p_sa_scribe",
+    "p_sa_seen",
+    "p_sa_siege",
+    "p_sa_silver",
+    "p_sa_son",
+    "p_sa_sons",
+    "p_sa_vessel",
+    "p_sa_wage",
+    "p_sa_war",
+    "p_sa_wood"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_vessel",
+     "p_sa_debt"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_deed"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_other"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_seen"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_wage"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_mortgage"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_vessel",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_scribe"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_silver"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_bond"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_debt",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_deed"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_other"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_seen"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_wage"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_mortgage"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_scribe",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_deed"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_other"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_seen"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_wage"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_mortgage"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_silver",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_bond"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_deed",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_other"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_seen"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_wage"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_mortgage"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_bond",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_other",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_other",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_other",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_other",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_seen",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_seen",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_seen",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_seen",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_wage",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_wage",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_wage",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_wage",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_orphans"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_mortgage",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_orphans_quiet"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_deposit"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_orphans",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_orphans_quiet",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_orphans_quiet",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_orphans_quiet",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_bailee"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_partner"
+    ],
+    [
+     "p_sa_deposit",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_bailee",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_bride"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_wood"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_married"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_captive"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_siege"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_firstborn"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_sons"
+    ],
+    [
+     "p_sa_partner",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_bride",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_wood",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_married",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_captive",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_siege",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_firstborn",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_son",
+     "p_sa_war"
+    ],
+    [
+     "p_sa_sons",
+     "p_sa_war"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "aim",
+      "better"
+     ],
+     "fill": {
+      "bride_claim.better": "afraid",
+      "captive_pure.better": "able",
+      "debt_early.better": "able",
+      "firstborn_blemish.better": "able",
+      "forged_bond_money.better": "able",
+      "hired_worker.better": "able",
+      "lost_mortgage.better": "able",
+      "scribal_error.better": "afraid",
+      "snatched_silver.better": "afraid",
+      "sons_at_betrothal.better": "able",
+      "this_is_my_son.better": "able",
+      "war_claim.better": "afraid",
+      "was_married.better": "able",
+      "wood_accident.better": "afraid"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "against",
+      "better"
+     ],
+     "fill": {
+      "bride_claim.better": "able",
+      "captive_pure.better": "able",
+      "debt_early.better": "able",
+      "forged_bond_money.better": "afraid",
+      "hired_worker.better": "able",
+      "lost_mortgage.against": "chashash",
+      "orphans_field.against": "edim",
+      "other_debt.better": "able",
+      "similar_vessel.against": "edim",
+      "snatched_silver.against": "edim",
+      "sons_at_betrothal.better": "able",
+      "this_is_my_son.better": "able",
+      "war_claim.better": "afraid",
+      "was_married.better": "able",
+      "wood_accident.better": "able"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "aim",
+      "against",
+      "raised"
+     ],
+     "fill": {
+      "lost_mortgage.against": "chazaka",
+      "orphans_field.against": "chashash",
+      "similar_vessel.against": "chashash",
+      "snatched_silver.against": "chashash",
+      "sons_at_betrothal.raised": "open",
+      "this_is_my_son.raised": "open"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised",
+      "better"
+     ],
+     "fill": {
+      "bride_claim.better": "able",
+      "captive_pure.better": "able",
+      "debt_early.better": "able",
+      "firstborn_blemish.better": "able",
+      "forged_bond_money.better": "brazen",
+      "hired_worker.better": "able",
+      "lost_mortgage.better": "able",
+      "other_debt.better": "able",
+      "scribal_error.better": "brazen",
+      "similar_vessel.raised": "open",
+      "snatched_silver.better": "brazen",
+      "sons_at_betrothal.better": "able",
+      "this_is_my_son.better": "able",
+      "war_claim.better": "afraid",
+      "was_married.better": "able",
+      "wood_accident.better": "able"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "siftei_kohen/plain": {
+   "authority": "siftei_kohen",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "against"
+   ],
+   "rows": [
+    "p_shach_bride",
+    "p_shach_condition",
+    "p_shach_donkey",
+    "p_shach_partial"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shach_donkey",
+     "p_shach_condition"
+    ],
+    [
+     "p_shach_donkey",
+     "p_shach_bride"
+    ],
+    [
+     "p_shach_condition",
+     "p_shach_partial"
+    ],
+    [
+     "p_shach_partial",
+     "p_shach_bride"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "aim"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "raised"
+     ],
+     "fill": {
+      "conditional_bond.raised": "open",
+      "partial_admission.raised": "by_him",
+      "rented_donkey.raised": "by_him"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "better"
+     ],
+     "fill": {
+      "bride_claim.better": "able",
+      "conditional_bond.better": "able",
+      "rented_donkey.better": "afraid"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tosafot_war"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_deposit_rava": {
+   "kind": "answered",
+   "separation": "outside_schema"
+  },
+  "l_divorced_yochanan": {
+   "kind": "answered",
+   "separation": "outside_schema"
+  },
+  "l_minor_court": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "court_acceptance.raised": "open",
+    "signed_as_minor.raised": "by_him"
+   }
+  },
+  "l_minor_damage": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "permitted_damage.raised": "open",
+    "signed_as_minor.raised": "by_him"
+   }
+  },
+  "l_minor_others": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "goods_of_others.raised": "open",
+    "signed_as_minor.raised": "by_him"
+   }
+  },
+  "l_rashbam_divorced_son": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "husband_divorced.against": "chashash"
+   }
+  },
+  "l_rava_donkey_land": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "ancestors_land.raised": "open",
+    "rented_donkey.raised": "by_him"
+   }
+  },
+  "l_rosh_oaths": {
+   "kind": "answered",
+   "separation": "if_filled",
+   "fills": {
+    "bailee_oath.raised": "by_him",
+    "partner_oath.raised": "open"
+   }
+  },
+  "l_yehoshua_migo": {
+   "kind": "answered",
+   "separation": "named",
+   "features": [
+    "raised"
+   ],
+   "by": "values",
+   "frames": {
+    "p_yehoshua_bride": "fits_if_filled",
+    "p_yehoshua_field": "fits_if_filled"
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_ashi_siege",
+   "frame": "rav_ashi/plain",
+   "reading": {
+    "authority": "rav_ashi",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "aim",
+    "against",
+    "raised",
+    "better"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_baraita_debt",
+   "frame": "baraita_bb_6a/rav_acha_b_rava",
+   "reading": {
+    "authority": "baraita_bb_6a",
+    "reader": "rav_acha_b_rava",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "aim",
+    "against",
+    "raised",
+    "better"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_debt_no",
+   "frame": "mishna_bb_5a/plain",
+   "reading": {
+    "authority": "mishna_bb_5a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "aim",
+    "against",
+    "raised",
+    "better"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_debt_yes",
+   "frame": "mishna_bb_5a/plain",
+   "reading": {
+    "authority": "mishna_bb_5a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "aim",
+    "against",
+    "raised",
+    "better"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "captive_pure.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "hired_worker.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "husband_divorced.against",
+   "value": "chashash",
+   "needed_by": [
+    "rashbam/plain",
+    "rav_yosef/plain",
+    "l_rashbam_divorced_son"
+   ]
+  },
+  {
+   "slot": "lost_mortgage.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "signed_as_minor.raised",
+   "value": "by_him",
+   "needed_by": [
+    "l_minor_court",
+    "l_minor_damage",
+    "l_minor_others"
+   ]
+  },
+  {
+   "slot": "this_is_my_son.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "war_claim.better",
+   "value": "afraid",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "was_married.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "ancestors_land.better",
+   "value": "able",
+   "needed_by": [
+    "rabba/tosafot",
+    "rava/plain"
+   ]
+  },
+  {
+   "slot": "bailee_oath.raised",
+   "value": "by_him",
+   "needed_by": [
+    "rosh/sma",
+    "l_rosh_oaths"
+   ]
+  },
+  {
+   "slot": "bride_claim.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "conditional_bond.better",
+   "value": "able",
+   "needed_by": [
+    "rema/plain",
+    "rema/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "court_acceptance.better",
+   "value": "able",
+   "needed_by": [
+    "rema/plain",
+    "rema/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "debt_early.better",
+   "value": "able",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "firstborn_blemish.better",
+   "value": "able",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "forged_bond_money.better",
+   "value": "able",
+   "needed_by": [
+    "rabba/tosafot",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "forged_bond_money.better",
+   "value": "brazen",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "goods_of_others.better",
+   "value": "able",
+   "needed_by": [
+    "rema/plain",
+    "rema/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "husband_divorced.better",
+   "value": "brazen",
+   "needed_by": [
+    "rava/plain",
+    "rava/tosafot"
+   ]
+  },
+  {
+   "slot": "partner_oath.raised",
+   "value": "open",
+   "needed_by": [
+    "rosh/sma",
+    "l_rosh_oaths"
+   ]
+  },
+  {
+   "slot": "permitted_damage.better",
+   "value": "able",
+   "needed_by": [
+    "rema/plain",
+    "rema/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "permitted_damage_mine.better",
+   "value": "brazen",
+   "needed_by": [
+    "rema/plain",
+    "rema/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "rented_donkey.better",
+   "value": "able",
+   "needed_by": [
+    "rabba/tosafot",
+    "rava/tosafot"
+   ]
+  },
+  {
+   "slot": "signed_witnesses.better",
+   "value": "brazen",
+   "needed_by": [
+    "rema/plain",
+    "rema/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "snatched_silver.better",
+   "value": "brazen",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "sons_at_betrothal.better",
+   "value": "able",
+   "needed_by": [
+    "shulchan_arukh/plain",
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "wood_accident.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "wood_accident.raised",
+   "value": "open",
+   "needed_by": [
+    "r_yehoshua/plain #p_yehoshua_seen",
+    "r_yehoshua/plain #p_yehoshua_seen_none"
+   ]
+  },
+  {
+   "slot": "ancestors_land.better",
+   "value": "afraid",
+   "needed_by": [
+    "rava/tosafot"
+   ]
+  },
+  {
+   "slot": "ancestors_land.better",
+   "value": "brazen",
+   "needed_by": [
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "ancestors_land.raised",
+   "value": "open",
+   "needed_by": [
+    "l_rava_donkey_land"
+   ]
+  },
+  {
+   "slot": "ate_fat.against",
+   "value": "chashash",
+   "needed_by": [
+    "r_shimshon_of_chinon/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "ate_fat.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "bride_claim.better",
+   "value": "afraid",
+   "needed_by": [
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "court_acceptance.raised",
+   "value": "open",
+   "needed_by": [
+    "l_minor_court"
+   ]
+  },
+  {
+   "slot": "goods_of_others.raised",
+   "value": "open",
+   "needed_by": [
+    "l_minor_others"
+   ]
+  },
+  {
+   "slot": "known_war.against",
+   "value": "chashash",
+   "needed_by": [
+    "r_shimshon_of_chinon/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "lost_mortgage.against",
+   "value": "chashash",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "orphans_field.against",
+   "value": "chazaka",
+   "needed_by": [
+    "rambam/plain"
+   ]
+  },
+  {
+   "slot": "other_debt.better",
+   "value": "able",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "permitted_damage.raised",
+   "value": "open",
+   "needed_by": [
+    "l_minor_damage"
+   ]
+  },
+  {
+   "slot": "rented_donkey.better",
+   "value": "afraid",
+   "needed_by": [
+    "rava/plain"
+   ]
+  },
+  {
+   "slot": "rented_donkey.better",
+   "value": "brazen",
+   "needed_by": [
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "rented_donkey.raised",
+   "value": "by_him",
+   "needed_by": [
+    "l_rava_donkey_land"
+   ]
+  },
+  {
+   "slot": "scribal_error.better",
+   "value": "afraid",
+   "needed_by": [
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "scribal_error.better",
+   "value": "brazen",
+   "needed_by": [
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "seen_with_man.raised",
+   "value": "open",
+   "needed_by": [
+    "r_yehoshua/plain #p_yehoshua_seen"
+   ]
+  },
+  {
+   "slot": "signed_as_minor.better",
+   "value": "brazen",
+   "needed_by": [
+    "rema/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "signed_witnesses.better",
+   "value": "able",
+   "needed_by": [
+    "rambam/maggid_mishneh"
+   ]
+  },
+  {
+   "slot": "snatched_silver.against",
+   "value": "chashash",
+   "needed_by": [
+    "r_shimshon_of_chinon/siftei_kohen"
+   ]
+  },
+  {
+   "slot": "snatched_silver.better",
+   "value": "afraid",
+   "needed_by": [
+    "shulchan_arukh/rema"
+   ]
+  },
+  {
+   "slot": "wood_accident.better",
+   "value": "afraid",
+   "needed_by": [
+    "shulchan_arukh/rema"
+   ]
+  }
+ ]
+}

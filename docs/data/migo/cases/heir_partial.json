@@ -1,0 +1,94 @@
+{
+ "case": {
+  "id": "heir_partial",
+  "title": "Admitting part to an heir",
+  "summary": "A man says to his lender's son: I owed your father a hundred and paid him half. He could have denied it all. R. Eliezer ben Yaakov makes him swear; the Sages exempt him, as one who returns a lost thing.",
+  "refs": [
+   "Ketubot 18a:5",
+   "Ketubot 18a:9",
+   "Ketubot 18b:2",
+   "Mishneh Torah, Plaintiff and Defendant 4:5"
+  ],
+  "features": {
+   "aim": "oath",
+   "against": "none"
+  },
+  "features_note": "The dispute is over an oath (Ketubot 18a:5). Whether one is brazen toward the son is what they dispute (18b:2), so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_heir",
+   "authority": "rabbanan_ketubot_18a",
+   "case": "heir_partial",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "better": [
+      "able"
+     ]
+    },
+    "text": "where he could be brazen enough to deny it all, as with the son"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 3a:18:1",
+    "Ketubot 18b:2"
+   ],
+   "quote_he": "בנו ואמר מנה לאביך בידי והאכלתיו פרס נאמן במגו דאי בעי כפר הכל",
+   "note": "The Gemara's words are 'משיב אבידה' (18b:2); Tosafot call it a migo."
+  },
+  {
+   "id": "p_reby_heir",
+   "authority": "r_eliezer_b_yaakov",
+   "case": "heir_partial",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "better": [
+      "brazen"
+     ]
+    },
+    "text": "since he would not be brazen even toward the son"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ketubot 18b:2"
+   ],
+   "quote_he": "לא שנא בו ולא שנא בבנו, אינו מעיז, והלכך לאו משיב אבידה הוי",
+   "note": "The Gemara says that he is not like one who returns a lost thing, since no one is brazen even toward the son. That this also refuses a migo is our reading, from Tosafot on the Sages."
+  },
+  {
+   "id": "p_rambam_heir",
+   "authority": "rambam",
+   "case": "heir_partial",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Plaintiff and Defendant 4:5"
+   ],
+   "quote_he": "ואין צריך לומר אם הודה מעצמו ואמר מנה היה לאביך בידי ונתתי לו חמשים דינרין",
+   "note": "He exempts him, as the Sages do, but as one who returns a lost thing ('כמשיב אבדה'), by an enactment of the Sages; he does not mention a better claim."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_heir_dispute",
+   "type": "opposes",
+   "from": "p_reby_heir",
+   "to": "p_rabbanan_heir",
+   "refs": [
+    "Ketubot 18b:2"
+   ],
+   "quote_he": "ורבנן סברי: בו הוא דאינו מעיז, אבל בבנו — מעיז",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "case": {
+  "id": "ancestors_land",
+  "title": "'It was my fathers'",
+  "summary": "Two men each say of a field: it was my fathers'. One brings witnesses that it was his fathers', the other that he has used it for the years of possession. The holder could have said: I bought it from you and used it for those years.",
+  "refs": [
+   "Bava Batra 31a:2",
+   "Bava Batra 31a:3",
+   "Bava Batra 33b:2",
+   "Bava Batra 33b:3",
+   "Mishneh Torah, Plaintiff and Defendant 15:6"
+  ],
+  "features": {
+   "aim": "keep",
+   "against": "edim"
+  },
+  "features_note": "The holder wants to keep the field; 'במקום עדים' (Bava Batra 31a:3): the witnesses say that it was the other's fathers'. 'I bought it from you' is brazen by one account that the Shach quotes, since the other knows that it is false, and not by his own first rule (82:39:9), so `better` is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_land",
+   "authority": "rabba",
+   "case": "ancestors_land",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 31a:3"
+   ],
+   "quote_he": "מה לו לשקר? אי בעי אמר ליה: מינך זבנתה ואכלתיה שני חזקה",
+   "note": "The Rashbam (31a:3:2) says that Rabba conceded to Abaye. In the Gemara itself Rabba gives no reply."
+  },
+  {
+   "id": "p_chisda_land",
+   "authority": "rav_chisda",
+   "case": "ancestors_land",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 33b:3"
+   ],
+   "quote_he": "מה לו לשקר? אי בעי, אמר ליה: מינך זבינתה ואכלתיה שני חזקה"
+  },
+  {
+   "id": "p_abaye_land",
+   "authority": "abaye",
+   "case": "ancestors_land",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "edim"
+     ]
+    },
+    "text": "against witnesses"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 31a:3",
+    "Bava Batra 33b:3"
+   ],
+   "quote_he": "״מה לי לשקר״ במקום עדים – לא אמרינן"
+  },
+  {
+   "id": "p_rava_land",
+   "authority": "rava",
+   "case": "ancestors_land",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "edim"
+     ]
+    },
+    "text": "against witnesses"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 33b:3"
+   ],
+   "quote_he": "אביי ורבא לא סבירא להו הא דרב חסדא – ״מה לי לשקר״ במקום עדים – לא אמרינן"
+  },
+  {
+   "id": "p_rashbam_land",
+   "authority": "rashbam",
+   "case": "ancestors_land",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "edim"
+     ]
+    },
+    "text": "where witnesses contradict the claim"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashbam on Bava Batra 33b:3:2"
+   ],
+   "quote_he": "והיאך תקיימנה על ידי מה לי לשקר הלא ודאי משקר הוא",
+   "note": "The witnesses show that the claim itself is false, so the better claim cannot uphold it. He adds: 'והכי הלכתא'."
+  },
+  {
+   "id": "p_rambam_land",
+   "authority": "rambam",
+   "case": "ancestors_land",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "edim"
+     ]
+    },
+    "text": "against witnesses"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Plaintiff and Defendant 15:6",
+    "Maggid Mishneh on Mishneh Torah, Plaintiff and Defendant 15:6:1"
+   ],
+   "quote_he": "מה לי לשקר במקום עדים לא אמרינן",
+   "note": "The Rambam's own words give another reason: he has made no valid claim, and possession without a claim is nothing. The Maggid Mishneh brings this sugya as the source. The Shulchan Arukh (146:24) repeats the Rambam's reason and says nothing of a better claim, so he has no row here; that there is no migo against witnesses he writes in 140:6."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_land_abaye_rabba",
+   "type": "opposes",
+   "from": "p_abaye_land",
+   "to": "p_rabba_land",
+   "refs": [
+    "Bava Batra 31a:3"
+   ],
+   "quote_he": "אמר ליה אביי: ״מה לי לשקר״ במקום עדים – לא אמרינן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_land_abaye_chisda",
+   "type": "opposes",
+   "from": "p_abaye_land",
+   "to": "p_chisda_land",
+   "refs": [
+    "Bava Batra 33b:3"
+   ],
+   "quote_he": "אביי ורבא לא סבירא להו הא דרב חסדא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_land_rava_chisda",
+   "type": "opposes",
+   "from": "p_rava_land",
+   "to": "p_chisda_land",
+   "refs": [
+    "Bava Batra 33b:3"
+   ],
+   "quote_he": "אביי ורבא לא סבירא להו הא דרב חסדא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_land_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_land",
+   "to": "p_abaye_land",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Plaintiff and Defendant 15:6:1"
+   ],
+   "quote_he": "מה לי לשקר במקום עדים לא אמרינן",
+   "evidence": "commentator"
+  }
+ ]
+}

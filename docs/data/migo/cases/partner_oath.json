@@ -1,0 +1,94 @@
+{
+ "case": {
+  "id": "partner_oath",
+  "title": "The partner's oath",
+  "summary": "A man admits by himself that he is a partner or a sharecropper and says that he took nothing. He could have denied the partnership. Does that free him from the partners' oath, which the Sages imposed?",
+  "refs": [
+   "Mishneh Torah, Agents and Partners 9:4",
+   "Shulchan Arukh, Choshen Mishpat 93:2"
+  ],
+  "features": {
+   "aim": "oath",
+   "against": "none",
+   "better": "brazen"
+  },
+  "features_note": "'לפטרו שבועה' (Agents and Partners 9:4); no witnesses know that he is a partner. The better claim is brazen here too ('מגו דהעזה', Sma 93:9)."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_partner",
+   "authority": "rambam",
+   "case": "partner_oath",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "oath"
+     ]
+    },
+    "text": "to be free of an oath"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Agents and Partners 9:4"
+   ],
+   "quote_he": "שאין אומרים מגו לפטרו שבועה אלא לפטרו ממון"
+  },
+  {
+   "id": "p_sa_partner",
+   "authority": "shulchan_arukh",
+   "case": "partner_oath",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "oath"
+     ]
+    },
+    "text": "to be free of an oath"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 93:2"
+   ],
+   "quote_he": "אבל לא גזלתי כלום הרי זה נשבע",
+   "note": "The words 'דאין אומרים מיגו ליפטר מן השבועה' stand partly in brackets, credited to the Tur in the Rambam's name; the ruling is the Shulchan Arukh's."
+  },
+  {
+   "id": "p_rosh_partner",
+   "authority": "rosh",
+   "case": "partner_oath",
+   "stance": "yesh",
+   "conditions": "for an oath that is only the Sages' enactment, even though the better claim is brazen",
+   "conditions_evidence": "commentator",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 93:9"
+   ],
+   "quote_he": "שרא\"ש חולק ע\"ז וס\"ל דבכה\"ג פטור משבועה מכח מגו",
+   "note": "By the Sma, the Rosh sees no difference between money and an oath. Though the better claim is brazen, this oath is only the Sages' enactment, and the migo leaves him under the Torah's law, which asks no oath."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_partner_dispute",
+   "type": "opposes",
+   "from": "p_rosh_partner",
+   "to": "p_rambam_partner",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 93:9"
+   ],
+   "quote_he": "שרא\"ש חולק ע\"ז",
+   "evidence": "commentator",
+   "note": "The Sma says that he disagrees with this ruling, which the Tur brings in the Rambam's name."
+  }
+ ]
+}

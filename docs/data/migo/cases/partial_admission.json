@@ -1,0 +1,87 @@
+{
+ "case": {
+  "id": "partial_admission",
+  "title": "Admitting part of a debt",
+  "summary": "A man admits part of what is claimed from him, and the Torah makes him swear on the rest. He could have denied it all. Rabba asks why the Torah asks for the oath.",
+  "refs": [
+   "Bava Metzia 3a:18",
+   "Bava Metzia 3b:1",
+   "Bava Kamma 107a:2",
+   "Bava Kamma 107a:3"
+  ],
+  "features": {
+   "aim": "oath",
+   "against": "none",
+   "better": "brazen"
+  },
+  "features_note": "'מפני מה אמרה תורה מודה מקצת הטענה ישבע'; 'אין אדם מעיז פניו בפני בעל חובו' (Bava Metzia 3a:18)."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_partial_tosafot",
+   "authority": "rabba",
+   "case": "partial_admission",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "better": [
+      "brazen"
+     ]
+    },
+    "text": "where the better claim would be brazen"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Metzia 3a:18:1"
+   ],
+   "quote_he": "דאין זה מגו דאין אדם מעיז פניו לכפור הכל הואיל וחבירו מכיר בשקרו",
+   "note": "Rabba asks, on this reading, why he is not believed by a migo."
+  },
+  {
+   "id": "p_rabba_partial_rashi",
+   "authority": "rabba",
+   "case": "partial_admission",
+   "stance": "not_this_principle",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Bava Metzia 3a:18:1"
+   ],
+   "quote_he": "ולא חשבו כמשיב אבידה לפטרו שלא כפר בכולו",
+   "note": "Rabba asks, on this reading, why he is not treated like one who returns a lost thing."
+  },
+  {
+   "id": "p_shach_partial",
+   "authority": "siftei_kohen",
+   "case": "partial_admission",
+   "stance": "ein",
+   "conditions": "for one who admits part of a claim, and the like, since that is a matter of denial",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:28"
+   ],
+   "quote_he": "דלא מהימן במודה מקצת במגו דאי בעי כפר הכל מה\"ט דלא מעיז",
+   "note": "These are his own words, added to R. Shimshon's rule on a bond that names no number. He limits it to matters of denial; elsewhere, he says, a migo from a brazen claim is accepted."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_partial_readings",
+   "type": "alternative_reading",
+   "from": "p_rabba_partial_tosafot",
+   "to": "p_rabba_partial_rashi",
+   "refs": [
+    "Tosafot on Bava Metzia 3a:18:1"
+   ],
+   "quote_he": "יהא נאמן במגו דאי בעי כופר הכל",
+   "evidence": "commentator"
+  }
+ ]
+}

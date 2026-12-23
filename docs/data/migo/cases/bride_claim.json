@@ -1,0 +1,234 @@
+{
+ "case": {
+  "id": "bride_claim",
+  "title": "A bride's claim of force",
+  "summary": "A husband finds that his wife was not a virgin. She says: I was forced after you betrothed me. He says: before, and the match was a mistake. She could have said that a piece of wood injured her, which would not bar her from the priesthood.",
+  "refs": [
+   "Ketubot 12b:5",
+   "Ketubot 12b:10",
+   "Ketubot 12b:11",
+   "Ketubot 16a:11",
+   "Ketubot 16a:12",
+   "Ketubot 16a:13",
+   "Mishneh Torah, Marriage 11:11",
+   "Shulchan Arukh, Even HaEzer 68:9"
+  ],
+  "features": {
+   "aim": "take",
+   "against": "none",
+   "raised": "open"
+  },
+  "features_note": "She claims her ketuba; 'הרי שור שחוט לפניך' (Ketubot 16a:13), which Rashi (16a:13:1) explains: the missing signs brought him to court. No witnesses are set against her."
+ },
+ "positions": [
+  {
+   "id": "p_gamliel_bride",
+   "authority": "rabban_gamliel",
+   "case": "bride_claim",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 16a:12"
+   ],
+   "quote_he": "משום הכי קאמר רבן גמליאל דמהימנא",
+   "note": "She chose the claim that bars her from the priesthood."
+  },
+  {
+   "id": "p_gamliel_bride_nachman",
+   "authority": "rabban_gamliel",
+   "case": "bride_claim",
+   "stance": "yesh",
+   "according_to": "rav_nachman",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 12b:10"
+   ],
+   "quote_he": "עד כאן לא קאמר רבן גמליאל התם, אלא דאיכא מגו",
+   "note": "Rav Nachman, who exempts one who answers a certain claim with 'I do not know', says that he can hold like Rabban Gamliel."
+  },
+  {
+   "id": "p_gamliel_bride_status",
+   "authority": "rabban_gamliel",
+   "case": "bride_claim",
+   "stance": "not_this_principle",
+   "according_to": "rav_nachman",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 12b:11"
+   ],
+   "quote_he": "עד כאן לא קאמר רבן גמליאל התם אלא דאמרינן אוקמה אחזקה",
+   "note": "His other answer: she is believed because of her prior status as a virgin."
+  },
+  {
+   "id": "p_eliezer_bride",
+   "authority": "r_eliezer",
+   "case": "bride_claim",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ketubot 16a:12"
+   ],
+   "quote_he": "רבן גמליאל ורבי אליעזר אומרים: נאמנת",
+   "note": "The Gemara gives the reason in Rabban Gamliel's name only; that R. Eliezer shares it is our reading."
+  },
+  {
+   "id": "p_yehoshua_bride",
+   "authority": "r_yehoshua",
+   "case": "bride_claim",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "raised": [
+      "open"
+     ]
+    },
+    "text": "where the matter was already raised (שור שחוט לפניך)"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 16a:12",
+    "Ketubot 16a:13"
+   ],
+   "quote_he": "בההוא מגו דהתם — פליגנא עילווך",
+   "note": "Elsewhere the Gemara says of this Mishna that he does not believe her even though there is a migo (Ketubot 13a:9)."
+  },
+  {
+   "id": "p_shimshon_bride",
+   "authority": "r_shimshon_of_chinon",
+   "case": "bride_claim",
+   "stance": "yesh",
+   "conditions": "to take from another, where she is certain and he is not",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:20"
+   ],
+   "quote_he": "ומצינו מגו להוציא בברי ושמא גבי משארסתני נאנסתי",
+   "note": "Later in the same list (82:39:27) he is quoted as saying that Rabban Gamliel does not believe her, since an injury by wood is uncommon; the Shach says that this needs much study. This is an exception to his rule that a migo helps to keep and not to take (82:39:19), whose Talmudic source the Shach corrects."
+  },
+  {
+   "id": "p_shach_bride",
+   "authority": "siftei_kohen",
+   "case": "bride_claim",
+   "stance": "yesh",
+   "conditions": "to take from another, where she is certain and he is not",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:20"
+   ],
+   "quote_he": "אע\"ג דלא אמרינן מגו להוציא כשזה שבא להוצי' טוען ברי וחבירו שמא אמרינן מגו אף להוצי'",
+   "note": "He explains R. Shimshon's words. He adds that her ketuba is not like a good bond: her husband owes her nothing but what he wrote for her as his wife."
+  },
+  {
+   "id": "p_rambam_bride",
+   "authority": "rambam",
+   "case": "bride_claim",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Marriage 11:11"
+   ],
+   "quote_he": "הרי זו נאמנת וכתבתה מאתים כמו שהיתה",
+   "note": "He rules like Rabban Gamliel (Maggid Mishneh 11:11:1) and gives no reason; that it is a migo is our reading, from the Gemara."
+  },
+  {
+   "id": "p_sa_bride",
+   "authority": "shulchan_arukh",
+   "case": "bride_claim",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 68:9"
+   ],
+   "quote_he": "ואם אמרה משארסתני נאנסתי הרי זו נאמנת וכתובתה ר' כמו שהיתה",
+   "note": "He gives no reason; that it is a migo is our reading, from the Gemara."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_bride_dispute",
+   "type": "opposes",
+   "from": "p_yehoshua_bride",
+   "to": "p_gamliel_bride",
+   "refs": [
+    "Ketubot 16a:12"
+   ],
+   "quote_he": "וקאמר רבי יהושע לרבן גמליאל",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_bride_nachman",
+   "type": "alternative_reading",
+   "from": "p_gamliel_bride_status",
+   "to": "p_gamliel_bride_nachman",
+   "refs": [
+    "Ketubot 12b:11"
+   ],
+   "quote_he": "אי נמי: עד כאן לא קאמר רבן גמליאל",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yehoshua_migo",
+   "type": "contradicts",
+   "from": "p_yehoshua_bride",
+   "to": "p_yehoshua_field",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 16a:13"
+    ],
+    "quote_he": "הכא — אין שור שחוט לפניך. התם — הרי שור שחוט לפניך",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Rashi (16a:13:1): of the field no one would have asked had he been silent; the bride was already challenged, and may be using a ruse. The Ri (Tosafot 16a:13:1): the fault is there to see and she cannot deny it, while he could have denied that the field was the father's."
+   },
+   "refs": [
+    "Ketubot 16a:13"
+   ],
+   "quote_he": "מכדי האי מגו והאי מגו, מאי שנא האי מגו מהאי מגו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_bride_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_bride",
+   "to": "p_gamliel_bride",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Marriage 11:11:1"
+   ],
+   "quote_he": "וכן רבן גמליאל וכן נפסקה הלכ'",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_bride_sa",
+   "type": "rules_like",
+   "from": "p_sa_bride",
+   "to": "p_gamliel_bride",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 68:9"
+   ],
+   "quote_he": "ואם אמרה משארסתני נאנסתי הרי זו נאמנת",
+   "evidence": "explicit"
+  }
+ ]
+}

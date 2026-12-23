@@ -1,0 +1,92 @@
+{
+ "case": {
+  "id": "conditional_bond",
+  "title": "A bond with a condition",
+  "summary": "A borrower says that the bond was conditional and he kept the condition. The lender agrees that there was a condition, but says that it was not kept. He could have denied the condition.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 82:12"
+  ],
+  "features": {
+   "aim": "take",
+   "against": "none"
+  },
+  "features_note": "The lender wants to collect ('להוציא', the Rema's gloss, 82:12). Whether the bond counts as a good one is itself disputed (Shach 82:28:1), so that is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_rema_condition",
+   "authority": "rema",
+   "case": "conditional_bond",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "take"
+     ]
+    },
+    "text": "to take from another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 82:12"
+   ],
+   "quote_he": "ואין המלוה נאמן במיגו דאין [אומרים] מיגו להוציא",
+   "note": "The gloss gives the reason for the Shulchan Arukh's ruling that the lender must bring proof."
+  },
+  {
+   "id": "p_rivash_condition",
+   "authority": "rivash",
+   "case": "conditional_bond",
+   "stance": "yesh",
+   "according_to": "rema",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 82:12"
+   ],
+   "quote_he": "ויש חולקין וס\"ל דאמרי' מיגו להוציא",
+   "note": "Known here only from the Rema's gloss, which cites the Rivash's responsum 336 for this view."
+  },
+  {
+   "id": "p_shach_condition",
+   "authority": "siftei_kohen",
+   "case": "conditional_bond",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:28:1"
+   ],
+   "quote_he": "על כן נ\"ל ברור כאן דהדין עם המלוה",
+   "note": "The bond itself is good, and a condition is a separate matter, so he is believed even by those who refuse a migo to take money (82:28:1, 82:29:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_condition_rivash",
+   "type": "opposes",
+   "from": "p_rema_condition",
+   "to": "p_rivash_condition",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 82:12"
+   ],
+   "quote_he": "ויש חולקין וס\"ל דאמרי' מיגו להוציא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_condition_shach",
+   "type": "opposes",
+   "from": "p_shach_condition",
+   "to": "p_rema_condition",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:28:1"
+   ],
+   "quote_he": "דין זה אינו נראה בעיני",
+   "evidence": "commentator"
+  }
+ ]
+}

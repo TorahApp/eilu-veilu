@@ -344,16 +344,20 @@ const START = {
   zeh_vazeh_gorem: { start: "position:p_yose_rain", picks: [
     ["Kashya", "position:p_yose_rain_first"], ["Rival readings", "authority:r_eliezer"], ["Tosafot's question", "position:p_eliezer_violated_nachman"],
     ["Three readings of a code", "position:p_rambam_asheira_bread_taz"]] },
+  migo: { start: "position:p_yehoshua_field", picks: [
+    ["Self-contradiction", "position:p_yehoshua_bride"], ["Against witnesses", "position:p_rava_donkey"], ["Left unresolved", "position:p_ibaya_debt"],
+    ["Land and money", "position:p_idi_bond"],
+    ["Which presumption", "position:p_rema_minor"], ["Against the sugya", "position:p_gemara_bailee"], ["One witness", "position:p_abba_silver_tosafot"]] },
 };
 // Layers a reader can hide. Tannaim and Amoraim are the Bavli; a Rishon who comments on the Gemara
 // itself is with Tosafot; every other Rishon or Acharon is a code or a code's commentator.
 const LAYERS = {
   bavli: ["Bavli", "Tannaim, Amoraim and the anonymous Gemara"],
-  tosafot: ["Tosafot", "Tosafot, and Rashi, the Ran and Tosafot Rid on the Gemara, with the Rishonim Tosafot report (the Aruch, Rabbeinu Tam, the Ri, the Ritzba). Their questions between two Bavli rows are listed in the Tensions tab, with the Bavli rows hidden from the grid."],
+  tosafot: ["Tosafot", "Tosafot, and Rashi, the Rashbam, the Ran and Tosafot Rid on the Gemara, with the Rishonim Tosafot report (the Aruch, Rabbeinu Tam, the Ri, the Ritzba). Their questions between two Bavli rows are listed in the Tensions tab, with the Bavli rows hidden from the grid."],
   codes: ["Codes", "Rambam, Shulchan Arukh, Rema and their commentators, with the Geonim and other Rishonim whose rulings they report"],
 };
 const TALMUDIC = new Set(["Tanna", "Amora"]);
-const ON_THE_GEMARA = new Set(["tosafot", "rashi", "ran", "tosafot_rid", "aruch", "rabbeinu_tam", "ri", "ritzba"]);
+const ON_THE_GEMARA = new Set(["tosafot", "rashi", "ran", "tosafot_rid", "aruch", "rabbeinu_tam", "ri", "ritzba", "rashbam"]);
 const layers = new Set(Object.keys(LAYERS));
 const authLayer = a => TALMUDIC.has(a.era) ? "bavli" : ON_THE_GEMARA.has(a.id) ? "tosafot" : "codes";
 // A Bavli sage's position as a later commentator reads it (Tosafot's reading of R. Yose) is in that commentator's layer.

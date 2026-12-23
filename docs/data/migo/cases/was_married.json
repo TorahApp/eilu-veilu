@@ -1,0 +1,130 @@
+{
+ "case": {
+  "id": "was_married",
+  "title": "Married, and now divorced",
+  "summary": "A woman not known to have been married says: I was a married woman and am divorced. She is believed, for the mouth that forbade is the mouth that permitted. If witnesses know that she was married, she is not.",
+  "refs": [
+   "Ketubot 22a:5",
+   "Ketubot 22a:6",
+   "Ketubot 22a:7",
+   "Mishneh Torah, Divorce 12:1",
+   "Shulchan Arukh, Even HaEzer 152:6"
+  ],
+  "features": {
+   "aim": "issur",
+   "against": "none",
+   "raised": "by_him"
+  },
+  "features_note": "She asks to be permitted to marry; no witnesses know that she was married (Ketubot 22a:5), so the matter is known only from her."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_married",
+   "authority": "mishna_ketubot_22a",
+   "case": "was_married",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "against": [
+      "none"
+     ]
+    },
+    "text": "without witnesses to the marriage"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 22a:5"
+   ],
+   "quote_he": "״אשת איש הייתי וגרושה אני״ — נאמנת. שהפה שאסר, הוא הפה שהתיר"
+  },
+  {
+   "id": "p_assi_married",
+   "authority": "rav_assi",
+   "case": "was_married",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 22a:6"
+   ],
+   "quote_he": "מנין להפה שאסר הוא הפה שהתיר מן התורה? שנאמר: ״את בתי נתתי לאיש הזה לאשה״",
+   "note": "He derives the rule from a verse about a father. The Gemara (22a:7) answers that it is plain reasoning and uses the verse for something else."
+  },
+  {
+   "id": "p_rambam_married",
+   "authority": "rambam",
+   "case": "was_married",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "against": [
+      "none"
+     ]
+    },
+    "text": "where she was not known as a married woman"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Divorce 12:1"
+   ],
+   "quote_he": "נאמנת. שהפה שאסר הוא הפה שהתיר"
+  },
+  {
+   "id": "p_sa_married",
+   "authority": "shulchan_arukh",
+   "case": "was_married",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "against": [
+      "none"
+     ]
+    },
+    "text": "without witnesses to the marriage"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 152:6",
+    "Shulchan Arukh, Even HaEzer 152:7"
+   ],
+   "quote_he": "נאמנת שהפה שאסר הוא הפה שהתיר",
+   "note": "He adds that some require her to say it all at once, unless she gives a good reason for what she said first."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_married_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_married",
+   "to": "p_mishna_married",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Divorce 12:1:1"
+   ],
+   "quote_he": "משנה כלשונה בכתובות",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_married_sa",
+   "type": "rules_like",
+   "from": "p_sa_married",
+   "to": "p_mishna_married",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 152:6"
+   ],
+   "quote_he": "אשת איש הייתי וגרושה אני נאמנת שהפה שאסר הוא הפה שהתיר",
+   "evidence": "explicit"
+  }
+ ]
+}

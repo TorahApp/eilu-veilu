@@ -1,0 +1,80 @@
+{
+ "case": {
+  "id": "sons_at_betrothal",
+  "title": "Sons claimed at betrothal",
+  "summary": "A man known to have brothers and not sons said at his betrothal: I have sons; and at his death: I have none. Is his widow bound to his brother? At first he had no reason to lie, for he could have freed her with a divorce.",
+  "refs": [
+   "Kiddushin 64a:15",
+   "Kiddushin 64a:17",
+   "Kiddushin 64b:1",
+   "Kiddushin 64b:2",
+   "Shulchan Arukh, Even HaEzer 156:7"
+  ],
+  "features": {
+   "aim": "issur",
+   "against": "chazaka"
+  },
+  "features_note": "Whether the widow may marry anyone; 'דמוחזק לן באחי' (Kiddushin 64b:1). Rashi (64b:1:1): known by report, not by witnesses."
+ },
+ "positions": [
+  {
+   "id": "p_rebbi_sons",
+   "authority": "rebbi",
+   "case": "sons_at_betrothal",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 64b:1",
+    "Kiddushin 64b:2"
+   ],
+   "quote_he": "״מה לי לשקר״ כי עדים דמי, ואתו עדים עקרי חזקה",
+   "note": "His first words stand like witnesses, and what he says at his death does not forbid her."
+  },
+  {
+   "id": "p_natan_sons",
+   "authority": "r_natan",
+   "case": "sons_at_betrothal",
+   "stance": "ein",
+   "conditions": "where he later went back on his words",
+   "conditions_evidence": "commentator",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 64b:1",
+    "Kiddushin 64b:2"
+   ],
+   "quote_he": "״מה לי לשקר״ כי חזקה דמי, לא אתיא חזקה ועקרה חזקה לגמרי",
+   "note": "Rashi (64b:2:2): the migo does weaken the presumption, and she would have been permitted had he not gone back on his words."
+  },
+  {
+   "id": "p_sa_sons",
+   "authority": "shulchan_arukh",
+   "case": "sons_at_betrothal",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 156:7"
+   ],
+   "quote_he": "יש לי בנים ובשעת מיתה אמר אין לי בנים אינו נאמן לאסרה",
+   "note": "He rules like Rebbi and gives no reason; that it is a migo is our reading, from Abaye. He does not mention known brothers. He adds that 'one says' she needs chalitza."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sons_dispute",
+   "type": "opposes",
+   "from": "p_natan_sons",
+   "to": "p_rebbi_sons",
+   "refs": [
+    "Kiddushin 64a:15"
+   ],
+   "quote_he": "נאמן להתיר ואין נאמן לאסור, דברי רבי. רבי נתן אומר: אף נאמן לאסור",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

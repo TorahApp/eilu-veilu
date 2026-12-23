@@ -41,6 +41,7 @@ Nothing here is a claim about the Gemara. A proposed distinction or a fill is a 
 import argparse
 import json
 import sys
+from collections import Counter
 from itertools import combinations, product
 from pathlib import Path
 
@@ -54,6 +55,7 @@ VALUED = {"yesh", "ein", "safek"}
 UNRESOLVED = {"teyuvta", "open", "teiku"}
 YES, MAYBE, NO = "yes", "maybe", "no"
 NODE_BUDGET = 1_000_000
+FIRST_TRY = 10_000  # nodes for the usual order of a fill search, before the other order
 FILL_QUEUE_TOP = 10
 FIT_ORDER = ("fits", "fits_if_filled", "no_fit")
 
@@ -172,10 +174,29 @@ def least_fills(pairs, S, sp, fill):
 
 def search(pairs, S, sp, label, budget=NODE_BUDGET):
     """The fill with the fewest assigned values under which S separates every pair, or None if no fill does (always
-    None when some unknown has no allowed value). A pair that is settled stays settled as the fill grows, so only the
-    undecided pairs are passed down."""
+    None when some unknown has no allowed value). Some searches are quick only when they start from the case most
+    pairs share, and others only when they start from the pair with the fewest ways, so each order gets a try."""
     if sp["empty"]:
         return None
+    for order, limit in ((fewest_ways, min(FIRST_TRY, budget)), (most_shared, budget)):
+        done, fill = search_in_order(pairs, S, sp, order, limit)
+        if done:
+            return fill
+    raise SystemExit(f"{label}: the fill search for {sorted(S)} exceeded {budget} nodes")
+
+
+def fewest_ways(ways, undecided):
+    return min(ways, key=len)
+
+
+def most_shared(ways, undecided):
+    shared = Counter(row["case"] for pair in undecided for row in pair)
+    return min(ways, key=lambda w: (-max(shared[case] for option in w for case, _ in option), len(w)))
+
+
+def search_in_order(pairs, S, sp, order, limit):
+    """(whether the search ended within limit nodes, the fill it found). A pair that is settled stays settled as the
+    fill grows, so only the undecided pairs are passed down; order picks the pair to part next."""
     best, nodes, seen = [None], [0], set()
 
     def visit(fill, pairs):
@@ -184,8 +205,8 @@ def search(pairs, S, sp, label, budget=NODE_BUDGET):
             return
         seen.add(key)
         nodes[0] += 1
-        if nodes[0] > budget:
-            raise SystemExit(f"{label}: the fill search for {sorted(S)} exceeded {budget} nodes")
+        if nodes[0] > limit:
+            return
         seps = [(p, sep(p, S, sp, fill)) for p in pairs]
         if any(s == NO for _, s in seps):
             return
@@ -195,11 +216,11 @@ def search(pairs, S, sp, label, budget=NODE_BUDGET):
         if not undecided:
             best[0] = dict(fill)
             return
-        for opt in min(([o for g in S for o in options(p, g, sp, fill)] for p in undecided), key=len):
+        for opt in order([[o for g in S for o in options(p, g, sp, fill)] for p in undecided], undecided):
             visit(fill | opt, undecided)
 
     visit({}, pairs)
-    return best[0]
+    return nodes[0] <= limit, best[0]
 
 
 def core(pairs, S, sp, label):

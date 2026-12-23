@@ -1,0 +1,92 @@
+{
+ "case": {
+  "id": "this_is_my_son",
+  "title": "'This is my son'",
+  "summary": "A man known to have a brother says of someone: this is my son. That would free his wife from levirate marriage. He could have divorced her.",
+  "refs": [
+   "Bava Batra 134a:13",
+   "Bava Batra 134b:3",
+   "Bava Batra 134b:6",
+   "Mishneh Torah, Levirate Marriage and Release 3:1",
+   "Shulchan Arukh, Even HaEzer 156:6"
+  ],
+  "features": {
+   "aim": "issur",
+   "against": "chazaka"
+  },
+  "features_note": "It frees his wife from levirate marriage (Bava Batra 134a:13); he is known to have a brother (134b:3), a presumption without witnesses (Rashbam 134b:3:2)."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_son",
+   "authority": "shmuel",
+   "case": "this_is_my_son",
+   "stance": "yesh",
+   "according_to": "rav_yehuda",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 134b:6"
+   ],
+   "quote_he": "מפני מה אמרו: ״זה בני״ נאמן? הואיל ובידו לגרשה",
+   "note": "The better course is an act, a divorce now, not another claim; the Rashbam (134b:3:2, 134b:6:2) and Tosafot (134b:6:1) call it a migo."
+  },
+  {
+   "id": "p_rashbam_son",
+   "authority": "rashbam",
+   "case": "this_is_my_son",
+   "stance": "yesh",
+   "conditions": "against a mere presumption, without witnesses",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashbam on Bava Batra 134b:3:2"
+   ],
+   "quote_he": "סד\"א לא אתי מה לי לשקר ומרע ליה לחזקה קמ\"ל נאמן"
+  },
+  {
+   "id": "p_rambam_son",
+   "authority": "rambam",
+   "case": "this_is_my_son",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Levirate Marriage and Release 3:1"
+   ],
+   "quote_he": "הרי זה נאמן ופוטר את אשתו מן החליצה ומן היבום",
+   "note": "He gives no reason, and by the Maggid Mishneh (3:1:1) he means even one known to have brothers. That it is a migo is our reading, from the Gemara."
+  },
+  {
+   "id": "p_sa_son",
+   "authority": "shulchan_arukh",
+   "case": "this_is_my_son",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 156:6"
+   ],
+   "quote_he": "נאמן לפטור את אשתו אפי' הוחזק באחים",
+   "note": "He gives no reason; that it is a migo is our reading. He adds that some do not believe him where witnesses know of brothers."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_son_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_son",
+   "to": "p_shmuel_son",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 3:1:1"
+   ],
+   "quote_he": "ומבואר בגמרא שם לפטור את אשתו מן היבום",
+   "evidence": "commentator"
+  }
+ ]
+}

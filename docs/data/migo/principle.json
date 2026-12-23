@@ -1,0 +1,634 @@
+{
+ "id": "migo",
+ "he": "מיגו",
+ "en": "A better claim given up (migo, or 'why would he lie', מה לי לשקר): whether a person is believed in what he says because, had he wanted to lie, he had a better claim to make. Its limits: against witnesses or a presumption, to take money rather than keep it, to be free of an oath, a better claim he would be ashamed to make, and a matter that was open before he spoke (against 'the mouth that forbade is the mouth that permitted', הפה שאסר). Yes: in that case the better claim, or the silence, that was open to him gets him believed in what he did say. No: it does not. Left out: 'since' (מיגו) used for other reasoning, such as set aside at twilight and so for the whole day (מיגו דאיתקצאי), one who acquires for himself and so for his friend (מיגו דזכי לנפשיה), or suspected in one matter and so in another (מיגו דחשיד); and belief from certainty against doubt or from a prior status, except where a source sets it beside a migo.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "aim": [
+   "keep",
+   "take",
+   "collect",
+   "oath",
+   "issur",
+   "korban",
+   "testimony"
+  ],
+  "against": [
+   "edim",
+   "chazaka",
+   "shtar",
+   "void_deed",
+   "chashash",
+   "none"
+  ],
+  "raised": [
+   "by_him",
+   "open"
+  ],
+  "better": [
+   "able",
+   "brazen",
+   "afraid",
+   "closed"
+  ]
+ },
+ "feature_labels": {
+  "aim": {
+   "label": "what he wants from being believed",
+   "values": {
+    "keep": "to keep what he holds, or owe nothing (להחזיק)",
+    "take": "to take from another (להוציא)",
+    "collect": "to collect on a good bond that he holds (איכא שטרא)",
+    "oath": "to be free of an oath (ליפטר משבועה)",
+    "issur": "to be permitted: to marry, to marry a priest, to eat a firstborn (איסור)",
+    "korban": "to be exempt from an offering (קרבן)",
+    "testimony": "witnesses who want to undo their own signature (עדות)"
+   }
+  },
+  "against": {
+   "label": "what stands against his claim",
+   "values": {
+    "edim": "witnesses (במקום עדים)",
+    "chazaka": "a presumption (במקום חזקה)",
+    "shtar": "a deed in the other side's hand (שטרך בידי)",
+    "void_deed": "his own deed, void by his own admission (חספא בעלמא)",
+    "chashash": "only a fear (חששא)",
+    "none": "none of these, as the text tells it"
+   }
+  },
+  "raised": {
+   "label": "how the matter came up",
+   "values": {
+    "by_him": "only from his own mouth (הפה שאסר; אין שור שחוט לפניך)",
+    "open": "already open without him (שור שחוט לפניך)"
+   }
+  },
+  "better": {
+   "label": "the better claim he gave up",
+   "values": {
+    "able": "one that the text says he could have made, and that no source here calls brazen or frightening",
+    "brazen": "one that people are ashamed to make to the face of a man who knows (מיגו דהעזה, אין אדם מעיז)",
+    "afraid": "one that he would be afraid to make, lest he be caught (שירא לומר)",
+    "closed": "one that was not really open to him (לא מצית אמרת)"
+   }
+  }
+ },
+ "search_terms": [
+  "(?<![א-ת])[דומשבה]?מי?גו(?![א-ת])",
+  "מה (?:לי|לו|לה|ליה) לשקר",
+  "הפה שאסר",
+  "מתוך שיכול"
+ ],
+ "cases": [
+  "debt_early",
+  "court_acceptance",
+  "goods_of_others",
+  "permitted_damage",
+  "permitted_damage_mine",
+  "signed_as_minor",
+  "scribal_error",
+  "snatched_silver",
+  "ancestors_land",
+  "rented_donkey",
+  "forged_deed_land",
+  "forged_bond_money",
+  "other_debt",
+  "seen_money",
+  "conditional_bond",
+  "hired_worker",
+  "lost_mortgage",
+  "orphans_field",
+  "orphans_field_quiet",
+  "similar_vessel",
+  "deposit_deed",
+  "bailee_oath",
+  "partner_oath",
+  "partial_admission",
+  "heir_partial",
+  "father_field",
+  "bride_claim",
+  "wood_accident",
+  "seen_with_man",
+  "signed_witnesses",
+  "was_married",
+  "captive_pure",
+  "siege_hideout",
+  "firstborn_blemish",
+  "this_is_my_son",
+  "husband_divorced",
+  "sons_at_betrothal",
+  "war_claim",
+  "known_war",
+  "ate_fat"
+ ],
+ "open_questions": [
+  {
+   "q": "The Gemara leaves open whether 'why would he lie' holds against a presumption (Bava Batra 5b:7-6a:6). Tosafot (5b:7:1) ask why Rami bar Chama's rule on a deposit deed does not settle it, and say that perhaps this sugya disagrees with him. They also find (Ketubot 19a:1:1) that R. Meir and the Sages, on witnesses who say that they were minors, seem to divide over this very question, and leave it for study. The Rif rules for the borrower because the question is open (Beit Yosef, Choshen Mishpat 78:1:1). The Rema believes 'I was a minor' (82:1) and refuses a migo against other presumptions (79:14, 99:1, 382:1). The Nimukei Yosef gives two reasons for the first: presumptions are not all alike, or money stays with its holder. The Shach (82:3:1) keeps only that they are not all alike. What makes one strong enough?",
+   "refs": [
+    "Bava Batra 5b:7",
+    "Bava Batra 6a:6",
+    "Tosafot on Bava Batra 5b:7:1",
+    "Tosafot on Ketubot 19a:1:1",
+    "Beit Yosef, Choshen Mishpat 78:1:1",
+    "Shulchan Arukh, Choshen Mishpat 82:1",
+    "Shulchan Arukh, Choshen Mishpat 79:14",
+    "Shulchan Arukh, Choshen Mishpat 99:1",
+    "Shulchan Arukh, Choshen Mishpat 382:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:3:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:13"
+   ]
+  },
+  {
+   "q": "When does a brazen better claim still help? The Nimukei Yosef, as the Shach quotes him (82:39:9), says that a migo from a brazen claim to one that is not brazen does not free a man from an oath. The Shach finds this astonishing, since in many places such a migo is accepted, as for the man who says 'this field was your father's'. He gives two rules, and holds both: only denying a deposit or a loan, where the other had trusted him, counts as brazen, which he finds in Tosafot (Bava Kamma 107a:1:1); 'and it further seems to me' that a brazen claim is refused only as a way out of an oath, not as a way to keep money, which he finds plainly in the Rivash. Rabba's case (Bava Metzia 3a:18, as Tosafot read it, 3a:18:1) meets both: a loan, and an oath. What of a case that meets only one, such as an oath where there was no trust?",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:9",
+    "Tosafot on Bava Metzia 3a:18:1",
+    "Tosafot on Bava Kamma 107a:1:1"
+   ]
+  },
+  {
+   "q": "Is it one question whether a migo holds against a presumption in money and in marriage? Tosafot (Bava Batra 5b:7:1) say that the questions in Kiddushin 64b and Yevamot 115a are not like this one, so the map does not join them.",
+   "refs": [
+    "Tosafot on Bava Batra 5b:7:1",
+    "Kiddushin 64b:1",
+    "Yevamot 115a:1"
+   ]
+  },
+  {
+   "q": "Rava believes the man who rented a donkey (Ketubot 27b:3), and yet he and Abaye reject Rav Chisda's 'why would he lie' against witnesses (Bava Batra 33b:3). Tosafot (Bekhorot 36a:10:1) read 'Rabba' for the donkey. Does any manuscript have that reading? None was checked for this map.",
+   "refs": [
+    "Ketubot 27b:3",
+    "Bava Batra 33b:3",
+    "Tosafot on Bekhorot 36a:10:1"
+   ]
+  },
+  {
+   "q": "Rav Idi bar Avin rules like Rabba for land and like Rav Yosef for money (Bava Batra 32b:5). The Rashbam (32b:5:1) takes it as doubt, which leaves things where they are. Tosafot (32b:5:1) take it as a rule that a migo helps to keep and not to take. On the Rashbam's reading, does the ruling say anything about a migo to take money in general?",
+   "refs": [
+    "Bava Batra 32b:5",
+    "Rashbam on Bava Batra 32b:5:1",
+    "Tosafot on Bava Batra 32b:5:1"
+   ]
+  },
+  {
+   "q": "R. Yehoshua and the bride: what makes 'a slaughtered ox before you'? Rashi (Ketubot 16a:13:1) says that the dispute was already open before she spoke; Tosafot, in the Ri's name (16a:13:1), that she cannot deny the fault itself. Would the two part where a dispute was open but the claimant could still have denied everything?",
+   "refs": [
+    "Ketubot 16a:13",
+    "Rashi on Ketubot 16a:13:1",
+    "Tosafot on Ketubot 16a:13:1"
+   ]
+  },
+  {
+   "q": "Is 'the mouth that forbade is the mouth that permitted' the same rule as a migo? The Gemara calls R. Yehoshua's field a migo (Ketubot 16a:12-13), and Rav Assi derives 'the mouth that forbade' from a verse (22a:6), which the Gemara says is not needed (22a:7). The map keeps them under one question and marks the difference with the feature `raised`.",
+   "refs": [
+    "Ketubot 16a:12",
+    "Ketubot 16a:13",
+    "Ketubot 22a:6",
+    "Ketubot 22a:7"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 310:7",
+   "reason": "Another 'since': one status of a thing carries over to another (set aside at twilight, a sukkah wall for Shabbat)."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 630:7",
+   "reason": "Another 'since': one status of a thing carries over to another (set aside at twilight, a sukkah wall for Shabbat)."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 105:2",
+   "reason": "Another 'since': one who can acquire for himself acquires for his friend."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 175:25",
+   "reason": "Here מגו means 'from', not 'since'."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 205:11",
+   "reason": "Here מגו means 'from', not 'since'."
+  },
+  {
+   "ref": "Shabbat 43a:9",
+   "reason": "Another 'since': set aside at twilight, so for the whole day. It is not about believing a person because of a better claim."
+  },
+  {
+   "ref": "Sukkah 7a:11",
+   "reason": "Another 'since': a wall for the sukkah, so for Shabbat. It is not about believing a person because of a better claim."
+  },
+  {
+   "ref": "Bava Metzia 8a:6",
+   "reason": "Another 'since': he acquires for himself, so for his friend. It is not about believing a person because of a better claim."
+  },
+  {
+   "ref": "Bava Metzia 9b:12",
+   "reason": "Another 'since': he could make himself poor and acquire. It is not about believing a person because of a better claim."
+  },
+  {
+   "ref": "Bava Metzia 6a:2",
+   "reason": "Another 'since': suspected over money, so over an oath. It is not about believing a person because of a better claim."
+  },
+  {
+   "ref": "Sanhedrin 24a:1",
+   "reason": "Another 'since': the witnesses are disqualified, so the judges are. It is not about believing a person because of a better claim."
+  },
+  {
+   "ref": "Shevuot 24b:5",
+   "reason": "Another 'since': the oath takes hold on grapes, so on figs. It is not about believing a person because of a better claim."
+  },
+  {
+   "ref": "Zevachim 108a:14",
+   "reason": "Another 'since': one prohibition takes hold along with a wider one. It is not about believing a person because of a better claim."
+  },
+  {
+   "ref": "Bava Batra 36a:2",
+   "reason": "Left for later, not outside the subject: a better claim in money law: one who bought from a gentile and says that the gentile bought in his presence."
+  },
+  {
+   "ref": "Bava Batra 41b:6",
+   "reason": "Left for later, not outside the subject: a better claim in money law: one who says that the seller bought the field in his presence."
+  },
+  {
+   "ref": "Bava Batra 45b:4",
+   "reason": "Left for later, not outside the subject: a better claim in money law: one who bought a garment from a craftsman."
+  },
+  {
+   "ref": "Bava Batra 46a:1",
+   "reason": "Left for later, not outside the subject: a better claim in money law: a craftsman over his wage."
+  },
+  {
+   "ref": "Bava Batra 50b:9",
+   "reason": "Left for later, not outside the subject: a better claim in money law: one who used a wife's field in her husband's life and after it."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 127:1",
+   "reason": "Left for later, not outside the subject: belief in matters of prohibition, charity money and conversion."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 127:3",
+   "reason": "Left for later, not outside the subject: belief in matters of prohibition, charity money and conversion."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 259:6",
+   "reason": "Left for later, not outside the subject: belief in matters of prohibition, charity money and conversion."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 268:10",
+   "reason": "Left for later, not outside the subject: belief in matters of prohibition, charity money and conversion."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 42:4",
+   "reason": "Left for later, not outside the subject: what a woman says of her own betrothal or conduct."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 178:3",
+   "reason": "Left for later, not outside the subject: what a woman says of her own betrothal or conduct."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 85:12",
+   "reason": "Left for later, not outside the subject: money claims between husband, wife and heirs, and over the ketuba."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 96:4",
+   "reason": "Left for later, not outside the subject: money claims between husband, wife and heirs, and over the ketuba."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 100:6",
+   "reason": "Left for later, not outside the subject: money claims between husband, wife and heirs, and over the ketuba."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 100:11",
+   "reason": "Left for later, not outside the subject: money claims between husband, wife and heirs, and over the ketuba."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 105:2",
+   "reason": "Left for later, not outside the subject: money claims between husband, wife and heirs, and over the ketuba."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 118:8",
+   "reason": "Left for later, not outside the subject: money claims between husband, wife and heirs, and over the ketuba."
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 16:27",
+   "reason": "Left for later, not outside the subject: money claims between husband, wife and heirs, and over the ketuba."
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 3:12",
+   "reason": "Left for later, not outside the subject: 'the mouth that forbade' for a yavam's death, a convert, tithes and impurity."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 13:10",
+   "reason": "Left for later, not outside the subject: 'the mouth that forbade' for a yavam's death, a convert, tithes and impurity."
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 12:11",
+   "reason": "Left for later, not outside the subject: 'the mouth that forbade' for a yavam's death, a convert, tithes and impurity."
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 12:14",
+   "reason": "Left for later, not outside the subject: 'the mouth that forbade' for a yavam's death, a convert, tithes and impurity."
+  },
+  {
+   "ref": "Mishneh Torah, Those Who Defile Bed or Seat 12:12",
+   "reason": "Left for later, not outside the subject: 'the mouth that forbade' for a yavam's death, a convert, tithes and impurity."
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 11:8",
+   "reason": "Left for later, not outside the subject: the same exemption for one told by two that he entered the Temple impure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 43:9",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 46:1",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 46:2",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 56:7",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 60:6",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 67:34",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 69:2",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 71:1",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 77:10",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 79:2",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 81:23",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 83:3",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 85:3",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 108:8",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 121:5",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 125:4",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 126:13",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 129:12",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 14:5",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 16:8",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 6:1",
+   "reason": "Left for later, not outside the subject: further claims on bonds, debts and admissions."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 56:1",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 62:1",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 64:1",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 72:17",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 72:18",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 72:35",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 90:12",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 97:21",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 107:5",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 108:4",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 133:2",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 134:1",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 134:2",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 134:4",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 138:8",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 176:11",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 251:2",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 296:8",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 399:3",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Mishneh Torah, Robbery and Lost Property 4:11",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 9:23",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 8:4",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 9:2",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Mishneh Torah, Borrowing and Deposit 6:2",
+   "reason": "Left for later, not outside the subject: further claims by one who holds goods: a trustee, a pledge, a craftsman, a bailee, a seizure."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 146:2",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 146:10",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 146:21",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 149:1",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 149:16",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 149:20",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 149:22",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 150:4",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 150:5",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 150:6",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 150:7",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 152:1",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 157:12",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 312:16",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 317:2",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 9:6",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 10:3",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 14:6",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 14:9",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Mishneh Torah, Plaintiff and Defendant 14:11",
+   "reason": "Left for later, not outside the subject: further claims by one who holds land."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 37:12",
+   "reason": "Left for later, not outside the subject: further limits on a migo: an interested witness, a debtor who cannot swear, one witness, a robbed householder."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:6",
+   "reason": "Left for later, not outside the subject: further limits on a migo: an interested witness, a debtor who cannot swear, one witness, a robbed householder."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:30",
+   "reason": "Left for later, not outside the subject: further limits on a migo: an interested witness, a debtor who cannot swear, one witness, a robbed householder."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 87:34",
+   "reason": "Left for later, not outside the subject: further limits on a migo: an interested witness, a debtor who cannot swear, one witness, a robbed householder."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 90:2",
+   "reason": "Left for later, not outside the subject: further limits on a migo: an interested witness, a debtor who cannot swear, one witness, a robbed householder."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 13:3",
+   "reason": "Left for later, not outside the subject: a lender who holds a pledge; here too the Rambam says that a migo does not free from an oath."
+  },
+  {
+   "ref": "Kiddushin 64a:11",
+   "reason": "Outside the subject: a father is believed about his daughter because of a verse, as Rav Ashi concludes, not because of a better claim."
+  }
+ ]
+}

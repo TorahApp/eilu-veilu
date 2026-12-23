@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "goods_of_others",
+  "title": "'The money is another's'",
+  "summary": "A debtor swore that he has nothing. Money is then seen with him, and he says: it belongs to others. He could have given it back to them, or denied that he has it.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 99:1"
+  ],
+  "features": {
+   "aim": "keep",
+   "against": "chazaka"
+  },
+  "features_note": "He does not want his creditor to collect from it; 'במקום חזקה' (the Rema's gloss, 99:1): whatever is found in a man's hand is presumed his."
+ },
+ "positions": [
+  {
+   "id": "p_rema_others",
+   "authority": "rema",
+   "case": "goods_of_others",
+   "stance": "ein",
+   "conditions": "against the presumption that whatever is found in a man's hand is his",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 99:1"
+   ],
+   "quote_he": "אינו נאמן דהוי מיגו במקום חזקה דכל מה שנמצא ביד אדם בחזקת שהוא שלו",
+   "note": "The gloss gives the reason for the Shulchan Arukh's ruling that he must bring proof. If he is known to deal with others' goods, the Rema believes him by a migo."
+  },
+  {
+   "id": "p_rosh_others",
+   "authority": "rosh",
+   "case": "goods_of_others",
+   "stance": "yesh",
+   "according_to": "rema",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 99:1"
+   ],
+   "quote_he": "ויש חולקין בזה (תשובת הרא\"ש",
+   "note": "So the gloss, which cites his responsum 79:11. The Shach (99:6:2) says that there is no dispute: the Rosh speaks of one known to deal with the other's goods, where the gloss too believes him."
+  },
+  {
+   "id": "p_rashba_others",
+   "authority": "rashba",
+   "case": "goods_of_others",
+   "stance": "ein",
+   "conditions": "against the presumption that whatever is in a man's hand is his",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 99:6:1"
+   ],
+   "quote_he": "כל מאי דאיכא ברשותא דאינש חזקה דידיה הוא ואפי' במקום מגו לא מהימן",
+   "note": "From his responsum 1047. The Rema infers the opposite from another responsum of his, and the Shach explains that one otherwise."
+  },
+  {
+   "id": "p_rashba_others_rema",
+   "authority": "rashba",
+   "case": "goods_of_others",
+   "stance": "yesh",
+   "according_to": "rema",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 99:6:1",
+    "Shulchan Arukh, Choshen Mishpat 99:1"
+   ],
+   "quote_he": "נאמן הוא על המטלטלין דמה לו לשקר בהודאתו",
+   "note": "The Rema in Darkei Moshe, as the Shach copies him, from a responsum of the Rashba on a man who wrote that all he has is shared with his brother. The Shach answers that there the goods were in the brother's hands."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rashba_others_readings",
+   "type": "alternative_reading",
+   "from": "p_rashba_others_rema",
+   "to": "p_rashba_others",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 99:6:1"
+   ],
+   "quote_he": "שמצאתי בתשו' הרשב\"א סי' אלף מ\"ז שכתב להדיא להפך",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_others_dispute",
+   "type": "opposes",
+   "from": "p_rema_others",
+   "to": "p_rosh_others",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 99:1"
+   ],
+   "quote_he": "ויש חולקין בזה",
+   "evidence": "commentator"
+  }
+ ]
+}

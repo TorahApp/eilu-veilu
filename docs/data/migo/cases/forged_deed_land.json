@@ -1,0 +1,190 @@
+{
+ "case": {
+  "id": "forged_deed_land",
+  "title": "The forged deed: land",
+  "summary": "A man holding a field says: I bought it from you, and here is the deed. Told that it is forged, he whispers to Rabba: yes, but I had a good deed and lost it. He could have stood by the deed.",
+  "refs": [
+   "Bava Batra 32a:7",
+   "Bava Batra 32b:1",
+   "Bava Batra 32b:2",
+   "Bava Batra 32b:5",
+   "Mishneh Torah, Plaintiff and Defendant 15:9",
+   "Shulchan Arukh, Choshen Mishpat 146:25"
+  ],
+  "features": {
+   "aim": "keep",
+   "against": "void_deed",
+   "better": "able"
+  },
+  "features_note": "Where the land stands, let it stand (Bava Batra 32b:5). Against him, the deed he shows is 'חספא בעלמא' by his own admission (32b:2). The better claim: 'שטרא מעליא הוא' (32b:2)."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_deed",
+   "authority": "rabba",
+   "case": "forged_deed_land",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 32b:2"
+   ],
+   "quote_he": "מה לו לשקר? אי בעי, אמר ליה: שטרא מעליא הוא"
+  },
+  {
+   "id": "p_yosef_deed",
+   "authority": "rav_yosef",
+   "case": "forged_deed_land",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "void_deed"
+     ]
+    },
+    "text": "where all he relies on is the void deed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 32b:2"
+   ],
+   "quote_he": "אמאי סמכת – אהאי שטרא; האי שטרא חספא בעלמא הוא",
+   "note": "The Rashbam (32b:2:1) likens it to a migo against witnesses, since he admits that the deed is void. Tosafot (32b:2:1) reject the answer that a migo is not used to take, and give the Ri's reasons: his better claim needed a lie from the start, or he is changing his claim."
+  },
+  {
+   "id": "p_idi_deed",
+   "authority": "rav_idi_b_avin",
+   "case": "forged_deed_land",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "aim": [
+      "keep"
+     ]
+    },
+    "text": "for land, to leave it where it stands"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 32b:5"
+   ],
+   "quote_he": "הלכתא כרבה בארעא – דהיכא דקיימא ארעא, תיקום",
+   "note": "By the Rashbam (32b:5:1) he was in doubt whose reason is better, and so leaves things as they stand; Tosafot (32b:5:1) take it as a full ruling like Rabba."
+  },
+  {
+   "id": "p_ri_deed",
+   "authority": "ri",
+   "case": "forged_deed_land",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "aim": [
+      "keep"
+     ]
+    },
+    "text": "to leave property where it is"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Batra 32b:5:1"
+   ],
+   "quote_he": "דאמרי' מיגו לאוקמי ממונא",
+   "note": "Tosafot introduce this as the Ri's view."
+  },
+  {
+   "id": "p_rambam_deed",
+   "authority": "rambam",
+   "case": "forged_deed_land",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "aim": [
+      "keep"
+     ]
+    },
+    "text": "for land, not for a loan"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Plaintiff and Defendant 15:9"
+   ],
+   "quote_he": "הואיל ואלו רצה היה אומר בשטרו שהרי מקים הוא הרי זה נאמן",
+   "note": "The deed was confirmed. He keeps the field and takes a rabbinic oath."
+  },
+  {
+   "id": "p_sa_deed",
+   "authority": "shulchan_arukh",
+   "case": "forged_deed_land",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 146:25"
+   ],
+   "quote_he": "הואיל ואלו רצה היה עומד בשטרו שהרי מקוים הוא ה\"ז נאמן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_deed_dispute",
+   "type": "opposes",
+   "from": "p_yosef_deed",
+   "to": "p_rabba_deed",
+   "refs": [
+    "Bava Batra 32b:2"
+   ],
+   "quote_he": "אמר ליה רב יוסף: אמאי סמכת – אהאי שטרא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_deed_idi",
+   "type": "follows_from",
+   "from": "p_idi_deed",
+   "to": "p_rabba_deed",
+   "basis": "agreement",
+   "refs": [
+    "Bava Batra 32b:5"
+   ],
+   "quote_he": "הלכתא כוותיה דרבה בארעא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_deed_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_deed",
+   "to": "p_rabba_deed",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Plaintiff and Defendant 15:9:1"
+   ],
+   "quote_he": "פסקו הלכה כרבה בדין קרקע",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_deed_sa",
+   "type": "rules_like",
+   "from": "p_sa_deed",
+   "to": "p_rabba_deed",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 146:25"
+   ],
+   "quote_he": "הואיל ואלו רצה היה עומד בשטרו",
+   "evidence": "explicit"
+  }
+ ]
+}

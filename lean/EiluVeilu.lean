@@ -13,3 +13,4 @@ import EiluVeilu.Grama
 import EiluVeilu.Chazaka
 import EiluVeilu.Asmachta
 import EiluVeilu.ZehVazehGorem
+import EiluVeilu.Migo

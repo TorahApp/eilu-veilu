@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "debt_early",
+  "title": "Repaid before it was due",
+  "summary": "A lender claims his debt after the due date, and the borrower says: I repaid you before it was due. A person is presumed not to pay early, but he could have said that he paid on time. The Gemara asks whether \"why would he lie\" holds against a presumption, and turns away every proof.",
+  "refs": [
+   "Bava Batra 5b:7",
+   "Bava Batra 6a:1",
+   "Bava Batra 6a:2",
+   "Bava Batra 6a:3",
+   "Bava Batra 6a:4",
+   "Bava Batra 6a:5",
+   "Bava Batra 6a:6",
+   "Shulchan Arukh, Choshen Mishpat 78:1",
+   "Shulchan Arukh, Choshen Mishpat 78:4"
+  ],
+  "features": {
+   "aim": "keep",
+   "against": "chazaka"
+  },
+  "features_note": "He claims that he owes nothing; 'במקום חזקה' (Bava Batra 5b:7), the presumption that a person does not pay before the due date (5b:6)."
+ },
+ "positions": [
+  {
+   "id": "p_ibaya_debt",
+   "authority": "ibaya_bb_5b",
+   "case": "debt_early",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "teiku",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 5b:7",
+    "Bava Batra 6a:1"
+   ],
+   "quote_he": "מי אמרינן: במקום חזקה – אמרינן ״מה לי לשקר״",
+   "note": "The question is asked anonymously, and the four proofs offered are all turned away; no answer is given."
+  },
+  {
+   "id": "p_mishna_debt_yes",
+   "authority": "mishna_bb_5a",
+   "case": "debt_early",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 6a:1",
+    "Bava Batra 6a:2"
+   ],
+   "quote_he": "אלמא אפילו במקום חזקה, אמרינן ״מה לי לשקר״",
+   "note": "First proof, from a neighbour who is presumed to have paid his share of the wall. Turned away: each row of the wall has its own due time."
+  },
+  {
+   "id": "p_mishna_debt_no",
+   "authority": "mishna_bb_5a",
+   "case": "debt_early",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 6a:3",
+    "Bava Batra 6a:4"
+   ],
+   "quote_he": "אלמא במקום חזקה לא אמרינן ״מה לי לשקר״",
+   "note": "Second proof, from the clause on a wall above four cubits, where he is presumed not to have paid. Turned away: he may say, who knows that the Sages will make me pay?"
+  },
+  {
+   "id": "p_baraita_debt",
+   "authority": "baraita_bb_6a",
+   "case": "debt_early",
+   "stance": "ein",
+   "according_to": "rav_acha_b_rava",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Batra 6a:5",
+    "Bava Batra 6a:6"
+   ],
+   "quote_he": "וקתני: חייב; אלמא במקום חזקה – לא אמרינן ״מה לי לשקר״",
+   "note": "Rav Acha son of Rava brings the baraita to Rav Ashi. Turned away: 'I have nothing of yours' there means that there never was a loan."
+  },
+  {
+   "id": "p_rif_debt",
+   "authority": "rif",
+   "case": "debt_early",
+   "stance": "safek",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 78:1:1"
+   ],
+   "quote_he": "וכל כה\"ג חומרא לתובע וקולא לנתבע הילכך משתבע שבועת היסת",
+   "note": "The Gemara's question is open, so the ruling is strict with the claimant and lenient with the one sued: he swears and is exempt. He wins because of the doubt, not because the migo is accepted."
+  },
+  {
+   "id": "p_terumot_debt",
+   "authority": "baal_haterumot",
+   "case": "debt_early",
+   "stance": "yesh",
+   "conditions": "sued at the end of the day the debt falls due, on which people do pay",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 78:4:1"
+   ],
+   "quote_he": "מגו דאי בעי אמר פרעתי בתחלת היום",
+   "note": "The source of the Shulchan Arukh's 'some say'. The Beit Yosef quotes his Sefer HaTerumot, gate 16."
+  },
+  {
+   "id": "p_sa_debt",
+   "authority": "shulchan_arukh",
+   "case": "debt_early",
+   "stance": "yesh",
+   "conditions": "sued at the end of the day the debt falls due (as 'some say')",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 78:4",
+    "Shulchan Arukh, Choshen Mishpat 78:1"
+   ],
+   "quote_he": "וכי אמר בסוף היום פרעתיך תוך זמנו נאמן במגו דפרעתיך היום",
+   "note": "He brings this as 'some say' (וי\"א), from the Ba'al HaTerumot, with no other view on this clause. In 78:1 he writes without 'some say' that one who claims early payment is believed by a migo if there are no witnesses to the loan and its date; then the presumption has nothing to rest on but his own words, by our reading."
+  }
+ ],
+ "links": []
+}

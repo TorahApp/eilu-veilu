@@ -1,0 +1,140 @@
+{
+ "case": {
+  "id": "lost_mortgage",
+  "title": "The lost mortgage deed",
+  "summary": "A lender holds a field to eat its produce. He says for five years, the borrower says for three, and he says that he lost the deed. He could have said that he bought the field.",
+  "refs": [
+   "Bava Metzia 110a:6",
+   "Bava Metzia 110a:7",
+   "Mishneh Torah, Hiring 7:6",
+   "Shulchan Arukh, Choshen Mishpat 317:4"
+  ],
+  "features": {
+   "aim": "keep"
+  },
+  "features_note": "He holds the field and wants to go on eating its produce (Rashi 110a:6:1). Rav Zevid and Rav Avira argue from how people guard such a deed; the Gemara does not call it a presumption, so that is left blank. Of the better claim, 'I bought it from you' is brazen by one account that the Shach quotes, since the other knows that it is false, and not by his own first rule (82:39:9), so `better` is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_mortgage",
+   "authority": "rav_yehuda",
+   "case": "lost_mortgage",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 110a:6"
+   ],
+   "quote_he": "מלוה נאמן, מגו דאי בעי אמר לקוחה היא בידי"
+  },
+  {
+   "id": "p_zevid_mortgage",
+   "authority": "rav_zevid",
+   "case": "lost_mortgage",
+   "stance": "ein",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 110a:7"
+   ],
+   "quote_he": "רב זביד ורב עוירא לא סבירא להו הא דרב יהודה",
+   "note": "A man takes care of a deed he collects by, so this one must be hiding it to eat the field two years more. Rashi (110a:7:1): the facts show that he is cheating."
+  },
+  {
+   "id": "p_avira_mortgage",
+   "authority": "rav_avira",
+   "case": "lost_mortgage",
+   "stance": "ein",
+   "according_to": "rav_papa",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 110a:7"
+   ],
+   "quote_he": "רב זביד ורב עוירא לא סבירא להו הא דרב יהודה",
+   "note": "A man takes care of a deed he collects by, so this one must be hiding it to eat the field two years more. Rashi (110a:7:1): the facts show that he is cheating."
+  },
+  {
+   "id": "p_rambam_mortgage",
+   "authority": "rambam",
+   "case": "lost_mortgage",
+   "stance": "yesh",
+   "conditions": "where no witnesses know that he rented it or holds it as a pledge, and the owner did not protest",
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 7:6",
+    "Maggid Mishneh on Mishneh Torah, Hiring 7:6:2"
+   ],
+   "quote_he": "השוכר נאמן שאלו רצה אמר לקוחה היא בידי שהרי אכלה שלש שנים",
+   "note": "The Maggid Mishneh adds the limit: if witnesses know that it is a pledge he has no better claim, 'ואם אין שם מיגו בטל נאמנותו'."
+  },
+  {
+   "id": "p_sa_mortgage",
+   "authority": "shulchan_arukh",
+   "case": "lost_mortgage",
+   "stance": "yesh",
+   "conditions": "where no witnesses know that he rented it or holds it as a pledge, and the owner did not protest",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 317:4"
+   ],
+   "quote_he": "השוכר נאמן שאילו רצה אמר לקוחה היא בידי שהרי אכלה ג' שנים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_mortgage_zevid",
+   "type": "opposes",
+   "from": "p_zevid_mortgage",
+   "to": "p_yehuda_mortgage",
+   "refs": [
+    "Bava Metzia 110a:7"
+   ],
+   "quote_he": "רב זביד ורב עוירא לא סבירא להו הא דרב יהודה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_mortgage_avira",
+   "type": "opposes",
+   "from": "p_avira_mortgage",
+   "to": "p_yehuda_mortgage",
+   "refs": [
+    "Bava Metzia 110a:7"
+   ],
+   "quote_he": "רב זביד ורב עוירא לא סבירא להו הא דרב יהודה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_mortgage_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_mortgage",
+   "to": "p_yehuda_mortgage",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Hiring 7:6"
+   ],
+   "quote_he": "שאלו רצה אמר לקוחה היא בידי",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_mortgage_sa",
+   "type": "rules_like",
+   "from": "p_sa_mortgage",
+   "to": "p_yehuda_mortgage",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 317:4"
+   ],
+   "quote_he": "שאילו רצה אמר לקוחה היא בידי",
+   "evidence": "explicit"
+  }
+ ]
+}

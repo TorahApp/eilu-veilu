@@ -1,0 +1,203 @@
+{
+ "case": {
+  "id": "rented_donkey",
+  "title": "Donkey on the wet road",
+  "summary": "A man rented a donkey and was told to avoid the Nehar Pekod road, which has water. He took it, the donkey died, and he says: I went that way, but there was no water. He could have said that he took the other road.",
+  "refs": [
+   "Bava Metzia 81b:4",
+   "Bava Metzia 81b:5",
+   "Ketubot 27b:2",
+   "Ketubot 27b:3",
+   "Bekhorot 36a:9",
+   "Bekhorot 36a:10",
+   "Mishneh Torah, Hiring 4:3"
+  ],
+  "features": {
+   "aim": "keep",
+   "against": "edim"
+  },
+  "features_note": "He wants to be free of paying; 'במקום עדים' (Bava Metzia 81b:5): Rashi (81b:5:1), we ourselves are witnesses that this road is never without water. The better claim: 'אנא באורחא דנרש אזלי' (81b:5), which no source here calls brazen. That is recorded in words only: with `better` filled in here, the search in tools/stance_logic.py does not finish."
+ },
+ "positions": [
+  {
+   "id": "p_rava_donkey",
+   "authority": "rava",
+   "case": "rented_donkey",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 81b:5",
+    "Ketubot 27b:3",
+    "Bekhorot 36a:10"
+   ],
+   "quote_he": "מה ליה לשקר, אי בעי אמר ליה: אנא באורחא דנרש אזלי",
+   "note": "So our text in all three places. Tosafot (Bekhorot 36a:10:1) read 'Rabba'."
+  },
+  {
+   "id": "p_rabba_donkey",
+   "authority": "rabba",
+   "case": "rented_donkey",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bekhorot 36a:10:1"
+   ],
+   "quote_he": "רבה גרסינן שהיה רבו של אביי ולא רבא",
+   "note": "Tosafot's reading of the name; the Gemara's text has Rava."
+  },
+  {
+   "id": "p_abaye_donkey",
+   "authority": "abaye",
+   "case": "rented_donkey",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "edim"
+     ]
+    },
+    "text": "against witnesses"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 81b:5",
+    "Ketubot 27b:3"
+   ],
+   "quote_he": "״מה לי לשקר״ במקום עדים – לא אמרינן"
+  },
+  {
+   "id": "p_rambam_donkey",
+   "authority": "rambam",
+   "case": "rented_donkey",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "edim"
+     ]
+    },
+    "text": "against witnesses"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 4:3"
+   ],
+   "quote_he": "ואין אומרים מה לי לשקר במקום עדים"
+  },
+  {
+   "id": "p_shimshon_donkey",
+   "authority": "r_shimshon_of_chinon",
+   "case": "rented_donkey",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "edim"
+     ]
+    },
+    "text": "against witnesses"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:15",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:17"
+   ],
+   "quote_he": "מגו במקום עדים לא אמרי' כדאמרי' בב\"מ",
+   "note": "The Shach copies here the rules of migo from the end of his Sefer HaKeritut."
+  },
+  {
+   "id": "p_shach_donkey",
+   "authority": "siftei_kohen",
+   "case": "rented_donkey",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "against": [
+      "edim"
+     ]
+    },
+    "text": "against witnesses, even where they convict him only together with his own words"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:17"
+   ],
+   "quote_he": "דאע\"ג דליכא עדים שחייב רק בצירוף טענתו והעדאת עדים מתחייב ולא אמרינן מגו",
+   "note": "His own remark on R. Shimshon's words: no witnesses say which road he took, only that this road has water."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_donkey_dispute",
+   "type": "opposes",
+   "from": "p_abaye_donkey",
+   "to": "p_rava_donkey",
+   "refs": [
+    "Ketubot 27b:3"
+   ],
+   "quote_he": "ואמר ליה אביי: ״מה לי לשקר״ במקום עדים לא אמרינן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_donkey_dispute_rabba",
+   "type": "opposes",
+   "from": "p_abaye_donkey",
+   "to": "p_rabba_donkey",
+   "refs": [
+    "Tosafot on Bekhorot 36a:10:1"
+   ],
+   "quote_he": "רבה גרסינן שהיה רבו של אביי ולא רבא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rava_donkey_land",
+   "type": "contradicts",
+   "from": "p_rava_donkey",
+   "to": "p_rava_land",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Bekhorot 36a:10:1"
+    ],
+    "quote_he": "רבה גרסינן שהיה רבו של אביי ולא רבא",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "The one who believes the renter is Rabba, Abaye's teacher, not Rava."
+   },
+   "refs": [
+    "Tosafot on Bekhorot 36a:10:1"
+   ],
+   "quote_he": "דרבא אית ליה בהדיא בחזקת הבתים",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_donkey_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_donkey",
+   "to": "p_abaye_donkey",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Hiring 4:3"
+   ],
+   "quote_he": "ואין אומרים מה לי לשקר במקום עדים",
+   "evidence": "explicit"
+  }
+ ]
+}

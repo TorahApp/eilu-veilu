@@ -1,0 +1,134 @@
+{
+ "case": {
+  "id": "hired_worker",
+  "title": "Wages without witnesses",
+  "summary": "A worker claims his wage and the employer says: I hired you and paid you. A worker usually swears and collects, but this one was hired without witnesses, so the employer could have said: I never hired you.",
+  "refs": [
+   "Shevuot 45b:5",
+   "Shevuot 45b:7",
+   "Mishneh Torah, Hiring 11:6",
+   "Shulchan Arukh, Choshen Mishpat 89:3"
+  ],
+  "features": {
+   "aim": "keep",
+   "against": "none"
+  },
+  "features_note": "The employer claims that he has paid; he was hired 'שלא בעדים' (Shevuot 45b:5). The better claim, 'לא שכרתיך מעולם', is brazen ('דה\"ל מגו דהעזה', Sma 93:9). That is recorded in words only: with `better` filled in here, the search in tools/stance_logic.py does not finish."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_wage",
+   "authority": "shmuel",
+   "case": "hired_worker",
+   "stance": "yesh",
+   "conditions": "hired without witnesses",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_nachman",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 45b:5"
+   ],
+   "quote_he": "מתוך שיכול לומר לו: ״לא שכרתיך מעולם״, יכול לומר לו: ״שכרתיך, ונתתי לך שכרך״"
+  },
+  {
+   "id": "p_yochanan_wage",
+   "authority": "r_yochanan",
+   "case": "hired_worker",
+   "stance": "yesh",
+   "conditions": "hired without witnesses",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yitzchak_shevuot_45b",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 45b:5"
+   ],
+   "quote_he": "אמר ליה רבי יצחק: יישר, וכן אמר רבי יוחנן"
+  },
+  {
+   "id": "p_rav_wage",
+   "authority": "rav",
+   "case": "hired_worker",
+   "stance": "yesh",
+   "conditions": "hired without witnesses",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_menashya_b_zevid",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 45b:7"
+   ],
+   "quote_he": "מתוך שיכול לומר לו: ״לא שכרתיך מעולם״, יכול לומר לו: ״שכרתיך, ונתתי לך שכרך״",
+   "note": "Tosafot (45b:7:1) ask how a migo helps where we fear that the busy employer forgot, not that he lies, and answer that he claims to be certain."
+  },
+  {
+   "id": "p_rambam_wage",
+   "authority": "rambam",
+   "case": "hired_worker",
+   "stance": "yesh",
+   "conditions": "hired without witnesses",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 11:6"
+   ],
+   "quote_he": "מתוך שיכול לומר לא היו דברים מעולם ולא שכרתיך נאמן לומר שכרתיך ונתתי לך שכרך"
+  },
+  {
+   "id": "p_sa_wage",
+   "authority": "shulchan_arukh",
+   "case": "hired_worker",
+   "stance": "yesh",
+   "conditions": "hired without witnesses",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 89:3"
+   ],
+   "quote_he": "מתוך שיכול לומר לא שכרתיך נאמן לומר שכרתיך ונתתי לך שכרך"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wage_yochanan",
+   "type": "follows_from",
+   "from": "p_yochanan_wage",
+   "to": "p_shmuel_wage",
+   "basis": "agreement",
+   "refs": [
+    "Shevuot 45b:5"
+   ],
+   "quote_he": "וכן אמר רבי יוחנן",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_wage_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_wage",
+   "to": "p_shmuel_wage",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Hiring 11:6"
+   ],
+   "quote_he": "שכרו שלא בעדים מתוך שיכול לומר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_wage_sa",
+   "type": "rules_like",
+   "from": "p_sa_wage",
+   "to": "p_shmuel_wage",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 89:3"
+   ],
+   "quote_he": "מתוך שיכול לומר לא שכרתיך",
+   "evidence": "explicit"
+  }
+ ]
+}

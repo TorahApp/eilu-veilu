@@ -1,0 +1,193 @@
+{
+ "case": {
+  "id": "bailee_oath",
+  "title": "The bailee's oath",
+  "summary": "A bailee admits, with no witnesses, that he was given a deposit, and says that it was lost by accident. He could have denied the deposit. Does that free him from the bailee's oath?",
+  "refs": [
+   "Shevuot 45b:8",
+   "Shevuot 45b:9",
+   "Shevuot 45b:10",
+   "Mishneh Torah, Hiring 2:8",
+   "Shulchan Arukh, Choshen Mishpat 296:1"
+  ],
+  "features": {
+   "aim": "oath",
+   "against": "none",
+   "better": "brazen"
+  },
+  "features_note": "'לפטרו משבועה' (Hiring 2:8); there are no witnesses to the deposit. The better claim is brazen: the depositor knows that it is false (Tosafot, Shevuot 45b:8:1; Sma 296:1)."
+ },
+ "positions": [
+  {
+   "id": "p_gemara_bailee",
+   "authority": "gemara_shevuot_45b",
+   "case": "bailee_oath",
+   "stance": "yesh",
+   "conditions": "unless he was given the deposit by a deed",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 45b:8",
+    "Shevuot 45b:9",
+    "Shevuot 45b:10"
+   ],
+   "quote_he": "מתוך שיכול לומר לו ״לא היו דברים מעולם״, יכול לומר לו ״נאנסו״",
+   "note": "Rava objects to Shmuel's ruling on wages: if so, when is there ever a bailee's oath? The answers accept the premise and look for a case with no better claim: he was given it before witnesses, and then, by a deed. That this is the sugya's assumption, and not a ruling of Rava's, is how we record it. Tosafot (45b:8:1), on the Riva's account of when a bailee swears, say that the question is aimed at Shmuel, who accepts even such a poor migo."
+  },
+  {
+   "id": "p_rambam_bailee",
+   "authority": "rambam",
+   "case": "bailee_oath",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "oath"
+     ]
+    },
+    "text": "to be free of an oath"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 2:8"
+   ],
+   "quote_he": "שאין אומרים מגו לפטרו משבועה אלא לפטרו מלשלם",
+   "note": "The Maggid Mishneh (2:8:6): this means anywhere at all, as Rabbeinu Chananel, the Ri Migash and the Ramah hold; others say that elsewhere a migo does free from an oath."
+  },
+  {
+   "id": "p_sa_bailee",
+   "authority": "shulchan_arukh",
+   "case": "bailee_oath",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "oath"
+     ]
+    },
+    "text": "to be free of an oath"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 296:1"
+   ],
+   "quote_he": "שאין אומרים מגו לפוטרו משבועה אלא לפוטרו מלשלם"
+  },
+  {
+   "id": "p_rosh_bailee",
+   "authority": "rosh",
+   "case": "bailee_oath",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "better": [
+      "brazen"
+     ]
+    },
+    "text": "where the better claim is brazen"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 296:1"
+   ],
+   "quote_he": "דאין זה מיגו טוב דאין יכול להעיז בפני המפקיד",
+   "note": "He holds that a migo can free from an oath, but not here. The Rema's gloss gives this as 'some say'."
+  },
+  {
+   "id": "p_rosh_bailee_shach",
+   "authority": "rosh",
+   "case": "bailee_oath",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "aim": [
+      "oath"
+     ],
+     "better": [
+      "brazen"
+     ]
+    },
+    "text": "to be free of an oath, where the better claim is brazen"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:9"
+   ],
+   "quote_he": "במגו גרוע דהעזה ס\"ל לחלק בין ממון לשבועה",
+   "note": "By the Shach the Rosh parts money from an oath only for a poor migo, one from a brazen claim; a good migo frees from an oath too. The Sma instead parts the Torah's oath from the Sages'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rosh_bailee_readings",
+   "type": "alternative_reading",
+   "from": "p_rosh_bailee_shach",
+   "to": "p_rosh_bailee",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 82:39:9"
+   ],
+   "quote_he": "ונראה שגם דעת הרא\"ש כן",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_bailee_sa",
+   "type": "rules_like",
+   "from": "p_sa_bailee",
+   "to": "p_rambam_bailee",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 296:1"
+   ],
+   "quote_he": "ל' הרמב\"ם פ\"ב מהלכות שכירות",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_bailee_sugya",
+   "type": "opposes",
+   "from": "p_rambam_bailee",
+   "to": "p_gemara_bailee",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Hiring 2:8:5"
+   ],
+   "quote_he": "שלא כדברי הסוגיא שבראש כל הנשבעין לפי שאינה עיקרית",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh says that all the codes agree on the bailee's oath even with no witnesses to the deposit, against this sugya, because it is not authoritative."
+  },
+  {
+   "id": "l_rosh_oaths",
+   "type": "contradicts",
+   "from": "p_rosh_bailee",
+   "to": "p_rosh_partner",
+   "raised_by": "sma",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 93:9"
+    ],
+    "quote_he": "שאני שבועת השותפין דמדין תורה א\"צ לישבע אלא מתקנת חכמים",
+    "evidence": "commentator",
+    "according_to": "sma",
+    "note": "The bailee's oath is Torah law, and a migo from a brazen claim does not lift it. The partner's oath is only the Sages' enactment, and there the migo leaves him under Torah law."
+   },
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 93:9"
+   ],
+   "quote_he": "ואינו נאמן לומר נגנב מידי הפקדון במגו דלא הייתי שומר",
+   "evidence": "commentator"
+  }
+ ]
+}

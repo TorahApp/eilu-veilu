@@ -1,0 +1,81 @@
+{
+ "case": {
+  "id": "war_claim",
+  "title": "She herself reported the war",
+  "summary": "A woman comes from a place not known to be at war and says: there was a war, and my husband died in it. In war a wife may say what she only supposes. She could have said that there was peace.",
+  "refs": [
+   "Yevamot 114b:19",
+   "Yevamot 115a:1",
+   "Yevamot 115a:2",
+   "Yevamot 115a:3",
+   "Mishneh Torah, Divorce 13:3",
+   "Shulchan Arukh, Even HaEzer 17:49"
+  ],
+  "features": {
+   "aim": "issur",
+   "against": "chazaka",
+   "raised": "by_him"
+  },
+  "features_note": "She asks to be permitted to marry; 'ולא אתי מה לי לשקר ומרע חזקתיה' (Yevamot 115a:1); the war is known only from her (114b:19)."
+ },
+ "positions": [
+  {
+   "id": "p_ibaya_war",
+   "authority": "ibaya_yevamot_115a",
+   "case": "war_claim",
+   "stance": "safek",
+   "according_to": "stam",
+   "status": "teiku",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 114b:19",
+    "Yevamot 115a:1"
+   ],
+   "quote_he": "ולא אתי ״מה לי לשקר״ ומרע חזקתיה",
+   "note": "Two proofs are turned away and no answer is given. Rashi (115a:1:1): the doubt is that she does not mean to lie, but may only suppose that he died."
+  },
+  {
+   "id": "p_rambam_war",
+   "authority": "rambam",
+   "case": "war_claim",
+   "stance": "safek",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Divorce 13:3:1",
+    "Mishneh Torah, Divorce 13:3"
+   ],
+   "quote_he": "ורבינו פוסק באלו הבעיות לא תנשא ואם נשאת לא תצא",
+   "note": "The Maggid Mishneh: the Gemara's question was not settled, and in such questions the Rambam rules that she should not marry, and if she did she need not leave."
+  },
+  {
+   "id": "p_sa_war",
+   "authority": "shulchan_arukh",
+   "case": "war_claim",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 17:49"
+   ],
+   "quote_he": "לא תנשא לכתחלה ואם נשאת לא תצא",
+   "note": "That he rules so because the Gemara's question stands open is our reading. He adds that some say she must leave even if she married, a view credited to the Tur in the Rosh's name."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_war_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_war",
+   "to": "p_ibaya_war",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Divorce 13:3:1"
+   ],
+   "quote_he": "בעיא שם ולא איפשיטא",
+   "evidence": "commentator"
+  }
+ ]
+}

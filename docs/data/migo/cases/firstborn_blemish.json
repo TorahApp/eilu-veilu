@@ -1,0 +1,75 @@
+{
+ "case": {
+  "id": "firstborn_blemish",
+  "title": "A firstborn and its blemish",
+  "summary": "No one knew that an animal was a firstborn. A man says: it is a firstborn, and its blemish is on it. We might fear that he made the blemish. He could have made an obvious one and eaten the animal without asking.",
+  "refs": [
+   "Bekhorot 36a:5",
+   "Bekhorot 36a:6",
+   "Bekhorot 36a:7",
+   "Bekhorot 36a:8",
+   "Bekhorot 36a:9",
+   "Bekhorot 36a:11",
+   "Shulchan Arukh, Yoreh De'ah 314:6"
+  ],
+  "features": {
+   "aim": "issur",
+   "against": "chashash",
+   "raised": "by_him"
+  },
+  "features_note": "He asks to eat the animal; 'חששא הוא' (Bekhorot 36a:11); it was not known to be a firstborn (36a:5). The Gemara first doubts that this is 'the mouth that forbade', since he could not have stayed silent (36a:7), and answers that he could have made an obvious blemish (36a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_ilaa_firstborn",
+   "authority": "r_ilaa",
+   "case": "firstborn_blemish",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "against": [
+      "chashash"
+     ]
+    },
+    "text": "against a mere fear"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bekhorot 36a:5"
+   ],
+   "quote_he": "ובא אחד ואמר שהוא בכור ומומו עמו — נאמן",
+   "note": "The Gemara gives the reason (36a:8): had he made the blemish, he would have made an obvious one."
+  },
+  {
+   "id": "p_sa_firstborn",
+   "authority": "shulchan_arukh",
+   "case": "firstborn_blemish",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 314:6"
+   ],
+   "quote_he": "בכור הוא זה ומום זה נפל בו מעצמו נאמן",
+   "note": "He gives no reason; that it is a migo is our reading, from the Gemara."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_firstborn_sa",
+   "type": "rules_like",
+   "from": "p_sa_firstborn",
+   "to": "p_ilaa_firstborn",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 314:6"
+   ],
+   "quote_he": "לא היו מוחזקים בו שהוא בכור",
+   "evidence": "explicit"
+  }
+ ]
+}

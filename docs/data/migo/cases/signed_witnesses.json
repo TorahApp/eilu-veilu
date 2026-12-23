@@ -1,0 +1,134 @@
+{
+ "case": {
+  "id": "signed_witnesses",
+  "title": "Witnesses undo their bond",
+  "summary": "Witnesses say: this is our writing, but we were forced, or minors, or unfit. No one else can confirm their signatures. The Sages believe them, and R. Meir does not.",
+  "refs": [
+   "Ketubot 18b:3",
+   "Ketubot 18b:7",
+   "Ketubot 19a:1",
+   "Ketubot 19a:4",
+   "Mishneh Torah, Testimony 3:6",
+   "Shulchan Arukh, Choshen Mishpat 46:37"
+  ],
+  "features": {
+   "aim": "testimony",
+   "raised": "by_him"
+  },
+  "features_note": "Their words void the bond (Ketubot 18b:7). For minors a presumption stands against them, that witnesses do not sign unless the parties are of age (19a:1), and for the unfit the lender's care (18b:7), but not for those who were forced; so `against` is left blank. Their writing is known only from them (Rashi 18b:3:3)."
+ },
+ "positions": [
+  {
+   "id": "p_sages_signed",
+   "authority": "chachamim_ketubot_18b",
+   "case": "signed_witnesses",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "raised": [
+      "by_him"
+     ]
+    },
+    "text": "where the writing is known only from them"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 18b:7"
+   ],
+   "quote_he": "בשלמא לרבנן כי טעמייהו, שהפה שאסר הוא הפה שהתיר",
+   "note": "If their writing can be confirmed without them, they are not believed (18b:3). Tosafot (19a:1:1) infer that for them a migo holds even against a presumption."
+  },
+  {
+   "id": "p_meir_signed",
+   "authority": "r_meir",
+   "case": "signed_witnesses",
+   "stance": "ein",
+   "conditions": "for witnesses who say that they were minors, against a presumption",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 19a:1:1",
+    "Ketubot 18b:7",
+    "Ketubot 19a:1"
+   ],
+   "quote_he": "הכא משמע דלא אמרינן מגו במקום חזקה ולרבנן אמרינן",
+   "note": "The Gemara's reasons: a lender checks beforehand that his witnesses are fit (18b:7), and a presumption says that a bond is signed only for adults (19a:1). Tosafot speak only of the second, and find it hard that the question in Bava Batra 5b then stays open; whether the first also refuses a migo is not said."
+  },
+  {
+   "id": "p_meir_signed_forced",
+   "authority": "r_meir",
+   "case": "signed_witnesses",
+   "stance": "not_this_principle",
+   "conditions": "for witnesses who say that they were forced",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 19a:4"
+   ],
+   "quote_he": "טעמא דרבי מאיר כדרב הונא אמר רב",
+   "note": "Where they say that they were forced: Rav Chisda's reason, that they should have died rather than sign (19a:2), is refuted (19a:3). The final reason is that a bond which the borrower admits he had written needs no confirming, so it does not rest on the witnesses' mouth (Rashi 19a:4:2)."
+  },
+  {
+   "id": "p_rema_signed",
+   "authority": "rema",
+   "case": "signed_witnesses",
+   "stance": "yesh",
+   "conditions": "where the writing is known only from them, they say it in the same breath, and the duress was for their lives and not for money",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 46:37"
+   ],
+   "quote_he": "עדים שאין כת\"י יוצא ממקום אחר ואמרו כ\"י הוא זה ואומרים בתוך כדי דבור אנוסים היינו מחמת נפשות או קטנים היינו או פסולי עדות היינו מחמת קורבה ונתרחקנו או מסר מודעא בפנינו או תנאי היה בדבר ולא ראינו שנתקיים התנאי הרי אלו נאמנים",
+   "note": "A gloss near the end of a long seif whose main text is about two other witnesses. It gives no reason; that this is 'the mouth that forbade' is our reading, from the Gemara. Those who say that they were forced over money, or were unfit through a sin, are not believed."
+  },
+  {
+   "id": "p_rambam_signed",
+   "authority": "rambam",
+   "case": "signed_witnesses",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Testimony 3:6"
+   ],
+   "quote_he": "אם אי אפשר לקים את השטר אלא מפיהן ואמרו כתב ידינו הוא זה אבל אנוסים היינו קטנים היינו קרובים היינו מטעים היינו הרי אלו נאמנים",
+   "note": "The words 'the mouth that forbade' are not in this halakha; the reason is our reading, from the Gemara."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_signed_dispute",
+   "type": "opposes",
+   "from": "p_meir_signed",
+   "to": "p_sages_signed",
+   "refs": [
+    "Ketubot 18b:7"
+   ],
+   "quote_he": "אין נאמנים לפוסלו, דברי רבי מאיר. וחכמים אומרים: נאמנים",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_signed_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_signed",
+   "to": "p_sages_signed",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Testimony 3:6:1"
+   ],
+   "quote_he": "קטנים היינו פסולי עדות היינו הרי אלו נאמנים",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "case": {
+  "id": "other_debt",
+  "title": "'That was for another debt'",
+  "summary": "Creditors who hold a bond were paid without witnesses. Asked for the bond, they say: the money was for another debt. They could have said that nothing was ever paid.",
+  "refs": [
+   "Ketubot 85a:4",
+   "Ketubot 85a:5",
+   "Shevuot 42a:6",
+   "Shulchan Arukh, Choshen Mishpat 58:1"
+  ],
+  "features": {
+   "aim": "collect",
+   "against": "none"
+  },
+  "features_note": "They will still collect on the bond they hold (Ketubot 85a:4); there are no witnesses to the payment (85a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_abahu_other",
+   "authority": "r_abahu",
+   "case": "other_debt",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 85a:5",
+    "Shevuot 42a:6"
+   ],
+   "quote_he": "מיגו דיכולין לומר ״לא היו דברים מעולם״, יכולין נמי למימר ״סיטראי נינהו״",
+   "note": "The Gemara (Shevuot 42a:6) accepts this where he paid with no one else present; where he paid before witnesses and did not mention the bond, the bond is weakened (42a:5-6)."
+  },
+  {
+   "id": "p_ri_other",
+   "authority": "ri",
+   "case": "other_debt",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "aim": [
+      "collect"
+     ]
+    },
+    "text": "since he holds a bond"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Batra 32b:5:1"
+   ],
+   "quote_he": "אף על גב דמיגו להוציא לא אמרינן שאני התם דאיכא שטרא"
+  },
+  {
+   "id": "p_sa_other",
+   "authority": "shulchan_arukh",
+   "case": "other_debt",
+   "stance": "yesh",
+   "conditions": "if it was not paid before witnesses",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 58:1"
+   ],
+   "quote_he": "אם לא נתנם לו בפני עדים נאמן והשטר עדיין בחזקתו",
+   "note": "He gives no reason; that it is a migo is our reading, from the Gemara. The migo that the seif does name, in a gloss, is about a deposit."
+  }
+ ],
+ "links": []
+}

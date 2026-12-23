@@ -1,0 +1,166 @@
+{
+ "case": {
+  "id": "deposit_deed",
+  "title": "Returned, but the deed remains",
+  "summary": "A bailee says that he returned a deposit, but the depositor still holds the deed for it. He could have said that it was lost by accident.",
+  "refs": [
+   "Bava Batra 70a:8",
+   "Bava Batra 70a:9",
+   "Bava Batra 70b:1",
+   "Bava Batra 70b:5",
+   "Shevuot 45b:10",
+   "Shevuot 45b:11",
+   "Mishneh Torah, Hiring 2:12",
+   "Shulchan Arukh, Choshen Mishpat 296:2"
+  ],
+  "features": {
+   "aim": "keep",
+   "against": "shtar",
+   "better": "able"
+  },
+  "features_note": "He claims that he owes nothing; against him, 'שטרך בידי מאי בעי' (Bava Batra 70a:8). The better claim: 'מיגו דאי בעי אמר נאנסו' (70a:8); the depositor does not know whether it is so (Sma 296:1)."
+ },
+ "positions": [
+  {
+   "id": "p_chisda_deposit",
+   "authority": "rav_chisda",
+   "case": "deposit_deed",
+   "stance": "yesh",
+   "conditions": "with an oath",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 70a:8",
+    "Bava Batra 70b:1"
+   ],
+   "quote_he": "אמר ליה: מהימן",
+   "note": "Believed with an oath, for the better claim too would need one (70b:1). The Gemara ends by saying that the judges of the exile and of Eretz Yisrael both agree with him (70b:5), and Rav Huna bar Avin sent the same ruling (70b:6)."
+  },
+  {
+   "id": "p_rami_deposit",
+   "authority": "rami_bar_chama",
+   "case": "deposit_deed",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 45b:10",
+    "Shevuot 45b:11"
+   ],
+   "quote_he": "בשטר – צריך להחזיר לו בעדים",
+   "note": "Tosafot (Bava Batra 5b:7:1) take this as not believing him by a migo; by Rabbeinu Tam (Tosafot, Shevuot 45b:11:2) he needs witnesses only to be free of an oath."
+  },
+  {
+   "id": "p_rava_deposit",
+   "authority": "rava",
+   "case": "deposit_deed",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 45b:10",
+    "Shevuot 45b:11"
+   ],
+   "quote_he": "בשטר – צריך להחזיר לו בעדים"
+  },
+  {
+   "id": "p_rava_deposit_tosafot",
+   "authority": "rava",
+   "case": "deposit_deed",
+   "stance": "yesh",
+   "conditions": "with an oath",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Batra 70b:1:1"
+   ],
+   "quote_he": "דרבא אמר לקמן דמהימן לומר החזרתי לך במיגו דנאנסו",
+   "note": "From his ruling on an investment deed (Bava Batra 70b:8)."
+  },
+  {
+   "id": "p_rambam_deposit",
+   "authority": "rambam",
+   "case": "deposit_deed",
+   "stance": "yesh",
+   "conditions": "with an oath holding a sacred object, and only where he could have claimed an accident without having to prove it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 2:12"
+   ],
+   "quote_he": "מתוך שיכול לומר שומר חנם שנגנב או אבד והשואל מתה בשעת מלאכה נאמן לומר החזרתי",
+   "note": "Where he would have had to bring proof of the accident he is not believed; the Maggid Mishneh (2:12:4) says that there is then no migo at all."
+  },
+  {
+   "id": "p_sa_deposit",
+   "authority": "shulchan_arukh",
+   "case": "deposit_deed",
+   "stance": "yesh",
+   "conditions": "with an oath holding a sacred object",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 296:2"
+   ],
+   "quote_he": "נאמן בשבועה בנקיטת חפץ לומר החזרתי לך במיגו שהיה יכול לומר נגנב"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_deposit_rava",
+   "type": "contradicts",
+   "from": "p_rava_deposit",
+   "to": "p_rava_deposit_tosafot",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Bava Batra 70b:1:1"
+    ],
+    "quote_he": "אם אין רוצה לישבע אבל בשבועה נאמן",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "He must return it against the deed only if he does not want to swear; with an oath he is believed. The Riva (Tosafot, Shevuot 45b:11:2) answers otherwise: a simple deposit must be returned before witnesses, since the depositor holds the deed; the ruling that he is believed is on an investment, half of it a loan, where he may say that the deed was left behind over the scribe's fee."
+   },
+   "refs": [
+    "Tosafot on Bava Batra 70b:1:1"
+   ],
+   "quote_he": "דלא תיקשי דרבא אדרבא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_deposit_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_deposit",
+   "to": "p_chisda_deposit",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Hiring 2:12:3"
+   ],
+   "quote_he": "ופשטה רב חסדא סוף המוכר את הבית",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_deposit_sa",
+   "type": "rules_like",
+   "from": "p_sa_deposit",
+   "to": "p_chisda_deposit",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 296:2"
+   ],
+   "quote_he": "לומר החזרתי לך במיגו שהיה יכול לומר נגנב",
+   "evidence": "explicit"
+  }
+ ]
+}

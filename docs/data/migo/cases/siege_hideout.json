@@ -1,0 +1,114 @@
+{
+ "case": {
+  "id": "siege_hideout",
+  "title": "The captured town",
+  "summary": "A town is taken, and its women are forbidden to priests for fear that they were violated, unless it has a hiding place. A woman says: I did not hide, and I was not defiled. She could have said that she hid.",
+  "refs": [
+   "Ketubot 27a:12",
+   "Ketubot 27a:18",
+   "Ketubot 27b:1",
+   "Ketubot 27b:3",
+   "Ketubot 27b:4",
+   "Mishneh Torah, Forbidden Intercourse 18:28",
+   "Shulchan Arukh, Even HaEzer 7:10"
+  ],
+  "features": {
+   "aim": "issur",
+   "against": "chashash",
+   "better": "able"
+  },
+  "features_note": "She asks to be permitted to a priest; 'חששא הוא' (Ketubot 27b:4): it is only a fear that she was defiled. The better claim: 'מתוך שיכולה לומר נמלטתי' (Forbidden Intercourse 18:28)."
+ },
+ "positions": [
+  {
+   "id": "p_ashi_siege",
+   "authority": "rav_ashi",
+   "case": "siege_hideout",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "hava_amina",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 27a:18",
+    "Ketubot 27b:1"
+   ],
+   "quote_he": "מה לי לשקר. או דלמא לא אמרינן",
+   "note": "His question. The Gemara then compares the case of the donkey and tells them apart."
+  },
+  {
+   "id": "p_gemara_siege",
+   "authority": "gemara_ketubot_27b",
+   "case": "siege_hideout",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "against": [
+      "chashash"
+     ]
+    },
+    "text": "against a mere fear"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 27b:4"
+   ],
+   "quote_he": "חששא הוא, ובמקום חששא — אמרינן",
+   "note": "Against Abaye's rule for the donkey: there witnesses know that there was water; here, who says that she was defiled?"
+  },
+  {
+   "id": "p_rambam_siege",
+   "authority": "rambam",
+   "case": "siege_hideout",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 18:28"
+   ],
+   "quote_he": "מתוך שיכולה לומר נמלטתי כשנכבשה העיר או במחבואה הייתי ונצלתי נאמנת"
+  },
+  {
+   "id": "p_sa_siege",
+   "authority": "shulchan_arukh",
+   "case": "siege_hideout",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 7:10"
+   ],
+   "quote_he": "מתוך שיכולה לומר נמלטתי כשנכבשה העיר או במחבואה הייתי ונצלתי נאמנת"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_siege_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_siege",
+   "to": "p_gemara_siege",
+   "according_to": "self",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 18:28"
+   ],
+   "quote_he": "נאמנת לומר לא נמלטתי ולא נחבאתי ולא נטמאתי",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_siege_sa",
+   "type": "rules_like",
+   "from": "p_sa_siege",
+   "to": "p_gemara_siege",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 7:10"
+   ],
+   "quote_he": "נאמנת לומר לא נמלטתי ולא נחבאתי ולא נטמאתי",
+   "evidence": "explicit"
+  }
+ ]
+}

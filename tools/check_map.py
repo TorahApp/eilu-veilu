@@ -78,7 +78,7 @@ LOC = r"\d+(:\d+){1,2}"
 REF = re.compile("^(" + "|".join([
     rf"{TRACTATE} \d+[ab]:\d+",
     # Commentary printed on the Talmud page (Ran on Nedarim): daf, Gemara segment, comment.
-    rf"(Rashi|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
+    rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
     rf"(Ran|Tosafot Rid) on {TRACTATE} \d+[ab]:\d+",  # Ran on the Rif (e.g. Gittin) and Tosafot Rid: folio, then comment
     rf"{MISHNEH_TORAH} \d+:\d+",
     rf"{RAMBAM_COMMENTARIES} on {MISHNEH_TORAH} \d+:\d+:\d+",

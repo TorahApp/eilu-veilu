@@ -1,0 +1,114 @@
+{
+ "case": {
+  "id": "captive_pure",
+  "title": "Captured, but pure",
+  "summary": "A woman says: I was captured, and I am pure. She is believed, and may marry a priest. If witnesses know that she was captured, she is not.",
+  "refs": [
+   "Ketubot 22a:5",
+   "Mishneh Torah, Forbidden Intercourse 18:21",
+   "Shulchan Arukh, Even HaEzer 7:4"
+  ],
+  "features": {
+   "aim": "issur",
+   "against": "none",
+   "raised": "by_him"
+  },
+  "features_note": "She asks to be permitted to a priest (Rashi 22a:5:3); no witnesses know that she was captured (Ketubot 22a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_captive",
+   "authority": "mishna_ketubot_22a",
+   "case": "captive_pure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "against": [
+      "none"
+     ]
+    },
+    "text": "without witnesses to the capture"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 22a:5"
+   ],
+   "quote_he": "״נשביתי, וטהורה אני״ — נאמנת. שהפה שאסר, הוא הפה שהתיר"
+  },
+  {
+   "id": "p_rambam_captive",
+   "authority": "rambam",
+   "case": "captive_pure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "against": [
+      "none"
+     ]
+    },
+    "text": "without two witnesses to the capture"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 18:21"
+   ],
+   "quote_he": "נשביתי וטהורה אני נאמנת שהפה שאסר הוא הפה שהתיר",
+   "note": "Even if one witness says that she was captured; two take away her credibility."
+  },
+  {
+   "id": "p_sa_captive",
+   "authority": "shulchan_arukh",
+   "case": "captive_pure",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "against": [
+      "none"
+     ]
+    },
+    "text": "without two witnesses to the capture"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 7:4"
+   ],
+   "quote_he": "נשביתי וטהורה אני נאמנת שהפה שאסר הוא הפה שהתיר",
+   "note": "Even if one witness says that she was captured; two take away her credibility."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_captive_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_captive",
+   "to": "p_mishna_captive",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 18:21:1"
+   ],
+   "quote_he": "משנה שם (דף כ\"ב)",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_captive_sa",
+   "type": "rules_like",
+   "from": "p_sa_captive",
+   "to": "p_mishna_captive",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 7:4"
+   ],
+   "quote_he": "נשביתי וטהורה אני נאמנת שהפה שאסר הוא הפה שהתיר",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -296,6 +296,18 @@ class JointFit(unittest.TestCase):
         fill = sl.search(sl.clash_pairs(atoms), ["law_level", "stipulation"], SP, "t", budget=30)  # 41+ nodes if revisited
         self.assertEqual(len(fill), 6)
 
+    def test_both_search_orders_need_the_same_number_of_values(self):
+        atoms = ([atom(f"y{i}", "yesh", law_level=["rabbinic"]) for i in range(3)]
+                 + [atom("e", "ein"), atom("s", "safek", stipulation=["none"])])
+        pairs, S = sl.clash_pairs(atoms), ["law_level", "stipulation"]
+        found = [sl.search_in_order(pairs, S, SP, order, 1000) for order in (sl.fewest_ways, sl.most_shared)]
+        self.assertEqual([(done, len(fill)) for done, fill in found], [(True, 3)] * 2)
+
+    def test_search_turns_to_the_other_order_when_the_first_runs_long(self):
+        pairs = sl.clash_pairs([atom("c1", "yesh"), atom("c2", "ein")])
+        with mock.patch.object(sl, "FIRST_TRY", 1):
+            self.assertEqual(len(sl.search(pairs, ["law_level"], SP, "t")), 2)
+
     def test_node_budget_fails_hard(self):
         pairs = sl.clash_pairs([atom("c1", "yesh"), atom("c2", "ein")])
         with self.assertRaises(SystemExit):

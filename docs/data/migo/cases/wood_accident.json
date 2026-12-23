@@ -1,0 +1,165 @@
+{
+ "case": {
+  "id": "wood_accident",
+  "title": "Injured by wood",
+  "summary": "A bride says that a piece of wood injured her, and her husband says that she had been with a man. The Amoraim divide over what she claims: by R. Elazar a hundred, where he would leave her nothing; by R. Yochanan two hundred, where he would leave her a hundred.",
+  "refs": [
+   "Ketubot 13a:2",
+   "Ketubot 13a:3",
+   "Ketubot 13a:9",
+   "Ketubot 16a:9",
+   "Ketubot 16a:10",
+   "Mishneh Torah, Marriage 11:10",
+   "Shulchan Arukh, Even HaEzer 68:9"
+  ],
+  "features": {
+   "aim": "take",
+   "against": "none"
+  },
+  "features_note": "She claims her ketuba (Ketubot 13a:3); no witnesses are set against her."
+ },
+ "positions": [
+  {
+   "id": "p_gamliel_wood",
+   "authority": "rabban_gamliel",
+   "case": "wood_accident",
+   "stance": "yesh",
+   "conditions": "on R. Elazar's account, that she claims a hundred and he gives nothing",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 16a:10"
+   ],
+   "quote_he": "מגו דאי בעיא אמרה: ״מוכת עץ אני תחתיך״, ואית לה מאתים, וקאמרה: מעיקרא, דלית לה אלא מנה, מהימנא",
+   "note": "By R. Elazar's account she could have said that it happened after the marriage and claimed two hundred."
+  },
+  {
+   "id": "p_gamliel_wood_none",
+   "authority": "rabban_gamliel",
+   "case": "wood_accident",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 13a:9",
+    "Ketubot 16a:10"
+   ],
+   "quote_he": "דאף על גב דליכא למימר מיגו, מהימנא",
+   "note": "By R. Yochanan's account she has no better claim, and Rabban Gamliel believes her all the same; the Mishna teaches this case to show how far he goes."
+  },
+  {
+   "id": "p_eliezer_wood",
+   "authority": "r_eliezer",
+   "case": "wood_accident",
+   "stance": "yesh",
+   "conditions": "on R. Elazar's account, that she claims a hundred and he gives nothing",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ketubot 16a:9",
+    "Ketubot 16a:10"
+   ],
+   "quote_he": "רבן גמליאל ורבי אליעזר אומרים: נאמנת",
+   "note": "The Mishna names him beside Rabban Gamliel; that he shares the reason the Gemara gives is our reading."
+  },
+  {
+   "id": "p_yehoshua_wood",
+   "authority": "r_yehoshua",
+   "case": "wood_accident",
+   "stance": "ein",
+   "conditions": "on R. Elazar's account, that she claims a hundred and he gives nothing",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 16a:9",
+    "Ketubot 16a:10",
+    "Ketubot 13a:2"
+   ],
+   "quote_he": "ורבי יהושע אומר: לא מפיה אנו חיין",
+   "note": "The Gemara looks for the migo that he refuses, and finds one here on R. Elazar's account (16a:10). On R. Yochanan's there is none, and it takes the bride's claim of force instead (16a:11-12)."
+  },
+  {
+   "id": "p_rambam_wood",
+   "authority": "rambam",
+   "case": "wood_accident",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Marriage 11:10"
+   ],
+   "quote_he": "הרי זו נאמנת ותחזר כתבתה למנה",
+   "note": "He rules like Rabban Gamliel (Maggid Mishneh 11:10:1) and gives no reason. She gets a hundred where her husband would leave her nothing, which are R. Elazar's sums, and by them she had a better claim (Ketubot 16a:10); that this is the reason is our reading."
+  },
+  {
+   "id": "p_sa_wood",
+   "authority": "shulchan_arukh",
+   "case": "wood_accident",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 68:9"
+   ],
+   "quote_he": "אם אמרה מוכת עץ אני נאמנת ותחזור כתובתה למנה",
+   "note": "As in the Rambam: the sums are R. Elazar's, and the reason is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wood_dispute",
+   "type": "opposes",
+   "from": "p_yehoshua_wood",
+   "to": "p_gamliel_wood",
+   "refs": [
+    "Ketubot 16a:9"
+   ],
+   "quote_he": "ורבי יהושע אומר: לא מפיה אנו חיין",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_wood_readings",
+   "type": "alternative_reading",
+   "from": "p_gamliel_wood_none",
+   "to": "p_gamliel_wood",
+   "refs": [
+    "Ketubot 16a:10"
+   ],
+   "quote_he": "אלא לרבי יוחנן דאמר: במאתים ומנה. מאי מגו איכא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_wood_rambam",
+   "type": "rules_like",
+   "from": "p_rambam_wood",
+   "to": "p_gamliel_wood",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Marriage 11:10:1"
+   ],
+   "quote_he": "הוא מחלוקת תנאים והלכה כר\"ג",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_wood_sa",
+   "type": "rules_like",
+   "from": "p_sa_wood",
+   "to": "p_gamliel_wood",
+   "according_to": "self",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 68:9"
+   ],
+   "quote_he": "אם אמרה מוכת עץ אני נאמנת ותחזור כתובתה למנה",
+   "evidence": "explicit"
+  }
+ ]
+}

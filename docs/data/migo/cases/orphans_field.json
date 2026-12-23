@@ -1,0 +1,117 @@
+{
+ "case": {
+  "id": "orphans_field",
+  "title": "The orphans' field, known",
+  "summary": "A lender held a field as a pledge from a man who died. Its term was over, and he was owed other money, so he hid the pledge deed to go on eating the field. He could have said that he bought it; but word is out that it is the orphans'.",
+  "refs": [
+   "Bava Batra 32b:9",
+   "Bava Batra 33a:1",
+   "Bava Batra 33a:2",
+   "Bava Batra 33a:3",
+   "Mishneh Torah, Plaintiff and Defendant 14:8",
+   "Shulchan Arukh, Choshen Mishpat 149:21"
+  ],
+  "features": {
+   "aim": "keep",
+   "better": "closed"
+  },
+  "features_note": "He holds the field and eats it for his debt (Bava Batra 33a:2); ''לקוחה בידי' לא מצית אמרת' (33a:3)."
+ },
+ "positions": [
+  {
+   "id": "p_sharshom_orphans",
+   "authority": "rava_b_sharshom",
+   "case": "orphans_field",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 33a:2"
+   ],
+   "quote_he": "דמיגו דאי בעינא אמינא לקוחה היא בידי – מהימנא, כי אמינא דאית לי זוזי גבייכו – מהימננא",
+   "note": "His own account of his reasoning, to Abaye."
+  },
+  {
+   "id": "p_abaye_orphans",
+   "authority": "abaye",
+   "case": "orphans_field",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "better": [
+      "closed"
+     ]
+    },
+    "text": "where the better claim was not open to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 33a:3"
+   ],
+   "quote_he": "לא מצית אמרת – דהא איכא עלה קלא דארעא דיתמי היא",
+   "note": "He must give it back and sue when they are grown. Tosafot (33a:3:1): he would have been believed, but he could not have been brazen enough to say it, with word out."
+  },
+  {
+   "id": "p_rambam_orphans",
+   "authority": "rambam",
+   "case": "orphans_field",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "better": [
+      "closed"
+     ]
+    },
+    "text": "where word is out that it is the orphans'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Plaintiff and Defendant 14:8"
+   ],
+   "quote_he": "אבל אם יצא עליה קול שהיא של יתומים אינו נאמן",
+   "note": "His reason: one cannot gain a presumption of ownership in a minor's property, so he could not have said that he bought it."
+  },
+  {
+   "id": "p_sa_orphans",
+   "authority": "shulchan_arukh",
+   "case": "orphans_field",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "better": [
+      "closed"
+     ]
+    },
+    "text": "where word is out that it is the orphans'"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 149:21"
+   ],
+   "quote_he": "אבל אם יצא עליה קול שהיה של יתומים בענין הקול שכתבנו בסמוך אינו נאמן"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_orphans_dispute",
+   "type": "opposes",
+   "from": "p_abaye_orphans",
+   "to": "p_sharshom_orphans",
+   "refs": [
+    "Bava Batra 33a:3"
+   ],
+   "quote_he": "״לקוחה בידי״ לא מצית אמרת",
+   "evidence": "stam_attributes"
+  }
+ ]
+}
