@@ -1330,6 +1330,7 @@ const CHECKS = { final: "#final-only", noai: "#hide-ai", links: "#all-links" };
 // pushFrom: the hash before an explicit user action. When the action changed it, the change gets
 // its own history entry, so Back steps through it; otherwise the entry is just normalised.
 function writeHash(pushFrom) {
+  if (!M) return; // a map is loading: nothing to write yet
   const h = new URLSearchParams({ p: M.principle.id, tab: state.tab });
   if (state.opCase) h.set("case", state.opCase);
   if (state.tab === "codes") {
@@ -1503,7 +1504,7 @@ document.addEventListener("change", e => {
 let navFrom = "";
 ["click", "change"].forEach(type => {
   document.addEventListener(type, () => { navFrom = location.hash; }, true);
-  document.addEventListener(type, e => M && !(type === "click" && e.target.closest?.('a[href^="#"]')) && writeHash(navFrom));
+  document.addEventListener(type, e => !(type === "click" && e.target.closest?.('a[href^="#"]')) && writeHash(navFrom));
 });
 // Typing replaces the current history entry (render's writeHash has no pushFrom) on purpose: one
 // entry per keystroke would make Back step through every letter.
