@@ -1,0 +1,208 @@
+{
+ "case": {
+  "id": "pursuer",
+  "title": "Pursuer breaks vessels",
+  "summary": "A man chases another to kill him, and on the way he breaks vessels, of the pursued man or of anyone else. Anyone may kill him to stop him. Does he pay?",
+  "refs": [
+   "Sanhedrin 74a:7",
+   "Bava Kamma 117b:11"
+  ],
+  "features": {
+   "penalty": "on_the_spot",
+   "timing": "together",
+   "payment": "value"
+  },
+  "features_note": "'Liable with his life' because he may be killed while he pursues (Sanhedrin 74a:7). Whether the owner of the vessels is another party is left blank: the Gemara asks from this case about 'death for this one and payment to that one' (74a:6), and the Rishonim differ. Nothing is said here about warning."
+ },
+ "positions": [
+  {
+   "id": "p_rava_pursuer",
+   "authority": "rava",
+   "case": "pursuer",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 74a:7"
+   ],
+   "quote_he": "בין של נרדף ובין של כל אדם – פטור. מאי טעמא? מתחייב בנפשו הוא",
+   "note": "Rabbeinu Tam first brings this as a support: Rava himself exempts when the death is for one and the money for another. He then says that here the reading is Rabba, as in Bava Kamma 117b (Tosafot on Ketubot 30b:6:1; Rashba on Bava Kamma 22b:7-8). The one who is pursued is a separate law, and so is the one who comes to save him, who is exempt 'not by law' (74a:8-9)."
+  },
+  {
+   "id": "p_rabba_pursuer",
+   "authority": "rabba",
+   "case": "pursuer",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 117b:11"
+   ],
+   "quote_he": "בין של נרדף בין של כל אדם – פטור, שהרי מתחייב בנפשו"
+  },
+  {
+   "id": "p_rashi_pursuer",
+   "authority": "rashi",
+   "case": "pursuer",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "even where he dies on account of one and pays another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Sanhedrin 74a:7:2"
+   ],
+   "quote_he": "ואע\"ג דכלים הללו של שאר כל אדם הן דמיתה לזה ותשלומין לזה פטור"
+  },
+  {
+   "id": "p_riva_pursuer",
+   "authority": "riva",
+   "case": "pursuer",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "one_party"
+     ]
+    },
+    "text": "he owes his life to the whole world, so it is one party"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 30b:6:1"
+   ],
+   "quote_he": "ורודף שאני דניתן להציל לכל אדם וחייב מיתה לכל העולם",
+   "note": "He says the same of the slave tied to the stack."
+  },
+  {
+   "id": "p_ri_mordechai_pursuer",
+   "authority": "r_yitzchak_b_mordechai",
+   "case": "pursuer",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "one_party"
+     ]
+    },
+    "text": "everyone is bound to stop him, so he owes his life to the owner of the vessels too, and it is one party"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 22b:5:1"
+   ],
+   "quote_he": "דכל רודף אחר חבירו חשיב מיתה ותשלומין לאחד משום דמחייב מיתה לכל אדם"
+  },
+  {
+   "id": "p_rashba_pursuer",
+   "authority": "rashba",
+   "case": "pursuer",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "one_party"
+     ]
+    },
+    "text": "he owes his life to every man, so it is one party"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Ketubot 30b:4"
+   ],
+   "quote_he": "ומתחייב נפשות הוא לכל אדם וכמאן דנתחייב ממון ונפשות לבעל הכלים"
+  },
+  {
+   "id": "p_meiri_pursuer",
+   "authority": "meiri",
+   "case": "pursuer",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "one_party"
+     ]
+    },
+    "text": "he owes his life to the owner of the vessels too, so it is one party"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sanhedrin 74a:3"
+   ],
+   "quote_he": "מפני שמצד רדיפתו נתחייב בנפשו אף לבעל הכלים"
+  },
+  {
+   "id": "p_rambam_pursuer",
+   "authority": "rambam",
+   "case": "pursuer",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 8:12"
+   ],
+   "quote_he": "פטור מן התשלומין מפני שהוא מתחיב בנפשו. שכיון שרדף התיר עצמו למיתה"
+  },
+  {
+   "id": "p_sa_pursuer",
+   "authority": "shulchan_arukh",
+   "case": "pursuer",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 380:3"
+   ],
+   "quote_he": "שהרי הוא מתחייב בנפשו שכיון שרדף התיר עצמו למיתה ולכן פטור מהתשלומין",
+   "note": "So too one who chases a woman forbidden to him."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_contradicts_rava_pursuer__rava_two",
+   "type": "contradicts",
+   "from": "p_rava_pursuer",
+   "to": "p_rava_two",
+   "refs": [
+    "Tosafot on Bava Kamma 22b:5:1"
+   ],
+   "quote_he": "וקשה דבפ\"ק דסנהדרין (דף י. ושם) אמר ממון לזה ונפשות לזה חייב",
+   "evidence": "commentator",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Bava Kamma 22b:5:1"
+    ],
+    "quote_he": "דכל רודף אחר חבירו חשיב מיתה ותשלומין לאחד משום דמחייב מיתה לכל אדם",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "R. Yitzchak b. Mordechai's answer. Rabbeinu Tam answers that only false witnesses pay when there are two parties. Tosafot on Ketubot 30b:6:1 add that the author of the rule on the pursuer is Rabba and not Rava."
+   }
+  }
+ ]
+}

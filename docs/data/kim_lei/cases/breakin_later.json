@@ -1,0 +1,179 @@
+{
+ "case": {
+  "id": "breakin_later",
+  "title": "Burglar breaks them outside",
+  "summary": "The burglar carries vessels out, and only later, when no one may kill him any more, he breaks them.",
+  "refs": [
+   "Sanhedrin 72a:5",
+   "Sanhedrin 72a:8"
+  ],
+  "features": {
+   "penalty": "on_the_spot",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "The Gemara does not state this case. The question is whether the payment falls due with the taking, inside, or with the breaking, outside. So the timing is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_rashi_blater",
+   "authority": "rashi",
+   "case": "breakin_later",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Sanhedrin 72a:5:4"
+   ],
+   "quote_he": "בששבר בין עכשיו בין לאחר זמן דליתנהו",
+   "note": "Rashi explains Rava's words 'where he broke them'."
+  },
+  {
+   "id": "p_rav_blater",
+   "authority": "rav",
+   "case": "breakin_later",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Sanhedrin 72a:5:1"
+   ],
+   "quote_he": "קמ\"ל רב אפילו שיבר אחר כך",
+   "note": "What Rav adds to the Mishna, if Rava is right that he speaks of broken vessels."
+  },
+  {
+   "id": "p_hamaor_blater",
+   "authority": "baal_hamaor",
+   "case": "breakin_later",
+   "stance": "yesh",
+   "conditions": "he bought them with his blood when he took them, so nothing new falls due when he breaks them",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "HaMaor HaGadol on Sanhedrin 17a:1"
+   ],
+   "quote_he": "דרודף מכי אתו לידיה קננהו בדמי מההיא שעתא",
+   "note": "He explains Rava. A thief who breaks what he took is held from the hour of breaking, but a pursuer acquires the vessels with his blood when they come into his hand. That he returns them if they are still there is a rule of the Sages. The Meiri (Sanhedrin 72a:3) brings the same argument in the name of 'the first sages of Girona', and rejects it."
+  },
+  {
+   "id": "p_ramban_blater",
+   "authority": "ramban",
+   "case": "breakin_later",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "he broke them when he could no longer be killed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Milchemet Hashem on Sanhedrin 17a:1"
+   ],
+   "quote_he": "וה\"נ כיון שנפטר ממיתה ועכשיו הוא שובר כליו של חבירו אמאי פטור",
+   "note": "He grants that Rashi reads as the Ba'al HaMaor does. He also proves from the Gemara that the vessels are still their owner's by Torah law."
+  },
+  {
+   "id": "p_yeshaya_blater",
+   "authority": "r_yeshaya_tur",
+   "case": "breakin_later",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "he broke them when he could no longer be killed"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tur",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tur, Choshen Mishpat 351:2"
+   ],
+   "quote_he": "דאינו נפטר אא\"כ שברם בעורו במחתרת אבל שברם אח\"כ חייב לשלם",
+   "note": "The vessels stay their owner's until they are broken, and at that hour he is not liable to death."
+  },
+  {
+   "id": "p_tur_blater",
+   "authority": "tur",
+   "case": "breakin_later",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "he broke them when he could no longer be killed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 351:2"
+   ],
+   "quote_he": "והכי מסתברא",
+   "note": "He first exempts the burglar even if he broke them outside, then brings R. Yeshaya and says: 'and so it is reasonable'."
+  },
+  {
+   "id": "p_meiri_blater",
+   "authority": "meiri",
+   "case": "breakin_later",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "he broke them when he could no longer be killed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sanhedrin 72a:3"
+   ],
+   "quote_he": "אפילו שיברם אח\"כ חייב לשלם הואיל ובשעת שבירה שהיא שעת חיוב התשלומין כבר ניצול מן המיתה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_ramban_blater__hamaor_blater",
+   "type": "opposes",
+   "from": "p_ramban_blater",
+   "to": "p_hamaor_blater",
+   "refs": [
+    "Milchemet Hashem on Sanhedrin 17a:1"
+   ],
+   "quote_he": "ומה שאמר בעל המאור ז\"ל דבדמיה קננהו וכי איתנהו דהדרי חומרא דרבנן הוא דברי הבאי הם",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_opposes_meiri_blater__hamaor_blater",
+   "type": "opposes",
+   "from": "p_meiri_blater",
+   "to": "p_hamaor_blater",
+   "refs": [
+    "Meiri on Sanhedrin 72a:3"
+   ],
+   "quote_he": "ועיקר הדברים כדעת ראשון",
+   "evidence": "llm_inferred",
+   "note": "The Meiri argues with 'the first sages of Girona'. That their argument is the Ba'al HaMaor's is our comparison of the two texts."
+  }
+ ]
+}

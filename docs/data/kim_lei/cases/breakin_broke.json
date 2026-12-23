@@ -1,0 +1,119 @@
+{
+ "case": {
+  "id": "breakin_broke",
+  "title": "Burglar breaks a barrel",
+  "summary": "A thief tunnels into a house, and while he is there he breaks a barrel. The owner may kill him, unless it is clear that he would not kill, as with a father who breaks in on his son.",
+  "refs": [
+   "Sanhedrin 72a:3",
+   "Sanhedrin 72a:9"
+  ],
+  "features": {
+   "penalty": "on_the_spot",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "'He has no blood': the owner may kill him (Sanhedrin 72a:3). Rashi: 'liability to death and liability to pay come as one' (72a:3:5). It is the owner whom he endangers and whom he would pay."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_breakin",
+   "authority": "mishna_sanhedrin_72a",
+   "case": "breakin_broke",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "on_the_spot"
+     ]
+    },
+    "text": "where he may be killed ('he has no blood')"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 72a:3"
+   ],
+   "quote_he": "אם יש לו דמים – חייב, אם אין לו דמים – פטור",
+   "note": "The Mishna gives no reason in so many words. It makes the payment turn on whether he may be killed."
+  },
+  {
+   "id": "p_rashi_breakin",
+   "authority": "rashi",
+   "case": "breakin_broke",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Sanhedrin 72a:3:5"
+   ],
+   "quote_he": "פטור מלשלם דחיוב מיתה וחיוב תשלומין באין כאחד ואע\"פ שניצל פטור מן התשלומין",
+   "note": "Even if he got away. He compares those liable to death who act in error."
+  },
+  {
+   "id": "p_rambam_breakin",
+   "authority": "rambam",
+   "case": "breakin_broke",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "on_the_spot"
+     ],
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "where he may be killed and breaks them on his way in"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 9:13"
+   ],
+   "quote_he": "מי שאין לו דמים ששבר כלים בביאתו פטור",
+   "note": "His Commentary (Sanhedrin 8:6) gives the reason: 'a man does not die and pay'. There he makes a burglar pay for what he breaks on his way out (case breakin_leaving)."
+  },
+  {
+   "id": "p_meiri_breakin",
+   "authority": "meiri",
+   "case": "breakin_broke",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "while he is still inside"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sanhedrin 72a:3"
+   ],
+   "quote_he": "כבר ביארנוה כששברם בביאתו ר\"ל בעוד שהוא לשם שהיה עליו דין מיתה והרי מיתתו ותשלומין באין כאחד"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rules_like_rambam_breakin__mishna_breakin",
+   "type": "rules_like",
+   "from": "p_rambam_breakin",
+   "to": "p_mishna_breakin",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 9:13:2"
+   ],
+   "quote_he": "מפורש במשנה",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

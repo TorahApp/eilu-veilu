@@ -1,0 +1,44 @@
+{
+ "case": {
+  "id": "breakin_leaving",
+  "title": "Burglar breaks it leaving",
+  "summary": "The burglar breaks a barrel in the house, not on his way in but as he goes out. He has already turned to leave, and no one may kill him any more.",
+  "refs": [
+   "Rambam on Mishnah Sanhedrin 8:6:1",
+   "Mishneh Torah, Theft 9:11"
+  ],
+  "features": {
+   "penalty": "on_the_spot",
+   "timing": "payment_after",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "Once he has turned his back he is no pursuer, and 'he has blood' (Theft 9:11). So the breaking comes after the time when he could be killed."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_leaving",
+   "authority": "rambam",
+   "case": "breakin_leaving",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "he broke it when he had already turned to go and could no longer be killed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rambam on Mishnah Sanhedrin 8:6:1"
+   ],
+   "quote_he": "ואם שבר אותה בצאתו וכבר פנה ללכת לדרכו שאין מותר להרגו",
+   "note": "'He is liable for the price of the barrel.' If he broke it as he came in, he is exempt."
+  }
+ ],
+ "links": []
+}

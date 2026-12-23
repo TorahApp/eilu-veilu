@@ -1,0 +1,136 @@
+{
+ "case": {
+  "id": "holy_chametz",
+  "title": "Temple chametz on Pesach",
+  "summary": "A man eats chametz on Pesach that belongs to the Temple. One view makes him pay for misuse, and 'some say' he does not. Is he exempt because eating chametz carries karet?",
+  "refs": [
+   "Pesachim 29a:9",
+   "Pesachim 29a:10",
+   "Pesachim 29a:12"
+  ],
+  "features": {
+   "penalty": "karet",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "He knew that it was chametz and did not know that it was holy (Rashi on Pesachim 29a:10:1). Where the principal is not paid, there is no added fifth and no offering (Rashi on Pesachim 29a:9:2)."
+ },
+ "positions": [
+  {
+   "id": "p_somesay_yochanan",
+   "authority": "some_say_pesachim_29a",
+   "case": "holy_chametz",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 29a:10",
+    "Pesachim 29a:9"
+   ],
+   "quote_he": "מאן יש אומרים? אמר רבי יוחנן: רבי נחוניא בן הקנה היא",
+   "note": "R. Yochanan finds here R. Nechunya's rule that karet exempts."
+  },
+  {
+   "id": "p_somesay_yosef",
+   "authority": "some_say_pesachim_29a",
+   "case": "holy_chametz",
+   "stance": "not_this_principle",
+   "according_to": "rav_yosef",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 29a:12"
+   ],
+   "quote_he": "בפודין את הקדשים להאכילן לכלבים קמיפלגי",
+   "note": "Rav Yosef: the dispute is whether holy things may be redeemed to feed them to dogs, that is, whether the chametz had any price."
+  },
+  {
+   "id": "p_maal_yochanan",
+   "authority": "first_tanna_pesachim_29a",
+   "case": "holy_chametz",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "karet"
+     ]
+    },
+    "text": "karet does not exempt from payment"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 29a:9",
+    "Pesachim 29a:10"
+   ],
+   "quote_he": "האוכל חמץ של הקדש במועד — מעל",
+   "note": "He owes for the misuse, though he is under karet for the chametz. R. Yochanan names only the author of the other view, R. Nechunya. So by him this Tanna holds that karet does not exempt."
+  },
+  {
+   "id": "p_maal_yosef",
+   "authority": "first_tanna_pesachim_29a",
+   "case": "holy_chametz",
+   "stance": "not_this_principle",
+   "according_to": "rav_yosef",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 29a:12",
+    "Rashi on Pesachim 29a:12:1"
+   ],
+   "quote_he": "בפודין את הקדשים להאכילן לכלבים קמיפלגי",
+   "note": "For Rav Yosef he pays because the chametz had a price: it could have been redeemed for dogs. Rashi adds that by this reading too he does not hold with R. Nechunya."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_somesay_yosef__somesay_yochanan",
+   "type": "alternative_reading",
+   "from": "p_somesay_yosef",
+   "to": "p_somesay_yochanan",
+   "refs": [
+    "Pesachim 29a:12"
+   ],
+   "quote_he": "רב יוסף אמר: בפודין את הקדשים",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_follows_from_somesay_yochanan__nechunya_yk",
+   "type": "follows_from",
+   "from": "p_somesay_yochanan",
+   "to": "p_nechunya_yk",
+   "refs": [
+    "Pesachim 29a:10"
+   ],
+   "quote_he": "דתניא: רבי נחוניא בן הקנה היה עושה את יום הכפורים כשבת לתשלומין",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_opposes_somesay_yochanan__maal_yochanan",
+   "type": "opposes",
+   "from": "p_somesay_yochanan",
+   "to": "p_maal_yochanan",
+   "refs": [
+    "Pesachim 29a:9"
+   ],
+   "quote_he": "מעל. ויש אומרים: לא מעל",
+   "evidence": "amora_attributes",
+   "note": "By R. Yochanan's reading of the baraita."
+  },
+  {
+   "id": "l_alternative_reading_maal_yosef__maal_yochanan",
+   "type": "alternative_reading",
+   "from": "p_maal_yosef",
+   "to": "p_maal_yochanan",
+   "refs": [
+    "Pesachim 29a:12"
+   ],
+   "quote_he": "רב יוסף אמר: בפודין את הקדשים",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

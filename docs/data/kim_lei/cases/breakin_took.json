@@ -1,0 +1,309 @@
+{
+ "case": {
+  "id": "breakin_took",
+  "title": "Burglar takes them, still there",
+  "summary": "The burglar gets away with the vessels, and they are still in his hands. Does he own them now, since he took them at the risk of his life?",
+  "refs": [
+   "Sanhedrin 72a:5",
+   "Sanhedrin 72a:6",
+   "Sanhedrin 72a:7",
+   "Sanhedrin 72a:14"
+  ],
+  "features": {
+   "penalty": "on_the_spot",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "thing"
+  },
+  "features_note": "The vessels are there, and what is asked for is their return (Sanhedrin 72a:5-7)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_took",
+   "authority": "rav",
+   "case": "breakin_took",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 72a:5",
+    "Sanhedrin 72a:6"
+   ],
+   "quote_he": "פטור. מאי טעמא? בדמים קננהו",
+   "note": "He need not even return them. Rava thinks this unlikely, but the Gemara swears that Rav meant it, since a burglar who may not be killed bears the loss as if they were his. It then rejects the proof: he is like a borrower, who bears the loss and does not own (72a:7). The Mishna too is left as a difficulty for Rav (72a:8-10)."
+  },
+  {
+   "id": "p_rava_took",
+   "authority": "rava",
+   "case": "breakin_took",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "thing"
+     ]
+    },
+    "text": "for what is still there; it must be returned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 72a:5"
+   ],
+   "quote_he": "מסתברא מילתיה דרב בששיבר, דליתנהו, אבל נטל – לא",
+   "note": "Rav meant it even of what is still there. Rava finds that unlikely."
+  },
+  {
+   "id": "p_rava_rams",
+   "authority": "rava",
+   "case": "breakin_took",
+   "stance": "yesh",
+   "conditions": "in his own case, 'since it came out of Rav's mouth'",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sanhedrin 72a:14",
+    "Tosafot on Bava Kamma 70b:17:2"
+   ],
+   "quote_he": "אהדרינהו ניהליה, ולא קבלינהו. אמר: הואיל ונפק מפומיה דרב",
+   "note": "His own rams were stolen in a break-in, and the thieves brought them back. He would not take them. Tosafot take this as law: the thieves brought them only because they thought that they had to. So does the Ketzot (28:1:1). The Ba'al HaMaor and the Meiri call it piety."
+  },
+  {
+   "id": "p_rava_rams_piety",
+   "authority": "rava",
+   "case": "breakin_took",
+   "stance": "not_this_principle",
+   "according_to": "baal_hamaor",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "HaMaor HaGadol on Sanhedrin 17a:1",
+    "Sanhedrin 72a:14"
+   ],
+   "quote_he": "ההיא מדת חסידות הואי ולכבודו דרב דנפק מפומיה ואין למדין ממנה לעיקר הדין",
+   "note": "He did it out of piety, in honor of Rav. The law is what he said: the thieves must return what is still there. The Meiri says the same (Sanhedrin 72a:3). The Ba'al HaMaor's text has coins and not rams."
+  },
+  {
+   "id": "p_tosafot_took",
+   "authority": "tosafot",
+   "case": "breakin_took",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "thing"
+     ]
+    },
+    "text": "for what is still there; it must be returned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Eruvin 62a:10:1"
+   ],
+   "quote_he": "דאפילו בישראל אי הוי בעין חייב להחזיר ולא אמרינן קים ליה בדרבה מיניה",
+   "note": "They say it while they explain the theft of a Noahide, and prove it from the burglar."
+  },
+  {
+   "id": "p_hamaor_took",
+   "authority": "baal_hamaor",
+   "case": "breakin_took",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "thing"
+     ]
+    },
+    "text": "for what is still there; giving it back is not a payment"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "HaMaor HaGadol on Sanhedrin 17a:1"
+   ],
+   "quote_he": "שאין זה נקרא תשלומים אלא חזרת ממון לבעלים",
+   "note": "He rules like Rava against Rav."
+  },
+  {
+   "id": "p_ramban_took",
+   "authority": "ramban",
+   "case": "breakin_took",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "thing"
+     ]
+    },
+    "text": "for what is still there; it is still its owner's"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Milchemet Hashem on Sanhedrin 17a:1"
+   ],
+   "quote_he": "אלמא מדינא דאורייתא הדרי",
+   "note": "For him it is Torah law that they go back, and not only a rule of the Sages."
+  },
+  {
+   "id": "p_rambam_took",
+   "authority": "rambam",
+   "case": "breakin_took",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "thing"
+     ]
+    },
+    "text": "for what is still there; it must be returned"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 9:13:2"
+   ],
+   "quote_he": "אבל נטל דאיתנהו חייב להחזיר אע\"פ שאין לו דמים",
+   "note": "The Rambam exempts only for vessels that he broke."
+  },
+  {
+   "id": "p_tur_took",
+   "authority": "tur",
+   "case": "breakin_took",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "thing"
+     ]
+    },
+    "text": "for what is still there; it must be returned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 351:2"
+   ],
+   "quote_he": "אבל אם הוא בעין צריך להחזירו דברשותיה דמריה קאי"
+  },
+  {
+   "id": "p_meiri_took",
+   "authority": "meiri",
+   "case": "breakin_took",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "thing"
+     ]
+    },
+    "text": "for what is still there; it must be returned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sanhedrin 72a:3"
+   ],
+   "quote_he": "אבל אם נטלם ויצא חייב להחזירם ואין אומרים שקנאם בדמו ובנפשו",
+   "note": "He reports codes that exempt even here, and rejects them."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_rava_took__rav_took",
+   "type": "opposes",
+   "from": "p_rava_took",
+   "to": "p_rav_took",
+   "refs": [
+    "Sanhedrin 72a:5"
+   ],
+   "quote_he": "אבל נטל – לא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_contradicts_rava_rams__rava_took",
+   "type": "contradicts",
+   "from": "p_rava_rams",
+   "to": "p_rava_took",
+   "refs": [
+    "HaMaor HaGadol on Sanhedrin 17a:1"
+   ],
+   "quote_he": "ואע\"ג דאהדרינהו רבא להנהו דינרי דאיגניבו ליה במחתרתא",
+   "evidence": "commentator",
+   "raised_by": "baal_hamaor",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "HaMaor HaGadol on Sanhedrin 17a:1"
+    ],
+    "quote_he": "ההיא מדת חסידות הואי ולכבודו דרב דנפק מפומיה",
+    "evidence": "commentator",
+    "according_to": "baal_hamaor",
+    "note": "It was piety, in honor of Rav, and the law is not learned from it. The Meiri says the same (Sanhedrin 72a:3). The Ba'al HaMaor's text has coins and not rams."
+   }
+  },
+  {
+   "id": "l_contradicts_rava_rams__rava_harlot",
+   "type": "contradicts",
+   "from": "p_rava_rams",
+   "to": "p_rava_harlot",
+   "refs": [
+    "Tosafot on Bava Kamma 70b:17:2"
+   ],
+   "quote_he": "ואם היו חייבין לצאת ידי שמים אמאי לא קבלינהו",
+   "evidence": "commentator",
+   "raised_by": "tosafot",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Bava Kamma 70b:17:2"
+    ],
+    "quote_he": "שהם לא היו מחזירים אלא משום שהיו סבורים שחייבין להחזיר מן הדין",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "The Ketzot (28:1:1) answers otherwise: a burglar's penalty counts as carried out, so he owes nothing even before Heaven."
+   }
+  },
+  {
+   "id": "l_rules_like_rambam_took__rava_took",
+   "type": "rules_like",
+   "from": "p_rambam_took",
+   "to": "p_rava_took",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 9:13:2"
+   ],
+   "quote_he": "ומסקנא בגמ' דדוקא שבר דליתנהו אבל נטל דאיתנהו חייב להחזיר",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  },
+  {
+   "id": "l_alternative_reading_rava_rams_piety__rava_rams",
+   "type": "alternative_reading",
+   "from": "p_rava_rams_piety",
+   "to": "p_rava_rams",
+   "refs": [
+    "HaMaor HaGadol on Sanhedrin 17a:1"
+   ],
+   "quote_he": "ההיא מדת חסידות הואי ולכבודו דרב",
+   "evidence": "commentator"
+  }
+ ]
+}

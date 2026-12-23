@@ -1,0 +1,161 @@
+{
+ "case": {
+  "id": "purse_dragged",
+  "title": "Purse dragged out",
+  "summary": "The thief does not lift the purse. He drags it out of the house on Shabbat, so that he acquires it and carries it out at one moment. The purse is lost.",
+  "refs": [
+   "Ketubot 31a:5",
+   "Ketubot 31b:8",
+   "Sanhedrin 72a:12"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "'The ban of Shabbat and the theft come as one' (Ketubot 31a:5). 'The law is: he threw them into the river' (Sanhedrin 72a:13), so what is asked for is the price and not the purse."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_dragged",
+   "authority": "baraita_ketubot_31a",
+   "case": "purse_dragged",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ],
+     "payment": [
+      "value"
+     ]
+    },
+    "text": "the two come as one, and the purse is gone ('he threw them into the river')"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 31a:5",
+    "Sanhedrin 72a:13"
+   ],
+   "quote_he": "שהרי איסור שבת וגניבה באין כאחד",
+   "note": "The Gemara works to find a spot that is public for Shabbat and still lets him acquire (31b:4-8)."
+  },
+  {
+   "id": "p_rambam_dragged",
+   "authority": "rambam",
+   "case": "purse_dragged",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ],
+     "payment": [
+      "value"
+     ]
+    },
+    "text": "where the purse was lost and the two come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:2"
+   ],
+   "quote_he": "ואבדו שם הרי זה פטור מן התשלומין שאסור שבת ואסור גנבה והזק באין כאחד",
+   "note": "The Maggid Mishneh reads 'and it was lost there' to mean that a purse that is still there must be returned (3:2:2)."
+  },
+  {
+   "id": "p_sa_dragged",
+   "authority": "shulchan_arukh",
+   "case": "purse_dragged",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ],
+     "payment": [
+      "value"
+     ]
+    },
+    "text": "where the purse was lost and the two come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 351:1"
+   ],
+   "quote_he": "שאיסור שבת ואיסור גניבה והיזק באים כאחד"
+  },
+  {
+   "id": "p_tur_dragged",
+   "authority": "tur",
+   "case": "purse_dragged",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the two come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 351:1"
+   ],
+   "quote_he": "שאיסור שבת ואיסור גגיבה באין כאחד"
+  },
+  {
+   "id": "p_meiri_dragged",
+   "authority": "meiri",
+   "case": "purse_dragged",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ],
+     "payment": [
+      "value",
+      "fine"
+     ]
+    },
+    "text": "where the purse is lost and the two come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 31a:3"
+   ],
+   "quote_he": "חיוב שבת וגניבה באין כאחד פטור מתשלומי כפל ואם אבד הכיס פטור מתשלומיו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rules_like_rambam_dragged__baraita_dragged",
+   "type": "rules_like",
+   "from": "p_rambam_dragged",
+   "to": "p_baraita_dragged",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 351:1:1"
+   ],
+   "quote_he": "ברייתא בפ' אלו נערות (כתובות לא.) ופסקה הרמב\"ם",
+   "evidence": "commentator",
+   "according_to": "beit_yosef"
+  }
+ ]
+}

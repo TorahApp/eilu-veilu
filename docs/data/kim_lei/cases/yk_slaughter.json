@@ -1,0 +1,196 @@
+{
+ "case": {
+  "id": "yk_slaughter",
+  "title": "Steals, slaughters Yom Kippur",
+  "summary": "A thief slaughters what he stole on Yom Kippur. No court puts him to death for that, but he can be lashed. The Mishna makes him pay the four or five.",
+  "refs": [
+   "Bava Kamma 70a:10",
+   "Bava Kamma 70a:11",
+   "Bava Kamma 71a:2"
+  ],
+  "features": {
+   "penalty": "lashes",
+   "timing": "together",
+   "payment": "fine"
+  },
+  "features_note": "'There is no death, but there are lashes, and it is settled for us that he is not lashed and made to pay' (Bava Kamma 71a:2). Warning is left blank, since the readers of the Mishna differ over it. So is the tie, since the Rambam's Commentary reads the Mishna of slaughter by someone else."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_yks_stam",
+   "authority": "mishna_bk_70a",
+   "case": "yk_slaughter",
+   "stance": "ein",
+   "conditions": "he is lashed and he pays",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Kamma 71a:3"
+   ],
+   "quote_he": "הא מני – רבי מאיר היא, דאמר: לוקה ומשלם",
+   "note": "The Maggid Mishneh (Theft 3:2:3) adds that by this reading he pays even on purpose, and that the law does not follow R. Meir."
+  },
+  {
+   "id": "p_mishna_yks_meiri",
+   "authority": "mishna_bk_70a",
+   "case": "yk_slaughter",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "where he was not warned, so he is not lashed"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Bava Kamma 70b:9"
+   ],
+   "quote_he": "מ\"מ כל שלא הותרה למלקות משלם ואינו לוקה",
+   "note": "So the Mishna can stand as law, against the Gemara's reading."
+  },
+  {
+   "id": "p_mishna_yks_rambam",
+   "authority": "mishna_bk_70a",
+   "case": "yk_slaughter",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_doers"
+     ]
+    },
+    "text": "where he has someone else slaughter for him"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rambam",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rambam on Mishnah Bava Kamma 7:2:1"
+   ],
+   "quote_he": "אמנם יתחייב בתשלומי ארבעה וחמשה כשיתן לזולתו שישחוט לו ביוה\"כ",
+   "note": "His Commentary. So the Mishna does not speak of a thief who slaughters by his own hand."
+  },
+  {
+   "id": "p_rambam_yks_comm",
+   "authority": "rambam",
+   "case": "yk_slaughter",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "karet",
+      "lashes"
+     ]
+    },
+    "text": "since he is liable to karet, and whoever is liable to karet is lashed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rambam on Mishnah Bava Kamma 7:2:1"
+   ],
+   "quote_he": "כשישחוט הוא בידו ביום הכפורים אינו חייב תשלומי ארבעה וחמשה לפי שהוא מחויב כרת",
+   "note": "His Commentary, of a thief who slaughters by his own hand. 'Whoever is liable to karet is lashed.' He does not mention a warning. In the Mishneh Torah he makes it turn on the warning. See the open questions."
+  },
+  {
+   "id": "p_rambam_yks",
+   "authority": "rambam",
+   "case": "yk_slaughter",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "warned": [
+      "warned"
+     ]
+    },
+    "ein": {
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "exempt if he was warned, since he is lashed; if not, he pays the four or five"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:2"
+   ],
+   "quote_he": "או גנב וטבח ביום הכפורים והתרו בו פטור מן התשלומין אבל אם לא התרו בו חיב בתשלומין"
+  },
+  {
+   "id": "p_tur_yks",
+   "authority": "tur",
+   "case": "yk_slaughter",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "warned": [
+      "warned"
+     ]
+    },
+    "text": "where he was warned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 350:17"
+   ],
+   "quote_he": "הטובח ביוה\"כ והתרו בו פטור",
+   "note": "The print reads 'one does not take and pay', a slip for 'is not lashed and pays', as the Beit Yosef quotes it. The Beit Yosef (350:17:1) adds the other half: with no warning he pays."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_mishna_yks_meiri__mishna_yks_stam",
+   "type": "alternative_reading",
+   "from": "p_mishna_yks_meiri",
+   "to": "p_mishna_yks_stam",
+   "refs": [
+    "Meiri on Bava Kamma 70b:9"
+   ],
+   "quote_he": "שאין אומרים במלקות שיהא דין מלקות מפקיע את התשלומין",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_follows_from_mishna_yks_stam__meir_sister",
+   "type": "follows_from",
+   "from": "p_mishna_yks_stam",
+   "to": "p_meir_sister",
+   "refs": [
+    "Bava Kamma 71a:3"
+   ],
+   "quote_he": "רבי מאיר היא, דאמר: לוקה ומשלם",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_opposes_rambam_yks__mishna_yks_stam",
+   "type": "opposes",
+   "from": "p_rambam_yks",
+   "to": "p_mishna_yks_stam",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:3"
+   ],
+   "quote_he": "כר״מ דאית ליה אדם לוקה ומשלם ולית הלכתא כוותיה",
+   "evidence": "commentator",
+   "note": "Only for one who was warned."
+  }
+ ]
+}

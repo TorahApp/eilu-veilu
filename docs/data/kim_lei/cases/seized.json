@@ -1,0 +1,116 @@
+{
+ "case": {
+  "id": "seized",
+  "title": "The payee seizes the money",
+  "summary": "The court will not collect from him, because of the graver penalty. But the one who is owed takes the money by himself. Must he give it back?",
+  "refs": [
+   "Bava Metzia 91a:5",
+   "Shulchan Arukh, Choshen Mishpat 28:1"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "seized"
+  },
+  "features_note": "Rashi says it of the harlot's fee and of the muzzled cow together (Rashi on Bava Metzia 91a:5:1). The case is set by the first, where the penalty is death. For the Maharshal and the Ketzot the case turns on whether the graver penalty is carried out. No feature stands for that, so their conditions are in plain words."
+ },
+ "positions": [
+  {
+   "id": "p_rashi_seized",
+   "authority": "rashi",
+   "case": "seized",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "seized"
+     ]
+    },
+    "text": "for money that the payee has already seized; he keeps it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Bava Metzia 91a:5:1"
+   ],
+   "quote_he": "אי נמי אי תפיס לא מפקינן מיניה",
+   "note": "So the debt is real, and only the court's hands are tied."
+  },
+  {
+   "id": "p_maharshal_seized",
+   "authority": "maharshal",
+   "case": "seized",
+   "stance": "ein",
+   "conditions": "where the graver penalty is not carried out: an act in error, an act with no warning, or in our time; there the payee may keep it",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 28:2:1"
+   ],
+   "quote_he": "היכא דלא עבדינן החומרא כגון בשוגג או שלא בהתראה או בזמן הזה",
+   "note": "The Shach brings his words: 'we could say that reason tells us' that what was seized is not taken back, since in the end he owes it. The Maharshal does not say here what the law is where the penalty is carried out."
+  },
+  {
+   "id": "p_maharshal_seized_ketzot",
+   "authority": "maharshal",
+   "case": "seized",
+   "stance": "yesh",
+   "conditions": "where the graver penalty is carried out: he owes nothing at all, and what was seized is taken back",
+   "conditions_evidence": "commentator",
+   "according_to": "ketzot_hachoshen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 28:1:1"
+   ],
+   "quote_he": "אבל היכא דעבדינן החומרא תו לא מחייב כלל בתשלומין ואפילו תפס מפקינן מיני'",
+   "note": "The other half, which the Ketzot draws out of the Maharshal's words ('it sounds from the words of the Maharshal')."
+  },
+  {
+   "id": "p_ketzot_seized",
+   "authority": "ketzot_hachoshen",
+   "case": "seized",
+   "stance": "split",
+   "conditions": "as Rashi says, the payee may keep it; but not where the graver penalty is carried out",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 28:1:1"
+   ],
+   "quote_he": "ולכן העיקר כדברי רש\"י אלא דהיכא דעבדינן החומרא לא מהני תפיסה",
+   "note": "He agrees with the Maharshal because of Rava's rams. They had been brought back to him, and if seizure always helped he could have kept them. A burglar who got away is not like one who acted in error. He is like one who was warned and fled: the graver penalty was already on him, and so it counts as carried out."
+  },
+  {
+   "id": "p_oz_seized",
+   "authority": "or_zarua",
+   "case": "seized",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "seized"
+     ]
+    },
+    "text": "for money that the payee has already seized; he keeps it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "maharshal",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 28:2:1"
+   ],
+   "quote_he": "וכן פסק הא\"ז",
+   "note": "He rules like Rashi, as the Maharshal reports."
+  }
+ ],
+ "links": []
+}

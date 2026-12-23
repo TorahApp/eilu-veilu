@@ -1,0 +1,136 @@
+{
+ "case": {
+  "id": "arrow_silk",
+  "title": "Arrow tears silk",
+  "summary": "On Shabbat a man throws an arrow four cubits in the public domain, and it tears silk on its way. He is liable for Shabbat only when the arrow lands. The silk was torn before that.",
+  "refs": [
+   "Ketubot 31a:2",
+   "Ketubot 31a:3",
+   "Bava Kamma 117a:8"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "The death penalty is for throwing four cubits on Shabbat. Whether tearing in flight comes together with it, or before it, is the point at issue, so the timing is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_avin_arrow",
+   "authority": "r_avin",
+   "case": "arrow_silk",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the whole flight counts as one act with the landing"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 31a:2"
+   ],
+   "quote_he": "שעקירה צורך הנחה היא",
+   "note": "The throw starts with lifting the arrow, and that is needed for its landing. So the whole flight is one act. The Gemara gives two reasons why other acts differ: an arrow cannot land without being lifted, or it cannot be called back (31a:3). They part over a man who carries a knife: he could turn back (31a:4)."
+  },
+  {
+   "id": "p_yirmeya_arrow",
+   "authority": "r_yirmeya",
+   "case": "arrow_silk",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "the tearing comes before the landing, which is what makes him liable for Shabbat"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 70b:15:1"
+   ],
+   "quote_he": "הוא הדין דלית ליה עקירה צורך הנחה",
+   "note": "Drawn from his words on pouring wine (Gittin 52b:16), by Rabbeinu Tam's view that wine cannot be poured without being lifted. The Gemara also sets the two men against each other (Bava Kamma 117a:7-9)."
+  },
+  {
+   "id": "p_rambam_arrow",
+   "authority": "rambam",
+   "case": "arrow_silk",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the ban of Shabbat and the damage come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:2"
+   ],
+   "quote_he": "הרי זה פטור מן התשלומין שאסור שבת ואסור גנבה והזק באין כאחד"
+  },
+  {
+   "id": "p_meiri_arrow",
+   "authority": "meiri",
+   "case": "arrow_silk",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the work has already begun when the silk is torn"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 31a:2"
+   ],
+   "quote_he": "עקירה צורך הנחה היא וכבר התחילה המלאכה",
+   "note": "He exempts for the knife too. In a sale he does not apply this rule (Meiri on Bava Kamma 70b:17)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_yirmeya_arrow__avin_arrow",
+   "type": "opposes",
+   "from": "p_yirmeya_arrow",
+   "to": "p_avin_arrow",
+   "refs": [
+    "Tosafot on Bava Kamma 70b:15:1"
+   ],
+   "quote_he": "לית ליה הגבהה צורך ניסוך הוא הדין דלית ליה עקירה צורך הנחה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rules_like_rambam_arrow__avin_arrow",
+   "type": "rules_like",
+   "from": "p_rambam_arrow",
+   "to": "p_avin_arrow",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:1"
+   ],
+   "quote_he": "ופסק רבינו כר\"י דאמר כרבי אבין",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

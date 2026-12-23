@@ -1,0 +1,191 @@
+{
+ "case": {
+  "id": "teruma_eaten",
+  "title": "Outsider eats teruma",
+  "summary": "A man who is not a kohen eats teruma that belongs to another. For this he dies at the hand of Heaven. Does that exempt him from paying? To make the two come at one moment, the Gemara has a friend push the food into his throat, where he could still bring it up with difficulty.",
+  "refs": [
+   "Ketubot 30b:3",
+   "Ketubot 30b:4",
+   "Ketubot 30b:5"
+  ],
+  "features": {
+   "penalty": "heaven_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "Abaye speaks of 'disaster at the hand of Heaven' (Ketubot 30a:6). The food is put in his throat so that he does not acquire it first (30b:4-5). The codes and Tosafot speak of plain eating, and there too the payment is for what he ate. Warning is left blank: only the Rambam speaks of it."
+ },
+ "positions": [
+  {
+   "id": "p_nechunya_teruma_abaye",
+   "authority": "r_nechunya_b_hakana",
+   "case": "teruma_eaten",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 30a:6",
+    "Ketubot 30b:3"
+   ],
+   "quote_he": "אף ״אסון״ האמור בידי שמים — פטור מן התשלומין",
+   "note": "For Abaye, R. Nechunya's rule covers every death that comes from Heaven."
+  },
+  {
+   "id": "p_nechunya_teruma_rava",
+   "authority": "r_nechunya_b_hakana",
+   "case": "teruma_eaten",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "heaven_death"
+     ]
+    },
+    "text": "for death at the hand of Heaven; only karet is likened to death by the court"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 30b:2",
+    "Ketubot 30b:3"
+   ],
+   "quote_he": "איכא בינייהו זר שאכל תרומה — לאביי פטור, ולרבא חייב",
+   "note": "The Gemara draws this out of Rava's source, 'My karet is like your death'."
+  },
+  {
+   "id": "p_nechunya_teruma_papa",
+   "authority": "r_nechunya_b_hakana",
+   "case": "teruma_eaten",
+   "stance": "yesh",
+   "conditions": "where a friend pours teruma drink into his mouth, so that the debt comes only with the swallowing",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 30b:6",
+    "Ketubot 30b:3"
+   ],
+   "quote_he": "כגון שתחב לו חבירו משקין של תרומה לתוך פיו",
+   "note": "Rav Papa's setting for Abaye's view. Rashi (30b:6:1): once the drink is in his mouth it is spoiled, so there is no theft to pay for. He owes only for what his throat and stomach enjoy, and that comes together with the death penalty."
+  },
+  {
+   "id": "p_rambam_teruma",
+   "authority": "rambam",
+   "case": "teruma_eaten",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "warned": [
+      "unwarned"
+     ],
+     "penalty": [
+      "heaven_death"
+     ]
+    },
+    "text": "where there is no death by the court and he was not warned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 10:5",
+    "Mishneh Torah, Heave Offerings 6:6"
+   ],
+   "quote_he": "אם היתה טהורה משלם הקרן ואינו משלם את החמש",
+   "note": "He eats it on purpose, but nobody warned him. If he was warned he is lashed and does not pay, 'since one is not lashed and made to pay' (6:6): the lashes exempt him, and not the death from Heaven. The words 'and they warned him, he is lashed and does not pay; they did not warn him' stand in brackets in the text we read."
+  },
+  {
+   "id": "p_ri_teruma",
+   "authority": "ri",
+   "case": "teruma_eaten",
+   "stance": "ein",
+   "conditions": "for eating teruma in error, where the payment is itself an atonement",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 29a:10:1"
+   ],
+   "quote_he": "דתשלומי תרומה מחמת כפרה הם",
+   "note": "Asked for R. Nechunya's view: one who eats teruma of chametz on Pesach in error pays, though chametz carries karet. A kohen cannot waive this payment, and that shows that it is atonement."
+  },
+  {
+   "id": "p_meiri_teruma",
+   "authority": "meiri",
+   "case": "teruma_eaten",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "karet",
+      "heaven_death"
+     ]
+    },
+    "text": "where the penalty is karet or death from Heaven"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 30b:1"
+   ],
+   "quote_he": "מכיון שביארנו שהכרת אינו מפקיע תשלומין אין צריך לומר שמיתה בידי שמים אינה מפקעת תשלומין"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_nechunya_teruma_rava__nechunya_teruma_abaye",
+   "type": "alternative_reading",
+   "from": "p_nechunya_teruma_rava",
+   "to": "p_nechunya_teruma_abaye",
+   "refs": [
+    "Ketubot 30b:3"
+   ],
+   "quote_he": "מאי איכא בין רבא לאביי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_alternative_reading_nechunya_teruma_papa__nechunya_teruma_abaye",
+   "type": "alternative_reading",
+   "from": "p_nechunya_teruma_papa",
+   "to": "p_nechunya_teruma_abaye",
+   "refs": [
+    "Ketubot 30b:6"
+   ],
+   "quote_he": "רב פפא אמר: כגון שתחב לו חבירו משקין",
+   "evidence": "amora_attributes",
+   "note": "Both exempt. They differ over the setting: Abaye's was food pushed into the throat."
+  },
+  {
+   "id": "l_contradicts_nechunya_teruma_abaye__nechunya_fat",
+   "type": "contradicts",
+   "from": "p_nechunya_teruma_abaye",
+   "to": "p_nechunya_fat",
+   "refs": [
+    "Ketubot 30b:4"
+   ],
+   "quote_he": "ולאביי פטור?! והאמר רב חסדא: מודה רבי נחוניא בן הקנה בגונב חלבו",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 30b:4",
+     "Ketubot 30b:5"
+    ],
+    "quote_he": "הכא במאי עסקינן — כגון שתחב לו חבירו לתוך פיו",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "A friend put the food in his mouth, or down his throat, so he had not acquired it before he ate."
+   }
+  }
+ ]
+}

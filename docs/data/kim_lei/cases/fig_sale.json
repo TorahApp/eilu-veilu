@@ -1,0 +1,175 @@
+{
+ "case": {
+  "id": "fig_sale",
+  "title": "Selling the theft on Shabbat",
+  "summary": "A thief sells on Shabbat. A sale alone is no capital sin. But here the sale takes effect by Shabbat work: 'pick a fig from my tree, and let me have what you stole for it', or 'throw it into my yard'. Does he pay the four or five for selling?",
+  "refs": [
+   "Bava Kamma 70b:11",
+   "Bava Kamma 70b:13",
+   "Bava Kamma 70b:18",
+   "Bava Kamma 71a:1"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "fine"
+  },
+  "features_note": "The sale and the Shabbat work come at one moment (Rashi on Bava Kamma 70b:14:2). The payment is the four or five, a fine."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_fig_rami",
+   "authority": "baraita_bk_70b",
+   "case": "fig_sale",
+   "stance": "yesh",
+   "according_to": "rami_bar_chama",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 70b:10",
+    "Bava Kamma 70b:11"
+   ],
+   "quote_he": "עקוץ לך תאינה מתאינתי, ותיקני לי גניבותיך",
+   "note": "The Mishna makes him pay and a baraita exempts. Rami b. Chama gives this as the baraita's case. The Gemara objects that if the court would not enforce the sale it is no sale (70b:12). Rava upholds him."
+  },
+  {
+   "id": "p_baraita_fig_papa",
+   "authority": "baraita_bk_70b",
+   "case": "fig_sale",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "where the buyer acquires it only when it comes to rest, together with the ban of Shabbat"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "rav_papa",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 70b:13",
+    "Bava Kamma 70b:16"
+   ],
+   "quote_he": "זרוק גניבותיך לחצרי, ותיקני לי גניבותיך",
+   "note": "He throws it from the public domain into the buyer's yard. The sale must take effect only when it comes to rest, or else he would owe before he is liable for Shabbat (70b:14-16)."
+  },
+  {
+   "id": "p_rava_fig",
+   "authority": "rava",
+   "case": "fig_sale",
+   "stance": "yesh",
+   "conditions": "the court does not make him pay; the sale itself stands",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 70b:18"
+   ],
+   "quote_he": "לא אמרינן ליה ״זיל שלים״",
+   "note": "The sale is a true sale, since it is what he gave the thing for (71a:1)."
+  },
+  {
+   "id": "p_rosh_fig",
+   "authority": "rosh",
+   "case": "fig_sale",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 7:6:1"
+   ],
+   "quote_he": "אבל אי איכא חיוב מיתה במכירה כגון דא\"ל עקוץ תאינה מתאינתי ותקנה לי גניבותיך פטור"
+  },
+  {
+   "id": "p_rambam_fig",
+   "authority": "rambam",
+   "case": "fig_sale",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the ban of Shabbat and the sale come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:5"
+   ],
+   "quote_he": "כשהוציא מרשות לרשות אסור שבת ומכירה באין כאחת",
+   "note": "He gives Rav Papa's case. A plain sale on Shabbat brings the four or five, 'since there is no death for selling'."
+  },
+  {
+   "id": "p_tur_fig",
+   "authority": "tur",
+   "case": "fig_sale",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the ban of Shabbat and the sale come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 350:16"
+   ],
+   "quote_he": "פטור שאיסור שבת ואיסור מכירה באין כאחד",
+   "note": "He gives both cases."
+  },
+  {
+   "id": "p_meiri_fig",
+   "authority": "meiri",
+   "case": "fig_sale",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 70b:14"
+   ],
+   "quote_he": "הא כל צד שתהא במכירה חיוב מיתה למוכר פטור מן התשלומין"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_baraita_fig_papa__baraita_fig_rami",
+   "type": "alternative_reading",
+   "from": "p_baraita_fig_papa",
+   "to": "p_baraita_fig_rami",
+   "refs": [
+    "Bava Kamma 70b:13"
+   ],
+   "quote_he": "אלא אמר רב פפא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_follows_from_rava_fig__rava_harlot",
+   "type": "follows_from",
+   "from": "p_rava_fig",
+   "to": "p_rava_harlot",
+   "refs": [
+    "Bava Kamma 70b:18",
+    "Bava Kamma 71a:1"
+   ],
+   "quote_he": "הכא נמי, אף על גב דלענין תשלומין",
+   "evidence": "explicit",
+   "note": "From the fee to the sale: each is what it is called, though the court would not collect."
+  }
+ ]
+}

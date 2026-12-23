@@ -1,0 +1,179 @@
+{
+ "case": {
+  "id": "witnesses_debt",
+  "title": "False witnesses to a debt",
+  "summary": "Witnesses say that a man owes two hundred zuz, and they are shown to be false. They broke 'you shall not bear false witness', which brings lashes, and they owe the sum that they meant him to lose.",
+  "refs": [
+   "Makkot 4a:11",
+   "Makkot 4b:1",
+   "Ketubot 32b:5"
+  ],
+  "features": {
+   "penalty": "lashes",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "added"
+  },
+  "features_note": "'The Torah expressly added payment for false witnesses' (Ketubot 32b:6). They pay the same man whom they wronged. Warning is left blank: the Gemara asks whether false witnesses can be warned at all (Ketubot 33a:4-8)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_witnesses",
+   "authority": "r_meir",
+   "case": "witnesses_debt",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ]
+    },
+    "text": "beside lashes: they are lashed and they pay, since each comes from a different verse"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Makkot 4a:11"
+   ],
+   "quote_he": "לוקין ומשלמין, שלא השם המביאן לידי מכות מביאן לידי תשלומין",
+   "note": "Ulla: he learns it from the husband who slanders his wife, who is lashed and pays (Makkot 4b:2). Tosafot (Bava Metzia 91a:4:1) say that this is why he holds it everywhere. The Sages too make them pay, but do not lash them."
+  },
+  {
+   "id": "p_chachamim_witnesses",
+   "authority": "chachamim_makkot_4a",
+   "case": "witnesses_debt",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ]
+    },
+    "text": "beside lashes: whoever pays is not lashed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Makkot 4a:11"
+   ],
+   "quote_he": "כל המשלם – אינו לוקה",
+   "note": "They agree that one is not punished twice ('according to his wickedness', 4b:1). Here it is the lashes that give way. So this no differs from R. Meir's: he pays and is not lashed."
+  },
+  {
+   "id": "p_ilaa_witnesses",
+   "authority": "r_ilaa",
+   "case": "witnesses_debt",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "added"
+     ]
+    },
+    "text": "the Torah expressly added this payment"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 32b:6"
+   ],
+   "quote_he": "בפירוש ריבתה תורה עדים זוממין לתשלומין",
+   "note": "He explains why the Sages say 'whoever pays is not lashed' and not the reverse. 'Hand for hand' means something that passes from hand to hand, money."
+  },
+  {
+   "id": "p_elazar_witnesses",
+   "authority": "r_elazar",
+   "case": "witnesses_debt",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "witnesses cannot be warned, so they are not lashed and only the money is left"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 33a:4"
+   ],
+   "quote_he": "עדים זוממין ממונא משלמי ומילקא לא לקי, משום דלאו בני התראה נינהו",
+   "note": "Our print names R. Eliezer. Rashi (33a:4:1) reads R. Elazar, and Rava supports him ('know that it is so'). No verse is needed: there is no lashing without a warning. Abaye objects, and then withdraws (33a:5-6)."
+  },
+  {
+   "id": "p_rava_witnesses",
+   "authority": "rava",
+   "case": "witnesses_debt",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "witnesses cannot be warned, so they are not lashed and only the money is left"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 33a:4"
+   ],
+   "quote_he": "ניתרי בהו לבסוף — מאי דהוה הוה",
+   "note": "'Know that it is so': he backs R. Elazar. Warned long before, they would say that they forgot. Warned just before, they would draw back and not testify. Warned after, it is done."
+  },
+  {
+   "id": "p_rambam_witnesses",
+   "authority": "rambam",
+   "case": "witnesses_debt",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ]
+    },
+    "text": "the money is paid, and there are no lashes in place of payment"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Testimony 18:1"
+   ],
+   "quote_he": "ואין לוקין במקום תשלומין",
+   "note": "The witnesses pay and are not lashed. He does not say here why the money comes first. R. Ila'a says that the Torah expressly added this payment (Ketubot 32b:6). Of other acts the Rambam rules the reverse: he is lashed and does not pay."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_follows_from_rava_witnesses__elazar_witnesses",
+   "type": "follows_from",
+   "from": "p_rava_witnesses",
+   "to": "p_elazar_witnesses",
+   "refs": [
+    "Ketubot 33a:4"
+   ],
+   "quote_he": "אמר רבא: תדע",
+   "evidence": "explicit",
+   "basis": "agreement"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "witnesses_two",
+  "title": "False witnesses: two victims",
+  "summary": "False witnesses plot one man's death and another's loss, for example by saying that so-and-so lay with the daughter of so-and-so, who is betrothed. They are put to death. Do they also pay the one who would have lost money?",
+  "refs": [
+   "Sanhedrin 9b:6",
+   "Sanhedrin 10a:3",
+   "Sanhedrin 10a:4"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "two_parties"
+  },
+  "features_note": "'Money to this one and life to that one' (Sanhedrin 9b:6, 10a:3). The payment is left blank: Rabbeinu Tam says that it is one which the Torah added for false witnesses, and others do not."
+ },
+ "positions": [
+  {
+   "id": "p_yosef_two",
+   "authority": "rav_yosef",
+   "case": "witnesses_two",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "the death is on account of one man and the payment goes to another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 9b:6"
+   ],
+   "quote_he": "עדי האב נהרגין, ומשלמין ממון. ממון לזה, ונפשות לזה",
+   "note": "The husband's first witnesses would only have cost the wife her life and her money, so they die and do not pay (9b:5; case witnesses_one)."
+  },
+  {
+   "id": "p_rava_two",
+   "authority": "rava",
+   "case": "witnesses_two",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "the death is on account of one man and the payment goes to another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 10a:3"
+   ],
+   "quote_he": "נהרגין ומשלמין ממון. ממון לזה ונפשות לזה",
+   "note": "If they name no one else who would lose, they die and do not pay (case witnesses_one). The same goes for 'he lay with the ox of so-and-so' (10a:4)."
+  },
+  {
+   "id": "p_rt_two",
+   "authority": "rabbeinu_tam",
+   "case": "witnesses_two",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "added"
+     ]
+    },
+    "text": "only for false witnesses, since 'as he plotted' must be carried out toward each victim"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 22b:5:1"
+   ],
+   "quote_he": "לבד מעדים זוממין דבעינן שיתקיים כאשר זמם בכל אחד",
+   "note": "Everywhere else he exempts even when there are two parties."
+  },
+  {
+   "id": "p_rambam_two",
+   "authority": "rambam",
+   "case": "witnesses_two",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "for false witnesses, who owe life to one man and money to another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Testimony 21:10"
+   ],
+   "quote_he": "ונמצאו חיבין נפשות לזה וממון לזה",
+   "note": "He brings Rav Yosef's case and both of Rava's. He says it only of false witnesses, and states no general rule. His pursuer is exempt for any man's vessels (One Who Injures a Person or Property 8:12). See the open questions. Of witnesses who named no father or owner he says here 'they are put to death and do not pay', with no reason."
+  }
+ ],
+ "links": []
+}

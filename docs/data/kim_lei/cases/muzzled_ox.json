@@ -1,0 +1,407 @@
+{
+ "case": {
+  "id": "muzzled_ox",
+  "title": "Threshing with a muzzled cow",
+  "summary": "A man hires a cow, muzzles it and threshes with it. He is lashed, and a baraita adds that he pays the owner what the cow would have eaten. How can he be lashed and pay?",
+  "refs": [
+   "Bava Metzia 91a:4",
+   "Bava Metzia 91a:5",
+   "Bava Metzia 91a:6",
+   "Jerusalem Talmud Ketubot 3:1:14"
+  ],
+  "features": {
+   "penalty": "lashes",
+   "payment": "contract"
+  },
+  "features_note": "He is lashed for the muzzle, and he owes the cow's food as part of the hire (Meiri on Bava Metzia 91a:3). Whether he owes from the time he takes the cow is Rav Papa's answer to the question, and the Yerushalmi has the lashes come first, so the timing is left blank. So is the tie: one answer in the Yerushalmi has an agent do the muzzling."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_muzzle_abaye",
+   "authority": "baraita_bm_91a",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": "he is lashed and he pays",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 91a:4"
+   ],
+   "quote_he": "הא מני – רבי מאיר היא, דאמר: לוקה ומשלם",
+   "note": "Tosafot ask how R. Meir's view of false witnesses reaches here, and answer that he holds it everywhere (91a:4:1)."
+  },
+  {
+   "id": "p_baraita_muzzle_rava",
+   "authority": "baraita_bm_91a",
+   "case": "muzzled_ox",
+   "stance": "yesh",
+   "conditions": "the court does not make him pay; he owes it before Heaven",
+   "conditions_evidence": "commentator",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 91a:5",
+    "Rashi on Bava Metzia 91a:5:1"
+   ],
+   "quote_he": "״אתנן״ אסרה תורה, ואפילו בא על אמו",
+   "note": "As Rashi explains: the baraita's 'he pays' is what he owes before Heaven."
+  },
+  {
+   "id": "p_baraita_muzzle_papa",
+   "authority": "baraita_bm_91a",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes the food from the time he takes the cow, before the muzzling"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 91a:6"
+   ],
+   "quote_he": "משעת משיכה איחייב לה במזונותיה, ומילקא לא לקי עד שעת חסימה",
+   "note": "So here the court makes him pay (Rashi on 91a:6:1)."
+  },
+  {
+   "id": "p_baraita_muzzle_mana",
+   "authority": "baraita_yerushalmi_ketubot_3_1",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "he was liable to lashes as soon as he muzzled it, and owes the food only from then on"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_mana",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:14",
+    "Jerusalem Talmud Ketubot 3:1:13"
+   ],
+   "quote_he": "מכיון שחסם נתחייב מכות. מיכן ואילך בתשלומין",
+   "note": "The Yerushalmi's answer goes the other way from Rav Papa's: the lashes come first, with the muzzling, and the payment after. R. Zeira objects from the stack burnt on Shabbat: each muzzling brings lashes again, as each ear brings death again. No answer to him is given."
+  },
+  {
+   "id": "p_baraita_muzzle_holy",
+   "authority": "baraita_yerushalmi_ketubot_3_1",
+   "case": "muzzled_ox",
+   "stance": "not_this_principle",
+   "according_to": "r_yose_b_r_bun",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:14",
+    "Penei Moshe on Jerusalem Talmud Ketubot 3:1:14:7"
+   ],
+   "quote_he": "בחוסם בתרומה ובקדשים",
+   "note": "One of two Amoraim whom R. Yose b. R. Bun reports. The Penei Moshe explains: the ban on muzzling does not hold there, so there are no lashes, and he pays."
+  },
+  {
+   "id": "p_baraita_muzzle_agent",
+   "authority": "baraita_yerushalmi_ketubot_3_1",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_doers"
+     ]
+    },
+    "text": "another did the muzzling and is lashed for it; the sender pays"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yose_b_r_bun",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:14"
+   ],
+   "quote_he": "בחוסם על ידי שליח. שליח לוקה והוא פטור",
+   "note": "The other Amora. The agent is lashed. The one who sent him is free of lashes, and so he pays (Penei Moshe 3:1:14:8)."
+  },
+  {
+   "id": "p_mana_muzzle",
+   "authority": "r_mana",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "he was liable to lashes as soon as he muzzled it, and owes the food only from then on"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:14"
+   ],
+   "quote_he": "מכיון שחסם נתחייב מכות. מיכן ואילך בתשלומין",
+   "note": "He too takes it that a penalty which came first does not exempt from what is owed later."
+  },
+  {
+   "id": "p_papa_muzzle",
+   "authority": "rav_papa",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes the food from the time he takes the cow, before the muzzling"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 91a:6"
+   ],
+   "quote_he": "משעת משיכה איחייב לה במזונותיה, ומילקא לא לקי עד שעת חסימה"
+  },
+  {
+   "id": "p_meir_muzzle",
+   "authority": "r_meir",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ]
+    },
+    "text": "beside lashes; he is lashed and pays"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 91a:4"
+   ],
+   "quote_he": "רבי מאיר היא, דאמר: לוקה ומשלם"
+  },
+  {
+   "id": "p_rif_muzzle",
+   "authority": "rif",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes the food from the time he takes the cow"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Bava Metzia 53a:4"
+   ],
+   "quote_he": "ואסקה רב פפא משעת משיכה הוא דאיחייב במזונותיה ומילקא לא לקי עד שעת חסימה"
+  },
+  {
+   "id": "p_rosh_muzzle",
+   "authority": "rosh",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes the food from the time he takes the cow"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 7:8:1"
+   ],
+   "quote_he": "הכא משעת משיכה אתחייב במזונותיה מילקא לא לקי עד שעת חסימה"
+  },
+  {
+   "id": "p_rambam_muzzle",
+   "authority": "rambam",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes the food from the time he takes the cow"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Hiring 13:2"
+   ],
+   "quote_he": "שמשעת משיכה נתחיב במזונותיה. ואינו חיב מלקות עד שידוש בה חסומה"
+  },
+  {
+   "id": "p_sa_muzzle",
+   "authority": "shulchan_arukh",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes the food from the time he takes the cow"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 338:4"
+   ],
+   "quote_he": "שמשעת משיכה נתחייב במזונותיה ואינו חייב מלקות עד שידוש בה חסומה"
+  },
+  {
+   "id": "p_tzarfat_muzzle",
+   "authority": "sages_of_france",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "contract"
+     ]
+    },
+    "text": "for what he took on himself by agreement; the exemption is only for damages"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Bava Metzia 91a:3"
+   ],
+   "quote_he": "תשלומין הבאים דרך פסק ותנאי כגון אתנן ושכירות פרה",
+   "note": "The ban on muzzling is part of the hire."
+  },
+  {
+   "id": "p_meiri_muzzle",
+   "authority": "meiri",
+   "case": "muzzled_ox",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes the food from the time he takes the cow"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Metzia 91a:3"
+   ],
+   "quote_he": "שמשעה שמשכה נתחייב במזונותיה ולא נתחייב במלקות עד שדש בחסימה",
+   "note": "If the cow was already muzzled when he hired it, the two come at once: then the court exempts him and he owes it before Heaven."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_baraita_muzzle_rava__baraita_muzzle_abaye",
+   "type": "alternative_reading",
+   "from": "p_baraita_muzzle_rava",
+   "to": "p_baraita_muzzle_abaye",
+   "refs": [
+    "Bava Metzia 91a:5"
+   ],
+   "quote_he": "רבא אמר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_alternative_reading_baraita_muzzle_papa__baraita_muzzle_rava",
+   "type": "alternative_reading",
+   "from": "p_baraita_muzzle_papa",
+   "to": "p_baraita_muzzle_rava",
+   "refs": [
+    "Bava Metzia 91a:6"
+   ],
+   "quote_he": "רב פפא אמר",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_follows_from_baraita_muzzle_abaye__meir_muzzle",
+   "type": "follows_from",
+   "from": "p_baraita_muzzle_abaye",
+   "to": "p_meir_muzzle",
+   "refs": [
+    "Bava Metzia 91a:4"
+   ],
+   "quote_he": "הא מני – רבי מאיר היא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_follows_from_baraita_muzzle_rava__rava_harlot",
+   "type": "follows_from",
+   "from": "p_baraita_muzzle_rava",
+   "to": "p_rava_harlot",
+   "refs": [
+    "Bava Metzia 91a:5"
+   ],
+   "quote_he": "״אתנן״ אסרה תורה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_alternative_reading_baraita_muzzle_holy__baraita_muzzle_mana",
+   "type": "alternative_reading",
+   "from": "p_baraita_muzzle_holy",
+   "to": "p_baraita_muzzle_mana",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:14"
+   ],
+   "quote_he": "תרין אמוראין. חד אמר. בחוסם בתרומה ובקדשים",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_alternative_reading_baraita_muzzle_agent__baraita_muzzle_holy",
+   "type": "alternative_reading",
+   "from": "p_baraita_muzzle_agent",
+   "to": "p_baraita_muzzle_holy",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:14"
+   ],
+   "quote_he": "וחרנה אמר. בחוסם על ידי שליח",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

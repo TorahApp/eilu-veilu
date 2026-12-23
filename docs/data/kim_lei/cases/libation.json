@@ -1,0 +1,162 @@
+{
+ "case": {
+  "id": "libation",
+  "title": "Pouring out another's wine",
+  "summary": "A man takes his fellow's wine and pours it to an idol. The wine is ruined, and he is put to death for idolatry. The Mishna says that 'one who pours' pays. Can that mean a real libation?",
+  "refs": [
+   "Gittin 52b:14",
+   "Gittin 52b:15",
+   "Gittin 52b:16",
+   "Gittin 53a:7"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "The penalty is death for idolatry. Whether he owes from the time he lifts the wine or from the pouring is the dispute, so the timing is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_libation",
+   "authority": "shmuel",
+   "case": "libation",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 52b:15"
+   ],
+   "quote_he": "מנסך – קם ליה בדרבה מיניה",
+   "note": "So he explains the Mishna of one who mixes the wine with wine that was poured."
+  },
+  {
+   "id": "p_rav_libation",
+   "authority": "rav",
+   "case": "libation",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he acquires the wine when he lifts it, before the pouring"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 52b:16"
+   ],
+   "quote_he": "ואידך, כדרבי ירמיה",
+   "note": "Rav explains the Mishna of a real libation."
+  },
+  {
+   "id": "p_yirmeya_libation",
+   "authority": "r_yirmeya",
+   "case": "libation",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he acquires the wine when he lifts it, before the pouring"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 52b:16"
+   ],
+   "quote_he": "משעת הגבהה הוא דקנה; מתחייב בנפשו לא הוי עד שעת ניסוך",
+   "note": "Bava Kamma 117a:7-9 sets him against R. Avin on the arrow."
+  },
+  {
+   "id": "p_rambam_libation",
+   "authority": "rambam",
+   "case": "libation",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes from the time he lifts it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 7:6"
+   ],
+   "quote_he": "מפני שמעת שהגביהו נתחיב לשלם ואינו מתחיב בנפשו עד שינסך"
+  },
+  {
+   "id": "p_sa_libation",
+   "authority": "shulchan_arukh",
+   "case": "libation",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes from the time he lifts it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 385:2"
+   ],
+   "quote_he": "מפני שמשעה שהגביהו נתחייב לשלם ואינו מתחייב בנפשו עד שינסך"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_shmuel_libation__rav_libation",
+   "type": "opposes",
+   "from": "p_shmuel_libation",
+   "to": "p_rav_libation",
+   "refs": [
+    "Gittin 52b:14"
+   ],
+   "quote_he": "רב אמר: מנסך ממש, ושמואל אמר: מערב",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_rav_libation__yirmeya_libation",
+   "type": "follows_from",
+   "from": "p_rav_libation",
+   "to": "p_yirmeya_libation",
+   "refs": [
+    "Gittin 52b:16"
+   ],
+   "quote_he": "כדרבי ירמיה",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_rules_like_rambam_libation__rav_libation",
+   "type": "rules_like",
+   "from": "p_rambam_libation",
+   "to": "p_rav_libation",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, One Who Injures a Person or Property 7:6:2"
+   ],
+   "quote_he": "כרב דאמר הכי בהנזקין",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

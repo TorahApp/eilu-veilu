@@ -1,0 +1,253 @@
+{
+ "case": {
+  "id": "borrowed_cow",
+  "title": "Borrowed cow slaughtered on Shabbat",
+  "summary": "A man has borrowed a cow, and he slaughters it on Shabbat. A borrower bears even accidents. Does his debt date from the borrowing or from the slaughter?",
+  "refs": [
+   "Ketubot 34b:4",
+   "Ketubot 34b:5"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "'You might think that from the time of borrowing he is liable for accidents' (Ketubot 34b:5). That is the dispute, so the timing is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_papa_cow",
+   "authority": "rav_papa",
+   "case": "borrowed_cow",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "he does not owe for the cow until he slaughters it"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 34b:4"
+   ],
+   "quote_he": "היתה פרה שאולה לו, וטבחה בשבת — פטור",
+   "note": "Rav Ashi: this is what he came to teach. One might have thought that a borrower owes from the time he borrows, as Rav Papa himself says about the food of a hired cow (34b:5)."
+  },
+  {
+   "id": "p_rava_cow_first",
+   "authority": "rava",
+   "case": "borrowed_cow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "a borrower owes from the time that he borrows"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 34b:7",
+    "Rashi on Ketubot 34b:7:1",
+    "Rashi on Ketubot 34b:7:3"
+   ],
+   "quote_he": "מאן דמתני לה ארישא, כל שכן אסיפא — ופליגא דרב פפא",
+   "note": "Rava's own ruling is about orphans whose father left them a borrowed cow and land: they must pay (34b:6). Some attach it to the first clause, where the cow died. Then the father's land was bound from the time that he borrowed (Rashi 34b:7:1), and Rava disagrees with Rav Papa."
+  },
+  {
+   "id": "p_rava_cow_second",
+   "authority": "rava",
+   "case": "borrowed_cow",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "a borrower owes only from the time of the mishap"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 34b:7",
+    "Rashi on Ketubot 34b:7:6"
+   ],
+   "quote_he": "ומאן דמתני לה אסיפא, אבל ארישא לא — והיינו דרב פפא",
+   "note": "Others attach it only to the second clause, where the orphans slaughtered the cow. Then a borrower owes only from the mishap, as Rav Papa says."
+  },
+  {
+   "id": "p_rashi_cow",
+   "authority": "rashi",
+   "case": "borrowed_cow",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "he robs the owner at the moment of slaughter"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Ketubot 34b:5:4"
+   ],
+   "quote_he": "ההיא שעתא דקא טבח לה קא גזיל לה",
+   "note": "As long as the cow is there it goes back as it is. Only when he slaughters it does he rob the owner."
+  },
+  {
+   "id": "p_rambam_cow",
+   "authority": "rambam",
+   "case": "borrowed_cow",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the ban of Shabbat and the theft come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:4"
+   ],
+   "quote_he": "פטור אף מן הכפל שהרי אסור שבת ואסור גנבה באין כאחת"
+  },
+  {
+   "id": "p_tur_cow",
+   "authority": "tur",
+   "case": "borrowed_cow",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the principal too falls due on Shabbat"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 350:16"
+   ],
+   "quote_he": "היכא שגם חיוב הקרן בא בשבת כגון שהיתה שאולה בידו וטבחה בשבת"
+  },
+  {
+   "id": "p_meiri_cow",
+   "authority": "meiri",
+   "case": "borrowed_cow",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he owes from the time that he borrowed"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 34b:3"
+   ],
+   "quote_he": "שמשעת שאלה נתחייב באונסיה וכבר נתחייב בקרן קודם איסור שבת",
+   "note": "He rules against Rav Papa, like the version by which Rava disagrees with him (34b:7). He says that the words 'no theft, no slaughter' do not belong here."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rules_like_rambam_cow__papa_cow",
+   "type": "rules_like",
+   "from": "p_rambam_cow",
+   "to": "p_papa_cow",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:4:1"
+   ],
+   "quote_he": "מימרא דרב פפא",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "note": "He rules so because Rava, by the last version, does not disagree with Rav Papa."
+  },
+  {
+   "id": "l_opposes_rava_cow_first__papa_cow",
+   "type": "opposes",
+   "from": "p_rava_cow_first",
+   "to": "p_papa_cow",
+   "refs": [
+    "Ketubot 34b:7"
+   ],
+   "quote_he": "ופליגא דרב פפא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_alternative_reading_rava_cow_second__rava_cow_first",
+   "type": "alternative_reading",
+   "from": "p_rava_cow_second",
+   "to": "p_rava_cow_first",
+   "refs": [
+    "Ketubot 34b:7"
+   ],
+   "quote_he": "ואיכא דמתני לה אסיפא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_rava_cow_second__papa_cow",
+   "type": "follows_from",
+   "from": "p_rava_cow_second",
+   "to": "p_papa_cow",
+   "refs": [
+    "Ketubot 34b:7"
+   ],
+   "quote_he": "והיינו דרב פפא",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_contradicts_papa_cow__papa_muzzle",
+   "type": "contradicts",
+   "from": "p_papa_cow",
+   "to": "p_papa_muzzle",
+   "refs": [
+    "Ketubot 34b:5"
+   ],
+   "quote_he": "הואיל ואמר רב פפא: משעת משיכה הוא דאתחייב ליה במזונותיה",
+   "evidence": "amora_attributes",
+   "raised_by": "rav_ashi",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Rashi on Ketubot 34b:5:4",
+     "Ketubot 34b:5"
+    ],
+    "quote_he": "כיון דכל כמה דאיתא הדרא בעינא ההיא שעתא דקא טבח לה קא גזיל לה",
+    "evidence": "commentator",
+    "according_to": "rashi",
+    "note": "Rav Ashi says only that Rav Papa 'comes to teach us' that the two are not alike. Rashi gives the reason."
+   }
+  }
+ ]
+}

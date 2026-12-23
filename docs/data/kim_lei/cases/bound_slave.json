@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "bound_slave",
+  "title": "Slave tied to the stack",
+  "summary": "A man sets fire to a stack. A slave is tied to it and a kid is next to it, and both burn. For the slave he is put to death. Does he pay for the stack and the kid, even when the kid belongs to someone else?",
+  "refs": [
+   "Bava Kamma 22b:2",
+   "Bava Kamma 22b:4",
+   "Bava Kamma 22b:5"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "payment": "value"
+  },
+  "features_note": "'He is judged by the graver penalty', because he set fire to the body of the slave (Bava Kamma 22b:4). The kid belongs to one man and the slave to another (22b:5). Whether that makes two parties is disputed, so it is left blank. For the order of the two see the Rashba's questions (Bava Kamma 22b:2-5)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_slave",
+   "authority": "baraita_bk_22b",
+   "case": "bound_slave",
+   "stance": "yesh",
+   "according_to": "reish_lakish",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 22b:2",
+    "Bava Kamma 22b:4"
+   ],
+   "quote_he": "כשהצית בגופו של עבד, דקם ליה בדרבה מיניה",
+   "note": "The baraita says only 'exempt'. Reish Lakish, for whom a man's fire is only his property, gives this reason. For R. Yochanan, for whom fire is like his arrow, the Gemara sees no difficulty (22b:3)."
+  },
+  {
+   "id": "p_rashi_slave",
+   "authority": "rashi",
+   "case": "bound_slave",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Bava Kamma 22b:2:4",
+    "Rashi on Bava Kamma 22b:5:1"
+   ],
+   "quote_he": "דאע\"ג דאין חייב מיתה בשביל הגדי מפסיד בעל הגדי",
+   "note": "The owner of the kid loses, though the death is not on the kid's account. Rabbeinu Tam brings this passage as a proof for his general rule (case two_parties)."
+  },
+  {
+   "id": "p_rashba_slave",
+   "authority": "rashba",
+   "case": "bound_slave",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "one_party"
+     ]
+    },
+    "text": "he may be killed to save the slave, so it is one party"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Ketubot 30b:4"
+   ],
+   "quote_he": "משום דכיון דניתן להצילו בנפשו הוה ליה כמיתה וממון לבעל הגדי",
+   "note": "The fire makes him a pursuer, whom anyone may kill. If the stack burns after the slave has died, he pays (Rashba on Bava Kamma 22b:5)."
+  },
+  {
+   "id": "p_meiri_slave",
+   "authority": "meiri",
+   "case": "bound_slave",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "one_party"
+     ]
+    },
+    "text": "the owner of the kid may strike him to save the slave, so it is one party"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 22b:3"
+   ],
+   "quote_he": "הואיל ובעל הגדי או הגדיש יכול לפגוע בו כדי להציל את האחר שהרי רודף היא"
+  },
+  {
+   "id": "p_rambam_slave",
+   "authority": "rambam",
+   "case": "bound_slave",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Damages to Property 14:10"
+   ],
+   "quote_he": "היה עבד כפות לו וגדי סמוך לו ונשרף עמו פטור",
+   "note": "He gives no reason. We read it by the Gemara's."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_contradicts_meiri_slave__meiri_parties",
+   "type": "contradicts",
+   "from": "p_meiri_slave",
+   "to": "p_meiri_parties",
+   "refs": [
+    "Meiri on Bava Kamma 22b:3"
+   ],
+   "quote_he": "הא מיתה לזה ותשלומין לזה חייב בזה מ\"מ פטור",
+   "evidence": "commentator",
+   "raised_by": "meiri",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Meiri on Bava Kamma 22b:3"
+    ],
+    "quote_he": "הואיל ובעל הגדי או הגדיש יכול לפגוע בו כדי להציל את האחר שהרי רודף היא",
+    "evidence": "commentator",
+    "according_to": "meiri",
+    "note": "The fire makes him a pursuer, whom the owner of the kid may strike, so he owes his life to that owner too."
+   }
+  }
+ ]
+}

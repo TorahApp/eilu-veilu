@@ -1,0 +1,269 @@
+{
+ "case": {
+  "id": "two_parties",
+  "title": "Death for one, money another",
+  "summary": "One act brings a man death on account of one person and a debt to another person. False witnesses and pursuers have cases of their own. As a general rule, does the death exempt him from paying the other?",
+  "refs": [
+   "Sanhedrin 74a:3",
+   "Sanhedrin 74a:6",
+   "Sanhedrin 74a:7"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "two_parties"
+  },
+  "features_note": "'Death for this one and payment to that one' (Sanhedrin 74a:6). The example there is a blow that kills a woman while the payment goes to her husband (Rashi on Sanhedrin 74a:6:1). The payment is left blank, since the rule is a general one."
+ },
+ "positions": [
+  {
+   "id": "p_gemara_woman",
+   "authority": "gemara_sanhedrin_74a",
+   "case": "two_parties",
+   "stance": "not_this_principle",
+   "conditions": "where he could have been stopped by wounding a limb, so no one might kill him",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sanhedrin 74a:4",
+    "Sanhedrin 74a:5",
+    "Rashi on Sanhedrin 74a:4:1"
+   ],
+   "quote_he": "היינו דמשכחת לה דיענש, כגון שיכול להציל באחד מאבריו",
+   "note": "A man who fights to kill another strikes a pregnant woman. He is a pursuer, and still the verse makes him pay for her offspring. The Gemara proves from this that a pursuer who can be stopped by wounding a limb may not be killed. So he pays because no graver penalty stood on him at all."
+  },
+  {
+   "id": "p_gemara_parties",
+   "authority": "gemara_sanhedrin_74a",
+   "case": "two_parties",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "the death is on account of one man and the payment goes to another"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "riva",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Sanhedrin 74a:6",
+    "Tosafot on Ketubot 30b:6:1"
+   ],
+   "quote_he": "דילמא שאני הכא, דמיתה לזה ותשלומין לזה",
+   "note": "The Gemara offers this against the proof. It then says 'it makes no difference', from the pursuer who breaks anyone's vessels (74a:7). For the Riva it takes back only the count: the pursuer, and the one who strikes the woman, owe death and payment to one party. The rule that with two parties he pays still stands."
+  },
+  {
+   "id": "p_gemara_parties_rashi",
+   "authority": "gemara_sanhedrin_74a",
+   "case": "two_parties",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "even where he dies on account of one and pays another"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Sanhedrin 74a:7:1",
+    "Sanhedrin 74a:7"
+   ],
+   "quote_he": "אין חילוק להתחייב תשלומין בין שהמיתה באה עליו בשביל בעל התשלומין בין שבאה עליו בשביל אחר פטור",
+   "note": "For Rashi 'it makes no difference' takes back the rule itself: even with two parties he is exempt."
+  },
+  {
+   "id": "p_rashi_parties",
+   "authority": "rashi",
+   "case": "two_parties",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "even where he dies on account of one and pays another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Sanhedrin 74a:7:1",
+    "Rashi on Sanhedrin 74a:7:2"
+   ],
+   "quote_he": "אין חילוק להתחייב תשלומין בין שהמיתה באה עליו בשביל בעל התשלומין בין שבאה עליו בשביל אחר פטור",
+   "note": "So he reads 'it makes no difference': whoever the death is for, he is exempt."
+  },
+  {
+   "id": "p_rt_parties",
+   "authority": "rabbeinu_tam",
+   "case": "two_parties",
+   "stance": "yesh",
+   "conditions": "everywhere except for false witnesses",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 22b:5:1",
+    "Tosafot on Ketubot 30b:6:1"
+   ],
+   "quote_he": "דבכל מקום מיתה לזה ותשלומין לזה פטור לבד מעדים זוממין",
+   "note": "His proofs are the slave tied to the stack and the verse of the pregnant woman, where the payment goes to her husband. Tosafot answer the second: she and her child are one body."
+  },
+  {
+   "id": "p_riva_parties",
+   "authority": "riva",
+   "case": "two_parties",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "the death is on account of one man and the payment goes to another"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 30b:6:1"
+   ],
+   "quote_he": "וריב\"א אומר דבכל מקום מיתה לזה ותשלומין לזה חייב",
+   "note": "He takes the end of the passage in Sanhedrin (74a:7) as a retreat: the pursuer is exempt because there the two are one party."
+  },
+  {
+   "id": "p_raavad_parties",
+   "authority": "raavad",
+   "case": "two_parties",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "the death is on account of one man and the payment goes to another"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Bava Kamma 22b:9"
+   ],
+   "quote_he": "וכן דעת הראב\"ד",
+   "note": "The Rashba brings the view that a man dies and pays when the two are for different people, that a pursuer is exempt because anyone may kill him, and adds: 'and so holds the Raavad'."
+  },
+  {
+   "id": "p_rashba_parties",
+   "authority": "rashba",
+   "case": "two_parties",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "only where the death is for killing one man, or plotting to, and the payment goes to another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Ketubot 30b:4"
+   ],
+   "quote_he": "הא מיתה שבאה לו מחמת שהרג את חבירו או שזמם להרוג את חבירו, בכי הא הוא דאמרינן מיתה לזה ותשלומין לזה חייב",
+   "note": "A death that he owes to Heaven is another matter: there the two are one party."
+  },
+  {
+   "id": "p_meiri_parties",
+   "authority": "meiri",
+   "case": "two_parties",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_parties"
+     ]
+    },
+    "text": "the death is on account of one man and the payment goes to another"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sanhedrin 74a:3"
+   ],
+   "quote_he": "אם מיתה באה בשביל אחד והתשלומין בשביל אחר הרי זה מת ומשלם"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_riva_parties__rt_parties",
+   "type": "opposes",
+   "from": "p_riva_parties",
+   "to": "p_rt_parties",
+   "refs": [
+    "Tosafot on Ketubot 30b:6:1"
+   ],
+   "quote_he": "וריב\"א אומר דבכל מקום מיתה לזה ותשלומין לזה חייב",
+   "evidence": "commentator",
+   "note": "Tosafot set the Riva after Rabbeinu Tam's proofs."
+  },
+  {
+   "id": "l_opposes_riva_parties__rashi_parties",
+   "type": "opposes",
+   "from": "p_riva_parties",
+   "to": "p_rashi_parties",
+   "refs": [
+    "Tosafot on Ketubot 30b:6:1"
+   ],
+   "quote_he": "לפי המסקנא דקאמר אלא לא שנא חזר בו מאותה סברא",
+   "evidence": "llm_inferred",
+   "note": "The two readings of 'it makes no difference'. Tosafot do not bring Rashi's words on Sanhedrin here."
+  },
+  {
+   "id": "l_alternative_reading_gemara_parties__gemara_woman",
+   "type": "alternative_reading",
+   "from": "p_gemara_parties",
+   "to": "p_gemara_woman",
+   "refs": [
+    "Sanhedrin 74a:6"
+   ],
+   "quote_he": "דילמא שאני הכא, דמיתה לזה ותשלומין לזה",
+   "evidence": "stam_attributes",
+   "note": "Another reason why he pays for the offspring."
+  },
+  {
+   "id": "l_alternative_reading_gemara_parties_rashi__gemara_parties",
+   "type": "alternative_reading",
+   "from": "p_gemara_parties_rashi",
+   "to": "p_gemara_parties",
+   "refs": [
+    "Tosafot on Ketubot 30b:6:1",
+    "Rashi on Sanhedrin 74a:7:1"
+   ],
+   "quote_he": "לא שנא משום דהוי מיתה ותשלומין לאחד",
+   "evidence": "commentator",
+   "note": "The Riva's words. Rashi reads the same phrase the other way."
+  }
+ ]
+}

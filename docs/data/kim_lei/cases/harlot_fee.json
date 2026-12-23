@@ -1,0 +1,138 @@
+{
+ "case": {
+  "id": "harlot_fee",
+  "title": "A fee promised for incest",
+  "summary": "A man promises a lamb to a woman for whom he is put to death, even his own mother. If he gives it, it is a harlot's fee and may not be brought as an offering. So was it owed all along? This is where the Rishonim ask whether 'exempt' means that he owes nothing, or only that the court does not collect.",
+  "refs": [
+   "Bava Kamma 70b:17",
+   "Bava Kamma 70b:18",
+   "Bava Metzia 91a:5"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "contract"
+  },
+  "features_note": "He owes by his own promise, for an act that brings death (Rashi on Bava Kamma 70b:17:2; Meiri on Bava Kamma 70b:16)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_harlot",
+   "authority": "rava",
+   "case": "harlot_fee",
+   "stance": "yesh",
+   "conditions": "the court does not make him pay; if he gives it, it is a true fee and not a gift",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 70b:17",
+    "Bava Kamma 70b:18"
+   ],
+   "quote_he": "אף על גב דכי קא תבעה ליה בדינא – לא אמרינן ליה ״זיל הב לה״, כיון דכי יהיב לה – הוי אתנן"
+  },
+  {
+   "id": "p_rashi_harlot",
+   "authority": "rashi",
+   "case": "harlot_fee",
+   "stance": "yesh",
+   "conditions": "the court does not make him pay; before Heaven he is not quit until he pays",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Bava Metzia 91a:5:1"
+   ],
+   "quote_he": "אפילו במקום מיתה נמי רמו תשלומין עליה אלא שאין כח לענשו בשתים אבל ידי שמים לא יצא עד שישלם",
+   "note": "If nothing were owed, what he gives would be a plain gift. He has it from 'my old master'."
+  },
+  {
+   "id": "p_tosafot_harlot",
+   "authority": "tosafot",
+   "case": "harlot_fee",
+   "stance": "yesh",
+   "conditions": "the court does not make him pay; before Heaven he owes it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Bava Kamma 70b:17:2"
+   ],
+   "quote_he": "כיון שצריך לתת לה לצאת ידי שמים אפי' לא היה עומד בחצירה חשיב אתנן ולא מתנה",
+   "note": "A fine is never owed before Heaven in this way (Tosafot on Ketubot 33b:13:1)."
+  },
+  {
+   "id": "p_raavad_harlot",
+   "authority": "raavad",
+   "case": "harlot_fee",
+   "stance": "yesh",
+   "conditions": "the court takes nothing by force; it tells him that he is not quit of the sin until he pays",
+   "conditions_evidence": "commentator",
+   "according_to": "shita_mekubetzet",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shita Mekubetzet on Bava Metzia 91a:7"
+   ],
+   "quote_he": "נהי דלא מגבינן מיניה בבי דינא ולא נחתינן לנכסיה אלא חובה עליו לשלם",
+   "note": "The court tells him 'go and give it to him' to do his duty, but takes nothing by force. He rejects the view that the court enforces it as a bargain."
+  },
+  {
+   "id": "p_tzarfat_harlot",
+   "authority": "sages_of_france",
+   "case": "harlot_fee",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "contract"
+     ]
+    },
+    "text": "for what he took on himself by agreement; the exemption is only for damages"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Bava Kamma 70b:16"
+   ],
+   "quote_he": "לא אמרו אין אדם מת ומשלם אלא בדבר הבא דרך נזקים",
+   "note": "They do not read in the Gemara that the court would refuse her claim."
+  },
+  {
+   "id": "p_meiri_harlot",
+   "authority": "meiri",
+   "case": "harlot_fee",
+   "stance": "yesh",
+   "conditions": "the court does not make him pay; if he gives it, it is a true fee",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 70b:14",
+    "Meiri on Bava Kamma 70b:16"
+   ],
+   "quote_he": "ואלו תבעה אמו אתננה בפנינו אין מחייבין אותו שאין אדם מת ומשלם",
+   "note": "He brings the French view and says that the flow of the Gemara does not bear it out."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_meiri_harlot__tzarfat_harlot",
+   "type": "opposes",
+   "from": "p_meiri_harlot",
+   "to": "p_tzarfat_harlot",
+   "refs": [
+    "Meiri on Bava Kamma 70b:16"
+   ],
+   "quote_he": "ומ\"מ שיטת הסוגיא אינה מוכחת כדבריהם",
+   "evidence": "explicit"
+  }
+ ]
+}

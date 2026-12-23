@@ -1,0 +1,62 @@
+{
+ "case": {
+  "id": "noahide_theft",
+  "title": "Noahide steals a trifle",
+  "summary": "A Noahide steals less than a perutah's worth. R. Yochanan says that he is put to death for it, 'and it is not given to be returned'. Is he free of returning it because he is put to death?",
+  "refs": [
+   "Eruvin 62a:10",
+   "Avodah Zarah 71b:16"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party"
+  },
+  "features_note": "Theft is one of the seven commands of a Noahide, and he dies for it (Rashi on Eruvin 62a:10:1). The payment is left blank: Tosafot tell apart what is still there and what was eaten."
+ },
+ "positions": [
+  {
+   "id": "p_tosafot_noahide",
+   "authority": "tosafot",
+   "case": "noahide_theft",
+   "stance": "ein",
+   "conditions": "this rule is not said of a Noahide",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Eruvin 62a:10:1"
+   ],
+   "quote_he": "ומשום קם ליה בדרבה מיניה לא מיפטר דלא שייך גבי עכו\"ם",
+   "note": "They add that even a Jew must return what is still there. So they read 'not given to be returned' of what he already ate: he need not pay its price. What is still there he returns."
+  },
+  {
+   "id": "p_rashi_noahide_ketzot",
+   "authority": "rashi",
+   "case": "noahide_theft",
+   "stance": "yesh",
+   "according_to": "ketzot_hachoshen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 385:1:1"
+   ],
+   "quote_he": "משום דאזהרתן היא מיתתן וקם ליה בדרבה מיניה מש\"ה לא ניתן להשבון",
+   "note": "The Ketzot's reading. Rashi's own words are that 'he shall return the theft' was written of a Jew and not of a Noahide, 'so once he sinned he is put to death and does not pay' (62a:10:2). He does not name the graver penalty."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_tosafot_noahide__rashi_noahide_ketzot",
+   "type": "opposes",
+   "from": "p_tosafot_noahide",
+   "to": "p_rashi_noahide_ketzot",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 385:1:1"
+   ],
+   "quote_he": "ולשטת תוס' שם כתבו דגבי בן נח לא אמרינן ק\"ל בדרבה מיניה",
+   "evidence": "commentator"
+  }
+ ]
+}

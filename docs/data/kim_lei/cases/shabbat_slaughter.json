@@ -1,0 +1,180 @@
+{
+ "case": {
+  "id": "shabbat_slaughter",
+  "title": "Steals and slaughters on Shabbat",
+  "summary": "A thief who slaughters what he stole pays four or five times its worth. This one slaughters on Shabbat, for which he is put to death. Is he exempt from the four or five?",
+  "refs": [
+   "Ketubot 33b:9",
+   "Ketubot 34a:10",
+   "Ketubot 34b:1",
+   "Bava Kamma 74b:14"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "fine"
+  },
+  "features_note": "The slaughter is the sin and also what brings the four or five, which is a fine ('a novelty that the Torah made in a fine', Ketubot 34b:1)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_slaughter",
+   "authority": "r_meir",
+   "case": "shabbat_slaughter",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "fine"
+     ]
+    },
+    "text": "a fine is a novelty and is paid even beside death; ordinary money is not"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rabba",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 33b:9",
+    "Ketubot 34a:10",
+    "Ketubot 34b:1"
+   ],
+   "quote_he": "דחידוש הוא שחידשה תורה בקנס, אף על גב דמיקטיל — משלם",
+   "note": "'He pays four or five, the words of R. Meir.' Rabba keeps the baraita to a thief who slaughters by his own hand. R. Yochanan and his fellows say that another slaughtered for him (case agent_slaughter)."
+  },
+  {
+   "id": "p_chachamim_slaughter",
+   "authority": "chachamim_ketubot_33b",
+   "case": "shabbat_slaughter",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ketubot 33b:9"
+   ],
+   "quote_he": "דברי רבי מאיר, וחכמים פוטרין",
+   "note": "If the thief slaughters by his own hand, as Rabba reads the baraita, this is the plain reason for the Sages. The Gemara does not say so."
+  },
+  {
+   "id": "p_meir_slaughter_ashi",
+   "authority": "r_meir",
+   "case": "shabbat_slaughter",
+   "stance": "yesh",
+   "according_to": "rav_ashi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 71a:11",
+    "Ketubot 33b:13"
+   ],
+   "quote_he": "התם לאו משום דלא מיחייב הוא, אלא דקם ליה בדרבה מיניה",
+   "note": "The thief who slaughters by his own hand. If R. Meir speaks only of a thief who used an agent, Mar Zutra asks how the agent can bring on him what he would not owe for his own act. Rav Ashi: his own act does make him owe. He is exempt only because he is judged by the graver penalty."
+  },
+  {
+   "id": "p_mishna_74b",
+   "authority": "mishna_bk_74b",
+   "case": "shabbat_slaughter",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 350:16:1",
+    "Bava Kamma 74b:14"
+   ],
+   "quote_he": "וכן הטובח בשבת או לעכו\"ם פטור משנה (עד:)",
+   "note": "The Mishna: he pays double, and does not pay four or five. The Beit Yosef gives it as the source of the Tur's rule, whose reason is the death penalty."
+  },
+  {
+   "id": "p_rabba_slaughter",
+   "authority": "rabba",
+   "case": "shabbat_slaughter",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "where the theft too came together with the ban of Shabbat"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 34b:1"
+   ],
+   "quote_he": "גנב וטבח בשבת — פטור, שאם אין גניבה, אין טביחה ואין מכירה",
+   "note": "He exempts here for one reason: the theft itself came together with Shabbat. No theft, no fine for the slaughter. Tosafot (34b:1:2) say that he speaks for R. Meir only. Rashi (34b:1:3) and the Rashba (Bava Kamma 22b:8) say that he holds so himself."
+  },
+  {
+   "id": "p_rambam_slaughter",
+   "authority": "rambam",
+   "case": "shabbat_slaughter",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:3"
+   ],
+   "quote_he": "אפלו בשגגה פטור מתשלומי ארבעה וחמשה כמו שבארנו",
+   "note": "'As we have explained' points to his general rule (3:1)."
+  },
+  {
+   "id": "p_tur_slaughter",
+   "authority": "tur",
+   "case": "shabbat_slaughter",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 350:16"
+   ],
+   "quote_he": "פטור אפי' לא התרו בו שאין חייב מיתה כיון שיש בו חיוב מיתה אילו התרו בו"
+  },
+  {
+   "id": "p_meiri_slaughter",
+   "authority": "meiri",
+   "case": "shabbat_slaughter",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 70b:8"
+   ],
+   "quote_he": "שהטביחה בשבת או לע\"ז מחייבתו מיתה ואין אדם מת ומשלם"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_meir_slaughter_ashi__meir_slaughter",
+   "type": "alternative_reading",
+   "from": "p_meir_slaughter_ashi",
+   "to": "p_meir_slaughter",
+   "refs": [
+    "Bava Kamma 71a:11"
+   ],
+   "quote_he": "אלא דקם ליה בדרבה מיניה",
+   "evidence": "amora_attributes",
+   "note": "The Gemara in Ketubot (33b:13) gives the same answer without a name."
+  },
+  {
+   "id": "l_opposes_chachamim_slaughter__meir_slaughter",
+   "type": "opposes",
+   "from": "p_chachamim_slaughter",
+   "to": "p_meir_slaughter",
+   "refs": [
+    "Ketubot 33b:9"
+   ],
+   "quote_he": "דברי רבי מאיר, וחכמים פוטרין",
+   "evidence": "llm_inferred",
+   "note": "The dispute is in the baraita. That it is about this principle depends on Rabba's reading."
+  }
+ ]
+}

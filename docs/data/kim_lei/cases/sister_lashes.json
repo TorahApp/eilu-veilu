@@ -1,0 +1,349 @@
+{
+ "case": {
+  "id": "sister_lashes",
+  "title": "Sister: lashes and fine",
+  "summary": "A man forces his sister. One Mishna gives her a fine. Another counts him among those who are lashed. No one is both lashed and made to pay, so which gives way?",
+  "refs": [
+   "Ketubot 32a:1",
+   "Ketubot 32b:2",
+   "Ketubot 33b:8"
+  ],
+  "features": {
+   "penalty": "lashes",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "fine"
+  },
+  "features_note": "'It is settled for us that he is not lashed and made to pay' (Ketubot 32a:1). Karet, which he also bears, has its own case. Warning is left blank: R. Yochanan makes the case turn on it."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_sister_ulla",
+   "authority": "mishna_ketubot_29a",
+   "case": "sister_lashes",
+   "stance": "ein",
+   "conditions": "the money is paid and he is not lashed",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "ulla",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 32a:1"
+   ],
+   "quote_he": "כאן באחותו נערה, כאן באחותו בוגרת",
+   "note": "Ulla: the Mishna speaks of a young sister, who has a fine. The Mishna of lashes speaks of one who has come of age."
+  },
+  {
+   "id": "p_mishna_sister_yochanan",
+   "authority": "mishna_ketubot_29a",
+   "case": "sister_lashes",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "where he was not warned and is not lashed"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 32b:2"
+   ],
+   "quote_he": "כאן שהתרו בו, כאן שלא התרו בו",
+   "note": "R. Yochanan: both speak of a young sister. The Mishna of the fine is about one who was not warned."
+  },
+  {
+   "id": "p_mishna_sister_rl",
+   "authority": "mishna_ketubot_29a",
+   "case": "sister_lashes",
+   "stance": "ein",
+   "conditions": "he is lashed and he pays",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "reish_lakish",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 33b:8"
+   ],
+   "quote_he": "הא מני — רבי מאיר היא, דאמר: לוקה ומשלם",
+   "note": "Reish Lakish: the Mishna is R. Meir's. The Gemara then asks how R. Meir could exempt for a daughter (33b:8-34b:1)."
+  },
+  {
+   "id": "p_ulla_sister",
+   "authority": "ulla",
+   "case": "sister_lashes",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ]
+    },
+    "text": "wherever there are money and lashes: the money is paid and he is not lashed"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 32a:4"
+   ],
+   "quote_he": "כל היכא דאיכא ממון ומלקות — ממונא משלם, מילקא לא לקי",
+   "note": "He is not lashed. Ulla learns it from one who wounds his fellow, by the word 'for' in both verses (32b:1). R. Yochanan needs that word for Abaye's teaching, that shame and blemish are paid beside the fifty shekels (33a:2). His first answer, that the ban of a sister would be left empty (32b:8), falls: the ban has a use for a sister of age (33a:2)."
+  },
+  {
+   "id": "p_yochanan_sister",
+   "authority": "r_yochanan",
+   "case": "sister_lashes",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "warned"
+     ]
+    },
+    "text": "where he was warned and is lashed"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 32b:3"
+   ],
+   "quote_he": "כל היכא דאיכא ממון ומלקות ואתרו ביה — מילקא לקי, ממונא לא משלם",
+   "note": "From 'according to his wickedness': you may charge him with one wickedness and not with two."
+  },
+  {
+   "id": "p_rl_sister",
+   "authority": "reish_lakish",
+   "case": "sister_lashes",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 34b:8"
+   ],
+   "quote_he": "כיון דאילו אתרו ביה — פטור, כי לא אתרו ביה — נמי פטור",
+   "note": "This is why he cannot explain the Mishna by one who was not warned."
+  },
+  {
+   "id": "p_meir_sister",
+   "authority": "r_meir",
+   "case": "sister_lashes",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ]
+    },
+    "text": "beside lashes, not beside death: he is lashed and he pays"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "reish_lakish",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 33b:8"
+   ],
+   "quote_he": "רבי מאיר היא, דאמר: לוקה ומשלם"
+  },
+  {
+   "id": "p_natan_sister",
+   "authority": "natan_b_hoshaya",
+   "case": "sister_lashes",
+   "stance": "ein",
+   "conditions": "the money is paid and he is not lashed",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:10"
+   ],
+   "quote_he": "במקום מכות ותשלומין משלם ואינו לוקה",
+   "note": "Like Ulla in the Bavli, he gives the fine to a young sister and the lashes to one of age. R. Yona explains him: 'according to his wickedness' speaks of one whose lashes satisfy his wickedness, not of one who is told to stand and pay."
+  },
+  {
+   "id": "p_mana_sister",
+   "authority": "r_mana",
+   "case": "sister_lashes",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the two fall on him at one moment"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "penei_moshe",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Penei Moshe on Jerusalem Talmud Ketubot 3:1:14:2",
+    "Jerusalem Talmud Ketubot 3:1:14"
+   ],
+   "quote_he": "נתחייב בשתיהן והילכך אמרינן קים ליה בדרבה מיניה ופטור מתשלומין",
+   "note": "His own words: 'with his sister, payment and death fall on him as one'. The print says 'death', though the talk is of a young sister, for whom he is lashed. He says it to answer himself: if one who muzzles a cow is lashed and pays, why not this man too?"
+  },
+  {
+   "id": "p_rambam_sister",
+   "authority": "rambam",
+   "case": "sister_lashes",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "warned": [
+      "warned"
+     ],
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "where he was warned and will be lashed, and the two fall due at once"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Virgin Maiden 1:11",
+    "Mishneh Torah, Theft 3:1"
+   ],
+   "quote_he": "אם התרו בו הרי זה לוקה ואינו משלם קנס שאין אדם לוקה ומשלם",
+   "note": "If he was not warned he pays the fine. That ruling is recorded in the case of lashes with no warning. His Commentary (Ketubot 3:1) also explains the Mishna of one who was not warned."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_mishna_sister_yochanan__mishna_sister_ulla",
+   "type": "alternative_reading",
+   "from": "p_mishna_sister_yochanan",
+   "to": "p_mishna_sister_ulla",
+   "refs": [
+    "Ketubot 32b:2"
+   ],
+   "quote_he": "רבי יוחנן אמר, אפילו תימא אחותו נערה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_alternative_reading_mishna_sister_rl__mishna_sister_yochanan",
+   "type": "alternative_reading",
+   "from": "p_mishna_sister_rl",
+   "to": "p_mishna_sister_yochanan",
+   "refs": [
+    "Ketubot 34b:8"
+   ],
+   "quote_he": "ריש לקיש מאי טעמא לא אמר כרבי יוחנן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_opposes_ulla_sister__yochanan_sister",
+   "type": "opposes",
+   "from": "p_ulla_sister",
+   "to": "p_yochanan_sister",
+   "refs": [
+    "Ketubot 32b:8"
+   ],
+   "quote_he": "ורבי יוחנן: מאי טעמא לא אמר כעולא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_opposes_meir_sister__rl_sister",
+   "type": "opposes",
+   "from": "p_meir_sister",
+   "to": "p_rl_sister",
+   "refs": [
+    "Ketubot 33b:8",
+    "Ketubot 34b:9"
+   ],
+   "quote_he": "הא מני — רבי מאיר היא, דאמר: לוקה ומשלם",
+   "evidence": "llm_inferred",
+   "note": "Reish Lakish must give this Mishna to R. Meir, because he himself exempts even one who was not warned (34b:9)."
+  },
+  {
+   "id": "l_follows_from_mishna_sister_rl__meir_sister",
+   "type": "follows_from",
+   "from": "p_mishna_sister_rl",
+   "to": "p_meir_sister",
+   "refs": [
+    "Ketubot 33b:8"
+   ],
+   "quote_he": "הא מני — רבי מאיר היא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_follows_from_rl_sister__rl_unwarned",
+   "type": "follows_from",
+   "from": "p_rl_sister",
+   "to": "p_rl_unwarned",
+   "refs": [
+    "Ketubot 34b:9"
+   ],
+   "quote_he": "ואזדו לטעמייהו",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "note": "The Gemara says that each follows his own view, and brings the reports about those who act in error."
+  },
+  {
+   "id": "l_follows_from_mishna_sister_yochanan__yochanan_unwarned",
+   "type": "follows_from",
+   "from": "p_mishna_sister_yochanan",
+   "to": "p_yochanan_unwarned",
+   "refs": [
+    "Ketubot 34b:9"
+   ],
+   "quote_he": "ואזדו לטעמייהו",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "note": "R. Yochanan can explain the Mishna by one who was not warned, because he holds that such a man pays."
+  },
+  {
+   "id": "l_contradicts_yochanan_sister__yochanan_wound",
+   "type": "contradicts",
+   "from": "p_yochanan_sister",
+   "to": "p_yochanan_wound",
+   "refs": [
+    "Ketubot 32b:4"
+   ],
+   "quote_he": "והרי חובל בחבירו, דאיכא ממון ומלקות — ממונא משלם, מילקא לא לקי",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 32b:5"
+    ],
+    "quote_he": "בפירוש ריבתה תורה חובל בחבירו לתשלומין",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Wounding is an exception that the Torah made in express words, as R. Ila'a says of false witnesses."
+   }
+  },
+  {
+   "id": "l_follows_from_ulla_sister__ulla_wound",
+   "type": "follows_from",
+   "from": "p_ulla_sister",
+   "to": "p_ulla_wound",
+   "refs": [
+    "Ketubot 32b:1"
+   ],
+   "quote_he": "אף כל היכא דאיכא ממונא ומלקות — ממונא משלם, מילקא לא לקי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

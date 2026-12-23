@@ -1,0 +1,165 @@
+{
+ "case": {
+  "id": "death_rule",
+  "title": "Daughter: death and fine",
+  "summary": "A man forces his daughter, or another woman for whom the court would put him to death. Does he also pay the fine of fifty shekels? The Mishna exempts him and gives the general rule.",
+  "refs": [
+   "Ketubot 36b:7",
+   "Ketubot 37a:8"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "fine"
+  },
+  "features_note": "The Mishna: 'their death is by the court' and 'they have no fine' (Ketubot 36b:7). One act brings both. The sin is against Heaven, which counts as one party with the payee (Rashba on Ketubot 30b:4). Warning is left blank: the next case is about it."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_daughter",
+   "authority": "mishna_ketubot_36b",
+   "case": "death_rule",
+   "stance": "yesh",
+   "conditions": "where the court would put him to death ('their death is by the court')",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 36b:7"
+   ],
+   "quote_he": "וכל המתחייב בנפשו אין משלם ממון",
+   "note": "The Mishna learns it from 'if there is no disaster he shall be punished' (Exodus 21:22). The Gemara asks why 'according to his wickedness' is not enough, and gives one verse to death with money and one to lashes with money (37a:8-9)."
+  },
+  {
+   "id": "p_yochanan_death",
+   "authority": "r_yochanan",
+   "case": "death_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "beside a death penalty; beside lashes, in error, he pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:8"
+   ],
+   "quote_he": "אין ממון אצל מיתה ויש ממון אצל מכות",
+   "note": "Of an act done in error. With lashes he does not exempt in error."
+  },
+  {
+   "id": "p_rl_death",
+   "authority": "reish_lakish",
+   "case": "death_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:8"
+   ],
+   "quote_he": "כשם שאין ממון אצל מיתה כך אין ממון אצל מכות",
+   "note": "For him death and lashes are alike in this."
+  },
+  {
+   "id": "p_meir_daughter",
+   "authority": "r_meir",
+   "case": "death_rule",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "payment": [
+      "fine"
+     ]
+    },
+    "text": "a fine is a novelty of the Torah and is paid even beside death; ordinary money is not"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 35b:4"
+   ],
+   "quote_he": "אי כרבי מאיר, קשיא בתו",
+   "note": "Rav Papa asks Abaye whose view the Mishna can be for Rabba. By Rabba's reading R. Meir makes a man pay a fine even where he is put to death, so he would not exempt here. R. Yochanan reads R. Meir otherwise (case agent_slaughter)."
+  },
+  {
+   "id": "p_rambam_death",
+   "authority": "rambam",
+   "case": "death_rule",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ],
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "where the death penalty and the payment fall due at once ('כאחת')"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Virgin Maiden 1:13",
+    "Mishneh Torah, Theft 3:1"
+   ],
+   "quote_he": "כל העושה עברה שיש בה עון מיתת בית דין ותשלומין אינו משלם אף על פי שהיה שוגג",
+   "note": "The general rule in the laws of theft, which points back to the fine for a daughter. His Commentary (Ketubot 3:2) gives the reason: 'a man does not die and pay'."
+  },
+  {
+   "id": "p_ran_death",
+   "authority": "ran",
+   "case": "death_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Ketubot 13b:11"
+   ],
+   "quote_he": "דחייבי מיתות אע\"ג שהן שוגגין פטורין מלשלם",
+   "note": "He explains the Mishna of one who was not warned, and he is still exempt from the fine."
+  },
+  {
+   "id": "p_meiri_death",
+   "authority": "meiri",
+   "case": "death_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 34b:1"
+   ],
+   "quote_he": "לא סוף דבר שבתשלומי ממון נאמר כן אלא אף בתשלומין של קנס",
+   "note": "Both money and fines are covered. He rejects the view that a fine is a novelty and is paid."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_meir_daughter__mishna_daughter",
+   "type": "opposes",
+   "from": "p_meir_daughter",
+   "to": "p_mishna_daughter",
+   "refs": [
+    "Ketubot 35b:4"
+   ],
+   "quote_he": "מתניתין כמאן מוקים לה? אי כרבי מאיר, קשיא בתו",
+   "evidence": "amora_attributes",
+   "note": "Only by Rabba's reading of R. Meir."
+  }
+ ]
+}

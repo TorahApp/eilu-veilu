@@ -1,0 +1,107 @@
+{
+ "case": {
+  "id": "stolen_fat",
+  "title": "Stolen fat, then eaten",
+  "summary": "A man steals his fellow's forbidden fat and eats it. He became liable for the theft when he picked it up, and for the fat only when he ate it.",
+  "refs": [
+   "Ketubot 30b:4",
+   "Ketubot 31a:2"
+  ],
+  "features": {
+   "timing": "payment_first",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "'He was already liable for the theft before he came to the ban of fat' (Ketubot 30b:4). The penalty is left blank: R. Nechunya's question is karet, and the Sages of the Yerushalmi speak of lashes."
+ },
+ "positions": [
+  {
+   "id": "p_nechunya_fat",
+   "authority": "r_nechunya_b_hakana",
+   "case": "stolen_fat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "he already owed for the theft before he came to the ban of fat"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_chisda",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 30b:4"
+   ],
+   "quote_he": "שכבר נתחייב בגניבה קודם שבא לידי איסור חלב",
+   "note": "The Gemara asks whether this fights R. Avin on the arrow. One answer: food can be eaten without lifting it, but an arrow cannot land without leaving the hand. Another: he could still put the food back (31a:2-3)."
+  },
+  {
+   "id": "p_chachamim_fat_yer",
+   "authority": "chachamim_yerushalmi_ketubot_3_1",
+   "case": "stolen_fat",
+   "stance": "ein",
+   "conditions": "for stolen fat and stolen teruma that he then eats; the baraita gives no reason of timing",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:13"
+   ],
+   "quote_he": "מודין חכמים לרבי מאיר בגונב חלב חבירו ואכלו שלוקה ומשלם",
+   "note": "The Sages elsewhere do not both lash and charge a man."
+  },
+  {
+   "id": "p_meiri_fat",
+   "authority": "meiri",
+   "case": "stolen_fat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "because the payment fell due before the graver penalty"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 31a:1",
+    "Meiri on Ketubot 30b:1"
+   ],
+   "quote_he": "שכבר נתחייב בגניבה קודם שיבא לידי איסור חלב",
+   "note": "So he is lashed and pays. He states the general rule in the comment before: even with death by the court, one pays whenever the two do not come at one moment (30b:1)."
+  },
+  {
+   "id": "p_sa_fat",
+   "authority": "shulchan_arukh",
+   "case": "stolen_fat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "because the payment fell due before the graver penalty"
+   },
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 350:1",
+    "Shulchan Arukh, Choshen Mishpat 351:1"
+   ],
+   "quote_he": "גנב חלבו של חבירו ואכלו משלם לו דמי חלבו",
+   "note": "He gives the ruling with no reason. Of the purse he says that the theft came before the ban, 'and so in every case like this' (351:1). That stolen fat is such a case is our reading."
+  }
+ ],
+ "links": []
+}

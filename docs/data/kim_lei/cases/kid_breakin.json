@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "kid_breakin",
+  "title": "Kid slaughtered in a break-in",
+  "summary": "A thief slaughters a kid while he is inside a house that he broke into, where the owner may kill him. In one case he stole the kid earlier. In the other he steals and slaughters it there. Does he pay the four or five?",
+  "refs": [
+   "Ketubot 34b:2",
+   "Ketubot 34b:3"
+  ],
+  "features": {
+   "penalty": "on_the_spot",
+   "tie": "one_party",
+   "payment": "fine"
+  },
+  "features_note": "At that hour he may be killed (Rashi on Ketubot 34b:2:2). The timing is left blank: Rabba tells the two cases apart by when the theft was done. The Gemara explains why he had to say it both of Shabbat and of a break-in. The ban of Shabbat lasts, and a break-in endangers him only for a time. A break-in needs no warning, and Shabbat does."
+ },
+ "positions": [
+  {
+   "id": "p_rabba_kbreak",
+   "authority": "rabba",
+   "case": "kid_breakin",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "timing": [
+      "together"
+     ]
+    },
+    "ein": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "exempt if he stole and slaughtered it in the break-in, since the theft itself brings no debt; if he had stolen it before, he already owed for the theft and pays the four or five"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 34b:2"
+   ],
+   "quote_he": "היה גדי גנוב לו וטבחו במחתרת — חייב, שכבר נתחייב בגניבה קודם שיבא לידי איסור מחתרת. גנב וטבח במחתרת — פטור, שאם אין גניבה, אין טביחה ואין מכירה",
+   "note": "Whether he says this himself or only for R. Meir is disputed, as in the case of Shabbat."
+  },
+  {
+   "id": "p_tur_kbreak",
+   "authority": "tur",
+   "case": "kid_breakin",
+   "stance": "yesh",
+   "conditions": "because he may be killed at the hour of the break-in",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 351:2"
+   ],
+   "quote_he": "כל דבר שעושה שיש בו חיוב ממון כגון שהזיק את ממון חבירו או שטבח ומכר פטור",
+   "note": "He says it of anything the burglar does there that brings a debt. He does not speak of a kid stolen earlier."
+  },
+  {
+   "id": "p_meiri_kbreak",
+   "authority": "meiri",
+   "case": "kid_breakin",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "he is liable to death when he slaughters it, and a fine too is not paid beside death"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 34b:2"
+   ],
+   "quote_he": "וטבחו במחתרת פטור מתשלומי ארבעה וחמשה שהרי דין מיתה עליו ואין אדם מת ומשלם אף בקנס נאמר",
+   "note": "Even if the kid was stolen earlier. If he stole it there too, he does not owe the principal either."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_meiri_kbreak__rabba_kbreak",
+   "type": "opposes",
+   "from": "p_meiri_kbreak",
+   "to": "p_rabba_kbreak",
+   "refs": [
+    "Meiri on Ketubot 34b:2"
+   ],
+   "quote_he": "ואין אדם מת ומשלם אף בקנס נאמר כמו שביארנו",
+   "evidence": "commentator",
+   "note": "Only for a kid that was stolen earlier. On the other case they agree."
+  },
+  {
+   "id": "l_follows_from_rabba_kbreak__rabba_kid",
+   "type": "follows_from",
+   "from": "p_rabba_kbreak",
+   "to": "p_rabba_kid",
+   "refs": [
+    "Ketubot 34b:2"
+   ],
+   "quote_he": "שכבר נתחייב בגניבה קודם שיבא לידי איסור מחתרת",
+   "evidence": "explicit",
+   "basis": "agreement",
+   "note": "The same reason as for Shabbat (34b:1)."
+  }
+ ]
+}

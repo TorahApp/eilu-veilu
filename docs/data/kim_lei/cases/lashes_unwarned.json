@@ -1,0 +1,229 @@
+{
+ "case": {
+  "id": "lashes_unwarned",
+  "title": "Lashes, no warning",
+  "summary": "An act would bring lashes, and a payment with it. The man acted in error or was not warned, so he is not lashed. Does he pay?",
+  "refs": [
+   "Ketubot 34b:9",
+   "Ketubot 35a:4",
+   "Ketubot 35b:1"
+  ],
+  "features": {
+   "penalty": "lashes",
+   "timing": "together",
+   "warned": "unwarned",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "'Those liable to lashes who act in error, and something else with it' (Ketubot 35a:4). The Gemara's example is a blow worth less than a perutah by which he also tears the man's silk (35b:1)."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_unwarned",
+   "authority": "r_yochanan",
+   "case": "lashes_unwarned",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "for lashes, where he was not warned"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "ravin",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 35a:4"
+   ],
+   "quote_he": "רבי יוחנן אמר חייב: חייבי מיתות איתקוש, חייבי מלקיות לא איתקוש",
+   "note": "The Yerushalmi has him say the same (3:1:8): 'there is money beside lashes'. There he explains so the Mishna of one who eats teruma on purpose: 'if they warned him he is lashed; if not, he pays' (3:1:6). Reish Lakish gives the Mishna of the sister to R. Meir (3:1:7)."
+  },
+  {
+   "id": "p_rl_unwarned",
+   "authority": "reish_lakish",
+   "case": "lashes_unwarned",
+   "stance": "yesh",
+   "according_to": "ravin",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 35a:4"
+   ],
+   "quote_he": "בפירוש ריבתה תורה חייבי מלקיות כחייבי מיתות",
+   "note": "Abaye finds the source in the word 'wicked', used of both, and Rava in the word 'strikes' (35a:5)."
+  },
+  {
+   "id": "p_rambam_unwarned",
+   "authority": "rambam",
+   "case": "lashes_unwarned",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "for lashes, where he acted in error or was not warned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:1",
+    "Mishneh Torah, Virgin Maiden 1:11"
+   ],
+   "quote_he": "לפיכך אם היה שוגג או לא התרו בו משלם ואינו לוקה",
+   "note": "His cases: one who cuts down his fellow's tree on a festival, or burns his stack or slaughters what he stole on Yom Kippur (3:2), and one who forces his sister (Virgin Maiden 1:11)."
+  },
+  {
+   "id": "p_rabba_unwarned",
+   "authority": "rabba",
+   "case": "lashes_unwarned",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "for lashes, where he was not warned"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 35b:5"
+   ],
+   "quote_he": "הוא נמי מתרץ לה כרבי יוחנן",
+   "note": "Rav Papa asks Abaye whose view the Mishna of the sister is for Rabba. The answer: he must explain it as R. Yochanan does, of one who was not warned."
+  },
+  {
+   "id": "p_ritva_unwarned",
+   "authority": "ritva",
+   "case": "lashes_unwarned",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "for lashes, where he acted in error"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Ketubot 35a:1"
+   ],
+   "quote_he": "חייבי מלקות לא איתקיש והלכתא כר' יוחנן"
+  },
+  {
+   "id": "p_by_unwarned",
+   "authority": "beit_yosef",
+   "case": "lashes_unwarned",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "for lashes, where he was not warned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 350:17:1"
+   ],
+   "quote_he": "וידוע דהלכה כר\"י וכל חייבי מלקיות דלא אתרו ביה כיון דלא לקי הו\"ל כשוגג וחייב בממון",
+   "note": "On the thief who slaughters on Yom Kippur."
+  },
+  {
+   "id": "p_meiri_unwarned",
+   "authority": "meiri",
+   "case": "lashes_unwarned",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "for lashes, where he was not warned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 70b:9"
+   ],
+   "quote_he": "כל שלא הותרה למלקות משלם ואינו לוקה",
+   "note": "On the Mishna that makes the thief who slaughters on Yom Kippur pay four or five. His reading of that Mishna is in the case yk_slaughter."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_rl_unwarned__yochanan_unwarned",
+   "type": "opposes",
+   "from": "p_rl_unwarned",
+   "to": "p_yochanan_unwarned",
+   "refs": [
+    "Ketubot 35a:4"
+   ],
+   "quote_he": "כי פליגי, בחייבי מלקות שוגגין ודבר אחר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_follows_from_rabba_unwarned__yochanan_unwarned",
+   "type": "follows_from",
+   "from": "p_rabba_unwarned",
+   "to": "p_yochanan_unwarned",
+   "refs": [
+    "Ketubot 35b:5"
+   ],
+   "quote_he": "על כרחך כרבי יוחנן סבירא ליה",
+   "evidence": "stam_attributes",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_rules_like_rambam_unwarned__yochanan_unwarned",
+   "type": "rules_like",
+   "from": "p_rambam_unwarned",
+   "to": "p_yochanan_unwarned",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:3"
+   ],
+   "quote_he": "דחייבי מלקות שוגגין ודבר אחר חייב",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

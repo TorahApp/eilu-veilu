@@ -1,0 +1,110 @@
+{
+ "case": {
+  "id": "teruma_chametz",
+  "title": "Teruma of chametz on Pesach",
+  "summary": "An outsider eats teruma of chametz on Pesach, on purpose. The Mishna says that he pays nothing, not even the price of firewood. Is that because of the grave penalty, or because the food was worth nothing?",
+  "refs": [
+   "Pesachim 31b:10",
+   "Pesachim 32a:7",
+   "Pesachim 32a:8"
+  ],
+  "features": {
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "The penalty is left blank. Rashi says that death from Heaven for the teruma is what exempts him (Pesachim 32a:8:1). Karet for the chametz and lashes are also there."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_tchametz_stam",
+   "authority": "mishna_pesachim_31b",
+   "case": "teruma_chametz",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 32a:8"
+   ],
+   "quote_he": "סבר לה כרבי נחוניא בן הקנה",
+   "note": "The Gemara needs this only if one pays by value. Then the first half of the Mishna, which makes him pay in error, must hold that chametz has a price, and the exemption needs another ground."
+  },
+  {
+   "id": "p_mishna_tchametz_rashi",
+   "authority": "mishna_pesachim_31b",
+   "case": "teruma_chametz",
+   "stance": "not_this_principle",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Pesachim 32a:7:1",
+    "Pesachim 32a:6"
+   ],
+   "quote_he": "פטור מן התשלומין דחמץ בפסח לאו בר דמים הוא",
+   "note": "The other line: if one who eats teruma in error pays by measure, the Mishna can hold that chametz on Pesach is worth nothing. That is why he is exempt."
+  },
+  {
+   "id": "p_rambam_tchametz_comm",
+   "authority": "rambam",
+   "case": "teruma_chametz",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "lashes"
+     ]
+    },
+    "text": "because he is lashed for the chametz"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rambam on Mishnah Pesachim 2:4:1"
+   ],
+   "quote_he": "והעיקר אצלנו אין אדם לוקה ומשלם לפיכך פטור מן התשלומין",
+   "note": "His Commentary on this Mishna: one who eats chametz on Pesach is lashed. In the Mishneh Torah he gives another reason."
+  },
+  {
+   "id": "p_rambam_tchametz",
+   "authority": "rambam",
+   "case": "teruma_chametz",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 10:6"
+   ],
+   "quote_he": "מפני שהיא אסורה בהנאה אין לה דמים",
+   "note": "He is exempt in error as well as on purpose, since the chametz has no price."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_mishna_tchametz_rashi__mishna_tchametz_stam",
+   "type": "alternative_reading",
+   "from": "p_mishna_tchametz_rashi",
+   "to": "p_mishna_tchametz_stam",
+   "refs": [
+    "Rashi on Pesachim 32a:7:1"
+   ],
+   "quote_he": "אי אמרת בשלמא רבנן וטעמא דרישא משום דלפי מדה משלם",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_follows_from_mishna_tchametz_stam__nechunya_yk",
+   "type": "follows_from",
+   "from": "p_mishna_tchametz_stam",
+   "to": "p_nechunya_yk",
+   "refs": [
+    "Pesachim 32a:8"
+   ],
+   "quote_he": "רבי נחוניא בן הקנה היה עושה את יום הכפורים כשבת לתשלומין",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

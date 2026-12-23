@@ -1,0 +1,133 @@
+{
+ "case": {
+  "id": "stack_shabbat",
+  "title": "Stack burnt on Shabbat",
+  "summary": "A man burns his fellow's stack on Shabbat. Burning it is a capital sin, and he owes for the damage. This is an ordinary debt and not a fine. Does he pay?",
+  "refs": [
+   "Bava Kamma 34b:16",
+   "Ketubot 34b:1",
+   "Ketubot 37a:11"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "One fire is both the sin and the damage (Bava Kamma 34b:16). The sin is against Heaven, which counts as one party with the payee (Tosafot on Ketubot 30b:6:1). Warning is left blank: the next case is about it."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_stack",
+   "authority": "mishna_bk_34b",
+   "case": "stack_shabbat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 34b:16"
+   ],
+   "quote_he": "והוא שהדליק את הגדיש בשבת – פטור, מפני שהוא מתחייב בנפשו",
+   "note": "If his ox burnt the stack, he pays. The ox has no Shabbat to break."
+  },
+  {
+   "id": "p_meir_money",
+   "authority": "r_meir",
+   "case": "stack_shabbat",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ],
+     "payment": [
+      "value"
+     ]
+    },
+    "text": "for death and ordinary money; beside lashes he pays, and by Rabba a fine is paid even beside death"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 37a:11",
+    "Ketubot 34b:1"
+   ],
+   "quote_he": "ולרבי מאיר דאמר לוקה ומשלם, תרתי למה לי? חדא במיתה וממון",
+   "note": "The Gemara asks what R. Meir, who both lashes a man and makes him pay, does with two verses. One of them is for death and money. Rabba says it outright: 'he holds that a man is lashed and pays; he does not hold that a man dies and pays' (34b:1). Rashi explains: in general, of ordinary payments (34b:1:1). Rabba excepts a fine. R. Yochanan does not need the exception (case agent_slaughter)."
+  },
+  {
+   "id": "p_rambam_stack",
+   "authority": "rambam",
+   "case": "stack_shabbat",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "where the ban and the damage come as one"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:2",
+    "Mishneh Torah, Theft 3:1"
+   ],
+   "quote_he": "שאסור שבת ואסור גנבה והזק באין כאחד",
+   "note": "He lists the stack beside the arrow and the dragged purse."
+  },
+  {
+   "id": "p_zeira_stack",
+   "authority": "r_zeira_yerushalmi",
+   "case": "stack_shabbat",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "the death penalty comes again with each ear, together with the damage"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:14"
+   ],
+   "quote_he": "על כל שיבולת ושיבולת יש בה התריית מיתה",
+   "note": "He objects to R. Mana on the muzzled cow (case muzzled_ox). At the first ear of grain he is already liable to death, and the rest of the damage comes after. Yet no one makes him pay, because every ear brings the death penalty again."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_contradicts_meir_money__meir_slaughter",
+   "type": "contradicts",
+   "from": "p_meir_money",
+   "to": "p_meir_slaughter",
+   "refs": [
+    "Ketubot 33b:9"
+   ],
+   "quote_he": "מת ומשלם — לית ליה, ולא? והתניא: גנב וטבח בשבת",
+   "evidence": "stam_attributes",
+   "raised_by": "stam",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 34b:1"
+    ],
+    "quote_he": "דחידוש הוא שחידשה תורה בקנס, אף על גב דמיקטיל — משלם",
+    "evidence": "amora_attributes",
+    "according_to": "rabba",
+    "note": "The Gemara first gives R. Yochanan's answer: someone else slaughtered for the thief (33b:10)."
+   }
+  }
+ ]
+}

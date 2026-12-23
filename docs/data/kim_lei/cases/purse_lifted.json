@@ -1,0 +1,187 @@
+{
+ "case": {
+  "id": "purse_lifted",
+  "title": "Purse lifted, then carried",
+  "summary": "A man steals a purse on Shabbat. He picks it up inside the owner's house and then carries it out to the public domain.",
+  "refs": [
+   "Ketubot 31a:5",
+   "Ketubot 31b:2",
+   "Sanhedrin 72a:11"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "payment_first",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "'He was already liable for the theft before he came to the ban that brings stoning' (Ketubot 31a:5)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_lifted",
+   "authority": "baraita_ketubot_31a",
+   "case": "purse_lifted",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "because the payment fell due before the graver penalty"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 31a:5"
+   ],
+   "quote_he": "שכבר נתחייב בגניבה קודם שיבא לידי איסור סקילה",
+   "note": "Rav Bibi b. Abaye brings this against R. Avin: here too the lifting is needed for the carrying out. The Gemara tries that he stopped on the way, and rejects it (31a:6-31b:1)."
+  },
+  {
+   "id": "p_azzai_lifted",
+   "authority": "ben_azzai",
+   "case": "purse_lifted",
+   "stance": "ein",
+   "conditions": "every step counts as a stop, so the theft is complete before the carrying out",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 31b:2"
+   ],
+   "quote_he": "הא מני — בן עזאי היא, דאמר: מהלך כעומד דמי",
+   "note": "The answer that saves R. Avin. For Ben Azzai every step is a stop, so the lifting is not part of the carrying out. An arrow does not stop."
+  },
+  {
+   "id": "p_rambam_lifted",
+   "authority": "rambam",
+   "case": "purse_lifted",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "because the payment fell due before the graver penalty"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:2"
+   ],
+   "quote_he": "שהרי נתחיב באסור גנבה קדם שיתחיב באסור סקילה",
+   "note": "The Maggid Mishneh asks how this fits his ruling on the arrow (3:2:1)."
+  },
+  {
+   "id": "p_tur_lifted",
+   "authority": "tur",
+   "case": "purse_lifted",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "because the payment fell due before the graver penalty"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 351:1"
+   ],
+   "quote_he": "שכבר נתחייב בגניבה קודם שיבוא איסור שבת"
+  },
+  {
+   "id": "p_sa_lifted",
+   "authority": "shulchan_arukh",
+   "case": "purse_lifted",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "because the payment fell due before the graver penalty"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 351:1"
+   ],
+   "quote_he": "שהרי נתחייב באיסור גניבה קודם שיתחייב באיסור סקילה"
+  },
+  {
+   "id": "p_meiri_lifted",
+   "authority": "meiri",
+   "case": "purse_lifted",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_first"
+     ]
+    },
+    "text": "because the payment fell due before the graver penalty"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 31a:3"
+   ],
+   "quote_he": "שהרי חייב בגניבה משעה שהגביהו",
+   "note": "He says that lifting is not needed for carrying out, since a purse can be dragged (31a:4)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_follows_from_baraita_lifted__azzai_lifted",
+   "type": "follows_from",
+   "from": "p_baraita_lifted",
+   "to": "p_azzai_lifted",
+   "refs": [
+    "Ketubot 31b:2"
+   ],
+   "quote_he": "הא מני — בן עזאי היא, דאמר: מהלך כעומד דמי",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "note": "The Gemara names him as the author of the baraita."
+  },
+  {
+   "id": "l_contradicts_rambam_lifted__rambam_arrow",
+   "type": "contradicts",
+   "from": "p_rambam_lifted",
+   "to": "p_rambam_arrow",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:1"
+   ],
+   "quote_he": "שקשה לי קצת היאך פסק רבינו ז\"ל דגנב כיס והגביהו חייב",
+   "evidence": "commentator",
+   "raised_by": "maggid_mishneh",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Maggid Mishneh on Mishneh Torah, Theft 3:2:1"
+    ],
+    "quote_he": "אבל לאידך לישנא דאי בעי מהדר לא דמי כיס לחץ וברייתא דכיסו ככ\"ע אתיא",
+    "evidence": "commentator",
+    "according_to": "maggid_mishneh",
+    "note": "The Gemara gives the baraita to Ben Azzai only by its first version. By the second, an arrow is different because it cannot be called back, and the baraita is everyone's."
+   }
+  }
+ ]
+}

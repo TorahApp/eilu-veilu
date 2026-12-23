@@ -1,0 +1,224 @@
+{
+ "case": {
+  "id": "rescue_fine",
+  "title": "Fine despite the death risk",
+  "summary": "A man forces his sister. To save her, anyone may kill him while he does it. So he is liable with his life, and he should not pay the fine. Yet the Mishna gives his sister a fine. How can that be?",
+  "refs": [
+   "Sanhedrin 73b:11",
+   "Sanhedrin 73b:12",
+   "Sanhedrin 73b:14",
+   "Sanhedrin 74a:1",
+   "Sanhedrin 74a:2"
+  ],
+  "features": {
+   "penalty": "on_the_spot",
+   "payment": "fine"
+  },
+  "features_note": "'If she may be saved at the cost of his life, why does he pay?' (Rashi on Sanhedrin 73b:11:1). When the leave to kill him ends, and when the fine falls due, are what the answers turn on, so the timing is left blank. The tie is blank too: he may be killed for her sake, the fine goes to her father, and nobody here asks about it. Karet and lashes have cases of their own. For the Rabbis and Rav Chisda the danger to his life was real but had passed, which is a no by the order of the two. For Rava, Rav Papa and Abaye no one might kill him at all. Then there is no graver penalty to weigh, so those rows are not this principle."
+ },
+ "positions": [
+  {
+   "id": "p_gemara_rescue",
+   "authority": "gemara_sanhedrin_73b",
+   "case": "rescue_fine",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "timing": [
+      "together"
+     ]
+    },
+    "text": "if the fine falls due while he may be killed"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Sanhedrin 73b:11:1",
+    "Sanhedrin 73b:11"
+   ],
+   "quote_he": "ואי ניתן להצילה בנפשו אמאי משלם הרי מיתה ותשלומין יש כאן",
+   "note": "The Gemara only sets the two sources against each other. Rashi gives the question: he is exempt even though nobody killed him, like those liable to death who act in error. All the answers accept this."
+  },
+  {
+   "id": "p_mishna_rescue_rabbis",
+   "authority": "mishna_ketubot_29a",
+   "case": "rescue_fine",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "no one may kill him once she is blemished, and the fine falls due only at the end of the act"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rabbis_before_rav_chisda",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 73b:12"
+   ],
+   "quote_he": "משעת העראה דפגמה, איפטר לה מקטלא. ממונא לא משלם עד גמר ביאה",
+   "note": "The Rabbis said this before Rav Chisda. The Gemara answers that it works only for one view of what the first stage of the act is (73b:13), and goes on to Rav Chisda's setting."
+  },
+  {
+   "id": "p_mishna_rescue_chisda",
+   "authority": "mishna_ketubot_29a",
+   "case": "rescue_fine",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "she was already blemished by the first act, and the fine is for the second"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rav_chisda",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 73b:14"
+   ],
+   "quote_he": "כגון שבא עליה שלא כדרכה, וחזר ובא עליה כדרכה",
+   "note": "Rashi (73b:14:1): at the second act no one may kill him, since she was already blemished."
+  },
+  {
+   "id": "p_mishna_rescue_rava",
+   "authority": "mishna_ketubot_29a",
+   "case": "rescue_fine",
+   "stance": "not_this_principle",
+   "conditions": "where she lets him, and no one may kill him",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 73b:15",
+    "Sanhedrin 73b:8"
+   ],
+   "quote_he": "במניחתו, שלא יהרגנה, ורבי יהודה היא",
+   "note": "She lets him, so that he will not kill her. For R. Yehuda no one may then kill him to save her."
+  },
+  {
+   "id": "p_mishna_rescue_papa",
+   "authority": "mishna_ketubot_29a",
+   "case": "rescue_fine",
+   "stance": "not_this_principle",
+   "conditions": "where she was seduced, and no one may kill him",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_papa",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 74a:1",
+    "Rashi on Sanhedrin 74a:1:1"
+   ],
+   "quote_he": "במפותה, ודברי הכל",
+   "note": "She was seduced. She too has a fine, and no one may kill him, since she does not object (Rashi)."
+  },
+  {
+   "id": "p_mishna_rescue_abaye",
+   "authority": "mishna_ketubot_29a",
+   "case": "rescue_fine",
+   "stance": "not_this_principle",
+   "conditions": "where he could have been stopped by wounding a limb, and no one may kill him",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Sanhedrin 74a:2",
+    "Rashi on Sanhedrin 74a:2:1"
+   ],
+   "quote_he": "ביכול להציל באחד מאבריו, ורבי יונתן בן שאול היא",
+   "note": "She was forced, but he could have been stopped by wounding a limb. Then no one may kill him."
+  },
+  {
+   "id": "p_meiri_rescue",
+   "authority": "meiri",
+   "case": "rescue_fine",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "the leave to kill him had ended, and the payment falls due after"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Sanhedrin 73b:1"
+   ],
+   "quote_he": "אין זה כלום שמשהערה פקע חיוב מיתה",
+   "note": "He rules by the first answer. If he was warned, the lashes exempt him."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_mishna_rescue_chisda__mishna_rescue_rabbis",
+   "type": "alternative_reading",
+   "from": "p_mishna_rescue_chisda",
+   "to": "p_mishna_rescue_rabbis",
+   "refs": [
+    "Sanhedrin 73b:14"
+   ],
+   "quote_he": "אלא אמר רב חסדא: כגון שבא עליה שלא כדרכה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_alternative_reading_mishna_rescue_rava__mishna_rescue_chisda",
+   "type": "alternative_reading",
+   "from": "p_mishna_rescue_rava",
+   "to": "p_mishna_rescue_chisda",
+   "refs": [
+    "Sanhedrin 73b:15"
+   ],
+   "quote_he": "רבא אמר: במניחתו",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_alternative_reading_mishna_rescue_papa__mishna_rescue_rava",
+   "type": "alternative_reading",
+   "from": "p_mishna_rescue_papa",
+   "to": "p_mishna_rescue_rava",
+   "refs": [
+    "Sanhedrin 74a:1"
+   ],
+   "quote_he": "רב פפא אמר: במפותה, ודברי הכל",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_alternative_reading_mishna_rescue_abaye__mishna_rescue_papa",
+   "type": "alternative_reading",
+   "from": "p_mishna_rescue_abaye",
+   "to": "p_mishna_rescue_papa",
+   "refs": [
+    "Sanhedrin 74a:2"
+   ],
+   "quote_he": "אביי אמר: ביכול להציל באחד מאבריו",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_follows_from_mishna_rescue_abaye__gemara_woman",
+   "type": "follows_from",
+   "from": "p_mishna_rescue_abaye",
+   "to": "p_gemara_woman",
+   "refs": [
+    "Sanhedrin 74a:3"
+   ],
+   "quote_he": "מאי טעמא דרבי יונתן בן שאול? דכתיב: ״וכי ינצו אנשים",
+   "evidence": "stam_attributes",
+   "basis": "derivation",
+   "note": "Abaye's setting rests on R. Yonatan b. Shaul, and the Gemara brings the pregnant woman as his source."
+  }
+ ]
+}

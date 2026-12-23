@@ -1,0 +1,295 @@
+{
+ "id": "kim_lei",
+ "he": "קים ליה בדרבה מיניה",
+ "en": "The graver penalty exempts him from paying (kim lei bidrabba minei, 'he is judged by the graver of the two'). One act brings a man two things: a grave penalty, such as death by the court, and a debt of money. He burns his fellow's stack on Shabbat. Must he pay for the stack? Every yes or no in this map answers one question: in this case, does the graver penalty exempt him from the payment? Yes: the court does not make him pay, and the graver penalty on the same act is a stated part of the reason, in the authority's own words or in the words of whoever reports him. A penalty that he is only liable to, and will not suffer, counts too. The condition gives a limit, or says that he still owes the money before Heaven. No, with no condition: the graver penalty never exempts from payment. Any other no names its reason in the condition: this kind of penalty does not exempt, such as karet or lashes; the payment fell due before the graver penalty, or after it; he was not warned; the death is on account of one man and the payment goes to another; the grave act was done by someone else; the Torah expressly added the payment; the payment is a fine, or was promised by agreement; the stolen thing is still there; or the payee has already seized the money. Beside lashes a no can mean two results, and two rows marked no are never set against each other. For R. Meir he is lashed and he pays. For Ulla, and for the Sages on false witnesses, he pays and is not lashed, so there too he gets only one of the two. The condition or the note says which. Split: yes in one setting and no in another, and the condition says which. Not this principle: he is exempt, or not, for another reason, as when the slaughter was not valid slaughter, or when he pays because no graver penalty stood on him at all. The map covers death by the court with and without warning, karet, death from Heaven, lashes, wounding and false witnesses, two victims, the pursuer and the burglar, a man who may be killed to save the one he attacks, acts where theft or damage comes before or after the sin, slaughter and sale on Shabbat, slaughter on Yom Kippur, an agent, chametz on Pesach, a promised fee, the muzzled cow, seizure, wine poured to an idol, and a Noahide who steals. Left out: which of two death penalties he gets; whether one is both lashed and put to death; how large the fines are; whether a man pays a fine on his own admission; the law of the pursuer itself, and the exemption of one who comes to save; and the general rule of one who destroys indirectly.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "penalty": [
+   "court_death",
+   "on_the_spot",
+   "karet",
+   "heaven_death",
+   "lashes"
+  ],
+  "timing": [
+   "together",
+   "payment_first",
+   "payment_after"
+  ],
+  "warned": [
+   "warned",
+   "unwarned"
+  ],
+  "tie": [
+   "one_party",
+   "two_parties",
+   "two_doers"
+  ],
+  "payment": [
+   "value",
+   "thing",
+   "fine",
+   "added",
+   "contract",
+   "seized"
+  ]
+ },
+ "feature_labels": {
+  "penalty": {
+   "label": "graver penalty",
+   "values": {
+    "court_death": "death by the court",
+    "on_the_spot": "may be killed on the spot",
+    "karet": "karet",
+    "heaven_death": "death from Heaven",
+    "lashes": "lashes"
+   }
+  },
+  "timing": {
+   "label": "order of the two",
+   "values": {
+    "together": "both at once",
+    "payment_first": "payment fell due first",
+    "payment_after": "payment fell due after"
+   }
+  },
+  "warned": {
+   "label": "warning",
+   "values": {
+    "warned": "he was warned",
+    "unwarned": "in error or not warned"
+   }
+  },
+  "tie": {
+   "label": "how the two are tied",
+   "values": {
+    "one_party": "one party (or a sin against Heaven)",
+    "two_parties": "death for one man, payment to another",
+    "two_doers": "one man sins, another pays"
+   }
+  },
+  "payment": {
+   "label": "what is paid",
+   "values": {
+    "value": "damage or the price of the thing",
+    "thing": "the stolen thing itself",
+    "fine": "a fine",
+    "added": "a payment that the Torah added in express words",
+    "contract": "what he owes by agreement",
+    "seized": "money that the payee already seized"
+   }
+  }
+ },
+ "search_terms": [
+  "ק(?:י)?ם ליה בדרבה",
+  "בדרבה מיני",
+  "מתחי?י?ב בנפשו",
+  "נ(?:י)?דון בנפשו",
+  "(?:לוקה|מת) ומשלם",
+  "לוקה ואינו משלם",
+  "משלם ואינו לוקה",
+  "משלם ולוקה",
+  "לוקין במקום תשלומין",
+  "מיתת בית דין ותשלומין",
+  "(?:איסור|אסור) שבת ו(?:איסור|אסור) (?:גנ(?:י)?בה|מכירה)",
+  "(?:פטור|פטורין|לפטרו) מן התשלומין",
+  "פטור מתשלומי",
+  "(?:נתחי?י?ב) ב(?:איסור|אסור) גנ(?:י)?בה",
+  "אין לו דמים",
+  "ממון לזה"
+ ],
+ "cases": [
+  "death_rule",
+  "stack_shabbat",
+  "death_unwarned",
+  "karet_rule",
+  "teruma_eaten",
+  "teruma_chametz",
+  "holy_chametz",
+  "stolen_fat",
+  "teruma_silk",
+  "sister_lashes",
+  "lashes_unwarned",
+  "wounder_yk",
+  "wounder_shabbat",
+  "witnesses_debt",
+  "witnesses_two",
+  "witnesses_one",
+  "two_parties",
+  "pursuer",
+  "rescue_fine",
+  "bound_slave",
+  "arrow_silk",
+  "purse_lifted",
+  "purse_dragged",
+  "purse_later",
+  "penalty_first",
+  "breakin_broke",
+  "breakin_leaving",
+  "breakin_later",
+  "breakin_took",
+  "shabbat_slaughter",
+  "kid_earlier",
+  "kid_breakin",
+  "borrowed_cow",
+  "yk_slaughter",
+  "agent_slaughter",
+  "fig_sale",
+  "harlot_fee",
+  "muzzled_ox",
+  "seized",
+  "libation",
+  "noahide_theft"
+ ],
+ "external_propositions": [],
+ "open_questions": [
+  {
+   "q": "A condemned man who wounds someone pays, says the first Tanna (Arakhin 6b:18). The Maggid Mishneh, the Rashba and the Ketzot take this as a proof that a death penalty which came first does not exempt from a later debt. But the Gemara explains the dispute there by debts that are collected from heirs (7a:2-3), and never names the graver penalty. If the first Tanna only teaches that his heirs pay, does the baraita still prove the rule? It seems to take for granted that the condemned man himself owes, but the Gemara does not say so. The Yerushalmi may be a better source. R. Mana says that one who muzzles a cow is lashed and pays, since he was liable to lashes at once and owes the food only from then on. R. Zeira objects from the burnt stack, where each ear brings the death penalty again. He does not dispute that a penalty which came first leaves a later debt in place.",
+   "refs": [
+    "Arakhin 6b:18",
+    "Arakhin 7a:2",
+    "Arakhin 7a:3",
+    "Jerusalem Talmud Ketubot 3:1:14",
+    "Maggid Mishneh on Mishneh Torah, Theft 3:1:2",
+    "Rashba on Bava Kamma 22b:3"
+   ]
+  },
+  {
+   "q": "Men fight and strike a pregnant woman, and she dies. This is the verse from which the exemption is learned. Abaye and Rava make it turn on her death. For Rav Ada b. Ahava it turns on whether they aimed at her. The Rambam follows him: if the blow was aimed at another man, it is 'like a thing that has no death by the court', and he pays. We left this out, since it asks when an unintended killing counts as one that brings death.",
+   "refs": [
+    "Bava Kamma 42a:11",
+    "Bava Kamma 42a:13",
+    "Mishneh Torah, One Who Injures a Person or Property 4:6"
+   ]
+  },
+  {
+   "q": "The Meiri says that one who eats his own teruma and tears another's silk pays, because the death is on one account and the payment on another (Ketubot 30b:2). But he exempts one who burns a stack on Shabbat (30a:4), and that sin is against Heaven too. Tosafot and the Rashba raise this very stack against Rashi. The Rashba brings an answer for the stack: a sin against Heaven counts as owed to all, 'since everything is His', so it is one party with the owner (Bava Kamma 22b:9). That would make the teruma and the silk one party too, so it does not explain the Meiri's pair. The Ri defends Rashi in another way: eating teruma and tearing silk are two acts, and the stack is one act. That would fit the Meiri, but he does not say it. In the next comment he brings the view of 'the great commentators' that the teruma is one party.",
+   "refs": [
+    "Meiri on Ketubot 30b:2",
+    "Meiri on Ketubot 30a:4",
+    "Meiri on Ketubot 30b:3",
+    "Rashba on Bava Kamma 22b:9",
+    "Tosafot on Ketubot 30b:6:1"
+   ]
+  },
+  {
+   "q": "How far does R. Meir go? Reish Lakish and Abaye take 'he is lashed and pays' as his general rule. His own words are about false witnesses, and Ulla learns them from the husband who slanders his wife, whose payment is a fine. Tosafot answer that with false witnesses taken out, no verse is left to exempt from money beside lashes.",
+   "refs": [
+    "Ketubot 33b:8",
+    "Makkot 4b:2",
+    "Tosafot on Bava Metzia 91a:4:1"
+   ]
+  },
+  {
+   "q": "The Rambam says that one who misuses holy things on purpose is lashed and pays what he took. Elsewhere he rules that no one is both lashed and made to pay. We found no answer in the Mishneh LaMelech or the Raavad on that halakha. No row is filed.",
+   "refs": [
+    "Mishneh Torah, Trespass 1:3",
+    "Mishneh Torah, Theft 3:1"
+   ]
+  },
+  {
+   "q": "The Rambam gives two reasons for one Mishna. In his Commentary, one who eats teruma of chametz on Pesach is exempt because he is lashed. In the Mishneh Torah he is exempt, in error too, because the chametz has no price. On slaughter on Yom Kippur the Commentary exempts because of karet and lashes and does not mention a warning, and the Mishneh Torah makes the warning decide. Did he change his mind? We found no commentator who says so.",
+   "refs": [
+    "Rambam on Mishnah Pesachim 2:4:1",
+    "Mishneh Torah, Heave Offerings 10:6",
+    "Rambam on Mishnah Bava Kamma 7:2:1",
+    "Mishneh Torah, Theft 3:2"
+   ]
+  },
+  {
+   "q": "The Rambam makes false witnesses pay when they owe life to one man and money to another. He exempts a pursuer who breaks the vessels of any man, 'because he is liable with his life'. He states no general rule for a death on one account and a payment on another. Is the pursuer the exception, since he owes his life to everyone, as the Riva says? Or are the witnesses the exception, since 'as he plotted' must be carried out toward each, as Rabbeinu Tam says? We did not find that he says.",
+   "refs": [
+    "Mishneh Torah, Testimony 21:10",
+    "Mishneh Torah, One Who Injures a Person or Property 8:12",
+    "Tosafot on Ketubot 30b:6:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 11:2",
+   "reason": "Whether meat slaughtered on Shabbat is fit. No payment."
+  },
+  {
+   "ref": "Mishneh Torah, Ritual Slaughter 1:29",
+   "reason": "Whether meat slaughtered on Shabbat or Yom Kippur is fit. No payment."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 255:2",
+   "reason": "'Liable with his life' of a sick man who refuses charity."
+  },
+  {
+   "ref": "Mishneh Torah, Gifts to the Poor 10:19",
+   "reason": "'Liable with his life' of a sick man who refuses charity."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 336:3",
+   "reason": "A doctor's fee. 'Has no price' and not 'has no blood'."
+  },
+  {
+   "ref": "Mishneh Torah, Foundations of the Torah 5:1",
+   "reason": "'Liable with his life' of one who dies rather than sin when he need not."
+  },
+  {
+   "ref": "Mishneh Torah, Foundations of the Torah 5:4",
+   "reason": "'Liable with his life' of one who dies rather than sin when he need not."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 388:2",
+   "reason": "One who was forced to show another's property. He is exempt because he was forced."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 8:2",
+   "reason": "One who was forced to show another's property. He is exempt because he was forced."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 10:14",
+   "reason": "He is exempt because it is a doubt which heap was teruma."
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 1:3",
+   "reason": "One who misuses holy things on purpose is lashed and pays. The Rambam does not say how this fits his rule. See the open questions."
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 1:5",
+   "reason": "He is exempt because it is a doubt whether he misused holy things."
+  },
+  {
+   "ref": "Mishneh Torah, Theft 2:11",
+   "reason": "A partial sale. No graver penalty."
+  },
+  {
+   "ref": "Mishneh Torah, Theft 2:13",
+   "reason": "The thief had a share in the animal. No graver penalty."
+  },
+  {
+   "ref": "Mishneh Torah, Theft 2:15",
+   "reason": "The court had already told him to return it. No graver penalty."
+  },
+  {
+   "ref": "Mishneh Torah, Theft 9:7",
+   "reason": "Who may kill the burglar. What he pays is in 9:13, which is cited."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 3:5",
+   "reason": "Shaming with words brings no payment. No graver penalty."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 3:7",
+   "reason": "Shaming with words brings no payment. No graver penalty."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 4:22",
+   "reason": "The victim could have saved himself. No graver penalty."
+  },
+  {
+   "ref": "Mishneh Torah, One Who Injures a Person or Property 7:1",
+   "reason": "Damage that cannot be seen. No graver penalty."
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "case": {
+  "id": "death_unwarned",
+  "title": "Death penalty, no warning",
+  "summary": "A man does an act for which the court would put him to death, and he does damage by it, such as wounding his fellow or burning his stack on Shabbat. He did it in error or was not warned, so nobody will put him to death. Must he pay?",
+  "refs": [
+   "Ketubot 34b:9",
+   "Ketubot 35a:2",
+   "Bava Kamma 34b:16",
+   "Bava Kamma 35a:8"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "warned": "unwarned",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "'Those liable to death who act in error' (Ketubot 34b:9, 35a:4). The money is for damage: a stack burnt on Shabbat (Bava Kamma 34b:16). For Shabbat he is liable to Heaven, which counts as one party with the payee (Tosafot on Ketubot 30b:6:1)."
+ },
+ "positions": [
+  {
+   "id": "p_chizkiya_error",
+   "authority": "dvei_chizkiyah",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "where striking brings death by the court; one who strikes a beast always pays"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 35a:3"
+   ],
+   "quote_he": "לא תחלוק בו בין בשוגג בין במזיד",
+   "note": "'One who strikes a beast' is set beside 'one who strikes a man'. The first always pays, in error or not. The second never does."
+  },
+  {
+   "id": "p_yochanan_error_dimi",
+   "authority": "r_yochanan",
+   "case": "death_unwarned",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "where he was not warned"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_dimi",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 34b:9"
+   ],
+   "quote_he": "רבי יוחנן אמר חייב — דהא לא אתרו ביה",
+   "note": "Rav Dimi's report covers death and lashes alike. Rava rejects it for death, and Ravin replaces it."
+  },
+  {
+   "id": "p_yochanan_error_ravin",
+   "authority": "r_yochanan",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "for those liable to death by the court"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "ravin",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 35a:4"
+   ],
+   "quote_he": "חייבי מיתות שוגגין — כולי עלמא לא פליגי דפטורין",
+   "note": "Ravin's report: in error too, all exempt beside death. The Yerushalmi says the same: 'all agree that there is no money beside death' (3:1:8)."
+  },
+  {
+   "id": "p_rl_error",
+   "authority": "reish_lakish",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "according_to": "ravin",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 35a:4"
+   ],
+   "quote_he": "חייבי מיתות שוגגין — כולי עלמא לא פליגי דפטורין",
+   "note": "Both reports agree about him."
+  },
+  {
+   "id": "p_rava_error",
+   "authority": "rava",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "for those liable to death by the court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 35a:2"
+   ],
+   "quote_he": "ומי איכא למאן דאמר חייבי מיתות שוגגין חייבים",
+   "note": "He asks who could make them pay, against the teaching of Chizkiya's school."
+  },
+  {
+   "id": "p_mishna_stack_rava",
+   "authority": "mishna_bk_34b",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Kamma 35a:8",
+    "Bava Kamma 35a:12"
+   ],
+   "quote_he": "כיון דבמזיד נדון בנפשו, והיכי דמי – דקא בעי לאפרו; השתא בשוגג – פטור",
+   "note": "The Mishna exempts one who burns a stack on Shabbat 'because he is liable with his life'. Rava reads it of one who acts in error. When the Sages object to him from those words, he explains: since he would die for it if he meant it, he is exempt in error."
+  },
+  {
+   "id": "p_rambam_error",
+   "authority": "rambam",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "because the sin brings death by the court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 4:7",
+    "Mishneh Torah, One Who Injures a Person or Property 4:5",
+    "Mishneh Torah, One Who Injures a Person or Property 4:8"
+   ],
+   "quote_he": "אפלו היה שוגג פטור מן התשלומין מפני שהוא עון מיתת בית דין",
+   "note": "Of one who wounds his parent, or wounds anyone on Shabbat. So too of one who aimed at a pregnant woman and killed her (4:5). He explains why wounding on Shabbat is a capital sin at all, though it only does harm: it calms the man's temper (4:8)."
+  },
+  {
+   "id": "p_tur_error",
+   "authority": "tur",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "because the sin brings death by the court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 424:3"
+   ],
+   "quote_he": "פטור מתשלומין אפילו הוא שוגג כיון שיש בו מיתת ב\"ד",
+   "note": "Of one who wounds on Shabbat."
+  },
+  {
+   "id": "p_sa_error",
+   "authority": "shulchan_arukh",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "because the sin brings death by the court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 424:2",
+    "Shulchan Arukh, Choshen Mishpat 424:1",
+    "Shulchan Arukh, Choshen Mishpat 423:4"
+   ],
+   "quote_he": "פטור מתשלומין אפילו הוא שוגג כיון שיש בו מיתת ב\"ד",
+   "note": "Of one who wounds on Shabbat. He says the same of one who draws blood from his parent (424:1), and of one who aimed at a pregnant woman and killed her (423:4)."
+  },
+  {
+   "id": "p_meiri_error",
+   "authority": "meiri",
+   "case": "death_unwarned",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "where the law of death applies, though he is not put to death"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 30a:4"
+   ],
+   "quote_he": "ואין אדם מת ומשלם אף כשאין שם מיתה הואיל ויש שם דין מיתה",
+   "note": "Of one who burns a stack on Shabbat and was not warned."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_yochanan_error_ravin__yochanan_error_dimi",
+   "type": "alternative_reading",
+   "from": "p_yochanan_error_ravin",
+   "to": "p_yochanan_error_dimi",
+   "refs": [
+    "Ketubot 35a:4"
+   ],
+   "quote_he": "אלא, כי אתא רבין אמר",
+   "evidence": "stam_attributes",
+   "note": "Ravin's report takes the place of Rav Dimi's."
+  },
+  {
+   "id": "l_follows_from_rava_error__chizkiya_error",
+   "type": "follows_from",
+   "from": "p_rava_error",
+   "to": "p_chizkiya_error",
+   "refs": [
+    "Ketubot 35a:2"
+   ],
+   "quote_he": "והא תנא דבי חזקיה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_follows_from_mishna_stack_rava__chizkiya_error",
+   "type": "follows_from",
+   "from": "p_mishna_stack_rava",
+   "to": "p_chizkiya_error",
+   "refs": [
+    "Bava Kamma 35a:9"
+   ],
+   "quote_he": "וכדתנא דבי חזקיה",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rules_like_rambam_error__chizkiya_error",
+   "type": "rules_like",
+   "from": "p_rambam_error",
+   "to": "p_chizkiya_error",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, One Who Injures a Person or Property 4:6:2"
+   ],
+   "quote_he": "וכדתנא דבי חזקיה בזה החלק שאין חילוק בין שוגג למזיד",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "note": "He follows them in this part only. On a blow aimed at someone else he does not."
+  }
+ ]
+}

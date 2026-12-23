@@ -83,7 +83,7 @@ REF = re.compile("^(" + "|".join([
     # Ran (e.g. Gittin), Nimukei Yosef, Shiltei HaGiborim and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
     rf"(Ran|Nimukei Yosef|Shiltei HaGiborim|Tosafot Rid|Tosafot HaRosh|Tosafot Yeshanim|Shita Mekubetzet|Rabbeinu Yonah|Rashba|Ritva|Meiri|Rav Nissim Gaon) on {TRACTATE} \d+[ab]:\d+",
     # The Ba'al HaMaor and the Ramban's answers to him: folio of the Rif, then paragraph
-    rf"(HaMaor HaKatan|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",
+    rf"(HaMaor HaKatan|HaMaor HaGadol|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",
     rf"Rambam on Mishnah {TRACTATE} \d+:\d+:\d+",  # chapter, mishna, comment
     rf"{YERUSHALMI} \d+:\d+:\d+",  # chapter, halakha, segment
     rf"Penei Moshe on {YERUSHALMI} \d+:\d+:\d+:\d+",  # and his comment

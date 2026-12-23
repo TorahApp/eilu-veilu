@@ -1,0 +1,141 @@
+{
+ "case": {
+  "id": "wounder_shabbat",
+  "title": "Wounding parent, or on Shabbat",
+  "summary": "A man strikes his father or mother and draws blood, or wounds anyone on Shabbat. Each is a capital sin. Does he pay for the wound, as one who wounds on Yom Kippur does?",
+  "refs": [
+   "Bava Kamma 87a:10",
+   "Bava Kamma 34b:16"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party",
+   "payment": "added"
+  },
+  "features_note": "One blow is the sin and the damage, and 'he is judged with his life' (Bava Kamma 87a:10). The parent is the one who is wounded and the one who is owed. Shabbat is a sin against Heaven, which counts as one party with the payee (Tosafot on Bava Kamma 22b:5:1). The payment is the same as in the case of Yom Kippur, one that the Torah added in express words (Ketubot 32b:5). It does not help here. Warning is left blank: the codes say 'even in error'."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_wound_shabbat",
+   "authority": "mishna_bk_87a",
+   "case": "wounder_shabbat",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "because he is judged with his life"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 87a:10"
+   ],
+   "quote_he": "פטור מכולן, מפני שהוא נדון בנפשו",
+   "note": "The Mishna before it makes one pay who struck his parent and drew no blood, or who wounded on Yom Kippur (87a:6)."
+  },
+  {
+   "id": "p_mishna_wound_parent",
+   "authority": "mishna_bk_34b",
+   "case": "wounder_shabbat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Kamma 34b:16"
+   ],
+   "quote_he": "והוא שחבל באביו ואמו – פטור. שורו שהדליק את הגדיש בשבת – חייב, והוא שהדליק את הגדיש בשבת – פטור, מפני שהוא מתחייב בנפשו",
+   "note": "The reason stands at the end of the Mishna, after the stack. If his ox wounded them, he pays."
+  },
+  {
+   "id": "p_rambam_wound_shabbat",
+   "authority": "rambam",
+   "case": "wounder_shabbat",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "because it is a sin that brings death by the court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, One Who Injures a Person or Property 4:8",
+    "Mishneh Torah, One Who Injures a Person or Property 4:7"
+   ],
+   "quote_he": "הרי הוא כמתקן ונמצא עון מיתה לפיכך פטור מתשלומין",
+   "note": "One who only spoils is not put to death for Shabbat. But this man calmed his temper by the blow, so he counts as one who mends."
+  },
+  {
+   "id": "p_sa_wound_parent",
+   "authority": "shulchan_arukh",
+   "case": "wounder_shabbat",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "where he drew blood, for which he is liable to death"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 424:1",
+    "Shulchan Arukh, Choshen Mishpat 424:2"
+   ],
+   "quote_he": "הוציא מהם דם חייב מיתה לפיכך פטור מתשלומין אפי' הוא שוגג"
+  },
+  {
+   "id": "p_meiri_wound_shabbat",
+   "authority": "meiri",
+   "case": "wounder_shabbat",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "court_death"
+     ]
+    },
+    "text": "since the law of death applies"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Bava Kamma 87a:12"
+   ],
+   "quote_he": "פטור אפילו לא התרו בו שהרי יש כאן דין מיתה",
+   "note": "He adds that some sages of Spain hold that wounding on Shabbat is no capital sin, and then he would pay."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rules_like_rambam_wound_shabbat__mishna_wound_shabbat",
+   "type": "rules_like",
+   "from": "p_rambam_wound_shabbat",
+   "to": "p_mishna_wound_shabbat",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, One Who Injures a Person or Property 4:7:2"
+   ],
+   "quote_he": "או שחבל בשבת וכו'. משנה שם בהחובל",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

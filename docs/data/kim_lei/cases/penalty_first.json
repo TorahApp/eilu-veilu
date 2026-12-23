@@ -1,0 +1,140 @@
+{
+ "case": {
+  "id": "penalty_first",
+  "title": "Penalty first, damage after",
+  "summary": "A man is already liable to death, or already sentenced. Afterwards, by another act, he wounds someone or breaks his vessels. Does the death that he owes exempt him from the new debt?",
+  "refs": [
+   "Arakhin 6b:18",
+   "Arakhin 7a:2",
+   "Mishneh Torah, Theft 3:1"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "payment_after",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "'One who goes out to be killed and wounded others' (Arakhin 6b:18). The Rambam speaks of lashes too. The death is for an earlier sin, and nobody else has a claim in it."
+ },
+ "positions": [
+  {
+   "id": "p_tanna_pfirst",
+   "authority": "tanna_arakhin_6b",
+   "case": "penalty_first",
+   "stance": "ein",
+   "conditions": "he was already sentenced when he did the damage",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:1:2",
+    "Arakhin 6b:18"
+   ],
+   "quote_he": "היוצא ליהרג וחבל באחרים חייב",
+   "note": "The Maggid Mishneh brings the baraita as the source of the Rambam's rule. The Rashba (Bava Kamma 22b:3) and the Ketzot (351:2:1) use it in the same way. The Gemara itself explains only why his heirs pay: a debt with no document, or one written in the Torah, is collected from them (7a:2-3)."
+  },
+  {
+   "id": "p_elazar_pfirst",
+   "authority": "r_shimon_b_elazar",
+   "case": "penalty_first",
+   "stance": "not_this_principle",
+   "according_to": "rav_yosef",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Arakhin 7a:2",
+    "Arakhin 6b:18"
+   ],
+   "quote_he": "ורבי שמעון בן אלעזר סבר: אינו גובה מן היורשין",
+   "note": "He exempts the condemned man, 'since he cannot be brought back to stand in court' (6b:18). Rav Yosef explains that the debt cannot be collected from his heirs. Rabba gives a like reason (7a:3). Neither speaks of the graver penalty."
+  },
+  {
+   "id": "p_rambam_pfirst",
+   "authority": "rambam",
+   "case": "penalty_first",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "the exemption is only where the two fall due at once; here the payment came after"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:1"
+   ],
+   "quote_he": "או שנתחיב מלקות או מיתת בית דין ואחר כך נתחיב בתשלומין הרי זה לוקה ומשלם ומת ומשלם"
+  },
+  {
+   "id": "p_rashba_pfirst",
+   "authority": "rashba",
+   "case": "penalty_first",
+   "stance": "ein",
+   "conditions": "the payment came after the death penalty",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Kamma 22b:3"
+   ],
+   "quote_he": "אטו מי שנתחייב בנפשו ואחר כך קרע שיראין של חברו מי לא מתחייב",
+   "note": "He asks this about the slave tied to the stack: the fire took hold of the slave first. He adds that even the dispute in Arakhin is only about one who goes out to be killed."
+  },
+  {
+   "id": "p_ketzot_pfirst",
+   "authority": "ketzot_hachoshen",
+   "case": "penalty_first",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "a death penalty exempts only at the time of the act, and not afterwards"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 351:2:1"
+   ],
+   "quote_he": "דחיוב מיתה אינו פטור אלא בשעת מעשה ולא אח\"כ",
+   "note": "Against the Sma (351:5) and the Shach (351:1:1), who say that the thief is still liable to death when the purse is lost."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rules_like_rambam_pfirst__tanna_pfirst",
+   "type": "rules_like",
+   "from": "p_rambam_pfirst",
+   "to": "p_tanna_pfirst",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:1:2"
+   ],
+   "quote_he": "מבואר במקצת מקומות וגרסי' בפ\"ק דערכין",
+   "evidence": "commentator",
+   "according_to": "maggid_mishneh"
+  },
+  {
+   "id": "l_follows_from_ketzot_pfirst__tanna_pfirst",
+   "type": "follows_from",
+   "from": "p_ketzot_pfirst",
+   "to": "p_tanna_pfirst",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 351:2:1"
+   ],
+   "quote_he": "ומשנה שלימה פ\"ק דערכין",
+   "evidence": "explicit",
+   "note": "He calls it a Mishna. The words are in a baraita (Arakhin 6b:18)."
+  }
+ ]
+}

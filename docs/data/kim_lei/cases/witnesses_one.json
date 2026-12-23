@@ -1,0 +1,84 @@
+{
+ "case": {
+  "id": "witnesses_one",
+  "title": "False witnesses: one victim",
+  "summary": "False witnesses plot to have a married woman put to death, and by it she would also lose the money of her marriage contract. Or they say that a man lay with a betrothed girl, and do not say who she is. They are put to death. Do they pay too?",
+  "refs": [
+   "Sanhedrin 9b:5",
+   "Sanhedrin 10a:3",
+   "Mishneh Torah, Testimony 21:10"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "one_party"
+  },
+  "features_note": "'On her account they are put to death', and the money too would be hers (Rashi on Sanhedrin 9b:5:2). The payment is left blank, as in the case of two victims. In Rava's case no loser is named at all, so his row is not this principle."
+ },
+ "positions": [
+  {
+   "id": "p_yosef_one",
+   "authority": "rav_yosef",
+   "case": "witnesses_one",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "one_party"
+     ]
+    },
+    "text": "since they die on her account, they do not pay her"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Sanhedrin 9b:5:2",
+    "Sanhedrin 9b:5"
+   ],
+   "quote_he": "דכיון דבשבילה הן נהרגין אין משלמין לה ממון דמתחייב בנפשו פטור מן התשלומין",
+   "note": "His own words are 'the husband's witnesses are put to death and do not pay money'. Rashi gives the reason. The hundred sela that the father would lose are no claim on them: the husband brought that debt on himself."
+  },
+  {
+   "id": "p_rava_one",
+   "authority": "rava",
+   "case": "witnesses_one",
+   "stance": "not_this_principle",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Sanhedrin 10a:3:2",
+    "Sanhedrin 10a:3"
+   ],
+   "quote_he": "שהרי לא הזכירו שם האשה ולמאן מפסדי",
+   "note": "'So-and-so lay with a betrothed girl': they are put to death and do not pay money. By Rashi there is simply nobody to pay, since they did not name her. So too of an ox whose owner they did not name (10a:4:2)."
+  },
+  {
+   "id": "p_rt_one",
+   "authority": "rabbeinu_tam",
+   "case": "witnesses_one",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "tie": [
+      "one_party"
+     ]
+    },
+    "text": "where the death and the payment are for one person"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Bava Kamma 22b:5:1",
+    "Tosafot on Ketubot 30b:6:1"
+   ],
+   "quote_he": "דבעדים זוממין נמי כשהוא מיתה ותשלומין לאחד פטור התם משום דבההוא גברא מתקיים כאשר זמם",
+   "note": "Their death already carries out 'as he plotted' toward that person."
+  }
+ ],
+ "links": []
+}

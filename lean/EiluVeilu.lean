@@ -26,3 +26,4 @@ import EiluVeilu.SfekSfeika
 import EiluVeilu.OsekBemitzvah
 import EiluVeilu.ChatziShiur
 import EiluVeilu.IssurAlIssur
+import EiluVeilu.KimLei

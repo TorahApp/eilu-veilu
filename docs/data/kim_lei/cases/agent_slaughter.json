@@ -1,0 +1,111 @@
+{
+ "case": {
+  "id": "agent_slaughter",
+  "title": "Agent slaughters on Shabbat",
+  "summary": "The thief has someone else slaughter the stolen animal, and that man does it on Shabbat. The slaughterer sins. The thief is the one who pays.",
+  "refs": [
+   "Ketubot 33b:10",
+   "Ketubot 33b:13",
+   "Ketubot 34a:1"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "timing": "together",
+   "tie": "two_doers",
+   "payment": "fine"
+  },
+  "features_note": "'Where he slaughters through another' (Ketubot 33b:10). A thief pays even for slaughter by an agent (33b:11-12)."
+ },
+ "positions": [
+  {
+   "id": "p_meir_agent",
+   "authority": "r_meir",
+   "case": "agent_slaughter",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_doers"
+     ]
+    },
+    "text": "another did the grave act; the thief himself did no capital sin"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 33b:10"
+   ],
+   "quote_he": "בטובח על ידי אחר",
+   "note": "R. Yochanan's reading of the baraita of the thief on Shabbat. Rabba reads it otherwise, of a thief who slaughters by his own hand (34a:10), so the row is contested. Bava Kamma 71a brings only this reading."
+  },
+  {
+   "id": "p_chachamim_agent",
+   "authority": "chachamim_ketubot_33b",
+   "case": "agent_slaughter",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 34a:1"
+   ],
+   "quote_he": "שחיטה שאינה ראויה — לא שמה שחיטה",
+   "note": "If the thief did no capital sin, why do the Sages exempt him? They hold with R. Shimon that slaughter which does not make the meat fit is no slaughter, and that meat from Shabbat work is forbidden. That holds for the one who says that it is forbidden by Torah law. For the one who says that it is forbidden by the Sages, they exempt only in the other two cases of the baraita, idolatry and the ox to be stoned (34a:5-6)."
+  },
+  {
+   "id": "p_rambam_agent",
+   "authority": "rambam",
+   "case": "agent_slaughter",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "tie": [
+      "two_doers"
+     ]
+    },
+    "text": "another did the grave act; the thief himself did no capital sin"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:6"
+   ],
+   "quote_he": "שהרי זה הגנב לא עשה עון מיתת בית דין"
+  },
+  {
+   "id": "p_rosh_agent",
+   "authority": "rosh",
+   "case": "agent_slaughter",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 7:6:1"
+   ],
+   "quote_he": "ואפ\"ה בשבת פטור דשחיטה שאינה ראויה היא כרבי יוחנן הסנדלר",
+   "note": "He exempts, but not because of a graver penalty. The Tur sets him against the Rambam (Choshen Mishpat 350:18)."
+  },
+  {
+   "id": "p_mlm_agent",
+   "authority": "mishneh_lamelech",
+   "case": "agent_slaughter",
+   "stance": "not_this_principle",
+   "conditions": "where the thief told him to slaughter on Shabbat",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Theft 3:6:1"
+   ],
+   "quote_he": "אבל אם עשאו שליח שישחוט לו בשבת והלך השליח ושחט בשבת פטור מתשלומי ד' וה'",
+   "note": "If he told the agent to do it on Shabbat he is exempt. That is because there is no agency for a sin, except for the slaughter itself."
+  }
+ ],
+ "links": []
+}

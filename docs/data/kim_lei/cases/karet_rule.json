@@ -1,0 +1,209 @@
+{
+ "case": {
+  "id": "karet_rule",
+  "title": "Karet beside a payment",
+  "summary": "An act is punished by karet and not by the court, and it also brings a payment: a man forces his sister, or burns his fellow's stack on Yom Kippur. Does karet exempt him as death does?",
+  "refs": [
+   "Ketubot 29a:2",
+   "Ketubot 30a:5",
+   "Ketubot 30b:2",
+   "Megillah 7b:16"
+  ],
+  "features": {
+   "penalty": "karet",
+   "timing": "together",
+   "tie": "one_party"
+  },
+  "features_note": "'Though they are under karet, there is no death by the court' (Ketubot 29a:2). Rashi gives the burnt stack as the case of Yom Kippur (Ketubot 30a:5:2). The payment is left blank, since it is a fine for the sister and damage for the stack. Warning is left blank: the Rambam and the Meiri say 'not warned', and the others do not speak of it."
+ },
+ "positions": [
+  {
+   "id": "p_nechunya_yk",
+   "authority": "r_nechunya_b_hakana",
+   "case": "karet_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 30a:5"
+   ],
+   "quote_he": "אף יום הכפורים — מתחייב בנפשו ופטור מן התשלומין",
+   "note": "He treats Yom Kippur as Shabbat for payments. Abaye learns it from the word 'disaster' (30a:6) and Rava from 'I will cut him off': 'My karet is like your death' (30b:2)."
+  },
+  {
+   "id": "p_mishna_sister_karet",
+   "authority": "mishna_ketubot_29a",
+   "case": "karet_rule",
+   "stance": "ein",
+   "conditions": "karet is not death by the court",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 29a:2"
+   ],
+   "quote_he": "יש להם קנס, אף על פי שהן בהכרת — אין בהן מיתת בית דין",
+   "note": "The Gemara says that this is meant to exclude R. Nechunya b. HaKana (30a:5)."
+  },
+  {
+   "id": "p_mishna_megillah",
+   "authority": "mishna_megillah_7b",
+   "case": "karet_rule",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Megillah 7b:16",
+    "Megillah 7b:17"
+   ],
+   "quote_he": "הא לענין תשלומין — זה וזה שוין",
+   "note": "The Mishna finds one difference between Shabbat and Yom Kippur. So the Gemara infers that for payments they are the same."
+  },
+  {
+   "id": "p_mishna_shevuot_stack",
+   "authority": "mishna_shevuot_33a",
+   "case": "karet_rule",
+   "stance": "ein",
+   "conditions": "the penalty is karet, which does not exempt",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 33a:7",
+    "Shevuot 33a:19"
+   ],
+   "quote_he": "״ושהדליק את גדישי ביום הכפורים״. לאפוקי מאי? לאפוקי מדרבי נחוניא בן הקנה",
+   "note": "The Mishna counts 'he burnt my stack on Yom Kippur' among the claims of money that witnesses can support. So it holds that he pays."
+  },
+  {
+   "id": "p_menasya_karet",
+   "authority": "r_shimon_b_menasya",
+   "case": "karet_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Ketubot 3:1:16"
+   ],
+   "quote_he": "מחוייבי כריתות כמחוייבי מיתות בית דין",
+   "note": "The Yerushalmi seeks where he and R. Nechunya differ, and finds karet for a woman who may later be permitted, such as a niddah."
+  },
+  {
+   "id": "p_rambam_yk",
+   "authority": "rambam",
+   "case": "karet_rule",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "warned": [
+      "unwarned"
+     ],
+     "penalty": [
+      "karet"
+     ]
+    },
+    "text": "where there is no death by the court and he was not warned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Theft 3:2",
+    "Mishneh Torah, Theft 3:1"
+   ],
+   "quote_he": "אבל אם לא התרו בו חיב בתשלומין",
+   "note": "If he was warned he is exempt, because of the lashes and not because of karet (3:1). See the case of lashes."
+  },
+  {
+   "id": "p_ran_karet",
+   "authority": "ran",
+   "case": "karet_rule",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "karet"
+     ]
+    },
+    "text": "where the penalty is karet"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Ketubot 13a:20"
+   ],
+   "quote_he": "וכרת לא פטר ליה מן התשלומין"
+  },
+  {
+   "id": "p_meiri_karet",
+   "authority": "meiri",
+   "case": "karet_rule",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "penalty": [
+      "karet"
+     ],
+     "warned": [
+      "unwarned"
+     ]
+    },
+    "text": "where the penalty is karet and he was not warned"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 30a:4"
+   ],
+   "quote_he": "אדם כרת ומשלם ואין אדם מת ומשלם",
+   "note": "If he was warned, the lashes exempt him."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_nechunya_yk__mishna_sister_karet",
+   "type": "opposes",
+   "from": "p_nechunya_yk",
+   "to": "p_mishna_sister_karet",
+   "refs": [
+    "Ketubot 30a:5"
+   ],
+   "quote_he": "ולאפוקי מדרבי נחוניא בן הקנה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_opposes_nechunya_yk__mishna_shevuot_stack",
+   "type": "opposes",
+   "from": "p_nechunya_yk",
+   "to": "p_mishna_shevuot_stack",
+   "refs": [
+    "Shevuot 33a:19"
+   ],
+   "quote_he": "לאפוקי מאי? לאפוקי מדרבי נחוניא בן הקנה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_mishna_megillah__nechunya_yk",
+   "type": "follows_from",
+   "from": "p_mishna_megillah",
+   "to": "p_nechunya_yk",
+   "refs": [
+    "Megillah 7b:18"
+   ],
+   "quote_he": "רבי נחוניא בן הקנה היא",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "note": "The Gemara names him as the author of the Mishna."
+  }
+ ]
+}

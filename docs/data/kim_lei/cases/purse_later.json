@@ -1,0 +1,159 @@
+{
+ "case": {
+  "id": "purse_later",
+  "title": "Dragged purse, lost later",
+  "summary": "The thief dragged the purse out on Shabbat as before, but he did not throw it away on the spot. It was lost later. Is he still exempt?",
+  "refs": [
+   "Sanhedrin 72a:13",
+   "Shulchan Arukh, Choshen Mishpat 351:1"
+  ],
+  "features": {
+   "penalty": "court_death",
+   "tie": "one_party",
+   "payment": "value"
+  },
+  "features_note": "Whether the payment fell due with the theft, or only later at the loss, is the dispute, so the timing is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_ramban_later",
+   "authority": "ramban",
+   "case": "purse_later",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "timing": [
+      "together"
+     ]
+    },
+    "ein": {
+     "timing": [
+      "payment_after"
+     ]
+    },
+    "text": "exempt if it was lost by accident, since for accidents he is held only from the hour that he took it out; he pays if he himself destroyed it later"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Milchemet Hashem on Sanhedrin 17a:1"
+   ],
+   "quote_he": "דלגבי אונסין אינו מתחייב אלא על שעת הוצאה מבית בעלים כדאיתמר בדוכתא והא פטור הוא על אותו שעה והיינו דאמרי' דשדינהו ולא אמרי' דשדנהו הוא",
+   "note": "So 'they were thrown into the river' speaks of an accident, and there he is exempt. If he broke the thing himself after the danger to him had passed, 'he is breaking his fellow's vessel now', and he pays. He adds another reading: he did throw it in himself, but at once, so that the ban of Shabbat and the theft come as one. The Maggid Mishneh (3:2:2) reports him with those who make the thief pay whenever he did not throw it in at once."
+  },
+  {
+   "id": "p_ramah_later",
+   "authority": "ramah",
+   "case": "purse_later",
+   "stance": "ein",
+   "conditions": "where the river was far from the owner's ground; he is exempt only if it was near and he threw the purse in as soon as he took it out, so that it never stood in his hands",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:2"
+   ],
+   "quote_he": "שאפילו השליכן לנהר אם היה הנהר רחוק מרשות הבעלים חייב ולא פטרו אלא בשהיה סמוך לרשות בעלים ומיד כשהוציאו השליכו ולא עמד ברשותו כלל וזה דעת רבינו מאיר",
+   "note": "'Some explain' it so, and he calls their view far-fetched. The Maggid Mishneh says 'our master Meir'. The Rema's source note, which draws on him, names the Ramah."
+  },
+  {
+   "id": "p_rema_later",
+   "authority": "rema",
+   "case": "purse_later",
+   "stance": "ein",
+   "conditions": "if he lost it afterwards, and not on the spot",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 351:1"
+   ],
+   "quote_he": "אבל אם אבדו אח\"כ חייב וכ\"ש אם עדיין הוא בעין שחייב להחזירו",
+   "note": "He then adds: 'some say that once it is gone he is exempt in every case'."
+  },
+  {
+   "id": "p_rambam_later",
+   "authority": "rambam",
+   "case": "purse_later",
+   "stance": "yesh",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:2"
+   ],
+   "quote_he": "ודבר רחוק הוא ודעת רש\"י ז\"ל כדעת רבינו",
+   "note": "The Maggid Mishneh sets the Rambam against the view that he pays when the river was far off."
+  },
+  {
+   "id": "p_rashi_later",
+   "authority": "rashi",
+   "case": "purse_later",
+   "stance": "yesh",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:2"
+   ],
+   "quote_he": "ודעת רש\"י ז\"ל כדעת רבינו ועיקר",
+   "note": "Rashi's own words are about the break-in: 'whether now or after a time' (Sanhedrin 72a:5:4)."
+  },
+  {
+   "id": "p_maggid_later",
+   "authority": "maggid_mishneh",
+   "case": "purse_later",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:2"
+   ],
+   "quote_he": "ודבר רחוק הוא ודעת רש\"י ז\"ל כדעת רבינו ועיקר"
+  },
+  {
+   "id": "p_shakh_later",
+   "authority": "siftei_kohen",
+   "case": "purse_later",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 351:1:1"
+   ],
+   "quote_he": "כיון דעדיין עומד בחיוב המיתה דשבת פטור כשאבדו",
+   "note": "He asks where the Rema has it from. The Tur says it only of a break-in, where the thief is safe once he leaves. A Shabbat breaker is still liable to death. The Ketzot rejects this: a man who broke Shabbat and then broke vessels pays, though he is still liable to death. For him those who exempt here do so because the thief already owns the purse, as the Ba'al HaMaor says of a burglar (351:2:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_ramah_later__rambam_later",
+   "type": "opposes",
+   "from": "p_ramah_later",
+   "to": "p_rambam_later",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 3:2:2"
+   ],
+   "quote_he": "ודבר רחוק הוא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_opposes_shakh_later__rema_later",
+   "type": "opposes",
+   "from": "p_shakh_later",
+   "to": "p_rema_later",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 351:1:1"
+   ],
+   "quote_he": "צ\"ע מנ\"ל הא",
+   "evidence": "explicit"
+  }
+ ]
+}
