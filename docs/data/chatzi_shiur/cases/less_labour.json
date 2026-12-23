@@ -1,0 +1,145 @@
+{
+ "case": {
+  "id": "less_labour",
+  "title": "Less than a labour",
+  "summary": "Each labour on Shabbat has a measure. A person does less: he plucks one hair, where two are the measure, or carries out too little.",
+  "refs": [
+   "Shulchan Arukh, Orach Chayim 340:1",
+   "Mishneh Torah, Sabbath 18:1",
+   "Mishneh Torah, Sabbath 18:23"
+  ],
+  "features": {
+   "ban": "labour"
+  },
+  "features_note": "Labour on Shabbat: 'ט\"ל מלאכות' (Mishneh LaMelech on Sabbath 18:1:1)."
+ },
+ "positions": [
+  {
+   "id": "p_mlm_labour",
+   "authority": "mishneh_lamelech",
+   "case": "less_labour",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Sabbath 18:1:1"
+   ],
+   "quote_he": "הוא דוקא לחיוב חטאת אבל איסור מן התורה איכא אף בפחות מכשיעור דקי\"ל חצי שיעור אסור מן התורה",
+   "note": "He says it of the measures of all thirty-nine labours, and cites Rashi on Shabbat 74a and the Hagahot Asheri."
+  },
+  {
+   "id": "p_hagahot_labour",
+   "authority": "hagahot_ashri",
+   "case": "less_labour",
+   "stance": "yesh",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Sabbath 18:1:1"
+   ],
+   "quote_he": "וכ\"כ בהג\"א ר\"פ המוציא יין"
+  },
+  {
+   "id": "p_tzvi_labour_eating",
+   "authority": "chakham_tzvi",
+   "case": "less_labour",
+   "stance": "ein",
+   "conditions": "By his first answer: only bans of eating have the verse 'any fat'.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Chakham Tzvi 86:3",
+    "Mishneh LaMelech on Mishneh Torah, Sabbath 18:1:1"
+   ],
+   "quote_he": "כגון התולש שער א' בנזיר או בשבת או מוציא פחות מכשיעור אין בו איסור תורה כלל",
+   "note": "The bracketed note in the Mishneh LaMelech quotes this answer and remarks that he does not mention the words of Rashi and the Hagahot Asheri. It does not quote the second."
+  },
+  {
+   "id": "p_tzvi_labour_act",
+   "authority": "chakham_tzvi",
+   "case": "less_labour",
+   "stance": "yesh",
+   "conditions": "By his second answer: wherever he does an act. One who plucks a hair or carries something out does one.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Chakham Tzvi 86:3"
+   ],
+   "quote_he": "דבכל האסורין פחות מכשיעור נמי אסור מה\"ת היינו דוקא בעושה מעשה",
+   "note": "He says it of all bans. That his own examples of the first answer, the hair and the carrying, are acts is our remark."
+  },
+  {
+   "id": "p_ma_hair",
+   "authority": "magen_avraham",
+   "case": "less_labour",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Magen Avraham 340:2",
+    "Magen Avraham 612:1"
+   ],
+   "quote_he": "איכא איסורא כמו כל חצי שיעור",
+   "note": "His words are 'there is a ban, like every half measure'. He does not say by whom. We infer the Torah from his one word on less than the measure on Yom Kippur, 'by the Torah' (612:1). The Mishnah Berurah says so here."
+  },
+  {
+   "id": "p_mb_hair",
+   "authority": "mishnah_berurah",
+   "case": "less_labour",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishnah Berurah 340:3"
+   ],
+   "quote_he": "ושער אחד יש בו איסורא דאורייתא כמו כל חצי שיעור",
+   "note": "He adds that so it is with all the labours of Shabbat. The measure is needed only for an offering."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_mlm_labour__tzvi_labour_eating",
+   "type": "opposes",
+   "from": "p_mlm_labour",
+   "to": "p_tzvi_labour_eating",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Sabbath 18:1:1"
+   ],
+   "quote_he": "ולא זכר דברי רש\"י והג\"א הנז'",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_follows_from_mlm_labour__yochanan_general",
+   "type": "follows_from",
+   "from": "p_mlm_labour",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Sabbath 18:1:1"
+   ],
+   "quote_he": "דקי\"ל חצי שיעור אסור מן התורה",
+   "evidence": "explicit",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_alternative_reading_tzvi_labour_act__tzvi_labour_eating",
+   "type": "alternative_reading",
+   "from": "p_tzvi_labour_act",
+   "to": "p_tzvi_labour_eating",
+   "refs": [
+    "Chakham Tzvi 86:3"
+   ],
+   "quote_he": "א\"נ יש לומר",
+   "evidence": "explicit"
+  }
+ ]
+}

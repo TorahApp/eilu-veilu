@@ -1,0 +1,386 @@
+{
+ "case": {
+  "id": "oath_on_half",
+  "title": "Oath against a half measure",
+  "summary": "A person swears that he will not eat even less than an olive of carrion, and then eats it. An oath about what the Torah already forbids does not take hold. Does this one?",
+  "refs": [
+   "Shevuot 23b:17",
+   "Shevuot 23b:18",
+   "Shevuot 24a:2",
+   "Yoma 73b:18",
+   "Yoma 74a:2"
+  ],
+  "features": {
+   "ban": "food"
+  },
+  "features_note": "The food itself is forbidden by the Torah: 'נבילות וטריפות' (Yoma 73b:18). Whether the bit can still count as fit to join is disputed: the Meiri says that the oath shows he does not mean to join it. So that feature is blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_oath_rl",
+   "authority": "mishna_shevuot_22b",
+   "case": "oath_on_half",
+   "stance": "ein",
+   "according_to": "reish_lakish",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 23b:18"
+   ],
+   "quote_he": "אי אתה מוצא אלא אי במפרש חצי שיעור – ואליבא דרבנן",
+   "note": "He explains the Mishna, which makes him liable for his oath: he named half a measure, and the Mishna follows the Sages. By Rashi, no one is sworn from Sinai about less than the measure (Rashi on Yoma 73b:20:1)."
+  },
+  {
+   "id": "p_mishna_oath_rl_akiva",
+   "authority": "mishna_shevuot_22b",
+   "case": "oath_on_half",
+   "stance": "ein",
+   "conditions": "He swore without naming an amount, and the Mishna follows R. Akiva, for whom such an oath covers any amount.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "reish_lakish",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 23b:18"
+   ],
+   "quote_he": "אי בסתם – אליבא דרבי עקיבא, דאמר: אדם אוסר עצמו בכל שהוא",
+   "note": "His second way to explain the Mishna. It too needs the Torah to permit less than an olive of carrion, for otherwise he would be sworn already."
+  },
+  {
+   "id": "p_mishna_oath_yochanan",
+   "authority": "mishna_shevuot_22b",
+   "case": "oath_on_half",
+   "stance": "not_this_principle",
+   "conditions": "The oath covers permitted foods together with forbidden ones, and so it takes hold on both.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 23b:17"
+   ],
+   "quote_he": "בכולל דברים המותרין עם דברים האסורין",
+   "note": "Rav and Shmuel say the same."
+  },
+  {
+   "id": "p_shimon_oath",
+   "authority": "r_shimon",
+   "case": "oath_on_half",
+   "stance": "not_this_principle",
+   "conditions": "For him any amount brings lashes, so a crumb is already the full measure and the oath cannot take hold.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 24a:2"
+   ],
+   "quote_he": "כל שהוא למכות, ולא אמרו כזית אלא לקרבן",
+   "note": "This is how the Gemara explains him for Reish Lakish."
+  },
+  {
+   "id": "p_shimon_oath_yochanan",
+   "authority": "r_shimon",
+   "case": "oath_on_half",
+   "stance": "not_this_principle",
+   "conditions": "He does not accept that a wider ban can take hold on a thing already forbidden.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 24a:3"
+   ],
+   "quote_he": "רבי שמעון לטעמיה דלית ליה איסור כולל",
+   "note": "This is how the Gemara explains him for R. Yochanan."
+  },
+  {
+   "id": "p_rl_oath",
+   "authority": "reish_lakish",
+   "case": "oath_on_half",
+   "stance": "ein",
+   "conditions": "Since the Torah permits it, the oath takes hold, even though the Sages forbid it.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 74a:2"
+   ],
+   "quote_he": "כיון דאית ליה היתר מן התורה, קא חייל קרבן שבועה"
+  },
+  {
+   "id": "p_yochanan_oath_mere",
+   "authority": "r_yochanan",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "The Torah forbids it, but with no negative or positive command, so he does not count as already sworn.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shevuot 23b:19:1"
+   ],
+   "quote_he": "כיון דליכא אלא איסור בעלמא לאו מושבע ועומד חשיב ליה",
+   "note": "Tosafot's first answer to why R. Yochanan did not reject Reish Lakish's reading outright. The second is that he could also have explained the Mishna of eating in an unusual way, which only the Sages forbid. They prefer the second, for by the first he could still have said that an oath to eat half a measure is not valid. Tosafot Yeshanim say the same as the first answer, meet the same difficulty, and leave it for study (Yoma 73b:6)."
+  },
+  {
+   "id": "p_yochanan_oath_meiri",
+   "authority": "r_yochanan",
+   "case": "oath_on_half",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "joins": [
+      "not_meant"
+     ]
+    },
+    "text": "One who swears about a half measure shows that he does not mean to join it to more, and then only the Sages forbid it."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Yoma 73b:6"
+   ],
+   "quote_he": "שאינו מכוין לצירוף ואף ר' יוחנן מודה שהוא מדברי סופרים"
+  },
+  {
+   "id": "p_meiri_oath",
+   "authority": "meiri",
+   "case": "oath_on_half",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "joins": [
+      "not_meant"
+     ]
+    },
+    "text": "One who swears about a half measure shows that he does not mean to join it to more, and then only the Sages forbid it. So the oath takes hold."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Yoma 73b:6",
+    "Meiri on Shevuot 21b:2"
+   ],
+   "quote_he": "הרי הוא מגלה דעתו שאינו מכוין לצירוף",
+   "note": "He grants that the discussion in Yoma points the other way. In Shevuot he gives a second reason: the ban is not written openly in the Torah."
+  },
+  {
+   "id": "p_yochanan_oath_rashba",
+   "authority": "r_yochanan",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "A ban of the Torah without lashes is enough for him to count as already sworn, so an oath about half a measure would not take hold.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Shevuot 23b:4"
+   ],
+   "quote_he": "דכל דלית ליה היתר דאורייתא קרינן מושבע ועומד מהר סיני",
+   "note": "So he rejects Tosafot's first answer, that a mere ban does not count as an oath already sworn. He asks why the Gemara gave another reason for R. Yochanan's reading of the Mishna. He answers that it gave one of two reasons, or spoke for Rav and Shmuel too, whose view of half measures we do not know."
+  },
+  {
+   "id": "p_rashba_oath",
+   "authority": "rashba",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "No oath takes hold on a half measure, since the Torah already forbids it.",
+   "conditions_evidence": "commentator",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "דאין שבועת בטוי חלה על ח\"ש לדידן דקי\"ל כר\"י דחצי שיעור אסור מה\"ת",
+   "note": "From his responsum 616, as the Mishneh LaMelech reports it."
+  },
+  {
+   "id": "p_yochanan_oath_ritva",
+   "authority": "r_yochanan",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "It is a light ban, so the heavier ban of an oath takes hold on it.",
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Shevuot 23b:5"
+   ],
+   "quote_he": "דס\"ל דאפ\"ה חיילא שבועה אכל שהוא משום איסור חמור חל על איסור קל דחצי שיעור מדאורייתא ליכא אלא איסורא בעלמא",
+   "note": "His proof is that the Gemara did not say that R. Yochanan rejects Reish Lakish's reading because the Torah forbids half a measure."
+  },
+  {
+   "id": "p_tosafot_oath_shach",
+   "authority": "tosafot",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "An oath not to eat it takes hold. Only an oath to eat it does not.",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:6:1"
+   ],
+   "quote_he": "מיהו ברישא הנשבע שלא לאכול כל שהוא מנבילה וטרפה נראה גם מדברי התוס' שם דחייב על השבועה"
+  },
+  {
+   "id": "p_tosafot_oath_mlm",
+   "authority": "tosafot",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "An oath not to eat it takes hold. Only an oath to eat it does not.",
+   "conditions_evidence": "commentator",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "שהרי בשלא אוכל מודים התוס' דחלה ולא פליגי אלא בשאוכל",
+   "note": "He writes this against the Bach. A few lines before, he counts Tosafot with the Rashba, for whom no oath takes hold on a half measure."
+  },
+  {
+   "id": "p_tur_oath",
+   "authority": "tur",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "The oath does not take hold, since a half measure is already forbidden.",
+   "conditions_evidence": "commentator",
+   "according_to": "bach",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:12:1",
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "דדעת הטור דאף בנשבע שלא לאכול פחות מכזית נבילה לא חיילה השבועה כיון דאיכא איסורא בחצי שיעור",
+   "note": "The Bach's reading, reported by the Shach and the Mishneh LaMelech. The Mishneh LaMelech says that it is not forced: nothing in the Tur shows that he disagrees with the Rambam."
+  },
+  {
+   "id": "p_rambam_oath",
+   "authority": "rambam",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "The Torah forbids it, but he does not count as sworn about it from Sinai, so the oath takes hold.",
+   "conditions_evidence": "commentator",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Oaths 5:7:1",
+    "Mishneh Torah, Oaths 5:7"
+   ],
+   "quote_he": "שאע\"פ שהוא אסור מה\"ת אינו מושבע עליו",
+   "note": "The Rambam's own words are only that he 'is not sworn about a half measure from Mount Sinai' (Oaths 5:7)."
+  },
+  {
+   "id": "p_sa_oath",
+   "authority": "shulchan_arukh",
+   "case": "oath_on_half",
+   "stance": "yesh",
+   "conditions": "The Torah forbids it, but he does not count as sworn about it from Sinai, so the oath takes hold.",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:6:1",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 239:20:1",
+    "Shulchan Arukh, Yoreh De'ah 238:4"
+   ],
+   "quote_he": "מיהו ברישא הנשבע שלא לאכול כל שהוא מנבילה וטרפה נראה גם מדברי התוס' שם דחייב על השבועה",
+   "note": "The Shulchan Arukh's own words are that he is liable, 'for he is not sworn from Mount Sinai about a half measure'. The Shach says that on this clause Tosafot agree with him, though they too hold that the Torah forbids a half measure. That this is so for the Shulchan Arukh as well he says at 239:20, where he speaks of the other half of the paragraph, an oath to eat it: 'though the Torah forbids a half measure'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_mishna_oath_yochanan__mishna_oath_rl",
+   "type": "alternative_reading",
+   "from": "p_mishna_oath_yochanan",
+   "to": "p_mishna_oath_rl",
+   "refs": [
+    "Shevuot 23b:19"
+   ],
+   "quote_he": "בשלמא רבי יוחנן לא אמר כריש לקיש",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_alternative_reading_shimon_oath_yochanan__shimon_oath",
+   "type": "alternative_reading",
+   "from": "p_shimon_oath_yochanan",
+   "to": "p_shimon_oath",
+   "refs": [
+    "Shevuot 24a:2"
+   ],
+   "quote_he": "אלא לרבי יוחנן, מאי טעמא דרבי שמעון דפטר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_alternative_reading_mishna_oath_rl_akiva__mishna_oath_rl",
+   "type": "alternative_reading",
+   "from": "p_mishna_oath_rl_akiva",
+   "to": "p_mishna_oath_rl",
+   "refs": [
+    "Shevuot 23b:18"
+   ],
+   "quote_he": "אי בסתם – אליבא דרבי עקיבא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_shimon_oath__shimon_any",
+   "type": "follows_from",
+   "from": "p_shimon_oath",
+   "to": "p_shimon_any",
+   "refs": [
+    "Shevuot 24a:2"
+   ],
+   "quote_he": "דתניא, רבי שמעון אומר: כל שהוא למכות",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_rl_oath__rl_general",
+   "type": "follows_from",
+   "from": "p_rl_oath",
+   "to": "p_rl_general",
+   "refs": [
+    "Yoma 74a:2"
+   ],
+   "quote_he": "כיון דאית ליה היתר מן התורה, קא חייל קרבן שבועה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rules_like_sa_oath__rambam_oath",
+   "type": "rules_like",
+   "from": "p_sa_oath",
+   "to": "p_rambam_oath",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 238:6:1"
+   ],
+   "quote_he": "וכתב הרמב\"ם בפ\"ה מהלכות שבועות",
+   "evidence": "commentator",
+   "according_to": "beit_yosef"
+  },
+  {
+   "id": "l_follows_from_meiri_oath__yochanan_oath_meiri",
+   "type": "follows_from",
+   "from": "p_meiri_oath",
+   "to": "p_yochanan_oath_meiri",
+   "refs": [
+    "Meiri on Yoma 73b:6"
+   ],
+   "quote_he": "ופירשנו הטעם שאף ר' יוחנן לא אמרה",
+   "evidence": "explicit"
+  }
+ ]
+}

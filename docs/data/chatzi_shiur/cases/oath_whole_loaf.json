@@ -1,0 +1,159 @@
+{
+ "case": {
+  "id": "oath_whole_loaf",
+  "title": "Oath on a whole loaf",
+  "summary": "A person swears that he will not eat this loaf, in words that mean the whole of it. He is liable only when he finishes it. May he eat a part?",
+  "refs": [
+   "Shulchan Arukh, Yoreh De'ah 238:10"
+  ],
+  "features": {
+   "ban": "own_oath"
+  },
+  "features_note": "The ban comes from his own oath: 'שבועה שלא אוכלנה' (Shulchan Arukh, Yoreh De'ah 238:10)."
+ },
+ "positions": [
+  {
+   "id": "p_tur_loaf",
+   "authority": "tur",
+   "case": "oath_whole_loaf",
+   "stance": "yesh",
+   "according_to": "bach",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:12:1",
+    "Tur, Yoreh Deah 238:1"
+   ],
+   "quote_he": "דמדמי לה לחצי שיעור אסור מן התורה",
+   "note": "The Tur says only that any amount is forbidden. The Shach reports that the Bach likens it to a half measure."
+  },
+  {
+   "id": "p_sa_loaf",
+   "authority": "shulchan_arukh",
+   "case": "oath_whole_loaf",
+   "stance": "yesh",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1",
+    "Shulchan Arukh, Yoreh De'ah 238:10"
+   ],
+   "quote_he": "שבועה שלא אוכלנה אינו חייב עד שיאכל כולה אבל אסור אפילו בכל שהוא. וכ\"כ מרן בשלחנו הטהור",
+   "note": "He gives the Shulchan Arukh's words as this very law: a part of the loaf is forbidden as a half measure, which is fit to join. In the same paragraph the Shulchan Arukh says that the man 'may eat part of it', and that is why a second oath, on any olive of the loaf, takes hold after the first. The Shach and the Mishneh LaMelech both ask how that second oath fits."
+  },
+  {
+   "id": "p_shach_loaf",
+   "authority": "siftei_kohen",
+   "case": "oath_whole_loaf",
+   "stance": "ein",
+   "conditions": "It is fully permitted: he swore only about the whole loaf.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:12:1"
+   ],
+   "quote_he": "דודאי ל\"ד לחצי שיעור",
+   "note": "One who swore about 'an olive' would surely not be barred from less, he says, and this is the same. He finds support in the wording of Rashi and the Ran. He also asks from the second oath: if a part is already forbidden as a half measure, and no oath takes hold on a half measure, as the Bach reads the Tur, how can a second oath about the same loaf take hold? He leaves the Tur's ruling for study."
+  },
+  {
+   "id": "p_mlm_loaf",
+   "authority": "mishneh_lamelech",
+   "case": "oath_whole_loaf",
+   "stance": "yesh",
+   "conditions": "Only by the view that an oath can take hold on a half measure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "ומיהו הראשון נ\"ל יותר",
+   "note": "He weighs two sides. By the first, a part of the loaf is forbidden, since it is fit to join up to the whole. By the second, a man who names his amount forbids himself only what he named. He prefers the first. He then finds the law in the Tur and the Shulchan Arukh, and says that it is not agreed on. A second oath about the loaf takes hold, by the Gemara. For the Rambam that is no trouble, since an oath takes hold on a half measure."
+  },
+  {
+   "id": "p_rashba_loaf",
+   "authority": "rashba",
+   "case": "oath_whole_loaf",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "ban": [
+      "own_oath"
+     ]
+    },
+    "text": "A part of the loaf cannot be forbidden to him under the law of a half measure, for then a second oath about the same loaf could not take hold."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "לדידהו לא יתכן לומר דהאומר שלא אוכלנה דאסור בכל שהוא מדין חצי שיעור",
+   "note": "The Mishneh LaMelech draws this out of the Rashba's responsum, and says it of Tosafot too. The Rashba is not quoted on the loaf itself."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_shach_loaf__tur_loaf",
+   "type": "opposes",
+   "from": "p_shach_loaf",
+   "to": "p_tur_loaf",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:12:1"
+   ],
+   "quote_he": "ולא ידעתי מנ\"ל הא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_opposes_shach_loaf__sa_loaf",
+   "type": "opposes",
+   "from": "p_shach_loaf",
+   "to": "p_sa_loaf",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:12:1"
+   ],
+   "quote_he": "כ\"כ הטור ולא ידעתי מנ\"ל הא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_opposes_mlm_loaf__rashba_loaf",
+   "type": "opposes",
+   "from": "p_mlm_loaf",
+   "to": "p_rashba_loaf",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "ומ\"מ נ\"ל שאין דין זה מוסכם",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_contradicts_tur_loaf__tur_oath",
+   "type": "contradicts",
+   "from": "p_tur_loaf",
+   "to": "p_tur_oath",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:12:1"
+   ],
+   "quote_he": "אמאי באמר אח\"כ שבועה שלא אוכל ככר זה חלה השניה",
+   "evidence": "commentator",
+   "raised_by": "siftei_kohen",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:12:1",
+     "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+    ],
+    "quote_he": "ועדיין צריך אני להתישב בכל זה",
+    "evidence": "commentator",
+    "according_to": "mishneh_lamelech",
+    "note": "Both rows are the Bach's readings of the Tur. The Shach leaves the question for study. The Mishneh LaMelech asks it too, and says that the Bach's reading of the oath on a half measure is not forced, but that he still needs to settle the matter."
+   }
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "case": {
+  "id": "oath_not_to_eat",
+  "title": "A ban he made himself",
+  "summary": "A person swears 'I will not eat', and eats less than an olive of permitted food. The oath meant a full olive. Is the smaller amount forbidden?",
+  "refs": [
+   "Shevuot 21b:5",
+   "Shevuot 22a:7"
+  ],
+  "features": {
+   "ban": "own_oath"
+  },
+  "features_note": "The ban comes from his own oath: 'איסור הבא מעצמו הוא' (Ran on Shevuot 9a:2)."
+ },
+ "positions": [
+  {
+   "id": "p_akiva_oath_any",
+   "authority": "r_akiva",
+   "case": "oath_not_to_eat",
+   "stance": "not_this_principle",
+   "conditions": "He is fully liable, for his words 'I will not eat' take in any amount.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 21b:7"
+   ],
+   "quote_he": "הואיל ומפרש חייב, סתם נמי חייב"
+  },
+  {
+   "id": "p_some_oath_permit",
+   "authority": "yesh_omrim_ran_shevuot",
+   "case": "oath_not_to_eat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "ban": [
+      "own_oath"
+     ]
+    },
+    "text": "It is fully permitted, not even forbidden by the Sages. The ban comes from himself, and he meant only an olive."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ran on Shevuot 9a:2"
+   ],
+   "quote_he": "וכיון שלא נתכוין אלא לכזית פחות מכזית היתר גמור הוא"
+  },
+  {
+   "id": "p_ran_oath_first",
+   "authority": "ran",
+   "case": "oath_not_to_eat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "ban": [
+      "own_oath"
+     ]
+    },
+    "text": "In his novellae he permitted it fully."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "mishneh_lamelech",
+   "status": "reversed",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "וכיון שלא נתכוון אלא לכזית פחות מכזית היתר גמור הוא",
+   "note": "The Mishneh LaMelech quotes the novellae at second hand, from the responsa of the Maharam Galanti."
+  },
+  {
+   "id": "p_ran_oath",
+   "authority": "ran",
+   "case": "oath_not_to_eat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Shevuot 9a:2"
+   ],
+   "quote_he": "ולמה לא יהא דין שבועות כדין שאר איסורין",
+   "note": "The bit is fit to join and make up an olive, so there is a ban here as in every other thing the Torah forbids. The Mishneh LaMelech reports him so: 'forbidden by the Torah' (Oaths 4:1:1). He says that he now agrees with the Rambam, 'though I did not write so in my novellae'."
+  },
+  {
+   "id": "p_ramban_oath",
+   "authority": "ramban",
+   "case": "oath_not_to_eat",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "ban": [
+      "own_oath"
+     ]
+    },
+    "text": "It is fully permitted, not even forbidden by the Sages."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "מותר לכתחלה לאכול פחות מכשיעור ואפילו איסור דרבנן ליכא"
+  },
+  {
+   "id": "p_rambam_oath_self",
+   "authority": "rambam",
+   "case": "oath_not_to_eat",
+   "stance": "yesh",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Oaths 4:1:2",
+    "Mishneh Torah, Oaths 4:1"
+   ],
+   "quote_he": "מכל מקום אסור הוא מן התורה כר\"י",
+   "note": "The Rambam says that he 'is like one who eats a half measure of carrion'."
+  },
+  {
+   "id": "p_sa_oath_self",
+   "authority": "shulchan_arukh",
+   "case": "oath_not_to_eat",
+   "stance": "yesh",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 238:1:1",
+    "Shulchan Arukh, Yoreh De'ah 238:1"
+   ],
+   "quote_he": "דחצי שיעור אסור מן התורה",
+   "note": "His words are 'forbidden in any amount'. The Taz gives the same reason."
+  },
+  {
+   "id": "p_beit_yosef_oath_self",
+   "authority": "beit_yosef",
+   "case": "oath_not_to_eat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 238:1:1"
+   ],
+   "quote_he": "כל שהוא נמי אסור כמו בכל האיסורים דקי\"ל (יומא עג:) דחצי שיעור אסור מן התורה"
+  },
+  {
+   "id": "p_gra_oath_self",
+   "authority": "gra",
+   "case": "oath_not_to_eat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Be'ur HaGra on Shulchan Arukh, Yoreh De'ah 238:1"
+   ],
+   "quote_he": "וכמו בכל איסורין דאסור מן התורה לר\"י ביומא",
+   "note": "He rejects what the Ran wrote in his novellae."
+  },
+  {
+   "id": "p_mlm_oath_self",
+   "authority": "mishneh_lamelech",
+   "case": "oath_not_to_eat",
+   "stance": "safek",
+   "conditions": {
+    "when": {
+     "ban": [
+      "own_oath"
+     ]
+    },
+    "text": "The doubt is only about a man's own oath, where he took on himself no more than an olive. In the other bans he has no doubt."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "במי שנשבע שלא יאכל אי אמרת דסתם אכילה היא בכזית א\"כ זה לא קיבל עליו שלא לאכול כי אם כזית ולמה יאסר בפחות מכזית",
+   "note": "He first reasons to permit it and then finds that the early authorities dispute it. He can explain the Rambam by the Ran's reasoning, but not by the Re'em's. We mark him unsure because he does not rule."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_contradicts_ran_oath__ran_oath_first",
+   "type": "contradicts",
+   "from": "p_ran_oath",
+   "to": "p_ran_oath_first",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Oaths 4:1:1"
+   ],
+   "quote_he": "שוב ראיתי להר\"ן בפ\"ג דשבועות שחזר בו ממ\"ש בחידושיו",
+   "evidence": "commentator",
+   "raised_by": "mishneh_lamelech",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ran on Shevuot 9a:2"
+    ],
+    "quote_he": "וכדבריו נ\"ל אע\"פ שלא כתבתי כן בחדושי",
+    "evidence": "explicit",
+    "according_to": "self",
+    "note": "He changed his mind."
+   }
+  },
+  {
+   "id": "l_opposes_ran_oath__some_oath_permit",
+   "type": "opposes",
+   "from": "p_ran_oath",
+   "to": "p_some_oath_permit",
+   "refs": [
+    "Ran on Shevuot 9a:2"
+   ],
+   "quote_he": "ויש מי שאומרים דאפילו איסורא נמי ליכא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rules_like_sa_oath_self__rambam_oath_self",
+   "type": "rules_like",
+   "from": "p_sa_oath_self",
+   "to": "p_rambam_oath_self",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 238:1:1"
+   ],
+   "quote_he": "וכ\"פ הרמב\"ם",
+   "evidence": "commentator",
+   "according_to": "beit_yosef"
+  },
+  {
+   "id": "l_follows_from_ran_oath__ran_verse",
+   "type": "follows_from",
+   "from": "p_ran_oath",
+   "to": "p_ran_verse",
+   "refs": [
+    "Ran on Shevuot 9a:2"
+   ],
+   "quote_he": "ולמה לא יהא דין שבועות כדין שאר איסורין",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_follows_from_gra_oath_self__yochanan_general",
+   "type": "follows_from",
+   "from": "p_gra_oath_self",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Be'ur HaGra on Shulchan Arukh, Yoreh De'ah 238:1"
+   ],
+   "quote_he": "דאסור מן התורה לר\"י ביומא",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "case": {
+  "id": "any_amount",
+  "title": "Lashes for any amount",
+  "summary": "One who eats untithed food gets lashes. The Sages need an olive. R. Shimon says any amount.",
+  "refs": [
+   "Makkot 17a:4",
+   "Makkot 17a:6",
+   "Shevuot 21b:5"
+  ],
+  "features": {
+   "ban": "food"
+  },
+  "features_note": "A forbidden food: 'כמה יאכל מן הטבל' (Makkot 17a:4)."
+ },
+ "positions": [
+  {
+   "id": "p_shimon_any",
+   "authority": "r_shimon",
+   "case": "any_amount",
+   "stance": "not_this_principle",
+   "conditions": "For lashes any amount is the full measure. An olive is needed only for an offering.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Makkot 17a:6"
+   ],
+   "quote_he": "כל שהוא למכות, לא אמרו כזית אלא לענין קרבן",
+   "note": "Reish Lakish's students differ on whether he and the Sages dispute flour too, or only a whole grain of wheat."
+  },
+  {
+   "id": "p_akiva_any",
+   "authority": "r_akiva",
+   "case": "any_amount",
+   "stance": "not_this_principle",
+   "conditions": "Perhaps for him too any amount brings lashes in all the Torah.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 21b:5"
+   ],
+   "quote_he": "כרבי שמעון סבירא ליה, דמחייב במשהו"
+  },
+  {
+   "id": "p_akiva_sages",
+   "authority": "r_akiva",
+   "case": "any_amount",
+   "stance": "not_this_principle",
+   "conditions": "He needs the full measure for lashes, like the Sages. Nothing is said of a ban without lashes.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Shevuot 21b:13"
+   ],
+   "quote_he": "בעלמא כרבנן סבירא ליה"
+  },
+  {
+   "id": "p_yochanan_any",
+   "authority": "r_yochanan",
+   "case": "any_amount",
+   "stance": "yesh",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shevuot 21b:5:3"
+   ],
+   "quote_he": "דחצי שיעור אסור מן התורה אתי שפיר כרבנן דבחצי שיעור ליכא מלקות אלא איסור בעלמא",
+   "note": "So his rule is a different question from R. Shimon's. The Ritva proves the same (Ritva on Yoma 74a:3)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_akiva_sages__akiva_any",
+   "type": "alternative_reading",
+   "from": "p_akiva_sages",
+   "to": "p_akiva_any",
+   "refs": [
+    "Shevuot 21b:13"
+   ],
+   "quote_he": "אלא לאו שמע מינה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_akiva_sages__mishna_oath_rl_akiva",
+   "type": "follows_from",
+   "from": "p_akiva_sages",
+   "to": "p_mishna_oath_rl_akiva",
+   "refs": [
+    "Shevuot 21b:13"
+   ],
+   "quote_he": "ואי סלקא דעתך בעלמא כרבי שמעון סבירא ליה, כל שהוא נמי מושבע ועומד מהר סיני הוא",
+   "evidence": "stam_attributes",
+   "note": "If any amount brought lashes for R. Akiva, he would be sworn from Sinai about any amount, and Reish Lakish could not explain the Mishna by him."
+  }
+ ]
+}

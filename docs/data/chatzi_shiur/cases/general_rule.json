@@ -1,0 +1,188 @@
+{
+ "case": {
+  "id": "general_rule",
+  "title": "The rule itself",
+  "summary": "A person eats less than the full measure of a food the Torah forbids. He gets no lashes and brings no offering. Has he done something the Torah forbids?",
+  "refs": [
+   "Yoma 73b:17",
+   "Yoma 74a:7"
+  ],
+  "features": {
+   "ban": "food"
+  },
+  "features_note": "This case holds each authority's words on the rule in general, so no feature is set except the ban: 'איסורא קא אכיל' (Yoma 74a:7)."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_general",
+   "authority": "r_yochanan",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yoma 74a:7"
+   ],
+   "quote_he": "רבי יוחנן אמר אסור מן התורה: כיון דחזי לאיצטרופי, איסורא קא אכיל",
+   "note": "His reason is that this bit is fit to join up to a full measure."
+  },
+  {
+   "id": "p_rl_general",
+   "authority": "reish_lakish",
+   "case": "general_rule",
+   "stance": "ein",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Yoma 74a:7"
+   ],
+   "quote_he": "אכילה אמר רחמנא, וליכא",
+   "note": "The Torah said 'eating', and less than the measure is not eating. The Gemara adds that he agrees the Sages forbid it (Yoma 73b:17)."
+  },
+  {
+   "id": "p_rashi_general",
+   "authority": "rashi",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Chullin 98a:8:2"
+   ],
+   "quote_he": "דחצי שיעור אסור מן התורה וחצי שיעור מנין ת\"ל כל חלב"
+  },
+  {
+   "id": "p_tosafot_general",
+   "authority": "tosafot",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Shabbat 91a:7:3"
+   ],
+   "quote_he": "הא קי\"ל כר' יוחנן דחצי שיעור אסור מן התורה"
+  },
+  {
+   "id": "p_rambam_general",
+   "authority": "rambam",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 14:2",
+    "Mishneh Torah, Forbidden Foods 3:6",
+    "Mishneh Torah, Forbidden Foods 4:16"
+   ],
+   "quote_he": "ואסור מן התורה לאכל כל שהוא מדבר האסור",
+   "note": "He adds lashes only for an olive, and lashes of rebellion for less. Elsewhere he uses the rule as a yardstick. One who eats the milk of an unclean animal is 'like one who eats a half measure, which the Torah forbids' (3:6), and small bits of several forbidden foods, which do not join, have 'the law of one who eats a half measure' (4:16)."
+  },
+  {
+   "id": "p_rashba_general",
+   "authority": "rashba",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Shabbat 91a:5"
+   ],
+   "quote_he": "ובפחות מכזית נמי איכא איסורא דאורייתא מדרבי יוחנן דאמר חצי שיעור דאורייתא וקיימא לן כותיה",
+   "note": "He speaks of less than an olive of unclean teruma."
+  },
+  {
+   "id": "p_chinukh_general",
+   "authority": "sefer_hachinukh",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Sefer HaChinukh 164:7",
+    "Sefer HaChinukh 12:4"
+   ],
+   "quote_he": "שחצי שעור דאוריתא הוא אסור",
+   "note": "He says it of part of a creeping thing, smaller than an olive. He says the same of chametz in a mixture (12:4)."
+  },
+  {
+   "id": "p_maggid_general",
+   "authority": "maggid_mishneh",
+   "case": "general_rule",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Leavened and Unleavened Bread 1:7:1"
+   ],
+   "quote_he": "וקיימא לן כרבי יוחנן. והוא כלל לכל מאכל אסור שבתורה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_yochanan_general__rl_general",
+   "type": "opposes",
+   "from": "p_yochanan_general",
+   "to": "p_rl_general",
+   "refs": [
+    "Yoma 74a:7"
+   ],
+   "quote_he": "ריש לקיש אמר: מותר מן התורה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_rashi_general__yochanan_general",
+   "type": "follows_from",
+   "from": "p_rashi_general",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Rashi on Shabbat 74a:3:2"
+   ],
+   "quote_he": "דקיימא לן חצי שיעור אסור מן התורה",
+   "evidence": "explicit",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_follows_from_tosafot_general__yochanan_general",
+   "type": "follows_from",
+   "from": "p_tosafot_general",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Tosafot on Shabbat 91a:7:3"
+   ],
+   "quote_he": "קי\"ל כר' יוחנן",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rules_like_rambam_general__yochanan_general",
+   "type": "rules_like",
+   "from": "p_rambam_general",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 1:7:1"
+   ],
+   "quote_he": "וקי\"ל כר\"י וכן פסקו כל הפוסקים",
+   "evidence": "commentator",
+   "according_to": "mishneh_lamelech"
+  },
+  {
+   "id": "l_follows_from_rashba_general__yochanan_general",
+   "type": "follows_from",
+   "from": "p_rashba_general",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Rashba on Shabbat 91a:5"
+   ],
+   "quote_he": "מדרבי יוחנן דאמר חצי שיעור דאורייתא וקיימא לן כותיה",
+   "evidence": "explicit"
+  }
+ ]
+}

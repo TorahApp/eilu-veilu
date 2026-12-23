@@ -1,0 +1,268 @@
+{
+ "id": "chatzi_shiur",
+ "he": "חצי שיעור",
+ "en": "Less than the full measure (chatzi shiur). The Torah punishes one who eats an olive of forbidden food, or a large date's bulk on Yom Kippur. Is less than that amount forbidden by the Torah? Every yes or no in this map answers that question. Yes: the Torah forbids it, with no lashes, no karet and no offering, and the rule of the half measure is a stated part of the reason, in the authority's own words or in the words of whoever reports him. The condition gives a limit, such as 'only where he means to finish', or says what follows for an oath. No, with no condition: the Torah permits it and only the Sages forbid it. Any other no says so in its condition, such as 'fully permitted' or 'not in a mixture'. A text that says only 'forbidden' is not marked yes by itself. It is a yes only where its author or a commentator says that the Torah forbids it, and the row names who says so. Split: yes in one setting and no in another, and the condition says which. Not this principle: the text rests on something else. For R. Shimon any amount already brings lashes, and for a Noahide there are no measures, so there the small amount is itself a full measure. A thing that is only likened to a half measure is also marked this way. The map covers the dispute of R. Yochanan and Reish Lakish, its verse and what the reason adds to the verse, Yom Kippur and feeding the sick, bites too far apart to join, one who means to finish, things forbidden for benefit, oaths, the nazir's grape seed, eating and keeping chametz, forbidden food in a pot, with permitted food or as a taste, a limb from a living animal, a mouse in vinegar, labour on Shabbat, and robbery and theft of less than a perutah. Left out: what the measures are and how big they are; nullification in a mixture, which has its own map, except where a source answers by a half measure; which things join with which as a law of its own, except where a source makes the answer here depend on it; and lashes and offerings in themselves, since all agree there are none for less than the measure. R. Shimon's lashes for any amount are recorded only to show that they are a different question.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "ban": [
+   "food",
+   "fast",
+   "benefit",
+   "keeping",
+   "labour",
+   "money",
+   "own_oath"
+  ],
+  "joins": [
+   "completes",
+   "not_meant",
+   "cannot"
+  ],
+  "form": [
+   "plain",
+   "mixed"
+  ],
+  "once_permitted": [
+   "yes",
+   "no"
+  ]
+ },
+ "feature_labels": {
+  "ban": {
+   "label": "what is forbidden",
+   "values": {
+    "food": "eating a forbidden food",
+    "fast": "eating on Yom Kippur",
+    "benefit": "benefit from a forbidden thing (איסורי הנאה)",
+    "keeping": "keeping chametz in the house",
+    "labour": "labour on Shabbat",
+    "money": "taking another's money",
+    "own_oath": "what he forbade himself by an oath"
+   }
+  },
+  "joins": {
+   "label": "will the bit join up to a full measure (חזי לאיצטרופי)",
+   "values": {
+    "completes": "he means to complete the measure",
+    "not_meant": "he shows that he does not mean to complete it",
+    "cannot": "it cannot join, since the bites are too far apart"
+   }
+  },
+  "form": {
+   "label": "is the forbidden thing by itself",
+   "values": {
+    "plain": "by itself (בעין)",
+    "mixed": "in a mixture (תערובת)"
+   }
+  },
+  "once_permitted": {
+   "label": "was it ever permitted (היתה לו שעת היתר)",
+   "values": {
+    "yes": "yes, before its time came",
+    "no": "no, never"
+   }
+  }
+ },
+ "search_terms": [
+  "חצי ה?שי?עור",
+  "כחצי שי?עור",
+  "פחות מכשי?עור",
+  "פחות משי?עור",
+  "לאי?צטרופי",
+  "(?:איסורא|אסור|אסורה) (?:איכא )?(?:אפילו |אפי' )?בכל שהוא",
+  "כל שהוא (?:הרי זה )?(?:אסור|דין תורה)",
+  "(?:אסור|לאכל|לגזל|לגנב|לגזול|לגנוב) (?:אפילו |אפי' )?כל שהוא",
+  "פחות מכזית",
+  "פחות משוה פרוטה"
+ ],
+ "cases": [
+  "general_rule",
+  "verse_and_reason",
+  "fat_verse",
+  "yom_kippur_eating",
+  "sick_yom_kippur",
+  "bites_far_apart",
+  "intends_to_finish",
+  "forbidden_benefit",
+  "oath_on_half",
+  "oath_to_eat_half",
+  "oath_not_to_eat",
+  "oath_whole_loaf",
+  "nazir_grape_seed",
+  "chametz_eating",
+  "chametz_eve",
+  "chametz_mixture",
+  "fat_in_pot",
+  "half_with_permitted",
+  "taste_only",
+  "limb_from_living",
+  "mouse_in_vinegar",
+  "selecting_shabbat",
+  "less_labour",
+  "keeping_chametz",
+  "robbery_less",
+  "theft_less",
+  "noahide_less",
+  "any_amount"
+ ],
+ "external_propositions": [],
+ "open_questions": [
+  {
+   "q": "Does Reish Lakish agree that the Torah forbids less than the measure on Yom Kippur? The Yerushalmi says that he 'agrees about Yom Kippur'. The Penei Moshe writes there only that it is 'forbidden'. Of benefit, the first of the three things that the Yerushalmi lists, he writes 'by the Torah', and we infer the same for Yom Kippur. The Bavli explains the Mishna for him by a ban of the Sages. We found no one who sets the two Talmuds side by side.",
+   "refs": [
+    "Jerusalem Talmud Terumot 6:1:4",
+    "Penei Moshe on Jerusalem Talmud Terumot 6:1:4:5",
+    "Penei Moshe on Jerusalem Talmud Terumot 6:1:4:6",
+    "Yoma 73b:17"
+   ]
+  },
+  {
+   "q": "Must the bit still be fit to join? R. Yochanan's reason is that it is. The Meiri takes this strictly: one who swears about a half measure shows that he will not join it, and only the Sages forbid it. The Ran keeps the Torah's ban even for bites that were too far apart to join. Neither speaks of the other's case.",
+   "refs": [
+    "Yoma 74a:7",
+    "Meiri on Yoma 73b:6",
+    "Ran on Yoma 3a:4"
+   ]
+  },
+  {
+   "q": "Why does the Rambam bring a verse for a crumb of chametz, when the Torah forbids less than the measure of every forbidden food? The Kesef Mishneh leaves it for study. The Maharalnach answers that chametz was once permitted and cannot be learned from fat. The Re'em says that the word 'eating' covers any amount.",
+   "refs": [
+    "Mishneh Torah, Leavened and Unleavened Bread 1:7",
+    "Kessef Mishneh on Mishneh Torah, Leavened and Unleavened Bread 1:7:1",
+    "Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 1:7:1"
+   ]
+  },
+  {
+   "q": "Does the Rambam hold that half a labour on Shabbat is forbidden by the Torah? He says that one who does half the measure of any labour is 'exempt' (18:23), and his rule is that wherever he writes 'exempt' the act is forbidden by the Sages (1:3). Yet the Mishneh LaMelech, commenting on the Rambam himself, writes that in all thirty-nine labours less than the measure is forbidden by the Torah, and the Mishnah Berurah says the same. Neither mentions these two rulings. The Chakham Tzvi has two answers. By one the Torah does not forbid half a labour at all, and by the other it does, since it is an act. He does not name the Rambam here. No row is filed for the Rambam here.",
+   "refs": [
+    "Mishneh Torah, Sabbath 18:23",
+    "Mishneh Torah, Sabbath 1:3",
+    "Mishneh LaMelech on Mishneh Torah, Sabbath 18:1:1",
+    "Mishnah Berurah 340:3",
+    "Chakham Tzvi 86:3"
+   ]
+  },
+  {
+   "q": "Fat dissolved in groats, with its taste there but less than an olive in every three eggs, is forbidden for the Rambam 'by the words of the Sages' (Forbidden Foods 15:2-3). He gives this as a law of taste. But one who eats a little of it also eats less than an olive of fat. Why is that not a half measure, which he says the Torah forbids (14:2)? The Kesef Mishneh places him with Rashi on taste, and does not speak of half measures. For chametz in a mixture the Kesef Mishneh writes, in one of his explanations, that for the Rambam it is a half measure forbidden by the Torah, and Sefer HaChinukh says that the Rambam and the Ramban agree on this. How do the two fit?",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 15:2",
+    "Mishneh Torah, Forbidden Foods 15:3",
+    "Mishneh Torah, Forbidden Foods 14:2",
+    "Kessef Mishneh on Mishneh Torah, Forbidden Foods 15:2:1",
+    "Kessef Mishneh on Mishneh Torah, Leavened and Unleavened Bread 1:6:6",
+    "Sefer HaChinukh 12:4"
+   ]
+  },
+  {
+   "q": "Does the Torah forbid less than the measure of a thing that the verse 'any fat' does not name? The Ran learns every ban from fat by the reason that the bit is fit to join. The Chakham Tzvi offers two answers and does not choose. By one, only bans of eating have the verse, and the reason is not enough for the rest. By the other, the reason holds for every ban, but only where a person does an act. He does not mention the Ran.",
+   "refs": [
+    "Tosafot on Yoma 74a:7:1",
+    "Ran on Shevuot 9a:2",
+    "Chakham Tzvi 86:3"
+   ]
+  },
+  {
+   "q": "What does Rav hold about a half measure? The Beit Yosef takes his words about a limb, 'it needs an olive', as speaking of lashes only. The Rashba says that we have not heard his view.",
+   "refs": [
+    "Chullin 102a:18",
+    "Beit Yosef, Yoreh De'ah 62:3:1",
+    "Rashba on Shevuot 23b:4"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Nedarim 17b:5",
+   "reason": "An oath on figs and grapes: a half measure brings no offering. This is about offerings only."
+  },
+  {
+   "ref": "Shevuot 29a:1",
+   "reason": "The same rule about an offering for a half measure in an oath. The Mishneh LaMelech (Oaths 4:1:1) first brings a proof from here that such a half measure is still forbidden, and then says that the proof does not decide it."
+  },
+  {
+   "ref": "Shabbat 71b:1",
+   "reason": "Whether learning of the sin after a half measure parts it from the next half. This is about offerings."
+  },
+  {
+   "ref": "Keritot 12b:18",
+   "reason": "The same question about offerings: does knowledge of a half measure count?"
+  },
+  {
+   "ref": "Chullin 108b:3",
+   "reason": "A half measure of meat and milk is named only as a reason for no lashes."
+  },
+  {
+   "ref": "Jerusalem Talmud Yoma 8:1:2",
+   "reason": "R. Ila gives the Bavli's answer to the Mishna, and does not say by whom the small amount is forbidden."
+  },
+  {
+   "ref": "Yoma 74a:5",
+   "reason": "A baraita says 'forbidden' where the punishment is karet, and the Gemara explains it of less than the measure. It does not say by whom that is forbidden."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 442:7",
+   "reason": "Dough in the cracks of a trough. The subject is clearing it away. The Taz (442:5) raises the half measure as a difficulty on all these laws: if chametz is cleared because one may come to eat it, less than an olive should need clearing too, since the Torah forbids eating it."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 14:4",
+   "reason": "A bit that swelled up to an olive is forbidden, with no lashes. The text does not say by whom, and does not name a half measure."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 7:16",
+   "reason": "Membranes and veins. He says first that the Sages forbid them, and only supposes that they may be like a half measure."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Foods 14:14",
+   "reason": "A pregnant woman who craves forbidden food gets less than the measure first. The text gives no reason and does not say by whom the small amount is forbidden."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 5:9",
+   "reason": "The nazir who swears about grape seed. The text turns on what he had in mind, and does not say whether less than an olive was forbidden to him before."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 4:14",
+   "reason": "An oath on figs and grapes: no offering for a half measure."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 4:15",
+   "reason": "The same, for an oath on nine and ten."
+  },
+  {
+   "ref": "Mishneh Torah, Offerings for Unintentional Transgressions 6:8",
+   "reason": "Whether learning of the sin parts one half measure from the next. This is about offerings."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 10:11",
+   "reason": "One who eats less than an olive of teruma repays it without the added fifth. This is about repayment."
+  },
+  {
+   "ref": "Mishneh Torah, Trespass 7:8",
+   "reason": "Using less than a perutah of what belongs to the Temple: one repays, with no added fifth and no offering. A half measure is not named."
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 18:24",
+   "reason": "When two half measures of carrying join for an offering."
+  },
+  {
+   "ref": "Mishneh Torah, Sabbath 18:28",
+   "reason": "Less than the measure carried in a vessel. The subject is whether he is liable for the vessel."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 238:9",
+   "reason": "An oath not to eat dust or grape seed. Less than an olive is \"exempt but forbidden\", and the text does not say by whom."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 6:1",
+   "reason": "Judges do not sit for less than a perutah. This is about the court, not the ban."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 161:1",
+   "reason": "Interest of less than a perutah. No commentator we read ties it to a half measure."
+  }
+ ]
+}

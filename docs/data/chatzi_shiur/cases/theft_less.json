@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "theft_less",
+  "title": "Stealing less than a perutah",
+  "summary": "A person steals something worth less than a perutah.",
+  "refs": [
+   "Mishneh Torah, Theft 1:2"
+  ],
+  "features": {
+   "ban": "money"
+  },
+  "features_note": "Money, by the Maggid Mishneh: 'בממון' (Maggid Mishneh on Theft 1:2:1)."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_theft",
+   "authority": "rambam",
+   "case": "theft_less",
+   "stance": "yesh",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Theft 1:2:1",
+    "Mishneh Torah, Theft 1:2"
+   ],
+   "quote_he": "ודין שוה פחות מפרוטה בממון כדין חצי שיעור באיסורין"
+  },
+  {
+   "id": "p_sma_theft",
+   "authority": "sma",
+   "case": "theft_less",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 348:1"
+   ],
+   "quote_he": "כן חצי שיעור לענין ממון ג\"כ אסור מן התורה"
+  },
+  {
+   "id": "p_sa_theft",
+   "authority": "shulchan_arukh",
+   "case": "theft_less",
+   "stance": "yesh",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 348:1",
+    "Shulchan Arukh, Choshen Mishpat 348:1"
+   ],
+   "quote_he": "כן חצי שיעור לענין ממון ג\"כ אסור מן התורה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rules_like_sa_theft__rambam_theft",
+   "type": "rules_like",
+   "from": "p_sa_theft",
+   "to": "p_rambam_theft",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 348:1:1"
+   ],
+   "quote_he": "כ\"כ הרמב\"ם ז\"ל בריש הלכות גניבה",
+   "evidence": "commentator",
+   "according_to": "beit_yosef"
+  }
+ ]
+}

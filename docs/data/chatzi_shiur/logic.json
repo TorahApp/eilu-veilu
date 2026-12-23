@@ -1,0 +1,2202 @@
+{
+ "principle": "chatzi_shiur",
+ "schema": {
+  "ban": [
+   "food",
+   "fast",
+   "benefit",
+   "keeping",
+   "labour",
+   "money",
+   "own_oath"
+  ],
+  "joins": [
+   "completes",
+   "not_meant",
+   "cannot"
+  ],
+  "form": [
+   "plain",
+   "mixed"
+  ],
+  "once_permitted": [
+   "yes",
+   "no"
+  ]
+ },
+ "feature_labels": {
+  "ban": {
+   "label": "what is forbidden",
+   "values": {
+    "food": "eating a forbidden food",
+    "fast": "eating on Yom Kippur",
+    "benefit": "benefit from a forbidden thing (איסורי הנאה)",
+    "keeping": "keeping chametz in the house",
+    "labour": "labour on Shabbat",
+    "money": "taking another's money",
+    "own_oath": "what he forbade himself by an oath"
+   }
+  },
+  "joins": {
+   "label": "will the bit join up to a full measure (חזי לאיצטרופי)",
+   "values": {
+    "completes": "he means to complete the measure",
+    "not_meant": "he shows that he does not mean to complete it",
+    "cannot": "it cannot join, since the bites are too far apart"
+   }
+  },
+  "form": {
+   "label": "is the forbidden thing by itself",
+   "values": {
+    "plain": "by itself (בעין)",
+    "mixed": "in a mixture (תערובת)"
+   }
+  },
+  "once_permitted": {
+   "label": "was it ever permitted (היתה לו שעת היתר)",
+   "values": {
+    "yes": "yes, before its time came",
+    "no": "no, never"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/ChatziShiur.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [
+  "p_tzvi_verse_eating",
+  "p_tzvi_verse_act",
+  "p_fat_creature",
+  "p_tzvi_labour_eating",
+  "p_tzvi_labour_act",
+  "p_tzvi_keeping_clear",
+  "p_tzvi_keeping_eating",
+  "p_tzvi_keeping_act"
+ ],
+ "frames": {
+  "baraita_yoma_74a_fat/r_yochanan": {
+   "authority": "baraita_yoma_74a_fat",
+   "reader": "r_yochanan",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_fat_yochanan"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "baraita_yoma_74a_fat/reish_lakish": {
+   "authority": "baraita_yoma_74a_fat",
+   "reader": "reish_lakish",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_fat_rl"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_yosef/plain": {
+   "authority": "beit_yosef",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_beit_yosef_oath_self"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gra/plain": {
+   "authority": "gra",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gra_oath_self"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "hagahot_ashri/mishneh_lamelech": {
+   "authority": "hagahot_ashri",
+   "reader": "mishneh_lamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_hagahot_labour"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "kesef_mishneh/plain": {
+   "authority": "kesef_mishneh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_kesef_chametz"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "magen_avraham/plain": {
+   "authority": "magen_avraham",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ma_hair"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "maggid_mishneh/plain": {
+   "authority": "maggid_mishneh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_maggid_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "maharalnach/mishneh_lamelech": {
+   "authority": "maharalnach",
+   "reader": "mishneh_lamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [],
+   "rows": [
+    "p_maharalnach_chametz",
+    "p_maharalnach_eve"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_maharalnach_chametz",
+     "p_maharalnach_eve"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "form"
+     ],
+     "fill": {
+      "chametz_eve.form": "mixed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "joins"
+     ],
+     "fill": {
+      "chametz_eating.joins": "cannot",
+      "chametz_eve.joins": "completes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "maharalnach/siftei_kohen": {
+   "authority": "maharalnach",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_maharalnach_oath_eat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "meiri/plain": {
+   "authority": "meiri",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "joins"
+   ],
+   "rows": [
+    "p_meiri_oath",
+    "p_meiri_oath_eat",
+    "p_meiri_selecting",
+    "p_meiri_sick",
+    "p_meiri_yk"
+   ],
+   "unplaced": [
+    "p_meiri_permitted",
+    "p_meiri_taste"
+   ],
+   "clashing_pairs": [
+    [
+     "p_meiri_yk",
+     "p_meiri_oath"
+    ],
+    [
+     "p_meiri_yk",
+     "p_meiri_oath_eat"
+    ],
+    [
+     "p_meiri_sick",
+     "p_meiri_oath"
+    ],
+    [
+     "p_meiri_sick",
+     "p_meiri_oath_eat"
+    ],
+    [
+     "p_meiri_oath",
+     "p_meiri_selecting"
+    ],
+    [
+     "p_meiri_oath_eat",
+     "p_meiri_selecting"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "joins"
+     ],
+     "fill": {
+      "oath_to_eat_half.joins": "completes",
+      "selecting_shabbat.joins": "cannot",
+      "yom_kippur_eating.joins": "cannot"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "ban"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "form"
+     ],
+     "fill": {
+      "oath_on_half.form": "plain",
+      "oath_to_eat_half.form": "plain",
+      "selecting_shabbat.form": "mixed",
+      "sick_yom_kippur.form": "mixed",
+      "yom_kippur_eating.form": "mixed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "once_permitted"
+     ],
+     "fill": {
+      "oath_on_half.once_permitted": "yes",
+      "oath_to_eat_half.once_permitted": "yes",
+      "selecting_shabbat.once_permitted": "no",
+      "sick_yom_kippur.once_permitted": "no",
+      "yom_kippur_eating.once_permitted": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_shevuot_22b/reish_lakish": {
+   "authority": "mishna_shevuot_22b",
+   "reader": "reish_lakish",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_oath_rl",
+    "p_mishna_oath_rl_akiva"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_yoma_73b/plain #p_mishna_yk": {
+   "authority": "mishna_yoma_73b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_mishna_yk"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_yoma_73b/plain #p_mishna_yk_rl": {
+   "authority": "mishna_yoma_73b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_mishna_yk_rl"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_yk_rl"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishnah_berurah/plain": {
+   "authority": "mishnah_berurah",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mb_hair"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishneh_lamelech/plain": {
+   "authority": "mishneh_lamelech",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "ban"
+   ],
+   "rows": [
+    "p_mlm_labour",
+    "p_mlm_loaf",
+    "p_mlm_oath_self"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_mlm_oath_self",
+     "p_mlm_loaf"
+    ],
+    [
+     "p_mlm_oath_self",
+     "p_mlm_labour"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "joins"
+     ],
+     "fill": {
+      "less_labour.joins": "completes",
+      "oath_not_to_eat.joins": "cannot",
+      "oath_whole_loaf.joins": "completes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "form"
+     ],
+     "fill": {
+      "less_labour.form": "plain",
+      "oath_not_to_eat.form": "mixed",
+      "oath_whole_loaf.form": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "once_permitted"
+     ],
+     "fill": {
+      "less_labour.once_permitted": "yes",
+      "oath_not_to_eat.once_permitted": "no",
+      "oath_whole_loaf.once_permitted": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/plain": {
+   "authority": "r_yochanan",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/meiri": {
+   "authority": "r_yochanan",
+   "reader": "meiri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "joins"
+   ],
+   "rows": [
+    "p_yochanan_general",
+    "p_yochanan_oath_meiri"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_yochanan_oath_meiri",
+     "p_yochanan_general"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "joins"
+     ],
+     "fill": {
+      "general_rule.joins": "cannot"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "form"
+     ],
+     "fill": {
+      "general_rule.form": "plain",
+      "oath_on_half.form": "mixed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "once_permitted"
+     ],
+     "fill": {
+      "general_rule.once_permitted": "yes",
+      "oath_on_half.once_permitted": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/rashba": {
+   "authority": "r_yochanan",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_general",
+    "p_yochanan_oath_rashba"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/ri": {
+   "authority": "r_yochanan",
+   "reader": "ri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_fat_ri",
+    "p_yochanan_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/ritva": {
+   "authority": "r_yochanan",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_fat_ritva",
+    "p_yochanan_general",
+    "p_yochanan_oath_ritva",
+    "p_yochanan_verse_ritva"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/tosafot": {
+   "authority": "r_yochanan",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_any",
+    "p_yochanan_general",
+    "p_yochanan_oath_eat",
+    "p_yochanan_oath_mere",
+    "p_yochanan_verse_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_yochanan/tosafot_yeshanim": {
+   "authority": "r_yochanan",
+   "reader": "tosafot_yeshanim",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yochanan_general",
+    "p_yochanan_verse_yeshanim"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_chametz",
+    "p_rambam_general",
+    "p_rambam_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/beit_yosef": {
+   "authority": "rambam",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_chametz",
+    "p_rambam_general",
+    "p_rambam_limb",
+    "p_rambam_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/kesef_mishneh": {
+   "authority": "rambam",
+   "reader": "kesef_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_chametz",
+    "p_rambam_general",
+    "p_rambam_mixture",
+    "p_rambam_oath",
+    "p_rambam_oath_eat",
+    "p_rambam_oath_self",
+    "p_rambam_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/maggid_mishneh": {
+   "authority": "rambam",
+   "reader": "maggid_mishneh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_chametz",
+    "p_rambam_general",
+    "p_rambam_theft",
+    "p_rambam_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/sefer_hachinukh": {
+   "authority": "rambam",
+   "reader": "sefer_hachinukh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rambam_chametz",
+    "p_rambam_general",
+    "p_rambam_mixture_chinukh",
+    "p_rambam_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/mishneh_lamelech": {
+   "authority": "ramban",
+   "reader": "mishneh_lamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "ban"
+   ],
+   "rows": [
+    "p_ramban_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/rosh": {
+   "authority": "ramban",
+   "reader": "rosh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ramban_sick"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/sefer_hachinukh": {
+   "authority": "ramban",
+   "reader": "sefer_hachinukh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ramban_mixture"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ran/plain": {
+   "authority": "ran",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ran_apart",
+    "p_ran_mixture",
+    "p_ran_mouse",
+    "p_ran_oath",
+    "p_ran_pot",
+    "p_ran_sick",
+    "p_ran_verse"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/plain": {
+   "authority": "rashba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/beit_yosef": {
+   "authority": "rashba",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_general",
+    "p_rashba_taste"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/mishneh_lamelech": {
+   "authority": "rashba",
+   "reader": "mishneh_lamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "ban"
+   ],
+   "rows": [
+    "p_rashba_general",
+    "p_rashba_loaf",
+    "p_rashba_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rashba_oath",
+     "p_rashba_loaf"
+    ],
+    [
+     "p_rashba_loaf",
+     "p_rashba_general"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "ban"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "joins"
+     ],
+     "fill": {
+      "general_rule.joins": "cannot",
+      "oath_on_half.joins": "cannot",
+      "oath_whole_loaf.joins": "completes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "form"
+     ],
+     "fill": {
+      "general_rule.form": "mixed",
+      "oath_on_half.form": "mixed",
+      "oath_whole_loaf.form": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "once_permitted"
+     ],
+     "fill": {
+      "general_rule.once_permitted": "no",
+      "oath_on_half.once_permitted": "no",
+      "oath_whole_loaf.once_permitted": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/siftei_kohen": {
+   "authority": "rashba",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_general",
+    "p_rashba_oath_eat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/turei_zahav": {
+   "authority": "rashba",
+   "reader": "turei_zahav",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashba_general",
+    "p_rashba_mouse"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashi/plain": {
+   "authority": "rashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashi_general",
+    "p_rashi_pot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/plain": {
+   "authority": "rav_ashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ashi_pot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/ramban": {
+   "authority": "rav_ashi",
+   "reader": "ramban",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ashi_pot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/tosafot": {
+   "authority": "rav_ashi",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ashi_pot",
+    "p_ashi_seed_tosafot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_yosef/rashi": {
+   "authority": "rav_yosef",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_yosef_selecting"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reem/mishneh_lamelech": {
+   "authority": "reem",
+   "reader": "mishneh_lamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_reem_chametz",
+    "p_reem_eve",
+    "p_reem_verse"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/plain": {
+   "authority": "reish_lakish",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rl_general",
+    "p_rl_oath",
+    "p_rl_oath_eat",
+    "p_rl_yk_bavli"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "reish_lakish/penei_moshe": {
+   "authority": "reish_lakish",
+   "reader": "penei_moshe",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "ban",
+    "joins"
+   ],
+   "rows": [
+    "p_rl_benefit",
+    "p_rl_finish",
+    "p_rl_general",
+    "p_rl_oath",
+    "p_rl_oath_eat",
+    "p_rl_yk_yerushalmi"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rl_yk_yerushalmi",
+     "p_rl_general"
+    ],
+    [
+     "p_rl_yk_yerushalmi",
+     "p_rl_oath"
+    ],
+    [
+     "p_rl_yk_yerushalmi",
+     "p_rl_oath_eat"
+    ],
+    [
+     "p_rl_finish",
+     "p_rl_general"
+    ],
+    [
+     "p_rl_finish",
+     "p_rl_oath"
+    ],
+    [
+     "p_rl_finish",
+     "p_rl_oath_eat"
+    ],
+    [
+     "p_rl_benefit",
+     "p_rl_general"
+    ],
+    [
+     "p_rl_benefit",
+     "p_rl_oath"
+    ],
+    [
+     "p_rl_benefit",
+     "p_rl_oath_eat"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "joins"
+     ],
+     "fill": {
+      "forbidden_benefit.joins": "completes",
+      "general_rule.joins": "cannot",
+      "oath_on_half.joins": "cannot",
+      "oath_to_eat_half.joins": "cannot",
+      "yom_kippur_eating.joins": "completes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "form"
+     ],
+     "fill": {
+      "forbidden_benefit.form": "mixed",
+      "general_rule.form": "plain",
+      "intends_to_finish.form": "mixed",
+      "oath_on_half.form": "plain",
+      "oath_to_eat_half.form": "plain",
+      "yom_kippur_eating.form": "mixed"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "once_permitted"
+     ],
+     "fill": {
+      "forbidden_benefit.once_permitted": "no",
+      "general_rule.once_permitted": "yes",
+      "intends_to_finish.once_permitted": "no",
+      "oath_on_half.once_permitted": "yes",
+      "oath_to_eat_half.once_permitted": "yes",
+      "yom_kippur_eating.once_permitted": "no"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/rashba": {
+   "authority": "ri",
+   "reader": "rashba",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ri_taste"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/ritva #p_rif_mixture_sages": {
+   "authority": "rif",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [
+    "p_rif_mixture_sages"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "form"
+   ],
+   "rows": [
+    "p_rif_mixture_sages"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/ritva #p_rif_mixture_torah": {
+   "authority": "rif",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [
+    "p_rif_mixture_torah"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rif_mixture_torah"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ritva/plain": {
+   "authority": "ritva",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ritva_apart",
+    "p_ritva_mouse",
+    "p_ritva_seed",
+    "p_ritva_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/plain": {
+   "authority": "rosh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rosh_seed",
+    "p_rosh_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sefer_hachinukh/plain": {
+   "authority": "sefer_hachinukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chinukh_general",
+    "p_chinukh_mixture",
+    "p_chinukh_robbery",
+    "p_chinukh_sick"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/beit_yosef": {
+   "authority": "shulchan_arukh",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sa_mouse",
+    "p_sa_sick",
+    "p_sa_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/mishneh_lamelech": {
+   "authority": "shulchan_arukh",
+   "reader": "mishneh_lamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sa_loaf"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/siftei_kohen": {
+   "authority": "shulchan_arukh",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sa_oath",
+    "p_sa_oath_eat",
+    "p_sa_oath_self",
+    "p_sa_pot"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/sma": {
+   "authority": "shulchan_arukh",
+   "reader": "sma",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sa_robbery",
+    "p_sa_theft"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "siftei_kohen/plain": {
+   "authority": "siftei_kohen",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [],
+   "rows": [
+    "p_shach_loaf",
+    "p_shach_oath_eat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_shach_oath_eat",
+     "p_shach_loaf"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "ban"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "joins"
+     ],
+     "fill": {
+      "oath_to_eat_half.joins": "cannot",
+      "oath_whole_loaf.joins": "completes"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "form"
+     ],
+     "fill": {
+      "oath_to_eat_half.form": "mixed",
+      "oath_whole_loaf.form": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "once_permitted"
+     ],
+     "fill": {
+      "oath_to_eat_half.once_permitted": "no",
+      "oath_whole_loaf.once_permitted": "yes"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "sma/plain": {
+   "authority": "sma",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sma_robbery",
+    "p_sma_theft"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tosafot_general"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/mishneh_lamelech": {
+   "authority": "tosafot",
+   "reader": "mishneh_lamelech",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tosafot_general",
+    "p_tosafot_oath_mlm"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/siftei_kohen": {
+   "authority": "tosafot",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tosafot_general",
+    "p_tosafot_oath_eat",
+    "p_tosafot_oath_shach"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tur/bach": {
+   "authority": "tur",
+   "reader": "bach",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tur_loaf",
+    "p_tur_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tur/beit_yosef": {
+   "authority": "tur",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tur_limb",
+    "p_tur_yk"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "turei_zahav/plain": {
+   "authority": "turei_zahav",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_taz_limb",
+    "p_taz_mouse"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "yesh_omrim_meiri_pesachim/meiri": {
+   "authority": "yesh_omrim_meiri_pesachim",
+   "reader": "meiri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_some_permitted"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "yesh_omrim_ran_shevuot/ran": {
+   "authority": "yesh_omrim_ran_shevuot",
+   "reader": "ran",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "ban"
+   ],
+   "rows": [
+    "p_some_oath_permit"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_contradicts_meiri_yk__meiri_oath": {
+   "kind": "answered",
+   "separation": "unnamed",
+   "features": [
+    "ban"
+   ],
+   "by": "values",
+   "frames": {
+    "p_meiri_yk": "fits",
+    "p_meiri_oath": "fits"
+   }
+  },
+  "l_contradicts_ran_oath__ran_oath_first": {
+   "kind": "dropped_end",
+   "row": "p_ran_oath_first",
+   "separation": "outside_schema",
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "bites_far_apart.ban",
+     "verse_and_reason.ban"
+    ]
+   }
+  },
+  "l_contradicts_rl_yk_bavli__rl_oath": {
+   "kind": "answered",
+   "separation": "no_clash"
+  },
+  "l_contradicts_tur_loaf__tur_oath": {
+   "kind": "unresolved",
+   "separation": "no_clash"
+  }
+ },
+ "drops": [
+  {
+   "row": "p_chisda_selecting",
+   "frame": "rav_chisda/plain",
+   "reading": {
+    "authority": "rav_chisda",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "ban",
+    "joins",
+    "form",
+    "once_permitted"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_fat_koy",
+   "frame": "baraita_yoma_74a_fat/plain",
+   "reading": {
+    "authority": "baraita_yoma_74a_fat",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "ban",
+    "joins",
+    "form",
+    "once_permitted"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_ran_oath_first",
+   "frame": "ran/mishneh_lamelech",
+   "reading": {
+    "authority": "ran",
+    "reader": "mishneh_lamelech",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "ban"
+   ],
+   "on": "named",
+   "fill": {
+    "bites_far_apart.ban": "benefit",
+    "verse_and_reason.ban": "benefit"
+   },
+   "core": []
+  },
+  {
+   "row": "p_rl_yk_permitted",
+   "frame": "reish_lakish/ritva",
+   "reading": {
+    "authority": "reish_lakish",
+    "reader": "ritva",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "ban",
+    "joins",
+    "form",
+    "once_permitted"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "general_rule.joins",
+   "value": "cannot",
+   "needed_by": [
+    "r_yochanan/meiri",
+    "reish_lakish/penei_moshe"
+   ]
+  },
+  {
+   "slot": "chametz_eve.form",
+   "value": "mixed",
+   "needed_by": [
+    "maharalnach/mishneh_lamelech"
+   ]
+  },
+  {
+   "slot": "forbidden_benefit.joins",
+   "value": "completes",
+   "needed_by": [
+    "reish_lakish/penei_moshe"
+   ]
+  },
+  {
+   "slot": "less_labour.joins",
+   "value": "completes",
+   "needed_by": [
+    "mishneh_lamelech/plain"
+   ]
+  },
+  {
+   "slot": "oath_not_to_eat.joins",
+   "value": "cannot",
+   "needed_by": [
+    "mishneh_lamelech/plain"
+   ]
+  },
+  {
+   "slot": "oath_on_half.joins",
+   "value": "cannot",
+   "needed_by": [
+    "reish_lakish/penei_moshe"
+   ]
+  },
+  {
+   "slot": "oath_to_eat_half.joins",
+   "value": "cannot",
+   "needed_by": [
+    "reish_lakish/penei_moshe"
+   ]
+  },
+  {
+   "slot": "oath_to_eat_half.joins",
+   "value": "completes",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "oath_whole_loaf.joins",
+   "value": "completes",
+   "needed_by": [
+    "mishneh_lamelech/plain"
+   ]
+  },
+  {
+   "slot": "selecting_shabbat.joins",
+   "value": "cannot",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "yom_kippur_eating.joins",
+   "value": "cannot",
+   "needed_by": [
+    "meiri/plain"
+   ]
+  },
+  {
+   "slot": "yom_kippur_eating.joins",
+   "value": "completes",
+   "needed_by": [
+    "reish_lakish/penei_moshe"
+   ]
+  }
+ ]
+}

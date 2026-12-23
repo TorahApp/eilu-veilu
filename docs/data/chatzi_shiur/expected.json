@@ -1,0 +1,266 @@
+{
+ "candidates": {
+  "answered": [
+   "p_ran_apart vs p_ran_oath_first (same_authority)",
+   "p_ran_mixture vs p_ran_oath_first (same_authority)",
+   "p_ran_mouse vs p_ran_oath_first (same_authority)",
+   "p_ran_oath_first vs p_ran_pot (same_authority)",
+   "p_ran_oath_first vs p_ran_sick (same_authority)",
+   "p_ran_oath_first vs p_ran_verse (same_authority)",
+   "p_ran_oath_first vs p_ran_verse<=p_yochanan_general (inherited)"
+  ],
+  "explained": [
+   "p_fat_koy vs p_fat_yochanan<=p_yochanan_general (inherited)",
+   "p_fat_rl vs p_fat_yochanan<=p_yochanan_general (inherited)",
+   "p_maharalnach_chametz vs p_maharalnach_eve (same_authority)",
+   "p_meiri_oath vs p_meiri_sick (same_authority)",
+   "p_meiri_oath<=p_yochanan_oath_meiri vs p_meiri_sick (inherited)",
+   "p_mlm_labour vs p_mlm_oath_self (same_authority)",
+   "p_mlm_labour<=p_yochanan_general vs p_mlm_oath_self (inherited)",
+   "p_mlm_loaf vs p_mlm_oath_self (same_authority)",
+   "p_rashba_general vs p_rashba_loaf (same_authority)",
+   "p_rashba_general<=p_yochanan_general vs p_rashba_loaf (inherited)",
+   "p_rashba_loaf vs p_rashba_oath (same_authority)",
+   "p_rl_benefit vs p_rl_general (same_authority)",
+   "p_rl_benefit vs p_rl_oath (same_authority)",
+   "p_rl_benefit vs p_rl_oath_eat (same_authority)",
+   "p_rl_benefit vs p_rl_yk_bavli (same_authority)",
+   "p_rl_finish vs p_rl_oath (same_authority)",
+   "p_rl_finish vs p_rl_oath_eat (same_authority)",
+   "p_rl_finish vs p_rl_yk_bavli (same_authority)",
+   "p_rl_general vs p_rl_yk_yerushalmi (same_authority)",
+   "p_rl_oath vs p_rl_yk_yerushalmi (same_authority)",
+   "p_rl_oath_eat vs p_rl_yk_yerushalmi (same_authority)",
+   "p_shach_loaf vs p_shach_oath_eat (same_authority)",
+   "p_tzvi_keeping_act vs p_tzvi_labour_act (same_authority)",
+   "p_tzvi_keeping_act vs p_tzvi_verse_act (same_authority)",
+   "p_tzvi_keeping_clear vs p_tzvi_labour_eating (same_authority)",
+   "p_tzvi_keeping_eating vs p_tzvi_labour_act (same_authority)",
+   "p_tzvi_keeping_eating vs p_tzvi_verse_act (same_authority)",
+   "p_tzvi_labour_eating vs p_tzvi_verse_act (same_authority)"
+  ],
+  "false_positive": [],
+  "unanswered": [
+   "p_chisda_selecting vs p_chisda_selecting_tosafot (link_structure)",
+   "p_meiri_oath_eat vs p_meiri_selecting (same_authority)",
+   "p_meiri_oath_eat vs p_meiri_sick (same_authority)",
+   "p_meiri_oath_eat vs p_meiri_yk (same_authority)"
+  ],
+  "unchecked": [
+   "p_meiri_oath vs p_meiri_permitted (same_authority)",
+   "p_meiri_oath vs p_meiri_selecting (same_authority)",
+   "p_meiri_oath vs p_meiri_taste (same_authority)",
+   "p_meiri_oath<=p_yochanan_oath_meiri vs p_meiri_permitted (inherited)",
+   "p_meiri_oath<=p_yochanan_oath_meiri vs p_meiri_selecting (inherited)",
+   "p_meiri_oath<=p_yochanan_oath_meiri vs p_meiri_taste (inherited)",
+   "p_meiri_oath_eat vs p_meiri_permitted (same_authority)",
+   "p_meiri_oath_eat vs p_meiri_taste (same_authority)",
+   "p_meiri_permitted vs p_meiri_selecting (same_authority)",
+   "p_meiri_permitted vs p_meiri_sick (same_authority)",
+   "p_meiri_permitted vs p_meiri_yk (same_authority)",
+   "p_meiri_selecting vs p_meiri_taste (same_authority)",
+   "p_meiri_sick vs p_meiri_taste (same_authority)",
+   "p_meiri_taste vs p_meiri_yk (same_authority)",
+   "p_rl_finish vs p_rl_general (same_authority)",
+   "p_tzvi_keeping_act vs p_tzvi_verse_eating (same_authority)",
+   "p_tzvi_keeping_clear vs p_tzvi_verse_eating (same_authority)",
+   "p_tzvi_keeping_eating vs p_tzvi_verse_eating (same_authority)",
+   "p_tzvi_labour_act vs p_tzvi_verse_eating (same_authority)",
+   "p_tzvi_labour_eating vs p_tzvi_verse_eating (same_authority)",
+   "p_yochanan_general vs p_yochanan_oath_meiri (same_authority)"
+  ]
+ },
+ "contradicts": {
+  "l_contradicts_meiri_yk__meiri_oath": {
+   "cited": false,
+   "found": true,
+   "kind": "unchecked",
+   "raised_by": "stam",
+   "rule": "same_authority"
+  },
+  "l_contradicts_ran_oath__ran_oath_first": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "mishneh_lamelech",
+   "rule": null
+  },
+  "l_contradicts_rl_yk_bavli__rl_oath": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "stam",
+   "rule": null
+  },
+  "l_contradicts_tur_loaf__tur_oath": {
+   "cited": false,
+   "found": false,
+   "kind": null,
+   "raised_by": "siftei_kohen",
+   "rule": null
+  }
+ },
+ "cross_principle": {
+  "external_conflicts": [],
+  "inherited": [],
+  "shared_authorities": [
+   "beit_yosef",
+   "gra",
+   "kesef_mishneh",
+   "magen_avraham",
+   "maggid_mishneh",
+   "mar_bar_rav_ashi",
+   "meiri",
+   "mishnah_berurah",
+   "mishneh_lamelech",
+   "r_akiva",
+   "r_shimon",
+   "r_yochanan",
+   "rambam",
+   "ramban",
+   "ran",
+   "rashba",
+   "rashi",
+   "rav",
+   "rav_ashi",
+   "rav_chisda",
+   "rav_papa",
+   "rav_yosef",
+   "reish_lakish",
+   "rema",
+   "ri",
+   "rif",
+   "ritva",
+   "rosh",
+   "sefer_hachinukh",
+   "shulchan_arukh",
+   "siftei_kohen",
+   "sma",
+   "tosafot",
+   "tur",
+   "turei_zahav"
+  ]
+ },
+ "logic": {
+  "beyond_schema": [],
+  "contradicts": {
+   "l_contradicts_meiri_yk__meiri_oath": {
+    "kind": "answered",
+    "separation": "unnamed",
+    "features": [
+     "ban"
+    ],
+    "by": "values",
+    "frames": {
+     "p_meiri_yk": "fits",
+     "p_meiri_oath": "fits"
+    }
+   },
+   "l_contradicts_ran_oath__ran_oath_first": {
+    "kind": "dropped_end",
+    "row": "p_ran_oath_first",
+    "separation": "outside_schema",
+    "reinstated": {
+     "kind": "conflicts_unless_filled",
+     "on": "named",
+     "against": [],
+     "fills": [
+      "bites_far_apart.ban",
+      "verse_and_reason.ban"
+     ]
+    }
+   },
+   "l_contradicts_rl_yk_bavli__rl_oath": {
+    "kind": "answered",
+    "separation": "no_clash"
+   },
+   "l_contradicts_tur_loaf__tur_oath": {
+    "kind": "unresolved",
+    "separation": "no_clash"
+   }
+  },
+  "drops": {
+   "p_ran_oath_first": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "bites_far_apart.ban",
+     "verse_and_reason.ban"
+    ]
+   }
+  },
+  "fill_queue_top": [
+   "general_rule.joins",
+   "chametz_eve.form",
+   "forbidden_benefit.joins",
+   "less_labour.joins",
+   "oath_not_to_eat.joins",
+   "oath_on_half.joins",
+   "oath_to_eat_half.joins",
+   "oath_whole_loaf.joins",
+   "selecting_shabbat.joins",
+   "yom_kippur_eating.joins"
+  ],
+  "frames": {
+   "maharalnach/mishneh_lamelech": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{form}: 1 fills",
+     "{joins}: 2 fills"
+    ]
+   },
+   "meiri/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{joins}: 3 fills",
+     "{ban}: 0 fills",
+     "{form}: 5 fills",
+     "{once_permitted}: 5 fills"
+    ]
+   },
+   "mishneh_lamelech/plain": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{joins}: 3 fills",
+     "{form}: 3 fills",
+     "{once_permitted}: 3 fills"
+    ]
+   },
+   "r_yochanan/meiri": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{joins}: 1 fills",
+     "{form}: 2 fills",
+     "{once_permitted}: 2 fills"
+    ]
+   },
+   "rashba/mishneh_lamelech": {
+    "verdict": "fits",
+    "sets": [
+     "{ban}: 0 fills",
+     "{joins}: 3 fills",
+     "{form}: 3 fills",
+     "{once_permitted}: 3 fills"
+    ]
+   },
+   "reish_lakish/penei_moshe": {
+    "verdict": "fits_if_filled",
+    "sets": [
+     "{joins}: 5 fills",
+     "{form}: 6 fills",
+     "{once_permitted}: 6 fills"
+    ]
+   },
+   "siftei_kohen/plain": {
+    "verdict": "fits",
+    "sets": [
+     "{ban}: 0 fills",
+     "{joins}: 2 fills",
+     "{form}: 2 fills",
+     "{once_permitted}: 2 fills"
+    ]
+   }
+  }
+ }
+}

@@ -69,6 +69,7 @@ REQUIRED = {
 }
 OPTIONAL_SECTIONS = {"external_propositions"}
 TRACTATE = f"({'|'.join(TRACTATES)})"
+YERUSHALMI = f"Jerusalem Talmud ({TRACTATE}|Challah|Terumot)"  # Challah and Terumot have no Bavli
 MISHNEH_TORAH = r"Mishneh Torah, [A-Z][A-Za-z', ]+"
 SA_SECTION = "(Orach Chayim|Yoreh De'ah|Even HaEzer|Choshen Mishpat)"
 SHULCHAN_ARUKH = f"Shulchan Arukh, {SA_SECTION}"
@@ -80,15 +81,15 @@ REF = re.compile("^(" + "|".join([
     # Commentary printed on the Talmud page (Ran on Nedarim): daf, Gemara segment, comment.
     rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
     # Ran (e.g. Gittin), Nimukei Yosef, Shiltei HaGiborim and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
-    rf"(Ran|Nimukei Yosef|Shiltei HaGiborim|Tosafot Rid|Tosafot HaRosh|Shita Mekubetzet|Rabbeinu Yonah|Rashba|Ritva|Meiri|Rav Nissim Gaon) on {TRACTATE} \d+[ab]:\d+",
+    rf"(Ran|Nimukei Yosef|Shiltei HaGiborim|Tosafot Rid|Tosafot HaRosh|Tosafot Yeshanim|Shita Mekubetzet|Rabbeinu Yonah|Rashba|Ritva|Meiri|Rav Nissim Gaon) on {TRACTATE} \d+[ab]:\d+",
     # The Ba'al HaMaor and the Ramban's answers to him: folio of the Rif, then paragraph
     rf"(HaMaor HaKatan|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",
     rf"Rambam on Mishnah {TRACTATE} \d+:\d+:\d+",  # chapter, mishna, comment
-    rf"Jerusalem Talmud ({TRACTATE}|Challah) \d+:\d+:\d+",  # chapter, halakha, segment; Challah has no Bavli
-    rf"Penei Moshe on Jerusalem Talmud {TRACTATE} \d+:\d+:\d+:\d+",  # the same, then comment
+    rf"{YERUSHALMI} \d+:\d+:\d+",  # chapter, halakha, segment
+    rf"Penei Moshe on {YERUSHALMI} \d+:\d+:\d+:\d+",  # and his comment
     r"Ramban on (Genesis|Exodus|Leviticus|Numbers|Deuteronomy) \d+:\d+:\d+",  # chapter, verse, comment
     r"(Sefer HaChinukh|Hasagot HaRamban on Sefer HaMitzvot, (Positive|Negative) Commandments) \d+:\d+",  # mitzvah, paragraph
-    r"Shibbolei HaLeket \d+:\d+",  # siman, paragraph
+    r"(Shibbolei HaLeket|Chakham Tzvi) \d+:\d+",  # siman, paragraph
     rf"Rif {TRACTATE} \d+[ab]:\d+",  # folio of the Rif, then paragraph
     rf"Rosh on {TRACTATE} \d+:\d+:\d+",  # chapter, siman, paragraph
     rf"Tur, ({SA_SECTION}|Yoreh Deah) \d+:\d+",  # the API spells the Tur's section without the apostrophe

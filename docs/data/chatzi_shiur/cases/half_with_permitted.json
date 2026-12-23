@@ -1,0 +1,60 @@
+{
+ "case": {
+  "id": "half_with_permitted",
+  "title": "Half forbidden, half permitted",
+  "summary": "A person eats half an olive of forbidden fat, still whole, together with half an olive of bread. The two do not join for lashes.",
+  "refs": [
+   "Pesachim 43b:12"
+  ],
+  "features": {
+   "ban": "food"
+  },
+  "features_note": "With permitted food, but still distinct: 'הוא בעין ולא נימוח כלל' (Meiri on Pesachim 43b:7). It is eaten in a mixture and yet stands by itself, so the form is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_meiri_permitted",
+   "authority": "meiri",
+   "case": "half_with_permitted",
+   "stance": "split",
+   "conditions": "yesh while the forbidden bit is still by itself, though eaten with permitted food; ein once it is no longer by itself, as when a nazir soaks his bread in less than an olive of wine",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Pesachim 43b:7"
+   ],
+   "quote_he": "שכשהוא בעין אסור משום חצי שיעור שהוא מן התורה",
+   "note": "Of the nazir's bread he says that 'it is not forbidden by the Torah, since it is not by itself, but by the words of the Sages'."
+  },
+  {
+   "id": "p_some_permitted",
+   "authority": "yesh_omrim_meiri_pesachim",
+   "case": "half_with_permitted",
+   "stance": "ein",
+   "conditions": "The Torah forbids a half measure only when it is eaten alone, with no permitted food mixed in.",
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Pesachim 43b:7"
+   ],
+   "quote_he": "אינו מן התורה אלא בשאוכלו לבדו בלא עירוב היתר"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_meiri_permitted__some_permitted",
+   "type": "opposes",
+   "from": "p_meiri_permitted",
+   "to": "p_some_permitted",
+   "refs": [
+    "Meiri on Pesachim 43b:7"
+   ],
+   "quote_he": "ואין נראה כן",
+   "evidence": "explicit"
+  }
+ ]
+}

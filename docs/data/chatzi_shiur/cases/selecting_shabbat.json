@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "selecting_shabbat",
+  "title": "Selecting a little on Shabbat",
+  "summary": "A baraita permits one to select food on Shabbat and eat it. Rav Chisda explains that he selects less than the measure.",
+  "refs": [
+   "Shabbat 74a:2",
+   "Shabbat 74a:3"
+  ],
+  "features": {
+   "ban": "labour"
+  },
+  "features_note": "Labour on Shabbat: 'בורר ואוכל פחות מכשיעור' (Shabbat 74a:3)."
+ },
+ "positions": [
+  {
+   "id": "p_chisda_selecting",
+   "authority": "rav_chisda",
+   "case": "selecting_shabbat",
+   "stance": "ein",
+   "conditions": "He permits it outright, not only by Torah law.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shabbat 74a:3"
+   ],
+   "quote_he": "בורר ואוכל פחות מכשיעור",
+   "note": "He says only that one selects less than the measure and eats. That for him the Torah does not forbid half a labour is our inference from his permission."
+  },
+  {
+   "id": "p_chisda_selecting_tosafot",
+   "authority": "rav_chisda",
+   "case": "selecting_shabbat",
+   "stance": "not_this_principle",
+   "conditions": "He thought that selecting so little is a way of eating and no labour at all.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shabbat 74a:3:1"
+   ],
+   "quote_he": "דפחות מכשיעור הוי דרך אכילה"
+  },
+  {
+   "id": "p_yosef_selecting",
+   "authority": "rav_yosef",
+   "case": "selecting_shabbat",
+   "stance": "yesh",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Shabbat 74a:3:2",
+    "Shabbat 74a:3"
+   ],
+   "quote_he": "נהי דחיוב חטאת ליכא איסורא מיהא איכא דקיימא לן חצי שיעור אסור מן התורה",
+   "note": "Rav Yosef only asks: 'is it permitted to bake less than the measure?' The reason is Rashi's."
+  },
+  {
+   "id": "p_meiri_selecting",
+   "authority": "meiri",
+   "case": "selecting_shabbat",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Shabbat 74a:2"
+   ],
+   "quote_he": "אף בפחות מכשיעור ר\"ל פחות מכגרוגרת אע\"פ שאין בה חיוב חטאת שחצי שיעור אסור מן התורה",
+   "note": "Elsewhere he says of one who wrote a single letter by mistake that 'though he is not liable, there is a ban', and does not say by whom (Shabbat 3b:5)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_yosef_selecting__chisda_selecting",
+   "type": "opposes",
+   "from": "p_yosef_selecting",
+   "to": "p_chisda_selecting",
+   "refs": [
+    "Shabbat 74a:3"
+   ],
+   "quote_he": "וכי מותר לאפות פחות מכשיעור",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_alternative_reading_chisda_selecting_tosafot__chisda_selecting",
+   "type": "alternative_reading",
+   "from": "p_chisda_selecting_tosafot",
+   "to": "p_chisda_selecting",
+   "refs": [
+    "Tosafot on Shabbat 74a:3:1"
+   ],
+   "quote_he": "והמתרץ ס\"ד",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_follows_from_yosef_selecting__yochanan_general",
+   "type": "follows_from",
+   "from": "p_yosef_selecting",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Rashi on Shabbat 74a:3:2"
+   ],
+   "quote_he": "דקיימא לן חצי שיעור אסור מן התורה",
+   "evidence": "commentator",
+   "basis": "agreement"
+  }
+ ]
+}

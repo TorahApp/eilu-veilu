@@ -1,0 +1,154 @@
+{
+ "case": {
+  "id": "fat_verse",
+  "title": "'Any fat'",
+  "summary": "A baraita asks about less than the measure of forbidden fat, and about the fat of a koy, an animal that may be wild or tame. Neither is punished. Are they still warned against? The verse says 'any fat'.",
+  "refs": [
+   "Yoma 74a:8",
+   "Yoma 74a:9",
+   "Yoma 74b:1"
+  ],
+  "features": {
+   "ban": "food",
+   "once_permitted": "no"
+  },
+  "features_note": "A forbidden food: 'כל חלב' (Yoma 74a:8). Fat was never permitted, by R. Levi ibn Chaviv as the Mishneh LaMelech reports him: 'משום דחלב אסור לעולם' (Mishneh LaMelech on Leavened and Unleavened Bread 1:7:1)."
+ },
+ "positions": [
+  {
+   "id": "p_fat_yochanan",
+   "authority": "baraita_yoma_74a_fat",
+   "case": "fat_verse",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yoma 74a:8"
+   ],
+   "quote_he": "הואיל ואינו בעונש — יכול אינו באזהרה, תלמוד לומר",
+   "note": "R. Yochanan brings the baraita against Reish Lakish."
+  },
+  {
+   "id": "p_fat_rl",
+   "authority": "baraita_yoma_74a_fat",
+   "case": "fat_verse",
+   "stance": "ein",
+   "according_to": "reish_lakish",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Yoma 74a:8"
+   ],
+   "quote_he": "מדרבנן, וקרא — אסמכתא בעלמא",
+   "note": "The answer given for Reish Lakish: the ban is from the Sages and the verse is only a support for it."
+  },
+  {
+   "id": "p_fat_koy",
+   "authority": "baraita_yoma_74a_fat",
+   "case": "fat_verse",
+   "stance": "ein",
+   "conditions": "The verse cannot be a Torah source, for the koy is only a doubt, and no verse is needed for a doubt.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 74a:9"
+   ],
+   "quote_he": "הכי נמי מסתברא, דאי סלקא דעתך דאורייתא, כוי ספיקא הוא"
+  },
+  {
+   "id": "p_fat_creature",
+   "authority": "baraita_yoma_74a_fat",
+   "case": "fat_verse",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yoma 74b:1"
+   ],
+   "quote_he": "כוי בריה בפני עצמה היא",
+   "note": "This only blocks the proof. If the koy is a kind of its own, the verse may be a real Torah source."
+  },
+  {
+   "id": "p_yochanan_fat_ritva",
+   "authority": "r_yochanan",
+   "case": "fat_verse",
+   "stance": "yesh",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Yoma 74a:3"
+   ],
+   "quote_he": "דלר״י לא מרבי׳ ליה קרא אלא לאיסורא אבל אין לוקין עליו",
+   "note": "If he and Reish Lakish had split over lashes, that would be R. Shimon's dispute with the Sages."
+  },
+  {
+   "id": "p_yochanan_fat_ri",
+   "authority": "r_yochanan",
+   "case": "fat_verse",
+   "stance": "yesh",
+   "according_to": "ri",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 44a:1:1"
+   ],
+   "quote_he": "דריש רבי יוחנן מכל חלב דחצי שיעור אסור מן התורה ואור\"י דלא דריש אלא לאיסורא אבל להתחייב מלקות כמו בכשיעור לא וכן גבי חמץ",
+   "note": "Tosafot had asked how he can read 'any fat' this way when elsewhere he does not learn from the word 'any'. The Ri answers that he learns a ban from it, and not lashes. He says the same of chametz."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_fat_rl__fat_yochanan",
+   "type": "alternative_reading",
+   "from": "p_fat_rl",
+   "to": "p_fat_yochanan",
+   "refs": [
+    "Yoma 74a:8"
+   ],
+   "quote_he": "איתיביה רבי יוחנן לריש לקיש",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_defeats_inference_fat_creature__fat_koy",
+   "type": "defeats_inference",
+   "from": "p_fat_creature",
+   "to": "p_fat_koy",
+   "refs": [
+    "Yoma 74b:1"
+   ],
+   "quote_he": "הכא נמי בריה שאני",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_fat_koy__fat_rl",
+   "type": "follows_from",
+   "from": "p_fat_koy",
+   "to": "p_fat_rl",
+   "refs": [
+    "Yoma 74a:9"
+   ],
+   "quote_he": "הכי נמי מסתברא",
+   "evidence": "stam_attributes",
+   "basis": "agreement",
+   "note": "A proof for his answer, which the Gemara then pushes off."
+  },
+  {
+   "id": "l_follows_from_fat_yochanan__yochanan_general",
+   "type": "follows_from",
+   "from": "p_fat_yochanan",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Tosafot on Yoma 74a:7:1"
+   ],
+   "quote_he": "דדרשה גמורה היא לחצי שיעור",
+   "evidence": "commentator",
+   "basis": "agreement"
+  }
+ ]
+}

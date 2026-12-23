@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "fat_in_pot",
+  "title": "Fat in the pot",
+  "summary": "Half an olive of forbidden fat fell into a pot of meat. Must there be sixty times as much permitted food, or is thirty times that half olive enough?",
+  "refs": [
+   "Chullin 98a:8"
+  ],
+  "features": {
+   "ban": "food",
+   "form": "mixed"
+  },
+  "features_note": "A forbidden food in a mixture: 'פלגא דזיתא דתרבא דנפל בדיקולא דבשרא' (Chullin 98a:8)."
+ },
+ "positions": [
+  {
+   "id": "p_mar_pot",
+   "authority": "mar_bar_rav_ashi",
+   "case": "fat_in_pot",
+   "stance": "not_this_principle",
+   "conditions": "He was lax about how much is needed to nullify it, because it was less than an olive. He does not say that the Torah permits it.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "rejected",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Chullin 98a:8:1"
+   ],
+   "quote_he": "משום דלא היה כשיעור היה מזלזל בבטולו",
+   "note": "He wanted to measure it against thirty half olives, which is thirty times the fat and not sixty."
+  },
+  {
+   "id": "p_ashi_pot",
+   "authority": "rav_ashi",
+   "case": "fat_in_pot",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chullin 98a:8"
+   ],
+   "quote_he": "ועוד, האמר רבי יוחנן: חצי שיעור אסור מן התורה",
+   "note": "He answers his son in two steps. Even with the Sages' measures you may not be lax, and besides, R. Yochanan says that the Torah forbids a half measure."
+  },
+  {
+   "id": "p_rashi_pot",
+   "authority": "rashi",
+   "case": "fat_in_pot",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Chullin 98a:8:2"
+   ],
+   "quote_he": "ועוד הא מדאורייתא אסור דחצי שיעור אסור מן התורה"
+  },
+  {
+   "id": "p_ran_pot",
+   "authority": "ran",
+   "case": "fat_in_pot",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Chullin 35a:11"
+   ],
+   "quote_he": "ועוד האי מדאורייתא אסור דחצי שיעור אסור מן התורה"
+  },
+  {
+   "id": "p_sa_pot",
+   "authority": "shulchan_arukh",
+   "case": "fat_in_pot",
+   "stance": "yesh",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 98:23:1",
+    "Shulchan Arukh, Yoreh De'ah 98:6"
+   ],
+   "quote_he": "דקי\"ל חצי שיעור נמי אסור מן התורה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_ashi_pot__mar_pot",
+   "type": "opposes",
+   "from": "p_ashi_pot",
+   "to": "p_mar_pot",
+   "refs": [
+    "Chullin 98a:8"
+   ],
+   "quote_he": "לאו אמינא לך לא תזלזל בשיעורין דרבנן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_follows_from_ashi_pot__yochanan_general",
+   "type": "follows_from",
+   "from": "p_ashi_pot",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Chullin 98a:8"
+   ],
+   "quote_he": "האמר רבי יוחנן: חצי שיעור אסור מן התורה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rules_like_sa_pot__ashi_pot",
+   "type": "rules_like",
+   "from": "p_sa_pot",
+   "to": "p_ashi_pot",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 98:21:1"
+   ],
+   "quote_he": "ועוד הא א\"ר יוחנן חצי שיעור אסור מן התורה",
+   "evidence": "commentator",
+   "according_to": "beit_yosef"
+  }
+ ]
+}

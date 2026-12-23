@@ -1,0 +1,58 @@
+{
+ "case": {
+  "id": "chametz_eve",
+  "title": "Chametz on Pesach eve",
+  "summary": "On the day before Pesach, after midday, a person eats less than an olive of chametz.",
+  "refs": [
+   "Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 1:7:1"
+  ],
+  "features": {
+   "ban": "food",
+   "once_permitted": "yes"
+  },
+  "features_note": "It was permitted before: 'מה שאין כן בחמץ שמותר קודם הפסח' (Mishneh LaMelech on Leavened and Unleavened Bread 1:7:1)."
+ },
+ "positions": [
+  {
+   "id": "p_maharalnach_eve",
+   "authority": "maharalnach",
+   "case": "chametz_eve",
+   "stance": "ein",
+   "conditions": "Chametz was once permitted, so the rule of half measures does not reach it from fat, and the special verse is only for Pesach itself.",
+   "conditions_evidence": "commentator",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 1:7:1"
+   ],
+   "quote_he": "אין איסור תורה בפחות מכשיעור"
+  },
+  {
+   "id": "p_reem_eve",
+   "authority": "reem",
+   "case": "chametz_eve",
+   "stance": "yesh",
+   "according_to": "mishneh_lamelech",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 1:7:1"
+   ],
+   "quote_he": "אף האוכל חמץ קודם הפסח אסור בכל שהוא מן התורה"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_reem_eve__maharalnach_eve",
+   "type": "opposes",
+   "from": "p_reem_eve",
+   "to": "p_maharalnach_eve",
+   "refs": [
+    "Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 1:7:1"
+   ],
+   "quote_he": "ודלא כהרב מוהרלנ\"ח",
+   "evidence": "commentator"
+  }
+ ]
+}

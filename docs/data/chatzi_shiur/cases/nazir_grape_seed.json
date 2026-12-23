@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "nazir_grape_seed",
+  "title": "The nazir's grape seed",
+  "summary": "A nazir may not eat an olive of grape seeds. He swears that he will not eat a grape seed. Did he mean less than an olive, which nothing yet forbade him?",
+  "refs": [
+   "Shevuot 22b:8"
+  ],
+  "features": {
+   "ban": "food"
+  },
+  "features_note": "The seeds are forbidden to a nazir by the Torah: 'דכזית איסורא דאורייתא הוא' (Shevuot 22b:8)."
+ },
+ "positions": [
+  {
+   "id": "p_ashi_seed_ramban",
+   "authority": "rav_ashi",
+   "case": "nazir_grape_seed",
+   "stance": "not_this_principle",
+   "conditions": "He asks only by the view of Reish Lakish, who says that the Torah permits a half measure. So the question does not show what he himself holds.",
+   "conditions_evidence": "commentator",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Shevuot 22b:3"
+   ],
+   "quote_he": "דבעיין לר\"ל דסבר חצי שיעור אינו אסור מן התורה"
+  },
+  {
+   "id": "p_ashi_seed_tosafot",
+   "authority": "rav_ashi",
+   "case": "nazir_grape_seed",
+   "stance": "yesh",
+   "conditions": "Even for R. Yochanan he may call the smaller amount permitted, since it is only a mere ban and he does not count as sworn.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Shevuot 22b:8:2"
+   ],
+   "quote_he": "דמסתמא כר' יוחנן סבירא ליה"
+  },
+  {
+   "id": "p_ritva_seed",
+   "authority": "ritva",
+   "case": "nazir_grape_seed",
+   "stance": "yesh",
+   "conditions": "It is a light ban, so the heavier ban of an oath takes hold on it.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Shevuot 22b:3",
+    "Ritva on Yoma 73b:6"
+   ],
+   "quote_he": "דכיון דלית בחצי שיעור מלקות ולא קרבן ולא כרת לא חשיב ליה מושבע ועומד",
+   "note": "He brings this in the name of others and says 'this is the main view'."
+  },
+  {
+   "id": "p_rosh_seed",
+   "authority": "rosh",
+   "case": "nazir_grape_seed",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Shevuot 3:5:1"
+   ],
+   "quote_he": "דאפי' אי דעתיה אכזית קי\"ל (יומא דף עג.) חצי שיעור אסור מן התורה",
+   "note": "So the unresolved questions make no difference today: less than an olive is forbidden either way."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_alternative_reading_ashi_seed_tosafot__ashi_seed_ramban",
+   "type": "alternative_reading",
+   "from": "p_ashi_seed_tosafot",
+   "to": "p_ashi_seed_ramban",
+   "refs": [
+    "Ritva on Shevuot 22b:3"
+   ],
+   "quote_he": "ואחרים כתבו דאפילו לר\"י בעי לה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_follows_from_ashi_seed_tosafot__yochanan_general",
+   "type": "follows_from",
+   "from": "p_ashi_seed_tosafot",
+   "to": "p_yochanan_general",
+   "refs": [
+    "Tosafot on Shevuot 22b:8:2"
+   ],
+   "quote_he": "דמסתמא כר' יוחנן סבירא ליה",
+   "evidence": "commentator",
+   "basis": "agreement"
+  }
+ ]
+}

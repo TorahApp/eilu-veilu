@@ -1,0 +1,144 @@
+{
+ "case": {
+  "id": "mouse_in_vinegar",
+  "title": "Mouse in vinegar",
+  "summary": "A mouse fell into vinegar and came apart. One may swallow a small piece of it.",
+  "refs": [
+   "Avodah Zarah 69a:1"
+  ],
+  "features": {
+   "ban": "food",
+   "form": "mixed"
+  },
+  "features_note": "A forbidden creeping thing: 'חתיכת שרץ' (Ran on Avodah Zarah 32b:6). It lies in a mixture: 'בהדי חומץ'."
+ },
+ "positions": [
+  {
+   "id": "p_ran_mouse",
+   "authority": "ran",
+   "case": "mouse_in_vinegar",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Avodah Zarah 32b:6"
+   ],
+   "quote_he": "דהא אף בשאר איסורין יש לחוש לפחות מכזית דהא קי\"ל כר' יוחנן דאמר בפרק בתרא דיומא (דף עג:) דחצי שיעור אסור מן התורה",
+   "note": "He asks on Rashi, who gave as the reason that a creeping thing is forbidden from the size of a lentil. Any forbidden food would do, since a half measure is forbidden by the Torah."
+  },
+  {
+   "id": "p_ritva_mouse",
+   "authority": "ritva",
+   "case": "mouse_in_vinegar",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Avodah Zarah 69a:1"
+   ],
+   "quote_he": "דהא איכא איסורא דאוריתא דקיימא לן חצי שיעור אסור מן התורה",
+   "note": "His question on Rashi is the same."
+  },
+  {
+   "id": "p_rashba_mouse",
+   "authority": "rashba",
+   "case": "mouse_in_vinegar",
+   "stance": "yesh",
+   "according_to": "turei_zahav",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 104:1"
+   ],
+   "quote_he": "שהרי חצי שיעור אסור מן התורה",
+   "note": "Quoted by the Taz from the long Torat HaBayit."
+  },
+  {
+   "id": "p_taz_mouse",
+   "authority": "turei_zahav",
+   "case": "mouse_in_vinegar",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 104:1"
+   ],
+   "quote_he": "והיינו אפילו חצי עדשה או משהו ממנו",
+   "note": "So the Shulchan Arukh's rule is not special to creeping things. He rejects the Rema, who limits it to them."
+  },
+  {
+   "id": "p_shach_mouse",
+   "authority": "siftei_kohen",
+   "case": "mouse_in_vinegar",
+   "stance": "not_this_principle",
+   "conditions": "Other forbidden foods are nullified by the majority here, since their taste is spoiled. The question is nullification, not a half measure.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 104:3:1"
+   ],
+   "quote_he": "וגם משום גופיה ליכא דבטל ברוב",
+   "note": "This answers the Ran's question on Rashi."
+  },
+  {
+   "id": "p_sa_mouse",
+   "authority": "shulchan_arukh",
+   "case": "mouse_in_vinegar",
+   "stance": "yesh",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 104:3:1",
+    "Shulchan Arukh, Yoreh De'ah 104:1"
+   ],
+   "quote_he": "ואפילו בפחות מכעדשה נמי איסורא מיהא איכא דחצי שיעור אסור מן התורה",
+   "note": "His own words in the Shulchan Arukh are that nothing nullifies it here, 'for perhaps he will meet a real piece of the forbidden thing'."
+  },
+  {
+   "id": "p_rema_mouse",
+   "authority": "rema",
+   "case": "mouse_in_vinegar",
+   "stance": "not_this_principle",
+   "conditions": "Only a creeping thing is a worry here, and not other forbidden foods. He gives no reason in the gloss.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 104:1"
+   ],
+   "quote_he": "ודוקא בשרץ יש לחוש",
+   "note": "The Taz reports his reason from the Darkhei Moshe: a piece the size of a lentil may be left, and that counts as a whole creature."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_opposes_shach_mouse__ran_mouse",
+   "type": "opposes",
+   "from": "p_shach_mouse",
+   "to": "p_ran_mouse",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 104:3:1"
+   ],
+   "quote_he": "ולק\"מ דודאי בשאר איסורים",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_opposes_taz_mouse__rema_mouse",
+   "type": "opposes",
+   "from": "p_taz_mouse",
+   "to": "p_rema_mouse",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 104:1"
+   ],
+   "quote_he": "והג\"ה זאת אין מקום לקיימה לפע\"ד",
+   "evidence": "explicit"
+  }
+ ]
+}
