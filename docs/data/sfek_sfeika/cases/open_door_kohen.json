@@ -1,0 +1,163 @@
+{
+ "case": {
+  "id": "open_door_kohen",
+  "title": "Open door: a kohen's wife",
+  "summary": "The husband who makes the same claim is a kohen. Even a forced woman is forbidden to a kohen, so it does not help to say that she was forced.",
+  "refs": [
+   "Ketubot 9a:3"
+  ],
+  "features": {
+   "law": "marriage",
+   "prior": "permitted"
+  },
+  "features_note": "Prior status as in the case of the Israelite's wife (Tosafot on Ketubot 9a:3:2: 'ונוקמה בחזקת היתר לבעלה'). How many doubts there are is itself the question, so 'pair' is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_elazar_kohen",
+   "authority": "r_elazar",
+   "case": "open_door_kohen",
+   "stance": "not_this_principle",
+   "conditions": "There is only one doubt, whether it was before or after the betrothal.",
+   "conditions_evidence": "commentator",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 9a:3"
+   ],
+   "quote_he": "לא צריכא, באשת כהן",
+   "note": "The Gemara gives no reason. Rashi supplies it."
+  },
+  {
+   "id": "p_rashi_kohen",
+   "authority": "rashi",
+   "case": "open_door_kohen",
+   "stance": "not_this_principle",
+   "conditions": "One doubt, since force does not help a kohen's wife.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Ketubot 9a:3:1"
+   ],
+   "quote_he": "שהאונס אסור בה הלכך חד ספק הוא"
+  },
+  {
+   "id": "p_tosafot_kohen",
+   "authority": "tosafot",
+   "case": "open_door_kohen",
+   "stance": "ein",
+   "conditions": "A second doubt that she herself does not claim is not counted: had she been injured by wood, she would have said so.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Ketubot 9a:3:2"
+   ],
+   "quote_he": "וי\"ל דאם איתא דמוכת עץ היא הויא טוענת",
+   "note": "Tosafot themselves put forward a second doubt here, that no man was involved at all."
+  },
+  {
+   "id": "p_rashba_kohen",
+   "authority": "rashba",
+   "case": "open_door_kohen",
+   "stance": "ein",
+   "conditions": "The second doubt is a rare event that she does not claim.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Ketubot 9a:4"
+   ],
+   "quote_he": "מוכת עץ מילתא דלא שכיח היא וכל שלא טענה לא תלינן ביה"
+  },
+  {
+   "id": "p_mm_kohen",
+   "authority": "yesh_omrim_maggid",
+   "case": "open_door_kohen",
+   "stance": "ein",
+   "conditions": "The second doubt is a rare event.",
+   "conditions_evidence": "commentator",
+   "according_to": "maggid_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 18:10:1"
+   ],
+   "quote_he": "מוכת עץ דבר שאינו מצוי הוא ואין חוששין לו",
+   "note": "Earlier commentators, whom the Maggid Mishneh does not name: 'וכבר שאלו ... ותירצו'. He brings the answer without arguing."
+  },
+  {
+   "id": "p_rambam_kohen",
+   "authority": "rambam",
+   "case": "open_door_kohen",
+   "stance": "not_this_principle",
+   "conditions": "One doubt, whether it was before or after the betrothal.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 18:10"
+   ],
+   "quote_he": "נאסרה עליו מספק שמא קדם קדושין נבעלה או אחר קדושין"
+  },
+  {
+   "id": "p_sa_kohen",
+   "authority": "shulchan_arukh",
+   "case": "open_door_kohen",
+   "stance": "not_this_principle",
+   "conditions": "One doubt, whether it was before or after the betrothal.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 6:14"
+   ],
+   "quote_he": "נאסרת עליו מספק שמא קודם קידושין נבעלה או אחר קידושין"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_kohen_defeats_all",
+   "type": "defeats_inference",
+   "from": "p_elazar_kohen",
+   "to": "p_elazar_door_all",
+   "refs": [
+    "Ketubot 9a:3"
+   ],
+   "quote_he": "לא צריכא, באשת כהן",
+   "evidence": "stam_attributes",
+   "note": "R. Elazar spoke of a kohen's wife, or of a girl betrothed before three."
+  },
+  {
+   "id": "l_rambam_kohen",
+   "type": "rules_like",
+   "from": "p_rambam_kohen",
+   "to": "p_elazar_kohen",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 18:10:1"
+   ],
+   "quote_he": "מימרא פרק קמא דכתובות",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_kohen",
+   "type": "rules_like",
+   "from": "p_sa_kohen",
+   "to": "p_elazar_kohen",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Even HaEzer 6:32:1"
+   ],
+   "quote_he": "אמר רבי אלעזר",
+   "evidence": "commentator"
+  }
+ ]
+}

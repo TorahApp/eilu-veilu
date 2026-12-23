@@ -1,0 +1,105 @@
+{
+ "case": {
+  "id": "issa_daughter",
+  "title": "Daughter of a doubtful family",
+  "summary": "The daughter of that family wants to marry a kohen. The two doubts about her are the same, but they are about her own birth.",
+  "refs": [
+   "Ketubot 14a:8",
+   "Shulchan Arukh, Even HaEzer 2:5"
+  ],
+  "features": {
+   "law": "lineage",
+   "prior": "none"
+  },
+  "features_note": "No prior status, by Tosafot: 'דבת העיסה אין לה חזקה דכשרות' (Tosafot on Ketubot 14a:4:1)."
+ },
+ "positions": [
+  {
+   "id": "p_yehoshua_daughter",
+   "authority": "r_yehoshua",
+   "case": "issa_daughter",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prior": [
+      "none"
+     ],
+     "law": [
+      "lineage"
+     ]
+    },
+    "text": "Only in lineage, where the Sages set a higher standard, and only because she has no prior status of fitness. Elsewhere a double doubt is treated leniently."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 14a:4:1"
+   ],
+   "quote_he": "ואע\"ג דבעלמא מקילין בספק ספיקא הכא מעלה עשו ביוחסין"
+  },
+  {
+   "id": "p_harosh_daughter",
+   "authority": "rosh",
+   "case": "issa_daughter",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prior": [
+      "none"
+     ]
+    },
+    "text": "She has no prior status of fitness, so two doubts do not make her fit."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot HaRosh on Kiddushin 75a:5"
+   ],
+   "quote_he": "ולכך לא מכשרינן משום דהוי ספק ספיקא",
+   "note": "Our text says that 'the widow' has no such status, and at once says that the widow does. The first is likely a slip for 'the daughter', of whom he is speaking. He permits cheese by a double doubt though he gives the cow no prior status that counts (Rosh on Chullin 1:16:1). He does not explain the difference here. Tosafot's answer, that lineage is stricter than other matters, would explain it."
+  },
+  {
+   "id": "p_rema_daughter",
+   "authority": "rema",
+   "case": "issa_daughter",
+   "stance": "safek",
+   "conditions": "He brings two views. One forbids her even after the fact, for want of a prior status. The other makes no difference between her and the widow: 'ויש מקילין'.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 2:5"
+   ],
+   "quote_he": "וי\"א דוקא האלמנה דהוה ליה חזקת כשרות אבל בתה אפי' נשאת תצא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_daughter_widow",
+   "type": "contradicts",
+   "from": "p_yehoshua_daughter",
+   "to": "p_yehoshua_widow",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Ketubot 14a:4:1"
+    ],
+    "quote_he": "דבת העיסה אין לה חזקה דכשרות",
+    "evidence": "commentator",
+    "note": "The widow was fit before she married; the daughter was never known to be.",
+    "according_to": "tosafot"
+   },
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Ketubot 14a:4:1"
+   ],
+   "quote_he": "הכא מעלה עשו ביוחסין",
+   "evidence": "commentator"
+  }
+ ]
+}

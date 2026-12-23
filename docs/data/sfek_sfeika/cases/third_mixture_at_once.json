@@ -1,0 +1,109 @@
+{
+ "case": {
+  "id": "third_mixture_at_once",
+  "title": "Eating the whole last mixture",
+  "summary": "In the last of these mixtures each piece alone is permitted. May one person eat, or benefit from, all of them at once, when the forbidden piece may be among them?",
+  "refs": [
+   "Tosafot on Zevachim 74a:10:1",
+   "Shulchan Arukh, Yoreh De'ah 110:8"
+  ],
+  "features": {
+   "pair": "mixtures",
+   "law": "forbidden"
+  },
+  "features_note": "Mixtures: 'אבל התערובת השני מותר לאכלו כאחת' (Rosh on Chullin 7:37:1)."
+ },
+ "positions": [
+  {
+   "id": "p_tosafot_all",
+   "authority": "tosafot",
+   "case": "third_mixture_at_once",
+   "stance": "yesh",
+   "conditions": "The third mixture and on, not the second.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Zevachim 74a:10:1"
+   ],
+   "quote_he": "אבל ריבוא שני אפילו נהנה מכולם בבת א' ספק ספיקא הוא ושרי",
+   "note": "All rows here count as the Shulchan Arukh does: the first mixture is the one the forbidden thing itself fell into. Tosafot call the third 'the second ten thousand' (ריבוא שני); the Taz (110:10) counts it as the third."
+  },
+  {
+   "id": "p_ri_all",
+   "authority": "ri",
+   "case": "third_mixture_at_once",
+   "stance": "yesh",
+   "conditions": "The third mixture in the Shulchan Arukh's count, not the second.",
+   "conditions_evidence": "commentator",
+   "according_to": "rosh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Chullin 7:37:1"
+   ],
+   "quote_he": "אבל התערובת השני מותר לאכלו כאחת",
+   "note": "The Rosh calls it 'the second mixture', the one that comes after the three pomegranates; the Shach (110:53) counts it as the third."
+  },
+  {
+   "id": "p_rema_all",
+   "authority": "rema",
+   "case": "third_mixture_at_once",
+   "stance": "ein",
+   "conditions": "Not all of them by one person, when what was mixed was surely forbidden.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:8"
+   ],
+   "quote_he": "ומכל מקום אין לאדם אחד לאכול את כולן"
+  },
+  {
+   "id": "p_shakh_all",
+   "authority": "siftei_kohen",
+   "case": "third_mixture_at_once",
+   "stance": "yesh",
+   "conditions": "The third mixture.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:53:1"
+   ],
+   "quote_he": "אבל התערובות הג' ודאי דמותר לאכלו כולו כא'"
+  },
+  {
+   "id": "p_taz_all",
+   "authority": "turei_zahav",
+   "case": "third_mixture_at_once",
+   "stance": "ein",
+   "conditions": "One of them must be thrown away, as a strictness, since a forbidden thing was surely there at first. He asks the same when what was mixed was only doubtfully forbidden and two mixtures are enough: there too one of them stays forbidden.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:10"
+   ],
+   "quote_he": "ועל כן יפה פסק הש\"ע שבמקום שיש היתר מכח ספק ספיקא יש להשליך אחד",
+   "note": "He first finds the Rema's ruling very puzzling ('תימה רבה על רמ\"א'), since Tosafot permit the third mixture all at once. He then finds support for it in a gloss on the Sha'arei Dura. By his reading, the Rema's words 'only a sure prohibition' do not mean that a doubtful one may be eaten all at once. They go back to the Shulchan Arukh's need for three mixtures, and say that for a doubtful one two are enough."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rema_shakh_all",
+   "type": "opposes",
+   "from": "p_shakh_all",
+   "to": "p_rema_all",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:53:1"
+   ],
+   "quote_he": "אבל התערובות הג' ודאי דמותר לאכלו כולו כא'",
+   "evidence": "explicit"
+  }
+ ]
+}

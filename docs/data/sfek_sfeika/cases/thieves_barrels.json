@@ -1,0 +1,89 @@
+{
+ "case": {
+  "id": "thieves_barrels",
+  "title": "Wine barrels opened by thieves",
+  "summary": "Thieves came to a town and opened many barrels of wine. Did gentiles touch it and make it forbidden as wine of idolatry?",
+  "refs": [
+   "Avodah Zarah 70a:10",
+   "Avodah Zarah 70a:11",
+   "Avodah Zarah 70a:13"
+  ],
+  "features": {
+   "pair": "grounds",
+   "law": "idolatry"
+  },
+  "features_note": "'כיון דאיכא דפתחי לשום ממונא, הוה ליה ספק ספיקא' (Avodah Zarah 70a:13). Rashi: 'ולא מנסכי' (Rashi on Avodah Zarah 70a:13:1)."
+ },
+ "positions": [
+  {
+   "id": "p_rava_thieves",
+   "authority": "rava",
+   "case": "thieves_barrels",
+   "stance": "not_this_principle",
+   "conditions": "Because most thieves there are Jews.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Avodah Zarah 70a:10"
+   ],
+   "quote_he": "רובא גנבי ישראל נינהו"
+  },
+  {
+   "id": "p_shmuel_thieves_eliezer",
+   "authority": "shmuel",
+   "case": "thieves_barrels",
+   "stance": "not_this_principle",
+   "conditions": "Because he rules like R. Eliezer, that a doubt whether one entered is pure.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Avodah Zarah 70a:11"
+   ],
+   "quote_he": "כמאן? כרבי אליעזר, דאמר: ספק ביאה טהור"
+  },
+  {
+   "id": "p_shmuel_thieves",
+   "authority": "shmuel",
+   "case": "thieves_barrels",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Avodah Zarah 70a:13"
+   ],
+   "quote_he": "כיון דאיכא דפתחי לשום ממונא, הוה ליה ספק ספיקא",
+   "note": "The second doubt: some open barrels only to look for money, and do not touch the wine for idolatry. Rashi adds that here even the Sages, who are strict in the valley, agree: 'ובהא אפילו רבנן מודו' (Rashi on Avodah Zarah 70a:13:2)."
+  },
+  {
+   "id": "p_rosh_thieves",
+   "authority": "rosh",
+   "case": "thieves_barrels",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Avodah Zarah 5:19:1"
+   ],
+   "quote_he": "כיון דאיכא דפתחי אממונא ה\"ל ספק ספיקא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_thieves_deflect",
+   "type": "defeats_inference",
+   "from": "p_shmuel_thieves",
+   "to": "p_shmuel_thieves_eliezer",
+   "refs": [
+    "Avodah Zarah 70a:13"
+   ],
+   "quote_he": "לא, שאני התם",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

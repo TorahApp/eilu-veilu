@@ -1,0 +1,120 @@
+{
+ "case": {
+  "id": "idol_garment",
+  "title": "Cloth from an idol's shuttle",
+  "summary": "A shuttle was made from the wood of an idolatrous tree, and a garment was woven with it. The garment was mixed with others, and those with others again. The Mishna forbids them all. Does it reject two doubts?",
+  "refs": [
+   "Avodah Zarah 49b:3"
+  ],
+  "features": {
+   "law": "idolatry"
+  },
+  "features_note": "Idolatry: 'אין פדיון לעבודה זרה' (Avodah Zarah 49b:3). Whether the words 'and others into others' belong in the Mishna, and what they mean, is disputed, so 'pair' is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_garment",
+   "authority": "mishna_az_49b",
+   "case": "idol_garment",
+   "stance": "ein",
+   "conditions": "As our text reads: a garment forbidden through idolatry stays forbidden through two mixtures.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 49b:3"
+   ],
+   "quote_he": "נתערב באחרים ואחרים באחרים — כולן אסורין בהנאה",
+   "note": "The Mishna does not name a double doubt. The words fit Shmuel's rule and not Rav's (Zevachim 74a:8-9), but the Gemara there does not cite them."
+  },
+  {
+   "id": "p_mishna_garment_tam",
+   "authority": "mishna_az_49b",
+   "case": "idol_garment",
+   "stance": "not_this_principle",
+   "conditions": "The words 'and others into others' do not belong in the Mishna, so it speaks of one mixture.",
+   "conditions_evidence": "commentator",
+   "according_to": "rabbeinu_tam",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Pesachim 27a:4:1"
+   ],
+   "quote_he": "לא גרס ליה לא במסכת ע\"ז ולא בסדר זרעים",
+   "note": "Tosafot say so in his name of tractate Avodah Zarah in general. The Tosafot Yom Tov (Avodah Zarah 3:9) reports it on these very words."
+  },
+  {
+   "id": "p_mishna_garment_baruch",
+   "authority": "mishna_az_49b",
+   "case": "idol_garment",
+   "stance": "not_this_principle",
+   "conditions": "The forbidden one itself surely went into the second mixture too, so there is only one doubt.",
+   "conditions_evidence": "commentator",
+   "according_to": "r_yitzchak_b_baruch",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Beitzah 3b:13:1"
+   ],
+   "quote_he": "שנתערב גם האיסור",
+   "note": "Tosafot bring this explanation on the fenugreek bundles, where the same words are in question. The Tosafot Yom Tov (Avodah Zarah 3:9) says that he keeps and explains the words here too."
+  },
+  {
+   "id": "p_eliezer_garment",
+   "authority": "r_eliezer",
+   "case": "idol_garment",
+   "stance": "not_this_principle",
+   "conditions": "He permits the rest because the value of the forbidden part is thrown into the sea, not because of doubts.",
+   "conditions_evidence": "llm_inferred",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Avodah Zarah 49b:3"
+   ],
+   "quote_he": "יוליך הנאה לים המלח",
+   "note": "Rashi infers from the same words about the bread that two doubts alone do not permit idolatry for him (Rashi on Zevachim 74b:2:1)."
+  },
+  {
+   "id": "p_meiri_garment",
+   "authority": "meiri",
+   "case": "idol_garment",
+   "stance": "yesh",
+   "conditions": "Once one of the first group fell among others.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Avodah Zarah 49b:5"
+   ],
+   "quote_he": "אם נתערב אחד מאלו באחרים כלם מותרין בהנאה",
+   "note": "His rule there: 'ספקה אסור ספק ספקא מותר'. He knows of some who disagree and rule like R. Yehuda, and rejects them."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_garment_tam_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_garment_tam",
+   "to": "p_mishna_garment",
+   "refs": [
+    "Tosafot on Pesachim 27a:4:1"
+   ],
+   "quote_he": "לא גרס ליה לא במסכת ע\"ז ולא בסדר זרעים",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_garment_baruch_alt",
+   "type": "alternative_reading",
+   "from": "p_mishna_garment_baruch",
+   "to": "p_mishna_garment",
+   "refs": [
+    "Tosafot on Beitzah 3b:13:1"
+   ],
+   "quote_he": "שנתערב גם האיסור",
+   "evidence": "commentator"
+  }
+ ]
+}

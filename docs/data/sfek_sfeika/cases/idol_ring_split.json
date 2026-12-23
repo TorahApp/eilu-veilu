@@ -1,0 +1,184 @@
+{
+ "case": {
+  "id": "idol_ring_split",
+  "title": "The idol's ring, split",
+  "summary": "A ring from an idol was mixed into a hundred rings. They were split, forty to one place and sixty to another. Then all the forty, or all the sixty, were mixed into other rings.",
+  "refs": [
+   "Zevachim 74a:7",
+   "Zevachim 74a:8",
+   "Zevachim 74a:9"
+  ],
+  "features": {
+   "pair": "mixtures",
+   "law": "idolatry"
+  },
+  "features_note": "Mixtures: 'טבעת של עבודה זרה שנתערבה במאה טבעות' (Zevachim 74a:7)."
+ },
+ "positions": [
+  {
+   "id": "p_rav_ring",
+   "authority": "rav",
+   "case": "idol_ring_split",
+   "stance": "yesh",
+   "conditions": "Only when all the forty went together into others. The forbidden ring is presumed to lie in the larger part, so the sixty forbid the rings that they fall into.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Zevachim 74a:8:3",
+    "Zevachim 74a:8"
+   ],
+   "quote_he": "אבל כי נתערבו באחרות הוו להו ספק ספיקא של עבודת כוכבים",
+   "note": "Rav does not use the term. Rashi explains him by it, and Shmuel answers him in those words. The Gemara first took Rav to speak of one ring out of the forty, and dropped that: one ring out of the sixty would be permitted by the same presumption (74a:8)."
+  },
+  {
+   "id": "p_shmuel_ring",
+   "authority": "shmuel",
+   "case": "idol_ring_split",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "idolatry"
+     ]
+    },
+    "text": "Idolatry is forbidden through any number of doubts."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 74a:9"
+   ],
+   "quote_he": "הנח לעבודה זרה – שספיקה וספק ספיקה אסורה עד סוף העולם"
+  },
+  {
+   "id": "p_rambam_ring",
+   "authority": "rambam",
+   "case": "idol_ring_split",
+   "stance": "not_this_principle",
+   "conditions": "All the forty are permitted because the forbidden ring is presumed to be in the larger part.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:10"
+   ],
+   "quote_he": "כלן מתרות שאני אומר אותה הטבעת האסורה ברב היא",
+   "note": "He opens the law with 'a double doubt is permitted', but his example of it is the cup, not the ring."
+  },
+  {
+   "id": "p_rambam_ring_kesef",
+   "authority": "rambam",
+   "case": "idol_ring_split",
+   "stance": "yesh",
+   "conditions": "When all the forty went together into others.",
+   "conditions_evidence": "commentator",
+   "according_to": "kesef_mishneh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:10:7"
+   ],
+   "quote_he": "ופירש\"י דכי נתערבו למקום אחד ה\"ל ספק ספיקא",
+   "note": "The Kesef Mishneh explains the ruling by Rashi's two doubts: whether the ring was among the forty, and if so, whether it is this one."
+  },
+  {
+   "id": "p_raavad_ring",
+   "authority": "raavad",
+   "case": "idol_ring_split",
+   "stance": "not_this_principle",
+   "conditions": "He rejects the presumption that the forbidden ring is in the larger part, on which the leniency for the forty rests.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Hasagot HaRaavad on Mishneh Torah, Foreign Worship and Customs of the Nations 7:10:2"
+   ],
+   "quote_he": "והא דאמרינן איסורא ברובא איתא נמי ליתא דשמואל ורב יהודה פליגי אדרב",
+   "note": "It is not two doubts that he rejects: he permits the cup by them (7:10:1)."
+  },
+  {
+   "id": "p_rashba_ring",
+   "authority": "rashba",
+   "case": "idol_ring_split",
+   "stance": "yesh",
+   "conditions": "Where the mixture split in half.",
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 110:25:1"
+   ],
+   "quote_he": "כולם מותרים דהא איכא ס\"ס"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rav_shmuel_ring",
+   "type": "opposes",
+   "from": "p_shmuel_ring",
+   "to": "p_rav_ring",
+   "refs": [
+    "Zevachim 74a:9"
+   ],
+   "quote_he": "כי אמריתה קמיה דשמואל, אמר לי: הנח לעבודה זרה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_ring_alt",
+   "type": "alternative_reading",
+   "from": "p_rambam_ring_kesef",
+   "to": "p_rambam_ring",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:10:7"
+   ],
+   "quote_he": "ופירש\"י דכי נתערבו למקום אחד ה\"ל ספק ספיקא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_ring",
+   "type": "rules_like",
+   "from": "p_rambam_ring_kesef",
+   "to": "p_rav_ring",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:10:7"
+   ],
+   "quote_he": "ואע\"ג דשמואל פליג עליה הלכה כרב באיסורי",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_shmuel_yehuda",
+   "type": "follows_from",
+   "from": "p_shmuel_ring",
+   "to": "p_yehuda_badan",
+   "basis": "agreement",
+   "refs": [
+    "Zevachim 74a:15"
+   ],
+   "quote_he": "ושמואל סבר לה כרבי יהודה בחדא, ופליג עליה בחדא",
+   "evidence": "stam_attributes",
+   "note": "In idolatry he holds like R. Yehuda; for other prohibitions he does not."
+  },
+  {
+   "id": "l_shmuel_eliezer",
+   "type": "follows_from",
+   "from": "p_shmuel_ring",
+   "to": "p_eliezer_bread_rashi",
+   "basis": "agreement",
+   "refs": [
+    "Rashi on Zevachim 74b:2:1",
+    "Zevachim 74b:2"
+   ],
+   "quote_he": "שמואל דאמר ספק ספיקא דעבודת כוכבים אסור דאמר כר\"א",
+   "evidence": "commentator",
+   "note": "The Gemara's other answer is 'he holds like R. Eliezer'. This is Rashi's first reading of it, and the one he prefers ('וראשון ישר בעיני'). In his second reading the words are about R. Shimon, who needs three pomegranates because R. Eliezer permits only two at a time. Tosafot prefer the second (74b:2:1)."
+  }
+ ]
+}

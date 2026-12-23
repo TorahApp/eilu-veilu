@@ -1,0 +1,185 @@
+{
+ "case": {
+  "id": "matir_second_mixture",
+  "title": "Mixed twice, but permitted later",
+  "summary": "A forbidden thing that will become permitted by itself (דבר שיש לו מתירין) was mixed with others, and then mixed again. Waiting would solve it. Do two doubts permit it now?",
+  "refs": [
+   "Shulchan Arukh, Yoreh De'ah 110:8"
+  ],
+  "features": {
+   "pair": "mixtures",
+   "law": "forbidden",
+   "matir": "yes"
+  },
+  "features_note": "'דדבר שיש לו מתירין אין להתיר מכח ספק ספיקא' (Rema on Shulchan Arukh, Yoreh De'ah 110:8). Mixtures: 'היינו דוקא בתערובות' (Siftei Kohen on Yoreh De'ah 110:56)."
+ },
+ "positions": [
+  {
+   "id": "p_rema_matir",
+   "authority": "rema",
+   "case": "matir_second_mixture",
+   "stance": "split",
+   "conditions": "He brings a view, 'some say', that two doubts do not permit such a thing. His own ruling is that it is good to be strict when there is no need, since it will be permitted anyway. Where there is need, one may be lenient.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:8"
+   ],
+   "quote_he": "וטוב להחמיר אם לא לצורך מאחר שיש לו היתר בלאו הכי",
+   "note": "Marked split because the strict view is one that he reports, and his own ruling depends on need."
+  },
+  {
+   "id": "p_maharam_matir",
+   "authority": "maharam_rothenburg",
+   "case": "matir_second_mixture",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matir": [
+      "yes"
+     ]
+    },
+    "text": "A thing that will become permitted is forbidden even in a double doubt."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rosh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ],
+   "quote_he": "דדבר שיל\"מ אפילו ס\"ס אסור",
+   "note": "The Rosh, in a responsum that the Shach quotes, reports what others wrote in the name of his teacher ('ומה שכתבו בשם רבינו'; the Shach adds that this is the Maharam). These are the words as they were passed on, before the Rosh limits them."
+  },
+  {
+   "id": "p_maharam_matir_rosh",
+   "authority": "maharam_rothenburg",
+   "case": "matir_second_mixture",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matir": [
+      "yes"
+     ],
+     "pair": [
+      "body_mix",
+      "mixtures"
+     ]
+    },
+    "text": "Only where the thing itself was mixed with others."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rosh",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ],
+   "quote_he": "היינו דוקא בתערובות",
+   "note": "The Rosh's own reading of the words, in the same responsum (2, 1)."
+  },
+  {
+   "id": "p_rosh_matir",
+   "authority": "rosh",
+   "case": "matir_second_mixture",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "matir": [
+      "yes"
+     ],
+     "pair": [
+      "body_mix",
+      "mixtures"
+     ]
+    },
+    "text": "Wherever the leniency would come from a mixture, even one in a thousand. Two doubts about the thing itself, as with grain that may be new, do permit."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ],
+   "quote_he": "החמירו חז\"ל דלא בטיל ע\"י תערובות אפי' באלף בס\"ס",
+   "note": "From the same responsum."
+  },
+  {
+   "id": "p_rashba_matir",
+   "authority": "rashba",
+   "case": "matir_second_mixture",
+   "stance": "yesh",
+   "conditions": "The second mixture is permitted even for a thing that will become permitted.",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 110:23:1",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:50:1"
+   ],
+   "quote_he": "ובריה כגיד הנשה ודבר שיש לו מתירין",
+   "note": "In these words his ground is 'I say that the forbidden one stayed in the majority' ('שאני אומר איסור לתוך הרוב נשאר'). The Shach counts him among those who permit the second mixture as a double doubt (110:50), and the Rashba himself says elsewhere that each ring in a second mixture has two doubts (Rashba on Beitzah 3b:3). The Shach does not speak there of a thing that will become permitted."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_maharam_matir_alt",
+   "type": "alternative_reading",
+   "from": "p_maharam_matir_rosh",
+   "to": "p_maharam_matir",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ],
+   "quote_he": "היינו דוקא בתערובות",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rema_matir_second_day",
+   "type": "contradicts",
+   "from": "p_rema_matir",
+   "to": "p_rema_second_day",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+    ],
+    "quote_he": "דדבר שיל\"מ אפילו ס\"ס אסור היינו דוקא בתערובות",
+    "evidence": "commentator",
+    "note": "The strict rule is for mixtures. A double doubt about the thing itself is permitted even here. The Shach calls this the main answer. He also suggests two others: the second day is only a custom, and a festival counts as need.",
+    "according_to": "siftei_kohen"
+   },
+   "raised_by": "siftei_kohen",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ],
+   "quote_he": "מיהו קשה דבא\"ח סימן תצ\"ז ס\"ד סתם הרב כדברי המחבר",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rema_matir_new",
+   "type": "contradicts",
+   "from": "p_rema_matir",
+   "to": "p_rema_new",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+    ],
+    "quote_he": "מיהו בלאו הכי י\"ל דלקמן ודאי לצורך הוא",
+    "evidence": "commentator",
+    "note": "The Rosh's distinction settles it: new grain is a doubt about the thing itself, not a mixture. Even without that, grain is a matter of need.",
+    "according_to": "siftei_kohen"
+   },
+   "raised_by": "siftei_kohen",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ],
+   "quote_he": "והשתא ניחא הא דכתב הרב לקמן סי' רצ\"ג דסתם תבואה מותר מטעם ס\"ס",
+   "evidence": "commentator"
+  }
+ ]
+}

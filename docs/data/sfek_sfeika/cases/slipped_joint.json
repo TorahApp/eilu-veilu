@@ -1,0 +1,64 @@
+{
+ "case": {
+  "id": "slipped_joint",
+  "title": "Doubt from lack of knowledge",
+  "summary": "A bird's joint was found slipped after slaughter. Perhaps it slipped after the slaughter. If before, perhaps the sinews had not yet dissolved, which people today cannot judge. Does a doubt count when it is only that we do not know how to tell?",
+  "refs": [
+   "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 55:4:1",
+   "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:65:2"
+  ],
+  "features": {
+   "pair": "grounds",
+   "law": "forbidden",
+   "reversible": "no"
+  },
+  "features_note": "'ספק לאחר שחיטה נשמט ואת\"ל קודם שחיטה דילמא לא איעכול ניביה' and 'דאינו מתהפך' (Siftei Kohen on Yoreh De'ah 55:4)."
+ },
+ "positions": [
+  {
+   "id": "p_shakh_joint",
+   "authority": "siftei_kohen",
+   "case": "slipped_joint",
+   "stance": "ein",
+   "conditions": "A doubt that comes from lack of knowledge does not count, neither alone nor as one of two.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 55:4:1"
+   ],
+   "quote_he": "כיון דהספק הוא מחמת חסרון ידיעה לא הוי ס\"ס",
+   "note": "He first tries the reason that the two cannot be put in either order, and leaves it. A gloss to the Issur VeHeter permits here by a double doubt. He repeats the rule in 110:65:2."
+  },
+  {
+   "id": "p_masat_joint",
+   "authority": "masat_binyamin",
+   "case": "slipped_joint",
+   "stance": "yesh",
+   "conditions": "In a double doubt, unlike a single one, it does not matter that the doubt comes from lack of knowledge.",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 55:4:1"
+   ],
+   "quote_he": "דלענין ס\"ס לא איכפת לן במה שהוא חסרון ידיעה",
+   "note": "A general statement (responsum 50), as the Shach reports it. We do not know whether he spoke of this bird."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_joint_opposes",
+   "type": "opposes",
+   "from": "p_shakh_joint",
+   "to": "p_masat_joint",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 55:4:1"
+   ],
+   "quote_he": "דלא כתשובת משאת בנימין סי' נ'",
+   "evidence": "explicit"
+  }
+ ]
+}

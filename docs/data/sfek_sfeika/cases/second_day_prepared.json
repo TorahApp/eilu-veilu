@@ -1,0 +1,93 @@
+{
+ "case": {
+  "id": "second_day_prepared",
+  "title": "Perhaps prepared, second festival day",
+  "summary": "It is the second day of a festival outside the Land of Israel. Something may not have been prepared before the festival, such as fruit that was perhaps picked on it. Perhaps it was prepared, and perhaps today is not the festival at all.",
+  "refs": [
+   "Shulchan Arukh, Orach Chayim 497:4"
+  ],
+  "features": {
+   "pair": "grounds",
+   "law": "forbidden",
+   "matir": "yes"
+  },
+  "features_note": "'משום דהוה ליה ספק ספקא דאית לן למישרייה אפילו בדבר שיש לו מתירין' (Ran on Beitzah 13a:10). The Meiri says that the two doubts are not about one thing (Meiri on Beitzah 3b:3)."
+ },
+ "positions": [
+  {
+   "id": "p_ran_second_day",
+   "authority": "ran",
+   "case": "second_day_prepared",
+   "stance": "yesh",
+   "conditions": "Even though it will be permitted anyway. The second day is only a custom, and what was not prepared is forbidden only by the Sages: 'ספק ספיקא בדרבנן'.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Beitzah 13a:10"
+   ],
+   "quote_he": "משום דהוה ליה ספק ספקא דאית לן למישרייה אפילו בדבר שיש לו מתירין",
+   "note": "He adds that Rav Ashi was strict with such things only in a single doubt, and that the two doubts always come before us together, like those of the Israelite's wife. Elsewhere (Ran on Beitzah 2b:3) he leaves the general question for study."
+  },
+  {
+   "id": "p_meiri_second_day",
+   "authority": "meiri",
+   "case": "second_day_prepared",
+   "stance": "ein",
+   "conditions": "The two doubts must be about one thing. Here one is about the day and one about the fruit.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Beitzah 3b:3"
+   ],
+   "quote_he": "שאין עקר דין שני ספקות אמור אלא כשאותן שתי הספקות בגוף אחד",
+   "note": "He also reports others who permit."
+  },
+  {
+   "id": "p_sa_second_day",
+   "authority": "shulchan_arukh",
+   "case": "second_day_prepared",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 497:4"
+   ],
+   "quote_he": "מותר בי\"ט שני משום דהוי ספק ספיקא"
+  },
+  {
+   "id": "p_rema_second_day",
+   "authority": "rema",
+   "case": "second_day_prepared",
+   "stance": "yesh",
+   "conditions": "By his silence: he adds nothing to the Shulchan Arukh there.",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ],
+   "quote_he": "סתם הרב כדברי המחבר",
+   "certainty": "possible"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_second_day",
+   "type": "rules_like",
+   "from": "p_sa_second_day",
+   "to": "p_ran_second_day",
+   "according_to": "siftei_kohen",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ],
+   "quote_he": "והוא מדברי הר\"ן",
+   "evidence": "commentator"
+  }
+ ]
+}

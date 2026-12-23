@@ -1,0 +1,97 @@
+{
+ "case": {
+  "id": "kohen_pit",
+  "title": "The kohen at the pit",
+  "summary": "A maidservant dropped what may have been a miscarried fetus into a pit. A kohen leaned over to look. Is he impure? Perhaps it was no fetus. If it was, perhaps weasels had already dragged it off.",
+  "refs": [
+   "Pesachim 9a:11",
+   "Pesachim 9b:1",
+   "Pesachim 9b:2",
+   "Pesachim 9b:3",
+   "Pesachim 9b:4"
+  ],
+  "features": {
+   "law": "impurity"
+  },
+  "features_note": "Impurity: 'וטיהרוהו' (Pesachim 9b:1). The Gemara gives two answers, and only one of them has two doubts, so 'pair' is left blank. Tosafot (Pesachim 9b:2:1) set this beside the Mishna in Tahorot 6:4, by which any number of doubts in a private domain are impure. The field in the valley is about the same rule."
+ },
+ "positions": [
+  {
+   "id": "p_sages_pit",
+   "authority": "chachamim_pesachim_9b",
+   "case": "kohen_pit",
+   "stance": "yesh",
+   "conditions": "Where it was only like a fetus. Perhaps it was none, and perhaps the weasels had dragged it away.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 9b:2"
+   ],
+   "quote_he": "״שהפילה כמין נפל לבור״, והוי ספק וספק",
+   "note": "The Gemara's first answer. It is given to show that a doubt does not undo a certainty: here nothing was certain. The Meiri counts two doubts and gives them as the reason that he is pure."
+  },
+  {
+   "id": "p_sages_pit_sure",
+   "authority": "chachamim_pesachim_9b",
+   "case": "kohen_pit",
+   "stance": "not_this_principle",
+   "conditions": "The weasels surely dragged it away, so there is no doubt.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 9b:4"
+   ],
+   "quote_he": "התם ודאי וודאי הוא, כיון דחולדה וברדלס מצויין שם — ודאי גררוהו בההיא שעתא",
+   "note": "The Gemara's second answer."
+  },
+  {
+   "id": "p_tosafot_pit",
+   "authority": "tosafot",
+   "case": "kohen_pit",
+   "stance": "yesh",
+   "conditions": "In a private domain, only because dragging by weasels is a likely doubt (ספק הרגיל).",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Pesachim 9b:2:1"
+   ],
+   "quote_he": "ויש לומר דגרירת חולדה וברדלס הוי ספק הרגיל",
+   "note": "They ask: in a public domain one doubt is enough, and in a private one many doubts do not help (Tahorot 6:4). This is their first answer. The Ri answers that the kohen's feet were in a public domain. They add a third: his feet were in a private domain, and the weasels dragged it off and ate it, which is a likely doubt."
+  },
+  {
+   "id": "p_meiri_pit",
+   "authority": "meiri",
+   "case": "kohen_pit",
+   "stance": "yesh",
+   "conditions": "Where it may have been no fetus and weasels are found there. If a fetus was surely thrown in, he is impure even though weasels are found there.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Pesachim 9b:1"
+   ],
+   "quote_he": "שמא אינו נפל ואת\"ל נפל היה שמא חולדה וברדליס גררוהו",
+   "note": "He does not say in what domain the pit was. On the valley he writes that in a private domain two doubts do not make one pure (Meiri on Pesachim 10a:2)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_pit_alt",
+   "type": "alternative_reading",
+   "from": "p_sages_pit_sure",
+   "to": "p_sages_pit",
+   "refs": [
+    "Pesachim 9b:4"
+   ],
+   "quote_he": "ואיבעית אימא: התם ודאי וודאי הוא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

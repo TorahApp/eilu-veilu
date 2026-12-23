@@ -1,0 +1,96 @@
+{
+ "case": {
+  "id": "secluded_woman",
+  "title": "Seen with an unknown man",
+  "summary": "A woman was seen alone with a man. Asked who he is, she says: a man of good lineage. Is she believed, so that she may marry a kohen?",
+  "refs": [
+   "Ketubot 13a:10",
+   "Ketubot 14a:4",
+   "Ketubot 14a:7",
+   "Ketubot 14a:8"
+  ],
+  "features": {
+   "law": "lineage"
+  },
+  "features_note": "Lineage: 'הרי זו בחזקת בעולה לנתין ולממזר' (Ketubot 13a:10). By Rava there is one doubt here ('חד ספיקא', 14a:8), so 'pair' is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_yehoshua_secluded",
+   "authority": "r_yehoshua",
+   "case": "secluded_woman",
+   "stance": "not_this_principle",
+   "conditions": "There is only one doubt, and he forbids on it even though she is sure.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 14a:8"
+   ],
+   "quote_he": "התם — חד ספיקא",
+   "note": "Rava's 'there' is this Mishna. The Mishna itself gives R. Yehoshua's reason as 'we do not live by her word' (13a:10)."
+  },
+  {
+   "id": "p_gamliel_secluded",
+   "authority": "rabban_gamliel",
+   "case": "secluded_woman",
+   "stance": "not_this_principle",
+   "conditions": "She is believed because she is sure, not because of two doubts.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rava",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Ketubot 14a:7"
+   ],
+   "quote_he": "התם — ברי, הכא — שמא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehoshua_twice",
+   "type": "contradicts",
+   "from": "p_yehoshua_secluded",
+   "to": "p_yehoshua_widow",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 14a:8"
+    ],
+    "quote_he": "התם — חד ספיקא, הכא — תרי ספיקי",
+    "evidence": "amora_attributes",
+    "note": "One doubt there, two here. Rava's first answer, that a woman checks before she marries, was put aside.",
+    "according_to": "rava"
+   },
+   "raised_by": "abaye",
+   "refs": [
+    "Ketubot 14a:4"
+   ],
+   "quote_he": "רמי ליה אביי לרבא: ומי אמר רבי יהושע אינה נאמנת? ורמינהו",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_gamliel_twice",
+   "type": "contradicts",
+   "from": "p_gamliel_secluded",
+   "to": "p_gamliel_widow",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Ketubot 14a:7"
+    ],
+    "quote_he": "התם — ברי, הכא — שמא",
+    "evidence": "amora_attributes",
+    "note": "There she is sure; the widow of a doubtful family cannot be.",
+    "according_to": "rava"
+   },
+   "raised_by": "rava",
+   "refs": [
+    "Ketubot 14a:6"
+   ],
+   "quote_he": "דרבן גמליאל אדרבן גמליאל לא קשיא",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

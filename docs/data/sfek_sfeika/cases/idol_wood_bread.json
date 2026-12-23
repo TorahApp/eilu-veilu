@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "idol_wood_bread",
+  "title": "Bread baked with idol's wood",
+  "summary": "Bread was baked over wood from an idolatrous tree, which forbids it for any benefit. It was mixed with other loaves. R. Eliezer says that its value is thrown into the Dead Sea and the rest is permitted; the Sages say that an idol cannot be redeemed.",
+  "refs": [
+   "Avodah Zarah 49b:1",
+   "Avodah Zarah 49b:2",
+   "Zevachim 74b:2"
+  ],
+  "features": {
+   "law": "idolatry"
+  },
+  "features_note": "Idolatry: 'אין פדיון לעבודה זרה' (Avodah Zarah 49b:2). Whether the Mishna speaks of a second mixture at all is disputed, so 'pair' is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_bread_rashi",
+   "authority": "r_eliezer",
+   "case": "idol_wood_bread",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "idolatry"
+     ]
+    },
+    "text": "Even after a second mixture its value must be thrown into the sea, so two doubts alone do not permit idolatry."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Zevachim 74b:2:1"
+   ],
+   "quote_he": "אלמא אית ליה לר' אליעזר ספק ספיקא בעבודת כוכבים",
+   "note": "Rashi reads in the Mishna 'and others were mixed into others'. Our text has these words of the garment (49b:3), not of the bread."
+  },
+  {
+   "id": "p_eliezer_bread_tosafot",
+   "authority": "r_eliezer",
+   "case": "idol_wood_bread",
+   "stance": "not_this_principle",
+   "conditions": "The words 'and others into others' do not belong in the Mishna, so there is no second mixture and no second doubt.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Zevachim 74b:2:1"
+   ],
+   "quote_he": "ועוד דלעיל פירש דלא גרסינן התם ואחרות באחרות",
+   "note": "One of their objections to Rashi's first reading. The Ritva (Avodah Zarah 49b:2) also strikes out the words."
+  },
+  {
+   "id": "p_ran_bread",
+   "authority": "ran",
+   "case": "idol_wood_bread",
+   "stance": "yesh",
+   "conditions": "Once the loaves were mixed a second time.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Avodah Zarah 21b:7"
+   ],
+   "quote_he": "ולענין הלכה נמי הכי קי\"ל דאחרות באחרות מותרות וכרב",
+   "note": "Some texts of the Mishna add 'and others into others'. He rejects them: if the words were there, Shmuel would have cited this Mishna for his view (Zevachim 74a). He speaks of the bread, and does not mention that our text has the like words of the garment (49b:3)."
+  },
+  {
+   "id": "p_ritva_bread",
+   "authority": "ritva",
+   "case": "idol_wood_bread",
+   "stance": "yesh",
+   "conditions": "Unless the larger part of the first loaves went into the second mixture. Then both groups are forbidden.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Avodah Zarah 49b:2"
+   ],
+   "quote_he": "הלכך אם נתערבו אחרות באחרות כולם מותרות",
+   "note": "He too strikes out the words, by the same proof."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_bread_alt",
+   "type": "alternative_reading",
+   "from": "p_eliezer_bread_tosafot",
+   "to": "p_eliezer_bread_rashi",
+   "refs": [
+    "Tosafot on Zevachim 74b:2:1"
+   ],
+   "quote_he": "ועוד דלעיל פירש דלא גרסינן התם ואחרות באחרות",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "case": {
+  "id": "shop_piece_mixed",
+  "title": "Piece from an unknown shop",
+  "summary": "Nine shops sell kosher meat and one does not. A man bought from one of them, does not know which, and the piece was then mixed with others. His own purchase counts as an even doubt, because the shops stand in their places (קבוע).",
+  "refs": [
+   "Shulchan Arukh, Yoreh De'ah 110:4"
+  ],
+  "features": {
+   "pair": "body_mix",
+   "law": "forbidden"
+  },
+  "features_note": "By the Rema: 'והואיל וספק הראשון אסור מן התורה ואין כאן עוד ספיקא להתיר רק תערובות' (Shulchan Arukh, Yoreh De'ah 110:4)."
+ },
+ "positions": [
+  {
+   "id": "p_rashba_shop",
+   "authority": "rashba",
+   "case": "shop_piece_mixed",
+   "stance": "yesh",
+   "according_to": "tur",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tur, Yoreh Deah 110:1"
+   ],
+   "quote_he": "בטילה ברוב משום ספק ספיקא"
+  },
+  {
+   "id": "p_sa_shop",
+   "authority": "shulchan_arukh",
+   "case": "shop_piece_mixed",
+   "stance": "yesh",
+   "conditions": "Once it was mixed with a majority of others.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:4"
+   ],
+   "quote_he": "בטלה ברוב משום ספק ספיקא"
+  },
+  {
+   "id": "p_rema_shop",
+   "authority": "rema",
+   "case": "shop_piece_mixed",
+   "stance": "ein",
+   "conditions": "Where the first doubt is one that the Torah forbids, and only the mixture is added to it.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:4"
+   ],
+   "quote_he": "והואיל וספק הראשון אסור מן התורה",
+   "note": "He brings this as 'some forbid' and adds 'והכי נהוג', this is the practice."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shop_opposes",
+   "type": "opposes",
+   "from": "p_rema_shop",
+   "to": "p_sa_shop",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:4"
+   ],
+   "quote_he": "הגה ויש אוסרין בכה\"ג",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_shop_trefa",
+   "type": "contradicts",
+   "from": "p_sa_shop",
+   "to": "p_sa_trefa",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:22:1"
+    ],
+    "quote_he": "דהכא דין קבוע חידוש",
+    "evidence": "commentator",
+    "note": "That what stands in its place counts as half is a novel rule, so it is not extended to the mixture.",
+    "according_to": "siftei_kohen"
+   },
+   "raised_by": "siftei_kohen",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:22:1"
+   ],
+   "quote_he": "ול\"ק ממאי דס\"ל להרשב\"א והמחבר בספק טרפה שנתערבה ברוב דלא בטלה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rashba_shop_trefa",
+   "type": "contradicts",
+   "from": "p_rashba_shop",
+   "to": "p_rashba_trefa",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:22:1"
+    ],
+    "quote_he": "דהכא דין קבוע חידוש",
+    "evidence": "commentator",
+    "note": "That what stands in its place counts as half is a novel rule, so it is not extended to the mixture.",
+    "according_to": "siftei_kohen"
+   },
+   "raised_by": "siftei_kohen",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:22:1"
+   ],
+   "quote_he": "ול\"ק ממאי דס\"ל להרשב\"א והמחבר בספק טרפה שנתערבה ברוב דלא בטלה",
+   "evidence": "commentator"
+  }
+ ]
+}

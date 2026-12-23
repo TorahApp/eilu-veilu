@@ -1,0 +1,82 @@
+{
+ "case": {
+  "id": "chaver_fruit",
+  "title": "Fruit a chaver left",
+  "summary": "A chaver, who is trusted about tithes, died and left a store of fruit. We may take it as tithed. Perhaps he tithed it. If not, perhaps it was never bound to be tithed, since he brought it in with its chaff.",
+  "refs": [
+   "Pesachim 9a:7",
+   "Pesachim 9a:8",
+   "Pesachim 9a:9",
+   "Avodah Zarah 41b:13",
+   "Niddah 15b:10"
+  ],
+  "features": {
+   "law": "forbidden"
+  },
+  "features_note": "Untithed produce: 'והא הכא, דודאי טבילי הני פירי' (Pesachim 9a:7). The Gemara gives two answers, and only one of them has two doubts, so 'pair' is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_chaver_rashi",
+   "authority": "baraita_chaver",
+   "case": "chaver_fruit",
+   "stance": "yesh",
+   "conditions": "For what the Torah forbids. A fixed meal of such fruit is still forbidden by the Sages, and there he relies on the presumption that a chaver tithes.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Pesachim 9a:9:1"
+   ],
+   "quote_he": "כי היכי דמספקא לן אי לא עשרינהו הכי נמי איכא לספוקי אי חל עלייהו שם טבל מעולם אי לא",
+   "note": "The Gemara's second answer says only 'ספק וספק הוא', to show that a doubt does not undo a certainty. Rashi names the two doubts and says that the heir may eat. He explains it the same way on Avodah Zarah 41b and Niddah 15b."
+  },
+  {
+   "id": "p_chaver_sure",
+   "authority": "baraita_chaver",
+   "case": "chaver_fruit",
+   "stance": "not_this_principle",
+   "conditions": "The fruit was surely tithed, because a chaver does not let untithed fruit leave his hand.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Pesachim 9a:8"
+   ],
+   "quote_he": "התם ודאי וודאי הוא, דודאי מעשרי",
+   "note": "The Gemara's first answer."
+  },
+  {
+   "id": "p_meiri_chaver",
+   "authority": "meiri",
+   "case": "chaver_fruit",
+   "stance": "yesh",
+   "conditions": "As the second of two reasons. The first is the chaver's presumption, which makes it like a certainty.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Niddah 15b:1"
+   ],
+   "quote_he": "או שמא אף הוא ספק וספק שמא לאו טבל",
+   "note": "He adds that the fixed meal, which this doubt does not free, is forbidden only by the Sages.",
+   "certainty": "possible"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_chaver_alt",
+   "type": "alternative_reading",
+   "from": "p_chaver_sure",
+   "to": "p_chaver_rashi",
+   "refs": [
+    "Pesachim 9a:8"
+   ],
+   "quote_he": "התם ודאי וודאי הוא, דודאי מעשרי",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

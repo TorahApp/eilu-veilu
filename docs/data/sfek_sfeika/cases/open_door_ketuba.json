@@ -1,0 +1,91 @@
+{
+ "case": {
+  "id": "open_door_ketuba",
+  "title": "Open door: her ketuba",
+  "summary": "The same claim, but now about money: does she lose her ketuba?",
+  "refs": [
+   "Ketubot 9b:5"
+  ],
+  "features": {
+   "law": "money"
+  },
+  "features_note": "Money: 'נאמן להפסידה כתובתה' (Ketubot 9b:5). The Rashba counts two doubts here and Tosafot deny it, so 'pair' is left blank."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_ketuba_rashba",
+   "authority": "shmuel",
+   "case": "open_door_ketuba",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "money"
+     ]
+    },
+    "text": "Money: she loses the ketuba even where two doubts keep her permitted to him."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Ketubot 9a:3",
+    "Ketubot 9b:5"
+   ],
+   "quote_he": "דאפילו בספק ספיקא, דאינה נאסרת עליו, כתובתה נפסדת"
+  },
+  {
+   "id": "p_shmuel_ketuba_tosafot",
+   "authority": "shmuel",
+   "case": "open_door_ketuba",
+   "stance": "ein",
+   "conditions": "Whether she was forced is not a full doubt when it comes to giving her the ketuba, since the force may have come before the betrothal.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 9b:3:1",
+    "Ketubot 9b:5"
+   ],
+   "quote_he": "וי\"ל דלא חשיב ספק ספיקא כהאי גוונא",
+   "note": "Tosafot raise two doubts: perhaps he is no judge of an open door, and if he is, perhaps she was forced. They reject the view that she loses the ketuba even in a true double doubt."
+  },
+  {
+   "id": "p_rashba_ketuba",
+   "authority": "rashba",
+   "case": "open_door_ketuba",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "law": [
+      "money"
+     ]
+    },
+    "text": "Two doubts do not take money from the one who holds it, when both sides are sure of their claims."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Ketubot 9a:5"
+   ],
+   "quote_he": "ולגבי ממונא אפילו בתרי ספיקי בברי וברי, לא מפקינן ממונא"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ketuba_alt",
+   "type": "alternative_reading",
+   "from": "p_shmuel_ketuba_tosafot",
+   "to": "p_shmuel_ketuba_rashba",
+   "refs": [
+    "Tosafot on Ketubot 9b:3:1"
+   ],
+   "quote_he": "וי\"ל דלא חשיב ספק ספיקא כהאי גוונא",
+   "evidence": "commentator"
+  }
+ ]
+}

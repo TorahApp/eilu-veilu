@@ -1,0 +1,259 @@
+{
+ "id": "sfek_sfeika",
+ "he": "ספק ספיקא",
+ "en": "A double doubt (sfek sfeika): a thing is forbidden only if two doubts both fall on the forbidden side. Do the two doubts together tip it to the lenient side? Every yes or no in this map answers that question. Yes: two doubts are a stated part of the reason for leniency, in the authority's own words or in the words of whoever reports him. The condition gives the limit, such as 'only after the fact', 'only the third mixture' or 'not burned, but held'. No: two doubts are present, or are put forward, and they do not permit. The condition names the reason: both doubts are really one name, the first doubt is in the thing itself, the thing was forbidden before, the doubts cannot be put in either order, they can be checked, the matter is idolatry, lineage or money, or the two leniencies contradict each other. A strict ruling where two doubts would require a blessing is also a no. Not this principle: the text counts only one doubt, or rests the ruling on another ground, such as a majority, a sure claim or a prior status. The map covers the bride found not a virgin, the doubtful family, mixtures of idols and of forbidden food, doubtful trefot, the festival and new grain, blood, teruma, a chaver's fruit, wine, impure fields and a pit, and later rules about when two doubts count. Left out: a single doubt, except where a text sets it beside two; majority, nullification and prior status in themselves, each with its own map, except where a source makes the answer here depend on them; and doubtful impurity in public and private places as a law of its own.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "pair": [
+   "grounds",
+   "one_name",
+   "body_mix",
+   "mixtures"
+  ],
+  "law": [
+   "marriage",
+   "lineage",
+   "forbidden",
+   "idolatry",
+   "impurity",
+   "money",
+   "blessing"
+  ],
+  "prior": [
+   "permitted",
+   "forbidden",
+   "none"
+  ],
+  "reversible": [
+   "yes",
+   "no"
+  ],
+  "matir": [
+   "yes",
+   "no"
+  ]
+ },
+ "feature_labels": {
+  "pair": {
+   "label": "how the two doubts stand to each other",
+   "values": {
+    "grounds": "two different grounds, about what happened or what the law is",
+    "one_name": "both come to one ground (שם אחד)",
+    "body_mix": "the first is in the thing itself, the second comes from a mixture",
+    "mixtures": "both come from mixtures"
+   }
+  },
+  "law": {
+   "label": "what is in doubt",
+   "values": {
+    "marriage": "whether a wife is forbidden to her husband",
+    "lineage": "fitness to marry a kohen (יוחסין)",
+    "forbidden": "forbidden food or benefit",
+    "idolatry": "idolatry",
+    "impurity": "impurity",
+    "money": "money",
+    "blessing": "whether to say a blessing"
+   }
+  },
+  "prior": {
+   "label": "its status before the doubt",
+   "values": {
+    "permitted": "permitted, fit or pure (חזקת היתר)",
+    "forbidden": "forbidden (חזקת איסור)",
+    "none": "it had no known status"
+   }
+  },
+  "reversible": {
+   "label": "can each doubt be put first (מתהפך)",
+   "values": {
+    "yes": "yes, in either order",
+    "no": "no, only in one order"
+   }
+  },
+  "matir": {
+   "label": "will it be permitted anyway (יש לו מתירין)",
+   "values": {
+    "yes": "yes, by waiting",
+    "no": "no"
+   }
+  }
+ },
+ "search_terms": [
+  "ספק ?ספיק",
+  "ספק ספק[אהן]?(?![א-ת])",
+  "ספקי ספקות",
+  "(?:תרי|שני|שתי|ב') ספיק",
+  "(?:שני|שתי|ב') ספק(?:ות|י)",
+  "ספק אחד",
+  "חד ספיק",
+  "מכח ס\"ס"
+ ],
+ "cases": [
+  "open_door_israelite",
+  "open_door_kohen",
+  "open_door_under_three",
+  "open_door_ketuba",
+  "secluded_woman",
+  "issa_widow",
+  "issa_daughter",
+  "idol_ring_split",
+  "idol_cup",
+  "idol_wood_bread",
+  "idol_garment",
+  "badan_pomegranates",
+  "third_mixture_at_once",
+  "matir_second_mixture",
+  "doubtful_egg_mixed",
+  "doubtful_trefa_mixed",
+  "shop_piece_mixed",
+  "second_day_prepared",
+  "new_crop",
+  "gentile_vessels",
+  "cheese_sircha",
+  "nicked_knife",
+  "broken_wing",
+  "lion_claw",
+  "man_woman_bowl",
+  "teruma_not_burned",
+  "thieves_barrels",
+  "soldiers_barrels",
+  "valley_field",
+  "rain_on_grain",
+  "twin_goats",
+  "wound_blood",
+  "uncovered_water",
+  "mouse_in_fat",
+  "slipped_joint",
+  "cleaver_immersion",
+  "kohen_pit",
+  "chaver_fruit",
+  "fenugreek_twice",
+  "omer_missed_day",
+  "blessing_small_creature",
+  "general_rule"
+ ],
+ "external_propositions": [
+  {
+   "id": "x_huna_status",
+   "principle": "chazaka",
+   "claim": "A living animal is presumed forbidden until it is known how it was slaughtered.",
+   "authority": "rav_huna",
+   "refs": [
+    "Chullin 9a:10"
+   ],
+   "quote_he": "בהמה בחייה בחזקת איסור עומדת",
+   "stance": "yesh"
+  }
+ ],
+ "open_questions": [
+  {
+   "q": "Shmuel says of idolatry that a doubt and a double doubt are forbidden 'to the end of the world'. Yet he permitted the wine of the barrels that thieves had opened, and the Gemara explains him by a double doubt. We found no one who sets the two side by side. Perhaps the first speaks of an idol that is surely somewhere in the mixture, and the second of wine that may never have been touched.",
+   "refs": [
+    "Zevachim 74a:9",
+    "Avodah Zarah 70a:10",
+    "Avodah Zarah 70a:13"
+   ]
+  },
+  {
+   "q": "Does the Rambam permit the second mixture or only the third? Of the idol's cup he permits the first cups that the mixture's cup falls into; of the Badan pomegranates only the third mixture. The Kesef Mishneh leaves it for study. A colleague of the Shach, R. Mordechai Ashkenaz, answered that eating needs three and other benefit two, and the Shach agrees.",
+   "refs": [
+    "Mishneh Torah, Foreign Worship and Customs of the Nations 7:10",
+    "Mishneh Torah, Forbidden Foods 16:10",
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:10:5",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:52:1"
+   ]
+  },
+  {
+   "q": "Must one be able to put either doubt first? The Agur says so and cites Tosafot, but forgets where. The Shach finds the source in a responsum of the Rivash (192), in Tosafot's name, and adds others who agree. He himself does not ask for it where the first question must be whether anything forbidden happened at all, and proves this from the Rashba on the claw. R. Menachem Azarya asks for it only where it is not clear which doubt arose first. The Shach was very glad to find him, and reads him as agreeing.",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:63:13",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:63:14",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:63:15",
+    "Beit Yosef, Yoreh De'ah 57:25:1"
+   ]
+  },
+  {
+   "q": "Does a double doubt work against a prior status of being forbidden? The Ra'ah says no, as the Shach reports him. The Rema reads the Issur VeHeter as a flat no and rejects it from a responsum of the Rashba (401), which says yes. The Taz reads the Issur VeHeter as speaking only of a doubt about the slaughter itself. The Shach holds that the text of that responsum is faulty and learns no leniency from it. He and the Taz both end by forbidding where the doubt is about the slaughter, and permitting where it is about something else.",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:64:2",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:64:4",
+    "Shulchan Arukh, Yoreh De'ah 110:9"
+   ]
+  },
+  {
+   "q": "Must one check when checking would settle it? The Rashba concludes that one must ('כן נראה לי'). The Rema permits a broken wing though the lung could be checked. The Shach takes a middle way: check if it is before us and nothing is lost by it.",
+   "refs": [
+    "Rashba on Chullin 53b:1",
+    "Shulchan Arukh, Yoreh De'ah 110:9",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:66:2"
+   ]
+  },
+  {
+   "q": "Does it work in Torah law for a thing that will be permitted anyway? The Ran permits on the second festival day, but there the prohibition is only of the Sages and the day is only a custom; the general question he leaves for study. The Rema permits where there is need and does not limit this to laws of the Sages, and the Taz finds that hard. The Rosh, whose words the Shach calls the main answer, is strict only with mixtures, and permits grain that may be new, which is Torah law.",
+   "refs": [
+    "Ran on Beitzah 13a:10",
+    "Ran on Beitzah 2b:3",
+    "Shulchan Arukh, Yoreh De'ah 110:8",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:11",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:56:1"
+   ]
+  },
+  {
+   "q": "Does it matter when the doubts became known? There are two questions. The first is about a doubtful trefa that was then mixed. An anonymous answer in the Beit Yosef, and the Masat Binyamin, permit if no one knew of the first doubt before the mixing. The Darkei Moshe, the Shach and the Taz forbid even then. The second is about two doubts whether anything is forbidden at all. The Rema permits them when 'both doubts became known together'. The Taz cannot see why that is needed, and says that knowing one of them in between changes nothing.",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 57:41:1",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:63:1",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:12",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:13",
+    "Shulchan Arukh, Yoreh De'ah 110:9",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:14"
+   ]
+  },
+  {
+   "q": "The Mishnah Berurah lets a man go on counting the omer with a blessing because of a double doubt, but does not let him bless after a small whole food for one. We searched his notes on the laws of blessings (chapters 8, 11, 18, 25, 46, 47, 67, 158, 168, 174, 184, 185, 202, 204, 206-210, 215 and 225) for the term and found no other rule on it, and no place where he compares the two. In the first he has been blessing each night until now; whether that is the difference is our guess.",
+   "refs": [
+    "Mishnah Berurah 489:38",
+    "Mishnah Berurah 215:20"
+   ]
+  },
+  {
+   "q": "Tosafot write that the Sages sometimes saw fit to be strict even in a double doubt. When? The Shach lists many places in the Talmud, and for that reason warns against making up new double doubts.",
+   "refs": [
+    "Tosafot on Niddah 33b:8:1",
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:66:3"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 467:12",
+   "reason": "The Rema on a grain found in a scalded chicken. A double doubt is named, but the ruling also turns on the rules of chametz in any amount and on custom, which this map does not take up."
+  },
+  {
+   "ref": "Mishneh Torah, Levirate Marriage and Release 8:8",
+   "reason": "'One of the two sons', a doubtful person. Doubts are not counted."
+  },
+  {
+   "ref": "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 11:30",
+   "reason": "The reverse question: the father is exempt only if two unlikely things both happened, so he pays."
+  },
+  {
+   "ref": "Mishneh Torah, Defilement by Leprosy 6:5",
+   "reason": "'Except for two doubts' means two separate cases, not a double doubt."
+  },
+  {
+   "ref": "Yevamot 38a:4",
+   "reason": "'ספק ספק' is a doubtful heir against a sure one. It is one doubt set against a certainty."
+  },
+  {
+   "ref": "Yevamot 67b:11",
+   "reason": "Two separate doubts about a boy, whether he is nine years old and whether he has two hairs. They are not combined to permit."
+  }
+ ]
+}

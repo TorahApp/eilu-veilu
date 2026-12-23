@@ -1,0 +1,211 @@
+{
+ "case": {
+  "id": "nicked_knife",
+  "title": "The knife found nicked",
+  "summary": "After slaughter the knife was found nicked. Perhaps a bone nicked it after the cut; and if the hide nicked it first, perhaps the nicked part never touched the throat.",
+  "refs": [
+   "Chullin 10a:6",
+   "Chullin 10a:12"
+  ],
+  "features": {
+   "law": "forbidden",
+   "prior": "forbidden"
+  },
+  "features_note": "'בהמה בחייה בחזקת איסור עומדת' (Chullin 9a). Whether these are two doubts or one is disputed (Siftei Kohen on Yoreh De'ah 110:63), so 'pair' is left blank. 'Reversible' is left blank too. The Shach (110:63:14) reports a responsum (Divrei Rivot 310) that says Tosafot's pair can be put in either order, and disagrees: 'ולי נראה שזה לא מיקרי מתהפך'."
+ },
+ "positions": [
+  {
+   "id": "p_chisda_knife",
+   "authority": "rav_chisda",
+   "case": "nicked_knife",
+   "stance": "yesh",
+   "conditions": "Tosafot say 'like a double doubt'.",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Chullin 10a:12:1"
+   ],
+   "quote_he": "ואיכא ספיקי טובא שמא בעצם נפגמה ואפילו בעור נפגמה שמא לא נשחטו הסימנין כנגד הפגימה והוי כספק ספיקא",
+   "note": "The second of two readings of 'the knife was damaged, the animal was not' (10a:12), an answer given for Rav Chisda. His own words are 'perhaps it was nicked by a bone' (10a:6).",
+   "certainty": "possible"
+  },
+  {
+   "id": "p_chisda_knife_gemara",
+   "authority": "rav_chisda",
+   "case": "nicked_knife",
+   "stance": "not_this_principle",
+   "conditions": "A bone surely nicks a knife and hide only may, so it is one doubt against a certainty.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Chullin 10a:7"
+   ],
+   "quote_he": "עצם – ודאי פוגם, עור – ספק פוגם ספק לא פוגם, הוי ספק וודאי, ואין ספק מוציא מידי ודאי",
+   "note": "The Gemara's own reason for him. The chazaka map has the same reason in its case of this knife."
+  },
+  {
+   "id": "p_huna_knife",
+   "authority": "rav_huna",
+   "case": "nicked_knife",
+   "stance": "ein",
+   "conditions": "The animal keeps its forbidden status until it is known to be slaughtered, and here the doubt is about the slaughter.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15"
+   ],
+   "quote_he": "שמע מיניה דספק ספיקא אסור דאזיל לטעמיה דאמר בהמה בחייה בחזקת איסור עומדת",
+   "note": "The words are the Rashba's, in a responsum (401) that the Taz quotes and that we have not read itself. Rav Huna's own words are only that it is disqualified (10a:6)."
+  },
+  {
+   "id": "p_rashba_knife",
+   "authority": "rashba",
+   "case": "nicked_knife",
+   "stance": "ein",
+   "conditions": "Only where the doubts are about the slaughter itself: the animal has not surely left the very prohibition it was in.",
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15"
+   ],
+   "quote_he": "אין מועיל ס\"ס כיון דבאותו איסור עצמו שהיתה קודם לא יצאת ממנו בודאי",
+   "note": "From responsum 401. The Shach holds that its text has a mistake in it, 'יש שם טעות בלשון' (110:64:2), and thinks that its conclusion, that these are not two doubts at all, may be missing."
+  },
+  {
+   "id": "p_ivh_knife",
+   "authority": "issur_veheter",
+   "case": "nicked_knife",
+   "stance": "ein",
+   "conditions": "Where the doubt is about the slaughter. The prior status decides that doubt, so only one is left.",
+   "conditions_evidence": "commentator",
+   "according_to": "turei_zahav",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15"
+   ],
+   "quote_he": "ולכן אין להתיר בס\"ס אלא היכא דליכא חזקת איסור",
+   "note": "His case is such an animal that was then mixed with others. The Taz says that he forbids only there, so the Rema's objection to him falls away: 'דאו\"ה לא אסר אלא בספק שחיטה'."
+  },
+  {
+   "id": "p_ivh_knife_rema",
+   "authority": "issur_veheter",
+   "case": "nicked_knife",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "prior": [
+      "forbidden"
+     ]
+    },
+    "text": "Never, in anything that had a prior status of being forbidden."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rema",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:64:2"
+   ],
+   "quote_he": "דכל דבר שיש בו חזקת איסור אין מתירין שום ס\"ס",
+   "note": "So the Rema reports him in the Darkei Moshe and the Torat Chatat, as the Shach quotes them, and rejects him from the Rashba's responsum. The Shach suggests that the Rema had another text of the book (110:64:4)."
+  },
+  {
+   "id": "p_taz_knife",
+   "authority": "turei_zahav",
+   "case": "nicked_knife",
+   "stance": "ein",
+   "conditions": "Only where the double doubt would undo the prior status itself, as here, where the doubt is about the slaughter. Against other prior statuses it works.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15"
+   ],
+   "quote_he": "דאם מועיל בה ס\"ס תסתור החזקה שהיה בחזקת שאינו שחוט"
+  },
+  {
+   "id": "p_shakh_knife",
+   "authority": "siftei_kohen",
+   "case": "nicked_knife",
+   "stance": "ein",
+   "conditions": "Where the doubt is about the slaughter itself. Where it is about something else, such as a broken wing, two doubts do permit.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:64:4"
+   ],
+   "quote_he": "אבל ס\"ס בשחיטה ודאי דאין להתיר כיון דה\"ל חזקת איסור ממש",
+   "note": "He also denies that these are two doubts. That the nicked part never touched the throat is no doubt at all, since a man slaughters with the whole knife (110:64:2)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_chisda_knife_alt",
+   "type": "alternative_reading",
+   "from": "p_chisda_knife",
+   "to": "p_chisda_knife_gemara",
+   "refs": [
+    "Tosafot on Chullin 10a:12:1"
+   ],
+   "quote_he": "ואיכא ספיקי טובא שמא בעצם נפגמה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_ivh_knife_alt",
+   "type": "alternative_reading",
+   "from": "p_ivh_knife",
+   "to": "p_ivh_knife_rema",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15"
+   ],
+   "quote_he": "דאו\"ה לא אסר אלא בספק שחיטה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_huna_status",
+   "type": "depends_on",
+   "from": "p_huna_knife",
+   "to": "x_huna_status",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15"
+   ],
+   "quote_he": "דאזיל לטעמיה דאמר בהמה בחייה בחזקת איסור עומדת",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rashba_status",
+   "type": "contradicts",
+   "from": "p_rashba_knife",
+   "to": "p_rashba_rule",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15"
+    ],
+    "quote_he": "דשאני ליה להרשב\"א בההיא חזקת איסור של רב הונא",
+    "evidence": "commentator",
+    "note": "A doubt about the slaughter would undo the prior status itself. Elsewhere, such as a forbidden piece in two mixtures, two doubts work even against a prior status.",
+    "according_to": "turei_zahav"
+   },
+   "raised_by": "turei_zahav",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:15"
+   ],
+   "quote_he": "ולכאורה קשה מ\"ש בההיא דרב הונא",
+   "evidence": "commentator",
+   "note": "Both rulings stand in one responsum of the Rashba (401). The Shach explains it another way: the text has a mistake in it, and no leniency should be learned from it in practice (110:64:2, 110:64:4)."
+  }
+ ]
+}

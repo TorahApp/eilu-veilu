@@ -1,0 +1,161 @@
+{
+ "case": {
+  "id": "man_woman_bowl",
+  "title": "Blood in a shared bowl",
+  "summary": "A man and a woman passed water into one bowl, and blood was found. Perhaps it is the man's. If it is hers, perhaps it came from a wound and not from the womb.",
+  "refs": [
+   "Niddah 59b:8",
+   "Niddah 59b:9",
+   "Niddah 59b:12",
+   "Niddah 59b:14",
+   "Niddah 59b:18"
+  ],
+  "features": {
+   "pair": "grounds",
+   "law": "impurity",
+   "prior": "permitted"
+  },
+  "features_note": "The Gemara calls it 'ספק ספקא' (Niddah 59b:8). Prior status, from the Beit Yosef in the Rashba's name: 'שהאשה בחזקת טהרה עומדת' (Beit Yosef, Yoreh De'ah 187:6:1). He says it there of a woman with a wound, not of the bowl."
+ },
+ "positions": [
+  {
+   "id": "p_meir_bowl_rl",
+   "authority": "r_meir",
+   "case": "man_woman_bowl",
+   "stance": "ein",
+   "conditions": "Two doubts are like one: he makes her impure.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "reish_lakish",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Niddah 59b:9"
+   ],
+   "quote_he": "אמר ריש לקיש: היא היא",
+   "note": "He infers it from the Mishna, which does not say 'R. Meir and R. Yose make her pure' ('מדלא קתני', 59b:9)."
+  },
+  {
+   "id": "p_meir_bowl_yochanan",
+   "authority": "r_meir",
+   "case": "man_woman_bowl",
+   "stance": "yesh",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Niddah 59b:12"
+   ],
+   "quote_he": "כי קאמר רבי מאיר בחד ספקא, אבל בספק ספקא לא אמר",
+   "note": "A baraita is brought in support: 'תניא כוותיה דרבי יוחנן' (59b:14)."
+  },
+  {
+   "id": "p_yose_bowl",
+   "authority": "r_yose",
+   "case": "man_woman_bowl",
+   "stance": "yesh",
+   "conditions": "Even to begin with, not only after the fact.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 59b:13"
+   ],
+   "quote_he": "ורבי יוסי בחד ספקא מטהר, בספק ספקא מיבעיא",
+   "note": "He is lenient even with one doubt. So the Gemara asks why the bowl had to be taught, and answers that from one doubt we might have thought him lenient only after the fact ('הני מילי דיעבד, אבל לכתחלה לא, קא משמע לן')."
+  },
+  {
+   "id": "p_shimon_bowl",
+   "authority": "r_shimon",
+   "case": "man_woman_bowl",
+   "stance": "ein",
+   "conditions": "Blood is presumed to be the woman's.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Niddah 59b:17",
+    "Niddah 59b:18"
+   ],
+   "quote_he": "כיון דאמר רבי שמעון ״חזקת דמים מן האשה״"
+  },
+  {
+   "id": "p_shimon_bowl_meiri",
+   "authority": "r_shimon",
+   "case": "man_woman_bowl",
+   "stance": "not_this_principle",
+   "conditions": "For him there is one doubt, since blood is presumed to be the woman's.",
+   "conditions_evidence": "commentator",
+   "according_to": "meiri",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Meiri on Niddah 59b:4"
+   ],
+   "quote_he": "מפני שאינו לדעתו אלא ספק אחד שחזקת הדם מן האשה הוא"
+  },
+  {
+   "id": "p_rema_bowl",
+   "authority": "rema",
+   "case": "man_woman_bowl",
+   "stance": "yesh",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 191:6:1",
+    "Shulchan Arukh, Yoreh De'ah 191:1"
+   ],
+   "quote_he": "משום דהוי ס\"ס דילמא מן האיש",
+   "note": "The ruling is in his gloss: 'אם נמצא בספל שאיש ואשה מטילין שם מים טהורה בכל ענין'. The Shach supplies the reason."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shimon_yose_bowl",
+   "type": "opposes",
+   "from": "p_shimon_bowl",
+   "to": "p_yose_bowl",
+   "refs": [
+    "Niddah 59b:14"
+   ],
+   "quote_he": "רבי מאיר ורבי יוסי מטהרין, ורבי שמעון מטמא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_meir_bowl_alt",
+   "type": "alternative_reading",
+   "from": "p_meir_bowl_yochanan",
+   "to": "p_meir_bowl_rl",
+   "refs": [
+    "Niddah 59b:12"
+   ],
+   "quote_he": "כי קאמר רבי מאיר בחד ספקא, אבל בספק ספקא לא אמר",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_yochanan_defeats_rl",
+   "type": "defeats_inference",
+   "from": "p_meir_bowl_yochanan",
+   "to": "p_meir_bowl_rl",
+   "refs": [
+    "Niddah 59b:12"
+   ],
+   "quote_he": "ואיידי דסליק מרבי יוסי — פתח בדרבי יוסי",
+   "evidence": "stam_attributes",
+   "note": "This answers Reish Lakish's inference: the Mishna names only R. Yose because it had just been speaking of him."
+  },
+  {
+   "id": "l_shimon_bowl_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_bowl_meiri",
+   "to": "p_shimon_bowl",
+   "refs": [
+    "Meiri on Niddah 59b:4"
+   ],
+   "quote_he": "מפני שאינו לדעתו אלא ספק אחד",
+   "evidence": "commentator"
+  }
+ ]
+}

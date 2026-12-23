@@ -1,0 +1,220 @@
+{
+ "case": {
+  "id": "badan_pomegranates",
+  "title": "The pomegranates of Badan",
+  "summary": "Badan pomegranates are sold one by one, so a forbidden one is never lost in a majority. One fell into a large pile, one from that pile fell into another, and one from there into a third.",
+  "refs": [
+   "Zevachim 74a:11",
+   "Zevachim 74a:12",
+   "Zevachim 74a:15"
+  ],
+  "features": {
+   "pair": "mixtures",
+   "law": "forbidden"
+  },
+  "features_note": "Mixtures: 'נפל אחד מהן לתוך ריבוא, ומריבוא לריבוא' (Zevachim 74a:11). Whether a thing that will become permitted follows the same rule is a separate case. 'Prior' is left blank. The Rashba's responsum, as the Taz (Yoreh De'ah 110:15) reports it, says that a forbidden piece in a mixture counts as a prior status of being forbidden, and that two doubts permit it even so. The texts on Badan do not raise it."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_badan",
+   "authority": "r_yehuda",
+   "case": "badan_pomegranates",
+   "stance": "ein",
+   "conditions": "A thing that is never lost in any amount stays forbidden through every mixture.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Zevachim 74a:11"
+   ],
+   "quote_he": "נפל אחד מהן לתוך ריבוא, ומריבוא לריבוא – אסורין"
+  },
+  {
+   "id": "p_shimon_badan",
+   "authority": "r_shimon",
+   "case": "badan_pomegranates",
+   "stance": "yesh",
+   "conditions": "The last place. His words do not say whether the middle three are permitted.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Zevachim 74a:12"
+   ],
+   "quote_he": "ומריבוא לשלשה ומשלשה למקום אחר – מותר",
+   "note": "The Gemara brings it in the words of R. Shimon b. Yehuda, who said it in R. Shimon's name."
+  },
+  {
+   "id": "p_shimon_badan_rashi",
+   "authority": "r_shimon",
+   "case": "badan_pomegranates",
+   "stance": "yesh",
+   "conditions": "Already the middle three.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Zevachim 74a:12:1"
+   ],
+   "quote_he": "אף הג' אמצעיים דספק ספיקא בטיל"
+  },
+  {
+   "id": "p_shmuel_badan",
+   "authority": "shmuel",
+   "case": "badan_pomegranates",
+   "stance": "yesh",
+   "conditions": "Outside idolatry.",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Zevachim 74a:15"
+   ],
+   "quote_he": "ושמואל סבר לה כרבי יהודה בחדא, ופליג עליה בחדא"
+  },
+  {
+   "id": "p_rambam_badan",
+   "authority": "rambam",
+   "case": "badan_pomegranates",
+   "stance": "yesh",
+   "conditions": "Only the third mixture.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Foods 16:10"
+   ],
+   "quote_he": "לא נאמר בטל ברב אלא להתיר ספק ספקן"
+  },
+  {
+   "id": "p_sa_badan",
+   "authority": "shulchan_arukh",
+   "case": "badan_pomegranates",
+   "stance": "yesh",
+   "conditions": "Only the third mixture.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 110:8"
+   ],
+   "quote_he": "ולא נאמר בטל ברוב אלא להתיר ספק ספיקן"
+  },
+  {
+   "id": "p_shakh_badan",
+   "authority": "siftei_kohen",
+   "case": "badan_pomegranates",
+   "stance": "yesh",
+   "conditions": "Already the second mixture, against the Shulchan Arukh, in a case of great loss and the like, and only if one does not eat all of it at once.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:50:1"
+   ],
+   "quote_he": "דבהפסד מרובה וכהאי גוונא ודאי שרי התערובות הב' כשאינו אוכלו כולו כאחד",
+   "note": "He first says that all the authorities permit the second mixture ('וכן פסקו כל הפוסקים דתערובות השני מותר'), and then words his own ruling with these limits."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehuda_shimon_badan",
+   "type": "opposes",
+   "from": "p_yehuda_badan",
+   "to": "p_shimon_badan",
+   "refs": [
+    "Zevachim 74a:12"
+   ],
+   "quote_he": "רבי שמעון בן יהודה אומר משום רבי שמעון",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_shmuel_yehuda_badan",
+   "type": "opposes",
+   "from": "p_shmuel_badan",
+   "to": "p_yehuda_badan",
+   "refs": [
+    "Zevachim 74a:15"
+   ],
+   "quote_he": "ופליג עליה בחדא",
+   "evidence": "stam_attributes",
+   "note": "Shmuel agrees with R. Yehuda about idolatry and disagrees about everything else."
+  },
+  {
+   "id": "l_shimon_badan_alt",
+   "type": "alternative_reading",
+   "from": "p_shimon_badan_rashi",
+   "to": "p_shimon_badan",
+   "refs": [
+    "Rashi on Zevachim 74a:12:1"
+   ],
+   "quote_he": "אף הג' אמצעיים דספק ספיקא בטיל",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_badan",
+   "type": "rules_like",
+   "from": "p_rambam_badan",
+   "to": "p_shimon_badan",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 110:29:1"
+   ],
+   "quote_he": "ופסק כר\"ש",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rambam_cup_badan",
+   "type": "contradicts",
+   "from": "p_rambam_badan",
+   "to": "p_rambam_cup",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 110:52:1"
+    ],
+    "quote_he": "להתירה באכילה אבל בהנאה בב' תערובות שרי",
+    "evidence": "commentator",
+    "note": "Eating needs three mixtures, other benefit only two. The Shach brings this from a colleague, R. Mordechai Ashkenaz, and agrees ('וכן נ\"ל'). The Kesef Mishneh himself suggests two answers. Two mixtures are enough by law, but with the pomegranates the Sages asked for three, since they would become permitted if they came apart; or people make light of them, while everyone keeps away from idols. He then says that the Rambam's words read as the law itself, and ends 'וצ\"ע'.",
+    "according_to": "siftei_kohen"
+   },
+   "raised_by": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Foreign Worship and Customs of the Nations 7:10:5"
+   ],
+   "quote_he": "אבל קשה שכתב בפ' ט\"ז",
+   "evidence": "commentator",
+   "note": "Here only the third mixture is permitted; the idol's cup is permitted in the second."
+  },
+  {
+   "id": "l_sa_badan_shop",
+   "type": "contradicts",
+   "from": "p_sa_badan",
+   "to": "p_sa_shop",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:10"
+    ],
+    "quote_he": "וכאן פסק כהרמב\"ם",
+    "evidence": "commentator",
+    "note": "The Taz leaves the question on the Shulchan Arukh without an answer here.",
+    "according_to": "turei_zahav"
+   },
+   "raised_by": "turei_zahav",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:10"
+   ],
+   "quote_he": "ויש תימה על הש\"ע דלעיל סימן זה סעיף ד' פסק כרשב\"א",
+   "evidence": "commentator",
+   "note": "In se'if 4 one mixture on top of the doubtful purchase is enough, as the Rashba holds. Here he needs a third mixture, as the Rambam holds."
+  }
+ ]
+}

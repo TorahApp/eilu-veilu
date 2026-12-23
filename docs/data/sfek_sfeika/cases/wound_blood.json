@@ -1,0 +1,61 @@
+{
+ "case": {
+  "id": "wound_blood",
+  "title": "Blood and a wound",
+  "summary": "A woman without a fixed period has a wound, and does not know if it bleeds. She finds blood. Perhaps it came from the sides and not from the womb; and if from the womb, perhaps from the wound there.",
+  "refs": [
+   "Shulchan Arukh, Yoreh De'ah 187:5"
+  ],
+  "features": {
+   "pair": "grounds",
+   "law": "impurity"
+  },
+  "features_note": "'ספק מן הצדדים או מן המקור ואת\"ל מן המקור שמא הוא מן המכה' (Rema on Shulchan Arukh, Yoreh De'ah 187:5)."
+ },
+ "positions": [
+  {
+   "id": "p_rema_wound",
+   "authority": "rema",
+   "case": "wound_blood",
+   "stance": "yesh",
+   "conditions": "Not if the blood is known to come from the womb, not at the time of her period, and not at the thirty-day interval.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 187:5"
+   ],
+   "quote_he": "תלינן במכה מכח ספק ספיקא"
+  },
+  {
+   "id": "p_shakh_wound",
+   "authority": "siftei_kohen",
+   "case": "wound_blood",
+   "stance": "ein",
+   "conditions": "One can say at once 'perhaps it is menstrual blood', so these two do not count as a double doubt.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 187:22:1"
+   ],
+   "quote_he": "כה\"ג לא מיקרי ס\"ס כלל",
+   "note": "He refers to his rules 11 and 13 on Yoreh De'ah 110:63. He holds that she must know that her wound bleeds."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_wound_opposes",
+   "type": "opposes",
+   "from": "p_shakh_wound",
+   "to": "p_rema_wound",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 187:22:1"
+   ],
+   "quote_he": "ותו קשיא לי על הרב דמאי ספק ספיקא הוא זה",
+   "evidence": "explicit"
+  }
+ ]
+}

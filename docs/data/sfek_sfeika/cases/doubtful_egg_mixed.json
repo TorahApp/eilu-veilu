@@ -1,0 +1,144 @@
+{
+ "case": {
+  "id": "doubtful_egg_mixed",
+  "title": "A doubtful egg among others",
+  "summary": "An egg was perhaps laid on the festival, which forbids it for the day. It was then mixed with a thousand others. By tomorrow it will be permitted.",
+  "refs": [
+   "Beitzah 3b:3"
+  ],
+  "features": {
+   "pair": "body_mix",
+   "law": "forbidden",
+   "matir": "yes"
+  },
+  "features_note": "The first doubt is about the egg itself, the second comes from the mixture: 'לא אמרינן ספק ספקא להקל אלא בב' ספקות הבאות מכח התערובת' (Rashba on Beitzah 3b:3). It will be permitted anyway: 'הוי דבר שיש לו מתירין' (Beitzah 3b:9)."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_egg_tam",
+   "authority": "baraita_beitzah_3b",
+   "case": "doubtful_egg_mixed",
+   "stance": "not_this_principle",
+   "conditions": "The words 'mixed with a thousand' speak of an egg that was surely laid on the festival.",
+   "conditions_evidence": "commentator",
+   "according_to": "rabbeinu_tam",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Beitzah 3b:13:1"
+   ],
+   "quote_he": "נתערב' באלף אאיסור עצמו קאי"
+  },
+  {
+   "id": "p_baraita_egg_rashba",
+   "authority": "baraita_beitzah_3b",
+   "case": "doubtful_egg_mixed",
+   "stance": "ein",
+   "conditions": "A doubt from a mixture does not join a doubt about the egg itself.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Beitzah 3b:3"
+   ],
+   "quote_he": "נראה דנתערבה באלף אספיקא קאי, ולא ספקא דספקא הוא"
+  },
+  {
+   "id": "p_tam_egg",
+   "authority": "rabbeinu_tam",
+   "case": "doubtful_egg_mixed",
+   "stance": "yesh",
+   "conditions": "Even in Torah law, and even though the egg will be permitted tomorrow.",
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashba on Beitzah 3b:3"
+   ],
+   "quote_he": "דאי אספקא הוה ליה ספק ספיקא ושרי אפילו בדאורייתא",
+   "note": "The Rashba draws the second point from his words. He also brings support for him from the Yerushalmi."
+  },
+  {
+   "id": "p_rashba_egg",
+   "authority": "rashba",
+   "case": "doubtful_egg_mixed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "pair": [
+      "body_mix"
+     ]
+    },
+    "text": "The first doubt had already forbidden the egg before the second arose."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Beitzah 3b:3"
+   ],
+   "quote_he": "לא אמרינן ספק ספקא להקל אלא בב' ספקות הבאות מכח התערובת"
+  },
+  {
+   "id": "p_meiri_egg",
+   "authority": "meiri",
+   "case": "doubtful_egg_mixed",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "pair": [
+      "body_mix"
+     ]
+    },
+    "text": "The doubtful egg is treated as the forbidden thing itself, so the mixture adds only one doubt."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Beitzah 3b:2"
+   ],
+   "quote_he": "ואין בתערובתה אלא ספק אחד וזהו עקר",
+   "note": "He calls this the main view, and also reports some of the sages of France who permit it as a double doubt."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_egg_alt",
+   "type": "alternative_reading",
+   "from": "p_baraita_egg_tam",
+   "to": "p_baraita_egg_rashba",
+   "refs": [
+    "Rashba on Beitzah 3b:3"
+   ],
+   "quote_he": "נראה דנתערבה באלף אספיקא קאי, ולא ספקא דספקא הוא",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_rashba_egg_door",
+   "type": "contradicts",
+   "from": "p_rashba_egg",
+   "to": "p_rashba_door",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Rashba on Beitzah 3b:3"
+    ],
+    "quote_he": "ויש לתרץ דהתם שאני שאי אפשר לה לדון לפניך אלא בשתי ספיקות",
+    "evidence": "commentator",
+    "note": "The wife comes before us only with both doubts at once. The egg was forbidden by the first before the second came.",
+    "according_to": "rashba"
+   },
+   "raised_by": "rashba",
+   "refs": [
+    "Rashba on Beitzah 3b:3"
+   ],
+   "quote_he": "וקשיא לי בהא דאמרינן בריש פרק קמא דכתובות",
+   "evidence": "commentator"
+  }
+ ]
+}
