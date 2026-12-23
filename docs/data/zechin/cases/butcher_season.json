@@ -1,0 +1,110 @@
+{
+ "case": {
+  "id": "butcher_season",
+  "title": "The butcher before a festival",
+  "summary": "Before four festivals everyone needs meat. A man paid a butcher one dinar for meat, and the ox died before slaughter. The Mishna: the buyer bears the loss. But he had not yet drawn the ox to himself. R. Shmuel bar Rav Yitzchak: the seller had another take it for him, and at this season that is a benefit.",
+  "refs": [
+   "Chullin 83a:8",
+   "Chullin 83a:11",
+   "Chullin 83a:12",
+   "Chullin 83a:13",
+   "Chullin 83a:14",
+   "Eruvin 81b:4",
+   "Eruvin 81b:5",
+   "Eruvin 81b:7",
+   "Eruvin 81b:8",
+   "Eruvin 81b:9"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "benefit": "benefit"
+  },
+  "features_note": "Rashi: 'מסירה זו זכות היא לו דהא לא סגי ליה בלא בשר' (Chullin 83a:12:2). The ox is the seller's."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_butcher_huna",
+   "authority": "mishna_chullin_83a",
+   "case": "butcher_season",
+   "stance": "not_this_principle",
+   "according_to": "rav",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 83a:11",
+    "Eruvin 81b:5"
+   ],
+   "quote_he": "אמר רב הונא אמר רב: כשמשך",
+   "note": "Reported by Rav Huna. The buyer had drawn the ox to himself. Refuted by the end of the Mishna, where the loss falls on the seller for the rest of the year."
+  },
+  {
+   "id": "p_mishna_butcher_shmuel",
+   "authority": "mishna_chullin_83a",
+   "case": "butcher_season",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_shmuel_b_rav_yitzchak",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 83a:12",
+    "Eruvin 81b:8"
+   ],
+   "quote_he": "בארבעה פרקים אלו דזכות הוא לו – זכין לאדם שלא בפניו"
+  },
+  {
+   "id": "p_mishna_butcher_yochanan",
+   "authority": "mishna_chullin_83a",
+   "case": "butcher_season",
+   "stance": "not_this_principle",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 83a:13",
+    "Chullin 83a:14",
+    "Eruvin 81b:9"
+   ],
+   "quote_he": "בארבעה פרקים אלו העמידו חכמים דבריהם על דין תורה",
+   "note": "By Torah law money acquires, and at these times the Sages left that law in force. In Chullin R. Elazar reports it, in Eruvin R. Ila."
+  },
+  {
+   "id": "p_sa_butcher",
+   "authority": "shulchan_arukh",
+   "case": "butcher_season",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 199:3"
+   ],
+   "quote_he": "שהעמידו חכמים דבריהן על דין תורה בבשר בארבעה פרקים",
+   "note": "He rules by R. Yochanan's reason: the money acquires."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_butcher_readings",
+   "type": "alternative_reading",
+   "from": "p_mishna_butcher_yochanan",
+   "to": "p_mishna_butcher_shmuel",
+   "refs": [
+    "Eruvin 81b:9"
+   ],
+   "quote_he": "ורב אילא אמר רבי יוחנן",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

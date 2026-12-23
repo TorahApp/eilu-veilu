@@ -1,0 +1,96 @@
+{
+ "case": {
+  "id": "butcher_rest_of_year",
+  "title": "The butcher in ordinary weeks",
+  "summary": "The same purchase at any other time of the year. The ox died, and the Mishna puts the loss on the seller. R. Shmuel bar Rav Yitzchak: now it would be a loss to the buyer to be made owner of an ox he need not take.",
+  "refs": [
+   "Chullin 83a:8",
+   "Chullin 83a:12",
+   "Eruvin 81b:6",
+   "Eruvin 81b:8"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "benefit": "loss"
+  },
+  "features_note": "'בשאר ימות השנה דחוב הוא לו' (Chullin 83a:12). Rashi: 'להוציא הוצאות הפסד הוא לו' (83a:12:3)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_ordinary_shmuel",
+   "authority": "mishna_chullin_83a",
+   "case": "butcher_rest_of_year",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to him"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_shmuel_b_rav_yitzchak",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 83a:12",
+    "Eruvin 81b:8"
+   ],
+   "quote_he": "בשאר ימות השנה דחוב הוא לו – אין חבין לאדם שלא בפניו"
+  },
+  {
+   "id": "p_mishna_ordinary_yochanan",
+   "authority": "mishna_chullin_83a",
+   "case": "butcher_rest_of_year",
+   "stance": "not_this_principle",
+   "according_to": "r_yochanan",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Chullin 83a:14"
+   ],
+   "quote_he": "ומה טעם אמרו משיכה קונה – גזירה שמא יאמר לו ״נשרפו חטיך בעליה״",
+   "note": "On other days money does not acquire, because the Sages required the buyer to draw the thing to himself."
+  },
+  {
+   "id": "p_rashi_butcher",
+   "authority": "rashi",
+   "case": "butcher_rest_of_year",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Chullin 83a:12:4"
+   ],
+   "quote_he": "דאין אדם נעשה שליח לחבירו שלא מדעתו להפסידו אבל להרויחו אנן סהדי דניחא ליה",
+   "note": "His general rule: a man is made another's agent without his knowledge for his gain, not for his loss."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ordinary_readings",
+   "type": "alternative_reading",
+   "from": "p_mishna_ordinary_yochanan",
+   "to": "p_mishna_ordinary_shmuel",
+   "refs": [
+    "Chullin 83a:13"
+   ],
+   "quote_he": "רבי אלעזר אומר, אמר רבי יוחנן",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

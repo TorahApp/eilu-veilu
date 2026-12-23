@@ -1,0 +1,138 @@
+{
+ "case": {
+  "id": "better_goods",
+  "title": "Paying with something better",
+  "summary": "A man wants another's barley now, and has better lentils ready to give for it. The owner is away. May he have a third man take the lentils for the owner, and then take the barley?",
+  "refs": [
+   "Bava Kamma 60b:20",
+   "Rosh on Bava Kamma 6:12:1",
+   "Shulchan Arukh, Choshen Mishpat 359:2"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "benefit": "benefit"
+  },
+  "features_note": "'דזכות הוא לו דעדשים עדיפי טפי' (Rosh, Bava Kamma 6:12:1): a benefit. Goods come to him and goods of his are taken, so the source is blank. The owner's age is not stated."
+ },
+ "positions": [
+  {
+   "id": "p_rosh_better",
+   "authority": "rosh",
+   "case": "better_goods",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him: the payment is at hand and is worth more"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Kamma 6:12:1"
+   ],
+   "quote_he": "מותר לזכות להן גדישין של עדשים על ידי אחר וליקח גדישין של שעורים דזכות הוא לו",
+   "note": "David was told that one may not rob in order to repay. The Rosh reads that of lentils that were not yet in hand."
+  },
+  {
+   "id": "p_tur_better",
+   "authority": "tur",
+   "case": "better_goods",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "only where it is known to be a benefit to him: for goods he means to sell, not for the things of his house"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 359:3"
+   ],
+   "quote_he": "דעדיפי מהשעורים וזכין לאדם שלא בפניו ודוקא שידוע שזכות הוא לו",
+   "note": "He limits it: 'כגון בדבר העומד לימכר אבל מחפצי ביתו לא'."
+  },
+  {
+   "id": "p_sa_better",
+   "authority": "shulchan_arukh",
+   "case": "better_goods",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him: the payment is at hand and is worth more"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 359:2"
+   ],
+   "quote_he": "כיון שהם יפים מהדבר שלוקח זכות הוא להם ויזכה אותם לבעלים ע\"י אחר",
+   "note": "He writes it as 'some say'."
+  },
+  {
+   "id": "p_shakh_better",
+   "authority": "siftei_kohen",
+   "case": "better_goods",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "only where it is known to be a benefit to him: for goods he means to sell, not for the things of his house"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 359:4:1"
+   ],
+   "quote_he": "ודוקא שידוע שזכות הוא לו כגון בדבר העומד לימכר אבל בחפצי ביתו לא",
+   "note": "He takes the Tur's limit to be what the Rosh meant, and explains it of goods that the owner will surely sell."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_tur_better",
+   "type": "follows_from",
+   "from": "p_tur_better",
+   "to": "p_rosh_better",
+   "refs": [
+    "Tur, Choshen Mishpat 359:3"
+   ],
+   "quote_he": "וכתב א\"א ז\"ל דווקא שאין התשלומין בעין",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_better",
+   "type": "rules_like",
+   "from": "p_sa_better",
+   "to": "p_rosh_better",
+   "according_to": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 359:3:1"
+   ],
+   "quote_he": "ומ\"ש רבינו בשם הרא\"ש דוקא שאין התשלומין בעין",
+   "evidence": "commentator",
+   "note": "The Beit Yosef traces the ruling he later wrote in the Shulchan Arukh to the Rosh."
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "case": {
+  "id": "slave_money",
+  "title": "Money paid for a slave",
+  "summary": "A third man pays the master to free his slave, and the slave does not know. The Gemara asks how R. Meir can allow this, when he holds that freedom is a loss to a slave.",
+  "refs": [
+   "Kiddushin 23a:3",
+   "Kiddushin 23a:4",
+   "Kiddushin 23a:5",
+   "Kiddushin 23a:6",
+   "Kiddushin 23a:7",
+   "Kiddushin 23a:8",
+   "Kiddushin 23a:9",
+   "Kiddushin 23a:10",
+   "Kiddushin 23a:11",
+   "Kiddushin 23a:14"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "freedom",
+   "recipient": "slave",
+   "source": "from_another"
+  },
+  "features_note": "'בכסף על ידי אחרים' (Kiddushin 23a:3): others give the money. Whether he loses by it is the dispute, so that value is blank."
+ },
+ "positions": [
+  {
+   "id": "p_meir_money_stam",
+   "authority": "r_meir",
+   "case": "slave_money",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to him"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 23a:3",
+    "Kiddushin 23a:4"
+   ],
+   "quote_he": "חוב הוא לעבד שיצא מיד רבו לחירות",
+   "note": "The Gemara's first answer: he spoke of a slave who knows of it ('אלא פשיטא מדעתו'). It is dropped, since then a writ through others should work too (23a:5-6)."
+  },
+  {
+   "id": "p_meir_money_abaye",
+   "authority": "r_meir",
+   "case": "slave_money",
+   "stance": "not_this_principle",
+   "according_to": "abaye",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 23a:7"
+   ],
+   "quote_he": "הואיל וקני ליה בעל כורחיה – מקני ליה בעל כורחיה",
+   "note": "The slave does not know, and it is still a loss to him. Money works because it can also buy him against his will."
+  },
+  {
+   "id": "p_meir_money_rava",
+   "authority": "r_meir",
+   "case": "slave_money",
+   "stance": "not_this_principle",
+   "according_to": "rava",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 23a:10"
+   ],
+   "quote_he": "כסף – קבלת רבו גרמה לו, שטר – קבלת אחרים גרמה לו",
+   "note": "With money no one acquires for the slave: the master's own taking frees him."
+  },
+  {
+   "id": "p_rabbanan_money",
+   "authority": "rabbanan_r_meir",
+   "case": "slave_money",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 23a:11",
+    "Kiddushin 23a:14"
+   ],
+   "quote_he": "זכות הוא שיצא מתחת יד רבו לחירות, ותנינא: זכין לאדם שלא בפניו",
+   "note": "The Gemara uses this to reject a reading of the Mishna by which money works only through the slave himself. It ends: money through others or through himself (23a:14)."
+  },
+  {
+   "id": "p_rambam_money",
+   "authority": "rambam",
+   "case": "slave_money",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Slaves 5:2"
+   ],
+   "quote_he": "ואין צריך דעת העבד שזכות היא לו וזכין לאדם שלא בפניו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_money_abaye_rava",
+   "type": "alternative_reading",
+   "from": "p_meir_money_rava",
+   "to": "p_meir_money_abaye",
+   "refs": [
+    "Kiddushin 23a:10"
+   ],
+   "quote_he": "רבא אמר: כסף – קבלת רבו גרמה לו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_money_writ",
+   "type": "contradicts",
+   "from": "p_meir_money_abaye",
+   "to": "p_meir_slave",
+   "refs": [
+    "Kiddushin 23a:8"
+   ],
+   "quote_he": "אי הכי, שטר נמי",
+   "evidence": "stam_attributes",
+   "note": "A writ too can buy him against his will, yet R. Meir does not let others take it for him.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kiddushin 23a:8",
+     "Kiddushin 23a:9"
+    ],
+    "quote_he": "האי שטרא לחוד והאי שטרא לחוד",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "A writ of sale and a writ of freedom are two different writs. A coin is one coin, whatever it pays for."
+   }
+  },
+  {
+   "id": "l_rambam_money",
+   "type": "rules_like",
+   "from": "p_rambam_money",
+   "to": "p_rabbanan_money",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Slaves 5:2:1"
+   ],
+   "quote_he": "לפי שזכות הוא לעבד לצאת מתחת יד רבו וזכין לאדם שלא בפניו",
+   "evidence": "commentator"
+  }
+ ]
+}

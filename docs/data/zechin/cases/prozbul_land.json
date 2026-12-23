@@ -1,0 +1,96 @@
+{
+ "case": {
+  "id": "prozbul_land",
+  "title": "Land for a prozbul",
+  "summary": "A prozbul, which saves a loan from the seventh year, is written only if the borrower has land. If he has none, the lender may confer a bit of his own on him. That works against the borrower. May it be done when he is not there?",
+  "refs": [
+   "Gittin 37a:3",
+   "Rosh on Gittin 4:15:1",
+   "Shulchan Arukh, Choshen Mishpat 67:22"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another"
+  },
+  "features_note": "'מזכהו בתוך שדהו' (Gittin 37a:3): the lender's land goes to the borrower. The Rosh calls it a loss to him. The Ran calls the land itself a benefit. So that value is blank. A borrower, so an adult."
+ },
+ "positions": [
+  {
+   "id": "p_rosh_prozbul",
+   "authority": "rosh",
+   "case": "prozbul_land",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Gittin 4:15:1"
+   ],
+   "quote_he": "והקילו בפרוזבול אע\"ג דחוב הוא לו",
+   "note": "By the rule it should fail, since it is a loss to him. The Sages were lenient with a prozbul."
+  },
+  {
+   "id": "p_sa_prozbul",
+   "authority": "shulchan_arukh",
+   "case": "prozbul_land",
+   "stance": "not_this_principle",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 67:22",
+    "Beit Yosef, Choshen Mishpat 67:26:1"
+   ],
+   "quote_he": "דקולא הוא שהקילו בפרוזבול דאף ע\"פ שחוב הוא לו יכול לזכותו",
+   "note": "The Shulchan Arukh's own words: 'מזכהו אפי' ע\"י אחר ואפילו שלא בפניו'. The Beit Yosef gives the reason from the Rosh."
+  },
+  {
+   "id": "p_ran_prozbul",
+   "authority": "ran",
+   "case": "prozbul_land",
+   "stance": "split",
+   "conditions": "yes if he was not there; no if he was there and cried out against it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Gittin 19b:5"
+   ],
+   "quote_he": "ומיהו אם לא היה שם משמע דמהני",
+   "note": "He learns from here that the rule works wherever the thing itself is a benefit, even if a greater loss follows from it: the land is a gain, and the debt that now survives is what follows. Then he allows that this too may be only a leniency for a prozbul."
+  },
+  {
+   "id": "p_rema_prozbul",
+   "authority": "rema",
+   "case": "prozbul_land",
+   "stance": "ein",
+   "conditions": "he is there and cries out against it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 67:22"
+   ],
+   "quote_he": "מיהו אם הלוה לפנינו וצווח איני רוצה לזכות בקרקע של אחרים אין מזכין לו לאדם בעל כרחו",
+   "note": "He limits the ruling before him, and cites the Ran, who says no only of a borrower who is there and protests."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_prozbul",
+   "type": "rules_like",
+   "from": "p_sa_prozbul",
+   "to": "p_rosh_prozbul",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 67:46"
+   ],
+   "quote_he": "טור כ\"כ הרא\"ש והר\"ן שם",
+   "evidence": "commentator"
+  }
+ ]
+}

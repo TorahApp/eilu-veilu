@@ -74,7 +74,7 @@ MISHNEH_TORAH = r"Mishneh Torah, [A-Z][A-Za-z', ]+"
 SA_SECTION = "(Orach Chayim|Yoreh De'ah|Even HaEzer|Choshen Mishpat)"
 SHULCHAN_ARUKH = f"Shulchan Arukh, {SA_SECTION}"
 RAMBAM_COMMENTARIES = "(Maggid Mishneh|Kessef Mishneh|Lechem Mishneh|Mishneh LaMelech|Sha'ar HaMelekh|Hasagot HaRaavad)"
-SA_COMMENTARIES = "(Siftei Kohen|Turei Zahav|Me'irat Einayim|Beur HaGra|Be'ur HaGra|Ketzot HaChoshen|Be'er HaGolah)"
+SA_COMMENTARIES = "(Siftei Kohen|Turei Zahav|Me'irat Einayim|Beur HaGra|Be'ur HaGra|Ketzot HaChoshen|Be'er HaGolah|Nekudot HaKesef)"
 LOC = r"\d+(:\d+){1,2}"
 REF = re.compile("^(" + "|".join([
     rf"{TRACTATE} \d+[ab]:\d+",
@@ -82,6 +82,7 @@ REF = re.compile("^(" + "|".join([
     rf"(Rashi|Rashbam|Tosafot|Ran) on {TRACTATE} \d+[ab]:\d+:\d+",
     # Ran (e.g. Gittin), Nimukei Yosef, Shiltei HaGiborim and Rabbeinu Yonah on the Rif: folio, then comment. The others: daf, comment
     rf"(Ran|Nimukei Yosef|Shiltei HaGiborim|Tosafot Rid|Tosafot HaRosh|Tosafot Yeshanim|Shita Mekubetzet|Rabbeinu Yonah|Rashba|Ritva|Meiri|Rav Nissim Gaon) on {TRACTATE} \d+[ab]:\d+",
+    rf"Chiddushei Ramban on {TRACTATE} \d+[ab]:\d+",  # daf, comment
     # The Ba'al HaMaor and the Ramban's answers to him: folio of the Rif, then paragraph
     rf"(HaMaor HaKatan|HaMaor HaGadol|Milchemet Hashem) on {TRACTATE} \d+[ab]:\d+",
     rf"Rambam on Mishnah {TRACTATE} \d+:\d+:\d+",  # chapter, mishna, comment
@@ -89,7 +90,7 @@ REF = re.compile("^(" + "|".join([
     rf"Penei Moshe on {YERUSHALMI} \d+:\d+:\d+:\d+",  # and his comment
     r"Ramban on (Genesis|Exodus|Leviticus|Numbers|Deuteronomy) \d+:\d+:\d+",  # chapter, verse, comment
     r"(Sefer HaChinukh|Hasagot HaRamban on Sefer HaMitzvot, (Positive|Negative) Commandments) \d+:\d+",  # mitzvah, paragraph
-    r"(Shibbolei HaLeket|Chakham Tzvi) \d+:\d+",  # siman, paragraph
+    r"(Shibbolei HaLeket|Chakham Tzvi|Teshuvot HaRan|Terumat HaDeshen, Part II?) \d+:\d+",  # siman, paragraph
     rf"Rif {TRACTATE} \d+[ab]:\d+",  # folio of the Rif, then paragraph
     rf"Rosh on {TRACTATE} \d+:\d+:\d+",  # chapter, siman, paragraph
     rf"Tur, ({SA_SECTION}|Yoreh Deah) \d+:\d+",  # the API spells the Tur's section without the apostrophe

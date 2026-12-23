@@ -1,0 +1,136 @@
+{
+ "case": {
+  "id": "land_division",
+  "title": "Dividing the Land",
+  "summary": "Each tribe's prince took its share of the Land, for adults and children alike. Rav is quoted as learning from this that one may acquire for a man in his absence. The Gemara objects: is it a benefit? One man likes the hills and not the valley, another the valley and not the hills.",
+  "refs": [
+   "Kiddushin 42a:6",
+   "Kiddushin 42a:7"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "minor",
+   "benefit": "mixed"
+  },
+  "features_note": "'והא קטנים לאו בני שליחות נינהו' (Kiddushin 42a:6): there were minors. 'הא חובה נמי איכא' (42a:7): some loss comes with it. The Ran says that the land was already theirs, others do not, so the source is blank."
+ },
+ "positions": [
+  {
+   "id": "p_rav_land",
+   "authority": "rav",
+   "case": "land_division",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 42a:7"
+   ],
+   "quote_he": "מנין שזכין לאדם שלא בפניו? שנאמר: ״ונשיא אחד נשיא אחד״",
+   "note": "Reported by Rabba bar Rav Huna from Rav Gidel. An earlier version learned agency from the verse, and fell because minors have none. After the Gemara's objection a last version speaks of a guardian for orphans. Does it drop this one? The Ran, and the Ramban on Bava Metzia 71b:5, say that nothing about acquiring for the absent is learned here any more. Rashi, and the Ramban on Gittin 52a:1, keep the derivation."
+  },
+  {
+   "id": "p_rashi_land",
+   "authority": "rashi",
+   "case": "land_division",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "even with some loss, for minors and by a court"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Kiddushin 42a:8:2",
+    "Rashi on Kiddushin 42a:7:1"
+   ],
+   "quote_he": "לא זכות שלא בפניו גרידתא איכא למשמע מינה לגדולים אלא לאורויי נמי דלקטנים",
+   "note": "The last version adds to the verse and does not take the first lesson back. For adults it teaches the rule itself; for minors, that a court may do even a loss that comes with a benefit. A minor counts as one who is absent (42a:7:1)."
+  },
+  {
+   "id": "p_tosafot_harosh_land",
+   "authority": "rosh",
+   "case": "land_division",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot HaRosh on Kiddushin 42a:3"
+   ],
+   "quote_he": "אסמכתא בעלמא הוא דהתם על פי נביא היה ואורים ותומים",
+   "note": "From the Tosafot HaRosh. The Land was divided by a prophet and by the Urim and Tumim, and the children could not protest when they grew up. The verse is only a support for what the Sages enacted for orphans."
+  },
+  {
+   "id": "p_ran_land",
+   "authority": "ran",
+   "case": "land_division",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Kiddushin 16b:5"
+   ],
+   "quote_he": "אלא מדין אפטרופסות הוא שיש לב\"ד לפקח על נכסי יתומים קטנים",
+   "note": "After the Gemara's objection nothing about acquiring for the absent is learned here. The land was theirs already, and dividing it only made clear whose part was whose."
+  },
+  {
+   "id": "p_ritva_land",
+   "authority": "ritva",
+   "case": "land_division",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "even with some loss, because the verse allows it here"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Kiddushin 42a:4"
+   ],
+   "quote_he": "דבעלמא אין זכייה אלא בזכות גמור שאין בו חובה כלל לא בתחלתו ולא בסופו אבל הכא מהני לחוב ע\"מ לזכות",
+   "note": "In his teacher's name ('מפי מורי'). The verse widened the rule here. Elsewhere a man may undo it without a reason; here only for a real one."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ritva_harosh_land",
+   "type": "opposes",
+   "from": "p_ritva_land",
+   "to": "p_tosafot_harosh_land",
+   "refs": [
+    "Ritva on Kiddushin 42a:4"
+   ],
+   "quote_he": "אלא ודאי מדין זכייה הוא אלא שהרויח הכתוב בזכייה זו יותר מזכייה דעלמא",
+   "evidence": "llm_inferred",
+   "note": "The Ritva does not name this view. That the two stand against each other is ours."
+  },
+  {
+   "id": "l_ritva_ran_land",
+   "type": "opposes",
+   "from": "p_ritva_land",
+   "to": "p_ran_land",
+   "refs": [
+    "Ritva on Kiddushin 42a:4",
+    "Ran on Kiddushin 16b:5"
+   ],
+   "quote_he": "לאו למימרא שאין אפוטרופוס מדין זכייה",
+   "evidence": "llm_inferred",
+   "note": "The Ran writes the very thing that the Ritva denies: 'אלא מדין אפטרופסות הוא'. Neither names the other here; the link is ours."
+  }
+ ]
+}

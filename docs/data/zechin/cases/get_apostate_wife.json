@@ -1,0 +1,58 @@
+{
+ "case": {
+  "id": "get_apostate_wife",
+  "title": "Get for apostate wife",
+  "summary": "A wife has left the Jewish faith, and her husband wants to marry another. He hands a third man a get for her.",
+  "refs": [
+   "Shulchan Arukh, Even HaEzer 1:10",
+   "Beit Yosef, Even HaEzer 1:24:1"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "divorce",
+   "recipient": "adult",
+   "source": "from_another"
+  },
+  "features_note": "'מי שהמירה אשתו מזכה לה גט ע\"י אחר' (the Rema's gloss, Even HaEzer 1:10). No text here says whether she loses anything by it."
+ },
+ "positions": [
+  {
+   "id": "p_maharai_apostate_wife",
+   "authority": "maharai",
+   "case": "get_apostate_wife",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Terumat HaDeshen, Part II 256:1"
+   ],
+   "quote_he": "דזכות הוא לה דבודאי מזנה היא בין הנכרים ומוטב לה תזנה פנויה ולא תזנה אשת איש",
+   "note": "He gives it as the reason for the custom in Austria. On the Rhine they married another without divorcing her. In Part I 237 he adds that, by this custom, if she later returns she needs no other get. He goes on at once that some account should be taken of the Yerushalmi as the Tosafot explain it ('יש לחוש לה קצת'), by which such a get may not divorce her at all. But he acts on that worry in the case of an apostate husband."
+  },
+  {
+   "id": "p_rema_apostate_wife",
+   "authority": "rema",
+   "case": "get_apostate_wife",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 1:10"
+   ],
+   "quote_he": "מי שהמירה אשתו מזכה לה גט ע\"י אחר ונושא אחרת וכן נוהגין בקצת מקומות",
+   "note": "He brings it as 'some say' and as the custom of some places. The gloss gives no reason; that it rests on her benefit is our reading, from its source in the Maharai. In Even HaEzer 140:5 he repeats it and adds that she needs no other get if she returns. The words 'some are strict' there come after a further case, a wife who is forbidden to her husband."
+  }
+ ],
+ "links": []
+}

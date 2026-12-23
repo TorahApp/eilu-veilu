@@ -1,0 +1,171 @@
+{
+ "case": {
+  "id": "peah_for_poor",
+  "title": "Gathering peah for another",
+  "summary": "A man who is not poor gathers the corner of the field and says: this is for so-and-so, who is poor. R. Eliezer says that the poor man owns it. The Sages say that it goes to the first poor man who is found.",
+  "refs": [
+   "Gittin 11b:14",
+   "Gittin 12a:1",
+   "Gittin 12a:2",
+   "Bava Metzia 9b:10",
+   "Bava Metzia 9b:11",
+   "Bava Metzia 9b:12"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "others_lose": "yes"
+  },
+  "features_note": "Rashi: a rich householder, 'והיינו מקום שחב לעניים' (Gittin 11b:14:1). Ulla too sets the dispute with a rich man who gathers (Bava Metzia 9b:11). Whether he could have taken it for himself is what they dispute there, so that value is blank."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_peah",
+   "authority": "r_eliezer",
+   "case": "peah_for_poor",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "since he could have acquired it for himself (migo)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yehoshua_b_levi",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 9b:10",
+    "Bava Metzia 9b:11",
+    "Bava Metzia 9b:12"
+   ],
+   "quote_he": "ומגו דזכי לנפשיה, זכי נמי לחבריה",
+   "note": "Reported by Ulla. The man could give up his goods and be poor; and since he could take it for himself he can take it for another. Gittin 12a:1 says the same."
+  },
+  {
+   "id": "p_rabbanan_peah",
+   "authority": "rabbanan_peah",
+   "case": "peah_for_poor",
+   "stance": "ein",
+   "conditions": "a rich man could acquire it for himself only by a second step",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yehoshua_b_levi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 9b:10",
+    "Bava Metzia 9b:11",
+    "Bava Metzia 9b:12"
+   ],
+   "quote_he": "ורבנן סברי חד מגו אמרינן, תרי מגו לא אמרינן",
+   "note": "Reported by Ulla. One step is allowed, two are not: he would first have to become poor, and then acquire for the poor man."
+  },
+  {
+   "id": "p_rabbanan_peah_verse",
+   "authority": "rabbanan_peah",
+   "case": "peah_for_poor",
+   "stance": "not_this_principle",
+   "according_to": "amemar",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 11b:15",
+    "Gittin 12a:2"
+   ],
+   "quote_he": "״לא תלקט לעני״ – לא תלקט לו לעני",
+   "note": "The Gemara gives this to Amemar, 'and some say Rav Papa' (11b:15). The verse forbids gathering for a poor man. That is a law about the poor man's gifts, and not a limit on acquiring for another."
+  },
+  {
+   "id": "p_rambam_peah",
+   "authority": "rambam",
+   "case": "peah_for_poor",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "ein": {
+     "own_claim": [
+      "no"
+     ]
+    },
+    "text": "yes if the gatherer is poor, since he could acquire it for himself; no if he is rich"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Gifts to the Poor 2:19"
+   ],
+   "quote_he": "אם עני הוא זה שלקח מתוך שזוכה בו לעצמו זכה בו לאותו פלוני"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_peah_opposes",
+   "type": "opposes",
+   "from": "p_eliezer_peah",
+   "to": "p_rabbanan_peah",
+   "refs": [
+    "Bava Metzia 9b:10"
+   ],
+   "quote_he": "וחכמים אומרים: יתננה לעני הנמצא ראשון",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_peah_reasons",
+   "type": "alternative_reading",
+   "from": "p_rabbanan_peah_verse",
+   "to": "p_rabbanan_peah",
+   "refs": [
+    "Gittin 12a:2"
+   ],
+   "quote_he": "ועד כאן לא קאמרי רבנן התם, אלא דכתיב",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_peah_defeats_eliezer",
+   "type": "defeats_inference",
+   "from": "p_eliezer_peah",
+   "to": "p_eliezer_seize_chisda",
+   "refs": [
+    "Gittin 12a:1"
+   ],
+   "quote_he": "דלמא לא היא; עד כאן לא קאמר רבי אליעזר התם",
+   "evidence": "amora_attributes",
+   "note": "His reason, that the gatherer could take it for himself, is missing in one who seizes for a creditor."
+  },
+  {
+   "id": "l_peah_defeats_rabbanan",
+   "type": "defeats_inference",
+   "from": "p_rabbanan_peah_verse",
+   "to": "p_rabbanan_seize_chisda",
+   "refs": [
+    "Gittin 12a:2"
+   ],
+   "quote_he": "לא תלקט לו לעני; אבל הכא, לא",
+   "evidence": "amora_attributes",
+   "note": "Their reason is a verse about the poor, and says nothing of one who seizes for a creditor."
+  },
+  {
+   "id": "l_rambam_peah",
+   "type": "rules_like",
+   "from": "p_rambam_peah",
+   "to": "p_rabbanan_peah",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Gifts to the Poor 2:19:1"
+   ],
+   "quote_he": "ופסק כחכמים וכעולא דאמר בפ\"ק דמציעא",
+   "evidence": "commentator",
+   "note": "The Sages' no is about a rich man. The yes for a poor man is Ulla's: there all agree."
+  }
+ ]
+}

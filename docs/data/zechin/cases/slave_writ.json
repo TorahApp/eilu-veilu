@@ -1,0 +1,269 @@
+{
+ "case": {
+  "id": "slave_writ",
+  "title": "A slave's writ of freedom",
+  "summary": "A master hands a third man a writ that frees his slave. The slave knows nothing of it. May the master still take it back? The Sages say he may not, because it is a benefit to the slave, and one may acquire for a man in his absence. R. Meir says it is a loss to him.",
+  "refs": [
+   "Gittin 11b:6",
+   "Gittin 11b:7",
+   "Gittin 11b:8",
+   "Gittin 11b:9",
+   "Gittin 12b:13",
+   "Gittin 12b:14",
+   "Gittin 13a:2",
+   "Gittin 13a:3",
+   "Gittin 13a:4",
+   "Jerusalem Talmud Gittin 1:5:2"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "freedom",
+   "recipient": "slave",
+   "source": "from_another"
+  },
+  "features_note": "'ושטר שחרור זה לעבדי' (Gittin 11b:6): the writ is the master's and goes out to the slave. What the slave loses by it is the dispute itself (12b:13), so that value is blank."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_slave",
+   "authority": "rabbanan_r_meir",
+   "case": "slave_writ",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 11b:7",
+    "Gittin 11b:8",
+    "Gittin 12b:13",
+    "Gittin 9b:1"
+   ],
+   "quote_he": "בגיטי נשים, אבל לא בשחרורי עבדים; לפי שזכין לאדם שלא בפניו, ואין חבין לו אלא בפניו",
+   "note": "Their reason that it costs him nothing: the master may refuse to feed his slave even now (11b:8). R. Elazar reports the same talk with R. Meir: 'והלא זכות הוא לעבד שיוצא מתחת ידי רבו לחירות' (12b:13)."
+  },
+  {
+   "id": "p_meir_slave",
+   "authority": "r_meir",
+   "case": "slave_writ",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 12b:13",
+    "Gittin 11b:9",
+    "Gittin 9b:1"
+   ],
+   "quote_he": "חוב הוא לו – שאם היה עבד כהן, פוסלו מן התרומה",
+   "note": "In the Mishna this is his objection: freedom takes a priest's slave away from teruma, as divorce does to a priest's wife (11b:9). The Sages answer 'מפני שהוא קניינו'. Rava explains the answer: the master could sell him to an Israelite and so disqualify him wherever he is (13a:2)."
+  },
+  {
+   "id": "p_meir_slave_shmuel",
+   "authority": "r_meir",
+   "case": "slave_writ",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to him"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_shmuel_b_rav_yitzchak",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 13a:3",
+    "Gittin 13a:4"
+   ],
+   "quote_he": "מפני שמפסידו משפחה כנענית",
+   "note": "Why R. Meir calls it a loss for an Israelite's slave too, who eats no teruma: he loses the Canaanite slave woman (13a:3). The Gemara objects that he gains a free woman, and answers that a slave is content with a loose life ('עבדא בהפקירא ניחא ליה', 13a:4)."
+  },
+  {
+   "id": "p_yochanan_officer",
+   "authority": "r_yochanan",
+   "case": "slave_writ",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "for the slave of a great officer, since it is a loss to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "deflected",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Gittin 1:5:2"
+   ],
+   "quote_he": "רבי יוחנן בעי. הגע עצמך שהיה עבדו שלקצין. הרי חובה הוא לעבד",
+   "note": "Reported by R. Chiya bar Ba. He asks it on the Mishna. The Yerushalmi answers from the master's power to sell the slave without his knowledge."
+  },
+  {
+   "id": "p_rsbe_slave",
+   "authority": "r_shimon_b_elazar",
+   "case": "slave_writ",
+   "stance": "yesh",
+   "conditions": "through others only, since the slave cannot take it himself",
+   "conditions_evidence": "commentator",
+   "according_to": "rashba",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Kiddushin 23a:14",
+    "Rashba on Kiddushin 42a:2"
+   ],
+   "quote_he": "דעל ידי אחרים דאמרינן היינו בשאמר להן הרב זכו בגט שחרור זה לעבדי",
+   "note": "His words: 'אף בשטר על ידי אחרים ולא על ידי עצמו' (Kiddushin 23a:14). A slave cannot take the writ himself, and Rabba asks whether he can appoint an agent for it. Yet others acquire it for him. The Rashba takes this as proof that the rule is not agency."
+  },
+  {
+   "id": "p_rif_slave",
+   "authority": "rif",
+   "case": "slave_writ",
+   "stance": "yesh",
+   "conditions": "only so that the master cannot take it back; the slave is free when the writ reaches him",
+   "conditions_evidence": "commentator",
+   "according_to": "rosh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Gittin 1:13:1"
+   ],
+   "quote_he": "והני מילי לחזרה דלא מצי למיהדר ביה אבל עבדא לא נפיק לחירות עד דמטי גיטא לידיה",
+   "note": "The Rosh finds this puzzling and rejects it."
+  },
+  {
+   "id": "p_rosh_slave",
+   "authority": "rosh",
+   "case": "slave_writ",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "as agency, since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Gittin 1:13:1"
+   ],
+   "quote_he": "דטעם החזרה משום דתנו כזכי דמי וזכין לאדם שלא בפניו",
+   "note": "The slave is free at once, when the third man takes the writ. There is no half acquisition: if the master cannot take it back, that is because it is as if it had reached the slave's hand."
+  },
+  {
+   "id": "p_rashba_slave",
+   "authority": "rashba",
+   "case": "slave_writ",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Gittin 11b:1"
+   ],
+   "quote_he": "והלכך בעבד דזכות הוא לו דיוצא לחירות ומצוה בבת חורין זכין לו שלא בפניו"
+  },
+  {
+   "id": "p_rambam_slave_writ",
+   "authority": "rambam",
+   "case": "slave_writ",
+   "stance": "yesh",
+   "conditions": "where the master said 'acquire this writ for my slave'",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Slaves 6:1",
+    "Kessef Mishneh on Mishneh Torah, Slaves 6:1:2"
+   ],
+   "quote_he": "יצא לחרות אף על פי שלא הגיע גט לידו שזכין לאדם שלא בפניו",
+   "note": "If the master said 'give it to my slave', he cannot take it back, but the slave is not free until it reaches him. The Kesef Mishneh (6:1:2) says that here he follows the Rif."
+  },
+  {
+   "id": "p_sa_slave_writ",
+   "authority": "shulchan_arukh",
+   "case": "slave_writ",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him, and unless he protests against taking it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 267:41"
+   ],
+   "quote_he": "אפילו בלא ידיעת העבד שזכות הוא לו שיצא מתחת יד רבו לחירות"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_rabbanan_slave",
+   "type": "opposes",
+   "from": "p_meir_slave",
+   "to": "p_rabbanan_slave",
+   "refs": [
+    "Gittin 12b:13"
+   ],
+   "quote_he": "אמר לנו: חוב הוא לו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_slave_writ",
+   "type": "rules_like",
+   "from": "p_rambam_slave_writ",
+   "to": "p_rabbanan_slave",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Slaves 6:1:1"
+   ],
+   "quote_he": "והלכה כחכמים דאמרי זכות הוא לו",
+   "evidence": "commentator"
+  }
+ ]
+}

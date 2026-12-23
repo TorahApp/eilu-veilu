@@ -1,0 +1,122 @@
+{
+ "case": {
+  "id": "poor_for_poor",
+  "title": "A poor man gathers peah",
+  "summary": "The one who gathers the corner for a friend is himself poor, so he could keep it. R. Yehoshua b. Levi: here all agree that it is the friend's. Rav Nachman puts to Ulla that the Sages deny this too, and brings the Mishna of the rider as proof.",
+  "refs": [
+   "Bava Metzia 9b:13",
+   "Bava Metzia 9b:14",
+   "Bava Metzia 9b:15",
+   "Bava Metzia 10a:1",
+   "Bava Metzia 10a:2"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "own_claim": "yes"
+  },
+  "features_note": "'מעני לעני' (Bava Metzia 9b:13): he may take it for himself. Whether others lose by it is not said here."
+ },
+ "positions": [
+  {
+   "id": "p_rabbanan_poor_rybl",
+   "authority": "rabbanan_peah",
+   "case": "poor_for_poor",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "since he could have acquired it for himself (migo)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "r_yehoshua_b_levi",
+   "status": "contested",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 9b:13"
+   ],
+   "quote_he": "אבל מעני לעני, דברי הכל זכה לו – דמגו דזכי לנפשיה זכי נמי לחבריה",
+   "note": "Reported by Ulla. R. Eliezer agrees all the more."
+  },
+  {
+   "id": "p_rabbanan_poor_nachman",
+   "authority": "rabbanan_peah",
+   "case": "poor_for_poor",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "even one who could take it for himself does not acquire it for another"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_nachman",
+   "status": "deflected",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 9b:14",
+    "Bava Metzia 10a:1"
+   ],
+   "quote_he": "ולימא מר, מעני לעני מחלוקת",
+   "note": "Then the Mishna of the rider is the Sages' view. Otherwise, he says, it fits no one."
+  },
+  {
+   "id": "p_eliezer_poor_nachman",
+   "authority": "r_eliezer",
+   "case": "poor_for_poor",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "since he could have acquired it for himself (migo)"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_nachman",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 9b:14",
+    "Bava Metzia 10a:1"
+   ],
+   "quote_he": "ולימא מר, מעני לעני מחלוקת",
+   "note": "In both accounts he says yes."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_poor_readings",
+   "type": "alternative_reading",
+   "from": "p_rabbanan_poor_nachman",
+   "to": "p_rabbanan_poor_rybl",
+   "refs": [
+    "Bava Metzia 9b:14"
+   ],
+   "quote_he": "אמר ליה רב נחמן לעולא: ולימא מר, מעני לעני מחלוקת",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rider_proof",
+   "type": "follows_from",
+   "from": "p_rabbanan_poor_nachman",
+   "to": "p_rider_nachman",
+   "status": "deflected",
+   "refs": [
+    "Bava Metzia 9b:14",
+    "Bava Metzia 10a:1"
+   ],
+   "quote_he": "מתניתין מני – רבנן היא",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

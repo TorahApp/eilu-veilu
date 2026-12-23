@@ -1,0 +1,204 @@
+{
+ "case": {
+  "id": "eruv_courtyards",
+  "title": "An eruv for the neighbours",
+  "summary": "One man sets out bread as the eruv for his whole courtyard, and has another take possession of it for the neighbours. They do not know. R. Yehuda: it works, because it is a benefit to them.",
+  "refs": [
+   "Eruvin 81b:2",
+   "Eruvin 81b:14",
+   "Eruvin 46b:2",
+   "Jerusalem Talmud Eruvin 7:10:3"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "eruv",
+   "recipient": "adult",
+   "source": "from_another"
+  },
+  "features_note": "'בעירובי חצירות — מערבין לדעתו ושלא לדעתו' (Eruvin 81b:2). The bread is his, not theirs: 'רוצה ליתן פת בשביל כולם' (Orach Chayim 366:9). R. Yehuda calls it a benefit, and in the Yerushalmi R. Meir does not see it as one, so that value is blank."
+ },
+ "positions": [
+  {
+   "id": "p_yehuda_eruv",
+   "authority": "r_yehuda",
+   "case": "eruv_courtyards",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Eruvin 81b:2",
+    "Eruvin 46b:2"
+   ],
+   "quote_he": "אבל בעירובי חצירות — מערבין לדעתו ושלא לדעתו, לפי שזכין לאדם שלא בפניו"
+  },
+  {
+   "id": "p_shmuel_eruv",
+   "authority": "shmuel",
+   "case": "eruv_courtyards",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Eruvin 81b:14"
+   ],
+   "quote_he": "הלכה כרבי יהודה, ולא עוד אלא כל מקום ששנה רבי יהודה בעירובין הלכה כמותו",
+   "note": "Reported by Rav Yehuda."
+  },
+  {
+   "id": "p_meir_eruv",
+   "authority": "r_meir",
+   "case": "eruv_courtyards",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is no benefit to him to have a friend come in without his knowledge"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Jerusalem Talmud Eruvin 7:10:3"
+   ],
+   "quote_he": "לית הדא זכו. לא בעי בר נש ייעול חברייא לביתיה בר מדעתיה",
+   "note": "R. Meir forbids carrying even where a neighbour forgot the eruv by mistake. The Yerushalmi asks why the others cannot acquire a share in it for him, since one may acquire for a man in his absence. It answers that R. Meir does not see this as a benefit: a man does not want his friends coming into his house without his knowledge."
+  },
+  {
+   "id": "p_meiri_eruv",
+   "authority": "meiri",
+   "case": "eruv_courtyards",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit",
+      "mixed"
+     ]
+    },
+    "text": "since it is a well-known benefit to him, even if a small loss comes with it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Eruvin 81b:2"
+   ],
+   "quote_he": "ונמצא שבעירובי חצרות אף משלו מערבין לו שלא מדעתו הואיל ואין כאן אלא זכות",
+   "note": "This is how he explains R. Yehuda by R. Yochanan: even from the man's own bread, since a well-known benefit stands though a small loss comes with it. If the man learned of it only when the loss showed, he may refuse. Some commentators write so, he says, but the great codes seem to require telling him where it is his own bread."
+  },
+  {
+   "id": "p_rambam_eruv",
+   "authority": "rambam",
+   "case": "eruv_courtyards",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to them"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Eruvin 1:20",
+    "Mishneh Torah, Eruvin 5:23"
+   ],
+   "quote_he": "שזכות היא להן וזכין לו לאדם שלא בפניו",
+   "note": "So too of a whole town that made one eruv: 'אינו צריך להודיען שזכות הוא להן' (5:23)."
+  },
+  {
+   "id": "p_sa_eruv",
+   "authority": "shulchan_arukh",
+   "case": "eruv_courtyards",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to them"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 392:8"
+   ],
+   "quote_he": "א\"צ להודיעם שזכו' הוא להם",
+   "note": "Of a whole town that made one eruv. Of a courtyard he writes only that one may give bread for all, if he has another take it for them (366:9)."
+  },
+  {
+   "id": "p_rema_eruv",
+   "authority": "rema",
+   "case": "eruv_courtyards",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 366:10"
+   ],
+   "quote_he": "ואינו צריך להודיע לאותם שזיכה להם קודם השבת אלא אם מודיעם בשבת מותר לטלטל",
+   "note": "From the Kol Bo. The gloss gives no reason; that it is their benefit is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yehuda_meir_eruv",
+   "type": "opposes",
+   "from": "p_yehuda_eruv",
+   "to": "p_meir_eruv",
+   "refs": [
+    "Jerusalem Talmud Eruvin 7:10:3"
+   ],
+   "quote_he": "ולית ליה לרבי מאיר. זכין לאדם שלא בפניו",
+   "evidence": "llm_inferred",
+   "note": "The Yerushalmi sets the rule itself against R. Meir. That R. Yehuda is the other side is our link."
+  },
+  {
+   "id": "l_shmuel_yehuda_eruv",
+   "type": "follows_from",
+   "from": "p_shmuel_eruv",
+   "to": "p_yehuda_eruv",
+   "refs": [
+    "Eruvin 81b:14"
+   ],
+   "quote_he": "אמר רב יהודה אמר שמואל: הלכה כרבי יהודה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rambam_eruv",
+   "type": "rules_like",
+   "from": "p_rambam_eruv",
+   "to": "p_yehuda_eruv",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Eruvin 1:20:1"
+   ],
+   "quote_he": "פסק הלכה בגמרא (דף פ\"א) כר' יהודה",
+   "evidence": "commentator"
+  }
+ ]
+}

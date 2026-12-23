@@ -1,0 +1,227 @@
+{
+ "case": {
+  "id": "water_for_friend",
+  "title": "Water drawn for a friend",
+  "summary": "A man draws water from an ownerless well for his friend on a festival. How far the water may be carried depends on whose it is. Rav Nachman goes by the friend, Rav Sheshet by the one who drew it. The Gemara ties this to one who lifts a find for another. But elsewhere Rav Nachman says that the friend does not acquire such a find.",
+  "refs": [
+   "Beitzah 39a:14",
+   "Beitzah 39b:10"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "own_claim": "yes"
+  },
+  "features_note": "'דכולי עלמא בירא דהפקרא היא' (Beitzah 39b:10): anyone may draw from it, so he could have taken the water for himself. The Rashbam says that no one else loses, and others do not discuss it, so that value is blank. The map bereira has the same dispute for its own question."
+ },
+ "positions": [
+  {
+   "id": "p_nachman_water",
+   "authority": "rav_nachman",
+   "case": "water_for_friend",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 39a:14",
+    "Beitzah 39b:10"
+   ],
+   "quote_he": "הכא במגביה מציאה לחבירו קא מיפלגי. מר סבר: קנה, ומר סבר: לא קנה",
+   "note": "By the printed text, taken in order: he rules 'כרגלי מי שנתמלאו לו', so the friend owns the water."
+  },
+  {
+   "id": "p_sheshet_water",
+   "authority": "rav_sheshet",
+   "case": "water_for_friend",
+   "stance": "ein",
+   "conditions": "one who lifts a find for another does not acquire it for him",
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Beitzah 39a:14",
+    "Beitzah 39b:10"
+   ],
+   "quote_he": "הכא במגביה מציאה לחבירו קא מיפלגי. מר סבר: קנה, ומר סבר: לא קנה",
+   "note": "By the printed text, taken in order: he rules 'כרגלי הממלא'."
+  },
+  {
+   "id": "p_nachman_water_rashi",
+   "authority": "rav_nachman",
+   "case": "water_for_friend",
+   "stance": "ein",
+   "conditions": "the friend acquires it only when it reaches his hand",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Beitzah 39b:10:1"
+   ],
+   "quote_he": "ודכולי עלמא לא קנה חברו בהגבהתו של זה",
+   "note": "Rashi strikes out the words 'one holds that he acquires, the other that he does not'. The one who drew the water does not own it either, for he did not mean to. The friend acquires it when he takes it, and so it follows him."
+  },
+  {
+   "id": "p_sheshet_water_rashi",
+   "authority": "rav_sheshet",
+   "case": "water_for_friend",
+   "stance": "ein",
+   "conditions": "the friend acquires it only when it reaches his hand",
+   "conditions_evidence": "commentator",
+   "according_to": "rashi",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Beitzah 39b:10:1"
+   ],
+   "quote_he": "ורב ששת סבר קנה המגביה תחלה ומיד קבלם זה",
+   "note": "The one who drew it owns it first, and the friend has it from his hand."
+  },
+  {
+   "id": "p_nachman_water_rashbam",
+   "authority": "rav_nachman",
+   "case": "water_for_friend",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "no"
+     ]
+    },
+    "text": "since no one else loses by it: there is plenty of water"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rashbam",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Beitzah 39b:10:1"
+   ],
+   "quote_he": "דקנה מי שנתמלאו לו דלא הוי חב לאחרים דהא איכא הרבה מים דיכולים אחרים למלאות",
+   "note": "He keeps the printed text. Tosafot quote him."
+  },
+  {
+   "id": "p_nachman_water_tam",
+   "authority": "rav_nachman",
+   "case": "water_for_friend",
+   "stance": "ein",
+   "conditions": "the friend acquires it only when it reaches his hand",
+   "conditions_evidence": "commentator",
+   "according_to": "rabbeinu_tam",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Beitzah 39b:10:1"
+   ],
+   "quote_he": "ור\"נ ס\"ל לא קנה חברו",
+   "note": "He keeps the printed text and turns it round. The water is ownerless until it comes to the friend, who then takes it."
+  },
+  {
+   "id": "p_sheshet_water_tam",
+   "authority": "rav_sheshet",
+   "case": "water_for_friend",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "since he could have acquired it for himself (migo)"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rabbeinu_tam",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Beitzah 39b:10:1"
+   ],
+   "quote_he": "מר סבר המגביה מציאה לחברו קנה חבירו היינו רב ששת",
+   "note": "The friend acquires through the one who drew it, 'דמגו דזכי לנפשיה זכי נמי לחבריה', and so the water follows that man's limits."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_water_opposes",
+   "type": "opposes",
+   "from": "p_nachman_water",
+   "to": "p_sheshet_water",
+   "refs": [
+    "Beitzah 39a:14"
+   ],
+   "quote_he": "רב ששת אמר: כרגלי הממלא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_water_find",
+   "type": "contradicts",
+   "from": "p_nachman_water",
+   "to": "p_nachman_find",
+   "raised_by": "rashi",
+   "refs": [
+    "Rashi on Beitzah 39b:10:1"
+   ],
+   "quote_he": "דאם כן קשיא דרב נחמן אדרב נחמן",
+   "evidence": "commentator",
+   "note": "Here the friend acquires, and in Bava Metzia Rav Nachman says that one who lifts a find for another does not acquire it for him.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Beitzah 39b:10:1"
+    ],
+    "quote_he": "ומה שהקשה רש\"י לא קשה מידי דשאני התם",
+    "evidence": "commentator",
+    "according_to": "rashbam",
+    "note": "The Rashbam: a find makes others lose, and here there is plenty of water. Others answer in other ways. Rashi changes the text. Rabbeinu Tam turns the two views round. Rabbeinu Chananel, as the Ramban reports, says that Rav Nachman retracted, and the Ramban wonders why the Gemara would not say so (Bava Metzia 10a:1)."
+   }
+  },
+  {
+   "id": "l_water_rashi",
+   "type": "alternative_reading",
+   "from": "p_nachman_water_rashi",
+   "to": "p_nachman_water",
+   "refs": [
+    "Rashi on Beitzah 39b:10:1"
+   ],
+   "quote_he": "ודכולי עלמא לא קנה חברו בהגבהתו של זה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_water_tam",
+   "type": "alternative_reading",
+   "from": "p_nachman_water_tam",
+   "to": "p_nachman_water",
+   "refs": [
+    "Tosafot on Beitzah 39b:10:1"
+   ],
+   "quote_he": "ועוד אומר ר\"ת דיש לקיים גרסת הספרים",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_water_tam_sheshet",
+   "type": "alternative_reading",
+   "from": "p_sheshet_water_tam",
+   "to": "p_sheshet_water",
+   "refs": [
+    "Tosafot on Beitzah 39b:10:1"
+   ],
+   "quote_he": "ועוד אומר ר\"ת דיש לקיים גרסת הספרים",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_water_rashbam",
+   "type": "alternative_reading",
+   "from": "p_nachman_water_rashbam",
+   "to": "p_nachman_water_rashi",
+   "refs": [
+    "Tosafot on Beitzah 39b:10:1"
+   ],
+   "quote_he": "ודוחק הוא למחוק גרסת הספרים",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -310,6 +310,9 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const state = { tab: "grid", sel: null, opCase: "", q: "", sim: null, codeWork: "", codePrinciple: "", codeQ: "" };
 // Per principle: what a cold visit selects, and the "Start here" picks. Each is "<kind>:<id>".
 const START = {
+  zechin: { start: "position:p_rabbanan_slave", picks: [
+    ["Benefit or loss?", "position:p_meir_slave"], ["Kashya", "position:p_meir_money_abaye"], ["Others lose", "position:p_yochanan_seize"],
+    ["A child convert", "position:p_huna_convert"], ["Agency or not?", "position:p_rashba_minor_law"], ["From what is his", "position:p_ketzot_challah"]] },
   issur_al_issur: { start: "position:p_yose_living_first_abbahu", picks: [
     ["Wider ban", "position:p_shimon_yk"], ["Rival readings", "authority:r_yose"], ["Four accounts", "position:p_yochanan_limb_abaye"],
     ["Self-contradiction", "position:p_shmuel_milk"], ["By his own word", "position:p_lakish_oath"], ["Is it there at all?", "position:p_mishna_loaf"]] },

@@ -1,0 +1,136 @@
+{
+ "case": {
+  "id": "firstborn_no_father",
+  "title": "A firstborn whose father died",
+  "summary": "A firstborn son's father died before the thirtieth day. May a court, or anyone else, redeem him while he is a child? It frees him of a duty, but it takes the commandment out of his hands.",
+  "refs": [
+   "Shulchan Arukh, Yoreh De'ah 305:10",
+   "Turei Zahav on Shulchan Arukh, Yoreh De'ah 305:11",
+   "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 243:7:1"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "dues",
+   "recipient": "minor",
+   "benefit": "mixed"
+  },
+  "features_note": "The Taz: 'שהרי לקח ממנו המצוה' (Yoreh De'ah 305:11), some loss. The Shakh also speaks of 'חובה קצת' (in the Ketzot). Whether the money is the court's or the child's varies, so the source is blank. The Rema's gloss (305:10) says that a court does not redeem him without the father, and gives no reason."
+ },
+ "positions": [
+  {
+   "id": "p_tzeida_firstborn",
+   "authority": "tzeidah_laderech",
+   "case": "firstborn_no_father",
+   "stance": "yesh",
+   "according_to": "ketzot_hachoshen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 243:7:1"
+   ],
+   "quote_he": "דיש כח ביד ב\"ד לפדותו ומשום דזכין לקטן",
+   "note": "The Taz reports the same ruling from this book, and that it gave the court or the grandfather this power."
+  },
+  {
+   "id": "p_taz_firstborn",
+   "authority": "turei_zahav",
+   "case": "firstborn_no_father",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "recipient": [
+      "minor"
+     ],
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "a minor, for whom even a small loss prevents it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 305:11"
+   ],
+   "quote_he": "דלא הוה זה האחר הפודה אותו כמו שלוחו כיון שבזה יש חובה קצת",
+   "note": "He builds on Tosafot in Ketubot: for a minor it works only in what is wholly a benefit. So he waits until he is grown. While the father lives, another may redeem the child for him, since for an adult a small loss does not matter."
+  },
+  {
+   "id": "p_shakh_firstborn",
+   "authority": "siftei_kohen",
+   "case": "firstborn_no_father",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "a court, even with some loss"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nekudot HaKesef on Shulchan Arukh, Yoreh De'ah 305:1"
+   ],
+   "quote_he": "ברור דב\"ד יכול לזכות לקטן אפי' במקום דהוי חובה קצת",
+   "note": "From the Nekudot HaKesef, against the Taz, with proof from the division of the Land. He first argues that wanting to do the commandment himself is no loss at all here, since the court gives the child the money and so the commandment is his."
+  },
+  {
+   "id": "p_ketzot_firstborn",
+   "authority": "ketzot_hachoshen",
+   "case": "firstborn_no_father",
+   "stance": "ein",
+   "conditions": "from the child's own money he acquires nothing; from the court's it would be only rabbinic, which does not help a Torah duty",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 243:7:1"
+   ],
+   "quote_he": "דאם בממון קטן ודאי ל\"מ כמ\"ש דכה\"ג ל\"ש זכי' כלל",
+   "note": "He answers the Shakh's proofs one by one. The end of the comment, on whether a child has any duty here at all, is left for study."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_taz_tzeida",
+   "type": "opposes",
+   "from": "p_taz_firstborn",
+   "to": "p_tzeida_firstborn",
+   "refs": [
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 305:11"
+   ],
+   "quote_he": "ולא דקדק יפה ללמוד מה לנדון דידן שיש בו קצת חובה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_shakh_taz",
+   "type": "opposes",
+   "from": "p_shakh_firstborn",
+   "to": "p_taz_firstborn",
+   "refs": [
+    "Nekudot HaKesef on Shulchan Arukh, Yoreh De'ah 305:1"
+   ],
+   "quote_he": "כל דברי הבעל צדה לדרך נכונים",
+   "evidence": "explicit",
+   "note": "He defends the Tzeidah LaDerech against the Taz."
+  },
+  {
+   "id": "l_ketzot_shakh",
+   "type": "opposes",
+   "from": "p_ketzot_firstborn",
+   "to": "p_shakh_firstborn",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 243:7:1"
+   ],
+   "quote_he": "יראה לי שאין ראיות הנז' מוכרחות",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "case": {
+  "id": "gift_conferred",
+  "title": "A gift through another",
+  "summary": "A man gives a gift by handing it to a third man for the receiver, who knows nothing of it. The receiver owns it at once and the giver cannot take it back. The Rishonim ask why this works. Is the third man counted as the receiver's agent, since we know he would want it? Or is it a rule of its own?",
+  "refs": [
+   "Bava Metzia 12a:1",
+   "Kiddushin 42a:7",
+   "Bava Batra 156b:8",
+   "Mishneh Torah, Ownerless Property and Gifts 4:2"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "benefit": "benefit"
+  },
+  "features_note": "'גבי מתנה דזכות הוא לו' (Bava Metzia 12a:1): a benefit, with no loss named. 'לגדול' (Bava Batra 156b:8): an adult."
+ },
+ "positions": [
+  {
+   "id": "p_ashi_gift",
+   "authority": "rav_ashi",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 12a:1"
+   ],
+   "quote_he": "גבי מתנה דזכות הוא לו: זכין לאדם שלא בפניו",
+   "note": "He explains why a courtyard can take a gift for its owner when he is not beside it, but not a get: 'גבי גט דחוב הוא לה: אין חבין לאדם אלא בפניו'."
+  },
+  {
+   "id": "p_eliezer_adult",
+   "authority": "r_eliezer",
+   "case": "gift_conferred",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "recipient": [
+      "adult"
+     ]
+    },
+    "text": "an adult can acquire for himself"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 156b:8",
+    "Rashbam on Bava Batra 156b:8:2"
+   ],
+   "quote_he": "זכין לקטן, ואין זכין לגדול; דברי רבי אליעזר",
+   "note": "The Rashbam gives the reason: 'שהרי יכול לזכות בעצמו'. So in the Mishna, and in R. Yehuda's version of the dispute (157a:2)."
+  },
+  {
+   "id": "p_eliezer_adult_meir",
+   "authority": "r_eliezer",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 157a:1"
+   ],
+   "quote_he": "זכין לגדול, ואין זכין לקטן; דברי רבי אליעזר",
+   "note": "R. Meir's version of the dispute."
+  },
+  {
+   "id": "p_yehoshua_adult",
+   "authority": "r_yehoshua",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 156b:8",
+    "Bava Batra 157a:2"
+   ],
+   "quote_he": "לקטן אמרו, קל וחומר לגדול",
+   "note": "In R. Meir's version too he says yes, both for an adult and for a minor (157a:1)."
+  },
+  {
+   "id": "p_rashi_gift",
+   "authority": "rashi",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "as agency: we know that he would want it, since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Bava Metzia 12a:1:1",
+    "Rashi on Chullin 83a:12:4"
+   ],
+   "quote_he": "דאנן סהדי דניחא ליה שתהא שלוחו",
+   "note": "Of a man's own courtyard, which takes the gift as an agent would. On Chullin he says it of the rule at large: no one is made another's agent without his knowledge to his loss, but for his gain 'אנן סהדי דניחא ליה'. The Rashba reports, from the Tosafot in Rashi's name, that this rule is agency (Kiddushin 42a:2)."
+  },
+  {
+   "id": "p_tosafot_gift",
+   "authority": "tosafot",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "as agency: we know that he would want it, since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Ketubot 11a:3:1",
+    "Tosafot on Gittin 11b:12:1",
+    "Tosafot on Nedarim 36b:1:2"
+   ],
+   "quote_he": "דהא זכייה הוי מטעם שליחות דכיון דזכות הוא לו אנן סהדי דעביד ליה שליח"
+  },
+  {
+   "id": "p_rosh_gift",
+   "authority": "rosh",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "as agency: we know that he would want it, since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Gittin 1:13:1"
+   ],
+   "quote_he": "ואנן סהדי דניחא ליה שיהא שלוחו ושלוחו של אדם כמותו",
+   "note": "He says it to explain the slave's writ, and applies it to money sent to a creditor: 'ולדבר שהוא זכותו נעשה שלוחו'. For what is a duty on the man he is no agent."
+  },
+  {
+   "id": "p_ran_gift",
+   "authority": "ran",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": "only for one who has the capacity to appoint an agent, except where the Sages enacted it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Kiddushin 16b:5",
+    "Ran on Nedarim 36b:1:1"
+   ],
+   "quote_he": "ומשמע נמי מינה דכל מי שאין לו שליחות אין לו זכייה",
+   "note": "He rejects the proof from Kiddushin 42a that this is not agency. The slave of R. Shimon b. Elazar may not be able to appoint an agent for his writ, and others still acquire it for him. The Ran answers that this slave does have a hand of his own, unlike a minor. On Nedarim he explains the rule: 'ומסתמא הוי ליה כשלוחיה', by default the man counts as his agent."
+  },
+  {
+   "id": "p_ritva_gift",
+   "authority": "ritva",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": "by its own rule, not as agency",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Kiddushin 42a:3",
+    "Ritva on Ketubot 11a:4"
+   ],
+   "quote_he": "מהא שמעינן דזכייה אינה מדין שליחות כלל ואדם זוכה אפילו נמי שאינו בן שליחות",
+   "note": "He infers it from the Gemara's move from agency to this rule for minors, and adds that the Tosafot answer the proof."
+  },
+  {
+   "id": "p_rashba_gift",
+   "authority": "rashba",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": "by its own rule, not as agency",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Kiddushin 42a:2"
+   ],
+   "quote_he": "משמע דזכיה לאו מדין שליחות הוא",
+   "note": "He then sets out the Tosafot's proofs for the other side, objects from another passage, and leaves the matter for study ('וצ\"ע')."
+  },
+  {
+   "id": "p_ketzot_gift",
+   "authority": "ketzot_hachoshen",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": "by a decree of the verse, not because we know that he would want it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 105:1:1"
+   ],
+   "quote_he": "אלא דגזירת הכתוב שיהא הזוכ' לאחר מהני כדיליף מאיש זוכה",
+   "note": "The whole of his account of those who call it agency: even for them it is not because we know that the man would appoint him, but because the verse counts the acquirer as an agent. Bava Metzia 22a shows that being pleased afterwards does not make an agent. He adds that some Rishonim may not call it agency at all."
+  },
+  {
+   "id": "p_ramban_gift",
+   "authority": "ramban",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": "only if he agrees when he hears of it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chiddushei Ramban on Chullin 39b:2",
+    "Chiddushei Ramban on Bava Metzia 71b:5"
+   ],
+   "quote_he": "דכי אמרינן זכין לאדם שלא בפניו דוקא כשנתרצה כששמע אבל צוח לא",
+   "note": "A loss never takes effect, even if he later agrees to it. He says that the rule does not work as agency (Bava Metzia 71b:5). On Kiddushin 23b he infers that from the slave's writ, and then says that the proof can be answered."
+  },
+  {
+   "id": "p_rambam_gift",
+   "authority": "rambam",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him, and unless he refuses it when he hears"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ownerless Property and Gifts 4:2"
+   ],
+   "quote_he": "אם רצה מקבל אם לא רצה אינו מקבל שזכין לאדם שלא בפניו ואין חבין לו אלא בפניו",
+   "note": "The giver cannot take it back. The receiver has the upper hand."
+  },
+  {
+   "id": "p_sa_gift",
+   "authority": "shulchan_arukh",
+   "case": "gift_conferred",
+   "stance": "yesh",
+   "conditions": "unless he refuses it when he hears",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 243:1"
+   ],
+   "quote_he": "זכה המקבל ואין הנותן יכול לחזור בו ויד המקבל על העליונה אם רוצה מקבל ואם אינו רוצה אינו מקבל",
+   "note": "The words are close to the Rambam's, but the reason is not given. So too of a sale made for a buyer without his knowledge (235:23)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_adult_versions",
+   "type": "alternative_reading",
+   "from": "p_eliezer_adult_meir",
+   "to": "p_eliezer_adult",
+   "refs": [
+    "Bava Batra 156b:9",
+    "Bava Batra 157a:1"
+   ],
+   "quote_he": "רבי מאיר אומר, רבי אליעזר אומר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_adult_opposes",
+   "type": "opposes",
+   "from": "p_yehoshua_adult",
+   "to": "p_eliezer_adult",
+   "refs": [
+    "Bava Batra 156b:8"
+   ],
+   "quote_he": "רבי יהושע אומר: לקטן אמרו",
+   "evidence": "explicit"
+  }
+ ]
+}

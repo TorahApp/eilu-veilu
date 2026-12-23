@@ -1,0 +1,339 @@
+{
+ "case": {
+  "id": "minor_convert",
+  "title": "Converting a minor",
+  "summary": "A gentile child has no father to bring him, and a court immerses him. He is too young to choose. Rav Huna: it is a benefit to him, and one may acquire a benefit for a man in his absence.",
+  "refs": [
+   "Ketubot 11a:2",
+   "Ketubot 11a:3",
+   "Ketubot 11a:4",
+   "Ketubot 11a:5",
+   "Ketubot 11a:6",
+   "Ketubot 11a:7",
+   "Ketubot 11a:8"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "conversion",
+   "recipient": "minor",
+   "benefit": "benefit"
+  },
+  "features_note": "'אבל קטן — זכות הוא לו' (Ketubot 11a:6). Tosafot: 'שזכות גמור הוא לו' (11a:3:1), wholly a benefit. Nothing passes from anyone to him, so the source is blank."
+ },
+ "positions": [
+  {
+   "id": "p_huna_convert",
+   "authority": "rav_huna",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 11a:3",
+    "Ketubot 11a:4",
+    "Ketubot 11a:6"
+   ],
+   "quote_he": "דזכות הוא לו, וזכין לאדם שלא בפניו",
+   "note": "Rav Huna says 'מטבילין אותו על דעת בית דין', and the Gemara gives the reason. For an adult gentile the loose life is a gain, but a child has not tasted what is forbidden."
+  },
+  {
+   "id": "p_mishna_convert_court",
+   "authority": "mishna_ketubot_11a",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 11a:7"
+   ],
+   "quote_he": "מאי לאו, דאטבלינהו על דעת בית דין",
+   "note": "The Mishna speaks of girls under three who were converted. The Gemara offers it as support for Rav Huna."
+  },
+  {
+   "id": "p_mishna_convert_father",
+   "authority": "mishna_ketubot_11a",
+   "case": "minor_convert",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 11a:8"
+   ],
+   "quote_he": "בגר שנתגיירו בניו ובנותיו עמו, דניחא להו במאי דעביד אבוהון",
+   "note": "They came with their father, and are content with what he does."
+  },
+  {
+   "id": "p_ri_convert",
+   "authority": "ri",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": "by enactment of the Sages",
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 11a:3:1"
+   ],
+   "quote_he": "דהכא נמי דזכין לו מדרבנן",
+   "note": "Tosafot: a minor has no agency, so how can it work? Because the Sages gave it. Tosafot then ask how he may marry an Israelite, and answer that the Sages can uproot a Torah law."
+  },
+  {
+   "id": "p_tosafot_convert",
+   "authority": "tosafot",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "by Torah law, because it is wholly a benefit"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Ketubot 11a:3:1"
+   ],
+   "quote_he": "אבל הכא שזכות גמור הוא לו יש לו שליחות",
+   "note": "Their last answer, for the books that do not read 'by the Sages' in Bava Metzia 71b. A minor lacks agency only where there is some loss, as in teruma. In their second answer the act makes him an Israelite, so he counts as one for this."
+  },
+  {
+   "id": "p_ramban_convert",
+   "authority": "ramban",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "by Torah law, unlike money matters"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Chiddushei Ramban on Bava Metzia 71b:5"
+   ],
+   "quote_he": "ואיכא למימר שמא שאני זכות גירות",
+   "note": "The Gemara seems to mean that he is a full convert by Torah law, though in money matters a minor's power is only from the Sages. He answers that the benefit of conversion may be different."
+  },
+  {
+   "id": "p_shakh_convert",
+   "authority": "siftei_kohen",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "by Torah law, and not as agency"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nekudot HaKesef on Shulchan Arukh, Yoreh De'ah 305:1"
+   ],
+   "quote_he": "דאע\"ג דאין שליחות לקטן מ\"מ זכיה אית ליה אפי' מדאורייתא",
+   "note": "From the Nekudot HaKesef. He finds Tosafot's question no question: a court may acquire for a minor even where he has neither agency nor this power, and where it is wholly a benefit he has the power by Torah law."
+  },
+  {
+   "id": "p_rashba_convert",
+   "authority": "rashba",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Ketubot 11a:2",
+    "Rashba on Ketubot 11a:11"
+   ],
+   "quote_he": "הכא שגירותו וזכיותו באין כאחד",
+   "note": "One cannot acquire for a gentile. But here his conversion and his power to receive come together. He is a full convert by Torah law, 'לפי שזכין לאדם שלא בפניו' (11a:11)."
+  },
+  {
+   "id": "p_ritva_convert",
+   "authority": "ritva",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "by Torah law, and not as agency"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Ketubot 11a:3",
+    "Ritva on Ketubot 11a:4"
+   ],
+   "quote_he": "כיון דזכות הוא לו וזכין לאדם שלא בפניו מן התורה",
+   "note": "He quotes a view that the conversion is only rabbinic, and rejects it: 'שהוא גר גמור מן התורה כך נראה לי וכן דעת הרמב\"ם'."
+  },
+  {
+   "id": "p_meiri_convert",
+   "authority": "meiri",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 11a:1"
+   ],
+   "quote_he": "ולא סמכו על דבר זה אלא מפני שהגרות זכות היא לו וזכין לאדם שלא בפניו"
+  },
+  {
+   "id": "p_rosh_convert",
+   "authority": "rosh",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Ketubot 1:23:1"
+   ],
+   "quote_he": "גר קטן מטבילין אותו על דעת ב\"ד שזכות הוא לו וזכין לאדם שלא בפניו"
+  },
+  {
+   "id": "p_rambam_convert",
+   "authority": "rambam",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Forbidden Intercourse 13:7"
+   ],
+   "quote_he": "גר קטן מטבילין אותו על דעת בית דין שזכות היא לו"
+  },
+  {
+   "id": "p_sa_convert",
+   "authority": "shulchan_arukh",
+   "case": "minor_convert",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "since it is a benefit to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 268:7"
+   ],
+   "quote_he": "בית דין מגיירין אותו שזכות הוא לו וזכין לאדם שלא בפניו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_convert_mishna",
+   "type": "alternative_reading",
+   "from": "p_mishna_convert_father",
+   "to": "p_mishna_convert_court",
+   "refs": [
+    "Ketubot 11a:8"
+   ],
+   "quote_he": "לא, הכא במאי עסקינן",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_convert_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_convert_father",
+   "to": "p_mishna_convert_court",
+   "refs": [
+    "Ketubot 11a:8"
+   ],
+   "quote_he": "לא, הכא במאי עסקינן: בגר שנתגיירו בניו ובנותיו עמו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_convert",
+   "type": "rules_like",
+   "from": "p_rambam_convert",
+   "to": "p_huna_convert",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 13:7:1"
+   ],
+   "quote_he": "אמר רב הונא גר קטן מטבילין אותו על דעת ב\"ד",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_convert",
+   "type": "rules_like",
+   "from": "p_sa_convert",
+   "to": "p_huna_convert",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Yoreh De'ah 268:25"
+   ],
+   "quote_he": "מימרא דרב הונא כתובות",
+   "evidence": "commentator"
+  }
+ ]
+}

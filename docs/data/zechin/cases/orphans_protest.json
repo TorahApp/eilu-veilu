@@ -1,0 +1,206 @@
+{
+ "case": {
+  "id": "orphans_protest",
+  "title": "Orphans protest the division",
+  "summary": "The orphans grow up and do not like the share the guardian chose. May they undo it? Shmuel says that they may protest. The Gemara explains that, where the judges made no error, this means that they may object to the side of the field they were given.",
+  "refs": [
+   "Kiddushin 42a:9",
+   "Kiddushin 42a:10",
+   "Kiddushin 42b:1"
+  ],
+  "features": {
+   "question": "protest",
+   "matter": "goods",
+   "recipient": "minor",
+   "source": "from_his_own",
+   "benefit": "mixed"
+  },
+  "features_note": "'ואם הגדילו – יכולים למחות' (Kiddushin 42a:9). The estate is their own, and the share may not suit them (Rashi on Kiddushin 42b:1:2)."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_orphans",
+   "authority": "shmuel",
+   "case": "orphans_protest",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "protest"
+     ]
+    },
+    "text": "they may protest about which side they got"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 42a:9",
+    "Kiddushin 42b:1"
+   ],
+   "quote_he": "ובוררים להם חלק יפה, ואם הגדילו – יכולים למחות",
+   "note": "Reported by Rav Nachman. The Gemara explains (42b:1): where the judges made no error, they may still object to the side they were given ('יכולים למחות ברוחות'). Rashi: he got the south and says that the north suits him, since he has a field beside it from his mother."
+  },
+  {
+   "id": "p_nachman_orphans",
+   "authority": "rav_nachman",
+   "case": "orphans_protest",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "protest"
+     ]
+    },
+    "text": "unless the court's valuation was wrong"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 42a:9"
+   ],
+   "quote_he": "אם הגדילו אינם יכולים למחות, דאם כן מה כח בית דין יפה"
+  },
+  {
+   "id": "p_nachman_orphans_erred",
+   "authority": "rav_nachman",
+   "case": "orphans_protest",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "protest"
+     ]
+    },
+    "text": "the court's valuation was wrong by a sixth"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 42a:10"
+   ],
+   "quote_he": "הלכה כדברי חכמים",
+   "note": "Rav Huna bar Chinena reports that he rules like the Sages: a sale by judges who erred by a sixth is void."
+  },
+  {
+   "id": "p_ritva_orphans_protest",
+   "authority": "ritva",
+   "case": "orphans_protest",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "question": [
+      "protest"
+     ]
+    },
+    "text": "they may protest about which side they got"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Kiddushin 42a:10"
+   ],
+   "quote_he": "ואסיקנא שיכולין למחות ברוחות לומר לפי שלא נתנו לו חלקו בצד שדה שהיה לו",
+   "note": "'וכן הלכתא'. Where there was no error they may object only to the side they were given. He learns from the child convert that one hour as an adult without protest ends the right, except where there was an error."
+  },
+  {
+   "id": "p_rambam_orphans",
+   "authority": "rambam",
+   "case": "orphans_protest",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "protest"
+     ]
+    },
+    "text": "unless the court's valuation was wrong by a sixth"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Inheritances 10:4"
+   ],
+   "quote_he": "ואם הגדילו אינן יכולין למחות שהרי על פי בית דין חלקו להם",
+   "note": "His reason is the court's act. That this is acquiring a benefit for the absent is our link, from the sugya."
+  },
+  {
+   "id": "p_sa_orphans",
+   "authority": "shulchan_arukh",
+   "case": "orphans_protest",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "question": [
+      "protest"
+     ]
+    },
+    "text": "unless the court's valuation was wrong by a sixth"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 289:1"
+   ],
+   "quote_he": "ואם הגדילו אינם יכולים למחות שהרי ע\"פ ב\"ד חלקו להם",
+   "note": "As in the Rambam."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_nachman_shmuel",
+   "type": "opposes",
+   "from": "p_nachman_orphans",
+   "to": "p_shmuel_orphans",
+   "refs": [
+    "Kiddushin 42a:9"
+   ],
+   "quote_he": "ורב נחמן דידיה אמר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_nachman_erred",
+   "type": "contradicts",
+   "from": "p_nachman_orphans",
+   "to": "p_nachman_orphans_erred",
+   "refs": [
+    "Kiddushin 42a:10"
+   ],
+   "quote_he": "ומי אית ליה לרב נחמן ״אם כן מה כח בית דין יפה״",
+   "evidence": "stam_attributes",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Kiddushin 42b:1"
+    ],
+    "quote_he": "הא – דטעו, הא – דלא טעו",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "When the judges erred, the act falls. When they did not, it stands."
+   }
+  },
+  {
+   "id": "l_rambam_orphans",
+   "type": "rules_like",
+   "from": "p_rambam_orphans",
+   "to": "p_nachman_orphans",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Inheritances 10:4:1"
+   ],
+   "quote_he": "ורב נחמן דידיה אמר הגדילו אינן יכולין למחות",
+   "evidence": "commentator"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "case": {
+  "id": "seize_owed_too",
+  "title": "Seizing when owed too",
+  "summary": "The one who seizes the goods for another creditor is himself a creditor of the same man. The other creditors lose by it.",
+  "refs": [
+   "Rosh on Bava Metzia 1:27:1",
+   "Shulchan Arukh, Choshen Mishpat 105:2"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "own_claim": "yes",
+   "others_lose": "yes"
+  },
+  "features_note": "'אם הלוה חייב גם לתופס' (Choshen Mishpat 105:2), after 105:1, where others are owed as well. 'דאי בעי זכי לנפשיה': he could have taken it for himself."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_owed_too",
+   "authority": "r_yochanan",
+   "case": "seize_owed_too",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "since he could have acquired it for himself (migo)"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rabbeinu_tam",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Bava Metzia 1:27:1"
+   ],
+   "quote_he": "אם היה חייב גם לתופס הוי זכי נמי לחבריה במיגו דאי בעי הוה זכי לנפשיה",
+   "note": "Rabbeinu Tam's explanation of R. Yochanan, quoted by the Rosh."
+  },
+  {
+   "id": "p_sa_owed_too",
+   "authority": "shulchan_arukh",
+   "case": "seize_owed_too",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "since he could have acquired it for himself (migo)"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 105:2"
+   ],
+   "quote_he": "מגו דאי בעי זכי לנפשיה זכי לחבריה"
+  }
+ ],
+ "links": []
+}

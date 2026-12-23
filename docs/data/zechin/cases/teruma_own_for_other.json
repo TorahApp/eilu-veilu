@@ -1,0 +1,159 @@
+{
+ "case": {
+  "id": "teruma_own_for_other",
+  "title": "Teruma from one's own",
+  "summary": "A man takes teruma from his own produce to free his friend's heap. The friend does not know. Is it a benefit to him, since his heap is now fit? Or does he want to do his own commandment?",
+  "refs": [
+   "Nedarim 36b:1",
+   "Nedarim 36b:2",
+   "Nedarim 36b:3",
+   "Nedarim 36b:4",
+   "Nedarim 36b:8"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "dues",
+   "recipient": "adult",
+   "source": "from_another"
+  },
+  "features_note": "'התורם משלו על של חבירו' (Nedarim 36b:1). Whether he loses a commandment by it is the question asked, so the cost is blank."
+ },
+ "positions": [
+  {
+   "id": "p_ibaya_teruma",
+   "authority": "ibaya_nedarim_36b",
+   "case": "teruma_own_for_other",
+   "stance": "safek",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 36b:1"
+   ],
+   "quote_he": "כיון דזכות הוא לו, לא צריך דעת. או דלמא מצוה דיליה היא, וניחא ליה למיעבדיה",
+   "note": "The Rashba explains the question: the produce is not the owner's, so no true agency is needed, and all turns on whether it is a benefit (36b:1). The Kesef Mishneh says that it was not settled in its place, but seems to be settled by R. Yochanan's words further on."
+  },
+  {
+   "id": "p_mishna_teruma_own",
+   "authority": "mishna_nedarim_36b",
+   "case": "teruma_own_for_other",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 36b:3"
+   ],
+   "quote_he": "אלא לאו, אין צריך דעת",
+   "note": "The Gemara's proof from the Mishna: one who may not benefit his friend may still give teruma for him, so it is done without him."
+  },
+  {
+   "id": "p_mishna_teruma_open",
+   "authority": "mishna_nedarim_36b",
+   "case": "teruma_own_for_other",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 36b:4"
+   ],
+   "quote_he": "באומר ״כל הרוצה לתרום יבא ויתרום״",
+   "note": "The Mishna speaks of the owner's own produce, and he had said: whoever wishes to give teruma may come and give. The Gemara borrows Rava's setting."
+  },
+  {
+   "id": "p_yochanan_teruma_own",
+   "authority": "r_yochanan",
+   "case": "teruma_own_for_other",
+   "stance": "yesh",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Nedarim 36b:8",
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 4:2:2"
+   ],
+   "quote_he": "ומשמע דממילא נפשטה גם בעיא ראשונה",
+   "note": "R. Abahu in his name: the right to choose the priest is the giver's. The Kesef Mishneh infers that the teruma is good."
+  },
+  {
+   "id": "p_meiri_teruma_own",
+   "authority": "meiri",
+   "case": "teruma_own_for_other",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Nedarim 36b:1"
+   ],
+   "quote_he": "התורם משלו על חבירו זכות הוא לו ורשאי לתרום לו שלא בידיעתו"
+  },
+  {
+   "id": "p_rambam_teruma_own",
+   "authority": "rambam",
+   "case": "teruma_own_for_other",
+   "stance": "yesh",
+   "according_to": "kesef_mishneh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Mishneh Torah, Heave Offerings 4:2",
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 4:2:2"
+   ],
+   "quote_he": "אבל התורם משלו על של אחרים הרי זו תרומה ותקן פרותיהם",
+   "note": "He gives no reason. The Kesef Mishneh ties it to the question in Nedarim."
+  },
+  {
+   "id": "p_sa_teruma_own",
+   "authority": "shulchan_arukh",
+   "case": "teruma_own_for_other",
+   "stance": "yesh",
+   "according_to": "turei_zahav",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 331:30",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 305:11"
+   ],
+   "quote_he": "אבל התורם משלו על של אחרים הרי זה תרומה ותיקן פירותיהם",
+   "note": "The Taz ties it to the question in Nedarim, and adds that for an adult the small loss of the commandment does not matter."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_teruma_mishna",
+   "type": "alternative_reading",
+   "from": "p_mishna_teruma_open",
+   "to": "p_mishna_teruma_own",
+   "refs": [
+    "Nedarim 36b:4"
+   ],
+   "quote_he": "לעולם משל בעל הכרי על בעל הכרי",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_teruma_defeats",
+   "type": "defeats_inference",
+   "from": "p_mishna_teruma_open",
+   "to": "p_mishna_teruma_own",
+   "refs": [
+    "Nedarim 36b:4"
+   ],
+   "quote_he": "כדאמר רבא: באומר ״כל הרוצה לתרום יבא ויתרום״",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_teruma_own",
+   "type": "rules_like",
+   "from": "p_rambam_teruma_own",
+   "to": "p_yochanan_teruma_own",
+   "according_to": "kesef_mishneh",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Heave Offerings 4:2:2"
+   ],
+   "quote_he": "דאמר רבי אבהו אמר רבי יוחנן התורם משלו על שאינו שלו",
+   "evidence": "commentator"
+  }
+ ]
+}

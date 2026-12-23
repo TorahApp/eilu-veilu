@@ -1,0 +1,203 @@
+{
+ "case": {
+  "id": "orphans_division",
+  "title": "A guardian divides for orphans",
+  "summary": "Orphans, some of them minors, divide their father's estate. The court appoints a guardian for the minors. The share he picks may turn out to be one they would not have wanted.",
+  "refs": [
+   "Kiddushin 42a:8",
+   "Kiddushin 42a:9"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "minor",
+   "source": "from_his_own",
+   "benefit": "mixed"
+  },
+  "features_note": "'יתומים שבאו לחלוק בנכסי אביהן' (Kiddushin 42a:8): the estate is already theirs. '״לחוב על מנת לזכות״': some loss for the sake of the benefit."
+ },
+ "positions": [
+  {
+   "id": "p_rav_orphans",
+   "authority": "rav",
+   "case": "orphans_division",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "even with some loss, where the court means their benefit"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Kiddushin 42a:8"
+   ],
+   "quote_he": "״לחוב על מנת לזכות״ – תלמוד לומר: ״ונשיא אחד נשיא אחד ממטה תקחו״",
+   "note": "The last version of Rav's saying from the verse, reported by Rabba bar Rav Huna from Rav Gidel."
+  },
+  {
+   "id": "p_rashi_orphans",
+   "authority": "rashi",
+   "case": "orphans_division",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "even with some loss, where the court means their benefit"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Kiddushin 42a:8:2"
+   ],
+   "quote_he": "דלקטנים אפי' חובה הבאה מחמת זכות רשאין ב\"ד לעשות להן",
+   "note": "'They came to gain by their inheritance, though at times this division is to their loss.'"
+  },
+  {
+   "id": "p_ritva_orphans",
+   "authority": "ritva",
+   "case": "orphans_division",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "even with some loss, because the verse allows it here"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Kiddushin 42a:4"
+   ],
+   "quote_he": "אלא ודאי מדין זכייה הוא אלא שהרויח הכתוב בזכייה זו יותר מזכייה דעלמא",
+   "note": "In his teacher's name. A plain loss the guardian cannot do, 'שאין חבין לאדם שלא מדעתו'."
+  },
+  {
+   "id": "p_meiri_orphans",
+   "authority": "meiri",
+   "case": "orphans_division",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "even with some loss, where the court means their benefit"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Kiddushin 42a:2"
+   ],
+   "quote_he": "אלא שמכל מקום אדם רשאי לזכות בעבורו שאין זה אלא כמי שהוא שלא בפניו וזכין לאדם שלא בפניו",
+   "note": "He begins from the rule that a minor counts as absent, and goes on to the guardian: if it turned out a loss, what he did stands, unless the valuation was wrong."
+  },
+  {
+   "id": "p_ramban_orphans_gittin",
+   "authority": "ramban",
+   "case": "orphans_division",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit",
+      "mixed"
+     ]
+    },
+    "text": "by Torah law, in whatever the Sages told a guardian to do"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Chiddushei Ramban on Gittin 52a:1"
+   ],
+   "quote_he": "וחלוקה גופה מדין זכות הוא שזוכין להם לקטנים בחלוקה זו שלא בפניהם",
+   "note": "On a guardian who tithes for orphans. Whatever the Sages told a guardian to do is a benefit to them, and it stands by Torah law."
+  },
+  {
+   "id": "p_ramban_orphans_bm",
+   "authority": "ramban",
+   "case": "orphans_division",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Chiddushei Ramban on Bava Metzia 71b:5"
+   ],
+   "quote_he": "דהתם שלהן היתה וחלוקתן גלויי מילתא בעלמא הוא וב\"ד מעמידין אפוטרפוס לכך",
+   "note": "The estate was theirs already, and dividing it only made clear whose part was whose. So nothing follows for acquiring what is not theirs."
+  },
+  {
+   "id": "p_ran_orphans",
+   "authority": "ran",
+   "case": "orphans_division",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Kiddushin 16b:5"
+   ],
+   "quote_he": "דהתם שלהם היתה וחלוקתן גלוי מילתא בעלמא היא וב\"ד מעמידין אפוטרופוס לכך",
+   "note": "It is the court's duty to look after them, not the rule of acquiring for the absent."
+  },
+  {
+   "id": "p_tosafot_harosh_orphans",
+   "authority": "rosh",
+   "case": "orphans_division",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "even with some loss, by enactment of the Sages for orphans"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot HaRosh on Kiddushin 42a:3"
+   ],
+   "quote_he": "הכא משום תקנת יתומים כדי שיחלקו",
+   "note": "From the Tosafot HaRosh. Elsewhere one may not acquire for a man what has some loss in it. Here the Sages enacted it, and the verse is only a support."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ramban_orphans",
+   "type": "alternative_reading",
+   "from": "p_ramban_orphans_bm",
+   "to": "p_ramban_orphans_gittin",
+   "refs": [
+    "Chiddushei Ramban on Bava Metzia 71b:5",
+    "Chiddushei Ramban on Gittin 52a:1"
+   ],
+   "quote_he": "אבל אין זכיה לקטן מדאוריתא אלא מדרבנן זוכין לו",
+   "evidence": "llm_inferred",
+   "note": "Two comments of his own that do not seem to agree. In Bava Metzia a minor has this power only from the Sages, and the division proves nothing. In Gittin the division is by this rule, and by Torah law. The question is ours, and we did not find an answer to it."
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "case": {
+  "id": "seize_harms_others",
+  "title": "Seizing where others lose",
+  "summary": "A man owes several people and cannot pay them all. Someone takes his goods for one of the creditors. Does that creditor own them, when the others lose by it?",
+  "refs": [
+   "Gittin 11b:10",
+   "Gittin 11b:11",
+   "Gittin 11b:12",
+   "Gittin 11b:13",
+   "Gittin 11b:14",
+   "Gittin 12a:1",
+   "Gittin 12a:2",
+   "Ketubot 84b:12",
+   "Ketubot 85a:1"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "own_claim": "no",
+   "others_lose": "yes"
+  },
+  "features_note": "'התופס לבעל חוב במקום שחב לאחרים' (Gittin 11b:12): the others lose. The goods are the debtor's. The Gemara sets this apart from the corner of the field, where 'מיגו דזכי לנפשיה' (12a:1): the seizer has no claim of his own."
+ },
+ "positions": [
+  {
+   "id": "p_huna_seize",
+   "authority": "rav_huna_gittin_11b",
+   "case": "seize_harms_others",
+   "stance": "yesh",
+   "conditions": "even where others lose by it",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "rejected",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 11b:10",
+    "Gittin 11b:11"
+   ],
+   "quote_he": "שמע מינה מדרבנן, התופס לבעל חוב, קנה",
+   "note": "He learns it from the Sages' ruling on the slave's writ. Asked 'even where others lose?', he answers yes. R. Yirmeya wakes and corrects him. Rabbeinu Tam: this is not the well-known Rav Huna (Tosafot on Gittin 11b:10:1)."
+  },
+  {
+   "id": "p_yochanan_seize",
+   "authority": "r_yochanan",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Gittin 11b:12",
+    "Ketubot 84b:12",
+    "Ketubot 85a:1"
+   ],
+   "quote_he": "התופס לבעל חוב במקום שחב לאחרים – לא קנה",
+   "note": "Reported by R. Yirmeya."
+  },
+  {
+   "id": "p_eliezer_seize_chisda",
+   "authority": "r_eliezer",
+   "case": "seize_harms_others",
+   "stance": "yesh",
+   "according_to": "rav_chisda",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 11b:14"
+   ],
+   "quote_he": "באנו למחלוקת רבי אליעזר ורבנן",
+   "note": "Rav Chisda takes this from the corner of the field, where R. Eliezer lets a man gather for a poor man."
+  },
+  {
+   "id": "p_rabbanan_seize_chisda",
+   "authority": "rabbanan_peah",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_chisda",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Gittin 11b:14"
+   ],
+   "quote_he": "באנו למחלוקת רבי אליעזר ורבנן"
+  },
+  {
+   "id": "p_papa_seize",
+   "authority": "rav_papa",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketubot 84b:12",
+    "Ketubot 85a:1"
+   ],
+   "quote_he": "את תופס לבעל חוב במקום שחב לאחרים",
+   "note": "He and Rav Huna son of Rav Yehoshua say it to the messenger of Yeimar bar Chashu, who had been sent to seize a boat. Both quote R. Yochanan. Rava later takes the boat from them too, for another reason: it was not seized in the debtor's lifetime (85a:3)."
+  },
+  {
+   "id": "p_rashi_seize",
+   "authority": "rashi",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it, and the creditor had not made him his agent"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Rashi on Bava Metzia 10a:6:3"
+   ],
+   "quote_he": "דלאו כל כמיניה להיות קופץ מאליו וחב לאלו מאחר שלא עשאו אותו הנושה שליח לתפוס",
+   "note": "Tosafot, the Rosh and the Rashba take him to say that one who was sent does acquire, and refute it from Ketubot 84b."
+  },
+  {
+   "id": "p_tosafot_seize",
+   "authority": "tosafot",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it, even if the creditor sent him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Gittin 11b:12:1",
+    "Tosafot on Ketubot 84b:12:1"
+   ],
+   "quote_he": "אפילו עשאו שליח כדמוכח בפ' הכותב",
+   "note": "Proved from Yeimar's messenger. And acquiring for a man works as agency anyway, so there is no difference whether he was sent."
+  },
+  {
+   "id": "p_rashi_seize_shakh",
+   "authority": "rashi",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it, unless the creditor hired him for it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 105:1:1"
+   ],
+   "quote_he": "אלא מ\"ש רש\"י מאחר שלא עשאו שליח לתפוס כונתו ששכרו להיות שלוחו לתפוס",
+   "note": "So Rashi is not refuted by Yeimar's messenger, who was only told to go and was not hired."
+  },
+  {
+   "id": "p_ritva_seize_shakh",
+   "authority": "ritva",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it, unless the creditor made him his agent before witnesses"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 105:1:1"
+   ],
+   "quote_he": "שהביא הריטב\"א דס\"ל כרש\"י ופי' דרש\"י מיירי בשליח בעדים",
+   "note": "The Shakh has this from a responsum of R. Aharon Sasson. He rejects the difference: what does it matter whether there were witnesses?"
+  },
+  {
+   "id": "p_rosh_seize",
+   "authority": "rosh",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it, even if the creditor sent him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 1:27:1"
+   ],
+   "quote_he": "דלאו כל כמיניה לזכות זה ולחוב לאחרים ועל אותן אחרים לא כתב לו הרשאה",
+   "note": "Even with a written power of attorney. He quotes Rabbeinu Chananel, that a guardian does acquire, since his hand is the owner's."
+  },
+  {
+   "id": "p_rambam_seize",
+   "authority": "rambam",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 20:2"
+   ],
+   "quote_he": "שכל התופס לבעל חוב במקום שיש עליו חוב לאחרים לא קנה"
+  },
+  {
+   "id": "p_sa_seize",
+   "authority": "shulchan_arukh",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it, even if the creditor sent him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 105:1"
+   ],
+   "quote_he": "שכל התופס לב\"ח במקום שיש עליו חוב לאחרים לא קנה ואפי' עשאו שליח וכתב לו הרשאה",
+   "note": "A guardian does acquire, 'דיד בעלים הוא'. And if the debtor himself says 'acquire this for so-and-so', it is his (105:3)."
+  },
+  {
+   "id": "p_shakh_seize",
+   "authority": "siftei_kohen",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it, unless the creditor hired him for it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 105:1:1"
+   ],
+   "quote_he": "דמי ששכר לאחד שיתפוס בעדו מב\"ח ותפס קנה אפי' במקום שחב לאחרים",
+   "note": "A mere word does not make him an agent here. One who was hired has a hand like the hirer's own, as Rav Nachman says of a worker's find. He thinks that all the codes agree to this."
+  },
+  {
+   "id": "p_ketzot_seize",
+   "authority": "ketzot_hachoshen",
+   "case": "seize_harms_others",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it, unless the creditor appointed him, and then as an agent"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 105:1:1"
+   ],
+   "quote_he": "היכ' דחב לאחרים אין זה נקר' זכי' ממש",
+   "note": "If the creditor appointed him in so many words, he acquires as an agent, even though others lose. By this he finds room to answer the Rosh's question on Rashi."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_yochanan_huna_seize",
+   "type": "opposes",
+   "from": "p_yochanan_seize",
+   "to": "p_huna_seize",
+   "refs": [
+    "Gittin 11b:12"
+   ],
+   "quote_he": "דרדקי! הכי אמר רבי יוחנן",
+   "evidence": "stam_attributes",
+   "note": "R. Yirmeya answers Rav Huna with R. Yochanan's ruling."
+  },
+  {
+   "id": "l_seize_peah_eliezer",
+   "type": "follows_from",
+   "from": "p_eliezer_seize_chisda",
+   "to": "p_eliezer_peah",
+   "status": "deflected",
+   "refs": [
+    "Gittin 11b:14"
+   ],
+   "quote_he": "דתנן: מי שליקט את הפאה, ואמר ״הרי זו לפלוני עני״",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_seize_peah_rabbanan",
+   "type": "follows_from",
+   "from": "p_rabbanan_seize_chisda",
+   "to": "p_rabbanan_peah",
+   "status": "deflected",
+   "refs": [
+    "Gittin 11b:14"
+   ],
+   "quote_he": "וחכמים אומרים: יתננו לעני הנמצא ראשון",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_seize",
+   "type": "rules_like",
+   "from": "p_rambam_seize",
+   "to": "p_yochanan_seize",
+   "according_to": "maggid_mishneh",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Creditor and Debtor 20:2:3"
+   ],
+   "quote_he": "התופס לבעל חוב במקום שחב לאחרים לא קנה",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_sa_seize",
+   "type": "rules_like",
+   "from": "p_sa_seize",
+   "to": "p_yochanan_seize",
+   "according_to": "be_er_hagolah",
+   "refs": [
+    "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 105:1"
+   ],
+   "quote_he": "מימרא דר' יוחנן כתובות סוף דף פ\"ד",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_seize_find",
+   "type": "contradicts",
+   "from": "p_yochanan_seize",
+   "to": "p_yochanan_find_tosafot",
+   "raised_by": "tosafot",
+   "refs": [
+    "Tosafot on Gittin 11b:12:1",
+    "Tosafot on Ketubot 84b:12:2"
+   ],
+   "quote_he": "קסבר המגביה מציאה לחבירו קנה חבירו והא בהא תליא",
+   "evidence": "commentator",
+   "note": "Lifting a find for another also makes others lose, and there R. Yochanan says that the other acquires.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Tosafot on Gittin 11b:12:1",
+     "Tosafot on Ketubot 84b:12:2"
+    ],
+    "quote_he": "דמגו דזכי לנפשיה זכי נמי לחבריה",
+    "evidence": "commentator",
+    "according_to": "tosafot",
+    "note": "The finder could have acquired the find for himself, and so he can acquire it for his friend."
+   }
+  },
+  {
+   "id": "l_seize_writ",
+   "type": "defeats_inference",
+   "from": "p_yochanan_seize",
+   "to": "p_huna_seize",
+   "refs": [
+    "Gittin 11b:13"
+   ],
+   "quote_he": "כל האומר ״תנו״, כאומר ״זכו״ דמי",
+   "evidence": "explicit",
+   "note": "In the Mishna the master, who is the one to lose, himself told the man to acquire it for the slave. So nothing follows for one who seizes on his own."
+  },
+  {
+   "id": "l_rashi_seize_readings",
+   "type": "alternative_reading",
+   "from": "p_rashi_seize_shakh",
+   "to": "p_rashi_seize",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 105:1:1"
+   ],
+   "quote_he": "אבל לפע\"ד לישב כוונת רש\"י",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_huna_seize_writ",
+   "type": "follows_from",
+   "from": "p_huna_seize",
+   "to": "p_rabbanan_slave",
+   "refs": [
+    "Gittin 11b:10"
+   ],
+   "quote_he": "שמע מינה מדרבנן, התופס לבעל חוב, קנה",
+   "evidence": "explicit"
+  }
+ ]
+}

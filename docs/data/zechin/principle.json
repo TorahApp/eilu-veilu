@@ -1,0 +1,336 @@
+{
+ "id": "zechin",
+ "he": "זכין לאדם שלא בפניו ואין חבין לו אלא בפניו",
+ "en": "One may acquire a benefit for a person in his absence, but may not impose a loss on him (zechin le'adam shelo befanav). When does an act done for a man who has not asked and does not know take effect for him? Yes: it takes effect, and a stated part of the reason is that one may acquire for him what benefits him, in the words of the authority or of the reader the row follows. Where we supply the reason, the row is marked as our inference. A bare yes means that the text sets no limit and gives no further reason. Any other yes names in its condition what it depends on, such as that it is a benefit to him, that no one else loses, that he does not refuse when he hears, that the act is wholly a benefit, that the one who acts could have taken it for himself (migo), or that the Sages enacted it. No: it does not take effect, and the condition names the reason where the text gives one: it is a loss to him, or not known to be a benefit; others lose; he can never have an agent; it is taken from what is his own and needs true agency; it is his only when it reaches his hand; an adult can act for himself; or he could take it only by two steps ('trei migo'). For a minor by Torah law, yes means that it works by Torah law, and no that only the Sages gave it to him. Where he learns of it later and protests, yes means that the act stands, and no that he may undo it, until the time the condition states. Doubt: the authority leaves it in doubt, or records both views and does not decide. Split: yes in one setting and no in another, as the condition says. Not this principle: the act takes effect, or fails to, for another reason, such as money that acquires by itself, the master's own act, a guardian's office, or an enactment that works even where he loses. The Rishonim also dispute why it works: as agency, since we know that he would want it, or by a rule of its own. What the map covers and what it leaves out are listed on the map page.",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "question": [
+   "takes_effect",
+   "by_torah_law",
+   "protest"
+  ],
+  "matter": [
+   "goods",
+   "freedom",
+   "divorce",
+   "betrothal",
+   "conversion",
+   "eruv",
+   "dues"
+  ],
+  "recipient": [
+   "adult",
+   "minor",
+   "slave",
+   "gentile",
+   "unsound"
+  ],
+  "source": [
+   "from_another",
+   "from_his_own"
+  ],
+  "benefit": [
+   "benefit",
+   "loss",
+   "mixed",
+   "in_doubt"
+  ],
+  "others_lose": [
+   "yes",
+   "no"
+  ],
+  "own_claim": [
+   "yes",
+   "no"
+  ]
+ },
+ "feature_labels": {
+  "question": {
+   "label": "what is asked?",
+   "values": {
+    "takes_effect": "does the act take effect for him though he does not know?",
+    "by_torah_law": "does it work by Torah law, or only by the Sages?",
+    "protest": "does it stand when he later protests (יכולין למחות)?"
+   }
+  },
+  "matter": {
+   "label": "what is done for him",
+   "values": {
+    "goods": "goods, land or money",
+    "freedom": "a slave's freedom",
+    "divorce": "a get for a wife",
+    "betrothal": "a betrothal (קידושין)",
+    "conversion": "conversion",
+    "eruv": "an eruv",
+    "dues": "teruma, challah or a firstborn's redemption"
+   }
+  },
+  "recipient": {
+   "label": "for whom",
+   "values": {
+    "adult": "an adult (גדול)",
+    "minor": "a minor (קטן)",
+    "slave": "a Canaanite slave (עבד כנעני)",
+    "gentile": "a gentile (נכרי)",
+    "unsound": "one not of sound mind (שוטה)"
+   }
+  },
+  "source": {
+   "label": "where the thing comes from",
+   "values": {
+    "from_another": "from someone else to him",
+    "from_his_own": "from what is already his (זכין מאדם)"
+   }
+  },
+  "benefit": {
+   "label": "is it good for him? (blank where that is disputed)",
+   "values": {
+    "benefit": "a benefit to him (זכות)",
+    "loss": "a loss to him (חוב)",
+    "mixed": "some loss for the sake of a benefit (לחוב על מנת לזכות)",
+    "in_doubt": "not known to be a benefit"
+   }
+  },
+  "others_lose": {
+   "label": "do other people lose by it? (חב לאחרים, given only where a text raises it)",
+   "values": {
+    "yes": "yes",
+    "no": "no"
+   }
+  },
+  "own_claim": {
+   "label": "could the man who acts have taken it for himself? (מיגו דזכי לנפשיה, given only where a text raises it)",
+   "values": {
+    "yes": "yes",
+    "no": "no"
+   }
+  }
+ },
+ "search_terms": [
+  "ז(?:ו)?כין (?:לו )?ל(?:ו )?(?:אדם|קטן|גדול|ה(?:ם|ן))",
+  "אין חבין",
+  "חבין ל(?:ו|אדם)",
+  "(?:זכות|חוב(?:ה)?) (?:הוא|היא) ל(?:ו|ה|הם|הן|עבד|אשה|בעל)",
+  "זכו(?:ת|') (?:הוא|היא|הו) ל",
+  "ש(?:אינה|איננה|אינו) זכות",
+  "(?:תופס|תפס).{0,25}(?:לבעל חוב|לב\"ח|לבע\"ח)",
+  "שחב לאחרים|חוב לאחרים",
+  "המגביה מציאה לחבר(?:ו|יו)",
+  "מזכהו|מזכין לו|(?:ה)?מזכה (?:לחבר(?:ו|יו)|לו|לה|ל(?:ה)?שוטה|לקטן|גט)",
+  "מטבילין אותו על דעת בית דין",
+  "(?:יגדיל|הגדיל(?:ו)?).{0,25}למחות|למחות.{0,15}(?:יגדיל|הגדיל)",
+  "משלו על של (?:אחרים|חבר(?:ו|יו))"
+ ],
+ "cases": [
+  "slave_writ",
+  "wife_get",
+  "slave_money",
+  "get_levir",
+  "get_quarrel",
+  "get_apostate",
+  "get_apostate_wife",
+  "seize_harms_others",
+  "seize_no_others",
+  "seize_owed_too",
+  "find_for_another",
+  "lifted_together",
+  "water_for_friend",
+  "peah_for_poor",
+  "poor_for_poor",
+  "rider_and_find",
+  "gift_conferred",
+  "gift_silent_protest",
+  "better_goods",
+  "prozbul_land",
+  "minor_gift",
+  "minor_torah_law",
+  "gentile_acquire",
+  "unsound_mind",
+  "minor_convert",
+  "convert_protests",
+  "betroth_for_him",
+  "land_division",
+  "orphans_division",
+  "guardian_litigates",
+  "orphans_protest",
+  "firstborn_no_father",
+  "eruv_courtyards",
+  "eruv_techumin",
+  "eruv_two_alleys",
+  "butcher_season",
+  "butcher_rest_of_year",
+  "teruma_own_for_other",
+  "teruma_owners_grain",
+  "challah_maid",
+  "court_for_absent",
+  "attorney_in_absence"
+ ],
+ "open_questions": [
+  {
+   "q": "Is it agency, or a rule of its own, and what turns on it? Rashi (on a courtyard), Tosafot and the Rosh say that we know he would want it, so the man who acts is his agent. The Ramban, the Ritva and the Rashba infer from Kiddushin 42a that it is not agency, since the Gemara moves to it just when agency fails for minors. The Ritva adds that the Tosafot answer the proof, and the Rashba ends 'it needs study'. For the Rashba a minor has it by Torah law because it is not agency. But the Ramban also says that it is not agency, and still writes of a minor: as he has no agency, so he has no acquiring by Torah law. So what turns on it depends on who is speaking. The Ketzot ties a gentile to it: he is left out since the acquirer counts as an agent, though by a decree of the verse and not because we know his mind.",
+   "refs": [
+    "Chiddushei Ramban on Bava Metzia 71b:5",
+    "Rashi on Bava Metzia 12a:1:1",
+    "Tosafot on Ketubot 11a:3:1",
+    "Rosh on Gittin 1:13:1",
+    "Ran on Kiddushin 16b:5",
+    "Ritva on Kiddushin 42a:3",
+    "Rashba on Kiddushin 42a:2",
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 105:1:1"
+   ]
+  },
+  {
+   "q": "If it is not agency, why does it not work for a gentile? The Rashba writes in one comment that a gentile has no part in it because he has no agency, and in another that the rule is not learned from agency. He raises the question himself and answers that no one has this power unless the verse gives it, and the verse gave it only for Israelites. Does that replace his first reason, or explain it? He does not say.",
+   "refs": [
+    "Rashba on Bava Metzia 71b:3",
+    "Rashba on Bava Metzia 71b:7",
+    "Bava Metzia 72a:2"
+   ]
+  },
+  {
+   "q": "May one act for a man by taking from what is his? The Maharai lets a maid separate challah from her mistress's dough when it would spoil, and the Rema rules so. The Ketzot answers that the rule speaks only of one who gains some thing by it; to take from his own dough only pleases him, and that needs true agency. He leans on the Rashba and Tosafot in Nedarim, who speak of teruma and not of this case. The Rosh lets a man take another's barley once better lentils have been conferred on him, but there the owner gains goods.",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 328:3",
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 243:8:1",
+    "Rashba on Nedarim 36b:1",
+    "Rosh on Bava Kamma 6:12:1",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 328:2"
+   ]
+  },
+  {
+   "q": "How sure must the benefit be? For a wife who cries out for a divorce the Yerushalmi says that she may have changed her mind, and the Rashba and the Tur hold that it is a plain loss. R. Peretz HaKohen holds that for a wife who asked for the get many times it is a sure benefit, at least so that the husband cannot take it back. The Ran answers him that it is a loss even then. The Tosafot Rid leaves a doubt. For a wife whose husband has left the faith R. Peretz, the Meiri and the Maharai call it a benefit, and the Rema does not decide.",
+   "refs": [
+    "Jerusalem Talmud Gittin 6:1:2",
+    "Rashba on Yevamot 118b:3",
+    "Tur, Even HaEzer 140:1",
+    "Tosafot Rid on Yevamot 118b:6",
+    "Beit Yosef, Even HaEzer 140:9:1",
+    "Teshuvot HaRan 43:17",
+    "Beit Yosef, Even HaEzer 140:16:1",
+    "Terumat HaDeshen, Part I 237:2",
+    "Meiri on Yevamot 118b:12",
+    "Shulchan Arukh, Even HaEzer 140:5"
+   ]
+  },
+  {
+   "q": "Did the Ran change his mind about a get in a quarrel? On the Rif he writes that the question was not settled, so she takes chalitza and does not marry the levir. In a responsum he writes that the Gemara concluded that it is a loss to her even in a quarrel, and even if she asks for a divorce. The Beit Yosef quotes both and does not ask about it.",
+   "refs": [
+    "Ran on Gittin 28a:12",
+    "Teshuvot HaRan 43:17",
+    "Beit Yosef, Even HaEzer 140:9:1",
+    "Beit Yosef, Even HaEzer 140:16:1"
+   ]
+  },
+  {
+   "q": "Does it still work when some loss comes with the benefit? The Ritva, in his teacher's name, says that outside the case of the orphans only a complete benefit will do. The Taz says that for an adult a small loss does not matter, but for a minor it does. The Meiri, on an eruv made from a man's own bread, says that a well-known benefit outweighs a small loss. The Ran, on land for a prozbul, looks only at the thing itself: if it is a benefit it works, even if a greater loss follows. But he allows that this may be only a leniency.",
+   "refs": [
+    "Ritva on Kiddushin 42a:4",
+    "Turei Zahav on Shulchan Arukh, Yoreh De'ah 305:11",
+    "Meiri on Eruvin 81b:2",
+    "Ran on Gittin 19b:5"
+   ]
+  },
+  {
+   "q": "Can a minor acquire this way by Torah law, in the Ramban's view? In Bava Metzia he says that in money matters it is only from the Sages, and that the division of the Land proves nothing, since the land was theirs already. In Gittin he says that whatever a guardian does for orphans stands by Torah law, by this very rule, and learns it from the division of the Land.",
+   "refs": [
+    "Chiddushei Ramban on Bava Metzia 71b:5",
+    "Chiddushei Ramban on Gittin 52a:1"
+   ]
+  },
+  {
+   "q": "If others lose, does it help that the creditor appointed the man who seizes? Tosafot, the Rosh and the Shulchan Arukh say no, from Yeimar's messenger (Ketubot 84b). The Ketzot says that by the plain law of agency it should help, and that this may be Rashi's view, but he does not explain Yeimar's messenger here. The Shakh says that telling a man is not enough and hiring him is, and he thinks that no one disputes it. None of the others speaks of a hired man.",
+   "refs": [
+    "Rashi on Bava Metzia 10a:6:3",
+    "Tosafot on Bava Metzia 10a:6:1",
+    "Rosh on Bava Metzia 1:27:1",
+    "Shulchan Arukh, Choshen Mishpat 105:1",
+    "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 105:1:1",
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 105:1:1"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 366:15",
+   "reason": "When to say the blessing on an eruv. It mentions that the bread is conferred on the neighbours, and rules nothing on whether they must know."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 395:1",
+   "reason": "When to say the blessing on a shared alley. Conferring the food is only mentioned."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 61:14",
+   "reason": "A priest confers on a Torah scholar the gifts that others will give him. The scholar is party to it; the worry is that the priest, not the receiver, is acting against his will."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 185:4",
+   "reason": "Penance after a sin: whoever does more, it is to his merit. Not about acting for another."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 244:6",
+   "reason": "Going round so as not to make people stand up is to his merit. Not about acting for another."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:6",
+   "reason": "A minor or unsound slave is immersed on the court's authority, for slavery. The text does not call that a benefit to him or give any reason."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:145",
+   "reason": "At the time for clearing tithes, one with distant fruit confers the gifts on their owners through land or another man. The point is how to confess in time. The benefit to them is not discussed."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 12:4",
+   "reason": "A court decrees that a compromise made for orphans shall stand, so that they cannot protest when grown. It stands by the decree, not by this principle. The division of an estate has its own case."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 47:1",
+   "reason": "A lender who admits that his bond is void is not believed where others lose by it. About belief, not about acting for another."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 105:5",
+   "reason": "Who bears the risk for what was seized for a creditor. That the seizure works is the ruling of 105:1, which the map cites."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 105:6",
+   "reason": "What follows once a man holding a deposit has validly seized it for a creditor: heirs, the seventh year, a later gift. The rule itself is cited from 105:1."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 175:48",
+   "reason": "A neighbour's right to buy first, for a minor. The court decides if it is good for him and removes the buyer. It acts in its own office, and no third man acquires for him."
+  },
+  {
+   "ref": "Mishneh Torah, Eruvin 5:6",
+   "reason": "When the shared food has run low and is topped up, must the neighbours be told again? About telling them, with no word on benefit or loss. The rule for the first time is cited from 1:20 and 5:4."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 7:3",
+   "reason": "Two men under a vow give their shares in the town's property to the Nasi through another. The conferring is only the means; whether he must know is not discussed."
+  },
+  {
+   "ref": "Mishneh Torah, Second Tithes and Fourth Year's Fruit 11:11",
+   "reason": "The source of Yoreh De'ah 331:145: conferring gifts so as to confess in time. The benefit is not discussed."
+  },
+  {
+   "ref": "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 9:21",
+   "reason": "The source of Yoreh De'ah 61:14: a priest confers on another the gifts that are due to come to him. The question is whether the priest does it freely."
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 13:13",
+   "reason": "The source of Choshen Mishpat 175:48: the court acts for a minor neighbour in its own office."
+  },
+  {
+   "ref": "Mishneh Torah, Neighbors 13:14",
+   "reason": "What comes to a wife is her husband's gain, so he may remove the buyer. About his rights in her property."
+  },
+  {
+   "ref": "Mishneh Torah, Creditor and Debtor 23:17",
+   "reason": "One bond may not be split in two, since a single bond is better for the borrower. The point is what may be written against him, not acquiring for him."
+  }
+ ],
+ "external_propositions": []
+}

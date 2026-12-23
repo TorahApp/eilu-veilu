@@ -1,0 +1,97 @@
+{
+ "case": {
+  "id": "eruv_two_alleys",
+  "title": "A courtyard on two alleys",
+  "summary": "A courtyard opens onto two alleys. The people of one alley include it in their shared eruv without telling it. Perhaps it would rather join the other.",
+  "refs": [
+   "Mishneh Torah, Eruvin 5:4",
+   "Shulchan Arukh, Orach Chayim 367:1",
+   "Meiri on Eruvin 81b:2"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "eruv",
+   "recipient": "adult",
+   "source": "from_another"
+  },
+  "features_note": "'אם זכה אחד בשתוף לכל בני המבוי' (Eruvin 5:4). Whether joining costs them anything is just what is unknown."
+ },
+ "positions": [
+  {
+   "id": "p_rambam_alleys",
+   "authority": "rambam",
+   "case": "eruv_two_alleys",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "in_doubt"
+     ]
+    },
+    "text": "it is not clear that it is a benefit"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Eruvin 5:4"
+   ],
+   "quote_he": "שאינה זכות להן שמא במבוי השני רוצים להשתתף ולא בזה",
+   "note": "The Maggid Mishneh: they may join both, but people from both alleys would then crowd in, so it is not wholly a benefit."
+  },
+  {
+   "id": "p_meiri_alleys",
+   "authority": "meiri",
+   "case": "eruv_two_alleys",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to them to be joined with an alley they do not commonly use"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Eruvin 81b:2"
+   ],
+   "quote_he": "ואם עירבו לה בשאינה רגילה שלא לדעתה חוב הוא הוא לה",
+   "note": "Of the alley that the courtyard does not commonly use."
+  },
+  {
+   "id": "p_sa_alleys",
+   "authority": "shulchan_arukh",
+   "case": "eruv_two_alleys",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "ein": {
+     "benefit": [
+      "in_doubt"
+     ]
+    },
+    "text": "yes for the courtyard he regularly joins; no for the other, since it is not clear that it is a benefit"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "mishnah_berurah",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Orach Chayim 367:1",
+    "Mishnah Berurah 367:10"
+   ],
+   "quote_he": "כי איננו זכות לו ודאי כי שמא לא יחפוץ לערב עם חצר זו אלא עם זו",
+   "note": "Husband and wife are both away, and the people of the house set the eruv from what is his. His house opens onto two courtyards. The words on the benefit are the Mishnah Berurah's."
+  }
+ ],
+ "links": []
+}

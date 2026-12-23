@@ -1,0 +1,225 @@
+{
+ "case": {
+  "id": "minor_gift",
+  "title": "A minor receives",
+  "summary": "A gift is taken by another for a minor, who cannot appoint an agent. Does he own it? And if he paid for land and took possession, does the purchase stand? By whose law it works, the Torah's or the Sages', has a case of its own.",
+  "refs": [
+   "Bava Batra 156b:8",
+   "Bava Batra 157a:1",
+   "Bava Batra 157a:2",
+   "Bava Metzia 71b:14",
+   "Bava Metzia 72a:1",
+   "Mishneh Torah, Sales 29:11",
+   "Shulchan Arukh, Choshen Mishpat 235:7"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "minor",
+   "source": "from_another",
+   "benefit": "benefit"
+  },
+  "features_note": "'זכין לקטן' (Bava Batra 156b:8). The Rashbam: 'ממון שנותנין לו' (156b:8:1), money given to him. A gift is a benefit (Bava Metzia 12a:1). In Sales 29:11 he pays, and the Rambam still counts it as acquiring for him."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_minor",
+   "authority": "r_eliezer",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 156b:8",
+    "Bava Batra 157a:2"
+   ],
+   "quote_he": "זכין לקטן, ואין זכין לגדול; דברי רבי אליעזר",
+   "note": "So in the Mishna, and in R. Yehuda's version."
+  },
+  {
+   "id": "p_eliezer_minor_meir",
+   "authority": "r_eliezer",
+   "case": "minor_gift",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "recipient": [
+      "minor"
+     ]
+    },
+    "text": "a minor"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "contested",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 157a:1"
+   ],
+   "quote_he": "זכין לגדול, ואין זכין לקטן; דברי רבי אליעזר",
+   "note": "R. Meir's version of the dispute. No reason is given."
+  },
+  {
+   "id": "p_yehoshua_minor",
+   "authority": "r_yehoshua",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Batra 156b:8",
+    "Bava Batra 157a:1"
+   ],
+   "quote_he": "בגדול אמרו, קל וחומר לקטן",
+   "note": "These are his words in R. Meir's version. In the Mishna he says 'לקטן אמרו, קל וחומר לגדול'."
+  },
+  {
+   "id": "p_rashbam_minor",
+   "authority": "rashbam",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "conditions": "by enactment of the Sages",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashbam on Bava Batra 156b:8:1"
+   ],
+   "quote_he": "תקנו חכמים שיהא אחר זוכה ומקבל לצרכו",
+   "note": "Since a minor has no hand to acquire for himself."
+  },
+  {
+   "id": "p_ramban_minor",
+   "authority": "ramban",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "conditions": "by enactment of the Sages",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Chiddushei Ramban on Bava Metzia 71b:5"
+   ],
+   "quote_he": "אבל בעסקי ממון אין זוכין לו אלא מדרבנן",
+   "note": "'As he has no agency, so he has no acquiring', though the rule itself is not agency. The Rashba quotes him and disagrees (71b:7). See his words on a guardian (Gittin 52a), where he speaks of Torah law."
+  },
+  {
+   "id": "p_ran_minor",
+   "authority": "ran",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "conditions": "by enactment of the Sages",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Kiddushin 16b:5"
+   ],
+   "quote_he": "וש\"מ דאין זכייה לקטן אלא מדבריהם"
+  },
+  {
+   "id": "p_rashba_minor",
+   "authority": "rashba",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "conditions": "by Torah law",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Bava Metzia 71b:7",
+    "Rashba on Kiddushin 42a:2"
+   ],
+   "quote_he": "דבכולי תלמודא משמע דאית ליה מדאורייתא זכייה",
+   "note": "On Kiddushin he says the same from the verse of the princes, then weighs the Tosafot's proofs against it and leaves it for study."
+  },
+  {
+   "id": "p_rambam_minor",
+   "authority": "rambam",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Ownerless Property and Gifts 4:8"
+   ],
+   "quote_he": "זכין לקטן אפלו בן יום אחד. ולגדול בין בפניו בין שלא בפניו"
+  },
+  {
+   "id": "p_sa_minor",
+   "authority": "shulchan_arukh",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 243:18"
+   ],
+   "quote_he": "זכין לקטן אפי' בן יום אחד ולגדול בין בפניו בין שלא בפניו"
+  },
+  {
+   "id": "p_rambam_minor_land",
+   "authority": "rambam",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "conditions": "also when he pays for what he gets",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 29:11"
+   ],
+   "quote_he": "שהקטן כמי שאינו בפנינו הוא וזכין לאדם שלא בפניו ואין חבין לו אלא בפניו",
+   "note": "He marks it as his own view ('יראה לי'). The Maggid Mishneh thinks that the minor may still take it back, but the seller may not."
+  },
+  {
+   "id": "p_sa_minor_land",
+   "authority": "shulchan_arukh",
+   "case": "minor_gift",
+   "stance": "yesh",
+   "conditions": "also when he pays for what he gets",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 235:7"
+   ],
+   "quote_he": "תעמוד בידו לפי שזכין לאדם שלא בפניו"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_minor_versions",
+   "type": "alternative_reading",
+   "from": "p_eliezer_minor_meir",
+   "to": "p_eliezer_minor",
+   "refs": [
+    "Bava Batra 156b:9",
+    "Bava Batra 157a:1"
+   ],
+   "quote_he": "רבי מאיר אומר, רבי אליעזר אומר",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_minor_opposes",
+   "type": "opposes",
+   "from": "p_yehoshua_minor",
+   "to": "p_eliezer_minor_meir",
+   "refs": [
+    "Bava Batra 157a:1"
+   ],
+   "quote_he": "רבי יהושע אומר: בגדול אמרו",
+   "evidence": "explicit"
+  }
+ ]
+}

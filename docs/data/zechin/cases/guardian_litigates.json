@@ -1,0 +1,92 @@
+{
+ "case": {
+  "id": "guardian_litigates",
+  "title": "A guardian goes to law",
+  "summary": "May a guardian go to court for orphans, when he means their benefit but they may lose? A baraita in Gittin says no. Rav's rule in Kiddushin has the court appoint a guardian for exactly that when they divide an estate. The Rishonim ask how the two fit.",
+  "refs": [
+   "Gittin 52a:8",
+   "Tosafot on Kiddushin 42a:8:1",
+   "Ritva on Kiddushin 42a:5"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "minor",
+   "source": "from_his_own",
+   "benefit": "mixed"
+  },
+  "features_note": "'״לחוב על מנת לזכות״ בנכסי יתומים' (Gittin 52a:8): some loss for the sake of a benefit, in what is already theirs."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_guardian",
+   "authority": "baraita_gittin_52a",
+   "case": "guardian_litigates",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "mixed"
+     ]
+    },
+    "text": "even when he means their benefit, since it may bring them a loss"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Gittin 52a:8"
+   ],
+   "quote_he": "אלא ״לחוב על מנת לזכות״ בנכסי יתומים",
+   "note": "The baraita forbids guardians to go to law 'לחוב ולזכות'. The Gemara explains the second word: a loss for the sake of a benefit. Rashi: if they lost the case, the orphans do not bear it (52a:8:3)."
+  },
+  {
+   "id": "p_tosafot_guardian",
+   "authority": "tosafot",
+   "case": "guardian_litigates",
+   "stance": "split",
+   "conditions": "yes where he claims for them, as in dividing land; no against debts that others claim from them",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Kiddushin 42a:8:1"
+   ],
+   "quote_he": "אבל כשהן תובעין בשביל היתומים כי הכא בחלוקה דקרקעות דכי גדלי נמי צריכין לחלוק בהם ודאי מעמידין אפוטרופוס",
+   "note": "Their answer to the clash with Rav's rule. A creditor might never sue the orphans once they are grown, but land they must divide in any case."
+  },
+  {
+   "id": "p_rosh_guardian",
+   "authority": "rosh",
+   "case": "guardian_litigates",
+   "stance": "split",
+   "conditions": "yes for a guardian whom the court appointed; no for one whom the father appointed",
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Kiddushin 42a:5"
+   ],
+   "quote_he": "תירץ הרא\"ש ז\"ל דהא דהכא באפוטרופוס שמינהו ב\"ד וההוא דהתם באפוטרופוס שמינהו אבי יתומים",
+   "note": "The Ritva rejects this: the same baraita speaks of guardians whom a court appoints, and a father's guardian has the greater power. In the Tosafot HaRosh (42a:3) the answer is another one, that dividing an estate was a special enactment."
+  },
+  {
+   "id": "p_ran_guardian",
+   "authority": "ran",
+   "case": "guardian_litigates",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Kiddushin 16b:5"
+   ],
+   "quote_he": "היינו לומר דאם ירדו מתחלה לחוב אע\"פ שזכו לבסוף לא עשו כלום",
+   "note": "In Kiddushin the guardian sets out for their benefit, and if it turns out a loss it stands. In Gittin he sets out to their loss, and even if they gain it is nothing. To the Ran this is a guardian's office and not our rule."
+  }
+ ],
+ "links": []
+}

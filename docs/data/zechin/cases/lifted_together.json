@@ -1,0 +1,71 @@
+{
+ "case": {
+  "id": "lifted_together",
+  "title": "A find lifted by two",
+  "summary": "Two men hold a garment that they found, and each gets half. How does each own a half that the other was holding up? Rami bar Chama infers that a man who lifts a find for his friend acquires it for him. Rava answers that this may be true only because each was also taking for himself.",
+  "refs": [
+   "Bava Metzia 8a:4",
+   "Bava Metzia 8a:5",
+   "Bava Metzia 8a:6",
+   "Bava Metzia 8a:22",
+   "Bava Metzia 8a:23"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "own_claim": "yes"
+  },
+  "features_note": "'מגו דזכי לנפשיה' (Bava Metzia 8a:6): each takes for himself in the same act."
+ },
+ "positions": [
+  {
+   "id": "p_rami_find",
+   "authority": "rami_bar_chama",
+   "case": "lifted_together",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 8a:4",
+    "Bava Metzia 8a:5"
+   ],
+   "quote_he": "זאת אומרת, המגביה מציאה לחבירו – קנה חבירו",
+   "note": "The Gemara looks for the words of the Mishna that prove it, and settles on the end, where two who admit it divide without an oath (8a:22). Rava's answer stands beside it (8a:23), and neither is refuted."
+  },
+  {
+   "id": "p_rava_find",
+   "authority": "rava",
+   "case": "lifted_together",
+   "stance": "split",
+   "conditions": "yes if he takes a share for himself in the same act; no if he lifts it only for his friend",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Bava Metzia 8a:6",
+    "Bava Metzia 8a:23"
+   ],
+   "quote_he": "לעולם אימא לך: המגביה מציאה לחבירו – לא קנה חבירו. והכא היינו טעמא: מגו דזכי לנפשיה זכי נמי לחבריה",
+   "note": "He says only that the Mishna can be read so. Rashi: he fails where he who lifts it did not mean to acquire any of it, and the reason is that others lose (8a:6:1)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rava_rami",
+   "type": "defeats_inference",
+   "from": "p_rava_find",
+   "to": "p_rami_find",
+   "refs": [
+    "Bava Metzia 8a:6"
+   ],
+   "quote_he": "לעולם אימא לך",
+   "evidence": "explicit",
+   "note": "The Mishna's case proves nothing about one who takes nothing for himself."
+  }
+ ]
+}

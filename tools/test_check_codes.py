@@ -34,7 +34,9 @@ class RefPattern(unittest.TestCase):
                     "Rambam on Mishnah Sukkah 3:1:1", "Tosafot HaRosh on Kiddushin 46b:7", "Shita Mekubetzet on Bava Metzia 113a:7", "Nimukei Yosef on Bava Metzia 36a:5",
                     "Shiltei HaGiborim on Beitzah 20b:4", "Rav Nissim Gaon on Shabbat 133a:1",
                     "Ramban on Leviticus 25:23:1", "Sefer HaChinukh 339:1", "Shibbolei HaLeket 294:3", "Chakham Tzvi 86:3", "Tosafot Yeshanim on Yoma 74a:1",
-                    "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1"]:
+                    "Hasagot HaRamban on Sefer HaMitzvot, Negative Commandments 227:1",
+                    "Chiddushei Ramban on Chullin 39b:2", "Teshuvot HaRan 43:17", "Terumat HaDeshen, Part I 237:2", "Terumat HaDeshen, Part II 256:1",
+                    "Nekudot HaKesef on Shulchan Arukh, Yoreh De'ah 305:1"]:
             self.assertRegex(ref, REF)
 
     def test_rejects_malformed(self):
@@ -47,7 +49,8 @@ class RefPattern(unittest.TestCase):
                     "Jerusalem Talmud Demai 1:1:1", "Penei Moshe on Jerusalem Talmud Terumot 6:1:4", "HaMaor HaKatan on Sukkah 14b", "HaMaor HaGadol on Sanhedrin 17a", "Milchemet Hashem on Sukkah 14:1",
                     "Rambam on Mishnah Sukkah 3:1", "Rambam on Sukkah 3:1:1",
                     "Tosafot HaRosh on Kiddushin 46b", "Ramban on Leviticus 25:23", "Ramban on Kiddushin 46b:7", "Sefer HaChinukh 339", "Shibbolei HaLeket 294", "Chakham Tzvi 86", "Tosafot Yeshanim on Yoma 74a",
-                    "Hasagot HaRamban on Sefer HaMitzvot 227:1"]:
+                    "Hasagot HaRamban on Sefer HaMitzvot 227:1",
+                    "Chiddushei Ramban on Chullin 39b", "Teshuvot HaRan 43", "Terumat HaDeshen 237:2", "Terumat HaDeshen, Part III 1:1"]:
             self.assertNotRegex(ref, REF)
 
 

@@ -1,0 +1,353 @@
+{
+ "case": {
+  "id": "get_quarrel",
+  "title": "A get during a quarrel",
+  "summary": "Husband and wife are quarrelling, or he has boils, or she cries out for a divorce. He has a third man take a get for her. Is it now a benefit? Ravina asks this of Rava. The proof brought is Reish Lakish's saying that a woman would rather live as two than alone.",
+  "refs": [
+   "Yevamot 118b:16",
+   "Jerusalem Talmud Gittin 1:5:2",
+   "Jerusalem Talmud Gittin 6:1:2"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "divorce",
+   "recipient": "adult",
+   "source": "from_another"
+  },
+  "features_note": "'המזכה גט לאשתו במקום קטטה' (Yevamot 118b:16). Whether it is a benefit is the question asked, so what she loses is blank."
+ },
+ "positions": [
+  {
+   "id": "p_lakish_quarrel",
+   "authority": "reish_lakish",
+   "case": "get_quarrel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to her"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Yevamot 118b:16"
+   ],
+   "quote_he": "טב למיתב טן דו מלמיתב ארמלו",
+   "note": "The Gemara brings his saying as proof for Ravina's question and gives no closing words. The Meiri rules by it that the get is a plain loss. R. Peretz HaKohen, and the Ran who answers him, also take the Gemara to have concluded so. The Rashba reaches the same law without it, from the question itself and from the Yerushalmi. The Tosafot Rid takes from it only a doubt, and so perhaps does the Ran on the Rif."
+  },
+  {
+   "id": "p_yerushalmi_quarrel",
+   "authority": "yerushalmi_gittin_6_1",
+   "case": "get_quarrel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "in_doubt"
+     ]
+    },
+    "text": "she may have changed her mind since, so it is not known to be a benefit to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Gittin 6:1:2"
+   ],
+   "quote_he": "הגע עצמך שהיתה צווחת להתגרש. אני אומר. שמא חזרה בה",
+   "note": "R. Shammai asks about a wife who cries out for a divorce. The answer: she may have changed her mind. But then, when she brings her own get, should we not fear the same? There she brings the loss on herself ('תמן היא חבה לעצמה'), and here another would bring it on her."
+  },
+  {
+   "id": "p_yochanan_boils",
+   "authority": "r_yochanan",
+   "case": "get_quarrel",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "for the wife of a man with boils, since it is a benefit to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "deflected",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Jerusalem Talmud Gittin 1:5:2"
+   ],
+   "quote_he": "רבי יוחנן בעי. הגע עצמך שהיתה אשתו שלמוכי שחין. הרי זכות הוא לאשה",
+   "note": "He asks it on the Mishna, as the colleagues report. The answer given: a man can sell his slave without the slave's knowledge, and cannot so divorce his wife. The Mishna's difference rests on that, and not only on what is good for each."
+  },
+  {
+   "id": "p_rashba_quarrel",
+   "authority": "rashba",
+   "case": "get_quarrel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Yevamot 118b:3"
+   ],
+   "quote_he": "אבל בבעל אפילו אשת מוכה שחין או שהיתה קטטה בינו לבינה ותובעת להתגרש אין חוששין כלל"
+  },
+  {
+   "id": "p_tosafot_rid_quarrel",
+   "authority": "tosafot_rid",
+   "case": "get_quarrel",
+   "stance": "safek",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "in_doubt"
+     ]
+    },
+    "text": "since it is not known to be a benefit to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot Rid on Yevamot 118b:6"
+   ],
+   "quote_he": "והלכך לא קים לן דזכות הוא לה וחולצת ולא מתיבמת"
+  },
+  {
+   "id": "p_peretz_quarrel",
+   "authority": "r_peretz_hakohen",
+   "case": "get_quarrel",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "for a wife known to have asked for the get many times, at least so that the husband can no longer take it back"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ran",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Teshuvot HaRan 43:17",
+    "Beit Yosef, Even HaEzer 140:16:1"
+   ],
+   "quote_he": "ואנו רואים שמחשבתו לזכות מצי לזכות לה שליח כשיאמר הבעל זכי בגט זה",
+   "note": "Her relatives had won the get from him at her request. The Gemara's no, he says, speaks of a wife who does not want the get. His point is that the husband can no longer withdraw it, even if she is not divorced until it reaches her, as with the slave's writ."
+  },
+  {
+   "id": "p_ran_quarrel_responsum",
+   "authority": "ran",
+   "case": "get_quarrel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Teshuvot HaRan 43:17"
+   ],
+   "quote_he": "דאפי' במקום קטטה חוב הוא לה סתמא קאמרינן ואפי' תובעת להתגרש",
+   "note": "To R. Peretz HaKohen, whom he calls 'מורנו'. R. Peretz had called it a benefit for a wife who asked for the get many times. The Ran brings the Yerushalmi and the Rashba against this, and suggests that R. Peretz wrote it only as added support in an hour of need."
+  },
+  {
+   "id": "p_ran_quarrel",
+   "authority": "ran",
+   "case": "get_quarrel",
+   "stance": "safek",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "in_doubt"
+     ]
+    },
+    "text": "since it is not known to be a benefit to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Gittin 28a:12",
+    "Beit Yosef, Even HaEzer 140:9:1"
+   ],
+   "quote_he": "ובמקום קטטה איבעיא לן בפרק האשה שלום (דף קיח:) ולא איפשיטא הילכך חולצת ולא מתייבמת",
+   "note": "On the Rif. The Beit Yosef suggests that he read the proof as leaving a doubt whether it is a loss to her. In his responsum he calls it a plain loss. We found no one who asks about the two texts, so it is an open question here."
+  },
+  {
+   "id": "p_meiri_quarrel",
+   "authority": "meiri",
+   "case": "get_quarrel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Yevamot 118b:12"
+   ],
+   "quote_he": "אין זה זכות כלל והויא לה חובה גמורה דטב למיתב טן דו"
+  },
+  {
+   "id": "p_itur_quarrel",
+   "authority": "itur",
+   "case": "get_quarrel",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "once she has let it be known that she wants a divorce"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Even HaEzer 140:11:1"
+   ],
+   "quote_he": "אבל כל שגילתה דעתה שרוצה להתגרש זכות הוא לה וזכין לה שלא בפניה"
+  },
+  {
+   "id": "p_tur_quarrel",
+   "authority": "tur",
+   "case": "get_quarrel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Even HaEzer 140:1"
+   ],
+   "quote_he": "ואפילו אם היה קטטה ביניהם ואמר לאחר זכה בגט זה בשבילה אינו כלום דלעולם חובה הוא לה"
+  },
+  {
+   "id": "p_sa_quarrel",
+   "authority": "shulchan_arukh",
+   "case": "get_quarrel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to her"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 140:5"
+   ],
+   "quote_he": "שאינו יכול לעשות שליח לחובתה שלא מדעתה ואפי' היתה אשת מוכה שחין או שהיתה קטטה ביניהם ותובעת להתגרש",
+   "note": "He adds that one view calls her a doubtful divorcee in this case ('ויש מי שאומר בזו שהיא ספק מגורשת')."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ran_quarrel_yerushalmi",
+   "type": "follows_from",
+   "from": "p_ran_quarrel_responsum",
+   "to": "p_yerushalmi_quarrel",
+   "refs": [
+    "Teshuvot HaRan 43:17"
+   ],
+   "quote_he": "והכי איתא בהדיא בירושלמי בפרק התקבל",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rashba_yerushalmi",
+   "type": "follows_from",
+   "from": "p_rashba_quarrel",
+   "to": "p_yerushalmi_quarrel",
+   "refs": [
+    "Rashba on Yevamot 118b:3"
+   ],
+   "quote_he": "ובפרק האומר התקבל נמי גרסינן התם",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rashba_rid",
+   "type": "opposes",
+   "from": "p_rashba_quarrel",
+   "to": "p_tosafot_rid_quarrel",
+   "refs": [
+    "Rashba on Yevamot 118b:3"
+   ],
+   "quote_he": "ומסתברא דדוקא גבי יבם הוא דאיבעיא להו",
+   "evidence": "llm_inferred",
+   "note": "The Rashba limits the doubt to a levir. The Tosafot Rid leaves a doubt in a quarrel too."
+  },
+  {
+   "id": "l_tur_itur",
+   "type": "opposes",
+   "from": "p_tur_quarrel",
+   "to": "p_itur_quarrel",
+   "refs": [
+    "Tur, Even HaEzer 140:1"
+   ],
+   "quote_he": "ואין נראה אלא כל זמן שלא עשתה אותו שליח אין יכול לזכות לה שחוב הוא לה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_ran_peretz_quarrel",
+   "type": "opposes",
+   "from": "p_ran_quarrel_responsum",
+   "to": "p_peretz_quarrel",
+   "refs": [
+    "Teshuvot HaRan 43:17"
+   ],
+   "quote_he": "וגם זה לפי דעתי נכתב על הדרך שכתבתי כבר דכיון דאסקינן בגמרא דאפי' במקום קטטה חוב הוא לה",
+   "evidence": "explicit"
+  }
+ ]
+}

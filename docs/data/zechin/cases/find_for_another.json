@@ -1,0 +1,174 @@
+{
+ "case": {
+  "id": "find_for_another",
+  "title": "Lifting a find for another",
+  "summary": "A man lifts an ownerless find for his friend, who has not asked for it. Does the friend own it? Everyone else loses the chance to take it.",
+  "refs": [
+   "Bava Metzia 10a:5",
+   "Bava Metzia 10a:6",
+   "Bava Metzia 10a:7",
+   "Bava Metzia 10a:8",
+   "Bava Metzia 10a:9",
+   "Bava Metzia 10a:12"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "own_claim": "yes"
+  },
+  "features_note": "'המגביה מציאה לחבירו' (Bava Metzia 10a:5). Tosafot: 'דמגו דזכי לנפשיה', the finder could have kept it (Gittin 11b:12:1). Rav Nachman counts it as a loss to others (10a:6). The Ramban, in the Rashba's report, does not (Rashba on Bava Metzia 10a:4). So that value is blank."
+ },
+ "positions": [
+  {
+   "id": "p_nachman_find",
+   "authority": "rav_nachman",
+   "case": "find_for_another",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 10a:5",
+    "Bava Metzia 10a:6"
+   ],
+   "quote_he": "הוי תופס לבעל חוב במקום שחב לאחרים",
+   "note": "Rava objects: a hired worker's find belongs to the householder (10a:7-8). Rav Nachman answers that a worker's hand is like the householder's own (10a:9)."
+  },
+  {
+   "id": "p_chisda_find",
+   "authority": "rav_chisda",
+   "case": "find_for_another",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "yes"
+     ]
+    },
+    "text": "where others lose by it"
+   },
+   "conditions_evidence": "stam_attributes",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Metzia 10a:5",
+    "Bava Metzia 10a:6"
+   ],
+   "quote_he": "הוי תופס לבעל חוב במקום שחב לאחרים",
+   "note": "He says it together with Rav Nachman."
+  },
+  {
+   "id": "p_yochanan_find_tosafot",
+   "authority": "r_yochanan",
+   "case": "find_for_another",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "since he could have acquired it for himself (migo)"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Bava Metzia 10a:12",
+    "Tosafot on Gittin 11b:12:1"
+   ],
+   "quote_he": "דשאני מציאה דמגו דזכי לנפשיה זכי נמי לחבריה",
+   "note": "R. Yochanan's own words are 'המגביה מציאה לחבירו – קנה חבירו'. The Mishna, where the finder keeps it, is one who said 'give me' and not 'acquire for me'."
+  },
+  {
+   "id": "p_yochanan_find_ramban",
+   "authority": "r_yochanan",
+   "case": "find_for_another",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "no"
+     ]
+    },
+    "text": "since no one else truly loses by it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "ramban",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Chiddushei Ramban on Bava Metzia 10a:2",
+    "Bava Metzia 10a:12",
+    "Rashba on Bava Metzia 10a:4"
+   ],
+   "quote_he": "דכיון דלא זכה בה אדם לאו חובה היא לו אם אינו מוצאה",
+   "note": "No one had yet acquired the find, so whoever does not find it has lost nothing. The owner had given it up. But a seizer takes goods that stand surety for the other creditors."
+  },
+  {
+   "id": "p_rambam_find",
+   "authority": "rambam",
+   "case": "find_for_another",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Robbery and Lost Property 17:3"
+   ],
+   "quote_he": "המגביה מציאה לחברו קנה חברו ואף על פי שלא אמר לו כלום",
+   "note": "He gives no reason; that it is the rule of acquiring for another is our reading."
+  },
+  {
+   "id": "p_sa_find",
+   "authority": "shulchan_arukh",
+   "case": "find_for_another",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 269:1"
+   ],
+   "quote_he": "המגביה מציאה לחבירו אע\"פ שלא אמר לו כלום זכה בה",
+   "note": "He gives no reason; that it is the rule of acquiring for another is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_find_yochanan",
+   "type": "alternative_reading",
+   "from": "p_yochanan_find_ramban",
+   "to": "p_yochanan_find_tosafot",
+   "refs": [
+    "Rashba on Bava Metzia 10a:4"
+   ],
+   "quote_he": "ויש מתרצים (הרמב\"ן)",
+   "evidence": "commentator"
+  },
+  {
+   "id": "l_find_opposes",
+   "type": "opposes",
+   "from": "p_yochanan_find_tosafot",
+   "to": "p_nachman_find",
+   "refs": [
+    "Bava Metzia 10a:12"
+   ],
+   "quote_he": "המגביה מציאה לחבירו – קנה חבירו",
+   "evidence": "explicit"
+  }
+ ]
+}

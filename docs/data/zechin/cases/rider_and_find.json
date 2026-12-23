@@ -1,0 +1,113 @@
+{
+ "case": {
+  "id": "rider_and_find",
+  "title": "The rider and the find",
+  "summary": "A man on an animal sees a find and tells his friend: give it to me. The friend picks it up and says: I have acquired it. The Mishna gives it to the friend. Does that show that lifting a find for another does not make it his?",
+  "refs": [
+   "Bava Metzia 9b:9",
+   "Bava Metzia 10a:1",
+   "Bava Metzia 10a:2",
+   "Bava Metzia 10a:3",
+   "Bava Metzia 10a:4",
+   "Bava Metzia 10a:12"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "own_claim": "yes"
+  },
+  "features_note": "'ואמר לחבירו ״תנה לי״' (Bava Metzia 9b:9). 'מציאה הכל עניים אצלה' (9b:14): all may take it."
+ },
+ "positions": [
+  {
+   "id": "p_rider_nachman",
+   "authority": "mishna_bm_9b",
+   "case": "rider_and_find",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "own_claim": [
+      "yes"
+     ]
+    },
+    "text": "even one who could take it for himself does not acquire it for another"
+   },
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_nachman",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 9b:9",
+    "Bava Metzia 9b:14"
+   ],
+   "quote_he": "דהא מציאה הכל עניים אצלה, ותנן: היה רוכב על גבי בהמה וראה את המציאה",
+   "note": "The Mishna's words: 'נטלה ואמר: ״אני זכיתי בה״ – זכה בה'. If lifting it for the rider had made it his, the friend could not keep it."
+  },
+  {
+   "id": "p_rider_ulla",
+   "authority": "mishna_bm_9b",
+   "case": "rider_and_find",
+   "stance": "not_this_principle",
+   "according_to": "ulla",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 10a:2"
+   ],
+   "quote_he": "מתניתין דאמר תחילה",
+   "note": "He says that he had acquired it from the start. Rashi: 'I lifted it for my own need and not for yours' (10a:2:1). The Gemara supports this from the end of the Mishna, and then turns the support aside (10a:3-4)."
+  },
+  {
+   "id": "p_rider_yochanan",
+   "authority": "mishna_bm_9b",
+   "case": "rider_and_find",
+   "stance": "not_this_principle",
+   "according_to": "r_yochanan",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Bava Metzia 10a:12"
+   ],
+   "quote_he": "ואם תאמר משנתינו, דאמר ״תנה לי״, ולא אמר ״זכה לי״",
+   "note": "The rider asked to be handed it, and not that the friend acquire it for him."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rider_ulla",
+   "type": "alternative_reading",
+   "from": "p_rider_ulla",
+   "to": "p_rider_nachman",
+   "refs": [
+    "Bava Metzia 10a:2"
+   ],
+   "quote_he": "אמר ליה, מתניתין דאמר תחילה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rider_yochanan",
+   "type": "alternative_reading",
+   "from": "p_rider_yochanan",
+   "to": "p_rider_nachman",
+   "refs": [
+    "Bava Metzia 10a:12"
+   ],
+   "quote_he": "ואם תאמר משנתינו",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rider_defeats",
+   "type": "defeats_inference",
+   "from": "p_rider_ulla",
+   "to": "p_rabbanan_poor_nachman",
+   "refs": [
+    "Bava Metzia 10a:2"
+   ],
+   "quote_he": "אמר ליה, מתניתין דאמר תחילה",
+   "evidence": "explicit",
+   "note": "The rider's friend was taking it for himself, so nothing follows for one who gathers for another."
+  }
+ ]
+}

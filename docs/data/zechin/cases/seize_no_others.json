@@ -1,0 +1,153 @@
+{
+ "case": {
+  "id": "seize_no_others",
+  "title": "Seizing where no others lose",
+  "summary": "Someone takes a debtor's goods for one creditor, unasked, and no other creditor loses by it.",
+  "refs": [
+   "Gittin 11b:12",
+   "Shulchan Arukh, Choshen Mishpat 105:4",
+   "Mishneh Torah, Creditor and Debtor 20:2"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another",
+   "others_lose": "no"
+  },
+  "features_note": "'אבל אין עליו חוב לאחרים' (Creditor and Debtor 20:2): there is no other creditor to lose. The goods are the debtor's."
+ },
+ "positions": [
+  {
+   "id": "p_yochanan_seize_free",
+   "authority": "r_yochanan",
+   "case": "seize_no_others",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "no"
+     ]
+    },
+    "text": "since no one else loses by it"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rosh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Bava Metzia 1:27:1"
+   ],
+   "quote_he": "מכלל דהיכא שאין חב לאחרים מדינא קנה ולא מחמת תקנה",
+   "note": "The Rosh infers it from R. Yochanan's words 'where others lose'."
+  },
+  {
+   "id": "p_rosh_seize_free",
+   "authority": "rosh",
+   "case": "seize_no_others",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "no"
+     ]
+    },
+    "text": "since no one else loses by it"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Bava Metzia 1:27:1"
+   ],
+   "quote_he": "דזכין לאדם שלא בפניו והוי כאילו תפס המלוה בעצמו",
+   "note": "The debtor admits the debt, or the seizer holds a confirmed bond."
+  },
+  {
+   "id": "p_rif_seize_free",
+   "authority": "rif",
+   "case": "seize_no_others",
+   "stance": "not_this_principle",
+   "according_to": "rosh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Bava Metzia 1:27:1"
+   ],
+   "quote_he": "ותקנה היא שהתקינו",
+   "note": "From a responsum. An enactment of the Sages, and only where the creditor would otherwise lose his money, as when the debtor is dying or wastes his goods. Otherwise the debtor may say: you have no claim on me. The Rosh argues that it is the plain law and no enactment. The Shulchan Arukh (105:4) takes the Rif's limit and does not give his reason. The Rashba quotes the same responsum (Bava Metzia 10a:4)."
+  },
+  {
+   "id": "p_rambam_seize_free",
+   "authority": "rambam",
+   "case": "seize_no_others",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "no"
+     ]
+    },
+    "text": "since the debtor owes no one else"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Creditor and Debtor 20:2"
+   ],
+   "quote_he": "אבל אין עליו חוב לאחרים קנה לו",
+   "note": "He gives no reason; that it is the rule of acquiring for another is our reading."
+  },
+  {
+   "id": "p_sa_seize_free",
+   "authority": "shulchan_arukh",
+   "case": "seize_no_others",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "others_lose": [
+      "no"
+     ]
+    },
+    "text": "where the debtor owes no one else, and only where the creditor would otherwise lose his money"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 105:4",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 105:1"
+   ],
+   "quote_he": "דאע\"ג דזכין לאדם שלא בפניו היינו דוקא היכא שאין באותו זכייה חוב לאחרים",
+   "note": "Both limits are his own: 'אם אין עליו חוב לאחרים' and 'ודוקא במקום דאיכא פסידא לב\"ח'. The Sma gives the reason."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rosh_rif_seize",
+   "type": "opposes",
+   "from": "p_rosh_seize_free",
+   "to": "p_rif_seize_free",
+   "refs": [
+    "Rosh on Bava Metzia 1:27:1"
+   ],
+   "quote_he": "הלכך נראה לי דשורת הדין הוא",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rosh_yochanan_free",
+   "type": "follows_from",
+   "from": "p_rosh_seize_free",
+   "to": "p_yochanan_seize_free",
+   "refs": [
+    "Rosh on Bava Metzia 1:27:1"
+   ],
+   "quote_he": "ולא נהירא לי דאר\"י",
+   "evidence": "explicit"
+  }
+ ]
+}

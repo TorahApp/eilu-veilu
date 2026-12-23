@@ -1,0 +1,158 @@
+{
+ "case": {
+  "id": "challah_maid",
+  "title": "Challah by the maid",
+  "summary": "The maid kneaded dough and her mistress went out. The dough has risen and will spoil. May the maid separate challah without being told? The Terumat HaDeshen says yes, since it is a benefit to the mistress. The Ketzot says that this is no acquiring at all, because the dough is the mistress's own.",
+  "refs": [
+   "Shulchan Arukh, Yoreh De'ah 328:3",
+   "Turei Zahav on Shulchan Arukh, Yoreh De'ah 328:2",
+   "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 243:8:1"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "dues",
+   "recipient": "adult",
+   "source": "from_his_own",
+   "benefit": "benefit"
+  },
+  "features_note": "'חלה בלא רשות בעל העיסה' (Yoreh De'ah 328:3): the dough is the owner's. In the Terumat HaDeshen, in the Ketzot's words: 'זכות הוא לבעה\"ב'. Challah today is one fixed measure, so the owner has no reason to mind."
+ },
+ "positions": [
+  {
+   "id": "p_maharai_challah",
+   "authority": "maharai",
+   "case": "challah_maid",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "where we know at the time that it is a benefit, as when the dough would spoil"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Terumat HaDeshen, Part I 188:2"
+   ],
+   "quote_he": "דכיון דמתקלקלת העיסה זכות הוא לה לבעלת הבית וזכין לאדם שלא בפניו",
+   "note": "He says that the rule works as agency, and so meets the need for an agent in teruma. Even a fear of spoiling is enough, since mistresses often give leave. On Bava Metzia 22a he answers that there no one knew at the time that the owner was pleased; here we know. The Taz corrects a line in it (Yoreh De'ah 328:2)."
+  },
+  {
+   "id": "p_sa_challah",
+   "authority": "shulchan_arukh",
+   "case": "challah_maid",
+   "stance": "ein",
+   "conditions": "without the leave of the dough's owner",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 328:3"
+   ],
+   "quote_he": "אין מפרישין חלה בלא רשות בעל העיסה",
+   "note": "He gives no reason and makes no exception. That it touches the rule of acquiring for the absent is our reading, from the Rema's gloss on it."
+  },
+  {
+   "id": "p_rema_challah",
+   "authority": "rema",
+   "case": "challah_maid",
+   "stance": "yesh",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "text": "where we know that it is a benefit, as when the dough would spoil"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 328:3"
+   ],
+   "quote_he": "מותר ליטול חלה בלא רשותו דזכין לאדם שלא בפניו",
+   "note": "He adds that a maid of the house may do it in any case, since her mistress sometimes gives her leave."
+  },
+  {
+   "id": "p_bach_challah",
+   "authority": "bach",
+   "case": "challah_maid",
+   "stance": "yesh",
+   "conditions": "only where the dough may spoil",
+   "conditions_evidence": "commentator",
+   "according_to": "siftei_kohen",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 328:5:1"
+   ],
+   "quote_he": "והיכא דאיכא קלקול ודאי אפילו אשה שאינה משרתת נעשית שלוחה שלא מדעתה",
+   "note": "Against the Rema, he does not let even a maid do it where no spoiling is feared."
+  },
+  {
+   "id": "p_ketzot_challah",
+   "authority": "ketzot_hachoshen",
+   "case": "challah_maid",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "source": [
+      "from_his_own"
+     ]
+    },
+    "text": "it is taken from what is his own, and needs true agency"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 243:8:1"
+   ],
+   "quote_he": "דלא אמרינן זכין לאדם שלא בפניו אלא היכא דזוכה המקבל באיזו דבר",
+   "note": "A gift, a get or teruma from another's produce gives the man something. Taking challah from his dough only pleases him. And she could separate after baking. 'ולכן נראה להחמיר'."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_ketzot_maharai",
+   "type": "opposes",
+   "from": "p_ketzot_challah",
+   "to": "p_maharai_challah",
+   "refs": [
+    "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 243:8:1"
+   ],
+   "quote_he": "אמנם לענ\"ד תו' והרשב\"א לא ס\"ל הכי",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_rema_maharai",
+   "type": "follows_from",
+   "from": "p_rema_challah",
+   "to": "p_maharai_challah",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 328:3"
+   ],
+   "quote_he": "(ת\"ה סי' קפ\"ח)",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_sa_rema_challah",
+   "type": "opposes",
+   "from": "p_sa_challah",
+   "to": "p_rema_challah",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 328:3"
+   ],
+   "quote_he": "הגה מיהו אם ידעינן דזכות הוא לבעל העיסה",
+   "evidence": "explicit"
+  }
+ ]
+}

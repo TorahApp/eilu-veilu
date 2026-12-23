@@ -27,3 +27,4 @@ import EiluVeilu.OsekBemitzvah
 import EiluVeilu.ChatziShiur
 import EiluVeilu.IssurAlIssur
 import EiluVeilu.KimLei
+import EiluVeilu.Zechin

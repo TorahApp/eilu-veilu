@@ -1,0 +1,121 @@
+{
+ "case": {
+  "id": "attorney_in_absence",
+  "title": "An attorney appointed unawares",
+  "summary": "A man makes another his attorney, to collect a debt for him, and does it before witnesses while the attorney is away. The one who does not know is the attorney. Is he bound? The Rema brings a view that he is not, even if he agrees afterwards: to go to court for others is a loss to him.",
+  "refs": [
+   "Shulchan Arukh, Choshen Mishpat 123:15",
+   "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 123:23"
+  ],
+  "features": {
+   "question": "takes_effect",
+   "matter": "goods",
+   "recipient": "adult",
+   "source": "from_another"
+  },
+  "features_note": "'שלא בפניו פי' שלא בפני המורשה' (Sma, Choshen Mishpat 123:23): it is the attorney who is absent, and the claim would pass to him by a formal act. Whether the office is a loss to him is disputed, so that value is blank."
+ },
+ "positions": [
+  {
+   "id": "p_kalonymus_attorney",
+   "authority": "r_yehuda_b_kalonymus",
+   "case": "attorney_in_absence",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to him"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 123:23"
+   ],
+   "quote_he": "וע\"ש במרדכי פרק מרובה דכתב כן תחל' בשם ר' יודא בר קלונימוס",
+   "note": "The Sma cites him from the Mordechai on Bava Kamma, which we could not read. The verse 'he did what is not good among his people' is said of such an attorney."
+  },
+  {
+   "id": "p_ri_attorney",
+   "authority": "ri",
+   "case": "attorney_in_absence",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "benefit": [
+      "benefit"
+     ]
+    },
+    "ein": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "yes where he only goes to trouble for a friend who cannot, since that is a mitzvah and no loss; no where he is appointed because he is a hard man who knows how to argue"
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "sma",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 123:23"
+   ],
+   "quote_he": "אבל כשהוא טורח להביא מעותיו לחבירו שאין חבירו יכול לטרוח אין זה חובה ואדרב' מצוה קעביד להציל עשוק מיד עושקו",
+   "note": "The Ri explains whom the verse blames: one who is appointed because he is a hard man and quick to argue. The Mordechai draws from it that the act can hold where the attorney only helps. We read this as the Sma quotes it."
+  },
+  {
+   "id": "p_rema_attorney",
+   "authority": "rema",
+   "case": "attorney_in_absence",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "benefit": [
+      "loss"
+     ]
+    },
+    "text": "since it is a loss to him"
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 123:15",
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 123:23"
+   ],
+   "quote_he": "י\"א דאין אדם יכול לעשות מורשה שלא בפניו דאין חבין לאדם שלא מדעתו",
+   "note": "Brought as 'some say', from the Mordechai. Even if the attorney agrees afterwards it is nothing. The Sma explains why he leaves out the Ri: even if it is a mitzvah, most men do not agree to be attorneys and put their heads into a quarrel that is not theirs. So a later yes does not show that he wanted it from the start."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rema_attorney",
+   "type": "follows_from",
+   "from": "p_rema_attorney",
+   "to": "p_kalonymus_attorney",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 123:23"
+   ],
+   "quote_he": "דדעת מור\"ם הכריע כדברי ר\"י בר קלונימוס",
+   "evidence": "commentator",
+   "note": "So the Sma reads the Rema's choice."
+  },
+  {
+   "id": "l_attorney_opposes",
+   "type": "opposes",
+   "from": "p_ri_attorney",
+   "to": "p_kalonymus_attorney",
+   "refs": [
+    "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 123:23"
+   ],
+   "quote_he": "אמנם לפמ\"ש ר\"י ניחא",
+   "evidence": "commentator",
+   "note": "The Mordechai, as the Sma quotes him, sets the Ri's words against the first view."
+  }
+ ]
+}
