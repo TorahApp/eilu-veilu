@@ -1,0 +1,130 @@
+{
+ "case": {
+  "id": "oath_slip",
+  "title": "Meant wheat, said barley",
+  "summary": "He resolved to swear off wheat bread, and his tongue slipped and said 'barley bread'.",
+  "refs": [
+   "Shevuot 26b:14"
+  ],
+  "features": {
+   "role": "slip",
+   "field": "vow"
+  },
+  "features_note": "'He resolved to say wheat bread and said barley bread' (26b:14). The question is whether the words that slipped out bind him. What he meant to say does not take effect either, since he did not say it."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_slip",
+   "authority": "baraita_shevuot_26b",
+   "case": "oath_slip",
+   "stance": "not_this_principle",
+   "according_to": "rav_sheshet",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 26b:14"
+   ],
+   "quote_he": "ולא שגמר בלבו להוציא ״פת חטין״ והוציא ״פת שעורין״",
+   "note": "A slip of the tongue. Neither bread is forbidden, by the verse 'to utter with the lips'. Rav Sheshet's reading."
+  },
+  {
+   "id": "p_rosh_slip",
+   "authority": "rosh",
+   "case": "oath_slip",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Shevuot 3:14:1"
+   ],
+   "quote_he": "ולא בשעורין שהרי לא נתכוון לומר שעורין. דבעינן שיהא פיו ולבו שוין",
+   "note": "A slip of the tongue. He asks that mouth and heart agree, and does not bring our rule."
+  },
+  {
+   "id": "p_ran_slip",
+   "authority": "ran",
+   "case": "oath_slip",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Shevuot 10b:7",
+    "Ran on Kiddushin 20b:18"
+   ],
+   "quote_he": "ואע\"פ שהוציא בשפתיו כיון שלא גמר בלבו לא חייל נדרו דבעינן שיהו פיו ולבו שוין",
+   "note": "A slip of the tongue. On Kiddushin he brings Rabbeinu Tam's answer: the rule is said only of one who meant to say what he said."
+  },
+  {
+   "id": "p_ritva_slip",
+   "authority": "ritva",
+   "case": "oath_slip",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Shevuot 26b:3",
+    "Ritva on Kiddushin 50a:6"
+   ],
+   "quote_he": "דדברים שבלב אינן דברים דההיא לא מיתמרא בשום דוכתא אלא במי שגמר בלבו להוציא בשפתיו אותו לשון שהוציא",
+   "note": "He too rules that neither is forbidden: with no intent to say it, there is no oath."
+  },
+  {
+   "id": "p_rambam_slip",
+   "authority": "rambam",
+   "case": "oath_slip",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Oaths 2:11",
+    "Mishneh Torah, Vows 2:2"
+   ],
+   "quote_he": "וטעה והוציא בשפתיו דבר שלא היה בלבו הרי זה מתר",
+   "note": "A slip of the tongue. His case: he meant Reuven and said Shimon. He does not bring our rule."
+  },
+  {
+   "id": "p_sa_slip",
+   "authority": "shulchan_arukh",
+   "case": "oath_slip",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 210:1"
+   ],
+   "quote_he": "היה בלבו לידור מפת חטים והוציא בשפתיו פת שעורים מותר בשניהם",
+   "note": "A slip of the tongue. Mouth and heart must agree. He does not bring our rule."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_rambam_slip_rule",
+   "type": "rules_like",
+   "from": "p_rambam_slip",
+   "to": "p_baraita_slip",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Oaths 2:12:1"
+   ],
+   "quote_he": "ולא שגמר בלבו להוציא פת חטים והוציא פת שעורים",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  },
+  {
+   "id": "l_sa_slip_rule",
+   "type": "rules_like",
+   "from": "p_sa_slip",
+   "to": "p_baraita_slip",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 210:1:1"
+   ],
+   "quote_he": "ולא שגמר בלבו להוציא פת חטים והוציא פת שעורים",
+   "evidence": "commentator",
+   "according_to": "beit_yosef"
+  }
+ ]
+}

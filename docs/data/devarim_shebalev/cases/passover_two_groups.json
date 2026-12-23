@@ -1,0 +1,85 @@
+{
+ "case": {
+  "id": "passover_two_groups",
+  "title": "Passover offering, one group named",
+  "summary": "He slaughtered the Passover offering with both the circumcised and the uncircumcised in mind. He said 'for the uncircumcised', and the slaughter was over before he could add 'for the circumcised'.",
+  "refs": [
+   "Pesachim 63a:2",
+   "Pesachim 63a:3"
+  ],
+  "features": {
+   "field": "holy"
+  },
+  "features_note": "'He resolved in his heart on both, and uttered with his mouth: for the uncircumcised' (63a:3). `role` is blank: he left a thing out, and neither slipped nor meant the opposite."
+ },
+ "positions": [
+  {
+   "id": "p_meir_passover_rabba",
+   "authority": "r_meir",
+   "case": "passover_two_groups",
+   "stance": "not_this_principle",
+   "according_to": "rabba",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 63a:3",
+    "Pesachim 63a:4"
+   ],
+   "quote_he": "דרבי מאיר סבר: לא בעינן פיו ולבו שוים",
+   "note": "Our rule is not brought. Mouth and heart need not agree, so what he said decides, and the offering is invalid. The Gemara asks on this from the Mishna on teruma and tithe, and Abaye explains R. Meir another way."
+  },
+  {
+   "id": "p_sages_passover_rabba",
+   "authority": "chachamim_pesachim_63a",
+   "case": "passover_two_groups",
+   "stance": "not_this_principle",
+   "according_to": "rabba",
+   "status": "rejected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 63a:3"
+   ],
+   "quote_he": "ורבנן סברי בעינן פיו ולבו שוים",
+   "note": "Our rule is not brought. Mouth and heart must agree, and in his heart he had both groups. This falls with Rabba's account of the dispute."
+  },
+  {
+   "id": "p_meir_passover",
+   "authority": "r_meir",
+   "case": "passover_two_groups",
+   "stance": "not_this_principle",
+   "according_to": "abaye",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Pesachim 63a:5",
+    "Pesachim 63a:6"
+   ],
+   "quote_he": "סיפא, דאמר ״סימן ראשון לערלים, סימן שני למולים״",
+   "note": "Our rule is not brought. Abaye's account: he said something of each half of the slaughter, and named only the uncircumcised for the first. R. Meir holds that half an act can spoil an offering (63a:6). Nothing turns on what he left unsaid."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_meir_sages_passover",
+   "type": "opposes",
+   "from": "p_meir_passover_rabba",
+   "to": "p_sages_passover_rabba",
+   "refs": [
+    "Pesachim 63a:3"
+   ],
+   "quote_he": "ובהא פליגי",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_abaye_meir",
+   "type": "defeats_inference",
+   "from": "p_meir_passover",
+   "to": "p_meir_passover_rabba",
+   "refs": [
+    "Pesachim 63a:5"
+   ],
+   "quote_he": "אלא אמר אביי: רישא",
+   "evidence": "amora_attributes"
+  }
+ ]
+}

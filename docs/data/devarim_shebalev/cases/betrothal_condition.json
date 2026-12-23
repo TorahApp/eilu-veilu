@@ -1,0 +1,144 @@
+{
+ "case": {
+  "id": "betrothal_condition",
+  "title": "Meant to waive his condition",
+  "summary": "He betrothed her on condition that he is a priest, and he is not. She says: 'In my heart I meant to be betrothed to him even so.'",
+  "refs": [
+   "Kiddushin 49b:12",
+   "Kiddushin 50a:5"
+  ],
+  "features": {
+   "role": "limits",
+   "shown": "hidden",
+   "field": "betrothal"
+  },
+  "features_note": "'Even though she said: it was in my heart to be betrothed to him' (Mishna, 49b:12). Here the unspoken intent would undo a condition that was spoken, and set up the betrothal rather than cancel it."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_condition_abaye",
+   "authority": "mishna_kiddushin_49b",
+   "case": "betrothal_condition",
+   "stance": "yesh",
+   "according_to": "abaye",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 50a:5",
+    "Kiddushin 49b:12"
+   ],
+   "quote_he": "אף על פי שאמרה ״בלבי היה להתקדש לו״ – אף על פי כן אינה מקודשת",
+   "note": "Abaye's own proof, in place of Rav Yosef's."
+  },
+  {
+   "id": "p_mishna_condition",
+   "authority": "mishna_kiddushin_49b",
+   "case": "betrothal_condition",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 50a:5"
+   ],
+   "quote_he": "דכיון דאתניה לאו כל כמינה דעקרא לה לתנאיה",
+   "note": "Perhaps it is because he stated a condition, and she cannot uproot it. Rashi: she heard it, and did not say that she wanted him anyway (50a:5:2)."
+  },
+  {
+   "id": "p_ritva_condition",
+   "authority": "ritva",
+   "case": "betrothal_condition",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Kiddushin 50a:4"
+   ],
+   "quote_he": "אם הוא עוקר מה שהתנה עליו בפירוש לא מהני ליה דברים ותנאו קיים",
+   "note": "Even intent that everyone knows, which usually counts, does not uproot a condition stated in words."
+  },
+  {
+   "id": "p_tosafot_rid_condition",
+   "authority": "tosafot_rid",
+   "case": "betrothal_condition",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot Rid on Bava Batra 146b:2"
+   ],
+   "quote_he": "דדברים שבלב אינם דברים מפני שאין שם מעשה המוכיח"
+  },
+  {
+   "id": "p_rambam_condition",
+   "authority": "rambam",
+   "case": "betrothal_condition",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Marriage 8:2"
+   ],
+   "quote_he": "אינה מקדשת לפי שהדברים שבלב אינם דברים",
+   "note": "He gives our rule as the reason, though the Gemara turned the proof aside with another one."
+  },
+  {
+   "id": "p_sa_condition",
+   "authority": "shulchan_arukh",
+   "case": "betrothal_condition",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 38:24"
+   ],
+   "quote_he": "אפילו אמרה בלבי היה להתקדש לו אפילו לא יתקיים התנאי אינה מקודשת",
+   "note": "He leaves out the Rambam's reason. That it rests on our rule is our reading."
+  },
+  {
+   "id": "p_rema_condition",
+   "authority": "rema",
+   "case": "betrothal_condition",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 38:24"
+   ],
+   "quote_he": "אא\"כ אמרה כן בפירוש בשעת הקדושין ושמע הבעל ושתק",
+   "note": "His gloss: if she said so in words at the betrothal, and he heard and was silent, she is betrothed. That what she only thought therefore does nothing is our reading."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_condition_deflect",
+   "type": "defeats_inference",
+   "from": "p_mishna_condition",
+   "to": "p_mishna_condition_abaye",
+   "refs": [
+    "Kiddushin 50a:5"
+   ],
+   "quote_he": "ודילמא שאני התם, דכיון דאתניה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rambam_condition_rule",
+   "type": "rules_like",
+   "from": "p_rambam_condition",
+   "to": "p_mishna_condition_abaye",
+   "refs": [
+    "Mishneh Torah, Marriage 8:2"
+   ],
+   "quote_he": "לפי שהדברים שבלב אינם דברים",
+   "evidence": "explicit",
+   "note": "The reason that he gives is Abaye's, not the one with which the Gemara turned Abaye aside.",
+   "according_to": "self"
+  }
+ ]
+}

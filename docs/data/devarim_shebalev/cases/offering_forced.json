@@ -1,0 +1,76 @@
+{
+ "case": {
+  "id": "offering_forced",
+  "title": "Forced to bring his offering",
+  "summary": "A man owes an offering and will not bring it. The court presses him until he says 'I am willing', though in his heart he is not.",
+  "refs": [
+   "Kiddushin 50a:1",
+   "Kiddushin 50a:2"
+  ],
+  "features": {
+   "role": "limits",
+   "shown": "plain",
+   "field": "holy",
+   "compelled": "forced"
+  },
+  "features_note": "'They press him until he says: I am willing' (50a:2). Plain: 'it is evident that in his heart he is not willing' (Tosafot Rid on Kiddushin 50a:1). The Gemara's answer is that he is in fact content."
+ },
+ "positions": [
+  {
+   "id": "p_baraita_offering_first",
+   "authority": "baraita_kiddushin_50a_press",
+   "case": "offering_forced",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 50a:2"
+   ],
+   "quote_he": "אלא לאו משום דאמרינן: דברים שבלב אינן דברים",
+   "note": "The Gemara's first proof for Rava."
+  },
+  {
+   "id": "p_baraita_offering",
+   "authority": "baraita_kiddushin_50a_press",
+   "case": "offering_forced",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 50a:2"
+   ],
+   "quote_he": "ודילמא שאני התם, דאנן סהדי דניחא ליה בכפרה",
+   "note": "Perhaps there his heart agrees too: we can all testify that he is content to be atoned for."
+  },
+  {
+   "id": "p_rambam_offering_forced",
+   "authority": "rambam",
+   "case": "offering_forced",
+   "stance": "not_this_principle",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Sacrificial Procedure 14:16"
+   ],
+   "quote_he": "אף על פי שנאמר (ויקרא א ג) \"לרצונו\" כופין אותו עד שיאמר רוצה אני",
+   "note": "He gives no reason here. That he does not learn our rule from it is our reading, from the reason he gives for a get (Divorce 2:20)."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_offering_deflect",
+   "type": "defeats_inference",
+   "from": "p_baraita_offering",
+   "to": "p_baraita_offering_first",
+   "refs": [
+    "Kiddushin 50a:2"
+   ],
+   "quote_he": "ודילמא שאני התם, דאנן סהדי דניחא ליה בכפרה",
+   "evidence": "stam_attributes"
+  }
+ ]
+}

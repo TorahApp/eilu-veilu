@@ -1,0 +1,173 @@
+{
+ "case": {
+  "id": "oath_by_thought",
+  "title": "Resolved to swear, said nothing",
+  "summary": "He resolved in his heart to take an oath or a vow, and did not utter it.",
+  "refs": [
+   "Shevuot 26b:9",
+   "Shevuot 26b:10",
+   "Shevuot 26b:11",
+   "Shevuot 26b:12",
+   "Shevuot 26b:13"
+  ],
+  "features": {
+   "role": "alone",
+   "field": "vow"
+  },
+  "features_note": "'He resolved in his heart' (26b:9). Nothing was said, so there are no words for his heart to contradict."
+ },
+ "positions": [
+  {
+   "id": "p_shmuel_oath",
+   "authority": "shmuel",
+   "case": "oath_by_thought",
+   "stance": "yesh",
+   "according_to": "rosh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shevuot 26b:9",
+    "Tur, Choshen Mishpat 212:12"
+   ],
+   "quote_he": "גמר בלבו – צריך שיוציא בשפתיו",
+   "note": "Shmuel's own reason is the verse 'to utter with the lips'. The Rosh, in a responsum, brings this ruling as the proof that what was never said is only words in the heart."
+  },
+  {
+   "id": "p_baraita_oath_first",
+   "authority": "baraita_shevuot_26b",
+   "case": "oath_by_thought",
+   "stance": "split",
+   "conditions": "If he resolved to say it with his lips and did not, there is no oath. If he resolved in his heart that it be an oath, there is.",
+   "conditions_evidence": "amora_attributes",
+   "according_to": "rav_sheshet",
+   "status": "hava_amina",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Shevuot 26b:12"
+   ],
+   "quote_he": "גמר בלבו סתם מנין? תלמוד לומר: ״לכל אשר יבטא״",
+   "note": "Rav Sheshet's first reading, which would contradict Shmuel. He then reads the baraita in a way that fits him (26b:14)."
+  },
+  {
+   "id": "p_rosh_oath",
+   "authority": "rosh",
+   "case": "oath_by_thought",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Shevuot 3:14:1",
+    "Tur, Choshen Mishpat 212:12"
+   ],
+   "quote_he": "דאינה שבועה עד שיוציא מחשבתו בשפתיו וה\"ה לנדר",
+   "note": "On Shevuot he gives the verse. In a responsum he brings the ruling as proof that what was never said is only words in the heart (Tur, Choshen Mishpat 212:12)."
+  },
+  {
+   "id": "p_ran_oath",
+   "authority": "ran",
+   "case": "oath_by_thought",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Ran on Shevuot 10b:7"
+   ],
+   "quote_he": "ואם לא הוציא בשפתיו אינה שבועה",
+   "note": "He gives the ruling with no mention of our rule. That it belongs here follows the Rosh."
+  },
+  {
+   "id": "p_rambam_oath",
+   "authority": "rambam",
+   "case": "oath_by_thought",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Oaths 2:10",
+    "Kessef Mishneh on Mishneh Torah, Oaths 2:19:3"
+   ],
+   "quote_he": "ולא הוציא בשפתיו הרי זה מתר",
+   "note": "He brings the same verse as Shmuel, not our rule. The Kesef Mishneh (2:19:3) names the two together, on one who takes his oath back in his heart."
+  },
+  {
+   "id": "p_sa_oath",
+   "authority": "shulchan_arukh",
+   "case": "oath_by_thought",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 210:1"
+   ],
+   "quote_he": "אין הנדר חל עד שיוציא בשפתיו ויהיו פיו ולבו שוים",
+   "note": "He gives the ruling with no mention of our rule. That it belongs here follows the Rosh."
+  },
+  {
+   "id": "p_ritva_oath",
+   "authority": "ritva",
+   "case": "oath_by_thought",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Kiddushin 50a:6"
+   ],
+   "quote_he": "משום דהוה דברים שבלב ואינם דברים כיון שלא הוציאן בפיו וליכא ביטוי שפתים",
+   "note": "Of one who meant to forbid wheat and said barley: the wheat, which he only thought of, is not forbidden."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_shmuel_kashya",
+   "type": "contradicts",
+   "from": "p_shmuel_oath",
+   "to": "p_shmuel_offering",
+   "refs": [
+    "Shevuot 26b:17"
+   ],
+   "quote_he": "וניגמר מינה",
+   "evidence": "stam_attributes",
+   "note": "The baraita on offerings was brought against Shmuel (26b:15), and the answer was that offerings have their own verse (26b:16). The Gemara asks on: then let us learn oaths from them.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Shevuot 26b:18",
+     "Shevuot 26b:20"
+    ],
+    "quote_he": "הוו חולין וקדשים, וחולין מקדשים לא גמרינן",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "Teruma and offerings are two verses that teach the same, and such verses do not teach elsewhere; and even for one who says that they do, ordinary matters are not learned from sacred ones."
+   }
+  },
+  {
+   "id": "l_rambam_oath_rule",
+   "type": "rules_like",
+   "from": "p_rambam_oath",
+   "to": "p_shmuel_oath",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Oaths 2:12:1"
+   ],
+   "quote_he": "אמר שמואל גמר בלבו צריך שיוציא בשפתיו",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  },
+  {
+   "id": "l_sa_oath_rule",
+   "type": "rules_like",
+   "from": "p_sa_oath",
+   "to": "p_shmuel_oath",
+   "refs": [
+    "Beit Yosef, Yoreh De'ah 210:1:1"
+   ],
+   "quote_he": "אמר שמואל גמר בלבו צריך שיוציא בשפתיו",
+   "evidence": "commentator",
+   "according_to": "beit_yosef"
+  }
+ ]
+}

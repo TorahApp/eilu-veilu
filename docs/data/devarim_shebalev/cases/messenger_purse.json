@@ -1,0 +1,144 @@
+{
+ "case": {
+  "id": "messenger_purse",
+  "title": "Messenger took the other purse",
+  "summary": "He told his messenger 'bring me from the window', and the messenger did. The coins turn out to be the Temple's. The owner says: 'I meant only the other purse.' If the errand was done, the owner has misused Temple property and owes the offering.",
+  "refs": [
+   "Kiddushin 50a:6",
+   "Kiddushin 50a:7",
+   "Kiddushin 50a:8",
+   "Kiddushin 50a:9",
+   "Meilah 21a:2",
+   "Meilah 21a:6"
+  ],
+  "features": {
+   "role": "limits",
+   "shown": "hidden",
+   "field": "holy"
+  },
+  "features_note": "'Even though the owner said: only this was in my heart' (50a:6; Meilah 21a:2). Hidden: only he says so, and the Gemara suspects that he is trying to get out of the offering (50a:7)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_purse",
+   "authority": "mishna_meilah",
+   "case": "messenger_purse",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Meilah 21a:6",
+    "Kiddushin 50a:6"
+   ],
+   "quote_he": "מאי קא משמע לן? דברים שבלב אינם דברים",
+   "note": "The proof that stands. The Gemara on the Mishna itself says that this is what it teaches."
+  },
+  {
+   "id": "p_mishna_purse_offering",
+   "authority": "mishna_meilah",
+   "case": "messenger_purse",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "rejected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Kiddushin 50a:7"
+   ],
+   "quote_he": "ודלמא שאני התם, דלמיפטר נפשיה מקרבן קאתי",
+   "note": "The attempt to turn the proof aside: he is simply not believed."
+  },
+  {
+   "id": "p_huna_purse",
+   "authority": "rav_huna",
+   "case": "messenger_purse",
+   "stance": "yesh",
+   "according_to": "r_chiyya_b_avin",
+   "status": "maskana",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 50a:6"
+   ],
+   "quote_he": "עובדא הוה בי רב חסדא, ורב חסדא בי רב הונא, ופשטוה מהא",
+   "note": "A case came before Rav Chisda, who took it to Rav Huna, and they settled it from this Mishna. The Gemara does not say what the case was."
+  },
+  {
+   "id": "p_ramban_purse",
+   "authority": "ramban",
+   "case": "messenger_purse",
+   "stance": "yesh",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Kiddushin 50a:5"
+   ],
+   "quote_he": "יש בלבו מה שאין במשמעות לשונו והוה דברים שבלב ואינם דברים",
+   "note": "'From the window' covers everything in the window, so his heart is taking away from what his words say. One who vows by an 'offering' and means a king's gift is choosing between two meanings."
+  },
+  {
+   "id": "p_meiri_purse",
+   "authority": "meiri",
+   "case": "messenger_purse",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Kiddushin 50a:3"
+   ],
+   "quote_he": "בעל הבית מעל שדברים שבלב אינם דברים"
+  },
+  {
+   "id": "p_rambam_purse",
+   "authority": "rambam",
+   "case": "messenger_purse",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Trespass 7:1"
+   ],
+   "quote_he": "שהרי עשה שליחות מאמרו ודברים שבלב אינן דברים"
+  }
+ ],
+ "links": [
+  {
+   "id": "l_purse_answer",
+   "type": "defeats_inference",
+   "from": "p_mishna_purse",
+   "to": "p_mishna_purse_offering",
+   "refs": [
+    "Kiddushin 50a:8",
+    "Kiddushin 50a:9"
+   ],
+   "quote_he": "הוה ליה למימר מזיד הוה",
+   "evidence": "stam_attributes",
+   "note": "If he wanted only to be exempt he had better claims: that he knew, or that he remembered before the messenger spent the coins. (He would not call himself wicked, so the Gemara settles on the second.)"
+  },
+  {
+   "id": "l_huna_mishna",
+   "type": "follows_from",
+   "from": "p_huna_purse",
+   "to": "p_mishna_purse",
+   "refs": [
+    "Kiddushin 50a:6"
+   ],
+   "quote_he": "ופשטוה מהא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_purse_rule",
+   "type": "rules_like",
+   "from": "p_rambam_purse",
+   "to": "p_mishna_purse",
+   "refs": [
+    "Kessef Mishneh on Mishneh Torah, Trespass 7:1:1"
+   ],
+   "quote_he": "משנה בפ\"ב דמעילה",
+   "evidence": "commentator",
+   "according_to": "kesef_mishneh"
+  }
+ ]
+}

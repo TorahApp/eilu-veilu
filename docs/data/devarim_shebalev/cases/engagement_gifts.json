@@ -1,0 +1,102 @@
+{
+ "case": {
+  "id": "engagement_gifts",
+  "title": "Gifts before a broken engagement",
+  "summary": "Families exchanged clothes and jewels after a match was made, and then the match was broken off. Nothing had been said about returning them.",
+  "refs": [
+   "Shulchan Arukh, Even HaEzer 50:4",
+   "Beit Yosef, Even HaEzer 50:15:1"
+  ],
+  "features": {
+   "role": "limits",
+   "shown": "plain",
+   "field": "gift"
+  },
+  "features_note": "'The judgement of her mind is that she sent it only so that he would bring her to the wedding canopy' (Even HaEzer 50:4). Plain: the Rosh lists such gifts among the cases of 'a proof from the circumstances' (Ketubot 11:7:1)."
+ },
+ "positions": [
+  {
+   "id": "p_rosh_gifts",
+   "authority": "rosh",
+   "case": "engagement_gifts",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "shown": [
+      "plain"
+     ]
+    },
+    "text": "Where the circumstances prove his intent, so that we ourselves are witnesses to it."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Ketubot 11:7:1"
+   ],
+   "quote_he": "וכן סבלונות וקידושין דהדרי",
+   "note": "He lists the gifts a groom sends among the cases where nothing need be said."
+  },
+  {
+   "id": "p_rashba_gifts",
+   "authority": "rashba",
+   "case": "engagement_gifts",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "shown": [
+      "plain"
+     ]
+    },
+    "text": "Where her mind is judged from the circumstances."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "beit_yosef",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Even HaEzer 50:15:1"
+   ],
+   "quote_he": "דאומדן דעתא הוא שלא שלחה אלא על מנת שיכניסנה לחופה",
+   "note": "A responsum: what her side sent him goes back too, whichever side drew back."
+  },
+  {
+   "id": "p_sa_gifts",
+   "authority": "shulchan_arukh",
+   "case": "engagement_gifts",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "shown": [
+      "plain"
+     ]
+    },
+    "text": "Where her mind is judged from the circumstances."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 50:4"
+   ],
+   "quote_he": "דאומדן דעתה הוא שלא שלחה לו אלא על דעת שיכניסנה לחופה",
+   "note": "He is giving the Rashba's responsum."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_sa_rashba_gifts",
+   "type": "rules_like",
+   "from": "p_sa_gifts",
+   "to": "p_rashba_gifts",
+   "refs": [
+    "Beit Yosef, Even HaEzer 50:15:1"
+   ],
+   "quote_he": "כתב הרשב\"א בתשובה המשדך בתו לחבירו",
+   "evidence": "commentator",
+   "according_to": "beit_yosef"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "case": {
+  "id": "betrothal_mistaken",
+  "title": "Mistaken about her family",
+  "summary": "He betrothed a woman without any condition, and then said: 'I thought that she was a priest's daughter', and she is a Levite's; or that she was poor, and she is rich.",
+  "refs": [
+   "Kiddushin 50a:4",
+   "Kiddushin 62a:8"
+  ],
+  "features": {
+   "role": "limits",
+   "shown": "hidden",
+   "field": "betrothal"
+  },
+  "features_note": "'He says: I thought' (50a:4). Hidden: 'at the start he said nothing' (Rashba on Kiddushin 50a:2)."
+ },
+ "positions": [
+  {
+   "id": "p_mishna_mistaken_yosef",
+   "authority": "mishna_kiddushin_62a",
+   "case": "betrothal_mistaken",
+   "stance": "yesh",
+   "according_to": "rav_yosef",
+   "status": "deflected",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 50a:4",
+    "Rashba on Kiddushin 50a:2",
+    "Ritva on Kiddushin 50a:3"
+   ],
+   "quote_he": "אלא משום דאמרינן דברים שבלב אינן דברים",
+   "note": "Rav Yosef's proof. The Rashba and the Ritva: she is betrothed for certain, so that she needs no get from a second man, and doubting his word alone would not give that."
+  },
+  {
+   "id": "p_mishna_mistaken_abaye",
+   "authority": "mishna_kiddushin_62a",
+   "case": "betrothal_mistaken",
+   "stance": "not_this_principle",
+   "according_to": "abaye",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "amora_attributes",
+   "refs": [
+    "Kiddushin 50a:4"
+   ],
+   "quote_he": "דלמא שאני התם, דלחומרא",
+   "note": "Rashi: she is called betrothed only so as to be strict, and if a second man betrothed her she would need a get from him too (50a:4:1). Tosafot Rid: the strictness is only between her and the first man (50a:4)."
+  },
+  {
+   "id": "p_rambam_mistaken",
+   "authority": "rambam",
+   "case": "betrothal_mistaken",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Mishneh Torah, Marriage 8:6"
+   ],
+   "quote_he": "הרי זו מקדשת מפני שלא הטעתו",
+   "note": "He gives the teaching's own reason, that she did not mislead him, and does not mention words in the heart. That his unspoken belief does not undo the betrothal is what the ruling comes to."
+  },
+  {
+   "id": "p_sa_mistaken",
+   "authority": "shulchan_arukh",
+   "case": "betrothal_mistaken",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "llm_inferred",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 38:24"
+   ],
+   "quote_he": "אבל אם כנסה סתם ואמר כסבור הייתי שהיא כהנת והיא לויה",
+   "note": "The ruling is that she is betrothed; no reason is given. In our text the sentence is printed after a gloss of the Rema, and may belong to it."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_abaye_yosef",
+   "type": "defeats_inference",
+   "from": "p_mishna_mistaken_abaye",
+   "to": "p_mishna_mistaken_yosef",
+   "refs": [
+    "Kiddushin 50a:4"
+   ],
+   "quote_he": "אמר ליה אביי: דלמא שאני התם, דלחומרא",
+   "evidence": "amora_attributes"
+  },
+  {
+   "id": "l_rambam_mistaken_rule",
+   "type": "rules_like",
+   "from": "p_rambam_mistaken",
+   "to": "p_mishna_mistaken_yosef",
+   "refs": [
+    "Maggid Mishneh on Mishneh Torah, Marriage 8:6:1"
+   ],
+   "quote_he": "משנה פרק האומר",
+   "evidence": "commentator",
+   "note": "The Maggid Mishneh names only the Mishna. The Rambam rules her betrothed without calling it a strictness, as Rav Yosef read it.",
+   "according_to": "maggid_mishneh"
+  }
+ ]
+}

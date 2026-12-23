@@ -1,0 +1,3247 @@
+{
+ "principle": "devarim_shebalev",
+ "schema": {
+  "role": [
+   "limits",
+   "explains",
+   "slip",
+   "alone"
+  ],
+  "shown": [
+   "plain",
+   "told_before",
+   "hidden"
+  ],
+  "field": [
+   "sale",
+   "gift",
+   "betrothal",
+   "get",
+   "vow",
+   "holy",
+   "charity",
+   "chametz"
+  ],
+  "compelled": [
+   "forced",
+   "free"
+  ]
+ },
+ "feature_labels": {
+  "role": {
+   "label": "what his thought would do",
+   "values": {
+    "limits": "limit or undo what he said or did",
+    "explains": "choose a meaning that his words can bear",
+    "slip": "undo words that his tongue slipped into",
+    "alone": "take effect with no words"
+   }
+  },
+  "shown": {
+   "label": "how his intent is known",
+   "values": {
+    "plain": "plain to everyone from the facts (אומדנא דמוכח)",
+    "told_before": "known beforehand, but not said at the act",
+    "hidden": "only he says so"
+   }
+  },
+  "field": {
+   "label": "area of law",
+   "values": {
+    "sale": "a sale (מכר)",
+    "gift": "a gift (מתנה)",
+    "betrothal": "betrothal (קידושין)",
+    "get": "a get (גיטין)",
+    "vow": "vows and oaths (נדרים, שבועות)",
+    "holy": "offerings, teruma, Temple property (קדשים, תרומה)",
+    "charity": "charity (צדקה)",
+    "chametz": "giving up chametz (ביטול חמץ)"
+   }
+  },
+  "compelled": {
+   "label": "was he forced",
+   "values": {
+    "forced": "forced (אנוס)",
+    "free": "not forced"
+   }
+  }
+ },
+ "possible": false,
+ "lean": "lean/EiluVeilu/DevarimShebalev.lean",
+ "phrases": {
+  "intro": "For each reading of an authority, can one rule over the case details account for all his stances? Machine-generated questions to take to the text, not findings.",
+  "caveat": "A proposed distinction or a missing value is the checker's question, never a claim about what the Gemara says or about how the sugya answers. A fit is a consistency check on the map, not the authority's reason.",
+  "glossary": {
+   "reading": "One authority as one reader reports him: his own words and the anonymous Gemara's (plain), or a named reader's rows over the plain rows of the cases that reader does not speak to. Where a reader has no row on a branch, the checker pairs the reader's rows with the branch's and says so.",
+   "rows": "Live yesh, ein and safek rows count, and the two sides of a structured split. A row the text only raises (possible), a teiku doubt and a dropped row are left out. A plain-text condition is not read.",
+   "unknown": "Where a case has no recorded value for a feature, that value is unknown: one value, the same for every row in that case.",
+   "fill": "A fill is one shared choice of the unknown values. The fill shown is the smallest found; another may work too.",
+   "fits": "A set of features fits a reading when some fill makes every two clashing rows differ on a feature in the set. Fits as recorded: no fill is needed.",
+   "core": "No completion fits: under every fill some rows clash with nothing in the set between them. The rows listed are a core, a set no fill can part together.",
+   "degenerate": "Degenerate: every value combination holds one case only, so the fit relabels the cases rather than grouping them."
+  },
+  "verdict": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if filled",
+   "no_fit": "no completion fits",
+   "conditions_conflict": "no completion fits",
+   "one_stance": "one stance throughout",
+   "untested": "not tested: no feature schema yet"
+  },
+  "beyond": "Under every choice of the unknown values, some of these rows clash with no feature in the schema between them, or their conditions leave a case no value at all. Either a distinction the schema lacks separates them, or a row or a recorded value is wrong.",
+  "paired_note": "The readings below pair a reader with a branch on which he has no row of his own: the pairing is the checker's, not the reader's.",
+  "core_pairs": "{a} against {b}",
+  "split_sides": "the two sides of the split {row}",
+  "empty": "the conditions of {rows} leave {case} no value of {feature}",
+  "inferred": "This rests on model-inferred rows ({rows}).",
+  "no_schema": "This principle has no feature schema yet, so the checker cannot look for a rule in its features.",
+  "links_intro": "For each link: what kind of answer the map records, then how the case features part the two ends. A feature that parts them is not proof that the recorded answer uses it.",
+  "link_kind": {
+   "answered": "The map records an answer",
+   "dropped_end": "One end is dropped in the map",
+   "reader_shadow": "A reader's own row replaces one end",
+   "unresolved": "The map records it as left standing (teyuvta, open or teiku)",
+   "not_a_stance_clash": "One end rests on something other than this principle, so there is no stance there to compare",
+   "unchecked": "One end is a plain-text split, which the checker cannot place"
+  },
+  "swap": ", by a swap",
+  "by": {
+   "values": "recorded case values",
+   "conditions": "the rows' structured conditions",
+   "values_and_conditions": "recorded case values and the rows' structured conditions"
+  },
+  "separation": {
+   "named": "{by} part the two ends on {features}, a feature these readings name. Whether the recorded answer rests on it is for a reader to check.",
+   "unnamed": "{by} part the two ends on {features}, which no row in these readings names. A proposed distinction: the checker's question, not the Gemara's answer.",
+   "recorded": "{by} part every clash between the two ends, using {features} together.",
+   "conditions_conflict": "the two ends' conditions leave one case no value at all, so no fill fits them.",
+   "if_filled": "the recorded values do not part the ends. The smallest fill found that would: {fill} (not recorded; other unrecorded values may also part them).",
+   "outside_schema": "no feature in the schema parts the two ends under any values. The answer uses a distinction the schema lacks, or is not a distinction between the cases.",
+   "no_clash": "the two ends do not clash as stances."
+  },
+  "end_fits": "In the whole reading of {row}, {features}{together} {fit}.",
+  "together": " (tested together)",
+  "end_fit": {
+   "fits": "fits as recorded",
+   "fits_if_filled": "fits if unknown values are filled",
+   "no_fit": "does not fit",
+   "no_frame": "has no reading to test"
+  },
+  "reinstated": "Put back into its reading, {row} {drop} ({on})",
+  "possible": "This result rests on a row the text only raises (possible).",
+  "drops_intro": "Each dropped row (rejected, reversed, hava amina, deflected) is put back into its reading in place of the rows it covers in its case, and checked under the features the reading names (the whole schema when it names none). This is a counterfactual test of the map, not a reconstruction of what the Gemara first thought. A row that fits may have been dropped for another reason (an emendation, a proof elsewhere, a swap).",
+  "drop": {
+   "conflicts": "conflicts with that reading whatever the unknown values",
+   "conflicts_unless_filled": "conflicts with that reading unless unknown values are filled",
+   "no_conflict": "fits with the other rows of that reading"
+  },
+  "on": {
+   "named": "tested on the features that reading names",
+   "schema": "the reading names no feature, so tested on the whole schema"
+  },
+  "fill_queue_intro": "Unrecorded case values that a fit or a link above needs, most needed first. Each is a reading list: look the case up, and record the value only with a source in `features_note`. A value with no source stays out.",
+  "fill_queue_reader": "Case details still unrecorded that a fit above would need, most needed first. Values are added to the map only with a source.",
+  "left_out": "Rows the text only raises (certainty: possible), left out of every reading: {rows}."
+ },
+ "left_out": [
+  "p_ritva_need",
+  "p_gemara_need",
+  "p_eliezer_debt",
+  "p_baraita_offering",
+  "p_baraita_get",
+  "p_mishna_mistaken_abaye",
+  "p_mishna_condition",
+  "p_meiri_offering",
+  "p_meiri_chametz"
+ ],
+ "frames": {
+  "bach/siftei_kohen": {
+   "authority": "bach",
+   "reader": "siftei_kohen",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_bach_wheat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "beit_hillel/plain": {
+   "authority": "beit_hillel",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_hillel_extorted"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chachamim_bk_80a/plain": {
+   "authority": "chachamim_bk_80a",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_sages_whoever"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "chelkat_mechokek/plain": {
+   "authority": "chelkat_mechokek",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chelkat_joke"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gaon_mordechai_charity/beit_yosef": {
+   "authority": "gaon_mordechai_charity",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_gaon_charity"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "gra/plain": {
+   "authority": "gra",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_gra_joke"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "hagahot_alfasi/rema": {
+   "authority": "hagahot_alfasi",
+   "reader": "rema",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_hagahot_alfasi_gift"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "maharam_rothenburg/beit_yosef": {
+   "authority": "maharam_rothenburg",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_maharam_joke"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "maharik/beit_yosef": {
+   "authority": "maharik",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_maharik_charity"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "meiri/plain": {
+   "authority": "meiri",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "compelled"
+   ],
+   "rows": [
+    "p_meiri_extorted",
+    "p_meiri_hide",
+    "p_meiri_need",
+    "p_meiri_purse",
+    "p_meiri_sale",
+    "p_meiri_sick",
+    "p_meiri_son",
+    "p_meiri_whoever",
+    "p_meiri_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_meiri_sale",
+     "p_meiri_sick"
+    ],
+    [
+     "p_meiri_sale",
+     "p_meiri_son"
+    ],
+    [
+     "p_meiri_sale",
+     "p_meiri_wife"
+    ],
+    [
+     "p_meiri_sale",
+     "p_meiri_hide"
+    ],
+    [
+     "p_meiri_sale",
+     "p_meiri_extorted"
+    ],
+    [
+     "p_meiri_sale",
+     "p_meiri_whoever"
+    ],
+    [
+     "p_meiri_need",
+     "p_meiri_sick"
+    ],
+    [
+     "p_meiri_need",
+     "p_meiri_son"
+    ],
+    [
+     "p_meiri_need",
+     "p_meiri_wife"
+    ],
+    [
+     "p_meiri_need",
+     "p_meiri_hide"
+    ],
+    [
+     "p_meiri_need",
+     "p_meiri_extorted"
+    ],
+    [
+     "p_meiri_need",
+     "p_meiri_whoever"
+    ],
+    [
+     "p_meiri_sick",
+     "p_meiri_purse"
+    ],
+    [
+     "p_meiri_son",
+     "p_meiri_purse"
+    ],
+    [
+     "p_meiri_wife",
+     "p_meiri_purse"
+    ],
+    [
+     "p_meiri_hide",
+     "p_meiri_purse"
+    ],
+    [
+     "p_meiri_purse",
+     "p_meiri_extorted"
+    ],
+    [
+     "p_meiri_purse",
+     "p_meiri_whoever"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "sale_no_need.shown": "hidden",
+      "vow_extorted.shown": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "all_to_wife.compelled": "forced",
+      "mavrachat.compelled": "forced",
+      "messenger_purse.compelled": "free",
+      "sale_no_need.compelled": "free",
+      "sick_gift.compelled": "forced",
+      "son_reported_dead.compelled": "forced",
+      "vow_whoever_comes.compelled": "forced"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_bb_146b/plain": {
+   "authority": "mishna_bb_146b",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_sick"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "mishna_meilah/plain": {
+   "authority": "mishna_meilah",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_mishna_purse"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_chananel/tosafot_rid": {
+   "authority": "r_chananel",
+   "reader": "tosafot_rid",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_chananel_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_eliezer_metz/rosh": {
+   "authority": "r_eliezer_metz",
+   "reader": "rosh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "shown"
+   ],
+   "rows": [
+    "p_metz_disclaimer"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_metz_disclaimer",
+     "p_metz_disclaimer"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon_b_menasya/plain": {
+   "authority": "r_shimon_b_menasya",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_menasya_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon_b_menasya/rav_nachman": {
+   "authority": "r_shimon_b_menasya",
+   "reader": "rav_nachman",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_menasya_sick",
+    "p_menasya_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "r_shimon_shezuri/rav_sheshet": {
+   "authority": "r_shimon_shezuri",
+   "reader": "rav_sheshet",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shezuri_sick"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "raavya/beit_yosef": {
+   "authority": "raavya",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_raavya_wheat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbeinu_peretz/beit_yosef": {
+   "authority": "rabbeinu_peretz",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_peretz_charity"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rabbeinu_tam/beit_yosef": {
+   "authority": "rabbeinu_tam",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tam_charity"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rambam/plain": {
+   "authority": "rambam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "rows": [
+    "p_rambam_condition",
+    "p_rambam_extorted",
+    "p_rambam_hide",
+    "p_rambam_mistaken",
+    "p_rambam_need",
+    "p_rambam_oath",
+    "p_rambam_purse",
+    "p_rambam_sale",
+    "p_rambam_sick",
+    "p_rambam_son",
+    "p_rambam_whoever",
+    "p_rambam_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rambam_sale",
+     "p_rambam_sick"
+    ],
+    [
+     "p_rambam_sale",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_sale",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_sale",
+     "p_rambam_hide"
+    ],
+    [
+     "p_rambam_sale",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_sale",
+     "p_rambam_whoever"
+    ],
+    [
+     "p_rambam_need",
+     "p_rambam_sick"
+    ],
+    [
+     "p_rambam_need",
+     "p_rambam_son"
+    ],
+    [
+     "p_rambam_need",
+     "p_rambam_wife"
+    ],
+    [
+     "p_rambam_need",
+     "p_rambam_hide"
+    ],
+    [
+     "p_rambam_need",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_need",
+     "p_rambam_whoever"
+    ],
+    [
+     "p_rambam_sick",
+     "p_rambam_mistaken"
+    ],
+    [
+     "p_rambam_sick",
+     "p_rambam_condition"
+    ],
+    [
+     "p_rambam_sick",
+     "p_rambam_purse"
+    ],
+    [
+     "p_rambam_sick",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_son",
+     "p_rambam_mistaken"
+    ],
+    [
+     "p_rambam_son",
+     "p_rambam_condition"
+    ],
+    [
+     "p_rambam_son",
+     "p_rambam_purse"
+    ],
+    [
+     "p_rambam_son",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_wife",
+     "p_rambam_mistaken"
+    ],
+    [
+     "p_rambam_wife",
+     "p_rambam_condition"
+    ],
+    [
+     "p_rambam_wife",
+     "p_rambam_purse"
+    ],
+    [
+     "p_rambam_wife",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_hide",
+     "p_rambam_mistaken"
+    ],
+    [
+     "p_rambam_hide",
+     "p_rambam_condition"
+    ],
+    [
+     "p_rambam_hide",
+     "p_rambam_purse"
+    ],
+    [
+     "p_rambam_hide",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_mistaken",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_mistaken",
+     "p_rambam_whoever"
+    ],
+    [
+     "p_rambam_condition",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_condition",
+     "p_rambam_whoever"
+    ],
+    [
+     "p_rambam_purse",
+     "p_rambam_extorted"
+    ],
+    [
+     "p_rambam_purse",
+     "p_rambam_whoever"
+    ],
+    [
+     "p_rambam_extorted",
+     "p_rambam_oath"
+    ],
+    [
+     "p_rambam_whoever",
+     "p_rambam_oath"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "oath_by_thought.shown": "hidden",
+      "sale_no_need.shown": "hidden",
+      "vow_extorted.shown": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "all_to_wife.compelled": "forced",
+      "betrothal_condition.compelled": "free",
+      "betrothal_mistaken.compelled": "free",
+      "mavrachat.compelled": "forced",
+      "messenger_purse.compelled": "free",
+      "oath_by_thought.compelled": "free",
+      "sale_no_need.compelled": "free",
+      "sick_gift.compelled": "forced",
+      "son_reported_dead.compelled": "forced",
+      "vow_whoever_comes.compelled": "forced"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "role",
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ramban/ritva": {
+   "authority": "ramban",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ramban_purse"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ran/plain": {
+   "authority": "ran",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "rows": [
+    "p_ran_chametz",
+    "p_ran_extorted",
+    "p_ran_hide",
+    "p_ran_meaning",
+    "p_ran_oath",
+    "p_ran_sale",
+    "p_ran_sick",
+    "p_ran_son",
+    "p_ran_whoever"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ran_sale",
+     "p_ran_sick"
+    ],
+    [
+     "p_ran_sale",
+     "p_ran_son"
+    ],
+    [
+     "p_ran_sale",
+     "p_ran_hide"
+    ],
+    [
+     "p_ran_sale",
+     "p_ran_extorted"
+    ],
+    [
+     "p_ran_sale",
+     "p_ran_whoever"
+    ],
+    [
+     "p_ran_sale",
+     "p_ran_chametz"
+    ],
+    [
+     "p_ran_sick",
+     "p_ran_oath"
+    ],
+    [
+     "p_ran_sick",
+     "p_ran_meaning"
+    ],
+    [
+     "p_ran_son",
+     "p_ran_oath"
+    ],
+    [
+     "p_ran_son",
+     "p_ran_meaning"
+    ],
+    [
+     "p_ran_hide",
+     "p_ran_oath"
+    ],
+    [
+     "p_ran_hide",
+     "p_ran_meaning"
+    ],
+    [
+     "p_ran_extorted",
+     "p_ran_oath"
+    ],
+    [
+     "p_ran_extorted",
+     "p_ran_meaning"
+    ],
+    [
+     "p_ran_whoever",
+     "p_ran_oath"
+    ],
+    [
+     "p_ran_whoever",
+     "p_ran_meaning"
+    ],
+    [
+     "p_ran_oath",
+     "p_ran_chametz"
+    ],
+    [
+     "p_ran_meaning",
+     "p_ran_chametz"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "chametz_bitul.shown": "hidden",
+      "oath_by_thought.shown": "told_before",
+      "oath_private_meaning.shown": "told_before",
+      "vow_extorted.shown": "hidden"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "chametz_bitul.compelled": "forced",
+      "mavrachat.compelled": "forced",
+      "oath_by_thought.compelled": "free",
+      "oath_private_meaning.compelled": "free",
+      "sick_gift.compelled": "forced",
+      "son_reported_dead.compelled": "forced",
+      "vow_whoever_comes.compelled": "forced"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/plain": {
+   "authority": "rashba",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown"
+   ],
+   "rows": [
+    "p_rashba_extorted",
+    "p_rashba_hide",
+    "p_rashba_meaning",
+    "p_rashba_sale",
+    "p_rashba_sick"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rashba_sale",
+     "p_rashba_sick"
+    ],
+    [
+     "p_rashba_sale",
+     "p_rashba_hide"
+    ],
+    [
+     "p_rashba_sale",
+     "p_rashba_extorted"
+    ],
+    [
+     "p_rashba_sick",
+     "p_rashba_meaning"
+    ],
+    [
+     "p_rashba_hide",
+     "p_rashba_meaning"
+    ],
+    [
+     "p_rashba_extorted",
+     "p_rashba_meaning"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "oath_private_meaning.shown": "told_before",
+      "vow_extorted.shown": "hidden"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "mavrachat.compelled": "forced",
+      "oath_private_meaning.compelled": "free",
+      "sick_gift.compelled": "forced"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashba/beit_yosef": {
+   "authority": "rashba",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown"
+   ],
+   "rows": [
+    "p_rashba_extorted",
+    "p_rashba_gifts",
+    "p_rashba_hide",
+    "p_rashba_meaning",
+    "p_rashba_sale",
+    "p_rashba_sick"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rashba_gifts",
+     "p_rashba_sale"
+    ],
+    [
+     "p_rashba_gifts",
+     "p_rashba_meaning"
+    ],
+    [
+     "p_rashba_sale",
+     "p_rashba_sick"
+    ],
+    [
+     "p_rashba_sale",
+     "p_rashba_hide"
+    ],
+    [
+     "p_rashba_sale",
+     "p_rashba_extorted"
+    ],
+    [
+     "p_rashba_sick",
+     "p_rashba_meaning"
+    ],
+    [
+     "p_rashba_hide",
+     "p_rashba_meaning"
+    ],
+    [
+     "p_rashba_extorted",
+     "p_rashba_meaning"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "oath_private_meaning.shown": "hidden",
+      "vow_extorted.shown": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "engagement_gifts.compelled": "forced",
+      "mavrachat.compelled": "forced",
+      "oath_private_meaning.compelled": "free",
+      "sick_gift.compelled": "forced"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashbam/plain": {
+   "authority": "rashbam",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashbam_sick"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashi/beit_yosef": {
+   "authority": "rashi",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "field"
+   ],
+   "rows": [
+    "p_rashi_charity"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rashi/ritva": {
+   "authority": "rashi",
+   "reader": "ritva",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rashi_need"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_ashi/plain": {
+   "authority": "rav_ashi",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ashi_meaning"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_huna/r_chiyya_b_avin": {
+   "authority": "rav_huna",
+   "reader": "r_chiyya_b_avin",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_huna_purse"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_nachman/plain #p_nachman_houses": {
+   "authority": "rav_nachman",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_nachman_houses"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nachman_hide",
+    "p_nachman_houses",
+    "p_nachman_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_nachman/plain #p_nachman_mistake": {
+   "authority": "rav_nachman",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_nachman_mistake"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nachman_hide",
+    "p_nachman_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_nachman/rashi #p_nachman_houses": {
+   "authority": "rav_nachman",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [
+    "p_nachman_houses"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nachman_houses",
+    "p_nachman_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rav_nachman/rashi #p_nachman_mistake": {
+   "authority": "rav_nachman",
+   "reader": "rashi",
+   "branch": null,
+   "kept": [
+    "p_nachman_mistake"
+   ],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_nachman_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rava/plain": {
+   "authority": "rava",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rava_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rema/plain": {
+   "authority": "rema",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "rows": [
+    "p_rema_charity",
+    "p_rema_condition",
+    "p_rema_extorted",
+    "p_rema_joke",
+    "p_rema_sale",
+    "p_rema_whoever"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rema_sale",
+     "p_rema_sale"
+    ],
+    [
+     "p_rema_sale",
+     "p_rema_extorted"
+    ],
+    [
+     "p_rema_sale",
+     "p_rema_whoever"
+    ],
+    [
+     "p_rema_sale",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_sale",
+     "p_rema_condition"
+    ],
+    [
+     "p_rema_sale",
+     "p_rema_joke"
+    ],
+    [
+     "p_rema_condition",
+     "p_rema_extorted"
+    ],
+    [
+     "p_rema_condition",
+     "p_rema_whoever"
+    ],
+    [
+     "p_rema_condition",
+     "p_rema_charity"
+    ],
+    [
+     "p_rema_joke",
+     "p_rema_extorted"
+    ],
+    [
+     "p_rema_joke",
+     "p_rema_whoever"
+    ],
+    [
+     "p_rema_joke",
+     "p_rema_charity"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "betrothal_joke.shown": "hidden",
+      "charity_by_thought.shown": "plain",
+      "vow_extorted.shown": "plain"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/beit_yosef": {
+   "authority": "ri",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_ri_charity"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ri/tosafot": {
+   "authority": "ri",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "shown"
+   ],
+   "rows": [
+    "p_ri_hide"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rif/plain": {
+   "authority": "rif",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_rif_need"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "ritva/plain": {
+   "authority": "ritva",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "compelled"
+   ],
+   "rows": [
+    "p_ritva_chametz",
+    "p_ritva_condition",
+    "p_ritva_extorted",
+    "p_ritva_get_unlawful",
+    "p_ritva_hide",
+    "p_ritva_oath",
+    "p_ritva_sale",
+    "p_ritva_sick",
+    "p_ritva_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_ritva_sale",
+     "p_ritva_sick"
+    ],
+    [
+     "p_ritva_sale",
+     "p_ritva_son"
+    ],
+    [
+     "p_ritva_sale",
+     "p_ritva_hide"
+    ],
+    [
+     "p_ritva_sale",
+     "p_ritva_get_unlawful"
+    ],
+    [
+     "p_ritva_sale",
+     "p_ritva_extorted"
+    ],
+    [
+     "p_ritva_sick",
+     "p_ritva_condition"
+    ],
+    [
+     "p_ritva_sick",
+     "p_ritva_oath"
+    ],
+    [
+     "p_ritva_sick",
+     "p_ritva_chametz"
+    ],
+    [
+     "p_ritva_son",
+     "p_ritva_condition"
+    ],
+    [
+     "p_ritva_son",
+     "p_ritva_oath"
+    ],
+    [
+     "p_ritva_son",
+     "p_ritva_chametz"
+    ],
+    [
+     "p_ritva_hide",
+     "p_ritva_condition"
+    ],
+    [
+     "p_ritva_hide",
+     "p_ritva_oath"
+    ],
+    [
+     "p_ritva_hide",
+     "p_ritva_chametz"
+    ],
+    [
+     "p_ritva_get_unlawful",
+     "p_ritva_condition"
+    ],
+    [
+     "p_ritva_get_unlawful",
+     "p_ritva_oath"
+    ],
+    [
+     "p_ritva_get_unlawful",
+     "p_ritva_chametz"
+    ],
+    [
+     "p_ritva_condition",
+     "p_ritva_extorted"
+    ],
+    [
+     "p_ritva_extorted",
+     "p_ritva_oath"
+    ],
+    [
+     "p_ritva_extorted",
+     "p_ritva_chametz"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "chametz_bitul.shown": "hidden",
+      "oath_by_thought.shown": "hidden",
+      "vow_extorted.shown": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "betrothal_condition.compelled": "free",
+      "chametz_bitul.compelled": "free",
+      "mavrachat.compelled": "forced",
+      "oath_by_thought.compelled": "free",
+      "sick_gift.compelled": "forced",
+      "son_reported_dead.compelled": "forced"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "role",
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/plain": {
+   "authority": "rosh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown"
+   ],
+   "rows": [
+    "p_rosh_gifts",
+    "p_rosh_hide",
+    "p_rosh_need",
+    "p_rosh_oath",
+    "p_rosh_sale",
+    "p_rosh_sick",
+    "p_rosh_son",
+    "p_rosh_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rosh_sale",
+     "p_rosh_sick"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_son"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_wife"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_hide"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_gifts"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_sick"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_son"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_wife"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_hide"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_gifts"
+    ],
+    [
+     "p_rosh_sick",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_son",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_wife",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_hide",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_oath",
+     "p_rosh_gifts"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "oath_by_thought.shown": "hidden",
+      "sale_no_need.shown": "hidden"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "all_to_wife.compelled": "forced",
+      "engagement_gifts.compelled": "forced",
+      "mavrachat.compelled": "forced",
+      "oath_by_thought.compelled": "free",
+      "sale_no_need.compelled": "free",
+      "sick_gift.compelled": "forced",
+      "son_reported_dead.compelled": "forced"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/beit_yosef": {
+   "authority": "rosh",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "field"
+   ],
+   "rows": [
+    "p_rosh_charity_taanit",
+    "p_rosh_gifts",
+    "p_rosh_hide",
+    "p_rosh_need_responsum",
+    "p_rosh_oath",
+    "p_rosh_sale",
+    "p_rosh_sick",
+    "p_rosh_son",
+    "p_rosh_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rosh_need_responsum",
+     "p_rosh_sale"
+    ],
+    [
+     "p_rosh_need_responsum",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_charity_taanit",
+     "p_rosh_sale"
+    ],
+    [
+     "p_rosh_charity_taanit",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_sick"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_son"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_wife"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_hide"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_gifts"
+    ],
+    [
+     "p_rosh_sick",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_son",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_wife",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_hide",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_oath",
+     "p_rosh_gifts"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "charity_by_thought.shown": "hidden",
+      "oath_by_thought.shown": "told_before",
+      "sale_no_need.shown": "hidden"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "all_to_wife.compelled": "forced",
+      "charity_by_thought.compelled": "forced",
+      "engagement_gifts.compelled": "forced",
+      "mavrachat.compelled": "forced",
+      "oath_by_thought.compelled": "free",
+      "sale_no_need.compelled": "forced",
+      "sick_gift.compelled": "forced",
+      "son_reported_dead.compelled": "forced"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "rosh/tur": {
+   "authority": "rosh",
+   "reader": "tur",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown"
+   ],
+   "rows": [
+    "p_rosh_charity",
+    "p_rosh_gifts",
+    "p_rosh_hide",
+    "p_rosh_need",
+    "p_rosh_oath",
+    "p_rosh_sale",
+    "p_rosh_sick",
+    "p_rosh_son",
+    "p_rosh_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_rosh_charity",
+     "p_rosh_sick"
+    ],
+    [
+     "p_rosh_charity",
+     "p_rosh_son"
+    ],
+    [
+     "p_rosh_charity",
+     "p_rosh_wife"
+    ],
+    [
+     "p_rosh_charity",
+     "p_rosh_hide"
+    ],
+    [
+     "p_rosh_charity",
+     "p_rosh_gifts"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_sick"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_son"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_wife"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_hide"
+    ],
+    [
+     "p_rosh_sale",
+     "p_rosh_gifts"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_sick"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_son"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_wife"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_hide"
+    ],
+    [
+     "p_rosh_need",
+     "p_rosh_gifts"
+    ],
+    [
+     "p_rosh_sick",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_son",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_wife",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_hide",
+     "p_rosh_oath"
+    ],
+    [
+     "p_rosh_oath",
+     "p_rosh_gifts"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "charity_by_thought.shown": "hidden",
+      "oath_by_thought.shown": "hidden",
+      "sale_no_need.shown": "hidden"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "all_to_wife.compelled": "forced",
+      "charity_by_thought.compelled": "free",
+      "engagement_gifts.compelled": "forced",
+      "mavrachat.compelled": "forced",
+      "oath_by_thought.compelled": "free",
+      "sale_no_need.compelled": "free",
+      "sick_gift.compelled": "forced",
+      "son_reported_dead.compelled": "forced"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/ri": {
+   "authority": "shmuel",
+   "reader": "ri",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "shown"
+   ],
+   "rows": [
+    "p_shmuel_hide"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/rosh": {
+   "authority": "shmuel",
+   "reader": "rosh",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_shmuel_oath"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shmuel/tosafot": {
+   "authority": "shmuel",
+   "reader": "tosafot",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [
+    "shown"
+   ],
+   "rows": [
+    "p_shmuel_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "shulchan_arukh/plain": {
+   "authority": "shulchan_arukh",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "rows": [
+    "p_sa_charity",
+    "p_sa_condition",
+    "p_sa_disclaimer",
+    "p_sa_extorted",
+    "p_sa_gifts",
+    "p_sa_hide",
+    "p_sa_mistaken",
+    "p_sa_need",
+    "p_sa_oath",
+    "p_sa_sale",
+    "p_sa_sick",
+    "p_sa_son",
+    "p_sa_whoever",
+    "p_sa_wife"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_sa_sale",
+     "p_sa_sick"
+    ],
+    [
+     "p_sa_sale",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_sale",
+     "p_sa_wife"
+    ],
+    [
+     "p_sa_sale",
+     "p_sa_hide"
+    ],
+    [
+     "p_sa_sale",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_sale",
+     "p_sa_whoever"
+    ],
+    [
+     "p_sa_sale",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_sale",
+     "p_sa_gifts"
+    ],
+    [
+     "p_sa_need",
+     "p_sa_sick"
+    ],
+    [
+     "p_sa_need",
+     "p_sa_son"
+    ],
+    [
+     "p_sa_need",
+     "p_sa_wife"
+    ],
+    [
+     "p_sa_need",
+     "p_sa_hide"
+    ],
+    [
+     "p_sa_need",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_need",
+     "p_sa_whoever"
+    ],
+    [
+     "p_sa_need",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_need",
+     "p_sa_gifts"
+    ],
+    [
+     "p_sa_sick",
+     "p_sa_mistaken"
+    ],
+    [
+     "p_sa_sick",
+     "p_sa_condition"
+    ],
+    [
+     "p_sa_sick",
+     "p_sa_disclaimer"
+    ],
+    [
+     "p_sa_sick",
+     "p_sa_oath"
+    ],
+    [
+     "p_sa_sick",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_son",
+     "p_sa_mistaken"
+    ],
+    [
+     "p_sa_son",
+     "p_sa_condition"
+    ],
+    [
+     "p_sa_son",
+     "p_sa_disclaimer"
+    ],
+    [
+     "p_sa_son",
+     "p_sa_oath"
+    ],
+    [
+     "p_sa_son",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_wife",
+     "p_sa_mistaken"
+    ],
+    [
+     "p_sa_wife",
+     "p_sa_condition"
+    ],
+    [
+     "p_sa_wife",
+     "p_sa_disclaimer"
+    ],
+    [
+     "p_sa_wife",
+     "p_sa_oath"
+    ],
+    [
+     "p_sa_wife",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_hide",
+     "p_sa_mistaken"
+    ],
+    [
+     "p_sa_hide",
+     "p_sa_condition"
+    ],
+    [
+     "p_sa_hide",
+     "p_sa_disclaimer"
+    ],
+    [
+     "p_sa_hide",
+     "p_sa_oath"
+    ],
+    [
+     "p_sa_hide",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_mistaken",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_mistaken",
+     "p_sa_whoever"
+    ],
+    [
+     "p_sa_mistaken",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_mistaken",
+     "p_sa_gifts"
+    ],
+    [
+     "p_sa_condition",
+     "p_sa_extorted"
+    ],
+    [
+     "p_sa_condition",
+     "p_sa_whoever"
+    ],
+    [
+     "p_sa_condition",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_condition",
+     "p_sa_gifts"
+    ],
+    [
+     "p_sa_extorted",
+     "p_sa_disclaimer"
+    ],
+    [
+     "p_sa_extorted",
+     "p_sa_oath"
+    ],
+    [
+     "p_sa_extorted",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_disclaimer",
+     "p_sa_whoever"
+    ],
+    [
+     "p_sa_disclaimer",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_disclaimer",
+     "p_sa_gifts"
+    ],
+    [
+     "p_sa_whoever",
+     "p_sa_oath"
+    ],
+    [
+     "p_sa_whoever",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_oath",
+     "p_sa_charity"
+    ],
+    [
+     "p_sa_oath",
+     "p_sa_gifts"
+    ],
+    [
+     "p_sa_charity",
+     "p_sa_gifts"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown",
+      "field"
+     ],
+     "fill": {
+      "oath_by_thought.shown": "hidden",
+      "vow_extorted.shown": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field",
+      "compelled"
+     ],
+     "fill": {
+      "oath_by_thought.compelled": "free",
+      "prior_disclaimer.compelled": "free",
+      "vow_whoever_comes.compelled": "forced"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "shown",
+      "compelled"
+     ],
+     "fill": {
+      "charity_by_thought.compelled": "forced",
+      "charity_by_thought.shown": "told_before",
+      "oath_by_thought.shown": "hidden",
+      "sale_no_need.shown": "hidden",
+      "vow_extorted.shown": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "role",
+      "shown"
+     ],
+     "fill": {
+      "charity_by_thought.shown": "plain",
+      "oath_by_thought.shown": "hidden",
+      "sale_no_need.shown": "hidden",
+      "vow_extorted.shown": "plain"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "role",
+      "compelled"
+     ],
+     "fill": {
+      "all_to_wife.compelled": "forced",
+      "betrothal_condition.compelled": "free",
+      "betrothal_mistaken.compelled": "free",
+      "charity_by_thought.compelled": "free",
+      "engagement_gifts.compelled": "forced",
+      "mavrachat.compelled": "forced",
+      "oath_by_thought.compelled": "forced",
+      "prior_disclaimer.compelled": "free",
+      "sale_no_need.compelled": "free",
+      "sick_gift.compelled": "forced",
+      "son_reported_dead.compelled": "forced",
+      "vow_whoever_comes.compelled": "forced"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "smag/beit_yosef": {
+   "authority": "smag",
+   "reader": "beit_yosef",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_smag_wheat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tanna_kamma_bb_146b/rashbam": {
+   "authority": "tanna_kamma_bb_146b",
+   "reader": "rashbam",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tk_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain #p_tosafot_wheat": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_tosafot_wheat"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "compelled"
+   ],
+   "rows": [
+    "p_tosafot_extorted",
+    "p_tosafot_four_vows",
+    "p_tosafot_need",
+    "p_tosafot_sale",
+    "p_tosafot_son",
+    "p_tosafot_wheat"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_sale",
+     "p_tosafot_son"
+    ],
+    [
+     "p_tosafot_sale",
+     "p_tosafot_extorted"
+    ],
+    [
+     "p_tosafot_sale",
+     "p_tosafot_four_vows"
+    ],
+    [
+     "p_tosafot_sale",
+     "p_tosafot_wheat"
+    ],
+    [
+     "p_tosafot_need",
+     "p_tosafot_son"
+    ],
+    [
+     "p_tosafot_need",
+     "p_tosafot_extorted"
+    ],
+    [
+     "p_tosafot_need",
+     "p_tosafot_four_vows"
+    ],
+    [
+     "p_tosafot_need",
+     "p_tosafot_wheat"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "sale_no_need.shown": "told_before",
+      "vow_extorted.shown": "hidden",
+      "vow_wheat_bread.shown": "hidden"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot/plain #p_tosafot_wheat_plain": {
+   "authority": "tosafot",
+   "reader": "plain",
+   "branch": null,
+   "kept": [
+    "p_tosafot_wheat_plain"
+   ],
+   "paired": false,
+   "verdict": "fits_if_filled",
+   "declared": [
+    "shown",
+    "compelled"
+   ],
+   "rows": [
+    "p_tosafot_extorted",
+    "p_tosafot_four_vows",
+    "p_tosafot_need",
+    "p_tosafot_sale",
+    "p_tosafot_son"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_sale",
+     "p_tosafot_son"
+    ],
+    [
+     "p_tosafot_sale",
+     "p_tosafot_extorted"
+    ],
+    [
+     "p_tosafot_sale",
+     "p_tosafot_four_vows"
+    ],
+    [
+     "p_tosafot_need",
+     "p_tosafot_son"
+    ],
+    [
+     "p_tosafot_need",
+     "p_tosafot_extorted"
+    ],
+    [
+     "p_tosafot_need",
+     "p_tosafot_four_vows"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "shown"
+     ],
+     "fill": {
+      "sale_no_need.shown": "told_before",
+      "vow_extorted.shown": "hidden"
+     },
+     "degenerate": false
+    },
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tosafot_rid/plain": {
+   "authority": "tosafot_rid",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "fits",
+   "declared": [
+    "shown",
+    "field"
+   ],
+   "rows": [
+    "p_tosafot_rid_condition",
+    "p_tosafot_rid_gift",
+    "p_tosafot_rid_hide",
+    "p_tosafot_rid_need",
+    "p_tosafot_rid_sale",
+    "p_tosafot_rid_sick",
+    "p_tosafot_rid_teruma_slip"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [
+    [
+     "p_tosafot_rid_sale",
+     "p_tosafot_rid_gift"
+    ],
+    [
+     "p_tosafot_rid_sale",
+     "p_tosafot_rid_sick"
+    ],
+    [
+     "p_tosafot_rid_sale",
+     "p_tosafot_rid_hide"
+    ],
+    [
+     "p_tosafot_rid_need",
+     "p_tosafot_rid_gift"
+    ],
+    [
+     "p_tosafot_rid_need",
+     "p_tosafot_rid_sick"
+    ],
+    [
+     "p_tosafot_rid_need",
+     "p_tosafot_rid_hide"
+    ],
+    [
+     "p_tosafot_rid_gift",
+     "p_tosafot_rid_condition"
+    ],
+    [
+     "p_tosafot_rid_gift",
+     "p_tosafot_rid_teruma_slip"
+    ],
+    [
+     "p_tosafot_rid_sick",
+     "p_tosafot_rid_condition"
+    ],
+    [
+     "p_tosafot_rid_sick",
+     "p_tosafot_rid_teruma_slip"
+    ],
+    [
+     "p_tosafot_rid_hide",
+     "p_tosafot_rid_condition"
+    ],
+    [
+     "p_tosafot_rid_hide",
+     "p_tosafot_rid_teruma_slip"
+    ]
+   ],
+   "minimal": [
+    {
+     "S": [
+      "field"
+     ],
+     "fill": {},
+     "degenerate": false
+    },
+    {
+     "S": [
+      "compelled"
+     ],
+     "fill": {
+      "betrothal_condition.compelled": "free",
+      "gift_land_israel.compelled": "forced",
+      "mavrachat.compelled": "forced",
+      "sale_no_need.compelled": "free",
+      "sick_gift.compelled": "forced",
+      "teruma_slip.compelled": "free"
+     },
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "tur/plain": {
+   "authority": "tur",
+   "reader": "plain",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_tur_disclaimer",
+    "p_tur_need",
+    "p_tur_sale"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  },
+  "view_bb_151a_hide/rav_huna_b_r_yehoshua": {
+   "authority": "view_bb_151a_hide",
+   "reader": "rav_huna_b_r_yehoshua",
+   "branch": null,
+   "kept": [],
+   "paired": false,
+   "verdict": "one_stance",
+   "declared": [],
+   "rows": [
+    "p_view_hide_acquires"
+   ],
+   "unplaced": [],
+   "clashing_pairs": [],
+   "minimal": [
+    {
+     "S": [],
+     "fill": {},
+     "degenerate": false
+    }
+   ],
+   "core": []
+  }
+ },
+ "contradicts": {
+  "l_nachman_kashya": {
+   "kind": "dropped_end",
+   "row": "p_nachman_debt_first",
+   "separation": "if_filled",
+   "fills": {
+    "wife_and_debt.shown": "hidden"
+   },
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "schema",
+    "against": [],
+    "fills": [
+     "wife_and_debt.shown"
+    ]
+   }
+  },
+  "l_rosh_charity_two": {
+   "kind": "unresolved",
+   "separation": "outside_schema"
+  },
+  "l_rosh_need_kashya": {
+   "kind": "unresolved",
+   "separation": "outside_schema"
+  },
+  "l_shmuel_kashya": {
+   "kind": "not_a_stance_clash"
+  },
+  "l_tosafot_wheat_kashya": {
+   "kind": "dropped_end",
+   "row": "p_tosafot_wheat_question",
+   "separation": "outside_schema",
+   "reinstated": {
+    "kind": "conflicts_unless_filled",
+    "on": "named",
+    "against": [],
+    "fills": [
+     "vow_wheat_bread.shown"
+    ]
+   }
+  }
+ },
+ "drops": [
+  {
+   "row": "p_baraita_court_first",
+   "frame": "baraita_nedarim_25a/plain",
+   "reading": {
+    "authority": "baraita_nedarim_25a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "role",
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_baraita_get_first",
+   "frame": "baraita_kiddushin_50a_press/plain",
+   "reading": {
+    "authority": "baraita_kiddushin_50a_press",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "role",
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_baraita_offering_first",
+   "frame": "baraita_kiddushin_50a_press/plain",
+   "reading": {
+    "authority": "baraita_kiddushin_50a_press",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "role",
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_chachamim_hide_first",
+   "frame": "chachamim_ketubot_79a/plain",
+   "reading": {
+    "authority": "chachamim_ketubot_79a",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "role",
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_condition_abaye",
+   "frame": "mishna_kiddushin_49b/abaye",
+   "reading": {
+    "authority": "mishna_kiddushin_49b",
+    "reader": "abaye",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "role",
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_mishna_mistaken_yosef",
+   "frame": "mishna_kiddushin_62a/rav_yosef",
+   "reading": {
+    "authority": "mishna_kiddushin_62a",
+    "reader": "rav_yosef",
+    "branch": null,
+    "kept": [],
+    "paired": true
+   },
+   "kind": "no_conflict",
+   "S": [
+    "role",
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_nachman_debt_first",
+   "frame": "rav_nachman/plain #p_nachman_houses",
+   "reading": {
+    "authority": "rav_nachman",
+    "reader": "plain",
+    "branch": null,
+    "kept": [
+     "p_nachman_houses"
+    ],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "role",
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "on": "schema",
+   "fill": {
+    "wife_and_debt.shown": "hidden"
+   },
+   "core": []
+  },
+  {
+   "row": "p_papa_field",
+   "frame": "rav_papa/plain",
+   "reading": {
+    "authority": "rav_papa",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "no_conflict",
+   "S": [
+    "role",
+    "shown",
+    "field",
+    "compelled"
+   ],
+   "on": "schema",
+   "fill": {},
+   "core": []
+  },
+  {
+   "row": "p_ritva_get_first",
+   "frame": "ritva/plain",
+   "reading": {
+    "authority": "ritva",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts",
+   "S": [
+    "shown",
+    "compelled"
+   ],
+   "on": "named",
+   "fill": {},
+   "core": [
+    [
+     "p_ritva_get_first",
+     "p_ritva_get_unlawful"
+    ]
+   ]
+  },
+  {
+   "row": "p_tosafot_wheat_question",
+   "frame": "tosafot/plain",
+   "reading": {
+    "authority": "tosafot",
+    "reader": "plain",
+    "branch": null,
+    "kept": [],
+    "paired": false
+   },
+   "kind": "conflicts_unless_filled",
+   "S": [
+    "shown",
+    "compelled"
+   ],
+   "on": "named",
+   "fill": {
+    "vow_wheat_bread.shown": "hidden"
+   },
+   "core": []
+  }
+ ],
+ "fill_queue": [
+  {
+   "slot": "vow_extorted.shown",
+   "value": "plain",
+   "needed_by": [
+    "meiri/plain",
+    "rambam/plain",
+    "rashba/beit_yosef",
+    "rema/plain",
+    "ritva/plain",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "oath_by_thought.shown",
+   "value": "hidden",
+   "needed_by": [
+    "rambam/plain",
+    "ritva/plain",
+    "rosh/plain",
+    "rosh/tur",
+    "shulchan_arukh/plain"
+   ]
+  },
+  {
+   "slot": "sale_no_need.shown",
+   "value": "hidden",
+   "needed_by": [
+    "meiri/plain",
+    "rambam/plain",
+    "rosh/plain",
+    "rosh/beit_yosef",
+    "rosh/tur"
+   ]
+  },
+  {
+   "slot": "vow_extorted.shown",
+   "value": "hidden",
+   "needed_by": [
+    "ran/plain",
+    "rashba/plain",
+    "tosafot/plain #p_tosafot_wheat",
+    "tosafot/plain #p_tosafot_wheat_plain"
+   ]
+  },
+  {
+   "slot": "chametz_bitul.shown",
+   "value": "hidden",
+   "needed_by": [
+    "ran/plain",
+    "ritva/plain"
+   ]
+  },
+  {
+   "slot": "charity_by_thought.shown",
+   "value": "hidden",
+   "needed_by": [
+    "rosh/beit_yosef",
+    "rosh/tur"
+   ]
+  },
+  {
+   "slot": "oath_by_thought.shown",
+   "value": "told_before",
+   "needed_by": [
+    "ran/plain",
+    "rosh/beit_yosef"
+   ]
+  },
+  {
+   "slot": "oath_private_meaning.shown",
+   "value": "told_before",
+   "needed_by": [
+    "ran/plain",
+    "rashba/plain"
+   ]
+  },
+  {
+   "slot": "sale_no_need.shown",
+   "value": "told_before",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_wheat",
+    "tosafot/plain #p_tosafot_wheat_plain"
+   ]
+  },
+  {
+   "slot": "betrothal_joke.shown",
+   "value": "hidden",
+   "needed_by": [
+    "rema/plain"
+   ]
+  },
+  {
+   "slot": "charity_by_thought.shown",
+   "value": "plain",
+   "needed_by": [
+    "rema/plain"
+   ]
+  },
+  {
+   "slot": "oath_private_meaning.shown",
+   "value": "hidden",
+   "needed_by": [
+    "rashba/beit_yosef"
+   ]
+  },
+  {
+   "slot": "vow_wheat_bread.shown",
+   "value": "hidden",
+   "needed_by": [
+    "tosafot/plain #p_tosafot_wheat"
+   ]
+  }
+ ]
+}

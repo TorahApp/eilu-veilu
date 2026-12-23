@@ -1,0 +1,137 @@
+{
+ "case": {
+  "id": "oath_private_meaning",
+  "title": "Swore by a private meaning",
+  "summary": "He swore to something impossible, such as a camel flying in the air, or as many people on the road as left Egypt. Do we say that he swore by a meaning of his own, a large bird that he calls a camel, or ants that he calls by that name?",
+  "refs": [
+   "Shevuot 29a:9",
+   "Shevuot 29a:10",
+   "Shevuot 29a:11",
+   "Nedarim 24b:7",
+   "Nedarim 25a:1",
+   "Nedarim 25a:2",
+   "Nedarim 25a:3",
+   "Nedarim 25a:4"
+  ],
+  "features": {
+   "role": "limits",
+   "field": "vow"
+  },
+  "features_note": "'Perhaps he saw a large bird and called it a camel, and when he swore he swore by his own mind' (Shevuot 29a:9). `shown` is blank: the Gemara does not say how we would know his meaning."
+ },
+ "positions": [
+  {
+   "id": "p_ashi_meaning",
+   "authority": "rav_ashi",
+   "case": "oath_private_meaning",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Nedarim 25a:1"
+   ],
+   "quote_he": "כי משתבע — אדעתא דידן משתבע",
+   "note": "He answers Ravina: one who swears does so by our understanding, and we do not think of ants. The Rashba proves from this passage that words in the heart are not words (Kiddushin 50a:3)."
+  },
+  {
+   "id": "p_baraita_court_first",
+   "authority": "baraita_nedarim_25a",
+   "case": "oath_private_meaning",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 25a:3",
+    "Nedarim 25a:2"
+   ],
+   "quote_he": "מכלל דעביד אינש דמשתבע אדעתא דנפשיה",
+   "note": "The court warns him that he swears by its mind and not by a condition in his heart. So without the warning, it seems, he would swear by his own."
+  },
+  {
+   "id": "p_baraita_court",
+   "authority": "baraita_nedarim_25a",
+   "case": "oath_private_meaning",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Nedarim 25a:4",
+    "Shevuot 29a:11"
+   ],
+   "quote_he": "לא, לאפוקי מקניא דרבא",
+   "note": "The warning is against a trick like the cane in Rava's court: the debtor put the coins in a hollow cane, gave it to the creditor to hold, and swore that he had given him what he owed."
+  },
+  {
+   "id": "p_ran_meaning",
+   "authority": "ran",
+   "case": "oath_private_meaning",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Ran on Nedarim 25a:1:1"
+   ],
+   "quote_he": "אינו נשבע על מה שיש בלבו אלא על דעתינו",
+   "note": "Even if we did not tell him so."
+  },
+  {
+   "id": "p_rashba_meaning",
+   "authority": "rashba",
+   "case": "oath_private_meaning",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rashba on Kiddushin 50a:3"
+   ],
+   "quote_he": "דאדרבה מהתם משמע דדברים שבלב אינן דברים",
+   "note": "If not for a trick like the cane, the court would not need to warn him. And one who swears about the camel is not in court, yet we follow our understanding and not his."
+  },
+  {
+   "id": "p_rambam_meaning",
+   "authority": "rambam",
+   "case": "oath_private_meaning",
+   "stance": "not_this_principle",
+   "conditions": "When he swears by the mind of others, or in court.",
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Oaths 2:15",
+    "Mishneh Torah, Oaths 2:16"
+   ],
+   "quote_he": "אין זה יכול לומר כך וכך היה בלבי",
+   "note": "His reason is another: he said that he swears by their mind, so their heart stands in place of his."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_court_answer",
+   "type": "defeats_inference",
+   "from": "p_baraita_court",
+   "to": "p_baraita_court_first",
+   "refs": [
+    "Nedarim 25a:4"
+   ],
+   "quote_he": "לא, לאפוקי מקניא דרבא",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rashba_ashi",
+   "type": "follows_from",
+   "from": "p_rashba_meaning",
+   "to": "p_ashi_meaning",
+   "refs": [
+    "Rashba on Kiddushin 50a:3"
+   ],
+   "quote_he": "והכי נמי איתא בנדרים",
+   "evidence": "explicit"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "case": {
+  "id": "prior_disclaimer",
+  "title": "Secretly cancelled vow beforehand",
+  "summary": "Before vowing he thought to himself that the vow should be no vow, and then he vowed in plain words.",
+  "refs": [
+   "Shulchan Arukh, Yoreh De'ah 211:1",
+   "Rosh on Nedarim 3:4:1"
+  ],
+  "features": {
+   "role": "limits",
+   "shown": "hidden",
+   "field": "vow"
+  },
+  "features_note": "'If he thought so in his heart' (Yoreh De'ah 211:1). R. Eliezer of Metz contrasts it with one who cancelled in public, whose thought is evident (Rosh on Nedarim 3:4:1)."
+ },
+ "positions": [
+  {
+   "id": "p_metz_disclaimer",
+   "authority": "r_eliezer_metz",
+   "case": "prior_disclaimer",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "shown": [
+      "hidden"
+     ]
+    },
+    "ein": {
+     "shown": [
+      "told_before"
+     ]
+    },
+    "text": "If he cancelled privately, his thought at the time of the vow does not count. If he cancelled in public, it is evident and counts."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rosh",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rosh on Nedarim 3:4:1"
+   ],
+   "quote_he": "אע\"פ שחשב בלבו שנדר על דעת תנאו הוו דברים בלב ולא מוכיחים ולא הוו דברים",
+   "note": "He explains why the Gemara (Nedarim 23b) did not have the man cancel his vow in a whisper."
+  },
+  {
+   "id": "p_tur_disclaimer",
+   "authority": "tur",
+   "case": "prior_disclaimer",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Yoreh Deah 211:1"
+   ],
+   "quote_he": "אבל אם חשב כך בלבו או שאומר בלחש הוי דברים שבלב ואינם מבטלים הנדר שהוציא בשפתיו",
+   "note": "A whisper is no better than a thought."
+  },
+  {
+   "id": "p_sa_disclaimer",
+   "authority": "shulchan_arukh",
+   "case": "prior_disclaimer",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 211:1",
+    "Shulchan Arukh, Yoreh De'ah 210:3"
+   ],
+   "quote_he": "אבל אם חשב כך בלבו הוי דברים שבלב ואינם מבטלים הנדר שהוציא בשפתיו",
+   "note": "He gives the rule about a whisper as 'some say'. Taking a vow back in one's heart, just after it, does not help either (210:3)."
+  }
+ ],
+ "links": []
+}

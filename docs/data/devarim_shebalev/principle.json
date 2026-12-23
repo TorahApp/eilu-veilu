@@ -1,0 +1,502 @@
+{
+ "id": "devarim_shebalev",
+ "he": "דברים שבלב אינם דברים",
+ "en": "Words in the heart are not words (devarim she-balev einam devarim): when what a person thought, and did not say, would undo or limit what he said or did, does his thought count? Yes: the rule holds. His thought does not count, because he did not say it, and what he said or did stands. No: his thought counts even against his words or his act, because the circumstances make it plain to everyone, or because he was forced. Some call this an exception to the rule; others say that what everyone knows is not words in the heart at all. Outside the rule, and marked as not this principle: a slip of the tongue, where he never meant to say those words; a word that bears two meanings, for one who says that his heart only explains it; and thought that needs no words because the Torah says so, as in teruma, offerings and annulling chametz. Such a row does not reject Rava. Where an authority does weigh such a case by this rule, as with charity, the row keeps a yes or a no and says why. Oaths are a yes, since the Rosh and the Ritva call what was never said words in the heart, though Shmuel's own reason is a verse. Each condition gives the limit that the text itself states. The map covers sale and gift, betrothal and divorce, vows and oaths, offerings, teruma and charity, and giving up chametz. Left out: the intent needed to fulfil a commandment (its own principle, kavana); intent in forbidden labour; an undertaking he did not mean seriously (asmachta, its own principle); thoughts during the Temple service (pigul); one who revealed his mind in hints, such as a husband who shows that he regrets a get; and a gift whose deed is written in hiding (matanta temirta).",
+ "stances": [
+  "yesh",
+  "ein",
+  "split",
+  "safek"
+ ],
+ "feature_schema": {
+  "role": [
+   "limits",
+   "explains",
+   "slip",
+   "alone"
+  ],
+  "shown": [
+   "plain",
+   "told_before",
+   "hidden"
+  ],
+  "field": [
+   "sale",
+   "gift",
+   "betrothal",
+   "get",
+   "vow",
+   "holy",
+   "charity",
+   "chametz"
+  ],
+  "compelled": [
+   "forced",
+   "free"
+  ]
+ },
+ "feature_labels": {
+  "role": {
+   "label": "what his thought would do",
+   "values": {
+    "limits": "limit or undo what he said or did",
+    "explains": "choose a meaning that his words can bear",
+    "slip": "undo words that his tongue slipped into",
+    "alone": "take effect with no words"
+   }
+  },
+  "shown": {
+   "label": "how his intent is known",
+   "values": {
+    "plain": "plain to everyone from the facts (אומדנא דמוכח)",
+    "told_before": "known beforehand, but not said at the act",
+    "hidden": "only he says so"
+   }
+  },
+  "field": {
+   "label": "area of law",
+   "values": {
+    "sale": "a sale (מכר)",
+    "gift": "a gift (מתנה)",
+    "betrothal": "betrothal (קידושין)",
+    "get": "a get (גיטין)",
+    "vow": "vows and oaths (נדרים, שבועות)",
+    "holy": "offerings, teruma, Temple property (קדשים, תרומה)",
+    "charity": "charity (צדקה)",
+    "chametz": "giving up chametz (ביטול חמץ)"
+   }
+  },
+  "compelled": {
+   "label": "was he forced",
+   "values": {
+    "forced": "forced (אנוס)",
+    "free": "not forced"
+   }
+  }
+ },
+ "search_terms": [
+  "דברים? ?שבלבו?",
+  "ה?דברים (?:אלו )?שבלב",
+  "פיו ולבו",
+  "גמר בלבו",
+  "(?:היה|היתה|והיה|ובלבו?|בלבו) ?בלב[וי]",
+  "או?מדי?[ןם]? דעת",
+  "או?מדנא",
+  "מבטל[וה]? בלבו",
+  "יבטלו? בלבו",
+  "(?:יבטלנו|שיבטל החמץ) בלבו",
+  "תרומה במחשבתו",
+  "מברחת",
+  "חשב בלבו ליתן",
+  "חשב כך בלבו",
+  "או?מדין דעת",
+  "עושין על פי האמד",
+  "הולכי[ןם] אחר הענין"
+ ],
+ "cases": [
+  "sale_land_israel",
+  "sale_no_need",
+  "gift_land_israel",
+  "sick_gift",
+  "son_reported_dead",
+  "all_to_wife",
+  "wife_and_debt",
+  "mavrachat",
+  "offering_forced",
+  "get_forced",
+  "betrothal_mistaken",
+  "betrothal_condition",
+  "messenger_purse",
+  "betrothal_joke",
+  "vow_extorted",
+  "prior_disclaimer",
+  "vow_whoever_comes",
+  "four_vows",
+  "vow_sea_cherem",
+  "vow_wheat_bread",
+  "oath_slip",
+  "teruma_slip",
+  "passover_two_groups",
+  "oath_by_thought",
+  "oath_private_meaning",
+  "offering_by_thought",
+  "teruma_by_thought",
+  "charity_by_thought",
+  "chametz_bitul",
+  "engagement_gifts"
+ ],
+ "open_questions": [
+  {
+   "q": "What is the line between a proof from the circumstances that counts and one that does not? Tosafot Rid divides by field: a gift is undone by what everyone knows, a sale is not. The Ran and the Rosh divide by how strong the proof is. The Rema writes that a clear proof undoes a sale too, and adds a view that in a gift even words in the heart are words.",
+   "refs": [
+    "Tosafot Rid on Kiddushin 49b:2",
+    "Ran on Kiddushin 20b:18",
+    "Rosh on Ketubot 11:7:1",
+    "Shulchan Arukh, Choshen Mishpat 207:4"
+   ]
+  },
+  {
+   "q": "Must one who sold for a need that then passed have said so at the sale? The Rosh requires it in his rulings, and in a responsum he counts this among the cases where nothing need be said. The Beit Yosef leaves it as needing study.",
+   "refs": [
+    "Rosh on Ketubot 11:7:1",
+    "Beit Yosef, Choshen Mishpat 207:7:1"
+   ]
+  },
+  {
+   "q": "Do gifts that are voided by what the giver must have meant belong to this rule at all? Tosafot in Bava Batra write that it needs study, though in Kiddushin they set those gifts beside Rava's ruling.",
+   "refs": [
+    "Tosafot on Bava Batra 146b:4:1",
+    "Tosafot on Kiddushin 49b:13:1"
+   ]
+  },
+  {
+   "q": "R. Akiva is said, in tractate Kallah, to have sworn with his lips and cancelled it in his heart. Rabbeinu Tam: he was under compulsion. The Ramban: he said it, but too low to hear. The Meiri says on Kiddushin that there was no compulsion and it was to settle the law, and on Nedarim that this need was itself a kind of compulsion. We have not mapped it as a case, since tractate Kallah was not read in its own text.",
+   "refs": [
+    "Ran on Kiddushin 20b:18",
+    "Ritva on Kiddushin 50a:7",
+    "Tosafot on Nedarim 28a:5:1",
+    "Meiri on Kiddushin 49b:8",
+    "Meiri on Nedarim 28a:2"
+   ]
+  },
+  {
+   "q": "Does the Rambam learn from the Mishna on a condition in betrothal that words in the heart are not words? He gives that as the reason (Marriage 8:2), though the Gemara turns that proof aside: she cannot uproot a condition that was stated.",
+   "refs": [
+    "Mishneh Torah, Marriage 8:2",
+    "Kiddushin 50a:5"
+   ]
+  },
+  {
+   "q": "A sick man who recovers after giving everything to the Temple, or making it ownerless, or giving it to the poor: does his unspoken intent undo that too? The Gemara leaves it unresolved. It is not mapped here.",
+   "refs": [
+    "Bava Batra 148b:13",
+    "Bava Batra 148b:14",
+    "Bava Batra 148b:16"
+   ]
+  },
+  {
+   "q": "Whose words end Even HaEzer 38:24, on the man who thought that she was a priest's daughter? Our text prints them after the Rema's gloss. The Tur has the same words in his own text (38:1), and the Chelkat Mechokek explains them and points to the Rambam (38:38), so they may well be the Shulchan Arukh's. We filed them under him, with this doubt noted.",
+   "refs": [
+    "Shulchan Arukh, Even HaEzer 38:24",
+    "Tur, Even HaEzer 38:1",
+    "Chelkat Mechokek 38:38"
+   ]
+  },
+  {
+   "q": "A husband says words that uphold his wife's vow, only to vex her. A source note in the Rema says that the Maharik (shoresh 50) proves from the vow to extortioners that his words stand, since words in the heart are not words; the note's writer learns it from a plain Gemara instead. We have not read the Maharik himself, so it is not mapped as a case.",
+   "refs": [
+    "Shulchan Arukh, Yoreh De'ah 234:37"
+   ]
+  }
+ ],
+ "excluded_hits": [
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 410:1",
+   "reason": "Acquiring a Sabbath base by setting out toward it: a rule of eruv, where his resolve joins an act and contradicts no words."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 410:2",
+   "reason": "Acquiring a Sabbath base by setting out toward it: a rule of eruv, where his resolve joins an act and contradicts no words."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 413:1",
+   "reason": "Acquiring a Sabbath base by setting out toward it: a rule of eruv, where his resolve joins an act and contradicts no words."
+  },
+  {
+   "ref": "Mishneh Torah, Eruvin 7:2",
+   "reason": "Acquiring a Sabbath base by setting out toward it: a rule of eruv, where his resolve joins an act and contradicts no words."
+  },
+  {
+   "ref": "Mishneh Torah, Eruvin 7:9",
+   "reason": "Acquiring a Sabbath base by setting out toward it: a rule of eruv, where his resolve joins an act and contradicts no words."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 228:50",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Orach Chayim 324:2",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 8:1",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 163:6",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 263:1",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 286:3",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 297:1",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Mishneh Torah, Borrowing and Deposit 6:4",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 15:3",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 15:4",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 61:9",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 334:45",
+   "reason": "A judge's or assessor's estimate of facts or amounts, not what someone meant and did not say."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:24",
+   "reason": "A husband's power over his wife's vows: annulling needs speech, and cancelling by making her act does not. It is his power over her words, not his own words."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:40",
+   "reason": "A husband's power over his wife's vows: annulling needs speech, and cancelling by making her act does not. It is his power over her words, not his own words."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 13:7",
+   "reason": "A husband's power over his wife's vows: annulling needs speech, and cancelling by making her act does not. It is his power over her words, not his own words."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 13:8",
+   "reason": "A husband's power over his wife's vows: annulling needs speech, and cancelling by making her act does not. It is his power over her words, not his own words."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 13:19",
+   "reason": "A husband's power over his wife's vows: annulling needs speech, and cancelling by making her act does not. It is his power over her words, not his own words."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:54",
+   "reason": "A husband's power over his wife's vows: annulling needs speech, and cancelling by making her act does not. It is his power over her words, not his own words."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 13:13",
+   "reason": "A husband's power over his wife's vows: annulling needs speech, and cancelling by making her act does not. It is his power over her words, not his own words."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 12:18",
+   "reason": "A husband's power over his wife's vows: annulling needs speech, and cancelling by making her act does not. It is his power over her words, not his own words."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 251:5",
+   "reason": "To whom a gift or pledge was meant to go when the words leave it open: filling in a gap, not setting words aside."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 247:2",
+   "reason": "To whom a gift or pledge was meant to go when the words leave it open: filling in a gap, not setting words aside."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 6:14",
+   "reason": "To whom a gift or pledge was meant to go when the words leave it open: filling in a gap, not setting words aside."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 253:29",
+   "reason": "To whom a gift or pledge was meant to go when the words leave it open: filling in a gap, not setting words aside."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 7:7",
+   "reason": "To whom a gift or pledge was meant to go when the words leave it open: filling in a gap, not setting words aside."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 267:73",
+   "reason": "Words that free a slave fully, said with full intent: here heart and words agree."
+  },
+  {
+   "ref": "Mishneh Torah, Slaves 8:17",
+   "reason": "Words that free a slave fully, said with full intent: here heart and words agree."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 331:95",
+   "reason": "A buyer's resolve to take produce, and whether that makes it liable to tithes."
+  },
+  {
+   "ref": "Mishneh Torah, Tithes 5:1",
+   "reason": "A buyer's resolve to take produce, and whether that makes it liable to tithes."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 25:8",
+   "reason": "Relations after he has resolved to divorce her: a rule of conduct."
+  },
+  {
+   "ref": "Mishneh Torah, Forbidden Intercourse 21:12",
+   "reason": "Relations after he has resolved to divorce her: a rule of conduct."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 107:3",
+   "reason": "The wife is taken to have given up her marriage settlement for the honour of the gift: what she waived, not a gift undone."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 6:8",
+   "reason": "The wife is taken to have given up her marriage settlement for the honour of the gift: what she waived, not a gift undone."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 113:1",
+   "reason": "How much a dead father would have given for his daughter's dowry: an estimate of an amount."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 113:2",
+   "reason": "How much a dead father would have given for his daughter's dowry: an estimate of an amount."
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 20:3",
+   "reason": "How much a dead father would have given for his daughter's dowry: an estimate of an amount."
+  },
+  {
+   "ref": "Mishneh Torah, Marriage 20:12",
+   "reason": "How much a dead father would have given for his daughter's dowry: an estimate of an amount."
+  },
+  {
+   "ref": "Shulchan Arukh, Even HaEzer 141:26",
+   "reason": "Words added to a deed or a deal to show that he meant it: intent that is spoken."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 5:13",
+   "reason": "Words added to a deed or a deal to show that he meant it: intent that is spoken."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 60:1",
+   "reason": "One who gave away all his property and kept nothing: 'it is plain from the circumstances that he did it to hide it' from creditors. His purpose only takes away the buyers' protection from the creditor. It does not undo the gift between him and the one who received it."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 225:3",
+   "reason": "Which accidents a stated undertaking covers: the ones principle maps it."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 19:6",
+   "reason": "Which accidents a stated undertaking covers: the ones principle maps it."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 281:10",
+   "reason": "Four sisters each gave her share to the others to keep it from a brother. The gloss says that here we do not go by what they must have meant; it is a question of the order of deaths, not mapped here."
+  },
+  {
+   "ref": "Mishneh Torah, Repentance 2:2",
+   "reason": "Repentance, and whether atonement works for one who rejects it: the inner act itself."
+  },
+  {
+   "ref": "Mishneh Torah, Repentance 2:3",
+   "reason": "Repentance, and whether atonement works for one who rejects it: the inner act itself."
+  },
+  {
+   "ref": "Mishneh Torah, Blessings 4:7",
+   "reason": "Deciding to eat again after one had decided to stop: whether a new blessing is needed."
+  },
+  {
+   "ref": "Mishneh Torah, Blessings 11:15",
+   "reason": "The blessing over removing chametz is said before the search, since the search begins when he resolved to annul: a rule of blessings."
+  },
+  {
+   "ref": "Mishneh Torah, Leavened and Unleavened Bread 3:8",
+   "reason": "Chametz he had in mind and forgot to remove: the words mean that he remembered it."
+  },
+  {
+   "ref": "Mishneh Torah, Fasts 1:10",
+   "reason": "Accepting a run of fasts: a rule of accepting a fast."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 2:12",
+   "reason": "The slip of the tongue as a claim against lashes, and when he is believed. The rule itself is cited from Oaths 2:11."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 2:15",
+   "reason": "One who swears 'by your intent' has set his heart aside: their intent counts in place of his."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 2:17",
+   "reason": "One whose mouth and heart agreed and who then took the oath back at once: a rule of taking back. The Kesef Mishneh (2:19:3) rests on our rule that taking it back in the heart does nothing; it is not mapped as a case."
+  },
+  {
+   "ref": "Mishneh Torah, Oaths 3:5",
+   "reason": "An exaggeration that nobody takes literally ('as high as the sky'): vows of exaggeration, a class of their own."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 4:3",
+   "reason": "A seller and a buyer who vow only to press each other: vows of urging, a class of their own. The Beit Yosef (Yoreh De'ah 232:2:1) explains why their thoughts are not words in the heart."
+  },
+  {
+   "ref": "Mishneh Torah, Vows 8:5",
+   "reason": "Something new that he had not thought of when he vowed: grounds for release, not unspoken intent."
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:5",
+   "reason": "Which hints and part-words make a nazirite: a rule of partial speech (ידות). The Rashba and the Ran (Kiddushin 50a:3, 20b:18) discuss how it differs from this rule."
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:6",
+   "reason": "Which hints and part-words make a nazirite: a rule of partial speech (ידות). The Rashba and the Ran (Kiddushin 50a:3, 20b:18) discuss how it differs from this rule."
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:7",
+   "reason": "Which hints and part-words make a nazirite: a rule of partial speech (ידות). The Rashba and the Ran (Kiddushin 50a:3, 20b:18) discuss how it differs from this rule."
+  },
+  {
+   "ref": "Mishneh Torah, Nazariteship 1:9",
+   "reason": "Which hints and part-words make a nazirite: a rule of partial speech (ידות). The Rashba and the Ran (Kiddushin 50a:3, 20b:18) discuss how it differs from this rule."
+  },
+  {
+   "ref": "Mishneh Torah, Appraisals and Devoted Property 1:17",
+   "reason": "Vows of valuation need mouth and heart to agree 'like other vows': the rule is cited from Oaths 2:11 and Vows 2:2."
+  },
+  {
+   "ref": "Mishneh Torah, Heave Offerings 5:21",
+   "reason": "He meant wine and had vinegar in his hand: a mistake about the thing, not about his words."
+  },
+  {
+   "ref": "Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 11:8",
+   "reason": "A redemption of the firstborn given on the understanding that it will be returned: whether he truly gave."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrificial Procedure 15:1",
+   "reason": "What was meant for a dam's young, and taking it back after speaking: a rule of consecrating the unborn."
+  },
+  {
+   "ref": "Mishneh Torah, Sacrifices Rendered Unfit 4:19",
+   "reason": "An offering for a doubtful sin, set aside with full resolve because he is troubled: the resolve is spoken."
+  },
+  {
+   "ref": "Mishneh Torah, Paschal Offering 3:6",
+   "reason": "Two parties who each went to look for the lost Passover offering and said nothing to each other: whether one was made the other's messenger."
+  },
+  {
+   "ref": "Mishneh Torah, Sales 11:2",
+   "reason": "Asmachta: he did not resolve to transfer it. Its own principle."
+  },
+  {
+   "ref": "Mishneh Torah, Ownerless Property and Gifts 6:15",
+   "reason": "A father who marries off his son in a house gives it to him: a rule 'without a reason', in the Rambam's words, near to a judgment of intent."
+  },
+  {
+   "ref": "Shulchan Arukh, Choshen Mishpat 34:14",
+   "reason": "A tax assessor's estimate, not what someone meant and did not say."
+  },
+  {
+   "ref": "Mishneh Torah, Human Dispositions 3:2",
+   "reason": "What a person should aim at in his work: conduct."
+  },
+  {
+   "ref": "Kiddushin 50a:10",
+   "reason": "Sold in order to move to the Land of Israel, and then went but could not settle there. Tosafot Rid (49b:2) says that he had stated his purpose at the sale, so the question is how far that purpose reached and not what he left unsaid."
+  },
+  {
+   "ref": "Kiddushin 50a:11",
+   "reason": "Sold in order to move to the Land of Israel, and then did not go. Tosafot Rid (49b:2) says that he had stated his purpose at the sale, so the question is how far that purpose reached and not what he left unsaid."
+  },
+  {
+   "ref": "Shulchan Arukh, Yoreh De'ah 234:37",
+   "reason": "A husband who upholds his wife's vow only to vex her. The link to our rule rests only on a source note in the gloss; see the open questions."
+  }
+ ]
+}

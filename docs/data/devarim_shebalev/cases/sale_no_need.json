@@ -1,0 +1,339 @@
+{
+ "case": {
+  "id": "sale_no_need",
+  "title": "Sold, need then passed",
+  "summary": "He sold land to buy something in particular, such as wheat in a famine or another field, and then did not need the money. At the sale he did not say why he was selling.",
+  "refs": [
+   "Ketubot 97a:10",
+   "Ketubot 97a:11",
+   "Ketubot 97a:12",
+   "Ketubot 97a:13",
+   "Ketubot 97a:14",
+   "Ketubot 97a:15"
+  ],
+  "features": {
+   "role": "limits",
+   "field": "sale"
+  },
+  "features_note": "'He sold, and did not need the money' (Ketubot 97a:10). The Gemara rules that the sale is undone (97a:15) and does not say whether he had told the buyer. `shown` is blank because that is the dispute: Rashi writes only that 'we know' what he wanted (97a:10:1), and Tosafot require that he said it at the sale (97a:10:2)."
+ },
+ "positions": [
+  {
+   "id": "p_papa_field",
+   "authority": "rav_papa",
+   "case": "sale_no_need",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "deflected",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 97a:11"
+   ],
+   "quote_he": "לסוף לא איצטריכו ליה, ואהדריה ניהליה רב פפא לארעיה",
+   "note": "The Gemara's first proof that such a sale is undone. It does not say whether the seller had told him why he was selling."
+  },
+  {
+   "id": "p_papa_beyond",
+   "authority": "rav_papa",
+   "case": "sale_no_need",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 97a:11",
+    "Beit Yosef, Choshen Mishpat 207:7:1"
+   ],
+   "quote_he": "רב פפא לפנים משורת הדין הוא דעבד",
+   "note": "He gave the field back beyond what the law asks. The Beit Yosef: once the Gemara rules that such a sale is undone, this answer falls away of itself."
+  },
+  {
+   "id": "p_nachman_houses",
+   "authority": "rav_nachman",
+   "case": "sale_no_need",
+   "stance": "ein",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 97a:12",
+    "Ketubot 97a:14"
+   ],
+   "quote_he": "אמר להו רב נחמן: דינא הוא דהדרי אפדני למרייהו",
+   "note": "All Nehardea sold houses to buy wheat in a famine, and then wheat came. The Gemara does not say whether they had told the buyers why; those who require it read that they had."
+  },
+  {
+   "id": "p_nachman_mistake",
+   "authority": "rav_nachman",
+   "case": "sale_no_need",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "contested",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Ketubot 97a:13"
+   ],
+   "quote_he": "התם נמי: זביני בטעות הוו",
+   "note": "The ships were already on their way, so the sale was a mistake from the start. The Gemara presses this with the words of Rami bar Shmuel (97a:14). Rashi takes the exchange as support for this reading, and Tosafot in the Rashbam's name as an objection to it (97a:14:1)."
+  },
+  {
+   "id": "p_rashi_need",
+   "authority": "rashi",
+   "case": "sale_no_need",
+   "stance": "ein",
+   "conditions": "When we know what he wanted to buy.",
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashi on Ketubot 97a:10:1",
+    "Ritva on Ketubot 97a:3"
+   ],
+   "quote_he": "ואנו יודעים שהיה חפץ לקנות שדה",
+   "note": "Rashi does not say whether the seller spoke at the sale. The Ritva takes him to mean that he did not, and adds that it must have been known to the buyer and to everyone."
+  },
+  {
+   "id": "p_ritva_need",
+   "authority": "ritva",
+   "case": "sale_no_need",
+   "stance": "split",
+   "conditions": {
+    "yesh": {
+     "shown": [
+      "hidden"
+     ]
+    },
+    "ein": {
+     "shown": [
+      "plain"
+     ]
+    },
+    "text": "It counts if it was known to the buyer and to everyone; if not, it is only words in the heart."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "explicit",
+   "refs": [
+    "Ritva on Ketubot 97a:3"
+   ],
+   "quote_he": "ומיהו דהוה ידוע לזה ומפורסם לכל דאי לא דברים שבלב נינהו ואינם דברים",
+   "note": "'The matter seems so', he writes of Rashi's view, and then he brings others who require that it was said at the sale."
+  },
+  {
+   "id": "p_tosafot_need",
+   "authority": "tosafot",
+   "case": "sale_no_need",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot on Ketubot 97a:10:2"
+   ],
+   "quote_he": "דאי שתק הוו להו דברים שבלב",
+   "note": "So the Gemara's ruling speaks of one who said at the sale why he was selling. They set out three grades: where he must make a condition, where it is enough to say why, and where even that is not needed."
+  },
+  {
+   "id": "p_rif_need",
+   "authority": "rif",
+   "case": "sale_no_need",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rif Ketubot 56a:5"
+   ],
+   "quote_he": "אבל אי לא גלי אדעתיה לא מחייב לוקח לאהדורי ליה משום דהוו דברים שבלב"
+  },
+  {
+   "id": "p_rosh_need",
+   "authority": "rosh",
+   "case": "sale_no_need",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Rosh on Ketubot 11:7:1"
+   ],
+   "quote_he": "אבל אי שתק בשעת המכר אע\"פ שגילה דעתו קודם לכן הוו דברים שבלב"
+  },
+  {
+   "id": "p_rosh_need_responsum",
+   "authority": "rosh",
+   "case": "sale_no_need",
+   "stance": "ein",
+   "according_to": "beit_yosef",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 207:7:1"
+   ],
+   "quote_he": "כגון שטר מברחת וזבין ולא איצטריכו ליה זוזי וכיוצא בהם",
+   "note": "His responsum (klal 85), as the Beit Yosef reports it, lists this sale among the cases where the circumstances prove the intent and nothing need be said."
+  },
+  {
+   "id": "p_meiri_need",
+   "authority": "meiri",
+   "case": "sale_no_need",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Meiri on Ketubot 97a:5"
+   ],
+   "quote_he": "ודוקא בשגלה דעתו בשעת המכר שלצורך כך וכך הוא מוכר"
+  },
+  {
+   "id": "p_tosafot_rid_need",
+   "authority": "tosafot_rid",
+   "case": "sale_no_need",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot Rid on Ketubot 97a:4"
+   ],
+   "quote_he": "דאי לא פירש דברים שבלב אין דברים אע\"ג דידעי ביה שכנים ומוכחא מילתא"
+  },
+  {
+   "id": "p_tur_need",
+   "authority": "tur",
+   "case": "sale_no_need",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tur, Choshen Mishpat 207:7"
+   ],
+   "quote_he": "ואם לא אמר הוי דברים שבלב והמקח קיים"
+  },
+  {
+   "id": "p_rambam_need",
+   "authority": "rambam",
+   "case": "sale_no_need",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Mishneh Torah, Sales 11:9",
+    "Mishneh Torah, Sales 11:8"
+   ],
+   "quote_he": "שהרי לא פרש ודברים שבלב אינן דברים",
+   "note": "His example of one who did say so is this case: 'to buy wheat with the price of his courtyard' (11:8)."
+  },
+  {
+   "id": "p_sa_need",
+   "authority": "shulchan_arukh",
+   "case": "sale_no_need",
+   "stance": "yesh",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:4",
+    "Shulchan Arukh, Choshen Mishpat 207:3"
+   ],
+   "quote_he": "שהרי לא פירש ודברים שבלב אינם דברים"
+  },
+  {
+   "id": "p_gemara_need",
+   "authority": "gemara_ketubot_97a",
+   "case": "sale_no_need",
+   "stance": "ein",
+   "conditions": "When it was known to the buyer and to everyone.",
+   "conditions_evidence": "commentator",
+   "according_to": "ritva",
+   "status": "contested",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Ritva on Ketubot 97a:3",
+    "Ketubot 97a:15"
+   ],
+   "quote_he": "ונראים הדברים אע\"ג דלא גלי דעתיה בשעת המכירה",
+   "note": "The Gemara rules only that 'the sale is undone' (97a:15). So the Ritva takes it, after Rashi, though he brings others too: he had not said why he was selling, but it was known."
+  },
+  {
+   "id": "p_gemara_need_said",
+   "authority": "gemara_ketubot_97a",
+   "case": "sale_no_need",
+   "stance": "not_this_principle",
+   "according_to": "tosafot",
+   "status": "contested",
+   "evidence": "commentator",
+   "refs": [
+    "Tosafot on Ketubot 97a:10:2",
+    "Ketubot 97a:15"
+   ],
+   "quote_he": "וכגון שגילה דעתו בשעת המכר",
+   "note": "As Tosafot take it, he said at the sale why he was selling, so nothing was left in his heart."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_papa_deflect",
+   "type": "defeats_inference",
+   "from": "p_papa_beyond",
+   "to": "p_papa_field",
+   "refs": [
+    "Ketubot 97a:11"
+   ],
+   "quote_he": "רב פפא לפנים משורת הדין הוא דעבד",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_nachman_alt",
+   "type": "alternative_reading",
+   "from": "p_nachman_mistake",
+   "to": "p_nachman_houses",
+   "refs": [
+    "Ketubot 97a:13"
+   ],
+   "quote_he": "התם נמי: זביני בטעות הוו",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_rosh_need_kashya",
+   "type": "contradicts",
+   "from": "p_rosh_need",
+   "to": "p_rosh_need_responsum",
+   "raised_by": "beit_yosef",
+   "refs": [
+    "Beit Yosef, Choshen Mishpat 207:7:1"
+   ],
+   "quote_he": "ותמהני שכתב בתשובות כלל פ\"ה דיש מקומות דאפילי גילוי לא בעינן",
+   "evidence": "commentator",
+   "note": "In his rulings the Rosh requires that he said it at the sale; in the responsum he does not.",
+   "resolution": {
+    "outcome": "open",
+    "refs": [
+     "Beit Yosef, Choshen Mishpat 207:7:1"
+    ],
+    "quote_he": "וזבין ולא איצטריכו ליה זוזי וכיוצא בהם וצ\"ע",
+    "evidence": "commentator",
+    "according_to": "beit_yosef",
+    "note": "He leaves it as needing study."
+   }
+  },
+  {
+   "id": "l_gemara_need_alt",
+   "type": "alternative_reading",
+   "from": "p_gemara_need_said",
+   "to": "p_gemara_need",
+   "refs": [
+    "Tosafot on Ketubot 97a:10:2"
+   ],
+   "quote_he": "וכגון שגילה דעתו בשעת המכר",
+   "evidence": "commentator"
+  }
+ ]
+}

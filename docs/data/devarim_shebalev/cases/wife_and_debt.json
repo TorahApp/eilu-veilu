@@ -1,0 +1,143 @@
+{
+ "case": {
+  "id": "wife_and_debt",
+  "title": "Gave wife all, debt surfaced",
+  "summary": "A man wrote all his property to his wife. Then an older debt came out against him, and the creditor takes the property. Can she give up the gift and collect her marriage settlement (ketubah), which is older than the debt?",
+  "refs": [
+   "Bava Batra 132a:3",
+   "Bava Batra 132a:4",
+   "Bava Batra 132a:7",
+   "Bava Batra 132a:8",
+   "Bava Batra 132a:10"
+  ],
+  "features": {
+   "role": "limits",
+   "field": "gift"
+  },
+  "features_note": "'He wrote all his property to his wife, and a deed of debt came out against him' (132a:3). The debt is older than the gift, but not than her ketubah (Rashbam 132a:3:2). `shown` is blank: what the circumstances prove about her is the very question (132a:8, 132a:10)."
+ },
+ "positions": [
+  {
+   "id": "p_eliezer_debt",
+   "authority": "r_eliezer",
+   "case": "wife_and_debt",
+   "stance": "ein",
+   "according_to": "rashbam",
+   "status": "maskana",
+   "certainty": "possible",
+   "evidence": "commentator",
+   "refs": [
+    "Rashbam on Bava Batra 132a:3:3",
+    "Bava Batra 132a:3"
+   ],
+   "quote_he": "אבל היא לא מחלה שעבוד כתובתה שעל נכסים הללו בשביל מתנה זו",
+   "note": "She tears up the gift and keeps her ketubah. The reason is the Rashbam's: she never gave up her claim for the sake of this gift. That her silence is then set aside by what she must have meant is how the Gemara's question seems to take it (132a:8; Rashbam 132a:7:1)."
+  },
+  {
+   "id": "p_sages_debt",
+   "authority": "chachamim_bb_132a",
+   "case": "wife_and_debt",
+   "stance": "not_this_principle",
+   "according_to": "rashbam",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Rashbam on Bava Batra 132a:3:4",
+    "Bava Batra 132a:3"
+   ],
+   "quote_he": "אבל מהנהו נכסים דיהיב לה מחלה שעבוד כתובתה",
+   "note": "She tears up her ketubah and keeps the gift, and so is left with neither. The reason is the Rashbam's: by taking the gift she gave up her claim on these properties."
+  },
+  {
+   "id": "p_nachman_debt_first",
+   "authority": "rav_nachman",
+   "case": "wife_and_debt",
+   "stance": "yesh",
+   "according_to": "stam",
+   "status": "hava_amina",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 132a:8",
+    "Bava Batra 132a:7"
+   ],
+   "quote_he": "למימרא דלא אזיל רב נחמן בתר אומדנא",
+   "note": "The Gemara's first understanding. He rules like the Sages, so it seems that he does not follow what she must have meant. The Rashbam: we should presume that she did not give up her claim for this gift (132a:8:1)."
+  },
+  {
+   "id": "p_nachman_debt",
+   "authority": "rav_nachman",
+   "case": "wife_and_debt",
+   "stance": "not_this_principle",
+   "according_to": "stam",
+   "status": "maskana",
+   "evidence": "stam_attributes",
+   "refs": [
+    "Bava Batra 132a:10",
+    "Bava Batra 132a:7",
+    "Rashbam on Bava Batra 132a:10:1"
+   ],
+   "quote_he": "שאני התם, דניחא לה דתיפוק עלה קלא",
+   "note": "What is presumed of her agrees with what she did: she is glad to have it known that he wrote her all his property. The Rashbam: here too he follows what she must have meant."
+  }
+ ],
+ "links": [
+  {
+   "id": "l_eliezer_sages_debt",
+   "type": "opposes",
+   "from": "p_eliezer_debt",
+   "to": "p_sages_debt",
+   "refs": [
+    "Bava Batra 132a:3"
+   ],
+   "quote_he": "וחכמים אומרים: תקרע כתובתה ותעמוד על מתנתה",
+   "evidence": "explicit"
+  },
+  {
+   "id": "l_nachman_sages_debt",
+   "type": "follows_from",
+   "from": "p_nachman_debt",
+   "to": "p_sages_debt",
+   "refs": [
+    "Bava Batra 132a:7"
+   ],
+   "quote_he": "הלכה: תקרע כתובתה ותעמוד על מתנתה",
+   "evidence": "explicit",
+   "basis": "agreement"
+  },
+  {
+   "id": "l_nachman_debt_answer",
+   "type": "defeats_inference",
+   "from": "p_nachman_debt",
+   "to": "p_nachman_debt_first",
+   "refs": [
+    "Bava Batra 132a:10"
+   ],
+   "quote_he": "שאני התם, דניחא לה",
+   "evidence": "stam_attributes"
+  },
+  {
+   "id": "l_nachman_kashya",
+   "type": "contradicts",
+   "from": "p_nachman_debt_first",
+   "to": "p_nachman_son",
+   "raised_by": "stam",
+   "refs": [
+    "Bava Batra 132a:8",
+    "Bava Batra 132a:9"
+   ],
+   "quote_he": "למימרא דלא אזיל רב נחמן בתר אומדנא",
+   "evidence": "stam_attributes",
+   "note": "He rules like the Sages on the debt, and like R. Shimon b. Menasya on the son.",
+   "resolution": {
+    "outcome": "answered",
+    "refs": [
+     "Bava Batra 132a:10"
+    ],
+    "quote_he": "שאני התם, דניחא לה דתיפוק עלה קלא",
+    "evidence": "stam_attributes",
+    "according_to": "stam",
+    "note": "There she is glad to have it known that he wrote her all his property."
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "case": {
+  "id": "gift_land_israel",
+  "title": "Gave land away before moving",
+  "summary": "He divided his land among his relatives because he was about to move to the Land of Israel, as everyone knew. At the gift he said nothing, and he did not go.",
+  "refs": [
+   "Tosafot Rid on Kiddushin 49b:2",
+   "Shulchan Arukh, Choshen Mishpat 207:4"
+  ],
+  "features": {
+   "role": "limits",
+   "shown": "told_before",
+   "field": "gift"
+  },
+  "features_note": "Tosafot Rid sets the case himself: 'he did not sell but divided his lands among his relatives ... and everyone knew that he wanted to go' (49b:2). He calls this a proof from the circumstances, but it is the same knowledge that he finds insufficient in a sale, so it has the same value here."
+ },
+ "positions": [
+  {
+   "id": "p_tosafot_rid_gift",
+   "authority": "tosafot_rid",
+   "case": "gift_land_israel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "gift"
+     ],
+     "shown": [
+      "plain",
+      "told_before"
+     ]
+    },
+    "text": "Of a gift, where the facts prove it. A seller must say so."
+   },
+   "conditions_evidence": "explicit",
+   "according_to": "self",
+   "status": "maskana",
+   "evidence": "explicit",
+   "refs": [
+    "Tosafot Rid on Kiddushin 49b:2"
+   ],
+   "quote_he": "אין מתנתו מתנה ואע\"פ שבעת המתנה לא אמר כלום דאיכא אומדנא",
+   "note": "Nobody gives his property to others for nothing. A seller took money, so he may have made up his mind."
+  },
+  {
+   "id": "p_hagahot_alfasi_gift",
+   "authority": "hagahot_alfasi",
+   "case": "gift_land_israel",
+   "stance": "ein",
+   "conditions": {
+    "when": {
+     "field": [
+      "gift"
+     ]
+    },
+    "text": "Of gifts."
+   },
+   "conditions_evidence": "commentator",
+   "according_to": "rema",
+   "status": "maskana",
+   "evidence": "commentator",
+   "refs": [
+    "Shulchan Arukh, Choshen Mishpat 207:4"
+   ],
+   "quote_he": "וי\"א דבמתנה דברים שבלב הויין דברים",
+   "note": "The Rema quotes this as 'some say', of gifts in general, and does not decide."
+  }
+ ],
+ "links": []
+}
