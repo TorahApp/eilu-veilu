@@ -207,13 +207,29 @@ Sefaria, which keeps the small type of the glosses, and caches it under
 
 ## Sources and licensing
 
+You are welcome to use, change and share our own work, including commercially:
+
+- **Code** (everything outside `docs/data/`, including all of `lean/`):
+  [MIT](LICENSE).
+- **Map data** (our own work in `docs/data/`, and the picture `docs/og.png`):
+  [CC BY 4.0](LICENSE-DATA). Please credit "eilu-veilu by TorahApp, CC BY 4.0"
+  with a link to <https://eilu.torahapp.org>, and say if you changed anything.
+- **Hebrew and Aramaic quotes** are not ours to license. They are short
+  excerpts, and each stays under the terms of its own edition. Some editions
+  are public domain; others, including the William Davidson Talmud, are listed
+  by Sefaria as CC BY-NC (non-commercial).
+- **Sage details** (`docs/data/sages.json`) come from talmud.dev and stay under
+  their own terms.
+
+[NOTICE](NOTICE) has the details.
+
 Refs follow Sefaria's segment numbering. The repo stores refs, short quotes
-and our own annotations, not translations. The English translation the text
-comes with is CC BY-NC and is not redistributed here.
+and our own annotations, not published translations. The William Davidson
+English translation is CC BY-NC and is not redistributed here.
 
 Sage names, generations and places in `docs/data/sages.json` come from the
 registry in [talmud.dev](https://github.com/Shaun-Regenbaum/talmud)
-(`rabbi-places.json`), which is built from Sefaria's person topics.
+(`rabbi-places.json`), which is built mainly from Sefaria's person topics.
 `tools/build_sages.py` regenerates it and records the registry commit it read.
 
 ## Related work

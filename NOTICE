@@ -1,0 +1,74 @@
+Licensing of eilu-veilu
+=======================
+
+Copyright (c) 2026 TorahApp
+
+1. Code: MIT (see LICENSE)
+   Everything in this repository outside docs/data/, except docs/og.png: the
+   tools, the viewer, the whole Lean package (including the files generated from
+   the map data) and the documentation.
+
+2. Map data: Creative Commons Attribution 4.0 International (see LICENSE-DATA)
+   Our own work in docs/data/: the choice and arrangement of cases, positions
+   and links, the features, summaries, notes and open questions, and the files
+   there that are generated from them. Also docs/og.png, a picture of the map.
+   Sections 3 and 4 say what this does not cover.
+   https://creativecommons.org/licenses/by/4.0/
+
+   Suggested credit:
+   "eilu-veilu by TorahApp (https://eilu.torahapp.org), CC BY 4.0", and say if
+   you changed anything.
+
+3. Not licensed by us: the quoted texts
+   Hebrew and Aramaic quotes, wherever they appear in this repository (mainly
+   the quote_he fields, and also notes, generated files, SCHEMA.md and
+   docs/og.png), are short
+   excerpts from other editions, read through TorahLM and Sefaria. The licenses
+   above do not cover them. Each stays under the terms of its own edition, which
+   Sefaria lists with the text. Some of those editions are public domain. Others
+   are not: the William Davidson Edition of the Talmud and several Torat Emet
+   texts are listed as CC BY-NC (non-commercial), some editions are CC BY or
+   CC BY-SA, and for some the license is listed as unknown. Check the edition
+   before reusing the quotes, above all for commercial use.
+
+4. Third-party data: docs/data/sages.json
+   Sage names, generations, regions and places come from the registry in
+   talmud.dev (https://github.com/Shaun-Regenbaum/talmud), which is built mainly
+   from Sefaria's person topics. The exact file and commit are recorded in
+   docs/data/sages.json. Our licenses do not cover this data or replace its
+   terms. The talmud.dev license, which says it covers source code and not
+   third-party texts and study material, is reproduced here in full:
+
+   --- Begin talmud.dev LICENSE ---
+
+   MIT License
+
+   Copyright (c) 2022-2026 Shaun Regenbaum
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+   ---
+
+   This license covers the source code in this repository. It does not cover
+   third-party texts and study material that the applications fetch or ship
+   (Sefaria texts, HebrewBooks page typography, Kollel Iyun HaDaf study aids, and
+   similar). Each of those stays under its own terms; see NOTICE files next to the
+   data and the Sources & credits page in the reader.
+
+   --- End talmud.dev LICENSE ---
